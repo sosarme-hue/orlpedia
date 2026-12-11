@@ -1,0 +1,30 @@
+Lote A01 — datos no verificados del todo (12/12/2026)
+
+01 Grados de pérdida auditiva
+- España: «algo más de un millón de personas con discapacidad auditiva» (EDAD 2008, cifra recordada ~1,06 millones) y que en la EDAD 2020 la audición sigue entre las limitaciones más frecuentes: no pude abrir las tablas del INE (ine.es inaccesible desde la sesión).
+- Bandas de la British Society of Audiology (leve 20-40, moderada 41-70, grave 71-95, profunda >95 dB HL), solo en la versión inglesa: de memoria, confirmar con el procedimiento vigente de la BSA.
+- RNID «around one in three adults in the UK is deaf, has hearing loss or tinnitus» (solo EN): cifra de RNID de memoria (estimación de 2024, unos 18 millones).
+- NICE TA566: criterio de 80 dB HL en dos o más frecuencias (solo EN): de memoria, comprobar texto exacto (incluye también criterio de reconocimiento del habla).
+- Datos de la OMS (>25 % de mayores de 60 años con pérdida discapacitante; 2.500 y 700 millones en 2050) y escalas BIAP/ASHA: de memoria, coherentes con el World report on hearing 2021.
+
+02 Cribado auditivo neonatal
+- Prevalencia «1/1.000 grave-profunda; ~5/1.000 todos los grados» atribuida a CODEPEH: de memoria.
+- Cobertura del programa español «superior al 95 %»: de memoria (CODEPEH), sin dato del último año.
+- Fuente CODEPEH 2023 (Revista Española de Discapacidad): confirmado que existe, pero sin volumen, páginas ni autores exactos; título traducido/aproximado.
+- Núñez-Batalla F et al. 2021;72:312-23: volumen confirmado por la búsqueda; páginas de memoria.
+- Protocolo del NHSP inglés (AOAE, repetición, AABR; UCI con ambas pruebas) y «algunos servicios del Reino Unido hacen CMV dirigido» (solo EN): de memoria.
+- Rawlinson 2017 Lancet Infect Dis (páginas) y Lv J 2024 Lancet 403:2317-25: de memoria.
+
+03 Audición en la infancia y desarrollo del lenguaje
+- Carew P et al. 2023 (estudio poblacional australiano, lenguaje 0,5-0,67 DE por debajo de la norma; peor en leve bilateral que en unilateral): hallazgo visto en el resumen de la búsqueda, pero no pude confirmar revista, título exacto ni volumen (posiblemente Frontiers in Pediatrics 2023, doi 10.3389/fped.2023.1210282, sin confirmar). Se cita sin revista.
+- «34 millones de niños con pérdida discapacitante» y «60 % evitable» (OMS): de memoria.
+- Criterios de la cartera común para audífonos en menores de 26 años: confirmada la ampliación a 26 años (Orden SCB/480/2019, implantación escalonada hasta ~2023), pero NO el umbral audiométrico exacto (se suele citar >40 dB en el mejor oído); por eso el texto dice «que cumplen los criterios audiológicos establecidos».
+- Sharma 2002 Ear Hear y Moeller 2000 Pediatrics e43: de memoria.
+
+04 Audífonos: tipos y adaptación
+- «Solo un 17 % de quienes se beneficiarían usan audífono» (OMS 2021): de memoria.
+- ACHIEVE: 977 participantes y reducción del 48 % en el subgrupo ARIC: de memoria, coherente con el artículo.
+- Choi JS et al. Lancet Healthy Longev 2024;5:e66-75 y Yeo BSY et al. JAMA Neurol 2023;80:134-41: de memoria.
+- FDA OTC final rule, Federal Register 2022;87:50698-762: páginas de memoria.
+- Situación en España de adultos ≥26 años (sin financiación general; ayudas autonómicas variables): conocimiento general, sin verificar comunidad por comunidad.
+- Guía de la BSA sobre verificación con medidas en oído real: título aproximado.

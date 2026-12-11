@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Oralpedia · generador estático (base común de la red de enciclopedias médicas).
+"""Orlpedia · generador estático (base común de la red de enciclopedias médicas).
 
 Uso: python3 build.py  ->  escribe la web en dist/
 Contenido en src/es/<sección>/NN-slug.md (cabecera --- clave: valor ---).
@@ -12,13 +12,13 @@ import markdown
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(ROOT, "src")
 OUT = os.path.join(ROOT, "dist")
-SITE = "https://oralpedia.org/"
-TODAY = "2026-12-06"
+SITE = "https://orlpedia.com/"
+TODAY = "2026-12-12"
 MAIL = "partenopides@gmail.com"
 V = "1"
-NAME = "Oralpedia"
-THEME = "#086e65"
-OG_DEFAULT = "assets/og-oralpedia.jpg"
+NAME = "Orlpedia"
+THEME = "#173e46"
+OG_DEFAULT = "assets/og-orlpedia.jpg"
 
 
 def blog_dir(lang):
@@ -32,36 +32,34 @@ def pages_dir(lang):
 # ----- secciones: (slug, menú, título, descripción, imagen de la tarjeta) -----
 SECTIONS = {
     "es": [
-        ("boca-y-salud", "La boca", "La boca y la salud oral", "Cómo es la boca: el diente y sus tejidos (esmalte, dentina, pulpa, cemento), la encía y el hueso, la dentición temporal y permanente, la erupción y la numeración FDI, la saliva, la lengua, la oclusión y la articulación temporomandibular. Y la prevención: revisiones, azúcares, flúor, tabaco, alcohol y desigualdades en salud oral.", "s-boca"),
-        ("higiene-bucodental", "Higiene bucodental", "Higiene bucodental", "La higiene en casa y la prevención profesional: técnica y frecuencia del cepillado, cepillo manual o eléctrico, cuánto flúor debe llevar la pasta, hilo y cepillos interdentales, colutorios, la boca del bebé, la ortodoncia, los implantes y las prótesis, las personas dependientes; limpieza profesional, barniz de flúor, selladores, riesgo de caries y el papel de la higienista dental.", "s-higiene"),
-        ("sintomas", "Síntomas", "Síntomas de la boca y los dientes", "Del síntoma al contexto: dolor de muelas, sensibilidad, encías que sangran o se retraen, mal aliento, boca seca, llagas, manchas blancas o rojas, bultos, dientes que se mueven, dolor al masticar, chasquidos de la mandíbula, hinchazón de la cara y otros. Qué puede significar cada uno, signos de alarma y quién lo valora.", "s-sintomas"),
-        ("enfermedades", "Enfermedades", "Enfermedades de la boca y los dientes", "Caries y tejidos duros, pulpa y periápice, encías y periodonto, mucosa oral, glándulas salivales, cáncer oral y patología de los maxilares, cirugía oral y maxilofacial, implantes, ortodoncia y desarrollo, odontopediatría, prótesis y pérdida dental, articulación temporomandibular y dolor orofacial.", "s-enfermedades"),
-        ("boca-y-salud-general", "Boca y salud general", "La boca y la salud general", "La boca no está aislada: diabetes, corazón y endocarditis, anticoagulantes, bifosfonatos y denosumab, embarazo, cáncer y radioterapia, trasplantes, enfermedades autoinmunes, reflujo, riñón, hígado, demencia, fármacos que afectan a la boca, personas mayores, discapacidad, ansiedad dental y lo que ve el médico de familia.", "s-general"),
-        ("urgencias", "Urgencias", "Urgencias dentales", "Cuándo ir ya: dolor de muelas intenso, flemón e hinchazón de la cara, infección con dificultad para tragar o respirar, diente arrancado o roto por un golpe, golpes en los dientes de leche, hemorragia tras una extracción, heridas en la boca, mandíbula desencajada y fracturas de la cara. Qué hacer y qué no hacer.", "s-urgencias"),
-        ("pruebas", "Pruebas", "Pruebas y exploración dental", "La primera visita y la exploración, el odontograma, la autoexploración de la boca, el sondaje periodontal, las pruebas de vitalidad pulpar, la detección de caries, las radiografías de aleta de mordida y periapicales, la ortopantomografía, el TC de haz cónico, la biopsia y otras pruebas: qué mide cada una y qué no permite concluir.", "s-pruebas"),
-        ("tratamientos", "Tratamientos", "Tratamientos dentales", "Empastes, endodoncia, tratamiento periodontal, extracciones y muelas del juicio, implantes, coronas, puentes y prótesis, ortodoncia y alineadores, blanqueamiento y carillas, anestesia y sedación, férulas y dispositivos de avance mandibular: indicaciones, alternativas, riesgos, coste-mantenimiento y seguimiento.", "s-tratamientos"),
-        ("farmacos", "Fármacos", "Fármacos en odontología", "Analgésicos para el dolor dental, antibióticos (cuándo sí y cuándo no), alergia a la penicilina, profilaxis, anestésicos locales, clorhexidina, fluoruros, antifúngicos, antivirales, corticoides tópicos, sustitutos de saliva, hemostáticos y antirresortivos, sin pautas ni dosis individuales.", "s-farmacos"),
-        ("guias", "Guías", "Guías y sociedades científicas", "La clasificación de las enfermedades periodontales y la guía S3 de la EFP, la guía de la IADT para traumatismos dentales, las guías de antibióticos, flúor y prevención (Delivering Better Oral Health, SDCEP, NICE), la profilaxis de endocarditis, la osteonecrosis de los maxilares, los criterios DC/TMD, la OMS y la cartera de servicios en España.", "s-guias"),
-        ("novedades", "Novedades", "Novedades y avances", "Inteligencia artificial en el diagnóstico dental, fluoruro diamino de plata, regeneración del esmalte y de la pulpa, fármacos para hacer crecer dientes, probióticos orales, diagnóstico salival, cribado del cáncer oral, implantes cortos y de circonio, impresión 3D, vacuna del VPH, el fin de la amalgama y la odontología sostenible.", "s-novedades"),
-        ("historia", "Historia", "Historia de la odontología", "De la odontología antigua y el gusano dental a barberos y sacamuelas, Pierre Fauchard, las dentaduras postizas, la anestesia que nació en el dentista, los rayos X, el descubrimiento del flúor, la amalgama, la odontología adhesiva, la osteointegración, la ortodoncia y el Ratoncito Pérez.", "s-historia"),
-        ("personajes", "Personajes", "Las personas detrás de la odontología", "De Hesy-Ra, Abulcasis y Santa Apolonia a Ambroise Paré, Pierre Fauchard, John Hunter, Horace Wells, G. V. Black, Edward Angle, Lucy Hobbs Taylor, McKay y Dean, Buonocore, Brånemark, Harald Löe, Florestan Aguilar y Jo Frencken.", "s-personajes"),
-        ("preguntas-frecuentes", "Preguntas", "Preguntas frecuentes", "Respuestas cortas y claras: cada cuánto ir al dentista, cuántas veces cepillarse, si hay que enjuagarse, si el flúor es peligroso, el blanqueamiento, las muelas del juicio, implante o puente, el dentista en el embarazo, los antibióticos y el dolor de muelas, los dientes de leche y las radiografías.", "s-faq"),
+        ("oido-nariz-y-garganta", "Cómo funcionan", "El oído, la nariz y la garganta: cómo funcionan", "Anatomía y fisiología del oído, la nariz y los senos paranasales, la faringe, la laringe, la voz, la deglución, el cuello, el nervio facial y la trompa de Eustaquio. Y la prevención: higiene del oído, ruido y escucha segura, cuidado de la voz, tabaco y alcohol, vacunas, viajes en avión y buceo, y quién hace qué entre otorrinolaringología, audiología, logopedia y atención primaria.", "s-orl"),
+        ("sintomas", "Síntomas", "Síntomas de oído, nariz y garganta", "Del síntoma al contexto: dolor de oído, oír menos, pitidos, oído taponado, mareo y vértigo, nariz tapada, sangrado por la nariz, pérdida de olfato, dolor de garganta, ronquera, dificultad para tragar, bulto en el cuello, ronquido, estridor y cara caída. Qué puede significar cada uno, signos de alarma y quién lo valora.", "s-sintomas"),
+        ("enfermedades", "Enfermedades", "Enfermedades de oído, nariz y garganta", "Oído externo y medio, audición y acúfenos, equilibrio y otoneurología, nervio facial y tumores del oído, rinitis y obstrucción nasal, senos paranasales, olfato, epistaxis y traumatismos, rinología avanzada y base del cráneo, faringe y amígdalas, laringe y voz, deglución y vía aérea, ORL infantil, cabeza y cuello, y sueño.", "s-enfermedades"),
+        ("urgencias", "Urgencias", "Urgencias de otorrinolaringología", "Cuándo ir ya: sordera súbita, epistaxis que no cede, cuerpos extraños en el oído, la nariz o la vía aérea, pila de botón, hemorragia tras amigdalectomía, estridor, infecciones profundas del cuello, vértigo agudo que puede ser un ictus, parálisis facial y emergencias de la traqueostomía. Qué hacer y qué no hacer.", "s-urgencias"),
+        ("audiologia", "Audiología", "Audiología y rehabilitación", "Grados de pérdida auditiva, cribado auditivo neonatal, audición y lenguaje en la infancia, audífonos (también sin receta), implantes de conducción ósea, de oído medio, cocleares y de tronco, audición y deterioro cognitivo, comunidad sorda y lengua de signos, terapia sonora en los acúfenos, logopedia, voz profesional, voz tras la laringectomía y rehabilitación de la deglución y vestibular.", "s-audiologia"),
+        ("pruebas", "Pruebas", "Pruebas y exploración en ORL", "Otoscopia, diapasones, audiometría tonal y verbal, timpanometría, otoemisiones y potenciales evocados, pruebas vestibulares (Dix-Hallpike, HINTS, vHIT, VEMP, videonistagmografía), endoscopia nasal, olfatometría, laringoscopia y estroboscopia, estudio de la deglución, ecografía y punción del cuello, estudios del sueño, TC y resonancia: qué mide cada una y qué no permite concluir.", "s-pruebas"),
+        ("tratamientos", "Tratamientos", "Tratamientos y cirugía en ORL", "Extracción de cerumen, drenajes transtimpánicos, timpanoplastia, estapedectomía, maniobras de reposicionamiento, lavados nasales, septoplastia, cirugía endoscópica nasosinusal, amigdalectomía, fonocirugía, traqueotomía, cirugía y radioterapia de cabeza y cuello y tratamiento de la apnea: indicaciones, alternativas, riesgos y seguimiento.", "s-tratamientos"),
+        ("farmacos", "Fármacos", "Fármacos en otorrinolaringología", "Gotas óticas, corticoides nasales y orales, antihistamínicos, descongestionantes, antibióticos (cuándo sí y cuándo no), antivirales, sedantes vestibulares, betahistina, biológicos en la poliposis nasal, inhibidores de la bomba de protones en el reflujo, ácido tranexámico, analgesia tras la cirugía y fármacos ototóxicos, sin pautas ni dosis individuales.", "s-farmacos"),
+        ("guias", "Guías", "Guías y sociedades científicas", "Las guías de la AAO-HNS, NICE, EPOS y ARIA, la Bárány Society, la SEORL-CCC, la CODEPEH, la OMS y las guías oncológicas de cabeza y cuello: qué dicen, a quién se aplican y cuál es su edición vigente.", "s-guias"),
+        ("novedades", "Novedades", "Novedades y avances", "Terapia génica de la sordera, implantes cocleares y robótica, audífonos sin receta, biológicos en la rinosinusitis crónica, estimulación del hipogloso en la apnea, inteligencia artificial en otoscopia y laringoscopia, vacuna del VPH y desescalada en el cáncer de orofaringe: estudios clave y lo que falta por demostrar.", "s-novedades"),
+        ("historia", "Historia", "Historia de la otorrinolaringología", "Del laringoscopio de Manuel García a la traqueotomía, los audífonos, el implante coclear, el microscopio quirúrgico, la cirugía endoscópica nasosinusal, la laringectomía, la educación de las personas sordas, la ORL en España y los sordos célebres.", "s-historia"),
+        ("personajes", "Personajes", "Las personas detrás de la otorrinolaringología", "De Eustachi, Valsalva y Ménière a Manuel García, Politzer, Bárány, Corti, Helmholtz, Békésy, Killian, Chevalier Jackson, Lempert, Shea, House, Clark, los Hochmair, Messerklinger, Stammberger, Billroth, Ponce de León, Helen Keller, Graham Bell, Epley y Justo Alonso.", "s-personajes"),
+        ("preguntas-frecuentes", "Preguntas", "Preguntas frecuentes", "Respuestas cortas y claras: bastoncillos y cerumen, gotas y agua en el oído, auriculares, vértigo, sprays nasales, amígdalas y vegetaciones, antibióticos en la garganta, ronquido, audífonos, implantes y cuándo ir al otorrinolaringólogo.", "s-faq"),
     ],
     "en": [
-        ("mouth-and-health", "The mouth", "The mouth and oral health", "How the mouth works: the tooth and its tissues (enamel, dentine, pulp, cementum), gums and bone, primary and permanent teeth, eruption and FDI numbering, saliva, the tongue, the bite and the jaw joint. And prevention: check-ups, sugars, fluoride, tobacco, alcohol and inequalities in oral health.", "s-boca"),
-        ("oral-hygiene", "Oral hygiene", "Oral hygiene", "Home care and professional prevention: how and how often to brush, manual or electric toothbrushes, how much fluoride toothpaste should contain, floss and interdental brushes, mouthwashes, babies' mouths, braces, implants and dentures, dependent people; professional cleaning, fluoride varnish, sealants, caries risk and the dental hygienist's role.", "s-higiene"),
-        ("symptoms", "Symptoms", "Mouth and tooth symptoms", "From symptom to context: toothache, sensitivity, bleeding or receding gums, bad breath, dry mouth, ulcers, white or red patches, lumps, loose teeth, pain when chewing, a clicking jaw, facial swelling and more. What each may mean, warning signs and who should assess it.", "s-sintomas"),
-        ("conditions", "Conditions", "Mouth and dental conditions", "Caries and hard tissues, pulp and periapical disease, gums and periodontium, oral mucosa, salivary glands, oral cancer and jaw pathology, oral and maxillofacial surgery, implants, orthodontics and development, paediatric dentistry, tooth loss and prosthodontics, the jaw joint and orofacial pain.", "s-enfermedades"),
-        ("mouth-and-body", "Mouth and body", "The mouth and general health", "The mouth is not isolated: diabetes, the heart and endocarditis, anticoagulants, bisphosphonates and denosumab, pregnancy, cancer and radiotherapy, transplants, autoimmune disease, reflux, kidney and liver disease, dementia, medicines that affect the mouth, older people, disability, dental anxiety and what GPs look for.", "s-general"),
-        ("emergencies", "Emergencies", "Dental emergencies", "When to go now: severe toothache, a gumboil and facial swelling, infection with difficulty swallowing or breathing, a knocked-out or broken tooth, knocks to baby teeth, bleeding after an extraction, cuts in the mouth, a dislocated jaw and facial fractures. What to do and what not to do.", "s-urgencias"),
-        ("tests", "Tests", "Dental tests and examination", "The first visit and examination, dental charting, mouth self-examination, periodontal probing, pulp sensibility tests, caries detection, bitewing and periapical radiographs, panoramic radiographs, cone beam CT, biopsy and other tests: what each one measures and what it cannot tell you.", "s-pruebas"),
-        ("treatments", "Treatments", "Dental treatments", "Fillings, root canal treatment, periodontal therapy, extractions and wisdom teeth, implants, crowns, bridges and dentures, braces and aligners, whitening and veneers, anaesthesia and sedation, splints and mandibular advancement devices: indications, alternatives, risks, cost and upkeep, and follow-up.", "s-tratamientos"),
-        ("drugs", "Drugs", "Medicines in dentistry", "Painkillers for toothache, antibiotics (when yes and when no), penicillin allergy, prophylaxis, local anaesthetics, chlorhexidine, fluorides, antifungals, antivirals, topical steroids, saliva substitutes, haemostatics and antiresorptives, without individual regimens or doses.", "s-farmacos"),
-        ("guidelines", "Guidelines", "Guidelines and scientific societies", "The classification of periodontal diseases and the EFP S3 guideline, the IADT dental trauma guidelines, guidance on antibiotics, fluoride and prevention (Delivering Better Oral Health, SDCEP, NICE), endocarditis prophylaxis, osteonecrosis of the jaw, the DC/TMD criteria, the WHO and public dental services in Spain.", "s-guias"),
-        ("advances", "Advances", "News and advances", "Artificial intelligence in dental diagnosis, silver diamine fluoride, enamel and pulp regeneration, drugs to regrow teeth, oral probiotics, salivary diagnostics, oral cancer screening, short and zirconia implants, 3D printing, HPV vaccination, the end of amalgam and sustainable dentistry.", "s-novedades"),
-        ("history", "History", "History of dentistry", "From ancient dentistry and the tooth worm to barbers and tooth-drawers, Pierre Fauchard, false teeth, the anaesthesia that was born in a dental surgery, X-rays, the discovery of fluoride, amalgam, adhesive dentistry, osseointegration, orthodontics and the tooth fairy.", "s-historia"),
-        ("people", "People", "The people behind dentistry", "From Hesy-Ra, Albucasis and Saint Apollonia to Ambroise Paré, Pierre Fauchard, John Hunter, Horace Wells, G. V. Black, Edward Angle, Lucy Hobbs Taylor, McKay and Dean, Buonocore, Brånemark, Harald Löe, Florestan Aguilar and Jo Frencken.", "s-personajes"),
-        ("faq", "FAQ", "Frequently asked questions", "Short, clear answers: how often to see the dentist, how many times to brush, whether to rinse, whether fluoride is dangerous, whitening, wisdom teeth, implant or bridge, the dentist in pregnancy, antibiotics and toothache, baby teeth and dental X-rays.", "s-faq"),
+        ("ear-nose-and-throat", "How they work", "The ear, nose and throat: how they work", "Anatomy and physiology of the ear, the nose and paranasal sinuses, the pharynx, the larynx, the voice, swallowing, the neck, the facial nerve and the Eustachian tube. And prevention: ear care, noise and safe listening, looking after your voice, tobacco and alcohol, vaccines, flying and diving, and who does what in ENT, audiology, speech therapy and primary care.", "s-orl"),
+        ("symptoms", "Symptoms", "Ear, nose and throat symptoms", "From symptom to context: earache, hearing less, ringing, a blocked ear, dizziness and vertigo, a blocked nose, nosebleeds, loss of smell, sore throat, hoarseness, difficulty swallowing, a lump in the neck, snoring, stridor and facial drooping. What each may mean, warning signs and who should assess it.", "s-sintomas"),
+        ("conditions", "Conditions", "Ear, nose and throat conditions", "Outer and middle ear, hearing and tinnitus, balance and neurotology, facial nerve and ear tumours, rhinitis and nasal obstruction, paranasal sinuses, smell, nosebleeds and trauma, advanced rhinology and skull base, pharynx and tonsils, larynx and voice, swallowing and airway, paediatric ENT, head and neck, and sleep.", "s-enfermedades"),
+        ("emergencies", "Emergencies", "ENT emergencies", "When to go now: sudden hearing loss, nosebleeds that will not stop, foreign bodies in the ear, nose or airway, button batteries, bleeding after tonsillectomy, stridor, deep neck infections, acute vertigo that may be a stroke, facial palsy and tracheostomy emergencies. What to do and what not to do.", "s-urgencias"),
+        ("audiology", "Audiology", "Audiology and rehabilitation", "Degrees of hearing loss, newborn hearing screening, hearing and language in childhood, hearing aids (including over-the-counter), bone-conduction, middle-ear, cochlear and brainstem implants, hearing and cognitive decline, the Deaf community and sign language, sound therapy for tinnitus, speech and language therapy, the professional voice, voice after laryngectomy, and swallowing and vestibular rehabilitation.", "s-audiologia"),
+        ("tests", "Tests", "ENT tests and examination", "Otoscopy, tuning forks, pure-tone and speech audiometry, tympanometry, otoacoustic emissions and evoked potentials, vestibular tests (Dix-Hallpike, HINTS, vHIT, VEMP, videonystagmography), nasal endoscopy, smell testing, laryngoscopy and stroboscopy, swallowing studies, neck ultrasound and needle sampling, sleep studies, CT and MRI: what each one measures and what it cannot tell you.", "s-pruebas"),
+        ("treatments", "Treatments", "ENT treatments and surgery", "Earwax removal, grommets, tympanoplasty, stapedectomy, repositioning manoeuvres, nasal rinses, septoplasty, endoscopic sinus surgery, tonsillectomy, phonosurgery, tracheostomy, head and neck surgery and radiotherapy, and sleep apnoea treatment: indications, alternatives, risks and follow-up.", "s-tratamientos"),
+        ("drugs", "Drugs", "Medicines in ENT", "Ear drops, nasal and oral steroids, antihistamines, decongestants, antibiotics (when yes and when no), antivirals, vestibular sedatives, betahistine, biologics for nasal polyps, proton pump inhibitors for reflux, tranexamic acid, pain relief after surgery and ototoxic drugs, without individual regimens or doses.", "s-farmacos"),
+        ("guidelines", "Guidelines", "Guidelines and scientific societies", "AAO-HNS, NICE, EPOS and ARIA guidelines, the Bárány Society, SEORL-CCC, CODEPEH, the WHO and head and neck cancer guidelines: what they say, whom they apply to and which edition is current.", "s-guias"),
+        ("advances", "Advances", "News and advances", "Gene therapy for deafness, cochlear implants and robotics, over-the-counter hearing aids, biologics for chronic rhinosinusitis, hypoglossal nerve stimulation for sleep apnoea, artificial intelligence in otoscopy and laryngoscopy, HPV vaccination and de-escalation in oropharyngeal cancer: key trials and what still needs proving.", "s-novedades"),
+        ("history", "History", "History of otolaryngology", "From Manuel García's laryngoscope to tracheostomy, hearing aids, the cochlear implant, the operating microscope, endoscopic sinus surgery, laryngectomy, the education of deaf people, ENT in Spain and famous deaf people.", "s-historia"),
+        ("people", "People", "The people behind otolaryngology", "From Eustachi, Valsalva and Ménière to Manuel García, Politzer, Bárány, Corti, Helmholtz, Békésy, Killian, Chevalier Jackson, Lempert, Shea, House, Clark, the Hochmairs, Messerklinger, Stammberger, Billroth, Ponce de León, Helen Keller, Graham Bell, Epley and Justo Alonso.", "s-personajes"),
+        ("faq", "FAQ", "Frequently asked questions", "Short, clear answers: cotton buds and earwax, drops and water in the ear, headphones, vertigo, nasal sprays, tonsils and adenoids, antibiotics for sore throats, snoring, hearing aids, implants and when to see an ENT specialist.", "s-faq"),
     ],
 }
 EXTRA = {"es": [("blog", "Blog"), ("examenes", "Exámenes")], "en": [("blog", "Blog"), ("exams", "Exams")]}
@@ -70,17 +68,17 @@ PROJECT = {
     "en": [("about", "About"), ("editorial-approach", "Editorial approach"), ("sources", "Sources"), ("legal-notice", "Legal notice"), ("privacy", "Privacy"), ("cookies", "Cookies")],
 }
 MEGA = {
-    "es": [("La boca y su cuidado", ["boca-y-salud", "higiene-bucodental", "boca-y-salud-general"]),
-           ("Problemas de la boca", ["sintomas", "enfermedades", "urgencias"]),
+    "es": [("Oído, nariz y garganta", ["oido-nariz-y-garganta", "sintomas", "enfermedades", "urgencias"]),
+           ("Audiología y rehabilitación", ["audiologia"]),
            ("Diagnóstico y tratamiento", ["pruebas", "tratamientos", "farmacos", "guias", "novedades"]),
            ("Aprender", ["historia", "personajes", "preguntas-frecuentes", "blog", "examenes"])],
-    "en": [("The mouth and its care", ["mouth-and-health", "oral-hygiene", "mouth-and-body"]),
-           ("Mouth problems", ["symptoms", "conditions", "emergencies"]),
+    "en": [("Ear, nose and throat", ["ear-nose-and-throat", "symptoms", "conditions", "emergencies"]),
+           ("Audiology and rehabilitation", ["audiology"]),
            ("Diagnosis and treatment", ["tests", "treatments", "drugs", "guidelines", "advances"]),
            ("Learn", ["history", "people", "faq", "blog", "exams"])],
 }
-TOPNAV = {"es": ["higiene-bucodental", "sintomas", "enfermedades", "boca-y-salud-general", "urgencias"],
-          "en": ["oral-hygiene", "symptoms", "conditions", "mouth-and-body", "emergencies"]}
+TOPNAV = {"es": ["sintomas", "enfermedades", "audiologia", "pruebas", "tratamientos", "urgencias"],
+          "en": ["symptoms", "conditions", "audiology", "tests", "treatments", "emergencies"]}
 NOINDEX_FOLLOW = {"buscar/", "en/search/"}  # páginas útiles para navegar pero fuera del índice y del sitemap
 PAIR = {"": "", "quien-esta-detras/": "about/", "enfoque-editorial/": "editorial-approach/", "aviso-legal/": "legal-notice/",
         "privacidad/": "privacy/", "cookies/": "cookies/", "fuentes/": "sources/", "examenes/": "exams/", "temas/": "topics/", "buscar/": "search/"}
@@ -88,36 +86,36 @@ for (a, *_), (b, *_) in zip(SECTIONS["es"], SECTIONS["en"]):
     PAIR[a + "/"] = b + "/"
 
 T = {
-    "es": dict(skip="Saltar al contenido", menu="Menú", other="EN", other_full="English", otherlang="en", tagline="Conocer la boca. Cuidar la salud.",
-               desc="Enciclopedia de odontología y salud oral en castellano y en inglés: cómo es la boca, higiene bucodental, síntomas, enfermedades de los dientes, las encías y la mucosa, la boca y la salud general, urgencias dentales, pruebas, tratamientos, fármacos y guías. Con fuentes científicas actuales.",
-               foot="Odontología, higiene bucodental y salud oral. Información educativa para pacientes, estudiantes y profesionales: no diagnostica ni sustituye una exploración dental. Las decisiones requieren valoración profesional y contexto individual.",
-               help="¿Tienes una hinchazón de la cara o del cuello que se extiende, dificultad para tragar o para respirar, fiebre con dolor dental o hinchazón, una hemorragia de la boca que no cede al apretar con una gasa o un diente permanente arrancado de un golpe? Acude a urgencias o llama al <b>112</b>; si se ha caído un diente permanente, cógelo por la corona, no frotes la raíz y busca atención dental en menos de una hora. Para el resto de dudas, consulta a tu <b>dentista</b>, a tu <b>higienista dental</b> o a tu <b>médico de familia</b>.",
+    "es": dict(skip="Saltar al contenido", menu="Menú", other="EN", other_full="English", otherlang="en", tagline="Escuchar. Respirar. Hablar y tragar.",
+               desc="Enciclopedia de otorrinolaringología y cirugía de cabeza y cuello en castellano y en inglés: oído y equilibrio, nariz y senos paranasales, garganta, voz y laringe, audiología y rehabilitación, urgencias, pruebas, tratamientos, fármacos y guías. Con fuentes científicas actuales.",
+               foot="Otorrinolaringología, audiología y cirugía de cabeza y cuello. Información educativa para pacientes, estudiantes y profesionales: no diagnostica ni sustituye una exploración ni una audiometría. Las decisiones requieren valoración profesional y contexto individual.",
+               help="¿Tienes dificultad para respirar o un ruido agudo al respirar (estridor), babeo o no puedes tragar ni tu saliva, un sangrado por la nariz que no cede tras 15-20 minutos de presión, sospechas que un niño se ha tragado una pila de botón, un vértigo con dificultad para hablar, visión doble, debilidad o torpeza, o has perdido audición de forma brusca? Acude a urgencias o llama al <b>112</b>; la pérdida brusca de audición necesita valoración médica en horas, no en semanas. Para el resto de dudas, consulta a tu <b>médico o pediatra de familia</b>, al <b>otorrinolaringólogo</b>, a tu <b>audioprotesista</b> o a tu <b>logopeda</b>.",
                sec="Secciones", proj="Proyecto", net="Red de webs", read="Leer →", upd="Actualización editorial", refs="Fuentes",
                rev="Revisión clínica", rev_pending="Revisión clínica independiente: pendiente",
                err="¿Has visto un error? Escríbenos a", by="Texto: Alejandro Rosàs, médico de familia",
                author="Creada por Alejandro Rosàs, médico de familia con más de 38 años de experiencia en atención primaria (col. 28574, Barcelona).",
                lic='© 2026 Alejandro Rosàs · Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, salvo las imágenes, que conservan la licencia indicada en cada una',
                more="En esta sección", home="Inicio", explore="Explorar", alltopics="Todos los temas →", toc="En este artículo",
-               disclaimer="Información educativa con fuentes. No diagnostica ni sustituye una exploración dental por tu dentista o tu médico de familia, y no da pautas ni dosis individuales. Ante una hinchazón de la cara o del cuello que se extiende, dificultad para tragar o respirar, fiebre, una hemorragia que no cede o un diente permanente arrancado de un golpe, acude a urgencias o llama al 112.",
+               disclaimer="Información educativa con fuentes. No diagnostica ni sustituye una exploración ni una audiometría por tu médico de familia o tu otorrinolaringólogo, y no da pautas ni dosis individuales. Ante dificultad para respirar o estridor, babeo o imposibilidad de tragar, un sangrado nasal que no cede, la sospecha de que un niño ha tragado una pila de botón, un vértigo con síntomas neurológicos o una pérdida brusca de audición, acude a urgencias o llama al 112.",
                posts="Entradas recientes", allposts="Todas las entradas", locale="es_ES"),
-    "en": dict(skip="Skip to content", menu="Menu", other="ES", other_full="Español", otherlang="es", tagline="Understand the mouth. Care for your health.",
-               desc="An encyclopedia of dentistry and oral health in English and Spanish: how the mouth works, oral hygiene, symptoms, diseases of the teeth, gums and oral mucosa, the mouth and general health, dental emergencies, tests, treatments, medicines and guidelines. With up-to-date scientific sources.",
-               foot="Dentistry, oral hygiene and oral health. Educational information for patients, students and professionals: it does not diagnose and does not replace a dental examination. Decisions need professional assessment and individual context.",
-               help="Do you have swelling of the face or neck that is spreading, difficulty swallowing or breathing, a fever with toothache or swelling, bleeding from the mouth that does not stop with firm pressure on a gauze pad, or a permanent tooth knocked out? Go to A&amp;E or call <b>112 in Europe, or your local emergency number</b>; if an adult tooth has been knocked out, hold it by the crown, do not scrub the root and get dental care within the hour. For anything else, see your <b>dentist</b>, <b>dental hygienist</b> or <b>GP</b>.",
+    "en": dict(skip="Skip to content", menu="Menu", other="ES", other_full="Español", otherlang="es", tagline="Hear. Breathe. Speak and swallow.",
+               desc="An encyclopedia of otolaryngology and head and neck surgery in English and Spanish: ear and balance, nose and paranasal sinuses, throat, voice and larynx, audiology and rehabilitation, emergencies, tests, treatments, medicines and guidelines. With up-to-date scientific sources.",
+               foot="Otolaryngology, audiology and head and neck surgery. Educational information for patients, students and professionals: it does not diagnose and does not replace an examination or a hearing test. Decisions need professional assessment and individual context.",
+               help="Do you have difficulty breathing or a high-pitched noise when breathing (stridor), drooling or you cannot swallow even your saliva, a nosebleed that has not stopped after 15-20 minutes of pressure, a child who may have swallowed a button battery, vertigo with difficulty speaking, double vision, weakness or clumsiness, or a sudden loss of hearing? Go to A&amp;E or call <b>112 in Europe, or your local emergency number</b>; sudden hearing loss needs medical assessment within hours, not weeks. For anything else, see your <b>GP</b>, an <b>ENT specialist</b>, your <b>audiologist</b> or your <b>speech and language therapist</b>.",
                sec="Sections", proj="Project", net="Sister sites", read="Read →", upd="Editorial update", refs="Sources",
                rev="Clinical review", rev_pending="Independent clinical review: pending",
                err="Spotted a mistake? Write to", by="Text: Alejandro Rosàs, family physician",
                author="Created by Alejandro Rosàs, a family physician with over 38 years in primary care (licence 28574, Barcelona).",
                lic='© 2026 Alejandro Rosàs · Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, except images, which keep the licence shown on each',
                more="In this section", home="Home", explore="Explore", alltopics="All topics →", toc="In this article",
-               disclaimer="Educational information with sources. It does not diagnose, does not replace a dental examination by your dentist or GP and gives no individual regimens or doses. For swelling of the face or neck that is spreading, difficulty swallowing or breathing, fever, bleeding that will not stop or a knocked-out adult tooth, go to A&E or call emergency services.",
+               disclaimer="Educational information with sources. It does not diagnose, does not replace an examination or a hearing test by your GP or ENT specialist and gives no individual regimens or doses. For difficulty breathing or stridor, drooling or inability to swallow, a nosebleed that will not stop, a child who may have swallowed a button battery, vertigo with neurological symptoms or a sudden loss of hearing, go to A&E or call emergency services.",
                posts="Latest posts", allposts="All posts", locale="en_GB"),
 }
 A11Y_PANEL = {
     "es": '<strong>Lectura accesible</strong><div class="a11yc" role="group" aria-label="Tamaño del texto"><button type="button" data-a11y="fs-">A−</button><span class="a11yv" aria-live="polite">100 %</span><button type="button" data-a11y="fs+">A+</button></div><button type="button" data-a11y="hc" aria-pressed="false">Alto contraste</button><button type="button" data-a11y="rm" aria-pressed="false">Detener animaciones</button><button type="button" data-a11y="reset">Restablecer</button><span class="a11yn">Se guarda en este navegador para todas las páginas. También puedes ampliar con Ctrl/Cmd y +.</span>',
     "en": '<strong>Accessible reading</strong><div class="a11yc" role="group" aria-label="Text size"><button type="button" data-a11y="fs-">A−</button><span class="a11yv" aria-live="polite">100 %</span><button type="button" data-a11y="fs+">A+</button></div><button type="button" data-a11y="hc" aria-pressed="false">High contrast</button><button type="button" data-a11y="rm" aria-pressed="false">Stop animations</button><button type="button" data-a11y="reset">Reset</button><span class="a11yn">Saved in this browser for every page. You can also zoom with Ctrl/Cmd and +.</span>',
 }
-NETWORK = [("Medpedia", "https://medpedia.net"), ("Oculopedia", "https://oculopedia.com"), ("Pediatripedia", "https://pediatripedia.com"), ("Gynecolopedia", "https://gynecolopedia.com"), ("Medicapedia", "https://medicapedia.org"), ("Farmacos.ai", "https://farmacos.ai"), ("Oncolopedia", "https://oncolopedia.com"), ("Hormonapedia", "https://hormonapedia.com"), ("Geneticapedia", "https://geneticapedia.com"), ("Uronephropedia", "https://uronephropedia.com"), ("Epidemiopedia", "https://epidemiopedia.com"), ("Microbiolopedia", "https://microbiolopedia.com"), ("Rheumatopedia", "https://rheumatopedia.com"), ("Gastroenteropedia", "https://gastroenteropedia.com"), ("Pulmonopedia", "https://pulmonopedia.com"), ("Cardiolopedia", "https://cardiolopedia.com"), ("Neurolopedia", "https://neurolopedia.com"),
+NETWORK = [("Medpedia", "https://medpedia.net"), ("Oculopedia", "https://oculopedia.com"), ("Oralpedia", "https://oralpedia.org"), ("Pediatripedia", "https://pediatripedia.com"), ("Gynecolopedia", "https://gynecolopedia.com"), ("Medicapedia", "https://medicapedia.org"), ("Farmacos.ai", "https://farmacos.ai"), ("Oncolopedia", "https://oncolopedia.com"), ("Hormonapedia", "https://hormonapedia.com"), ("Geneticapedia", "https://geneticapedia.com"), ("Uronephropedia", "https://uronephropedia.com"), ("Epidemiopedia", "https://epidemiopedia.com"), ("Microbiolopedia", "https://microbiolopedia.com"), ("Rheumatopedia", "https://rheumatopedia.com"), ("Gastroenteropedia", "https://gastroenteropedia.com"), ("Pulmonopedia", "https://pulmonopedia.com"), ("Cardiolopedia", "https://cardiolopedia.com"), ("Neurolopedia", "https://neurolopedia.com"),
            ("Psycholopedia", "https://psycholopedia.com"), ("Enfermeria.si", "https://enfermeria.si"), ("Dermatolopedia", "https://dermatolopedia.org"), ("Atención Primaria", "https://atencionprimaria.org"), ("Enciclopedias.si", "https://enciclopedias.si")]
 MONTHS = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre']
 MONTHS_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
@@ -182,7 +180,7 @@ def prefix(path):
 
 
 AVAIL = {"es": None, "en": None}
-EXAM_CFG = os.path.join(ROOT, "tools", "examenes", "oralpedia-5.json")
+EXAM_CFG = os.path.join(ROOT, "tools", "examenes", "orlpedia-5.json")
 EXAM_Q = os.path.join(ROOT, "tools", "exam", "out", "lote1")
 
 
@@ -297,7 +295,7 @@ def page(lang, path, title, desc, body, *, ldtype="WebPage", extra_ld=None, full
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<script>try{{var A=JSON.parse(localStorage.getItem("oral-a11y")||"{{}}"),H=document.documentElement;if(A.fs)H.classList.add("a-fs"+A.fs);if(A.hc)H.classList.add("a-hc");if(A.rm)H.classList.add("a-rm");}}catch(e){{}}</script>
+<script>try{{var A=JSON.parse(localStorage.getItem("orl-a11y")||"{{}}"),H=document.documentElement;if(A.fs)H.classList.add("a-fs"+A.fs);if(A.hc)H.classList.add("a-hc");if(A.rm)H.classList.add("a-rm");}}catch(e){{}}</script>
 <title>{esc(ft)}</title>
 <meta name="description" content="{esc(desc)}">{noindex}
 {canon}
@@ -312,6 +310,7 @@ def page(lang, path, title, desc, body, *, ldtype="WebPage", extra_ld=None, full
 </head>
 <body>
 <a class="skip" href="#main">{t['skip']}</a>
+<div class="topband"><div class="wrap"><span>{"Una mirada completa a la especialidad" if lang == "es" else "A comprehensive view of the specialty"}</span><a href="https://medpedia.net/" rel="noopener">Medpedia · ORL / ENT</a></div></div>
 <header class="top"><div class="wrap">
   <a class="brand" href="{base}" aria-label="{NAME}"><span class="sym" aria-hidden="true"><img src="{r}assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>{NAME}</a>
   <button class="burger" type="button" aria-expanded="false" aria-controls="menu">{t['menu']}</button>
@@ -331,7 +330,7 @@ def page(lang, path, title, desc, body, *, ldtype="WebPage", extra_ld=None, full
     <div><h2 class="fh">{t['proj']}</h2>{proj_links}</div>
     <div><h2 class="fh">{t['net']}</h2>{net_links}</div>
   </div>
-  <p style="margin:22px 0 0">{t['author']} <a style="display:inline" href="{base}{PROJECT[lang][0][0]}/">{PROJECT[lang][0][1]}</a></p><p style="margin:6px 0 0">{t['tagline']}</p><p style="margin:6px 0 0">{t['lic']}</p>
+  <p style="margin:22px 0 0">{t['author']} <a style="display:inline" href="{base}{PROJECT[lang][0][0]}/">{PROJECT[lang][0][1]}</a></p><p style="margin:6px 0 0">{t['tagline']} · {'Forma parte de la red de' if lang == 'es' else 'Part of the'} <a style="display:inline" href="https://medpedia.net/" rel="noopener">Medpedia</a>{'' if lang == 'es' else ' network'}{': exámenes tipo test de otorrinolaringología en' if lang == 'es' else ': ENT multiple-choice exams at'} <a style="display:inline" href="https://medpedia.net/cuenta/?banco=otorrinolaringologia" rel="noopener">medpedia.net</a></p><p style="margin:6px 0 0">{t['lic']}</p>
 </div></footer>
 <script src="{r}assets/app.js?v={V}" defer></script>
 <script src="{r}assets/buscar.js?v={V}" defer></script>
@@ -701,6 +700,49 @@ def review_of(item, lang):
     return {"name": name, "specialty": spec, "date": date}
 
 
+# Ilustraciones propias de anatomía (assets/img/anatomia-<parte>-<idioma>.png|jpg|webp): figura principal de tres fichas
+ANAT = {"anatomia-del-oido": "oido", "anatomy-of-the-ear": "oido", "anatomia-de-la-laringe": "laringe", "anatomy-of-the-larynx": "laringe",
+        "anatomia-de-la-nariz-y-los-senos-paranasales": "nariz", "anatomy-of-the-nose-and-paranasal-sinuses": "nariz"}
+ANAT_ALT = {"oido": ("Ilustración de la anatomía del oído: oído externo, medio e interno, con el pabellón, el conducto auditivo, el tímpano, los huesecillos, la cóclea, los canales semicirculares y la trompa de Eustaquio.",
+                     "Illustration of the anatomy of the ear: outer, middle and inner ear, with the pinna, ear canal, eardrum, ossicles, cochlea, semicircular canals and Eustachian tube."),
+            "laringe": ("Ilustración de la anatomía de la laringe: hioides, cartílagos tiroides, cricoides y aritenoides, epiglotis, pliegues vestibulares y vocales, glotis y tráquea.",
+                        "Illustration of the anatomy of the larynx: hyoid bone, thyroid, cricoid and arytenoid cartilages, epiglottis, vestibular and vocal folds, glottis and trachea."),
+            "nariz": ("Ilustración de la anatomía de la nariz y los senos paranasales: huesos y cartílagos nasales, tabique, cornetes y meatos, coanas y nasofaringe.",
+                      "Illustration of the anatomy of the nose and paranasal sinuses: nasal bones and cartilage, septum, turbinates and meatuses, choanae and nasopharynx.")}
+
+
+def anat_file(part, lang):
+    """Nombre real del archivo de la ilustración (la extensión puede ser .png, .jpg o .webp) o None si aún no existe."""
+    import glob
+    for ext in ("png", "jpg", "webp"):
+        if glob.glob(os.path.join(ROOT, "assets", "img", f"anatomia-{part}-{lang}.{ext}")):
+            return f"anatomia-{part}-{lang}.{ext}"
+    return None
+
+
+def anat_img(slug, lang):
+    return anat_file(ANAT[slug], lang) if slug in ANAT else None
+
+
+def img_size(fn):
+    try:
+        from PIL import Image
+        with Image.open(os.path.join(ROOT, "assets", "img", fn)) as im:
+            return im.size
+    except Exception:
+        return None
+
+
+def anat_figure(slug, lang, alt=None):
+    part = ANAT[slug]
+    fn = anat_file(part, lang)
+    wh = img_size(fn)
+    a = ANAT_ALT[part][0 if lang == "es" else 1]
+    size = f' width="{wh[0]}" height="{wh[1]}"' if wh else ""
+    cap = "Ilustración: Orlpedia" if lang == "es" else "Illustration: Orlpedia"
+    return f'<figure class="fig hero anat"><img src="@@R@@assets/img/{fn}" alt="{esc(a)}"{size} decoding="async"><figcaption>{cap}</figcaption></figure>'
+
+
 def article_page(lang, sec, item, siblings, search, allitems):
     t = T[lang]
     if lang == "en" and not item.get("_mapped"):
@@ -729,6 +771,8 @@ def article_page(lang, sec, item, siblings, search, allitems):
         img = f'<img src="{isrc(item["img"])}" alt="{esc(item["title"])}" loading="lazy">' if has_img(item.get("img")) else ""
         cred = f'<p class="fcred">{credit(item["img"], lang)}</p>' if has_img(item.get("img")) else ""
         ficha = f'<div class="box ficha">{img}<h4>{esc(item["title"])}</h4><dl>' + "".join(f'<dt>{a}</dt><dd>{esc(item[k])}</dd>' for a, k in rows if item.get(k)) + f'</dl>{cred}</div>'
+    elif anat_img(item["slug"], lang):
+        hero = anat_figure(item["slug"], lang, item.get("img_alt") or item["title"])
     elif item.get("img"):
         hero = figure(item["img"], item.get("img_alt", item["title"]), item.get("img_pie", ""), lang, "fig hero")
     # Barra lateral corta: primero las fichas del mismo grupo, como máximo 8, y un enlace al catálogo completo
@@ -749,9 +793,9 @@ def article_page(lang, sec, item, siblings, search, allitems):
         rev_html = f'{t["rev"]}: {who}' + (f', <time datetime="{rv["date"]}">{fdate(rv["date"], lang)}</time>' if rv["date"] else "")
     else:
         rev_html = t["rev_pending"]
-    if sec[0] in ("higiene-bucodental", "oral-hygiene"):
-        lead_note = ('<p class="scope-note"><strong>Competencias según el país.</strong> Las funciones de la higienista dental, el dentista y el protésico que se describen corresponden sobre todo al sistema español y cambian de un país a otro.</p>' if lang == "es" else
-                     '<p class="scope-note"><strong>Scope varies by country.</strong> The roles of dental hygienists, dentists and dental technicians described here mainly reflect the Spanish system and differ from country to country. Check the rules where you live.</p>')
+    if sec[0] in ("audiologia", "audiology"):
+        lead_note = ('<p class="scope-note"><strong>Competencias según el país.</strong> Las funciones del audioprotesista, el audiólogo, el logopeda y el fisioterapeuta vestibular que se describen corresponden sobre todo al sistema español y cambian de un país a otro.</p>' if lang == "es" else
+                     '<p class="scope-note"><strong>Scope varies by country.</strong> The roles of audiologists, hearing aid dispensers, speech and language therapists and vestibular physiotherapists described here mainly reflect the Spanish system and differ from country to country. Check the rules where you live.</p>')
     else:
         lead_note = ""
     byline = (f'<p class="byline"><a href="{base}{PROJECT[lang][0][0]}/">{t["by"]}</a> · {t["upd"]}: <time datetime="{upd}">{fdate(upd, lang)}</time></p>'
@@ -763,7 +807,9 @@ def article_page(lang, sec, item, siblings, search, allitems):
     ldtype = "MedicalWebPage" if item.get("health") == "si" else "Article"
     extra = {"headline": item["title"], "author": {"@type": "Person", "@id": SITE + "quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": SITE + "quien-esta-detras/",
              "jobTitle": "Médico de familia" if lang == "es" else "Family physician", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": item.get("updated", TODAY), "dateModified": upd}
-    if has_img(item.get("img")):
+    if anat_img(item["slug"], lang):
+        extra["image"] = SITE + "assets/img/" + anat_img(item["slug"], lang)
+    elif has_img(item.get("img")):
         extra["image"] = SITE + "assets/img/" + item["img"] + ".jpg"
     if ldtype == "MedicalWebPage" and rv and rv["date"]:
         extra["lastReviewed"] = rv["date"]  # solo si consta una revisión clínica real en la cabecera
@@ -827,8 +873,8 @@ def topics_page(lang, allsec, search):
     path = f"{lp}{slug}/"
     r = prefix(path)
     title = "Todos los temas" if lang == "es" else "All topics"
-    desc = ("Todas las secciones de Oralpedia: la boca y la salud oral, higiene bucodental, síntomas, enfermedades, la boca y la salud general, urgencias, pruebas, tratamientos, fármacos, guías, novedades, historia, personajes y preguntas frecuentes." if lang == "es"
-            else "Every section of Oralpedia: the mouth and oral health, oral hygiene, symptoms, conditions, the mouth and general health, emergencies, tests, treatments, medicines, guidelines, advances, history, people and FAQ.")
+    desc = ("Todas las secciones de Orlpedia: cómo funcionan el oído, la nariz y la garganta, síntomas, enfermedades, urgencias, audiología y rehabilitación, pruebas, tratamientos, fármacos, guías, novedades, historia, personajes y preguntas frecuentes." if lang == "es"
+            else "Every section of Orlpedia: how the ear, nose and throat work, symptoms, conditions, emergencies, audiology and rehabilitation, tests, treatments, medicines, guidelines, advances, history, people and FAQ.")
     word = "artículos" if lang == "es" else "articles"
     cards = "".join(f'<a class="card" href="../{s[0]}/">{card_img(s[4], r)}<span class="tag">{esc(s[1])}</span><h3>{esc(s[2])}</h3><p>{esc(s[3])}</p><span class="more">{len(allsec.get(s[0], []))} {word} →</span></a>'
                     for s in SECTIONS[lang] if allsec.get(s[0]))

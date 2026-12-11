@@ -1,0 +1,33 @@
+Lote T01 — datos no verificados del todo (12-12-2026)
+
+01 Extracción de cerumen e irrigación ótica
+- Cifras de prevalencia (1/10 niños, 1/20 adultos, >1/3 mayores e institucionalizados; ~12 millones de consultas/año en EE. UU.) tomadas de la guía AAO-HNS 2017 de memoria; no cotejadas con el texto.
+- Sharp et al., BMJ 1990: la estimación «1 complicación que requiere ORL por cada 1.000 irrigaciones» es de memoria.
+- Horton GA et al. J Prim Care Community Health 2020;11:2150132720904181: volumen/número de artículo no verificados.
+- Cochrane Aaron 2018 (CD012171): número del volumen (7) no verificado.
+- NICE NG98: «gotas 3-5 días» y «no usar jeringa metálica manual»; confirmar que no ha habido actualización de la sección de cerumen después de 2018.
+- RNID: pago privado de la extracción (citado a través de Munro 2023, no del informe original).
+
+02 Tubos de ventilación
+- Umbral NICE NG233 (25-30 dB HL en el mejor oído, 0,5-4 kHz) y preferencia de audífonos en síndrome de Down: de memoria (heredado de CG60); no he leído el texto de NG233.
+- Afirmación de que NG233 propone valorar la adenoidectomía junto con los tubos salvo paladar anómalo: solo comprobado en una política local del NHS basada en NG233.
+- Cochrane Browning 2010: magnitud del beneficio (~10 dB los primeros meses, que se reduce a los 12 meses) aproximada.
+- Cifras de Kay 2001 (16 %, 26 %, 32 %, 25 %, 3 %, 2 %/17 %, <1 %) de memoria.
+- van Dongen NEJM 2014 y Hoberman NEJM 2021: páginas no verificadas.
+- Sistema para colocar tubos en la consulta autorizado en EE. UU. (Tula/Preceptis): no nombrado; fecha y alcance no verificados.
+- Williamson CMAJ 2015;187:961-9: páginas no verificadas.
+
+03 Miringoplastia y timpanoplastia
+- Lajdam et al. 2023 (Eur Arch Otorhinolaryngol 280(12):5153-65): título exacto e iniciales de los autores no verificados; se cita con título descriptivo. No he visto las cifras agrupadas.
+- Crotty TJ, Cleere EF, Keogh IJ, Laryngoscope 2023;133:1550-7: autores y páginas de memoria; los datos del metaanálisis (9 ECA, 540 pacientes) sí se confirmaron en la búsqueda.
+- Jalali 2017 Laryngoscope 127:2139-48 y Hardman 2015 Otol Neurotol 36:796-804: referencias de memoria; «cierre en torno al 80-85 % en niños» es aproximado.
+- Frecuencias de la tabla de complicaciones (reperforación 5-15 %, hipoacusia neurosensorial ≤1 %): rangos orientativos de los tratados de referencia, sin una fuente única.
+- Brennan-Jones, Cochrane 2020 (CD013051): número no verificado.
+- Wullstein, Laryngoscope 1956;66:1076-93: páginas de memoria.
+
+04 Mastoidectomía
+- Incidencia del colesteatoma adquirido (~10/100.000/año): aproximada, sin una fuente concreta.
+- Massoud et al., BJS Open 2025 (doi 10.1093/bjsopen/zraf131): iniciales de los autores no verificadas. Las cifras agrupadas (13 % niños, 10 % adultos, cerrada 16 % frente a abierta 7 %) proceden del resumen de una versión del mismo conjunto de datos en Biomedicines 2025;13(10):2506; no he confirmado que sean idénticas.
+- Recurrencia del colesteatoma infantil (16-54 %): según el resumen de un metaanálisis pediátrico que no he identificado.
+- Yung et al. 2018 (IOOG/SAMEO-ATO), J Int Adv Otol 14:216-26: título y páginas de memoria.
+- Frecuencia de la parálisis facial (<1 % en cirugía primaria): orientativa.

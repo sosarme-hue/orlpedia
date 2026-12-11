@@ -1,4 +1,4 @@
-/* Oralpedia · interactivos (sin dependencias, sin guardar datos) */
+/* Orlpedia · interactivos (sin dependencias, sin guardar datos) */
 (function () {
   "use strict";
   var $ = function (s, c) { return (c || document).querySelector(s); };
@@ -289,15 +289,15 @@
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
 (function(){
-  var ID=''; /* Google Analytics de Oralpedia: pon aquí el ID cuando exista; solo se carga si el visitante acepta las cookies */
+  var ID=''; /* Google Analytics de Orlpedia: pon aquí el ID cuando exista; solo se carga si el visitante acepta las cookies */
   function cargar(){if(!ID||window.gaCargado)return;window.gaCargado=true;gtag('consent','update',{analytics_storage:'granted'});
     var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.appendChild(s);gtag('js',new Date());gtag('config',ID);}
-  function borrar(){document.cookie.split(';').forEach(function(c){var n=c.split('=')[0].trim();if(/^_ga/.test(n))['','.oralpedia.org','oralpedia.org'].forEach(function(d){document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/'+(d?';domain='+d:'');});});}
+  function borrar(){document.cookie.split(';').forEach(function(c){var n=c.split('=')[0].trim();if(/^_ga/.test(n))['','.orlpedia.com','orlpedia.com'].forEach(function(d){document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/'+(d?';domain='+d:'');});});}
   try{var v=JSON.parse(localStorage.getItem('aviso-cookies'));if(v&&v.v===2&&v.estadisticas&&Date.now()-v.d<365*864e5)cargar();}catch(e){}
   document.addEventListener('avisocookies',function(e){if(e.detail&&e.detail.estadisticas)cargar();else{if(window.gaCargado)gtag('consent','update',{analytics_storage:'denied'});borrar();}});
 })();
 /* Aviso de cookies: configuración (versión 2, la misma que las otras webs con Google Analytics) */
-window.AVISO_COOKIES={politica:{es:"/cookies/",en:"/en/cookies/"},color:"#086e65",texto:"#ffffff",version:2,textos:{
+window.AVISO_COOKIES={politica:{es:"/cookies/",en:"/en/cookies/"},color:"#173e46",texto:"#ffffff",version:2,textos:{
   es:{p:'Por ahora solo usamos lo necesario para que la web funcione: las estadísticas (Google Analytics) todavía no están activas y, si algún día se activan, solo se cargarán con tu permiso. No usamos cookies de publicidad. Puedes cambiar de opinión cuando quieras en «Configurar cookies», al pie de la página.',estD:'Google Analytics: qué páginas se visitan y desde dónde llegan las visitas, de forma agregada. Solo si lo aceptas.'},
   en:{p:'For now we only use what is needed for the site to work: statistics (Google Analytics) are not active yet and, if they are ever switched on, they will only load with your permission. We do not use advertising cookies. You can change your mind at any time in “Cookie settings” at the bottom of the page.',estD:'Google Analytics: which pages are visited and where visits come from, in aggregate. Only if you accept.'}}};
 /* Aviso de cookies (RGPD / LSSI) · común a celebraciones.org, catdogpedia.com y worldwinepedia.com · 2026-11-08
@@ -398,7 +398,7 @@ window.AVISO_COOKIES={politica:{es:"/cookies/",en:"/en/cookies/"},color:"#086e65
 /* Lectura accesible: tamaño del texto, alto contraste y animaciones (se guarda en este navegador) */
 (function () {
   "use strict";
-  var H = document.documentElement, K = "oral-a11y", A = {};
+  var H = document.documentElement, K = "orl-a11y", A = {};
   try { A = JSON.parse(localStorage.getItem(K) || "{}"); } catch (e) {}
   var PCT = [100, 112, 125, 140];
   var mq = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : null;
@@ -437,12 +437,18 @@ window.AVISO_COOKIES={politica:{es:"/cookies/",en:"/en/cookies/"},color:"#086e65
   [].slice.call(document.querySelectorAll("[data-open-a11y]")).forEach(function (l) {
     l.addEventListener("click", function (e) { if (!tb || !pn) return; e.preventDefault(); pn.hidden = false; tb.setAttribute("aria-expanded", "true"); window.scrollTo(0, 0); var f = pn.querySelector("button"); if (f) f.focus({ preventScroll: true }); });
   });
-  // ampliar la ilustración de la portada
+  // ampliar el esquema del oído y las láminas de anatomía de la portada (un solo diálogo)
   var dz = document.getElementById("ozoom-dlg");
   [].slice.call(document.querySelectorAll("[data-zoom]")).forEach(function (b) {
     b.addEventListener("click", function () {
       if (!dz || !dz.showModal) { window.open(b.dataset.zoom, "_blank", "noopener"); return; }
-      var im = dz.querySelector("img"); im.src = (still() && b.dataset.zoomStill) || b.dataset.zoom; dz.showModal();
+      var im = dz.querySelector("img"), src = (still() && b.dataset.zoomStill) || b.dataset.zoom;
+      im.src = src; im.alt = b.dataset.zoomAlt || "";
+      if (b.dataset.zoomStill) { im.dataset.anim = b.dataset.zoom; im.dataset.still = b.dataset.zoomStill; } else { delete im.dataset.anim; delete im.dataset.still; }
+      var t = dz.querySelector(".ozoom-bar span"); if (t && b.dataset.zoomTitle) t.textContent = b.dataset.zoomTitle;
+      var a = dz.querySelector(".ozoom-bar a"); if (a) a.href = b.dataset.zoomStill || b.dataset.zoom;
+      var r = dz.querySelector('.ozoom-bar [data-a11y="rm"]'); if (r) r.hidden = !b.dataset.zoomStill;
+      dz.showModal();
       var c = dz.querySelector("[data-close]"); if (c) c.focus();
     });
   });

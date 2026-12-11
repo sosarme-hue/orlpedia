@@ -1,0 +1,29 @@
+Lote E01 — datos no verificados del todo (pubmed.ncbi.nlm.nih.gov no estaba accesible desde la sesión; verificación con buscador web)
+
+01 Tapón de cerumen / Earwax impaction
+- Prevalencias de la AAO-HNS 2017 (10 % niños, 5 % adultos, >30 % mayores/discapacidad intelectual; 12 millones de consultas y 8 millones de extracciones en EE. UU.): citadas de memoria de la guía; no recomprobadas en el texto original.
+- Sharp et al., BMJ 1990: cifra de «una complicación significativa por cada mil irrigaciones» de memoria; páginas 1251-3 sin comprobar.
+- Horton et al. 2020 (J Prim Care Community Health): número de artículo 2150132720904181 de memoria.
+- Aaron et al. Cochrane 2018 CD012171: año y número de memoria.
+- Lancet Commission 2024 (Livingston): páginas 572-628 de memoria.
+- España: no se encontraron cifras poblacionales; se dice así en el texto.
+
+02 Otitis externa
+- No se encontró actualización de la guía AAO-HNS de 2014 (búsqueda de diciembre de 2026); se cita la de 2014 como vigente.
+- No hay fuentes de 2023-2026 específicas de la otitis externa difusa; las de 2023-2024 citadas (Delphi BMJ Open 2023, COSNOE 2024) son de otitis necrotizante.
+- Rosenfeld 2006 (metaanálisis) y Wiegand 2019: datos bibliográficos de memoria.
+- Guía de Terapéutica Antimicrobiana del Aljarafe: citada sin URL ni fecha (URL exacta no comprobada).
+- COSNOE 2024 (J Laryngol Otol 2024;138:913-20): autores no comprobados; citado sin autores.
+
+03 Otitis externa maligna
+- Chawdhary et al. 2015 (J Laryngol Otol 129:600-3): título y páginas de memoria; se dice «aumento progresivo» sin cifras.
+- Chandler 1968 (Laryngoscope 78:1257-94), Cohen y Friedman 1987 (J Laryngol Otol 101:216-21), Rubin Grandis 2004 (Lancet Infect Dis 4:34-9), Phillips y Jones Cochrane 2013 (CD004617): datos de memoria.
+- Proporción «más del 90 % diabéticos» en series clásicas y mortalidad «cercana al 50 %» en la serie de Chandler: de memoria.
+- No se pudo leer el contenido detallado de las definiciones del Delphi británico 2023 ni de COSNOE; se describen solo en términos generales.
+
+04 Otomicosis
+- Proporción del 10-30 % de otitis externas por hongos: atribuida a Vennewald y Klemm 2010 y Bojanović 2023; cifra de memoria.
+- Bojanović M et al., J Fungi 2023;9(6):662: no confirmado en la búsqueda (autores y paginación); citado como «Bojanović M, et al.».
+- Koltsidopoulos y Skoulakis, Ear Nose Throat J 2020: volumen y páginas no comprobados; citado sin ellos.
+- Cochrane Lee/Tysome/Saeed 2021 (CD009289.pub2; 4 ensayos, 559 participantes de España, México e India): confirmado.
+- Disponibilidad en España de antifúngicos con indicación ótica específica: no comprobada en CIMA; redactado de forma prudente.

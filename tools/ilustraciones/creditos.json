@@ -1,0 +1,92 @@
+[
+  {
+    "file": "assets/img/oido-es.svg",
+    "artist": "Lars Chittka; Axel Brockmann",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5/",
+    "page": "https://commons.wikimedia.org/wiki/File:Anatomy_of_the_Human_Ear.svg",
+    "source_file": "Anatomy_of_the_Human_Ear.svg",
+    "changes": "Rótulos multilingües sustituidos por rótulos propios (ES/EN), tipografía cambiada y animación añadida (ondas sonoras, vibración del tímpano, brillo en la cóclea). Derivado distribuido con la misma licencia."
+  },
+  {
+    "file": "assets/img/oido-es-fijo.svg",
+    "artist": "Lars Chittka; Axel Brockmann",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5/",
+    "page": "https://commons.wikimedia.org/wiki/File:Anatomy_of_the_Human_Ear.svg",
+    "source_file": "Anatomy_of_the_Human_Ear.svg",
+    "changes": "Rótulos multilingües sustituidos por rótulos propios (ES/EN), tipografía cambiada y animación añadida (ondas sonoras, vibración del tímpano, brillo en la cóclea). Derivado distribuido con la misma licencia."
+  },
+  {
+    "file": "assets/img/oido-en.svg",
+    "artist": "Lars Chittka; Axel Brockmann",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5/",
+    "page": "https://commons.wikimedia.org/wiki/File:Anatomy_of_the_Human_Ear.svg",
+    "source_file": "Anatomy_of_the_Human_Ear.svg",
+    "changes": "Rótulos multilingües sustituidos por rótulos propios (ES/EN), tipografía cambiada y animación añadida (ondas sonoras, vibración del tímpano, brillo en la cóclea). Derivado distribuido con la misma licencia."
+  },
+  {
+    "file": "assets/img/oido-en-fijo.svg",
+    "artist": "Lars Chittka; Axel Brockmann",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5/",
+    "page": "https://commons.wikimedia.org/wiki/File:Anatomy_of_the_Human_Ear.svg",
+    "source_file": "Anatomy_of_the_Human_Ear.svg",
+    "changes": "Rótulos multilingües sustituidos por rótulos propios (ES/EN), tipografía cambiada y animación añadida (ondas sonoras, vibración del tímpano, brillo en la cóclea). Derivado distribuido con la misma licencia."
+  },
+  {
+    "file": "assets/img/anatomia-oido-es.jpg",
+    "original": "tools/ilustraciones/original/anatomia-oido.png",
+    "artist": "Alex (ilustración propia enviada para Orlpedia)",
+    "license": "Propia, cedida para Orlpedia",
+    "license_url": "",
+    "page": "",
+    "changes": "Recortada la banda «Rotación 01 — Otorrinolaringología» y las flechas de carrusel de la captura; ampliada ×2 (LANCZOS + enfoque). Versión EN con rótulos traducidos."
+  },
+  {
+    "file": "assets/img/anatomia-oido-en.jpg",
+    "original": "tools/ilustraciones/original/anatomia-oido.png",
+    "artist": "Alex (ilustración propia enviada para Orlpedia)",
+    "license": "Propia, cedida para Orlpedia",
+    "license_url": "",
+    "page": "",
+    "changes": "Recortada la banda «Rotación 01 — Otorrinolaringología» y las flechas de carrusel de la captura; ampliada ×2 (LANCZOS + enfoque). Versión EN con rótulos traducidos."
+  },
+  {
+    "file": "assets/img/anatomia-laringe-es.jpg",
+    "original": "tools/ilustraciones/original/anatomia-laringe.png",
+    "artist": "Alex (ilustración propia enviada para Orlpedia)",
+    "license": "Propia, cedida para Orlpedia",
+    "license_url": "",
+    "page": "",
+    "changes": "Recortada la banda «Rotación 01 — Otorrinolaringología» y las flechas de carrusel de la captura; ampliada ×2 (LANCZOS + enfoque). Versión EN con rótulos traducidos."
+  },
+  {
+    "file": "assets/img/anatomia-laringe-en.jpg",
+    "original": "tools/ilustraciones/original/anatomia-laringe.png",
+    "artist": "Alex (ilustración propia enviada para Orlpedia)",
+    "license": "Propia, cedida para Orlpedia",
+    "license_url": "",
+    "page": "",
+    "changes": "Recortada la banda «Rotación 01 — Otorrinolaringología» y las flechas de carrusel de la captura; ampliada ×2 (LANCZOS + enfoque). Versión EN con rótulos traducidos."
+  },
+  {
+    "file": "assets/img/anatomia-nariz-es.jpg",
+    "original": "tools/ilustraciones/original/anatomia-nariz.png",
+    "artist": "Alex (ilustración propia enviada para Orlpedia)",
+    "license": "Propia, cedida para Orlpedia",
+    "license_url": "",
+    "page": "",
+    "changes": "Recortada la banda «Rotación 01 — Otorrinolaringología» y las flechas de carrusel de la captura; ampliada ×2 (LANCZOS + enfoque). Versión EN con rótulos traducidos."
+  },
+  {
+    "file": "assets/img/anatomia-nariz-en.jpg",
+    "original": "tools/ilustraciones/original/anatomia-nariz.png",
+    "artist": "Alex (ilustración propia enviada para Orlpedia)",
+    "license": "Propia, cedida para Orlpedia",
+    "license_url": "",
+    "page": "",
+    "changes": "Recortada la banda «Rotación 01 — Otorrinolaringología» y las flechas de carrusel de la captura; ampliada ×2 (LANCZOS + enfoque). Versión EN con rótulos traducidos."
+  }
+]

@@ -1,0 +1,30 @@
+Lote E08 — datos no verificados del todo (revisar antes de publicar)
+
+29 Vértigo posicional paroxístico benigno
+- Cochrane Hilton y Pinder 2014: OR ≈ 4,4 para la resolución completa con Epley frente a simulación, citado de memoria (no comprobado en el texto).
+- Jeong et al., Neurology 2020 (vitamina D): «reducción de alrededor de una cuarta parte» de las recidivas, de memoria; volumen y páginas quitados.
+- Alolayet R, Murdin L, Front Neurol 2025: autores, año y alcance (2019-2024, 50 estudios) vistos en el buscador; el título exacto no se ha comprobado (se cita de forma descriptiva).
+- Recidiva «en torno al 15 % anual y hasta la mitad en varios años»: cifra clásica (Nunez 2000 y otras series), no contrastada con una fuente concreta.
+- Confirmado: la guía AAO-HNS vigente sigue siendo la actualización de 2017 (no se encontró ninguna de 2024-2026).
+- Sin datos poblacionales españoles ni británicos recientes; se dice así en el texto.
+
+30 Enfermedad de Ménière
+- Webster KE et al., Cochrane 2023: confirmado que existe una serie de revisiones de 2023 (p. ej., CD015395), pero no he leído sus conclusiones; la frase «certeza baja o muy baja» procede de lo que se sabe en general y debe comprobarse. Coautores y números CD no citados.
+- Patel et al., Lancet 2016: «reducción de alrededor del 90 % en ambos grupos» (90 % y 87 %), de memoria.
+- Proporción de bilateralidad («una cuarta parte o más») y de casos familiares (5-10 %): rangos de revisiones, sin fuente única comprobada.
+- Normas de conducción: en España no se ha comprobado el texto concreto del Reglamento General de Conductores; para la DVLA solo se dice de forma genérica que hay que comunicar los vértigos súbitos incapacitantes.
+- Confirmado: no hay ninguna guía AAO-HNS ni criterio Bárány nuevos posteriores a 2020/2015; editorial de Front Neurol 2025 (PMC12549249) visto en el buscador.
+
+31 Neuritis vestibular
+- Incidencia de «hasta unos 15 por 100 000» en series europeas: cifra de memoria, sin referencia concreta.
+- Recidiva del 2-11 %, «proporción relevante» de ictus en el síndrome vestibular agudo (Tarnutzer 2011) y riesgo de VPPB posterior: rangos de revisiones, no comprobados uno a uno.
+- Metaanálisis de 2021 en Otolaryngol Head Neck Surg (sin beneficio clínico de los corticoides): se ha visto en el buscador; los autores no se han comprobado y se cita sin ellos.
+- No he comprobado si GRACE-3 emite una recomendación concreta sobre los corticoides; no se le atribuye ninguna.
+- Fuentes de 2023-2026: solo GRACE-3 (2023) es claramente de ese periodo, junto con los criterios Bárány de 2022. No encontré revisiones sistemáticas de 2023-2025 sobre corticoides.
+
+32 Laberintitis
+- «Entre el 10 y el 30 % de hipoacusia tras una meningitis bacteriana según el germen»: rango de memoria.
+- NICE NG240 (2024): su existencia y el estándar de calidad QS19 (evaluación audiológica en 4 semanas) se han confirmado en el buscador; el texto completo de NG240 no se ha leído (nice.org.uk no es accesible desde la sesión).
+- CODEPEH: la meningitis bacteriana figura como indicador de riesgo; se cita sin año porque no se ha comprobado cuál es la edición vigente.
+- Lee H et al., Stroke 2002 (sordera súbita e infarto de la AICA): volumen y páginas de memoria.
+- Fuentes de 2023-2026: GRACE-3 (2023) y NICE NG240 (2024). No existen criterios Bárány específicos para la laberintitis.

@@ -1,0 +1,32 @@
+P01 — Datos no verificados del todo (12-12-2026)
+
+01 Otoscopia y otomicroscopia
+- Habib AR et al., Clin Otolaryngol 2022: confirmados año, revista y precisión media ~90,7 % (normal/anormal); no verifiqué páginas ni la lista completa de autores (citado sin páginas).
+- Lundberg T et al. 2017 (videotoscopia, GP): confirmados hallazgo y año; revista (Int J Pediatr Otorhinolaryngol) sin verificar volumen/páginas (citado sin ellos).
+- Takata 2003 (sens. 94 %, esp. 80 %): verificado en resúmenes, no en el artículo completo.
+- Aumentos del microscopio (6-16x) y del otoscopio (~3x), diámetro del tímpano (~9 mm): datos de libro de texto, no comprobados en fuente concreta.
+- Afirmación de la versión inglesa de que muchas consultas del NHS ya no ofrecen irrigación y derivan a microaspiración comunitaria: conocida pero no verificada con fuente.
+- No encontré dos fuentes 2023-2026 específicas de otoscopia; solo cito la guía AAO-HNS de presbiacusia (2024). Existe un estudio de concordancia diagnóstica de OMA en Ital J Pediatr (2024) y una revisión «Acute otitis media diagnosis in childhood: still a problem in 2023?», cuyos datos bibliográficos no pude abrir (PubMed/PMC bloqueado en la red de la sesión).
+
+02 Pruebas con diapasón
+- Kelly, Li, Adams 2018: cifras verificadas (búsqueda).
+- Fechas históricas (Shore 1711, Weber ~1834, Rinne 1855): de memoria, ampliamente citadas, no comprobadas en fuente primaria.
+- Que el apoyo en los incisivos superiores sea la posición más sensible del Weber: de libro de texto, no verificado.
+- Plaza G et al., Acta Otorrinolaringol Esp 2011;62(2):144-157 (consenso sordera súbita): referencia de memoria.
+- Sin fuentes 2023-2026 específicas sobre diapasones; se cita la guía AAO-HNS 2024 de presbiacusia como contexto.
+- NICE NG98 (criterios de derivación inmediata/urgente de la hipoacusia súbita, versión inglesa): de memoria.
+
+03 Audiometría tonal liminar
+- BSA Recommended Procedure 2018: confirmado que es la versión vigente localizada (revisión prevista en 2023, no encontré versión posterior).
+- Mahomed 2013 (0,4 dB; DE 6,1): verificado; volumen/páginas (Ear Hear 34(6):745-752) de memoria.
+- Lancet Commission 2024: «~7 % de los casos de demencia atribuibles a la hipoacusia» y páginas 572-628, de memoria.
+- ACHIEVE (reducción ~48 % en el subgrupo ARIC) y páginas: de memoria.
+- Reglamento británico Control of Noise at Work Regulations 2005 (versión inglesa): de memoria.
+
+04 Logoaudiometría
+- PAHRE (Audiol Res 2023 y 2024, con DOI): verificado por búsqueda.
+- Hochmuth 2012 (test de matriz español, Int J Audiol 51(7)): páginas sin verificar (citado sin ellas).
+- Listas de Tato (1949) y Cárdenas y Marrero (UNED, 1994); HINT castellano: de memoria.
+- Tabla orientativa de porcentajes de reconocimiento: categorías clásicas, con variaciones entre autores.
+- NICE TA566 (umbral >80 dB HL en 2+ frecuencias; <50 % AB a 70 dBA): de memoria.
+- Thornton y Raffin 1978 (J Speech Hear Res 21(3):507-518): de memoria.

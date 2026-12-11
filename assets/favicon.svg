@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -2 46 46" fill="none"><title>Oralpedia</title><path d="M17 7C7-1 0 7 4 19c3 7 1 21 7 21 4 0 3-16 6-16s2 16 6 16c6 0 4-14 7-21C34 7 27-1 17 7Z" fill="#fbfaf6" stroke="#086e65" stroke-width="2.4" stroke-linejoin="round"/><path d="M10 10q7 6 14 0" stroke="#163a3a" stroke-width="1.6" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Orlpedia">
+  <title>Orlpedia</title>
+  <rect width="64" height="64" rx="15" fill="#173e46"/>
+  <path d="M22 41c-4.5-3.6-6.5-9-6.5-14.5C15.5 16.3 23.3 8.5 33 8.5S50 15.6 50 25c0 6.4-3.4 9.6-6.3 12.3-2.6 2.4-4.2 4.3-4.2 8.2 0 5.6-3.8 9.7-9 9.7-3.6 0-6.5-2-7.6-5" fill="none" stroke="#ffffff" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M25.5 27c0-5.6 3.6-9.6 8.3-9.6s8.2 3.7 8.2 8.3c0 3.7-2.3 5.3-4.4 6.8-1.6 1.2-2.6 2.4-2.6 4.6" fill="none" stroke="#7fc3cc" stroke-width="3.8" stroke-linecap="round"/>
+  <circle cx="31" cy="44.5" r="2.6" fill="#e4a27a"/>
+  <path d="M55 20.5c2.2 3.2 2.2 8.8 0 12" fill="none" stroke="#c9a6d3" stroke-width="3" stroke-linecap="round"/>
+</svg>

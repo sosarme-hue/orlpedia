@@ -1,0 +1,31 @@
+Lote E02 — datos no verificados del todo (ficha por ficha). Fecha: 12-12-2026.
+
+05 Exostosis y osteomas del conducto auditivo
+- Vallée 2023 (Eur Arch Otorhinolaryngol, PMID 37777626): cifras (19 estudios, 2.997 surfistas, media 67,8 %, rango 53-90 %) tomadas del resumen vía buscador; no consta la inicial del autor ni volumen/páginas.
+- Metaanálisis osteotomo frente a fresa (Ann Otol Rhinol Laryngol 132(10), 2023): solo el título; autores y resultados sin verificar (el texto solo dice que ambas técnicas son aceptables).
+- Leclère et al., Ear Nose Throat J 2024 (recidiva a 3 años): solo el título; resultados no consultados.
+- Kroon 2002 y Wong 1999: volumen y páginas citados de memoria. Lobo 2015 (World J Otorhinolaryngol 5(1):14-9): inicial del autor sin confirmar.
+- Gradación por tercios de oclusión: descrita como práctica habitual, no como clasificación oficial.
+- Sin datos de prevalencia en España ni Reino Unido (se dice expresamente).
+
+06 Pericondritis del pabellón auricular
+- Sosin 2015 (Laryngoscope 125(8):1827-34): 87,2 % Pseudomonas y 53,3 % de antibiótico inicial inadecuado, según el resumen; volumen y páginas de memoria.
+- Estudio de la Universidad Fudan (Infect Drug Resist vol. 17, 2024): autores y año no confirmados; se cita sin autores.
+- Prasad 2007 (J Laryngol Otol), Davidi 2011 (IMAJ, 114 casos), Keene 2004 (JAMA), Borgia 2018 (Biomedicines): referencias de memoria, sin comprobar volumen y páginas.
+- Recordatorio del PRAC/EMA de 2023 sobre fluoroquinolonas y Drug Safety Update de la MHRA de 2024 (ficha inglesa): fechas de memoria.
+- No existe guía de práctica clínica específica; los antibióticos intravenosos citados son ejemplos habituales, no una pauta validada.
+
+07 Otitis media aguda
+- Cochrane Venekamp 2023 (CD000219.pub5): RR 0,71 y NNT 20 para el dolor a los 2-3 días, sin efecto a las 24 h, NNTH 14; datos del resumen vía buscador. El mayor beneficio en menores de 2 años con OMA bilateral y en otorrea procede del análisis de datos individuales (Rovers 2006) recogido en la revisión.
+- Consenso español 2023 (López Martín, An Pediatr 98(5):362-72): DOI no citado (las fuentes dan dos DOI distintos). Duración de 5 días en mayores de 2 años y 7-10 en menores, tomada de un resumen secundario.
+- NICE NG91: actualización de 2022 con gotas de fenazona-lidocaína y duración de 5-7 días, de memoria.
+- Tabla comparativa AAP / NICE / consenso: simplificada; NICE habla de «considerar» antibiótico en algunos supuestos.
+- Recomendación de la vacuna antigripal de 6 a 59 meses en España desde 2023-2024: de memoria.
+- Teele 1989 (más del 80 % con al menos un episodio a los 3 años; casi la mitad, tres o más) y Monasta 2012 (709 millones, 10,85 %, 51 % en menores de 5 años, unas 21.000 muertes): de memoria.
+
+08 Otitis media con derrame
+- NICE NG233 (agosto de 2023, sustituye a CG60): verificado. Umbral de 25-30 dB HL en el mejor oído, autoinsuflación «a considerar», adenoidectomía en casos seleccionados y comentar los audífonos en síndrome de Down y fisura palatina: de memoria, sin comprobar el texto literal.
+- Cochrane MacKeith 2023 (tubos en la OME): año y conclusión general (beneficio pequeño y a corto plazo) de memoria; sin número CD.
+- AAO-HNS 2016: 90 % antes de la edad escolar, 2,2 millones de episodios al año en EE. UU., 75-90 % se resuelven en 3 meses, pérdida media de 28 dB con un 20 % por encima de 35 dB: de memoria.
+- Reintervención del 20-50 % y caída de los tubos a los 6-18 meses: rangos aproximados de la bibliografía.
+- OSTRICH (Lancet 2018;392:557-68) y Williamson (CMAJ 2015;187:961-9): páginas de memoria.

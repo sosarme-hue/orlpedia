@@ -1,4 +1,4 @@
-/* Oralpedia · buscador: resultados al teclear 3 letras, varias palabras clave, siglas y sinónimos, tolerante a acentos y erratas. */
+/* Orlpedia · buscador: resultados al teclear 3 letras, varias palabras clave, siglas y sinónimos, tolerante a acentos y erratas. */
 (function () {
   "use strict";
   var me = document.currentScript || document.querySelector('script[src*="assets/buscar.js"]');
@@ -9,30 +9,33 @@
   var PAGE = BASE + (ES ? "buscar/" : "search/");
   var PRE = location.protocol === "file:" ? "index.html" : "";
   var TX = ES
-    ? { ph: "Buscar un síntoma, una enfermedad o un tratamiento…", btn: "Buscar", open: "Buscar en Oralpedia", none: "Sin resultados. Prueba con otra palabra o una sigla (ATM, CBCT, MIH, FDI…).", more: "Ver todos los resultados", partial: "Ninguna página contiene todas las palabras. Resultados que contienen alguna:", hint: "Escribe al menos 3 letras", n: function (n) { return n === 1 ? "1 resultado" : n + " resultados"; }, close: "Cerrar" }
-    : { ph: "Search for a symptom, condition or treatment…", btn: "Search", open: "Search Oralpedia", none: "No results. Try another word or an abbreviation (TMJ, CBCT, MIH, FDI…).", more: "See all results", partial: "No page contains every word. Results containing some of them:", hint: "Type at least 3 letters", n: function (n) { return n === 1 ? "1 result" : n + " results"; }, close: "Close" };
+    ? { ph: "Buscar un síntoma, una enfermedad o un tratamiento…", btn: "Buscar", open: "Buscar en Orlpedia", none: "Sin resultados. Prueba con otra palabra o una sigla (VPPB, OMA, HINTS, CPAP…).", more: "Ver todos los resultados", partial: "Ninguna página contiene todas las palabras. Resultados que contienen alguna:", hint: "Escribe al menos 3 letras", n: function (n) { return n === 1 ? "1 resultado" : n + " resultados"; }, close: "Cerrar" }
+    : { ph: "Search for a symptom, condition or treatment…", btn: "Search", open: "Search Orlpedia", none: "No results. Try another word or an abbreviation (BPPV, AOM, HINTS, CPAP…).", more: "See all results", partial: "No page contains every word. Results containing some of them:", hint: "Type at least 3 letters", n: function (n) { return n === 1 ? "1 result" : n + " results"; }, close: "Close" };
 
   // Siglas y palabras de la calle -> términos que aparecen en las fichas
   var SYN = {
-    atm: "articulacion temporomandibular|atm|tmj|temporomandibular", tmj: "temporomandibular|tmj|atm", tmd: "trastornos temporomandibulares|temporomandibular disorders",
-    cbct: "tomografia de haz conico|cone beam|cbct", tc: "tomografia|ct", opg: "ortopantomografia|panoramic", panoramica: "ortopantomografia|panoramica|panoramic", ortopanto: "ortopantomografia|panoramic",
-    mih: "hipomineralizacion incisivo molar|molar incisor hypomineralisation|mih", fdi: "numeracion fdi|fdi|odontograma", onm: "osteonecrosis de los maxilares|osteonecrosis", mronj: "osteonecrosis|medication-related osteonecrosis",
-    aine: "aine|ibuprofeno|nsaid", nsaid: "nsaid|ibuprofen|aine", vph: "vph|virus del papiloma|hpv", hpv: "hpv|papillomavirus|vph", vih: "vih|hiv", hiv: "hiv|vih",
-    sdf: "fluoruro diamino de plata|silver diamine fluoride", fdp: "fluoruro diamino de plata|silver diamine", art: "restauracion atraumatica|atraumatic restorative", efp: "efp|federacion europea de periodoncia|european federation of periodontology",
-    iadt: "iadt|traumatismos dentales|dental trauma", sepa: "sociedad espanola de periodoncia|sepa", oms: "organizacion mundial de la salud|oms|who", who: "world health organization|oms|who",
-    muela: "muela|molar|dolor de muelas", muelas: "muelas|molares|dolor de muelas", juicio: "muelas del juicio|tercer molar|wisdom", cordal: "muelas del juicio|tercer molar|wisdom", cordales: "muelas del juicio|wisdom",
-    empaste: "empaste|composite|filling|obturacion", empastes: "empastes|composite|fillings", nervio: "endodoncia|pulpa|root canal|nervio", matar: "endodoncia|root canal",
-    endodoncia: "endodoncia|tratamiento de conductos|root canal", piorrea: "periodontitis|piorrea", sarro: "sarro|tartaro|tartrectomia|limpieza profesional|calculus", tartaro: "sarro|tartaro|tartrectomia",
-    limpieza: "limpieza|tartrectomia|higiene|cleaning", flemon: "flemon|absceso|hinchazon|abscess|swelling", postemilla: "flemon|absceso", absceso: "absceso|flemon|abscess",
-    llaga: "llagas|aftas|ulceras|ulcers", llagas: "llagas|aftas|ulcers", afta: "aftas|llagas|ulcers", aftas: "aftas|llagas|ulcers", calentura: "herpes labial|cold sore", pupa: "herpes labial|llagas|cold sore",
-    halitosis: "halitosis|mal aliento|bad breath", aliento: "mal aliento|halitosis|bad breath", dentadura: "dentadura|protesis|denture", postiza: "dentadura postiza|protesis|denture", protesis: "protesis|dentadura|denture",
-    brackets: "ortodoncia|brackets|braces", aparato: "ortodoncia|brackets|braces", invisible: "alineadores transparentes|clear aligners", alineadores: "alineadores|aligners",
-    blanqueamiento: "blanqueamiento|whitening", rechinar: "bruxismo|rechinar|grinding", apretar: "bruxismo|bruxism", ferula: "ferulas de descarga|ferula|splint",
-    leche: "dientes de leche|temporal|primary|baby teeth", bebe: "bebes|primera infancia|baby", chupete: "chupete|habitos orales|dummy", ratoncito: "ratoncito perez|tooth fairy",
-    fluor: "fluor|fluoruro|fluoride", fluoride: "fluoride|fluor|fluoruro", pasta: "dentifrico|pasta|toothpaste", dentifrico: "dentifrico|pasta|toothpaste", colutorio: "colutorio|enjuague|mouthwash", enjuague: "colutorio|enjuague|mouthwash",
-    hilo: "hilo dental|limpieza interdental|floss", seda: "hilo dental|seda dental|floss", irrigador: "irrigadores|water flosser", sintrom: "anticoagulantes|acenocumarol|anticoagulants", anticoagulado: "anticoagulantes|anticoagulants",
-    sangran: "encias que sangran|sangrado|bleeding gums", sangrado: "sangrado|hemorragia|bleeding", encias: "encias|gingivitis|periodontitis|gums", toothache: "toothache|dolor de muelas", gums: "gums|encias", denture: "denture|protesis|dentadura"
+    orl: "otorrinolaringologia|orl|ent", ent: "ent|otolaryngology|orl", otorrino: "otorrinolaringologia|otorrinolaringologo|ent",
+    vppb: "vertigo posicional paroxistico benigno|vppb|bppv", bppv: "benign paroxysmal positional vertigo|bppv|vppb", cristales: "vertigo posicional|otolitos|bppv", otolitos: "otolitos|vertigo posicional|otoliths",
+    oma: "otitis media aguda|oma|aom", aom: "acute otitis media|aom|oma", ome: "otitis media con derrame|otitis media with effusion", cae: "conducto auditivo externo|ear canal",
+    hints: "hints|vertigo agudo|ictus", vhit: "video head impulse|vhit", vemp: "potenciales vestibulares|vemp", vng: "videonistagmografia|vng", peat: "potenciales evocados auditivos|abr|peat", abr: "auditory brainstem|abr|peat",
+    oea: "otoemisiones|oea|oae", oae: "otoacoustic emissions|oae|oea", fees: "evaluacion endoscopica de la deglucion|fees", tc: "tomografia|tc|ct", rm: "resonancia|rm|mri", mri: "mri|magnetic resonance|resonancia",
+    paaf: "puncion aspiracion con aguja fina|paaf|fna", fna: "fine needle|fna|paaf", saos: "apnea obstructiva del sueno|saos|osa", saho: "apnea obstructiva del sueno|saos|osa", osa: "obstructive sleep apnoea|osa|apnea", apnea: "apnea|apnoea|ronquido",
+    cpap: "cpap|presion positiva", dise: "somnoendoscopia|dise", vph: "vph|virus del papiloma|hpv", hpv: "hpv|papillomavirus|vph", ige: "alergia|ige|allergy", erea: "enfermedad respiratoria exacerbada por aine|erea|n-erd",
+    epos: "epos|rinosinusitis", aria: "aria|rinitis alergica", seorl: "seorl|sociedad espanola de otorrinolaringologia", codepeh: "codepeh|cribado auditivo neonatal", oms: "organizacion mundial de la salud|oms|who", who: "world health organization|oms|who",
+    otof: "otof|otoferlina|terapia genica", sordera: "sordera|hipoacusia|perdida auditiva|hearing loss", sordo: "sordera|hipoacusia|sordo|deaf", oigo: "oir menos|hipoacusia|hearing", deafness: "deafness|hearing loss|sordera",
+    acufeno: "acufenos|tinnitus|pitidos", acufenos: "acufenos|tinnitus|pitidos|zumbidos", pitidos: "pitidos|acufenos|tinnitus", zumbidos: "zumbidos|acufenos|tinnitus", tinnitus: "tinnitus|acufenos", ringing: "ringing|tinnitus|acufenos",
+    mareo: "mareo|vertigo|dizziness", vertigo: "vertigo|mareo", dizziness: "dizziness|vertigo|mareo", meniere: "meniere|ménière", tapon: "tapon de cerumen|cera|earwax", cera: "cerumen|tapon|earwax", earwax: "earwax|cerumen|tapon",
+    bastoncillos: "bastoncillos|higiene del oido|cotton buds", audifono: "audifonos|hearing aids", audifonos: "audifonos|hearing aids", implante: "implante coclear|implantes|implant", coclear: "implante coclear|coclea|cochlear",
+    drenajes: "tubos de ventilacion|drenajes transtimpanicos|grommets", diabolos: "tubos de ventilacion|drenajes|grommets", grommets: "grommets|ventilation tubes|drenajes",
+    moco: "moqueo|rinitis|rinorrea", mocos: "moqueo|rinitis|rinorrea", sinusitis: "rinosinusitis|sinusitis", polipos: "polipos nasales|poliposis|nasal polyps", tabique: "tabique|septo|septoplastia|septum", cornetes: "cornetes|turbinates",
+    olfato: "olfato|anosmia|smell", anosmia: "anosmia|perdida de olfato|smell", epistaxis: "epistaxis|sangrado por la nariz|nosebleed", sangra: "sangrado por la nariz|epistaxis", nosebleed: "nosebleed|epistaxis",
+    anginas: "amigdalitis|faringoamigdalitis|anginas|tonsillitis", amigdalas: "amigdalas|amigdalitis|amigdalectomia|tonsils", vegetaciones: "vegetaciones|adenoides|adenoidectomia|adenoids", adenoides: "adenoides|vegetaciones|adenoids",
+    ronquera: "ronquera|disfonia|hoarseness", afonia: "afonia|disfonia|ronquera", disfonia: "disfonia|ronquera|hoarseness", nodulos: "nodulos vocales|cuerdas vocales", cuerdas: "cuerdas vocales|pliegues vocales|vocal folds",
+    tragar: "dificultad para tragar|disfagia|deglucion|swallowing", disfagia: "disfagia|deglucion|dysphagia", bulto: "bulto en el cuello|masa cervical|lump", ganglios: "ganglios|adenopatias|lymph nodes",
+    ronquido: "ronquido|apnea|snoring", roncar: "ronquido|apnea|snoring", snoring: "snoring|ronquido|apnoea", pila: "pila de boton|button battery", traqueotomia: "traqueotomia|traqueostomia|tracheostomy",
+    bell: "paralisis de bell|paralisis facial|facial palsy", facial: "paralisis facial|nervio facial|facial", logopeda: "logopedia|logopeda|speech therapy", logopedia: "logopedia|speech and language therapy"
   };
+
 
 
 
