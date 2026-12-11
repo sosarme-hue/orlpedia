@@ -1,0 +1,35 @@
+Lote S03 — datos no verificados o verificados solo de forma indirecta (diciembre de 2026)
+
+09 Nariz tapada / Blocked nose
+- NAIROS (Carrie S, O'Hara J, et al.): resultados (378 pacientes; SNOT-22 a 6 meses 19,9 frente a 39,5; 21,2 frente a 30,4 a 12 meses) confirmados en notas de prensa de Newcastle (noviembre de 2023) y resumen de la HRA; no se vio el artículo de Lancet: confirmar año (2023 en línea / 2024 en papel), volumen y páginas, y coautores.
+- Guía AAO-HNSF de sinusitis del adulto (Payne SC et al., 2025;173 Suppl 1:S1-S56): confirmada en PubMed; la afirmación de que desaconseja la imagen en la rinosinusitis aguda no complicada se mantiene de la guía de 2015 (no releída en el texto completo de 2025).
+- ARIA-EAACI 2024-2025 parte I (Allergy 2026;81(4):954-76): confirmada en PubMed; autores no anotados. La frase «el corticoide nasal es el tratamiento más eficaz» resume la parte II (corticoide nasal preferido frente a antihistamínico oral), no una cita literal.
+- EPOS/EUFOREA 2023 (Fokkens WJ et al., Rhinology 2023;61(3):194-202): cita de memoria; comprobar paginación y coautores.
+- Han JK et al. 2015 (consenso de septoplastia) y Stewart MG et al. 2004 (escala NOSE): datos bibliográficos de memoria.
+- Alerta de seguridad de montelukast (efectos neuropsiquiátricos): conocida (FDA 2020, AEMPS), no releída.
+
+10 Moqueo y estornudos / Runny nose and sneezing
+- «En las consultas de alergología de España la rinoconjuntivitis es el motivo de consulta más común (Alergológica 2015)»: de memoria; no se comprobó la cifra ni la referencia exacta (SEAIC, 2017).
+- «ARIA estima que afecta a cientos de millones de personas»: formulación prudente de la cifra clásica de ARIA (unos 400-500 millones), no comprobada en la edición 2024-2025.
+- Versión inglesa: «alrededor de una de cada cinco personas en el Reino Unido» con rinitis alérgica: estimación habitual (NHS/BSACI), no verificada en esta sesión.
+- ARIA-EAACI parte II: «aconseja no añadir antileucotrienos a los antihistamínicos»: confirmado en el resumen de PubMed; no se encontró la fecha de publicación de la parte II.
+- Catarros: 6-8 al año en niños pequeños y 2-4 en adultos; cifras clásicas de manuales, sin fuente primaria concreta.
+- Oakley GM et al. 2016 (Int Forum Allergy Rhinol 6:17-24), Hellings PW et al. 2017, Rondón C et al. 2012, Bousquet J et al. 2020 y Hemilä/Chalker 2013: datos bibliográficos de memoria.
+
+11 Sangrado por la nariz / Bleeding from the nose
+- NoPAC (Reuben A et al., Ann Emerg Med 2021): resultados (496 pacientes, 26 urgencias, 43,7 % frente a 41,3 %) confirmados en búsqueda; volumen y páginas (77:631-40) de memoria.
+- PATH-HHT (Al-Samkari H et al., N Engl J Med 2024;391:1015-27): confirmado en PubMed; coautores tras el primero de memoria.
+- Guía AAO-HNS de epistaxis (Tunkel DE et al. 2020): cifras de 60 % a lo largo de la vida y 6 % que requieren atención, y recomendaciones sobre anticoagulados y taponamiento reabsorbible, de memoria (no releídas).
+- Faughnan ME et al. 2020 (Ann Intern Med 173:989-1001), Shovlin CL et al. 2000 (criterios de Curaçao) y Qureishi/Burton Cochrane 2012: datos bibliográficos de memoria.
+- Prevalencia de la telangiectasia hemorrágica hereditaria «1 de cada 5.000»: cifra habitual, no verificada.
+- No se encontró ninguna guía o estudio de epistaxis de 2023-2026 aparte de PATH-HHT (2024); la ficha solo tiene una fuente de ese periodo.
+- Versión inglesa: Naseptin con aceite de cacahuete (alergia al cacahuete o la soja), dato de la ficha técnica británica citado de memoria.
+- Enlace a NICE CKS «Epistaxis (nosebleeds)»: URL construida según el patrón habitual de CKS, no abierta.
+
+12 Pérdida de olfato / Loss of smell
+- Position paper on olfactory dysfunction 2023 (Whitcroft KL et al.): confirmado Rhinology 2023;61(Suppl 31); páginas 1-108 de memoria; la tabla de terminología es una simplificación propia.
+- Desiato VM et al. 2021: cifras (175.073 personas; 22,2 %, 28,8 %, 9,5 %) confirmadas; paginación 35:195-205 de memoria.
+- Tan BKJ et al., BMJ 2022 (e069503): «alrededor del 5 % con disfunción olfativa persistente» de memoria (el estudio da en torno al 5,6 %); no releído.
+- Pinto JM et al. 2014 (PLoS One, mortalidad a 5 años), Hummel T et al. 2009, Cardesín A et al. 2006 (BAST-24) y Bachert C et al. 2019 (SINUS-24/52): datos bibliográficos de memoria.
+- «La presbiosmia afecta a una proporción importante de los mayores de 65 años»: formulación prudente; no se citó cifra.
+- Versión inglesa: organizaciones británicas Fifth Sense y AbScent citadas como recursos de apoyo, sin comprobar su web.

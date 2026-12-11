@@ -1,0 +1,32 @@
+Lote O03 — datos no verificados del todo (12-12-2026)
+
+09 La deglución / Swallowing
+- Metaanálisis de personas mayores en J Clin Med 2022 (PubMed 35566731): cifras (1/3 comunidad, ~1/2 geriátricos, >1/2 residencias) confirmadas en el resumen; no se comprobaron autores, volumen ni páginas, por eso se cita sin ellos.
+- Rivelsrud et al., Dysphagia 2023;38:76-121: referencia citada de memoria (volumen y páginas sin comprobar en la fuente).
+- «Más de la mitad de los ictus con disfagia en fase aguda» (ESO-ESSD 2021): rango amplio en la literatura (aprox. 37-78 %); conviene comprobar la formulación exacta de la guía.
+- Cribado en 4 horas en el Reino Unido: atribuido a la National Clinical Guideline for Stroke 2023 (y NICE NG128); no se revisó el texto literal.
+- Paginación de Dziewas 2021 (Eur Stroke J 6(3):LXXXIX-CXV) y de Burgos 2012 (Nutr Hosp) citadas de memoria.
+- Cifras fisiológicas (500-1.000 degluciones al día, duración de las fases, 0,5-1,5 l de saliva) tomadas de textos clásicos; dependen de la fuente.
+
+10 El cuello / The neck
+- «Unos 300 ganglios, casi un tercio de los del cuerpo»: cifra clásica de los manuales, sin fuente primaria comprobada.
+- Prevalencia de nódulos tiroideos (4-7 % palpables, hasta 50 % o más por ecografía, 5-10 % malignos): cifras clásicas (ATA 2015 y revisiones); no se revisó una fuente 2023-2026.
+- Guía ATA 2025 de cáncer diferenciado de tiroides: confirmada (publicada en Thyroid en 2025, Ringel y Sosa copresidentes); falta el volumen y las páginas exactas de la guía completa.
+- NICE NG12: no se comprobó si las recomendaciones sobre bulto cervical (≥45 años) cambiaron en alguna actualización posterior a 2015.
+- NCCN Head and Neck Cancers: se cita «versión vigente (2026)» sin número de versión.
+- «Regla del 80»: enseñanza clásica, presentada como orientación y no como dato.
+
+11 El nervio facial / The facial nerve
+- Guía SEORL-CCC de parálisis facial (Acta Otorrinolaringol Esp, PubMed 31097197): citada sin autores; volumen 71(2):99-118 de 2020 sin comprobar.
+- BellPedi (Babl et al., Lancet Child Adolesc Health 2022): se cita sin cifras ni páginas; conclusión (sin beneficio claro de la prednisolona en niños) de memoria.
+- Proporción de tumores (≈5 %) y de parálisis de Bell (≈2/3) entre las parálisis periféricas: cifras aproximadas de la literatura clásica (Peitersen 2002).
+- Guía japonesa 2023 (Auris Nasus Larynx 2024;51(5):840-845): confirmada en la búsqueda.
+- AAN 2012: la búsqueda indica que fue reafirmada (fecha exacta de la reafirmación sin confirmar).
+
+12 La trompa de Eustaquio / The Eustachian tube
+- Prevalencia 4-5 % en adultos de EE. UU. (Shan et al., JAMA Otolaryngol 2019;145(10):974-975, NHANES): cifra y referencia de memoria.
+- Revisión Cochrane 2025 de dilatación con balón (PubMed 40008607): 9 ensayos y 684 participantes confirmados en la búsqueda; autores y certeza exacta de cada desenlace sin comprobar.
+- Delphi 2024 sobre el postoperatorio de la dilatación con balón (Clin Exp Otorhinolaryngol 2024): citado sin autores.
+- Medidas anatómicas (31-38 mm, 45° frente a 10°, 18 mm en el lactante) y duración de la apertura (0,3-0,5 s): cifras clásicas de manuales (Bluestone).
+- NICE CG60 (2008): no se comprobó si ha sido actualizada o sustituida.
+- Punto de corte ETDQ-7 ≥14,5 (McCoul 2012): de memoria.

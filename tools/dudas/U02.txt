@@ -1,0 +1,39 @@
+Lote U02 — datos no verificados del todo (ficha por ficha). Fecha: 12-12-2026.
+(PubMed/NCBI no accesibles desde la sesión: varias referencias se citan de memoria o a partir de resúmenes de buscador.)
+
+05 Atragantamiento y cuerpo extraño en la vía aérea
+- Muertes en España: «más de 2.500 al año» y 2.511 en 2020 (CECOVA a partir del INE, vía prensa); 61 % mayores de 80 años (CECOVA). No consultada directamente la tabla INE (CIE-10 W78-W80); otras fuentes de prensa dan 2.994 (2021). Se eliminó la comparación con tráfico.
+- Guías ERC 2025: secuencia tos → golpes → compresiones confirmada solo por el borrador de comentarios públicos y resúmenes; texto final no leído. AHA 2025: cambio a alternar 5 golpes + 5 compresiones en adultos, confirmado por resúmenes oficiales de la AHA.
+- Postura de las guías 2025 sobre dispositivos de succión antiatragantamiento («pruebas insuficientes»): de memoria, sin comprobar el texto.
+- «Más del 80 % con atragantamiento presenciado» y «éxito > 95 % de la broncoscopia rígida»: cifras habituales en revisiones; sin fuente concreta verificada.
+- Couper 2020 (Resuscitation 156:174-81) y Foltran 2012 (IJPORL 76 Suppl 1:S12-9): volumen y páginas de memoria.
+- DAS 2025: primer autor (Ahmad I) dudoso en algunas fuentes; BJA 2026;136(1):283-307, doi 10.1016/j.bja.2025.10.006 confirmados vía buscador.
+
+06 Pila de botón e imanes en niños
+- Chandler 2022 (Pediatrics 150(3):e2022056709; ~70.000 visitas 2010-2019): de memoria, no verificado.
+- ESPGHAN 2023 sobre imanes: existencia y año confirmados por buscador; autores y título exacto no verificados (se cita sin autores).
+- Conducta ante pila gástrica (endoscopia en < 5 años con pila ≥ 20 mm según ESPGHAN 2021): de memoria; formulado de forma prudente.
+- Miel: 10 ml cada 10 min, hasta 6 dosis, > 12 meses, < 12 h (NCPC 2021, confirmado por buscador).
+- Normativa europea de juguetes (límite de potencia de imanes, compartimentos seguros): descrita de forma genérica; no se citan normas concretas. Ley Reese (EE. UU., 2022): de memoria.
+- Litovitz 2010, Jatana 2013, Kramer 2015, Anfang 2019: volumen y páginas de memoria.
+- Se retiró una revisión sistemática de 2023 sobre miel/sucralfato porque no pudo confirmarse su autoría.
+
+07 Hemorragia tras amigdalectomía
+- Tasas AAO-HNS 2019 (primaria 0,2-2,2 %, secundaria 0,1-3 %): de memoria, coherentes con la guía.
+- NPTA 2005: hemorragia global «3-4 %» y reintervención «~1 %»: de memoria (cifras habituales 3,5 % y 0,9 %); no verificado.
+- Mortalidad «1 por varias decenas de miles»: formulación prudente sin fuente concreta verificada.
+- «Entre un cuarto y un tercio de los ingresados por sangrado vuelven a quirófano»: estimación de series, no verificada.
+- Menor hemorragia con amigdalotomía en el registro sueco: de memoria.
+- TXA: Smaily 2024 (OHNS, solo ensayos) y metaanálisis pediátrico 2025 (4 ensayos, n = 380, sin efecto significativo) vistos solo en resúmenes de buscador; sin volumen ni páginas; autores del de 2025 no confirmados.
+- Ibuprofeno: Cochrane Lewis 2013 (CD003591) de memoria; se omitieron cifras del metaanálisis de 2019 por no poder confirmarlas.
+- NATTINA (Wilson, Lancet 2023;401:2051-9): sin cifras de hemorragia en el texto.
+- NICE IPG150 (electrocirugía en amigdalectomía, 2005): número de memoria.
+
+08 Estridor y obstrucción aguda de la vía aérea
+- Crup ~3 % de menores de 6 años al año y < 5 % de ingresos: Bjornson y Johnson 2008, de memoria.
+- Angioedema por IECA 0,1-0,7 %: cifra habitual en revisiones; sin fuente concreta.
+- Hib en el calendario español «desde finales de los noventa» (sin año exacto); en el Reino Unido desde 1992.
+- NAP4: solo se dice que los pacientes de cabeza y cuello estaban sobrerrepresentados (sin porcentaje).
+- Escala de Westley (≤ 2, 3-7, ≥ 8, ≥ 12): cortes habituales; algunas fuentes usan otros.
+- Protocolo SEUP de laringitis aguda: edición/año no comprobados (se cita sin año).
+- Referencias Cochrane (Gates 2018; Bjornson 2013 CD006619), EAACI 2021 (Muraro, Allergy 2022;77:357-77), WAO/EAACI AEH 2021 (Maurer, Allergy 2022;77:1961-90): de memoria.

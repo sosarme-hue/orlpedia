@@ -1,0 +1,39 @@
+Lote E07: datos que no se verificaron del todo (revisar antes de publicar)
+Fecha: 12-12-2026
+
+25 HIPERACUSIA Y MISOFONÍA
+- Comprobados en la búsqueda: Swedo 2022 (consenso Delphi, Front Neurosci); Vitoratou 2023 (PLoS One 18(3):e0282777, prevalencia de alrededor del 18 % en el Reino Unido); Jüris 2014 (ensayo de TCC, 60 pacientes, efecto mantenido a 12 meses); Fackrell 2017 (revisión de alcance: faltan ensayos aleatorizados).
+- De memoria: Paulin 2016 (Noise Health), con alrededor del 9 % de hiperacusia en adultos suecos; Rosing 2016 (3-17 % en niños); Baguley 2003 (J R Soc Med 96:582-5), con alrededor del 40 % de hiperacusia en personas con acúfenos; Tyler 2014 (Am J Audiol 23:402-19). Se quitaron las páginas y los números de artículo de los que no estaba seguro.
+- Jager 2021 (Depress Anxiety, TCC grupal en la misofonía): en el texto solo se dice que fue «significativo frente a lista de espera», sin cifras, porque no las comprobé.
+- UCL normal «por encima de 90-100 dB HL», inicio de la misofonía entre los 9 y los 13 años y la hiperactivación de la ínsula anterior: datos de la literatura, citados de memoria.
+- Solo una fuente es de 2023-2026 (Vitoratou 2023). No encontré una revisión de hiperacusia de 2023-2026 que pudiera citar con seguridad.
+
+26 NEUROPATÍA AUDITIVA
+- «1-10 % de las hipoacusias infantiles»: es un rango amplio, que se da como tal. No encontré una fuente primaria única que lo respalde.
+- Lv J et al. Lancet 2024 (cinco de seis niños con mejoría): el resultado coincide con lo que recuerdo, pero no comprobé el título exacto ni el volumen y las páginas (403:2317-25).
+- Keintzel 2023 (J Pers Med): confirmado en la búsqueda; no comprobé el volumen ni el número de artículo.
+- La variante OTOF p.Gln829* como frecuente en España (Rodríguez-Ballesteros, Hum Mutat 2008;29:823-31): citado de memoria.
+- Que la CODEPEH recomiende PEATC-A en los niños ingresados más de 5 días en UCI neonatal: confirmado para el JCIH 2019; para la CODEPEH no lo comprobé. La fuente 8 (CODEPEH, «actualizaciones») es genérica: conviene sustituirla por el documento vigente.
+- La descripción del programa NHS NHSP (versión inglesa): de memoria.
+- Moser y Starr 2016 (Nat Rev Neurol 12:135-49) y Rance y Starr 2015 (Brain 138:3141-58): las páginas son de memoria.
+- Ensayos de terapia génica de OTOF en EE. UU. y Europa (Regeneron DB-OTO y otros): se citan de forma genérica, sin cifras.
+
+27 HIPOACUSIA AUTOINMUNE DEL OÍDO INTERNO
+- Confirmados en la búsqueda: Vambutas 2014 (anakinra, 7 de 10 mejoraron); la serie de la Clínica Mayo (Diagnostics 2025;15(13):1577: 31 pacientes, edad media de 48,5 años, 17 hombres, metotrexato con mejoría en 11 de 17); Haberman 2020 (revisión sistemática). No conozco los autores de la serie de la Mayo ni la revista de Haberman, por eso se citan sin esos datos.
+- Harris JAMA 2003;290:1875-83: la conclusión (el metotrexato no fue mejor que el placebo) la sé de memoria, igual que la cifra de «algo más de la mitad» de respuesta inicial a la prednisona y las páginas.
+- Ensayo de etanercept sin beneficio (Cohen, Laryngoscope, alrededor de 2005): se cita sin referencia formal.
+- «Menos del 1 % de las hipoacusias neurosensoriales», «70-85 % primaria / 15-30 % secundaria», «vértigo en alrededor del 50 %» y el criterio de 15 dB / 10 dB entre audiometrías: cifras habituales en las revisiones, citadas de memoria.
+- McCabe 1979 (Ann Otol Rhinol Laryngol 88:585-9), Ruckenstein 2004 (Curr Opin Otolaryngol 12:426-30) y Frejo y López-Escámez 2022 (Clin Exp Otorhinolaryngol 15): de memoria.
+- No comprobé que exista la URL de NIDCD sobre la enfermedad autoinmune del oído interno.
+
+28 TRASTORNO DEL PROCESAMIENTO AUDITIVO
+- Confirmado: el documento de la BSA es de 2011, con una actualización provisional de 2018. No encontré ninguno posterior (convendría mirar thebsa.org.uk).
+- Samara M et al. Front Neurol 2023;14:1243170 (revisión sistemática y metaanálisis de cuestionarios): confirmados los autores, el año y el DOI. No sé el título exacto en inglés: en la versión española se describe entre corchetes y en la inglesa se aproxima. La conclusión de que «complementan, no sustituyen» es una inferencia general, porque no leí el resumen.
+- Revisión de alcance de Audiology Research 2024: no conozco los autores.
+- Prevalencia del 2-7 % en niños: cifra muy citada, pero sin una fuente primaria sólida.
+- Moore 2010 (Pediatrics 126:e382-90, más de 1.400 niños), de Wit 2016 (JSLHR 59:384-413), Iliadou 2017 (Front Neurol 8:622), Jerger y Musiek 2000 (JAAA 11:467-74) y Musiek 2005 (Ear Hear 26:608-18): los datos bibliográficos son de memoria.
+- No comprobé la URL del informe técnico de ASHA de 2005 (tr2005-00043).
+
+GENERAL
+- La OMS (World Report on Hearing 2021) da 34 millones de niños con pérdida discapacitante; el dato se tomó de la nota descriptiva que confirmó E05.
+- Extensión: según check.py, las fichas 25, 26 y 28 en español tienen entre 2.700 y 2.900 palabras. El recuento incluye las rutas de los enlaces y las fuentes, y el texto queda algo por encima del rango alto de la guía (2.500).

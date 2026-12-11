@@ -1,0 +1,48 @@
+Lote E06 — datos no verificados del todo (revisar antes de publicar)
+Fecha: 12-12-2026
+Nota: la búsqueda web funcionó, pero no pude abrir PubMed, entnet.org ni epocrates (dominios bloqueados en la sesión), así que varias referencias se citan de memoria o a partir de resúmenes de buscador.
+
+21 HIPOACUSIA INDUCIDA POR RUIDO
+- Dillard LK et al., BMJ Glob Health 2022;7:e010501: cifras 24 % (auriculares), 48 % (locales de ocio) y 0,67-1,35 mil millones, de memoria; comprobar.
+- Natarajan N, Batts S, Stankovic KM. J Clin Med 2023;12:2347: cita de memoria (volumen y número de artículo por verificar).
+- Kirchner DB et al. (ACOEM) JOEM 2012;54:106-8 y sus rasgos (≤75 dB en agudos, ≤40 dB en graves, estabilización a 10-15 años): de memoria.
+- Kil J et al. Lancet 2017;390:969-79 (ebselen): páginas de memoria.
+- Tikka C et al. Cochrane 2017 CD006396: conclusiones resumidas de memoria.
+- RD 286/2006: periodicidad de las audiometrías (cada 3 años por encima del valor superior, cada 5 por encima del inferior): de memoria; confirmar en el BOE.
+- Estadios tipo Klockhoff: tabla simplificada, sin umbrales exactos; comprobar con el Protocolo de vigilancia sanitaria específica de ruido del Ministerio.
+- Estándar OMS de locales (100 dB(A) LAeq 15 min) y H.870 (80 dB(A) 40 h/semana): de memoria; fechas de revisión de H.870 (2022) por confirmar.
+- «Uno de las enfermedades profesionales más comunicadas en España»: afirmación genérica sin cifra de CEPROSS.
+- Criterio de 10 dB de empeoramiento en 2-4 kHz para revisar la protección: orientativo, sin fuente concreta.
+- Versión inglesa: guía HSE L108 3.ª ed. 2021 y mención a RIDDOR, de memoria.
+
+22 TRAUMA ACÚSTICO AGUDO
+- Las tres referencias sobre oxígeno hiperbárico (revisión rápida OHNS 2014; metaanálisis Mil Med 2022; serie retrospectiva de 118 oídos Eur Arch Otorhinolaryngol 2025) se identificaron por búsqueda, pero no conozco autores ni volumen/páginas: se citan solo con título, revista y año. El título exacto del metaanálisis de 2022 es aproximado.
+- Ritenour AE et al. J Trauma 2008;64(2 Suppl):S174-8 y Mathieu D et al. (ECHM) Diving Hyperb Med 2017;47:24-32: de memoria; no comprobé si el ECHM incluye expresamente el trauma acústico.
+- Niveles de pico (disparo 140-170 dB, airbag 150-170 dB): rangos orientativos de la literatura, sin fuente concreta.
+- RD 989/2015 (artículos pirotécnicos): no se dan edades concretas por categoría en el texto; comprobar si se quieren añadir.
+- Tabla de gravedad: descriptiva, elaborada para la ficha (no es una escala validada; así se indica).
+- Estabilización de umbrales hacia los 3 meses: práctica clínica habitual, sin cita concreta.
+
+23 OTOTOXICIDAD
+- Prevalencia de hipoacusia por cisplatino en niños «40-60 % o más»: rango de memoria.
+- Cifras de los ensayos (ACCL0431 28,6 % vs 56,4 %; SIOPEL-6 33 % vs 63 %): de memoria; la búsqueda confirmó que ambos redujeron la hipoacusia a la mitad aproximadamente y que SIOPEL-6 no afectó a la supervivencia.
+- Freyer DR et al., Lancet Child Adolesc Health 2020;4:141-50: recomendaciones confirmadas por búsqueda (fuerte en hepatoblastoma no metastásico, débil en otros no metastásicos, en contra en metastásicos; no amifostina, dietilditiocarbamato ni intratimpánicos de rutina); páginas de memoria.
+- Autorización de tiosulfato sódico: FDA septiembre 2022 (Pedmark) y Comisión Europea 2023 (Pedmarqsi): de memoria. Financiación en España no comprobada (no se menciona).
+- Bitner-Glindzicz M et al. NEJM 2009;360:640-2 (1/520): de memoria.
+- CPIC (McDermott JH et al. Clin Pharmacol Ther 2022;111:366-72) y PALOH (McDermott JH et al. JAMA Pediatr 2022;176:486-92): de memoria.
+- NICE HTE6 (2023): la búsqueda confirmó la evaluación temprana; no pude ver la recomendación final ni si hay guía definitiva posterior (aparece una página HTG665).
+- Brock PR et al. J Clin Oncol 2012;30:2408-17 (escala SIOP Boston) y Clemens E et al. Lancet Oncol 2019;20:e29-e41 (IGHG): de memoria.
+- Criterios ASHA 1994: de memoria.
+- Genes TPMT, ACYP2, SLC22A2 asociados al riesgo con cisplatino: de memoria; sin cita específica.
+
+24 ACÚFENOS
+- Guía AAO-HNS «Tinnitus update»: la búsqueda indica que se publicó en octubre de 2026 y sustituye a la de 2014, con 16 recomendaciones (evaluación auditiva completa, preguntar por malestar e ideas de autolesión, no usar de rutina fármacos, suplementos ni EMT, opción de neuromodulación bimodal y valoración de implante coclear). No pude leer el documento: faltan autores, volumen y páginas; la propia web de la AAO-HNS aún la listaba «en desarrollo».
+- Jarach CM et al. JAMA Neurol 2022: 14,4 %, 2,3 % graves y tramos de edad confirmados por búsqueda; volumen y páginas (79:888-900) de memoria. «Más de 740 millones» procede de notas de prensa.
+- Biswas R et al. Lancet Reg Health Eur 2022;12:100250 («alrededor del 15 %»): de memoria.
+- NICE NG155 (2020): los criterios de derivación de la tabla son genéricos; no se atribuyen plazos exactos a NICE porque no pude comprobarlos.
+- TENT-A1 (Sci Transl Med 2020;12:eabb2830) y TENT-A2 (Sci Rep 2022;12:10845): referencias de memoria; autorización FDA (De Novo) en marzo de 2023, de memoria. Disponibilidad de Lenire en España no comprobada (no se menciona).
+- Cochrane: Fuller 2020 (TCC), Sereda 2018 (terapia sonora), Hilton 2013 (ginkgo), Person 2016 (zinc): números de revisión de memoria.
+- Ensayo TRTT (Scherer y Formby, JAMA Otolaryngol 2019;145:597-608): de memoria.
+- Herráiz C et al. Acta Otorrinolaringol Esp 2001;52:534-8 (THI en castellano): de memoria.
+- De Ridder D et al. Prog Brain Res 2021;260:1-25: de memoria.
+- Teléfonos: 024 (España, conducta suicida) y Samaritans 116 123 (Reino Unido): conocidos, no vueltos a comprobar.

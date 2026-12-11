@@ -1,0 +1,42 @@
+Lote E12 — datos no verificados del todo (pmc.ncbi.nlm.nih.gov no era accesible desde la sesión; verificación con buscador web; muchas referencias bibliográficas citadas de memoria)
+
+45 Síndrome de Ramsay Hunt / Ramsay Hunt syndrome
+- Sweeney y Gilden 2001: incidencia de 5/100.000/año y «hasta un 12 %» de parálisis faciales, de memoria; el rango «7-12 %» del recuadro es aproximado.
+- Murakami 1997 (Ann Neurol 41:353-7): 75 % (≤3 días) y ~30 % (>7 días) de memoria; no se comprobó la cifra intermedia (por eso no se cita).
+- de Ru y Van Benthem 2011 (Otol Neurotol 32:852-5): se describe como metaanálisis de estudios observacionales; tipo de estudio y páginas sin comprobar.
+- Monsanto et al. 2016 (Int Arch Otorhinolaryngol): cifras 68 % vs 70,5 % y 882 pacientes confirmadas por buscador; volumen y páginas (20(4):394-400) sin comprobar.
+- Cochrane CD006851 (antivirales): año y número de memoria; la de corticoides (CD006852, 2008) sí aparece en el buscador.
+- Estudio danés 2023 (Ramsay Hunt + meningitis VVZ, 1,6/millón de adultos/año): autores y revista no identificados; citado de forma genérica.
+- Incidencia europea del zóster (3-5/1.000/año) y riesgo de por vida (~1 de cada 3): cifras habituales, sin fuente concreta comprobada.
+- Recomendaciones del Ministerio de Sanidad (2021 y actualizaciones) para Shingrix: cohortes exactas por año no comprobadas; se redacta de forma general. Programa NHS con Shingrix desde septiembre de 2023: de memoria.
+- Pronóstico «50-75 % de recuperación completa» y «más del 85-90 % en Bell con tratamiento»: rangos de la literatura, sin fuente única comprobada.
+- Proporción de síntomas auditivos («en torno a un tercio o más»): estimación prudente sin fuente concreta.
+
+46 Paraganglioma timpánico y yugular
+- Taïeb et al. 2023 (Lancet Diabetes Endocrinol 11(5):345-61) y Taïeb et al. 2024 (Nat Rev Endocrinol 20(3):168-84): existencia y años confirmados; autor principal, volumen y páginas de memoria.
+- Mete et al. 2022 (Endocr Pathol 33:90-114), Fassnacht 2020 (Ann Oncol), Lenders 2014, Jansen 2000, Guss 2011, Sanna 2004, Suárez 2013: datos bibliográficos de memoria.
+- Incidencia 0,3-1/100.000/año, 0,6 % de tumores de cabeza y cuello, metástasis 2-5 %, secretores 1-5 %, proporción mujeres/hombres 3-6:1, ~1/3 hereditarios: cifras habituales de la literatura, sin fuente concreta comprobada.
+- Jansen 2000: crecimiento mediano ~1 mm/año y duplicación ~4 años, de memoria.
+- Guss 2011: control tumoral ~95 % con radiocirugía, de memoria.
+- Aprobación del belzutifán por la FDA en 2025 para feocromocitoma/paraganglioma avanzados: de memoria (mayo de 2025), no comprobada en esta sesión. No se menciona Azedra (MIBG) por dudas sobre su retirada comercial.
+- Equivalencias Fisch-Glasscock-Jackson de la tabla: aproximadas (se indica en el texto).
+
+47 Cáncer de oído y del hueso temporal
+- Incidencia 1-6 casos por millón y año, «<0,2 % de cánceres de cabeza y cuello», «60-80 % carcinomas epidermoides», «5-10 % de cánceres de piel no melanoma en la oreja»: cifras habituales, sin fuente única comprobada. La estimación de casos en España/Reino Unido es un cálculo aritmético propio.
+- Moody 2000 (supervivencia a 2 años 100/80/50/7 %) confirmada por buscador; páginas (Am J Otol 21:582-8) de memoria. Arriaga 1990 (Ann Otol Rhinol Laryngol 99:714-21) de memoria.
+- Saijo et al. 2021 (Front Surg 8:708245): cifras de SLE a 3 años confirmadas por buscador; nombre del primer autor tomado del resumen del buscador.
+- Estudio de 2022 que compara Pittsburgh revisado y AJCC 8.ª (43 pacientes): autores y revista no identificados.
+- Imai et al., Oncol Lett 2026: solo visto el comienzo del texto; título exacto, volumen y autores sin comprobar.
+- Gidley 2010, Seligman 2020 (Laryngoscope 130:E11-20), Lechner 2021, Stratigos 2023 (Eur J Cancer, parte 2), Migden 2018: datos bibliográficos de memoria.
+- C-POST (Rischin, NEJM 2025): resultado positivo del cemiplimab adyuvante de memoria; volumen y páginas no comprobados. Autorización UE del cemiplimab en 2019 de memoria.
+- NICE NG12: no se comprobó si la última actualización (2025) cambia algo relevante para el oído.
+
+48 Otohematoma
+- Prevalencia de oreja en coliflor en luchadores «del orden del 40 %»: una fuente universitaria (Helsinki) recogida por el buscador cita 39-44 %; estudio original no identificado.
+- Cochrane Jones y Mahendran (CD004166): primera publicación 2004, actualización (pub2) y búsqueda hasta enero de 2011 confirmadas por buscador; año de la actualización (2009) de memoria.
+- Giles et al. 2007 (Laryngoscope, 23 orejas, 5 reacumulaciones) confirmado por buscador; título y páginas de memoria.
+- Greywoode 2010, Roy y Smith 2010, Ingvaldsen y Tønseth 2017: datos bibliográficos de memoria (sin páginas en el último).
+- Revisión narrativa de Quality in Sport (Toruń): año (2025) no comprobado; título citado de forma descriptiva.
+- Pierce et al. 2021 (TEN-4-FACESp, JAMA Netw Open 4(4):e215832): de memoria.
+- Plazo de drenaje (24-72 h; organización del coágulo a partir de la primera semana): práctica habitual de los tratados, sin estudio que lo fije.
+- No se encontraron fuentes de 2023-2026 de calidad específicas del otohematoma (solo la revisión narrativa citada).

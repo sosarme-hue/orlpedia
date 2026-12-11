@@ -1,0 +1,46 @@
+Lote E04 — datos no verificados del todo (ficha por ficha). Fecha: 12-12-2026.
+Nota: PubMed, PMC, NCBI y uhms.org no eran accesibles desde la sesión (bloqueo de red); lo verificado procede de resultados del buscador.
+
+13 Mastoiditis
+- Goldberg-Bockhorn 2024 (Eur Arch Otorhinolaryngol 281(9):4747-56, DOI 10.1007/s00405-024-08704-y): verificado en el buscador (autores, volumen, conclusión, más S. pyogenes en niños).
+- Draut et al., Otol Neurotol 2024 («Tenfold increase…»): título y revista según el buscador; inicial del autor (S.) y volumen/páginas sin comprobar.
+- Estudio de Nápoles (Med Sci 2025;13(4):297): «más del triple» según el resumen; autores no consultados.
+- van Zuijlen 2001 (1,2-4,2/100.000 niños y año; Pediatr Infect Dis J 20:140-4): de memoria.
+- Thompson 2009 (Pediatrics 123:424-30): «reduce a la mitad» y «casi 5.000 tratamientos» (NNT 4.831) de memoria.
+- Loh 2018 (J Laryngol Otol 132:96-104): existencia, autores y páginas de memoria; conclusión resumida de forma general.
+- «Hasta un tercio sin otitis previa conocida»: cifra aproximada de series, sin fuente concreta.
+- Serotipo 19A y mastoiditis en la era de la PCV7: de memoria.
+- PCV en el calendario común español desde 2016 y en el calendario del Reino Unido desde 2006: de memoria.
+- Desplazamiento del pabellón (abajo y fuera en pequeños, arriba y fuera en mayores): descripción clásica de libros de texto.
+
+14 Disfunción de la trompa de Eustaquio
+- Shan 2019 (JAMA Otolaryngol 145(10):974-5; 4,6 %, 3,3 % a 20-39 años, 8,3 % en ≥65): verificado en el buscador; coautores Ward y Goman de memoria.
+- Prevalencia del 4,4 % en adolescentes (NHANES): verificada en el buscador, sin referencia completa (no citada en Fuentes).
+- Cochrane 2025 CD013429.pub2 (9 ensayos, 684 participantes, ninguno con bajo riesgo de sesgo): verificado; autores no confirmados (se cita como Cochrane ENT). «Certeza baja» es mi resumen del texto del buscador.
+- Metaanálisis Laryngoscope 2025 y revisión Eur Arch Otorhinolaryngol 2024 (11 estudios, 2 ECA): títulos verificados; autores no consultados.
+- Longitud de la trompa (35-36 mm), umbral ETDQ-7 ≥14,5, NICE IPG665 (2019) y su conclusión, Gluth 2011, Williamson 2015, Llewellyn 2014: de memoria.
+- Complicaciones raras de la dilatación con balón (enfisema, lesión cercana a la carótida): de memoria, sin cifras.
+- Extrusión de tubos a los 6-18 meses: rango aproximado.
+
+15 Trompa de Eustaquio abierta
+- Criterios JOS (2012, revisión 2016; Kobayashi, Auris Nasus Larynx 2018): verificados; volumen/páginas (45:1-5) de memoria.
+- PLOS ONE 2019 (78 oídos en 56 pacientes): verificado; sin autores ni número de artículo.
+- Ward 2017 (Otol Neurotol 38:1362-9): perfil (mujeres, pérdida de peso, ansiedad/depresión) de memoria.
+- Luu 2015 (39 estudios, 533 pacientes): cifras verificadas; revista, volumen y páginas de memoria.
+- Revisión Saudi Med J 2020 (59 artículos, 1.279 pacientes; 41(6):572): verificada en el buscador; título exacto y autores no consultados.
+- Revisión Laryngoscope 2015 sobre cirugía (solo nivel 4): verificada; autores no consultados.
+- Blatová 2025 (Otorinolaryngologie a Foniatrie): conclusión (cartílago autólogo) según el buscador; inicial del autor y volumen sin confirmar.
+- Prevalencia: no doy cifra concreta (las clásicas de 0,3-6,6 % no las pude confirmar).
+- Tapón de Kobayashi: «desarrollado y utilizado sobre todo en Japón»; no confirmé la fecha de aprobación ni la financiación.
+- Abandono de las inyecciones de pastas sintéticas por complicaciones graves: de memoria.
+- Poe 2007 (Otol Neurotol 28:668-77): de memoria.
+
+16 Barotrauma ótico
+- Stangerup 1998 (10 % de los adultos, 22 % de los niños; Aviat Space Environ Med 69:45-9): de memoria.
+- Revisión UHMS 2025 (54 estudios, 18.284 pacientes, 15 % de efectos adversos; barotrauma 42,8 % leve, 6,4 % grave): verificada en el buscador; autores y páginas no consultados. El texto dice «casi la mitad leves y un 6 % graves».
+- Rango de incidencia en oxigenoterapia hiperbárica (<10 % a >40 %): según series citadas en el buscador (Verona, centro de trauma de EE. UU.).
+- Escala de Teed (1944; referencia US Nav Med Bull 44:293-306) y escala de O'Neill (UHM 2015;42:265-71): referencias de memoria. La tabla de grados es la versión modificada habitual.
+- Altitud de cabina (1.800-2.400 m): dato general de medicina aeronáutica.
+- Csortan 1994 y Buchanan 1999 (seudoefedrina): de memoria.
+- «El barotrauma del oído medio es la lesión más frecuente del buceo»: afirmación general sin cifra concreta.
+- Cierre espontáneo de las perforaciones en 1-2 meses: aproximado.

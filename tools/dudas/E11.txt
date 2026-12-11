@@ -1,0 +1,46 @@
+Lote E11: datos que no se pudieron verificar del todo (verificación con buscador web, 2-4 búsquedas por ficha; resto de memoria)
+
+41 Hipoacusia congénita / Congenital hearing loss
+- «1 de cada 1.000 grave o profunda» y la duplicación de la prevalencia en edad escolar: atribuidas a CODEPEH/JCIH de memoria; no se comprobaron en el texto original.
+- OMS: 34 millones de niños con hipoacusia discapacitante y «60 % prevenible»: de memoria (nota descriptiva de la OMS / World Report on Hearing 2021).
+- Nacimientos en España (unos 320.000 en 2023, INE): aproximado; los «varios cientos de casos al año» son un cálculo propio.
+- Año de implantación del cribado en todas las CC. AA. («finales de la década de 2000»): aproximado.
+- Cartera común: financiación de audífonos «a niños y jóvenes con hipoacusia bilateral permanente que cumplan criterios» (en la norma vigente creo que es hasta los 26 años y ≥40 dB en el mejor oído); se dejó sin cifras al no comprobarlo.
+- Frecuencias genéticas (50 % genética, 70 % no sindrómica, 75-80 % recesiva, >150 genes), CMVc 0,5-0,7 % y 10-15 % con hipoacusia: cifras de revisión, de memoria.
+- Variante fundadora de OTOF en España (p.Gln829*) y deleción de GJB6 descrita por grupos españoles: de memoria (del Castillo 2002; Rodríguez-Ballesteros 2003), sin citar en Fuentes.
+- CODEPEH 2023 (Acta Otorrinolaringol Esp): confirmada su existencia por la búsqueda; volumen y páginas no comprobados (se cita sin ellos). Autor principal (Núñez-Batalla) supuesto.
+- Kimberlin J Pediatr 2024: resultados comprobados en la búsqueda; título exacto, volumen y páginas no comprobados.
+- Terapia génica: Lv J Lancet 2024;403:2317-25 de memoria. Ensayo CHORD (DB-OTO) en NEJM 2025 citado sin autores. Aprobación acelerada de la FDA (Otarmeni, lunsotogene parvec, 23 de abril de 2026) comprobada solo en prensa especializada (Pharmacy Times, BioWorld), no en la web de la FDA; situación en la EMA desconocida.
+- Valganciclovir: pauta de 6 meses frente a 6 semanas (Kimberlin NEJM 2015) de memoria.
+- Rango de UCIN (1-2 por 100): de memoria.
+
+42 Microtia y atresia aural / Microtia and aural atresia
+- Prevalencia de 2,06/10.000 (Luquetti 2011): comprobada en la búsqueda; páginas 813-22 de memoria.
+- Predominio en varones y en el lado derecho, 90 % unilaterales, «hasta la mitad con otras anomalías»: de memoria.
+- España y Reino Unido: sin registro; las estimaciones de casos al año son un cálculo propio.
+- Consenso 2019 (Zhang TY, J Int Adv Otol 2019;15:204-8): primer autor y páginas de memoria; contenido sobre la edad de implantación comprobado en la búsqueda.
+- Front Surg 2022;9:944223: citado sin autores (no comprobados).
+- Escala de Jahrsdoerfer (umbral 7-8), riesgo de colesteatoma con conducto ≤2 mm (Cole y Jahrsdoerfer 1990), Brent 2002: de memoria.
+- Edades de reconstrucción (8-10 años con cartílago costal; 3-4 años con polietileno poroso) y de implantes de conducción ósea (desde los 5 años): orientativas, dependen del modelo y del país.
+- Oreja bioimpresa (primer implante comunicado en 2022, AuriNovo): de memoria, sin cita.
+- Lieu JEC B-ENT 2013: referencia de memoria.
+- No se encontró ninguna fuente específica de microtia de 2023-2026 (consenso o revisión) fiable; la única de 2023 citada es CODEPEH.
+
+43 Fístulas y apéndices preauriculares / Preauricular sinuses and tags
+- Prevalencia de los apéndices («unos pocos por cada 1.000»): imprecisa a propósito; no verificada.
+- Síndrome branquio-oto-renal ≈1/40.000: de memoria.
+- Bruijnzeel 2016 (5,5 % frente a 2,2 %): comprobado en la búsqueda; volumen y páginas de memoria.
+- Lam 2001, Prasad 1990, Tan 2005, Roth 2008, Wang 2001, Deshpande y Watson 2006, Bahrani 2014: referencias de memoria (autores, volúmenes y páginas sin comprobar).
+- No se encontraron fuentes de 2023-2026 específicas (la búsqueda no encontró metaanálisis recientes); solo CODEPEH 2023 como fuente reciente relacionada.
+
+44 Parálisis facial periférica (de Bell) / Bell's palsy
+- No hay actualización de la guía AAO-HNS de 2013 (búsqueda de diciembre de 2026); se cita como vigente.
+- Guía japonesa de 2023 (resumen en inglés en Auris Nasus Larynx 2024): confirmada su existencia y contenido general; autores, volumen y páginas no comprobados (se cita sin autores).
+- Guía SEORL-CCC (Martínez Pascual P, Acta Otorrinolaringol Esp 2020;71:99-118): confirmado el título en PubMed; autor, volumen y páginas de memoria.
+- Guía francesa (Fieux M, 2020;137:483-8): autor y páginas de memoria.
+- BellPedia (Babl, Neurology 2022): resultados comprobados; volumen y páginas (99(20):e2241-52) de memoria.
+- Sullivan 2007 (83 % frente a 64 %; 94 % frente a 82 %), Engström 2008 (829 pacientes), Peitersen 2002 (71 %, 85 %, 94 % y 61 %), recurrencia de alrededor del 7 % y «1 de cada 60 a lo largo de la vida»: de memoria.
+- Cochrane Madhok 2016 y Gagyor 2019: números CD de memoria.
+- Casos anuales estimados en España y Reino Unido: cálculo propio a partir de tasas internacionales.
+- NICE CKS Bell's palsy: citada sin fecha de revisión (no comprobada); la afirmación de que no recomienda antivirales de rutina es de memoria.
+- BMJ Best Practice revisado en julio de 2025: según el resultado de la búsqueda.
