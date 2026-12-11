@@ -1,0 +1,7 @@
+{
+  "polipos-vesicula": {"files": ["Blausen 0428 Gallbladder-Liver-Pancreas Location.png", "Gallbladder polyp.jpg", "Cholesterolosis of gallbladder.jpg"], "wiki": "Gallbladder polyp", "q": "gallbladder polyp ultrasound"},
+  "igg4": {"files": ["Autoimmune pancreatitis - high mag.jpg", "Blausen 0699 PancreasAnatomy2.png", "Autoimmune pancreatitis - intermed mag.jpg"], "wiki": "IgG4-related disease", "q": "autoimmune pancreatitis histology"},
+  "necrosis": {"files": ["Akute exsudative Pankreatitis - CT axial.jpg", "3D Medical Animation Acute Pancreatitis.jpg", "Blausen 0699 PancreasAnatomy2.png"], "wiki": "Pancreatic pseudocyst", "q": "walled-off pancreatic necrosis CT"},
+  "mayores": {"files": [], "wiki": "Geriatrics", "q": "elderly person eating meal", "unsplash": "elderly couple eating"},
+  "diabetes": {"files": ["Glucose meter.jpg", "Blood Glucose Testing.JPG"], "wiki": "Diabetic gastroparesis", "q": "blood glucose meter", "unsplash": "blood glucose meter"}
+}

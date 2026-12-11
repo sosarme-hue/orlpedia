@@ -1,0 +1,84 @@
+prueba-pruebas-microbiologicas	Microbiology tests
+prueba-resonancia-magnetica-en-ped	MRI inren
+prueba-electrocardiograma	Electrocardiogram (ECG)
+prueba-endoscopia-digestiva-pediat	Paediatric endoscopy
+tratam-antitermicos-y-manejo-de-la	Treating fever
+tratam-uso-prudente-de-antibiotico	Antibiotic stewardship inren
+tratam-rehidratacion-oral	Oral rehydration
+tratam-inhaladores-y-camaras-espac	Inhalers and spacers
+tratam-oxigenoterapia-y-alto-flujo	Oxygen and high-flow therapy
+tratam-fototerapia-neonatal	Neonatal phototherapy
+tratam-hipotermia-terapeutica-neon	Therapeutic hypothermia in newborns
+tratam-surfactante-y-ventilacion-e	Surfactant and ventilation in preterm babies
+tratam-insulina-y-tecnologia-en-la	Insulin and diabetes technology inren
+tratam-inmunoterapia-con-alergenos	Allergen immunotherapy
+tratam-tratamiento-del-tdah	ADHD treatment
+tratam-atencion-temprana-y-rehabil	Early intervention and rehabilitation
+tratam-cirugia-pediatrica-frecuent	Common paediatric surgery
+tratam-amigdalectomia-y-drenajes-t	Tonsillectomy and grommets
+tratam-sedacion-y-analgesia-para-p	Procedural sedation and analgesia
+tratam-terapias-genicas-en-pediatr	Gene therapies inren
+tratam-trasplante-en-la-infancia	Transplantation inren
+tratam-hospitalizacion-pediatrica-	Children's hospital stays and day care
+tratam-fluidoterapia-intravenosa	Intravenous fluids
+tratam-tratamiento-del-asma	Asthma treatment
+tratam-nutricion-enteral-y-parente	Enteral and parenteral nutrition
+tratam-logopedia-y-apoyos-al-desar	Speech and language therapy and developmental support
+tratam-intervenciones-psicologicas	Psychological therapies
+tratam-tratamientos-del-cancer-inf	Treatments forhood cancer
+farmac-paracetamol-en-la-infancia	Paracetamol inren
+farmac-ibuprofeno-en-la-infancia	Ibuprofen inren
+farmac-amoxicilina-y-amoxicilina-c	Amoxicillin and co-amoxiclav
+farmac-cefalosporinas-en-pediatria	Cephalosporins inren
+farmac-macrolidos-en-pediatria	Macrolides inren
+farmac-salbutamol	Salbutamol
+farmac-corticoides-inhalados	Inhaled corticosteroids
+farmac-montelukast	Montelukast
+farmac-corticoides-orales-dexameta	Oral corticosteroids: dexamethasone and prednisolone
+farmac-adrenalina-autoinyectable	Adrenaline auto-injectors
+farmac-antihistaminicos-en-la-infa	Antihistamines inren
+farmac-ondansetron	Ondansetron
+farmac-laxantes-en-la-infancia-mac	Laxatives inren: macrogol
+farmac-hierro-oral	Oral iron
+farmac-vitamina-d-y-vitamina-k	Vitamin D and vitamin K
+farmac-metilfenidato-y-otros-farma	Methylphenidate and other ADHD medicines
+farmac-antiepilepticos-en-la-infan	Antiseizure medicines inren
+farmac-midazolam-bucal-e-intranasa	Buccal and intranasal midazolam
+farmac-emolientes-y-corticoides-to	Emollients and topical corticosteroids
+farmac-dosificacion-de-farmacos-en	Dosing medicines inren
+guias-asociacion-espanola-de-pedia	Spanish Paediatric Association (AEP)
+guias-aepap-y-la-pediatria-de-aten	AEPap and primary care paediatrics
+guias-comite-asesor-de-vacunas-de-	AEP Vaccine Advisory Committee
+guias-american-academy-of-pediatri	American Academy of Pediatrics (AAP)
+guias-royal-college-of-paediatrics	Royal College of Paediatrics and Child Health (RCPCH)
+guias-guias-nice-de-pediatria	NICE guidance forren
+guias-oms-y-unicef-salud-infantil	WHO and UNICEF: health
+guias-european-academy-of-paediatr	European Academy of Paediatrics and ESPGHAN
+guias-european-resuscitation-counc	European Resuscitation Council: paediatric life support
+guias-programas-de-salud-infantil-	Child health programmes in Spain
+noveda-nirsevimab-primeros-anos-de	Nirsevimab: the first seasons of RSV immunisation
+noveda-vacuna-materna-frente-al-vr	Maternal RSV vaccination
+noveda-terapia-genica-en-la-atrofi	Gene therapy for spinal muscular atrophy
+noveda-moduladores-de-cftr-en-nino	CFTR modulators inren with cystic fibrosis
+noveda-teplizumab-y-prevencion-de-	Teplizumab and delaying type 1 diabetes
+noveda-pancreas-artificial-en-nino	Closed-loop insulin delivery inren
+noveda-cribado-neonatal-genomico	Genomic newborn screening
+noveda-introduccion-precoz-de-aler	Early allergen introduction
+noveda-farmacos-glp-1-en-la-obesid	GLP-1 medicines for adolescent obesity
+noveda-inteligencia-artificial-en-	Artificial intelligence in paediatrics
+noveda-resurgimiento-del-sarampion	The resurgence of measles and whooping cough
+noveda-terapias-car-t-en-la-leucem	CAR-T therapy inhood leukaemia
+pregun-cuando-llevar-a-un-nino-con	When should a with a fever go to A&E?
+pregun-es-seguro-vacunar-a-mi-hijo	Is it safe to vaccinate my?
+pregun-cuanto-debe-dormir-un-nino	How much sleep does a need?
+pregun-cuando-empezar-a-dar-papill	When should babies start solid food?
+pregun-mi-hijo-come-poco	Is my eating too little?
+pregun-es-normal-que-mi-bebe-llore	Is it normal for my baby to cry so much?
+pregun-cuando-debe-empezar-a-habla	When should my talk and walk?
+pregun-puede-ir-a-la-guarderia-o-a	Should my stay off nursery or school?
+pregun-necesita-antibiotico	Does my need antibiotics?
+pregun-cuantas-pantallas-son-demas	How much screen time is too much?
+pregun-mi-hijo-tiene-sobrepeso	Is my overweight?
+pregun-que-hacer-si-se-da-un-golpe	What to do after a bump on the head?
+pregun-que-debe-tener-el-botiquin-	What should be in the home medicine cabinet?
+pregun-cuando-hay-que-ir-al-pediat	When to see the paediatrician and when to go to A&E?

@@ -1,0 +1,7 @@
+{
+  "cep": {"files": ["Blausen 0428 Gallbladder-Liver-Pancreas Location.png"], "wiki": "Primary sclerosing cholangitis", "q": "primary sclerosing cholangitis MRCP"},
+  "hemocromatosis": {"files": ["Hemochromatosis liver iron prussian blue.jpg", "Hemosiderosis high mag.jpg", "Hemochromatosis Liver 40x.jpg"], "wiki": "Iron overload", "q": "hemochromatosis liver Perls stain"},
+  "dili": {"files": ["Pills.jpg"], "wiki": "Hepatotoxicity", "q": "drug-induced liver injury histology", "unsplash": "pills medication bottle"},
+  "iha": {"files": ["Blausen 0428 Gallbladder-Liver-Pancreas Location.png"], "wiki": "Acute liver failure", "q": "intensive care unit hospital", "unsplash": "hospital intensive care"},
+  "chc": {"files": ["Hepatocellular carcinoma 1.jpg", "Blausen 0428 Gallbladder-Liver-Pancreas Location.png"], "wiki": "Hepatocellular carcinoma", "q": "hepatocellular carcinoma CT OR histopathology"}
+}

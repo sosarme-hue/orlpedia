@@ -1,0 +1,7 @@
+{
+  "estrenido": {"files": ["Kiwifruit cross section.jpg", "Prunes.jpg", "Kiwi aka.jpg"], "wiki": "Constipation", "q": "kiwifruit prunes dietary fibre", "unsplash": "kiwi fruit fibre breakfast"},
+  "gases": {"files": ["Blausen 0603 LargeIntestine Anatomy.png", "Blausen 0817 SmallIntestine Anatomy.png"], "wiki": "Abdominal bloating", "q": "abdominal bloating distension", "unsplash": "woman stomach ache"},
+  "sangre": {"files": ["Hemorrhoids.png", "Colon polyp.jpg", "Blausen 0603 LargeIntestine Anatomy.png"], "wiki": "Hematochezia", "q": "hemorrhoids colon polyp colonoscopy"},
+  "melena": {"files": ["Duodenal ulcer.jpg", "DU 2.jpg"], "wiki": "Melena", "q": "peptic ulcer endoscopy bleeding", "unsplash": "doctor endoscopy hospital"},
+  "ictericia": {"files": ["Jaundice08.jpg", "Jaundice eye.jpg"], "wiki": "Jaundice", "q": "scleral icterus jaundice eye"}
+}

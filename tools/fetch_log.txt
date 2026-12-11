@@ -1,0 +1,11 @@
+tira	list
+sedimento	lead
+urocultivo	list
+filtrado	lead
+cistatina	lead
+abdomen	list
+ambulancia	lead
+auris	lead
+chagas	lead
+chlamydia	list
+covid-nino	lead

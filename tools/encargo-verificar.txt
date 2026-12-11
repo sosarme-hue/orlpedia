@@ -1,0 +1,12 @@
+ENCARGO: verificar con búsquedas web los datos dudosos de fichas de Oculopedia (oftalmología y optometría, ES/EN) y corregir las fichas. Trabaja en español, solo, sin preguntar. Hoy es 6-12-2026.
+
+Repo: /home/user/oculopedia (rama claude/project-thread-ivb5xa). Guía editorial: GUIA.md. Fichas: src/es/<sección>/NN-slug.md y src/en/<sección>/NN-slug.md. Cada lote NNN tiene su encargo original en tools/prompts-ocu/NNN.txt (dice qué 4 fichas son) y sus dudas en tools/dudas/NNN.txt (datos escritos de memoria, sin búsqueda).
+
+Tus lotes: LOTES
+
+Para cada lote: lee las dudas; verifica con WebSearch (mode "standard"; "extended" solo si hace falta) y WebFetch (PubMed, guías de sociedades, AAO/EyeWiki, NICE, AEMPS/CIMA, EMA, FDA, Cochrane, WHO, etc.) priorizando lo importante: cifras epidemiológicas, dosis y fármacos, criterios diagnósticos, umbrales de tratamiento y derivación, referencias (autor, revista, año, volumen, páginas) y URLs de la sección «Fuentes». Corrige en las DOS versiones (ES y EN) lo que esté mal; si una cifra no se puede confirmar, suavízala («alrededor de», rango) o quítala; si una referencia no existe o no se encuentra, cámbiala por una verificada o elimínala. No reescribas lo que está bien ni acortes las fichas. Mantén formato, cabecera, enlaces y bloque «En resumen».
+Después reescribe tools/dudas/NNN.txt con: primera línea «Verificado con búsqueda el 6-12-2026», lo corregido, lo confirmado y lo que siga sin confirmar.
+
+Si el cupo de búsquedas se agota, para, anota en el informe qué lotes quedaron sin verificar y no inventes.
+Al final: python3 tools/check.py debe dar 0 errores. No hagas commit ni push (lo hago yo). No toques /mnt/project-files.
+Informe final en 4 líneas: lotes verificados, nº de correcciones relevantes (con 3-5 ejemplos), lotes sin terminar.

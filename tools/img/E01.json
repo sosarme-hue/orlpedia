@@ -1,0 +1,7 @@
+{
+  "erge": {"files": ["GERD.png", "Hiatal Hernia.png"], "wiki": "Gastroesophageal reflux disease", "q": "reflux esophagitis endoscopy", "unsplash": "heartburn woman"},
+  "barrett": {"files": ["Seattle Protocol Biopsies.jpg", "Barretts esophagus.jpg"], "wiki": "Barrett's esophagus", "q": "Barrett esophagus endoscopy salmon mucosa"},
+  "eoe": {"files": ["Ringe und Furchen bei Eosinophiler Ösophagitis.jpg", "Eosinophilic oesophagitis.jpg", "Eosinophilic esophagitis - high mag.jpg"], "wiki": "Eosinophilic esophagitis", "q": "eosinophilic esophagitis endoscopy rings furrows"},
+  "acalasia": {"files": ["Achalasie im Roentgenbild 59W - CR pa - 001.jpg", "Achalasie in Thoraxübersicht.jpg", "Barium imaging for Achalasia - Flickr - brewbooks.jpg"], "wiki": "Esophageal achalasia", "q": "achalasia barium swallow bird beak"},
+  "hiato": {"files": ["Hiatal Hernia.png", "Giant hiatal hernia, X-ray F.jpg", "Hiatal hernia (రంధ్ర గళనము).jpg"], "wiki": "Hiatal hernia", "q": "hiatal hernia illustration"}
+}

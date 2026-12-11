@@ -1,0 +1,458 @@
+[
+[
+"ginecologia|gynaecology|01|sangrado-uterino-anormal|abnormal-uterine-bleeding|Sangrado uterino anormal|Abnormal uterine bleeding",
+"ginecologia|gynaecology|02|sangrado-menstrual-abundante|heavy-menstrual-bleeding|Sangrado menstrual abundante|Heavy menstrual bleeding",
+"ginecologia|gynaecology|03|amenorrea|amenorrhoea|Amenorrea|Amenorrhoea",
+"ginecologia|gynaecology|04|dismenorrea|dysmenorrhoea|Dismenorrea|Dysmenorrhoea"
+],
+[
+"ginecologia|gynaecology|05|sindrome-de-ovario-poliquistico|polycystic-ovary-syndrome|Síndrome de ovario poliquístico|Polycystic ovary syndrome",
+"ginecologia|gynaecology|06|insuficiencia-ovarica-prematura|premature-ovarian-insufficiency|Insuficiencia ovárica prematura|Premature ovarian insufficiency",
+"ginecologia|gynaecology|07|sindrome-premenstrual|premenstrual-syndrome|Síndrome premenstrual|Premenstrual syndrome",
+"ginecologia|gynaecology|08|trastorno-disforico-premenstrual|premenstrual-dysphoric-disorder|Trastorno disfórico premenstrual|Premenstrual dysphoric disorder"
+],
+[
+"ginecologia|gynaecology|09|endometriosis|endometriosis|Endometriosis|Endometriosis",
+"ginecologia|gynaecology|10|adenomiosis|adenomyosis|Adenomiosis|Adenomyosis",
+"ginecologia|gynaecology|11|miomas-uterinos|uterine-fibroids|Miomas uterinos|Uterine fibroids",
+"ginecologia|gynaecology|12|polipos-endometriales|endometrial-polyps|Pólipos endometriales|Endometrial polyps"
+],
+[
+"ginecologia|gynaecology|13|quistes-ovaricos|ovarian-cysts|Quistes ováricos|Ovarian cysts",
+"ginecologia|gynaecology|14|torsion-anexial|adnexal-torsion|Torsión anexial|Adnexal torsion",
+"ginecologia|gynaecology|15|dolor-pelvico-cronico|chronic-pelvic-pain|Dolor pélvico crónico|Chronic pelvic pain",
+"ginecologia|gynaecology|16|malformaciones-mullerianas|mullerian-anomalies|Malformaciones müllerianas|Müllerian anomalies"
+],
+[
+"ginecologia|gynaecology|17|candidiasis-vulvovaginal|vulvovaginal-candidiasis|Candidiasis vulvovaginal|Vulvovaginal candidiasis",
+"ginecologia|gynaecology|18|vaginosis-bacteriana|bacterial-vaginosis|Vaginosis bacteriana|Bacterial vaginosis",
+"ginecologia|gynaecology|19|tricomoniasis|trichomoniasis|Tricomoniasis|Trichomoniasis",
+"ginecologia|gynaecology|20|enfermedad-inflamatoria-pelvica|pelvic-inflammatory-disease|Enfermedad inflamatoria pélvica|Pelvic inflammatory disease"
+],
+[
+"ginecologia|gynaecology|21|infeccion-por-vph|hpv-infection|Infección por VPH|HPV infection",
+"ginecologia|gynaecology|22|liquen-escleroso-vulvar|vulvar-lichen-sclerosus|Liquen escleroso vulvar|Vulvar lichen sclerosus",
+"ginecologia|gynaecology|23|vulvodinia|vulvodynia|Vulvodinia|Vulvodynia",
+"ginecologia|gynaecology|24|quiste-y-absceso-de-bartolino|bartholin-cyst-and-abscess|Quiste y absceso de Bartolino|Bartholin cyst and abscess"
+],
+[
+"ginecologia|gynaecology|25|cribado-del-cancer-de-cuello-uterino|cervical-cancer-screening|Cribado del cáncer de cuello uterino|Cervical cancer screening",
+"ginecologia|gynaecology|26|lesiones-intraepiteliales-cervicales|cervical-intraepithelial-lesions|Lesiones intraepiteliales cervicales|Cervical intraepithelial lesions",
+"ginecologia|gynaecology|27|cancer-de-cuello-uterino|cervical-cancer|Cáncer de cuello uterino|Cervical cancer",
+"ginecologia|gynaecology|28|hiperplasia-endometrial|endometrial-hyperplasia|Hiperplasia endometrial|Endometrial hyperplasia"
+],
+[
+"ginecologia|gynaecology|29|cancer-de-endometrio|endometrial-cancer|Cáncer de endometrio|Endometrial cancer",
+"ginecologia|gynaecology|30|cancer-de-ovario-y-trompa|ovarian-and-fallopian-tube-cancer|Cáncer de ovario y trompa|Ovarian and fallopian tube cancer",
+"ginecologia|gynaecology|31|cancer-de-vulva-y-vagina|vulvar-and-vaginal-cancer|Cáncer de vulva y vagina|Vulvar and vaginal cancer",
+"ginecologia|gynaecology|32|predisposicion-hereditaria-al-cancer-ginecologico|hereditary-gynaecological-cancer-predisposition|Predisposición hereditaria al cáncer ginecológico|Hereditary gynaecological cancer predisposition"
+],
+[
+"ginecologia|gynaecology|33|prolapso-de-organos-pelvicos|pelvic-organ-prolapse|Prolapso de órganos pélvicos|Pelvic organ prolapse",
+"ginecologia|gynaecology|34|incontinencia-urinaria-de-esfuerzo|stress-urinary-incontinence|Incontinencia urinaria de esfuerzo|Stress urinary incontinence",
+"ginecologia|gynaecology|35|vejiga-hiperactiva|overactive-bladder|Vejiga hiperactiva|Overactive bladder",
+"ginecologia|gynaecology|36|incontinencia-urinaria-mixta|mixed-urinary-incontinence|Incontinencia urinaria mixta|Mixed urinary incontinence"
+],
+[
+"ginecologia|gynaecology|37|disfuncion-del-suelo-pelvico|pelvic-floor-dysfunction|Disfunción del suelo pélvico|Pelvic floor dysfunction",
+"ginecologia|gynaecology|38|fistulas-urogenitales|urogenital-fistulas|Fístulas urogenitales|Urogenital fistulas",
+"ginecologia|gynaecology|39|dolor-vesical|bladder-pain|Dolor vesical|Bladder pain",
+"ginecologia|gynaecology|40|lesiones-perineales-y-secuelas|perineal-injuries-and-sequelae|Lesiones perineales y secuelas|Perineal injuries and sequelae"
+],
+[
+"ginecologia|gynaecology|41|ginecologia-de-la-adolescencia|adolescent-gynaecology|Ginecología de la adolescencia|Adolescent gynaecology",
+"ginecologia|gynaecology|42|perimenopausia|perimenopause|Perimenopausia|Perimenopause",
+"ginecologia|gynaecology|43|menopausia|menopause|Menopausia|Menopause",
+"ginecologia|gynaecology|44|sindrome-genitourinario-de-la-menopausia|genitourinary-syndrome-of-menopause|Síndrome genitourinario de la menopausia|Genitourinary syndrome of menopause"
+],
+[
+"ginecologia|gynaecology|45|salud-osea-tras-la-menopausia|bone-health-after-menopause|Salud ósea tras la menopausia|Bone health after menopause",
+"ginecologia|gynaecology|46|dispareunia|dyspareunia|Dispareunia|Dyspareunia",
+"ginecologia|gynaecology|47|salud-sexual-y-deseo|sexual-health-and-desire|Salud sexual y deseo|Sexual health and desire",
+"ginecologia|gynaecology|48|patologia-mamaria-y-coordinacion-asistencial|breast-conditions-and-coordinated-care|Patología mamaria y coordinación asistencial|Breast conditions and coordinated care"
+],
+[
+"ginecologia|gynaecology|49|sofocos-y-sintomas-vasomotores|hot-flushes-and-vasomotor-symptoms|Sofocos y síntomas vasomotores|Hot flushes and vasomotor symptoms",
+"ginecologia|gynaecology|50|terapia-hormonal-de-la-menopausia|menopausal-hormone-therapy|Terapia hormonal de la menopausia|Menopausal hormone therapy",
+"ginecologia|gynaecology|51|menopausia-precoz-y-quirurgica|early-and-surgical-menopause|Menopausia precoz y quirúrgica|Early and surgical menopause",
+"ginecologia|gynaecology|52|salud-cardiovascular-de-la-mujer-tras-la-menopausia|womens-heart-health-after-menopause|Salud cardiovascular de la mujer tras la menopausia|Women's heart health after menopause"
+],
+[
+"ginecologia|gynaecology|53|sueno-animo-y-memoria-en-la-menopausia|sleep-mood-and-memory-in-menopause|Sueño, ánimo y memoria en la menopausia|Sleep, mood and memory in menopause",
+"ginecologia|gynaecology|54|cancer-de-mama|breast-cancer|Cáncer de mama|Breast cancer",
+"ginecologia|gynaecology|55|cribado-del-cancer-de-mama|breast-cancer-screening|Cribado del cáncer de mama|Breast cancer screening",
+"ginecologia|gynaecology|56|dolor-mamario|breast-pain|Dolor mamario|Breast pain"
+],
+[
+"ginecologia|gynaecology|57|bultos-benignos-de-mama-y-fibroadenoma|benign-breast-lumps-and-fibroadenoma|Bultos benignos de mama y fibroadenoma|Benign breast lumps and fibroadenoma",
+"ginecologia|gynaecology|58|secrecion-por-el-pezon|nipple-discharge|Secreción por el pezón|Nipple discharge",
+"ginecologia|gynaecology|59|sarcomas-uterinos|uterine-sarcomas|Sarcomas uterinos|Uterine sarcomas",
+"ginecologia|gynaecology|60|tumores-borderline-de-ovario|borderline-ovarian-tumours|Tumores borderline de ovario|Borderline ovarian tumours"
+],
+[
+"ginecologia|gynaecology|61|sindrome-de-lynch-y-cancer-de-endometrio|lynch-syndrome-and-endometrial-cancer|Síndrome de Lynch y cáncer de endometrio|Lynch syndrome and endometrial cancer",
+"ginecologia|gynaecology|62|ciclo-menstrual-normal|the-normal-menstrual-cycle|Ciclo menstrual normal|The normal menstrual cycle",
+"ginecologia|gynaecology|63|sangrado-despues-de-la-menopausia|postmenopausal-bleeding|Sangrado después de la menopausia|Postmenopausal bleeding",
+"ginecologia|gynaecology|64|hiperprolactinemia|hyperprolactinaemia|Hiperprolactinemia|Hyperprolactinaemia"
+],
+[
+"ginecologia|gynaecology|65|hirsutismo|hirsutism|Hirsutismo|Hirsutism",
+"ginecologia|gynaecology|66|clamidia|chlamydia|Clamidia|Chlamydia",
+"ginecologia|gynaecology|67|gonorrea|gonorrhoea|Gonorrea|Gonorrhoea",
+"ginecologia|gynaecology|68|sifilis|syphilis|Sífilis|Syphilis"
+],
+[
+"ginecologia|gynaecology|69|herpes-genital|genital-herpes|Herpes genital|Genital herpes",
+"ginecologia|gynaecology|70|infeccion-urinaria-en-la-mujer|urinary-tract-infection-in-women|Infección urinaria en la mujer|Urinary tract infection in women",
+"ginecologia|gynaecology|71|mutilacion-genital-femenina|female-genital-mutilation|Mutilación genital femenina|Female genital mutilation",
+"ginecologia|gynaecology|72|salud-ginecologica-de-las-personas-trans|gynaecological-care-for-trans-people|Salud ginecológica de las personas trans|Gynaecological care for trans people"
+],
+[
+"obstetricia|obstetrics|01|consulta-preconcepcional|preconception-care|Consulta preconcepcional|Preconception care",
+"obstetricia|obstetrics|02|adaptaciones-fisiologicas-del-embarazo|physiological-changes-in-pregnancy|Adaptaciones fisiológicas del embarazo|Physiological changes in pregnancy",
+"obstetricia|obstetrics|03|primera-visita-prenatal|first-antenatal-visit|Primera visita prenatal|First antenatal visit",
+"obstetricia|obstetrics|04|seguimiento-por-trimestres|trimester-based-antenatal-care|Seguimiento por trimestres|Trimester-based antenatal care"
+],
+[
+"obstetricia|obstetrics|05|nutricion-y-suplementacion-en-el-embarazo|nutrition-and-supplementation-in-pregnancy|Nutrición y suplementación en el embarazo|Nutrition and supplementation in pregnancy",
+"obstetricia|obstetrics|06|vacunacion-durante-el-embarazo|vaccination-during-pregnancy|Vacunación durante el embarazo|Vaccination during pregnancy",
+"obstetricia|obstetrics|07|actividad-fisica-y-trabajo|physical-activity-and-work|Actividad física y trabajo|Physical activity and work",
+"obstetricia|obstetrics|08|medicamentos-y-exposiciones-en-el-embarazo|medicines-and-exposures-in-pregnancy|Medicamentos y exposiciones en el embarazo|Medicines and exposures in pregnancy"
+],
+[
+"obstetricia|obstetrics|09|cribado-de-aneuploidias|aneuploidy-screening|Cribado de aneuploidías|Aneuploidy screening",
+"obstetricia|obstetrics|10|adn-fetal-libre-circulante|cell-free-dna-screening|ADN fetal libre circulante|Cell-free DNA screening",
+"obstetricia|obstetrics|11|ecografia-morfologica|fetal-anomaly-scan|Ecografía morfológica|Fetal anomaly scan",
+"obstetricia|obstetrics|12|anomalias-congenitas|congenital-anomalies|Anomalías congénitas|Congenital anomalies"
+],
+[
+"obstetricia|obstetrics|13|restriccion-del-crecimiento-fetal|fetal-growth-restriction|Restricción del crecimiento fetal|Fetal growth restriction",
+"obstetricia|obstetrics|14|feto-grande-para-la-edad-gestacional|large-for-gestational-age-fetus|Feto grande para la edad gestacional|Large for gestational age fetus",
+"obstetricia|obstetrics|15|embarazo-multiple|multiple-pregnancy|Embarazo múltiple|Multiple pregnancy",
+"obstetricia|obstetrics|16|infecciones-congenitas|congenital-infections|Infecciones congénitas|Congenital infections"
+],
+[
+"obstetricia|obstetrics|17|hipertension-gestacional|gestational-hypertension|Hipertensión gestacional|Gestational hypertension",
+"obstetricia|obstetrics|18|preeclampsia-y-eclampsia|pre-eclampsia-and-eclampsia|Preeclampsia y eclampsia|Pre-eclampsia and eclampsia",
+"obstetricia|obstetrics|19|diabetes-gestacional|gestational-diabetes|Diabetes gestacional|Gestational diabetes",
+"obstetricia|obstetrics|20|hiperemesis-gravidica|hyperemesis-gravidarum|Hiperémesis gravídica|Hyperemesis gravidarum"
+],
+[
+"obstetricia|obstetrics|21|colestasis-intrahepatica-del-embarazo|intrahepatic-cholestasis-of-pregnancy|Colestasis intrahepática del embarazo|Intrahepatic cholestasis of pregnancy",
+"obstetricia|obstetrics|22|anemia-en-el-embarazo|anaemia-in-pregnancy|Anemia en el embarazo|Anaemia in pregnancy",
+"obstetricia|obstetrics|23|enfermedad-tromboembolica-en-el-embarazo|thromboembolic-disease-in-pregnancy|Enfermedad tromboembólica en el embarazo|Thromboembolic disease in pregnancy",
+"obstetricia|obstetrics|24|cardiopatia-y-embarazo|heart-disease-and-pregnancy|Cardiopatía y embarazo|Heart disease and pregnancy"
+],
+[
+"obstetricia|obstetrics|25|perdida-gestacional-temprana|early-pregnancy-loss|Pérdida gestacional temprana|Early pregnancy loss",
+"obstetricia|obstetrics|26|embarazo-ectopico|ectopic-pregnancy|Embarazo ectópico|Ectopic pregnancy",
+"obstetricia|obstetrics|27|enfermedad-trofoblastica-gestacional|gestational-trophoblastic-disease|Enfermedad trofoblástica gestacional|Gestational trophoblastic disease",
+"obstetricia|obstetrics|28|placenta-previa|placenta-praevia|Placenta previa|Placenta praevia"
+],
+[
+"obstetricia|obstetrics|29|espectro-de-acretismo-placentario|placenta-accreta-spectrum|Espectro de acretismo placentario|Placenta accreta spectrum",
+"obstetricia|obstetrics|30|desprendimiento-de-placenta|placental-abruption|Desprendimiento de placenta|Placental abruption",
+"obstetricia|obstetrics|31|rotura-prematura-de-membranas|prelabour-rupture-of-membranes|Rotura prematura de membranas|Prelabour rupture of membranes",
+"obstetricia|obstetrics|32|amenaza-de-parto-prematuro|threatened-preterm-labour|Amenaza de parto prematuro|Threatened preterm labour"
+],
+[
+"obstetricia|obstetrics|33|inicio-y-fases-del-parto|onset-and-stages-of-labour|Inicio y fases del parto|Onset and stages of labour",
+"obstetricia|obstetrics|34|induccion-del-parto|induction-of-labour|Inducción del parto|Induction of labour",
+"obstetricia|obstetrics|35|analgesia-y-acompanamiento|pain-relief-and-labour-support|Analgesia y acompañamiento|Pain relief and labour support",
+"obstetricia|obstetrics|36|monitorizacion-fetal-intraparto|intrapartum-fetal-monitoring|Monitorización fetal intraparto|Intrapartum fetal monitoring"
+],
+[
+"obstetricia|obstetrics|37|distocia-de-progresion|labour-dystocia|Distocia de progresión|Labour dystocia",
+"obstetricia|obstetrics|38|parto-vaginal-instrumental|assisted-vaginal-birth|Parto vaginal instrumental|Assisted vaginal birth",
+"obstetricia|obstetrics|39|cesarea|caesarean-birth|Cesárea|Caesarean birth",
+"obstetricia|obstetrics|40|parto-vaginal-despues-de-cesarea|vaginal-birth-after-caesarean|Parto vaginal después de cesárea|Vaginal birth after caesarean"
+],
+[
+"obstetricia|obstetrics|41|hemorragia-posparto|postpartum-haemorrhage|Hemorragia posparto|Postpartum haemorrhage",
+"obstetricia|obstetrics|42|infeccion-puerperal-y-sepsis-materna|puerperal-infection-and-maternal-sepsis|Infección puerperal y sepsis materna|Puerperal infection and maternal sepsis",
+"obstetricia|obstetrics|43|recuperacion-tras-el-parto|postpartum-recovery|Recuperación tras el parto|Postpartum recovery",
+"obstetricia|obstetrics|44|lactancia-materna|breastfeeding|Lactancia materna|Breastfeeding"
+],
+[
+"obstetricia|obstetrics|45|mastitis-durante-la-lactancia|lactational-mastitis|Mastitis durante la lactancia|Lactational mastitis",
+"obstetricia|obstetrics|46|salud-mental-perinatal|perinatal-mental-health|Salud mental perinatal|Perinatal mental health",
+"obstetricia|obstetrics|47|perdida-perinatal-y-acompanamiento|perinatal-loss-and-bereavement-care|Pérdida perinatal y acompañamiento|Perinatal loss and bereavement care",
+"obstetricia|obstetrics|48|seguimiento-posparto-de-complicaciones-del-embarazo|postpartum-follow-up-of-pregnancy-complications|Seguimiento posparto de complicaciones del embarazo|Postpartum follow-up of pregnancy complications"
+],
+[
+"obstetricia|obstetrics|49|estreptococo-del-grupo-b|group-b-streptococcus|Estreptococo del grupo B|Group B streptococcus",
+"obstetricia|obstetrics|50|incompatibilidad-rh|rhesus-disease|Incompatibilidad Rh|Rhesus disease",
+"obstetricia|obstetrics|51|tiroides-y-embarazo|thyroid-disease-in-pregnancy|Tiroides y embarazo|Thyroid disease in pregnancy",
+"obstetricia|obstetrics|52|presentacion-de-nalgas-y-version-externa|breech-presentation-and-external-cephalic-version|Presentación de nalgas y versión externa|Breech presentation and external cephalic version"
+],
+[
+"obstetricia|obstetrics|53|muerte-fetal-anteparto|stillbirth|Muerte fetal anteparto|Stillbirth",
+"obstetricia|obstetrics|54|cancer-y-embarazo|cancer-in-pregnancy|Cáncer y embarazo|Cancer in pregnancy",
+"obstetricia|obstetrics|55|mortalidad-materna|maternal-mortality|Mortalidad materna|Maternal mortality"
+],
+[
+"salud-reproductiva|reproductive-health|01|anticoncepcion-hormonal-combinada|combined-hormonal-contraception|Anticoncepción hormonal combinada|Combined hormonal contraception",
+"salud-reproductiva|reproductive-health|02|anticoncepcion-solo-con-progestagenos|progestogen-only-contraception|Anticoncepción solo con progestágenos|Progestogen-only contraception",
+"salud-reproductiva|reproductive-health|03|dispositivos-intrauterinos|intrauterine-devices|Dispositivos intrauterinos|Intrauterine devices",
+"salud-reproductiva|reproductive-health|04|implantes-anticonceptivos|contraceptive-implants|Implantes anticonceptivos|Contraceptive implants"
+],
+[
+"salud-reproductiva|reproductive-health|05|anticoncepcion-de-urgencia|emergency-contraception|Anticoncepción de urgencia|Emergency contraception",
+"salud-reproductiva|reproductive-health|06|metodos-de-barrera|barrier-methods|Métodos de barrera|Barrier methods",
+"salud-reproductiva|reproductive-health|07|anticoncepcion-definitiva|permanent-contraception|Anticoncepción definitiva|Permanent contraception",
+"salud-reproductiva|reproductive-health|08|interrupcion-del-embarazo-y-atencion-posterior|abortion-and-post-abortion-care|Interrupción del embarazo y atención posterior|Abortion and post-abortion care"
+],
+[
+"salud-reproductiva|reproductive-health|09|estudio-de-infertilidad|infertility-assessment|Estudio de infertilidad|Infertility assessment",
+"salud-reproductiva|reproductive-health|10|reserva-ovarica|ovarian-reserve|Reserva ovárica|Ovarian reserve",
+"salud-reproductiva|reproductive-health|11|trastornos-de-la-ovulacion|ovulatory-disorders|Trastornos de la ovulación|Ovulatory disorders",
+"salud-reproductiva|reproductive-health|12|factor-tubarico|tubal-factor-infertility|Factor tubárico|Tubal factor infertility"
+],
+[
+"salud-reproductiva|reproductive-health|13|factor-masculino-y-coordinacion-con-andrologia|male-factor-infertility-and-andrology|Factor masculino y coordinación con andrología|Male factor infertility and andrology",
+"salud-reproductiva|reproductive-health|14|inseminacion-intrauterina|intrauterine-insemination|Inseminación intrauterina|Intrauterine insemination",
+"salud-reproductiva|reproductive-health|15|fecundacion-in-vitro-e-icsi|in-vitro-fertilisation-and-icsi|Fecundación in vitro e ICSI|In vitro fertilisation and ICSI",
+"salud-reproductiva|reproductive-health|16|preservacion-de-la-fertilidad|fertility-preservation|Preservación de la fertilidad|Fertility preservation"
+],
+[
+"salud-reproductiva|reproductive-health|17|perdida-gestacional-recurrente|recurrent-pregnancy-loss|Pérdida gestacional recurrente|Recurrent pregnancy loss",
+"salud-reproductiva|reproductive-health|18|consejo-genetico-reproductivo|reproductive-genetic-counselling|Consejo genético reproductivo|Reproductive genetic counselling",
+"salud-reproductiva|reproductive-health|19|estudio-genetico-preimplantacional|preimplantation-genetic-testing|Estudio genético preimplantacional|Preimplantation genetic testing",
+"salud-reproductiva|reproductive-health|20|donacion-de-gametos|gamete-donation|Donación de gametos|Gamete donation"
+],
+[
+"salud-reproductiva|reproductive-health|21|sindrome-de-hiperestimulacion-ovarica|ovarian-hyperstimulation-syndrome|Síndrome de hiperestimulación ovárica|Ovarian hyperstimulation syndrome",
+"salud-reproductiva|reproductive-health|22|fertilidad-y-endometriosis|fertility-and-endometriosis|Fertilidad y endometriosis|Fertility and endometriosis",
+"salud-reproductiva|reproductive-health|23|oncofertilidad|oncofertility|Oncofertilidad|Oncofertility",
+"salud-reproductiva|reproductive-health|24|apoyo-emocional-en-reproduccion|emotional-support-in-fertility-care|Apoyo emocional en reproducción|Emotional support in fertility care"
+],
+[
+"salud-reproductiva|reproductive-health|25|como-elegir-un-anticonceptivo|choosing-contraception|Cómo elegir un anticonceptivo|Choosing contraception",
+"salud-reproductiva|reproductive-health|26|inyeccion-anticonceptiva|contraceptive-injection|Inyección anticonceptiva|Contraceptive injection",
+"salud-reproductiva|reproductive-health|27|metodos-basados-en-el-conocimiento-de-la-fertilidad|fertility-awareness-methods|Métodos basados en el conocimiento de la fertilidad|Fertility awareness methods",
+"salud-reproductiva|reproductive-health|28|anticoncepcion-y-riesgo-de-trombosis|contraception-and-blood-clot-risk|Anticoncepción y riesgo de trombosis|Contraception and blood clot risk"
+],
+[
+"salud-reproductiva|reproductive-health|29|infertilidad-cuando-consultar|infertility-when-to-seek-help|Infertilidad: cuándo consultar|Infertility: when to seek help",
+"salud-reproductiva|reproductive-health|30|vitrificacion-de-ovulos|egg-freezing|Vitrificación de óvulos|Egg freezing",
+"salud-reproductiva|reproductive-health|31|reproduccion-asistida-en-espana-ley-y-acceso|assisted-reproduction-in-spain-law-and-access|Reproducción asistida en España: ley y acceso|Assisted reproduction in Spain: law and access"
+],
+[
+"atencion-integral|comprehensive-care|01|vacunacion-frente-al-vph|hpv-vaccination|Vacunación frente al VPH|HPV vaccination",
+"atencion-integral|comprehensive-care|02|prevencion-de-infecciones-de-transmision-sexual|sexually-transmitted-infection-prevention|Prevención de infecciones de transmisión sexual|Sexually transmitted infection prevention",
+"atencion-integral|comprehensive-care|03|atencion-informada-por-el-trauma|trauma-informed-care|Atención informada por el trauma|Trauma-informed care",
+"atencion-integral|comprehensive-care|04|consentimiento-en-la-exploracion|consent-for-examination|Consentimiento en la exploración|Consent for examination"
+],
+[
+"atencion-integral|comprehensive-care|05|violencia-de-pareja-y-salud|intimate-partner-violence-and-health|Violencia de pareja y salud|Intimate partner violence and health",
+"atencion-integral|comprehensive-care|06|accesibilidad-y-discapacidad|accessibility-and-disability|Accesibilidad y discapacidad|Accessibility and disability",
+"atencion-integral|comprehensive-care|07|diversidad-y-atencion-respetuosa|diversity-and-respectful-care|Diversidad y atención respetuosa|Diversity and respectful care",
+"atencion-integral|comprehensive-care|08|coordinacion-con-atencion-primaria|coordination-with-primary-care|Coordinación con atención primaria|Coordination with primary care"
+],
+[
+"atencion-integral|comprehensive-care|09|cirugia-minimamente-invasiva|minimally-invasive-surgery|Cirugía mínimamente invasiva|Minimally invasive surgery",
+"atencion-integral|comprehensive-care|10|histeroscopia-quirurgica|operative-hysteroscopy|Histeroscopia quirúrgica|Operative hysteroscopy",
+"atencion-integral|comprehensive-care|11|laparoscopia-ginecologica|gynaecological-laparoscopy|Laparoscopia ginecológica|Gynaecological laparoscopy",
+"atencion-integral|comprehensive-care|12|histerectomia|hysterectomy|Histerectomía|Hysterectomy"
+],
+[
+"atencion-integral|comprehensive-care|13|cirugia-conservadora-de-la-fertilidad|fertility-sparing-surgery|Cirugía conservadora de la fertilidad|Fertility-sparing surgery",
+"atencion-integral|comprehensive-care|14|recuperacion-mejorada-tras-cirugia|enhanced-recovery-after-surgery|Recuperación mejorada tras cirugía|Enhanced recovery after surgery",
+"atencion-integral|comprehensive-care|15|complicaciones-posoperatorias|postoperative-complications|Complicaciones posoperatorias|Postoperative complications",
+"atencion-integral|comprehensive-care|16|rehabilitacion-del-suelo-pelvico|pelvic-floor-rehabilitation|Rehabilitación del suelo pélvico|Pelvic floor rehabilitation"
+],
+[
+"atencion-integral|comprehensive-care|17|anatomia-pelvica|pelvic-anatomy|Anatomía pélvica|Pelvic anatomy",
+"atencion-integral|comprehensive-care|18|embriologia-y-desarrollo-fetal|embryology-and-fetal-development|Embriología y desarrollo fetal|Embryology and fetal development",
+"atencion-integral|comprehensive-care|19|farmacologia-en-ginecologia-y-obstetricia|obstetric-and-gynaecological-pharmacology|Farmacología en ginecología y obstetricia|Obstetric and gynaecological pharmacology",
+"atencion-integral|comprehensive-care|20|lectura-critica-de-guias|critical-appraisal-of-guidelines|Lectura crítica de guías|Critical appraisal of guidelines"
+],
+[
+"atencion-integral|comprehensive-care|21|decision-compartida|shared-decision-making|Decisión compartida|Shared decision-making",
+"atencion-integral|comprehensive-care|22|seguridad-materna|maternal-safety|Seguridad materna|Maternal safety",
+"atencion-integral|comprehensive-care|23|investigacion-y-ensayos-clinicos|research-and-clinical-trials|Investigación y ensayos clínicos|Research and clinical trials",
+"atencion-integral|comprehensive-care|24|casos-clinicos-y-autoevaluacion|clinical-cases-and-self-assessment|Casos clínicos y autoevaluación|Clinical cases and self-assessment"
+],
+[
+"pruebas|tests|01|exploracion-ginecologica|gynaecological-examination|Exploración ginecológica|Gynaecological examination",
+"pruebas|tests|02|ecografia-transvaginal|transvaginal-ultrasound|Ecografía transvaginal|Transvaginal ultrasound",
+"pruebas|tests|03|ecografia-pelvica-abdominal|transabdominal-pelvic-ultrasound|Ecografía pélvica abdominal|Transabdominal pelvic ultrasound",
+"pruebas|tests|04|citologia-cervical-y-prueba-de-vph|cervical-cytology-and-hpv-testing|Citología cervical y prueba de VPH|Cervical cytology and HPV testing",
+"pruebas|tests|05|colposcopia|colposcopy|Colposcopia|Colposcopy"
+],
+[
+"pruebas|tests|06|biopsia-endometrial|endometrial-biopsy|Biopsia endometrial|Endometrial biopsy",
+"pruebas|tests|07|histeroscopia-diagnostica|diagnostic-hysteroscopy|Histeroscopia diagnóstica|Diagnostic hysteroscopy",
+"pruebas|tests|08|estudio-hormonal|hormone-testing|Estudio hormonal|Hormone testing",
+"pruebas|tests|09|estudio-de-permeabilidad-tubarica|tubal-patency-testing|Estudio de permeabilidad tubárica|Tubal patency testing",
+"pruebas|tests|10|seminograma|semen-analysis|Seminograma|Semen analysis"
+],
+[
+"pruebas|tests|11|ecografia-obstetrica-del-primer-trimestre|first-trimester-ultrasound|Ecografía obstétrica del primer trimestre|First-trimester ultrasound",
+"pruebas|tests|12|ecografia-morfologica-fetal|fetal-anomaly-ultrasound|Ecografía morfológica fetal|Fetal anomaly ultrasound",
+"pruebas|tests|13|doppler-obstetrico|obstetric-doppler-ultrasound|Doppler obstétrico|Obstetric Doppler ultrasound",
+"pruebas|tests|14|cribado-prenatal-con-adn-libre|cell-free-dna-prenatal-screening|Cribado prenatal con ADN libre|Cell-free DNA prenatal screening",
+"pruebas|tests|15|biopsia-corial|chorionic-villus-sampling|Biopsia corial|Chorionic villus sampling"
+],
+[
+"pruebas|tests|16|amniocentesis|amniocentesis|Amniocentesis|Amniocentesis",
+"pruebas|tests|17|cribado-de-diabetes-gestacional|gestational-diabetes-screening|Cribado de diabetes gestacional|Gestational diabetes screening",
+"pruebas|tests|18|cardiotocografia|cardiotocography|Cardiotocografía|Cardiotocography",
+"pruebas|tests|19|estudio-microbiologico-vaginal|vaginal-microbiological-testing|Estudio microbiológico vaginal|Vaginal microbiological testing",
+"pruebas|tests|20|resonancia-magnetica-pelvica-y-fetal|pelvic-and-fetal-mri|Resonancia magnética pélvica y fetal|Pelvic and fetal MRI"
+],
+[
+"pruebas|tests|21|beta-hcg|beta-hcg|Beta-hCG|Beta-hCG",
+"pruebas|tests|22|marcador-ca-125|ca-125-blood-test|Marcador CA-125|CA-125 blood test",
+"pruebas|tests|23|mamografia-y-ecografia-mamaria|mammogram-and-breast-ultrasound|Mamografía y ecografía mamaria|Mammogram and breast ultrasound"
+],
+[
+"tratamientos|treatments|01|tratamiento-del-sangrado-uterino|treatment-of-uterine-bleeding|Tratamiento del sangrado uterino|Treatment of uterine bleeding",
+"tratamientos|treatments|02|tratamientos-hormonales|hormonal-treatments|Tratamientos hormonales|Hormonal treatments",
+"tratamientos|treatments|03|tratamiento-medico-de-la-endometriosis|medical-treatment-of-endometriosis|Tratamiento médico de la endometriosis|Medical treatment of endometriosis",
+"tratamientos|treatments|04|tratamiento-de-infecciones-ginecologicas|treatment-of-gynaecological-infections|Tratamiento de infecciones ginecológicas|Treatment of gynaecological infections",
+"tratamientos|treatments|05|tratamientos-para-la-menopausia|menopause-treatments|Tratamientos para la menopausia|Menopause treatments"
+],
+[
+"tratamientos|treatments|06|pesarios-y-rehabilitacion-pelvica|pessaries-and-pelvic-rehabilitation|Pesarios y rehabilitación pélvica|Pessaries and pelvic rehabilitation",
+"tratamientos|treatments|07|cirugia-de-miomas|fibroid-surgery|Cirugía de miomas|Fibroid surgery",
+"tratamientos|treatments|08|cirugia-ginecologica-oncologica|gynaecological-cancer-surgery|Cirugía ginecológica oncológica|Gynaecological cancer surgery",
+"tratamientos|treatments|09|tratamiento-sistemico-del-cancer-ginecologico|systemic-treatment-of-gynaecological-cancer|Tratamiento sistémico del cáncer ginecológico|Systemic treatment of gynaecological cancer",
+"tratamientos|treatments|10|estimulacion-ovarica|ovarian-stimulation|Estimulación ovárica|Ovarian stimulation"
+],
+[
+"tratamientos|treatments|11|reproduccion-asistida|assisted-reproduction|Reproducción asistida|Assisted reproduction",
+"tratamientos|treatments|12|anticoncepcion-individualizada|individualised-contraception|Anticoncepción individualizada|Individualised contraception",
+"tratamientos|treatments|13|prevencion-y-tratamiento-de-complicaciones-hipertensivas|prevention-and-treatment-of-hypertensive-complications|Prevención y tratamiento de complicaciones hipertensivas|Prevention and treatment of hypertensive complications",
+"tratamientos|treatments|14|tratamiento-de-la-diabetes-gestacional|gestational-diabetes-treatment|Tratamiento de la diabetes gestacional|Gestational diabetes treatment",
+"tratamientos|treatments|15|corticoides-antenatales|antenatal-corticosteroids|Corticoides antenatales|Antenatal corticosteroids"
+],
+[
+"tratamientos|treatments|16|tocolisis-en-situaciones-seleccionadas|tocolysis-in-selected-circumstances|Tocolisis en situaciones seleccionadas|Tocolysis in selected circumstances",
+"tratamientos|treatments|17|induccion-y-conduccion-del-parto|induction-and-augmentation-of-labour|Inducción y conducción del parto|Induction and augmentation of labour",
+"tratamientos|treatments|18|analgesia-obstetrica|obstetric-analgesia|Analgesia obstétrica|Obstetric analgesia",
+"tratamientos|treatments|19|tratamiento-de-la-hemorragia-posparto|postpartum-haemorrhage-treatment|Tratamiento de la hemorragia posparto|Postpartum haemorrhage treatment",
+"tratamientos|treatments|20|apoyo-a-la-lactancia-y-recuperacion-posparto|breastfeeding-support-and-postpartum-recovery|Apoyo a la lactancia y recuperación posparto|Breastfeeding support and postpartum recovery"
+],
+[
+"tratamientos|treatments|21|ablacion-endometrial|endometrial-ablation|Ablación endometrial|Endometrial ablation",
+"tratamientos|treatments|22|conizacion|cone-biopsy|Conización|Cone biopsy (LLETZ)",
+"tratamientos|treatments|23|embolizacion-de-miomas|uterine-fibroid-embolisation|Embolización de miomas|Uterine fibroid embolisation",
+"tratamientos|treatments|24|legrado-y-aspiracion-uterina|uterine-evacuation|Legrado y aspiración uterina|Uterine evacuation",
+"tratamientos|treatments|25|cirugia-robotica-en-ginecologia|robotic-surgery-in-gynaecology|Cirugía robótica en ginecología|Robotic surgery in gynaecology"
+],
+[
+"tratamientos|treatments|26|laser-vaginal-que-dice-la-evidencia|vaginal-laser-what-the-evidence-says|Láser vaginal: qué dice la evidencia|Vaginal laser: what the evidence says"
+],
+[
+"farmacos|drugs|01|anticonceptivos-hormonales|hormonal-contraceptives|Anticonceptivos hormonales|Hormonal contraceptives",
+"farmacos|drugs|02|estrogenos-y-progestagenos-en-la-menopausia|oestrogens-and-progestogens-in-menopause|Estrógenos y progestágenos en la menopausia|Oestrogens and progestogens in menopause",
+"farmacos|drugs|03|tibolona|tibolone|Tibolona|Tibolone",
+"farmacos|drugs|04|fezolinetant-y-elinzanetant|fezolinetant-and-elinzanetant|Fezolinetant y elinzanetant|Fezolinetant and elinzanetant",
+"farmacos|drugs|05|ospemifeno-y-prasterona|ospemifene-and-prasterone|Ospemifeno y prasterona|Ospemifene and prasterone"
+],
+[
+"farmacos|drugs|06|analogos-de-la-gnrh-y-relugolix|gnrh-analogues-and-relugolix|Análogos de la GnRH y relugolix|GnRH analogues and relugolix",
+"farmacos|drugs|07|dienogest|dienogest|Dienogest|Dienogest",
+"farmacos|drugs|08|acido-tranexamico|tranexamic-acid|Ácido tranexámico|Tranexamic acid",
+"farmacos|drugs|09|letrozol-y-citrato-de-clomifeno|letrozole-and-clomifene|Letrozol y citrato de clomifeno|Letrozole and clomifene",
+"farmacos|drugs|10|gonadotropinas|gonadotrophins|Gonadotropinas|Gonadotrophins"
+],
+[
+"farmacos|drugs|11|oxitocina-y-carbetocina|oxytocin-and-carbetocin|Oxitocina y carbetocina|Oxytocin and carbetocin",
+"farmacos|drugs|12|misoprostol-y-mifepristona|misoprostol-and-mifepristone|Misoprostol y mifepristona|Misoprostol and mifepristone",
+"farmacos|drugs|13|sulfato-de-magnesio|magnesium-sulfate|Sulfato de magnesio|Magnesium sulfate",
+"farmacos|drugs|14|aspirina-para-prevenir-la-preeclampsia|aspirin-to-prevent-pre-eclampsia|Aspirina para prevenir la preeclampsia|Aspirin to prevent pre-eclampsia",
+"farmacos|drugs|15|progesterona-en-el-embarazo|progesterone-in-pregnancy|Progesterona en el embarazo|Progesterone in pregnancy"
+],
+[
+"farmacos|drugs|16|inhibidores-de-parp|parp-inhibitors|Inhibidores de PARP|PARP inhibitors",
+"farmacos|drugs|17|tamoxifeno-e-inhibidores-de-la-aromatasa|tamoxifen-and-aromatase-inhibitors|Tamoxifeno e inhibidores de la aromatasa|Tamoxifen and aromatase inhibitors"
+],
+[
+"guias|guidelines|01|sego-y-sus-protocolos|sego|SEGO y sus protocolos|SEGO (Spanish Society of Gynaecology and Obstetrics)",
+"guias|guidelines|02|acog|acog|ACOG|ACOG",
+"guias|guidelines|03|rcog-green-top-guidelines|rcog-green-top-guidelines|RCOG Green-top Guidelines|RCOG Green-top Guidelines",
+"guias|guidelines|04|figo|figo|FIGO|FIGO",
+"guias|guidelines|05|guias-nice-de-salud-de-la-mujer|nice-guidelines-on-womens-health|Guías NICE de salud de la mujer|NICE guidelines on women's health"
+],
+[
+"guias|guidelines|06|recomendaciones-de-la-oms-sobre-embarazo-y-parto|who-recommendations-on-pregnancy-and-childbirth|Recomendaciones de la OMS sobre embarazo y parto|WHO recommendations on pregnancy and childbirth",
+"guias|guidelines|07|eshre|eshre|ESHRE (fertilidad)|ESHRE (fertility)",
+"guias|guidelines|08|esgo|esgo|ESGO (oncología ginecológica)|ESGO (gynaecological oncology)",
+"guias|guidelines|09|estrategia-de-atencion-al-parto-normal|spains-normal-birth-care-strategy|Estrategia de Atención al Parto Normal|Spain's Normal Birth Care Strategy",
+"guias|guidelines|10|cribados-poblacionales-del-cancer-en-espana|population-cancer-screening-in-spain|Cribados poblacionales del cáncer en España|Population cancer screening in Spain"
+],
+[
+"novedades|advances|01|vacuna-del-vph-en-dosis-unica|single-dose-hpv-vaccination|Vacuna del VPH en dosis única|Single-dose HPV vaccination",
+"novedades|advances|02|autotoma-para-el-cribado-del-vph|hpv-self-sampling|Autotoma para el cribado del VPH|HPV self-sampling",
+"novedades|advances|03|farmacos-no-hormonales-para-los-sofocos|non-hormonal-drugs-for-hot-flushes|Fármacos no hormonales para los sofocos|Non-hormonal drugs for hot flushes",
+"novedades|advances|04|nuevos-tratamientos-orales-para-miomas-y-endometriosis|new-oral-treatments-for-fibroids-and-endometriosis|Nuevos tratamientos orales para miomas y endometriosis|New oral treatments for fibroids and endometriosis",
+"novedades|advances|05|diagnostico-de-la-endometriosis-sin-cirugia|diagnosing-endometriosis-without-surgery|Diagnóstico de la endometriosis sin cirugía|Diagnosing endometriosis without surgery"
+],
+[
+"novedades|advances|06|cribado-de-preeclampsia-en-el-primer-trimestre|first-trimester-pre-eclampsia-screening|Cribado de preeclampsia en el primer trimestre|First-trimester pre-eclampsia screening",
+"novedades|advances|07|trasplante-de-utero|uterus-transplantation|Trasplante de útero|Uterus transplantation",
+"novedades|advances|08|inteligencia-artificial-en-ginecologia-y-obstetricia|artificial-intelligence-in-obstetrics-and-gynaecology|Inteligencia artificial en ginecología y obstetricia|Artificial intelligence in obstetrics and gynaecology"
+],
+[
+"historia|history|01|historia-de-la-ginecologia-y-la-obstetricia|history-of-obstetrics-and-gynaecology|Historia de la ginecología y la obstetricia|History of obstetrics and gynaecology",
+"historia|history|02|las-parteras-y-la-historia-de-la-matroneria|midwives-and-the-history-of-midwifery|Las parteras y la historia de la matronería|Midwives and the history of midwifery",
+"historia|history|03|historia-de-la-cesarea|history-of-caesarean-section|Historia de la cesárea|History of caesarean section",
+"historia|history|04|el-forceps-un-secreto-de-familia|the-forceps-a-family-secret|El fórceps: un secreto de familia|The forceps: a family secret",
+"historia|history|05|la-fiebre-puerperal-y-el-lavado-de-manos|puerperal-fever-and-handwashing|La fiebre puerperal y el lavado de manos|Puerperal fever and handwashing"
+],
+[
+"historia|history|06|la-anestesia-en-el-parto|anaesthesia-in-childbirth|La anestesia en el parto|Anaesthesia in childbirth",
+"historia|history|07|la-citologia-que-salvo-millones-de-vidas|the-smear-test-that-saved-millions-of-lives|La citología que salvó millones de vidas|The smear test that saved millions of lives",
+"historia|history|08|la-ecografia-obstetrica|obstetric-ultrasound|La ecografía obstétrica|Obstetric ultrasound",
+"historia|history|09|la-pildora-anticonceptiva|the-contraceptive-pill|La píldora anticonceptiva|The contraceptive pill",
+"historia|history|10|el-primer-bebe-probeta|the-first-ivf-baby|El primer bebé probeta|The first IVF baby"
+],
+[
+"historia|history|11|la-talidomida-y-los-farmacos-en-el-embarazo|thalidomide-and-medicines-in-pregnancy|La talidomida y los fármacos en el embarazo|Thalidomide and medicines in pregnancy",
+"historia|history|12|el-descenso-de-la-mortalidad-materna|the-fall-in-maternal-mortality|El descenso de la mortalidad materna|The fall in maternal mortality",
+"historia|history|13|el-vph-y-la-vacuna-contra-el-cancer-de-cuello-de-utero|hpv-and-the-cervical-cancer-vaccine|El VPH y la vacuna contra el cáncer de cuello de útero|HPV and the cervical cancer vaccine",
+"historia|history|14|la-terapia-hormonal-tras-el-estudio-whi|hormone-therapy-after-the-whi-study|La terapia hormonal tras el estudio WHI|Hormone therapy after the WHI study",
+"historia|history|15|historia-de-la-ginecologia-en-espana|history-of-obstetrics-and-gynaecology-in-spain|Historia de la ginecología en España|History of obstetrics and gynaecology in Spain"
+],
+[
+"personajes|people|01|soranos-de-efeso|soranus-of-ephesus|Soranos de Éfeso|Soranus of Ephesus",
+"personajes|people|02|trotula-de-salerno|trota-of-salerno|Trotula de Salerno|Trota of Salerno",
+"personajes|people|03|ambroise-pare|ambroise-pare|Ambroise Paré|Ambroise Paré",
+"personajes|people|04|la-familia-chamberlen-y-el-forceps|the-chamberlen-family-and-the-forceps|La familia Chamberlen y el fórceps|The Chamberlen family and the forceps",
+"personajes|people|05|ignaz-semmelweis|ignaz-semmelweis|Ignaz Semmelweis|Ignaz Semmelweis"
+],
+[
+"personajes|people|06|james-young-simpson|james-young-simpson|James Young Simpson|James Young Simpson",
+"personajes|people|07|j-marion-sims-y-las-mujeres-esclavizadas|j-marion-sims-and-the-enslaved-women|J. Marion Sims y las mujeres esclavizadas|J. Marion Sims and the enslaved women",
+"personajes|people|08|george-papanicolaou|george-papanicolaou|George Papanicolaou|George Papanicolaou",
+"personajes|people|09|virginia-apgar|virginia-apgar|Virginia Apgar|Virginia Apgar",
+"personajes|people|10|ian-donald|ian-donald|Ian Donald|Ian Donald"
+],
+[
+"personajes|people|11|margaret-sanger|margaret-sanger|Margaret Sanger|Margaret Sanger",
+"personajes|people|12|gregory-pincus-y-la-pildora|gregory-pincus-and-the-pill|Gregory Pincus y la píldora|Gregory Pincus and the pill",
+"personajes|people|13|patrick-steptoe-y-robert-edwards|patrick-steptoe-and-robert-edwards|Patrick Steptoe y Robert Edwards|Patrick Steptoe and Robert Edwards",
+"personajes|people|14|harald-zur-hausen|harald-zur-hausen|Harald zur Hausen|Harald zur Hausen",
+"personajes|people|15|catherine-hamlin|catherine-hamlin|Catherine Hamlin|Catherine Hamlin"
+],
+[
+"preguntas-frecuentes|faq|01|cada-cuanto-hay-que-ir-al-ginecologo|how-often-should-you-see-a-gynaecologist|¿Cada cuánto hay que ir al ginecólogo?|How often should you see a gynaecologist?",
+"preguntas-frecuentes|faq|02|es-normal-que-la-regla-duela-tanto|is-it-normal-for-periods-to-hurt-this-much|¿Es normal que la regla duela tanto?|Is it normal for periods to hurt this much?",
+"preguntas-frecuentes|faq|03|engorda-la-pildora|does-the-pill-make-you-gain-weight|¿Engorda la píldora?|Does the pill make you gain weight?",
+"preguntas-frecuentes|faq|04|hasta-que-edad-se-puede-tener-hijos|up-to-what-age-can-you-have-children|¿Hasta qué edad se puede tener hijos?|Up to what age can you have children?",
+"preguntas-frecuentes|faq|05|se-puede-hacer-ejercicio-en-el-embarazo|can-you-exercise-during-pregnancy|¿Se puede hacer ejercicio en el embarazo?|Can you exercise during pregnancy?"
+],
+[
+"preguntas-frecuentes|faq|06|la-terapia-hormonal-de-la-menopausia-produce-cancer|does-menopausal-hormone-therapy-cause-cancer|¿La terapia hormonal de la menopausia produce cáncer?|Does menopausal hormone therapy cause cancer?",
+"preguntas-frecuentes|faq|07|que-significa-un-vph-positivo|what-does-a-positive-hpv-test-mean|¿Qué significa un VPH positivo?|What does a positive HPV test mean?",
+"preguntas-frecuentes|faq|08|cuando-hay-que-ir-a-urgencias-en-el-embarazo|when-should-you-go-to-a-e-in-pregnancy|¿Cuándo hay que ir a urgencias en el embarazo?|When should you go to A&E in pregnancy?",
+"preguntas-frecuentes|faq|09|es-seguro-el-diu-si-no-he-tenido-hijos|is-an-iud-safe-if-you-have-never-given-birth|¿Es seguro el DIU si no he tenido hijos?|Is an IUD safe if you have never given birth?",
+"preguntas-frecuentes|faq|10|que-pruebas-se-hacen-antes-de-buscar-un-embarazo|what-tests-should-you-have-before-trying-for-a-baby|¿Qué pruebas se hacen antes de buscar un embarazo?|What tests should you have before trying for a baby?"
+],
+[
+"preguntas-frecuentes|faq|11|cuanto-se-tarda-en-recuperarse-de-una-cesarea|how-long-does-it-take-to-recover-from-a-caesarean|¿Cuánto se tarda en recuperarse de una cesárea?|How long does it take to recover from a caesarean?",
+"preguntas-frecuentes|faq|12|como-se-trabaja-como-ginecologo-o-matrona|how-do-you-become-a-gynaecologist-or-midwife|¿Cómo se trabaja como ginecólogo o matrona?|How do you become a gynaecologist or midwife?"
+]
+]

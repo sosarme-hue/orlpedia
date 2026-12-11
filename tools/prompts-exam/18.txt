@@ -1,0 +1,29 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 5 de Oralpedia (parte 2 de 4). Lee primero /home/user/oralpedia/tools/prompt-exam-oral.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/oralpedia/tools/exam/out/lote5/q2.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/boca-y-salud/18-el-fluor-beneficios-y-seguridad.md  → ref `boca-y-salud/el-fluor-beneficios-y-seguridad/`  → cat `boca-higiene`  (El flúor: beneficios y seguridad)
+- src/es/higiene-bucodental/12-cuidado-y-limpieza-de-las-protesis-removibles.md  → ref `higiene-bucodental/cuidado-y-limpieza-de-las-protesis-removibles/`  → cat `boca-higiene`  (Cuidado y limpieza de las prótesis removibles)
+- src/es/sintomas/12-dolor-o-chasquido-en-la-mandibula.md  → ref `sintomas/dolor-o-chasquido-en-la-mandibula/`  → cat `salud-general-urgencias`  (Dolor o chasquido en la mandíbula)
+- src/es/enfermedades/09-hipomineralizacion-incisivo-molar.md  → ref `enfermedades/hipomineralizacion-incisivo-molar/`  → cat `caries-pulpa`  (Hipomineralización incisivo-molar)
+- src/es/enfermedades/29-recesion-gingival.md  → ref `enfermedades/recesion-gingival/`  → cat `periodoncia-implantes`  (Recesión gingival)
+- src/es/enfermedades/49-manifestaciones-orales-del-vih.md  → ref `enfermedades/manifestaciones-orales-del-vih/`  → cat `mucosa-cancer`  (Manifestaciones orales del VIH)
+- src/es/enfermedades/69-osteomielitis-de-los-maxilares.md  → ref `enfermedades/osteomielitis-de-los-maxilares/`  → cat `mucosa-cancer`  (Osteomielitis de los maxilares)
+- src/es/enfermedades/89-prognatismo-y-clase-iii.md  → ref `enfermedades/prognatismo-y-clase-iii/`  → cat `ortodoncia-infantil`  (Prognatismo y clase III)
+- src/es/enfermedades/109-dolor-miofascial-masticatorio.md  → ref `enfermedades/dolor-miofascial-masticatorio/`  → cat `cirugia-atm`  (Dolor miofascial masticatorio)
+- src/es/boca-y-salud-general/08-enfermedades-autoinmunes-y-boca.md  → ref `boca-y-salud-general/enfermedades-autoinmunes-y-boca/`  → cat `salud-general-urgencias`  (Enfermedades autoinmunes y boca)
+- src/es/urgencias/04-angina-de-ludwig.md  → ref `urgencias/angina-de-ludwig/`  → cat `salud-general-urgencias`  (Angina de Ludwig)
+- src/es/pruebas/08-exploracion-de-la-atm-y-la-musculatura.md  → ref `pruebas/exploracion-de-la-atm-y-la-musculatura/`  → cat `pruebas-tratamientos-farmacos`  (Exploración de la ATM y la musculatura)
+- src/es/tratamientos/03-ionomero-de-vidrio-y-restauracion-atraumatica.md  → ref `tratamientos/ionomero-de-vidrio-y-restauracion-atraumatica/`  → cat `pruebas-tratamientos-farmacos`  (Ionómero de vidrio y restauración atraumática (ART))
+- src/es/tratamientos/23-elevacion-del-seno-maxilar.md  → ref `tratamientos/elevacion-del-seno-maxilar/`  → cat `pruebas-tratamientos-farmacos`  (Elevación del seno maxilar)
+- src/es/tratamientos/43-diseno-de-sonrisa-expectativas-y-limites.md  → ref `tratamientos/diseno-de-sonrisa-expectativas-y-limites/`  → cat `pruebas-tratamientos-farmacos`  (Diseño de sonrisa: expectativas y límites)
+- src/es/farmacos/12-clorhexidina.md  → ref `farmacos/clorhexidina/`  → cat `pruebas-tratamientos-farmacos`  (Clorhexidina)
+- src/es/guias/10-posicionamientos-sobre-osteonecrosis-de-los-maxilares.md  → ref `guias/posicionamientos-sobre-osteonecrosis-de-los-maxilares/`  → cat `guias-historia`  (Posicionamientos sobre osteonecrosis de los maxilares)
+- src/es/historia/02-el-gusano-dental-y-otras-creencias.md  → ref `historia/el-gusano-dental-y-otras-creencias/`  → cat `guias-historia`  (El gusano dental y otras creencias)
+- src/es/personajes/07-paul-revere-dentista.md  → ref `personajes/paul-revere-dentista/`  → cat `guias-historia`  (Paul Revere, dentista)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de higiene bucodental (nivel `hig`, con la cat indicada para la ficha): prevención, control de placa, técnicas de higiene, flúor y selladores, detección y criterios de derivación al dentista, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Antes de comprobar, si no existe /home/user/oralpedia/dist, ejecuta: cd /home/user/oralpedia && python3 build.py >/dev/null
+Comprueba con: cd /home/user/oralpedia && python3 tools/examenes/parse.py tools/exam/out/lote5 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

@@ -1,0 +1,6 @@
+{
+  "enzimas": {"files": ["Blausen 0699 PancreasAnatomy2.png"], "wiki": "Pancreatic enzymes (medication)", "q": "pancreas anatomy illustration", "unsplash": "capsules pills meal"},
+  "antibioticos": {"files": ["Antibiotics.jpg", "Clostridium difficile 01.png"], "wiki": "Antibiotic", "q": "antibiotic capsules tablets", "unsplash": "antibiotic capsules"},
+  "probioticos": {"files": ["Kefir in a glass.JPG", "Lactobacillus sp 01.png"], "wiki": "Probiotic", "q": "yogurt bowl fermented food", "unsplash": "yogurt bowl"},
+  "aine": {"files": ["Deep gastric ulcer.png"], "wiki": "Nonsteroidal anti-inflammatory drug", "q": "ibuprofen tablets blister", "unsplash": "painkiller tablets blister"}
+}

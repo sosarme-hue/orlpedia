@@ -1,0 +1,84 @@
+enferm-autolesiones-y-riesgo-de-su	Self-harm and suicide risk in adolescents
+enferm-trastornos-del-sueno-en-la-	Sleep disorders inren
+enferm-hipotonia	Hypotonia (floppy infant)
+enferm-distrofias-musculares	Muscular dystrophies
+enferm-atrofia-muscular-espinal	Spinal muscular atrophy
+enferm-trastornos-del-movimiento-e	Movement disorders inren
+enferm-trastorno-del-desarrollo-de	Developmental coordination disorder
+enferm-tics-y-sindrome-de-tourette	Tics and Tourette syndrome
+enferm-diabetes-tipo-1-en-la-infan	Type 1 diabetes inren
+enferm-talla-baja	Short stature
+enferm-pubertad-precoz-y-retrasada	Early and delayed puberty
+enferm-hipotiroidismo-congenito-y-	Congenital hypothyroidism and thyroid disease inren
+enferm-anemia-ferropenica	Iron deficiency anaemia
+enferm-drepanocitosis	Sickle cell disease
+enferm-purpura-trombocitopenica-in	Immune thrombocytopenia
+enferm-leucemia-en-la-infancia	Childhood leukaemia
+enferm-tumores-cerebrales-infantil	Childhood brain tumours
+enferm-neuroblastoma-y-tumor-de-wi	Neuroblastoma and Wilms tumour
+enferm-hipertiroidismo-en-la-infan	Hyperthyroidism inren
+enferm-insuficiencia-suprarrenal	Adrenal insufficiency
+enferm-hiperplasia-suprarrenal-con	Congenital adrenal hyperplasia
+enferm-errores-innatos-del-metabol	Inborn errors of metabolism
+enferm-raquitismo	Rickets
+enferm-hemofilia	Haemophilia
+enferm-linfoma-infantil	Childhood lymphoma
+enferm-seguimiento-de-los-superviv	Long-term follow-up ofhood cancer survivors
+enferm-dermatitis-atopica	Atopic eczema
+enferm-dermatitis-del-panal	Nappy rash
+enferm-costra-lactea-y-dermatitis-	Cradle cap and seborrhoeic dermatitis
+enferm-urticaria	Urticaria (hives)
+enferm-hemangiomas-infantiles	Infantile haemangiomas
+enferm-cojera-en-el-nino	Limping
+enferm-dolores-de-crecimiento	Growing pains
+enferm-escoliosis	Scoliosis
+enferm-pie-plano-y-alteraciones-de	Flat feet and gait variations
+enferm-artritis-idiopatica-juvenil	Juvenile idiopathic arthritis
+enferm-purpura-de-schonlein-henoch	Henoch-Schönlein purpura (IgA vasculitis)
+enferm-estrabismo-y-ambliopia	Squint and lazy eye
+enferm-hipoacusia-infantil	Hearing loss inren
+enferm-enfermedades-raras-en-pedia	Rare diseases inren
+enferm-el-nino-con-enfermedad-cron	Children with long-term conditions and paediatric palliative care
+enferm-molusco-contagioso	Molluscum contagiosum
+enferm-escabiosis	Scabies
+enferm-psoriasis-infantil	Childhood psoriasis
+enferm-lupus-pediatrico	Childhood lupus
+enferm-artritis-septica-y-osteomie	Septic arthritis and osteomyelitis
+enferm-errores-de-refraccion	Refractive errors
+urgenc-signos-de-alarma-en-el-nino	Red flags in the unwell
+urgenc-reanimacion-cardiopulmonar-	Paediatric CPR
+urgenc-atragantamiento-y-cuerpo-ex	Choking and foreign bodies
+urgenc-crisis-de-asma	Asthma attack
+urgenc-dificultad-respiratoria	Breathing difficulty
+urgenc-convulsion-en-urgencias	Seizure emergencies
+urgenc-traumatismo-craneal	Head injury
+urgenc-intoxicaciones-en-la-infanc	Poisoning inren
+urgenc-quemaduras	Burns and scalds
+urgenc-ahogamiento	Drowning
+urgenc-heridas-mordeduras-y-picadu	Cuts, bites and stings
+urgenc-fracturas-y-esguinces	Fractures and sprains
+urgenc-sepsis-en-la-infancia	Sepsis inren
+urgenc-cetoacidosis-diabetica	Diabetic ketoacidosis
+urgenc-episodio-breve-resuelto-ine	Brief resolved unexplained event (BRUE)
+urgenc-dolor-en-el-nino-valoracion	Pain inren: assessment and relief
+urgenc-abdomen-agudo	Acute abdomen
+urgenc-shock-pediatrico	Shock inren
+urgenc-cuidados-intensivos-pediatr	Paediatric intensive care
+prueba-exploracion-fisica-del-nino	Examining a
+prueba-analisis-de-sangre-en-la-in	Blood tests inren
+prueba-analisis-de-orina-y-urocult	Urine tests and culture
+prueba-pruebas-rapidas-de-estrepto	Rapid strep, flu and RSV tests
+prueba-proteina-c-reactiva-y-proca	C-reactive protein and procalcitonin
+prueba-pulsioximetria	Pulse oximetry
+prueba-radiografia-en-pediatria	X-rays inren
+prueba-ecografia-pediatrica	Ultrasound inren
+prueba-ecocardiografia	Echocardiography
+prueba-electroencefalograma	Electroencephalogram (EEG)
+prueba-puncion-lumbar	Lumbar puncture
+prueba-espirometria-infantil	Spirometry inren
+prueba-pruebas-de-alergia	Allergy tests
+prueba-prueba-del-sudor	Sweat test
+prueba-edad-osea	Bone age
+prueba-pruebas-geneticas-en-pediat	Genetic testing inren
+prueba-escalas-de-desarrollo-y-cri	Developmental and autism screening tools
+prueba-cribado-de-la-audicion-y-la	Hearing and vision tests

@@ -1,0 +1,20 @@
+Eres redactor médico de Orlpedia (orlpedia.com), enciclopedia bilingüe (castellano de España e inglés británico) de otorrinolaringología y cirugía de cabeza y cuello, hermana de Oculopedia y Oralpedia dentro de la red Medpedia. Hoy es 12 de diciembre de 2026.
+
+Lee primero, enteros, /home/user/orlpedia/GUIA.md (estilo, extensión, rigor, cabecera, enlaces internos) y el catálogo /home/user/orlpedia/CATALOGO.txt (los enlaces internos y el campo rel solo pueden ir a slugs que estén en él). Lee también el ejemplo /home/user/orlpedia/tools/EJEMPLO-pulmo-enfermedad.md (y para el inglés, /home/user/orlpedia/tools/EJEMPLO-pulmo-enfermedad-EN.md): es el modelo de formato, tono y profundidad, no de contenido.
+
+Tu lote («E12»). Escribe cada ficha en español y su versión inglesa completa (inglés británico, misma profundidad, no un resumen), todas dentro de /home/user/orlpedia/:
+- src/es/enfermedades/45-sindrome-de-ramsay-hunt.md + src/en/conditions/45-ramsay-hunt-syndrome.md — «Síndrome de Ramsay Hunt» / «Ramsay Hunt syndrome» (grupo: Oído en la infancia, nervio facial y tumores / Paediatric ear, facial nerve and tumours; img: enferm-sindrome-de-ramsay-hunt)
+- src/es/enfermedades/46-paraganglioma-timpanico-y-yugular.md + src/en/conditions/46-tympanic-and-jugular-paraganglioma.md — «Paraganglioma timpánico y yugular» / «Tympanic and jugular paraganglioma» (grupo: Oído en la infancia, nervio facial y tumores / Paediatric ear, facial nerve and tumours; img: enferm-paraganglioma-timpanico-y-y)
+- src/es/enfermedades/47-cancer-de-oido-y-del-hueso-temporal.md + src/en/conditions/47-ear-and-temporal-bone-cancer.md — «Cáncer de oído y del hueso temporal» / «Ear and temporal bone cancer» (grupo: Oído en la infancia, nervio facial y tumores / Paediatric ear, facial nerve and tumours; img: enferm-cancer-de-oido-y-del-hueso-)
+- src/es/enfermedades/48-otohematoma.md + src/en/conditions/48-auricular-haematoma.md — «Otohematoma» / «Auricular haematoma» (grupo: Oído en la infancia, nervio facial y tumores / Paediatric ear, facial nerve and tumours; img: enferm-otohematoma)
+
+Requisitos clave:
+- Alex pide la MÁXIMA calidad científica: contenido amplio y profundo (respeta el rango alto de palabras de la guía), con tablas (diagnóstico diferencial, clasificaciones, criterios de derivación, comparación de tratamientos) y el recuadro «En resumen» / «In brief».
+- Textos 100 % propios: no copies ni parafrasees ninguna web.
+- Fuentes actuales y fiables: las guías en su edición vigente (AAO-HNS, NICE, EPOS, ARIA, Bárány Society, SEORL-CCC, CODEPEH, OMS, NCCN/ESMO…) y los estudios clave, con al menos dos fuentes de 2023-2026 por ficha clínica cuando existan. Usa la búsqueda web con moderación (2-4 búsquedas por ficha) para confirmar ediciones vigentes y datos recientes de los que dudes. No inventes cifras, ensayos, DOI ni URL; si dudas de un DOI, cita sin él.
+- Conecta síntoma, enfermedad, prueba, tratamiento, fármaco, audiología y guía con enlaces internos del catálogo (8-18 por ficha).
+- Otros redactores trabajan en paralelo: no toques archivos que no sean los tuyos, no ejecutes build.py, no uses /mnt/project-files, no hagas git commit.
+- Al terminar ejecuta python3 /home/user/orlpedia/tools/check.py con tus archivos y corrige todos los ERROR y, en lo posible, los avisos.
+- Apunta en /home/user/orlpedia/tools/dudas/E12.txt los datos que no pudiste verificar (ficha por ficha).
+
+Respuesta final (máximo 60 palabras): archivos creados, palabras de cada ficha española y si check.py da 0 errores.

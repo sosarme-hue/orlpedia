@@ -1,0 +1,7 @@
+{
+  "zenker": {"files": ["Zenkerpouch Grad 2 nach Brombart 80W - RF - 001.jpg", "Zenker-Pouch Grad 1 nach Brombart 65M - RF - 001.jpg", "Pharyngoesophageal diverticulum -- low mag.jpg"], "wiki": "Zenker's diverticulum", "q": "Zenker diverticulum barium swallow"},
+  "atrofia": {"files": ["Gastric intestinal metaplasia, low mag.jpg", "Stomach with intestinal metaplasia -- intermed mag.jpg", "Intestinal metaplasia of the stomach (PAS), low mag.1.jpg"], "wiki": "Atrophic gastritis", "q": "atrophic gastritis intestinal metaplasia endoscopy"},
+  "polipos-gastricos": {"files": ["Gastric hyperplastic polyp, very low mag.jpg", "Gastric hyperplastic polyp, low mag.1.jpg", "Histopathology of a gastric hyperplastic polyp.jpg"], "wiki": "Gastric polyp", "q": "gastric polyp endoscopy"},
+  "dumping": {"files": ["Blausen 0776 Roux-En-Y 01.png", "Roux-En-Y Part 2.png"], "wiki": "Dumping syndrome", "q": "gastrectomy Roux-en-Y illustration", "unsplash": "small healthy meal plate"},
+  "intestino-corto": {"files": ["Blausen 0817 SmallIntestine Anatomy.png", "Blausen 0817 SmallIntestine Anatomy est.png"], "wiki": "Short bowel syndrome", "q": "small intestine anatomy illustration"}
+}

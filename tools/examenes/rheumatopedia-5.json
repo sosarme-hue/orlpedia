@@ -1,0 +1,90 @@
+{
+ "name": "Rheumatopedia",
+ "site": "@@OUT@@",
+ "domain": "https://rheumatopedia.com",
+ "questions": "@@Q@@",
+ "date": "2026-11-30",
+ "version": "1",
+ "langs": [
+  {
+   "code": "es",
+   "path": "examenes/",
+   "bankslug": "banco/",
+   "template": "fuentes/",
+   "audience": "student",
+   "cats": {
+    "artritis": "Artritis inflamatorias",
+    "autoinmunidad": "Autoinmunidad sistémica y enfermedades raras",
+    "vasculitis": "Vasculitis",
+    "hueso-cristales": "Cristales, hueso y metabolismo",
+    "artrosis-dolor": "Artrosis, columna, partes blandas y dolor",
+    "infancia-organos": "Infancia y órganos conectados",
+    "diagnostico": "Síntomas, pruebas y escalas",
+    "tratamiento": "Tratamientos, fármacos y guías",
+    "vivir": "Vivir con una enfermedad reumática y novedades",
+    "historia": "Historia y personajes"
+   },
+   "levels": {
+    "est": "Estudiantes"
+   },
+   "tx": {
+    "title": "Exámenes tipo test de reumatología",
+    "eyebrow": "Exámenes",
+    "desc": "%d preguntas tipo test de reumatología gratuitas, con cuatro respuestas y explicación. El examen completo, con suscripción en Medpedia.",
+    "lead": "Prueba gratuitamente %d preguntas con explicación y lecturas relacionadas. Los 5 exámenes completos de reumatología (200 preguntas cada uno, con el resultado en tu correo y en PDF) están disponibles con la suscripción anual a <a href=\"https://medpedia.net/cuenta/?banco=reumatologia\">Medpedia</a> (45 €/año, todas las especialidades).",
+    "noscript": "El examen interactivo necesita JavaScript. Puedes estudiar todas las preguntas en el <a href=\"%s\">banco de preguntas</a>.",
+    "note": "Preguntas formativas basadas en el contenido de Rheumatopedia y en sus fuentes. No sustituyen al temario oficial de ningún examen (MIR, EIR u otros) ni a la valoración de tu equipo médico. También puedes ver estas preguntas con sus soluciones en el <a href=\"%s\">banco de preguntas</a>.",
+    "bankTitle": "Banco de preguntas de reumatología",
+    "bankDesc": "Las %d preguntas gratuitas de reumatología con sus soluciones. El banco completo, con suscripción en Medpedia.",
+    "bankLead": "Las %d preguntas gratuitas, con la solución y la explicación ocultas hasta que las abras. <a href=\"%s\">Haz el examen de muestra</a>. O suscríbete a <a href=\"https://medpedia.net/cuenta/?banco=reumatologia\">Medpedia</a> para acceder al banco completo.",
+    "block": "Bloques",
+    "showAnswer": "Ver respuesta",
+    "answerIs": "Respuesta",
+    "review": "Repasa:"
+   },
+   "jstx": "{setupTitle:'Prepara tu examen',block:'Bloque',level:'Nivel',howMany:'Número de preguntas',mode:'Modo',allCats:'Todos los bloques',allLevels:'Todos',all:'Todas',practice:'Práctica: corrige al momento',exam:'Examen: corrige al final',start:'Empezar',available:function(p,n){return p+' preguntas disponibles; harás '+n+'.';},practiceHint:'Verás la respuesta correcta y la explicación tras cada pregunta.',examHint:'Responde a todas y al final verás la nota y las explicaciones de los fallos.',qn:function(i,n){return 'Pregunta '+i+' de '+n;},ok:'¡Correcto!',ko:'Incorrecto.',rightWas:'La respuesta correcta era la',review:'Repasa:',prev:'← Anterior',next:'Siguiente →',finish:'Ver resultado',quit:'Terminar',result:'Tu resultado',b4:'Excelente: dominas el tema.',b3:'Muy bien: buena base, repasa los fallos.',b2:'Aprobado: vale la pena repasar las fichas.',b1:'Por debajo del 50 %: repasa las fichas enlazadas y vuelve a intentarlo.',stats:function(a,n,m){return 'Respondidas '+a+' de '+n+' · unos '+m+' min.';},hits:'Aciertos',redo:function(n){return 'Repetir los '+n+' fallos';},again:'Nuevo examen',toReview:'Para repasar',unanswered:'Sin responder.',yours:'Tu respuesta:',right:'Correcta:',perfect:'¡Sin fallos! Los exámenes completos de 200 preguntas te esperan en Medpedia.'}"
+  },
+  {
+   "code": "en",
+   "path": "en/exams/",
+   "bankslug": "question-bank/",
+   "template": "en/sources/",
+   "audience": "student",
+   "cats": {
+    "artritis": "Inflammatory arthritis",
+    "autoinmunidad": "Systemic autoimmunity and rare diseases",
+    "vasculitis": "Vasculitis",
+    "hueso-cristales": "Crystals, bone and metabolism",
+    "artrosis-dolor": "Osteoarthritis, spine, soft tissue and pain",
+    "infancia-organos": "Childhood and connected organs",
+    "diagnostico": "Symptoms, tests and scores",
+    "tratamiento": "Treatments, medicines and guidelines",
+    "vivir": "Living well and advances",
+    "historia": "History and people"
+   },
+   "levels": {
+    "est": "Students"
+   },
+   "tx": {
+    "title": "Rheumatology multiple-choice exams",
+    "eyebrow": "Exams",
+    "desc": "%d free rheumatology multiple-choice questions with four answers and an explanation. The full exam is available with a Medpedia subscription.",
+    "lead": "Try %d free questions with explanations and related reading. The 5 full rheumatology exams (200 questions each, with your result by email and as a PDF) come with the annual <a href=\"https://medpedia.net/cuenta/?banco=reumatologia\">Medpedia</a> subscription (€45/year, all specialties).",
+    "noscript": "The interactive exam needs JavaScript. You can study every question in the <a href=\"%s\">question bank</a>.",
+    "note": "Training questions based on Rheumatopedia's content and sources. They do not replace the official syllabus of any exam or your medical team's advice. You can also see these questions with their answers in the <a href=\"%s\">question bank</a>.",
+    "bankTitle": "Rheumatology question bank",
+    "bankDesc": "The %d free rheumatology questions with their answers. The full bank is available with a Medpedia subscription.",
+    "bankLead": "The %d free questions, with the answer and explanation hidden until you open them. <a href=\"%s\">Take the sample exam</a>. Or subscribe to <a href=\"https://medpedia.net/cuenta/?banco=reumatologia\">Medpedia</a> for the full bank.",
+    "block": "Topics",
+    "showAnswer": "Show answer",
+    "answerIs": "Answer",
+    "review": "Review:"
+   },
+   "jstx": "{setupTitle:'Set up your exam',block:'Topic',level:'Level',howMany:'Number of questions',mode:'Mode',allCats:'All topics',allLevels:'All',all:'All',practice:'Practice: instant feedback',exam:'Exam: marked at the end',start:'Start',available:function(p,n){return p+' questions available; you will answer '+n+'.';},practiceHint:'You will see the right answer and the explanation after each question.',examHint:'Answer them all and at the end you will see your score and explanations for any mistakes.',qn:function(i,n){return 'Question '+i+' of '+n;},ok:'Correct!',ko:'Incorrect.',rightWas:'The right answer was',review:'Review:',prev:'← Previous',next:'Next →',finish:'See result',quit:'Finish',result:'Your result',b4:'Excellent: you know this well.',b3:'Very good: a solid base, review your mistakes.',b2:'Pass: worth reviewing the articles.',b1:'Below 50%: review the linked articles and try again.',stats:function(a,n,m){return 'Answered '+a+' of '+n+' · about '+m+' min.';},hits:'Correct',redo:function(n){return 'Retry the '+n+' mistakes';},again:'New exam',toReview:'To review',unanswered:'Not answered.',yours:'Your answer:',right:'Correct:',perfect:'No mistakes! The full 200-question exams are waiting on Medpedia.'}"
+  }
+ ],
+ "public_levels": [
+  "est"
+ ],
+ "public_limit": 5
+}

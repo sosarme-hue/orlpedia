@@ -1,0 +1,13 @@
+Encargo: compilar la lista verificada de congresos y reuniones internacionales de pediatría de los próximos 18 meses (desde el 5-12-2026 hasta el 31-12-2028), para la sección «Congresos» de Pediatripedia (web bilingüe ES/EN). Trabaja solo, sin preguntar. Hoy es 5-12-2026.
+
+Usa WebSearch (mode "extended" si hace falta) y WebFetch si lo tienes; curl en la terminal no tiene red. Busca en las webs oficiales de cada sociedad o congreso.
+
+Incluye como mínimo, si tienen fecha anunciada: Congreso de la Asociación Española de Pediatría (AEP) 2027 y 2028, Congreso de la AEPap (Actualización en Pediatría) 2027, Congreso de la SEPEAP 2027, Congreso de la SENeo 2027, Congreso de la SEUP (urgencias pediátricas) 2027, SECIP (intensivos), SEGHNP (gastro), SEIP (infectología), SENP (neuropediatría), SEEP (endocrino), SEICAP (alergia), SENEP (nefro), SECPCC (cardiología pediátrica), AEPNYA (psiquiatría infantil), Congreso de Enfermería Pediátrica (AEEP); y europeos/internacionales: EAP Congress, ESPID 2027, ESPGHAN 2027, ESPN, ESPR / jENS 2027, ESPU, EPA-UNEPSA, PAS (Pediatric Academic Societies) 2027, AAP National Conference & Exhibition 2027, IPA International Pediatric Association Congress, RCPCH Conference 2027, Excellence in Paediatrics 2027, World Congress of Pediatric Infectious Diseases (WSPID), ERS paediatric, EAACI pediatric allergy (PAAM). Añade otros relevantes.
+
+Para cada evento solo si encuentras fechas en una fuente oficial (o, si no hay web oficial aún, en una fuente fiable; márcalo):
+- id (slug), nombre (oficial, en su idioma), org (sociedad), ciudad, pais_es, pais_en, inicio (AAAA-MM-DD), fin (AAAA-MM-DD), url (web oficial del congreso), tipo ("internacional" | "europeo" | "americano" | "nacional" | "asia-pacifico" | "especializado"), tema_es y tema_en (una línea, p. ej. «Lupus y enfermedades autoinmunes sistémicas»), modalidad ("presencial" | "híbrido" | "online"), verificado (true si la fecha sale de la web oficial; false si es de otra fuente), fuente (URL donde viste la fecha), nota (opcional; p. ej. fechas de envío de resúmenes si las ves).
+Si un evento importante aún no tiene fecha, inclúyelo con inicio/fin vacíos y nota «Fecha por anunciar» y la ciudad si se sabe.
+
+Escribe el resultado como JSON (lista de objetos, ordenada por inicio) en /home/user/pediatripedia/src/eventos.json y valida que carga con python3 -c "import json;json.load(open(...))". No inventes nada: si dudas, verificado=false o déjalo fuera.
+
+Informe final breve en español: cuántos eventos, cuáles con fecha por anunciar, cuáles no verificados.

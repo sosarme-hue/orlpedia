@@ -1,0 +1,7 @@
+{
+  "gastroparesia": {"files": ["Stomach diagram.svg", "Illu stomach2.jpg"], "wiki": "Gastroparesis", "q": "stomach anatomy illustration pylorus", "unsplash": "woman nausea stomach"},
+  "cancer-gastrico": {"files": ["Stomach cancer endoscopy 2.jpg", "Intestinal type gastric adenocarcinoma 2.jpg", "Illu stomach2.jpg"], "wiki": "Stomach cancer", "q": "gastric adenocarcinoma endoscopy"},
+  "hda": {"files": ["Duodenal ulcer with visible vessel.jpg", "Gastric ulcer.jpg"], "wiki": "Upper gastrointestinal bleeding", "q": "bleeding peptic ulcer endoscopy", "unsplash": "endoscopy room hospital"},
+  "celiaca": {"files": ["Coeliac path.jpg", "Blausen 0817 SmallIntestine Anatomy.png", "Celiac disease - Marsh 3c.jpg"], "wiki": "Coeliac disease", "q": "celiac disease duodenum histology villous atrophy", "unsplash": "gluten free bread"},
+  "gluten": {"files": ["Wheat close-up.JPG", "Bread and wheat.jpg", "Gluten-free bread.jpg"], "wiki": "Non-celiac gluten sensitivity", "q": "wheat ears bread loaf", "unsplash": "wheat bread loaf"}
+}

@@ -1,0 +1,7 @@
+{
+  "alcohol": {"files": ["Mallory body intermed mag.jpg", "Mallory body high mag.jpg"], "wiki": "Alcoholic liver disease", "q": "alcoholic liver disease histology", "unsplash": "glasses of alcohol drinks"},
+  "hepatitis": {"files": ["Hepatitis A virus 01.jpg", "Hepatitis B virus 01.jpg", "Hepatitis E virus.tif"], "wiki": "Viral hepatitis", "q": "hepatitis virus electron micrograph"},
+  "vhb": {"files": ["Hepatitis B virus 01.jpg", "Hepatitis B Virus (52443792486).jpg", "Hepatitis B Virus (52444068124).jpg"], "wiki": "Hepatitis B", "q": "hepatitis B virus electron micrograph"},
+  "vhc": {"files": ["Hegasy Hep C Virus EN-01.jpg", "HCV EM picture 2.png"], "wiki": "Hepatitis C", "q": "hepatitis C virus"},
+  "cirrosis": {"files": ["Cirrhosis high mag.jpg"], "wiki": "Cirrhosis", "q": "liver cirrhosis gross pathology"}
+}

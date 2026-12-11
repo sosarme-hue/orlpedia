@@ -1,0 +1,84 @@
+enferm-fiebre-en-el-nino	Fever inren
+enferm-fiebre-sin-foco-en-el-lacta	Fever without a source in infants
+enferm-resfriado-comun	Common cold
+enferm-faringoamigdalitis	Tonsillitis and sore throat
+enferm-otitis-media-aguda	Acute otitis media
+enferm-sinusitis-en-la-infancia	Sinusitis inren
+enferm-laringitis-aguda	Croup
+enferm-bronquiolitis	Bronchiolitis
+enferm-neumonia-en-la-infancia	Pneumonia inren
+enferm-tos-ferina	Whooping cough (pertussis)
+enferm-gripe-y-covid-19-en-la-infa	Flu and COVID-19 inren
+enferm-gastroenteritis-aguda	Acute gastroenteritis
+enferm-infeccion-urinaria-en-la-in	Urinary tract infection inren
+enferm-meningitis	Meningitis
+enferm-enfermedad-meningococica	Meningococcal disease
+enferm-varicela	Chickenpox
+enferm-sarampion	Measles
+enferm-exantemas-de-la-infancia	Childhood rashes
+enferm-enfermedad-mano-boca-pie	Hand, foot and mouth disease
+enferm-escarlatina-y-estreptococo-	Scarlet fever and group A streptococcus
+enferm-conjuntivitis	Conjunctivitis
+enferm-impetigo-y-otras-infeccione	Impetigo and other skin infections
+enferm-piojos-y-oxiuros	Head lice and threadworms
+enferm-tuberculosis-en-la-infancia	Tuberculosis inren
+enferm-mononucleosis-infecciosa	Infectious mononucleosis
+enferm-asma-infantil	Childhood asthma
+enferm-sibilancias-recurrentes-del	Preschool wheeze
+enferm-tos-cronica-en-la-infancia	Chronic cough inren
+enferm-fibrosis-quistica	Cystic fibrosis
+enferm-hipertrofia-de-amigdalas-y-	Enlarged tonsils and adenoids and sleep apnoea
+enferm-rinitis-alergica	Allergic rhinitis
+enferm-alergia-alimentaria	Food allergy
+enferm-alergia-a-las-proteinas-de-	Cow's milk protein allergy
+enferm-anafilaxia-en-la-infancia	Anaphylaxis inren
+enferm-discinesia-ciliar-primaria	Primary ciliary dyskinesia
+enferm-alergia-a-medicamentos-en-l	Drug allergy inren
+enferm-errores-innatos-de-la-inmun	Inborn errors of immunity
+enferm-infecciones-recurrentes-en-	Recurrent infections inren
+enferm-reflujo-gastroesofagico-del	Gastro-oesophageal reflux in infants
+enferm-estrenimiento-infantil	Constipation inren
+enferm-dolor-abdominal-en-la-infan	Abdominal pain inren
+enferm-dolor-abdominal-funcional	Functional abdominal pain
+enferm-enfermedad-celiaca	Coeliac disease
+enferm-enfermedad-inflamatoria-int	Paediatric inflammatory bowel disease
+enferm-estenosis-hipertrofica-de-p	Pyloric stenosis
+enferm-invaginacion-intestinal	Intussusception
+enferm-apendicitis-en-la-infancia	Appendicitis inren
+enferm-hernias-inguinal-y-umbilica	Inguinal and umbilical hernias
+enferm-fallo-de-medro	Faltering growth
+enferm-obesidad-infantil	Childhood obesity
+enferm-deshidratacion	Dehydration
+enferm-atresia-biliar	Biliary atresia
+enferm-hepatitis-en-la-infancia	Hepatitis inren
+enferm-soplos-cardiacos-en-la-infa	Heart murmurs inren
+enferm-enfermedad-de-kawasaki	Kawasaki disease
+enferm-sindrome-inflamatorio-multi	Paediatric inflammatory multisystem syndrome (PIMS-TS)
+enferm-hipertension-arterial-en-la	High blood pressure inren
+enferm-sincope-y-dolor-toracico-en	Fainting and chest pain inren
+enferm-enuresis	Bedwetting (enuresis)
+enferm-reflujo-vesicoureteral-e-hi	Vesicoureteral reflux and hydronephrosis
+enferm-sindrome-nefrotico	Nephrotic syndrome
+enferm-hematuria-y-proteinuria-en-	Blood and protein inren's urine
+enferm-criptorquidia	Undescended testis
+enferm-fimosis-y-cuidados-del-pene	Phimosis and foreskin care
+enferm-escroto-agudo-y-torsion-tes	Acute scrotum and testicular torsion
+enferm-comunicacion-interventricul	Ventricular septal defect
+enferm-comunicacion-interauricular	Atrial septal defect
+enferm-tetralogia-de-fallot	Tetralogy of Fallot
+enferm-coartacion-de-aorta	Coarctation of the aorta
+enferm-arritmias-en-la-infancia	Arrhythmias inren
+enferm-miocarditis-en-la-infancia	Myocarditis inren
+enferm-glomerulonefritis	Glomerulonephritis
+enferm-enfermedad-renal-cronica-en	Chronic kidney disease inren
+enferm-convulsiones-febriles	Febrile seizures
+enferm-epilepsia-infantil	Childhood epilepsy
+enferm-cefalea-en-la-infancia	Headache inren
+enferm-paralisis-cerebral	Cerebral palsy
+enferm-trastorno-del-espectro-auti	Autism spectrum disorder
+enferm-tdah	ADHD
+enferm-retraso-del-desarrollo-y-di	Developmental delay and intellectual disability
+enferm-trastornos-del-lenguaje-y-d	Language disorders and dyslexia
+enferm-plagiocefalia	Plagiocephaly (flat head)
+enferm-ansiedad-y-depresion-en-la-	Anxiety and depression inren
+enferm-trastornos-de-la-conducta-a	Eating disorders

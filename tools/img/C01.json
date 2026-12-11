@@ -1,0 +1,8 @@
+{
+  "c-fibra": {"files": ["Mediterranean diet.jpg", "Legumes.jpg", "Whole grain bread.jpg"], "wiki": "Dietary fiber", "q": "legumes vegetables wholegrain food", "unsplash": "legumes vegetables healthy food"},
+  "c-alcohol": {"files": ["Wine glass.jpg", "Alcoholic beverages.jpg"], "wiki": "Alcohol and health", "q": "alcoholic drinks wine beer glasses", "unsplash": "wine beer glasses table"},
+  "c-tabaco": {"files": ["Cigarette smoking.jpg"], "wiki": "Health effects of tobacco", "q": "cigarette ashtray smoke", "unsplash": "cigarette ashtray"},
+  "c-ejercicio": {"files": [], "wiki": "Physical exercise", "q": "people brisk walking park exercise", "unsplash": "people walking park exercise"},
+  "c-prevenir": {"files": ["Healthy food.jpg", "Fruits and vegetables.jpg"], "wiki": "Cancer prevention", "q": "faecal immunochemical test kit colorectal screening", "unsplash": "doctor patient consultation"},
+  "c-vacunas": {"files": [], "wiki": "Hepatitis B vaccine", "q": "hepatitis B vaccine vial rotavirus vaccine oral", "unsplash": "vaccine syringe nurse"}
+}

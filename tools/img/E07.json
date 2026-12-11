@@ -1,0 +1,7 @@
+{
+  "polipos": {"files": ["Polyp of sigmoid colon as revealed by colonoscopy. Approximately 1 cm in diameter. The polyp was removed by snare cautery.jpg", "Tubular adenoma 2 intermed mag.jpg"], "wiki": "Colorectal polyp", "q": "colon polyp colonoscopy"},
+  "ccr": {"files": ["Colorectal cancer endo 2.jpg", "Diagram showing a colonoscopy CRUK 044.svg"], "wiki": "Colorectal cancer", "q": "colorectal adenocarcinoma colonoscopy", "unsplash": "doctor patient consultation"},
+  "lynch": {"files": ["Autosomal dominant - en.svg", "Autosomal recessive - en.svg"], "wiki": "Lynch syndrome", "q": "familial adenomatous polyposis colectomy specimen"},
+  "isquemica": {"files": ["Gray532.png", "Gray533.png"], "wiki": "Ischemic colitis", "q": "ischemic colitis endoscopy"},
+  "hemorroides": {"files": ["Blausen 0480 Hemorrhoids.png", "Hemorrhoids.png"], "wiki": "Hemorrhoid", "q": "hemorrhoids illustration anal canal", "unsplash": "high fiber food"}
+}

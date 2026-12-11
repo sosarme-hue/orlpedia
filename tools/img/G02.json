@@ -1,0 +1,6 @@
+{
+  "g-crohn": {"files": ["Blausen 0817 SmallIntestine Anatomy.png", "Blausen 0604 LargeIntestine2.png", "CD colitis.jpg"], "wiki": "Crohn's disease", "q": "Crohn's disease endoscopy terminal ileum ulcer", "unsplash": "doctor patient consultation"},
+  "g-cu": {"files": ["Blausen 0604 LargeIntestine2.png", "Ulcerative colitis.jpg"], "wiki": "Ulcerative colitis", "q": "ulcerative colitis colonoscopy mucosa", "unsplash": "gastroenterologist consultation"},
+  "g-celiaca": {"files": ["Inflammed mucous layer of the intestinal villi depicting Celiac disease.jpg", "Wheat close-up.JPG"], "wiki": "Coeliac disease", "q": "gluten-free bread", "unsplash": "gluten free bread"},
+  "g-sii": {"files": ["Blausen 0604 LargeIntestine2.png", "Blausen 0817 SmallIntestine Anatomy.png"], "wiki": "Irritable bowel syndrome", "q": "abdominal pain woman", "unsplash": "woman stomach ache sofa"}
+}

@@ -1,0 +1,7 @@
+{
+  "manometria": {"files": ["Esophageal manometry achalasia.png", "Blausen 0349 DigestiveSystem.png"], "wiki": "Esophageal motility study", "q": "high resolution esophageal manometry"},
+  "aliento": {"files": ["Beta-D-Lactose.svg", "Lactose Haworth.svg"], "wiki": "Hydrogen breath test", "q": "hydrogen breath test lactose", "unsplash": "glass of milk"},
+  "fit": {"files": ["Fecal immunochemical test kit.jpg", "Blausen 0246 Colon Cancer.png"], "wiki": "Fecal immunochemical test", "q": "fecal immunochemical test kit colorectal screening"},
+  "calprotectina": {"files": ["Neutrophil with anthrax copy.jpg", "Calprotectin.png"], "wiki": "Calprotectin", "q": "calprotectin neutrophil", "unsplash": "laboratory sample tubes"},
+  "heces": {"files": ["BristolStoolChart.png", "Giardia lamblia SEM 8698 lores.jpg", "Clostridium difficile 01.png"], "wiki": "Stool test", "q": "stool culture agar plate laboratory", "unsplash": "microbiology laboratory petri dish"}
+}

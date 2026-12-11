@@ -1,0 +1,6 @@
+{
+  "g-cirrosis": {"files": ["Cirrhosis high mag.jpg", "Liver Cirrhosis.png", "Cirrhosis of the liver Wellcome L0061301.jpg"], "wiki": "Cirrhosis", "q": "liver cirrhosis illustration nodular liver"},
+  "g-pancreatitis": {"files": ["Blausen 0699 PancreasAnatomy2.png", "Gray1100.png"], "wiki": "Acute pancreatitis", "q": "acute pancreatitis CT pancreas anatomy illustration"},
+  "g-hepatitis": {"files": ["Hepatitis B virus 01.jpg", "Hepatitis C virus EM.jpg"], "wiki": "Hepatitis B", "q": "hepatitis B virus electron micrograph"},
+  "g-cdiff": {"files": ["Clostridium difficile 01.jpg", "Clostridioides (pseudomembranous) colitis.jpg", "Clostridium difficile CDC.jpg"], "wiki": "Clostridioides difficile infection", "q": "Clostridioides difficile pseudomembranous colitis"}
+}

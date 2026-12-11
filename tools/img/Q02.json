@@ -1,0 +1,8 @@
+{
+  "f-cafe": {"files": ["A small cup of coffee.JPG", "Roasted coffee beans.jpg", "Capsicum annuum fruits IMGP0049.jpg"], "wiki": "Coffee", "q": "cup of coffee espresso", "unsplash": "cup of coffee"},
+  "f-diarrea": {"files": ["Bananas.jpg"], "wiki": "Oral rehydration therapy", "q": "white rice bowl cooked", "unsplash": "bowl of white rice"},
+  "f-test": {"files": ["Blood collection tubes.jpg"], "wiki": "Food intolerance", "q": "blood sample tubes laboratory", "unsplash": "blood test tubes laboratory"},
+  "f-hp": {"files": ["EMpylori.jpg", "HelicobacterPylori2.jpg", "Hpylori.jpg"], "wiki": "Helicobacter pylori", "q": "Helicobacter pylori microscopy", "unsplash": "family dinner table"},
+  "f-analgesicos": {"files": ["Paracetamol-3D-balls.png", "Ibuprofen-3D-balls.png"], "wiki": "Analgesic", "q": "paracetamol tablets blister", "unsplash": "pills painkillers"},
+  "f-hemorroides": {"files": ["Blausen 0408 Hemorrhoids.png", "Hemorrhoids.png"], "wiki": "Hemorrhoid", "q": "hemorrhoids anatomy illustration"}
+}

@@ -1,0 +1,13 @@
+Encargo: compilar la lista verificada de congresos y reuniones internacionales de oftalmología y optometría (desde el 6-12-2026 hasta el 31-12-2028), para la sección «Congresos» de Oculopedia (web bilingüe ES/EN). Trabaja solo, sin preguntar. Hoy es 6-12-2026.
+
+Usa WebSearch (mode "extended" si hace falta) y WebFetch si lo tienes; curl en la terminal no tiene red. Busca en las webs oficiales de cada sociedad o congreso.
+
+Incluye como mínimo, si tienen fecha anunciada: Congreso de la Sociedad Española de Oftalmología (SEO) 2027 y 2028, SECOIR, SERV (retina y vítreo), SEG (glaucoma), SEEOP (estrabología y oftalmología pediátrica), SECPOO (oculoplástica), SEIOC (inflamación ocular), Sociedad Española de Superficie Ocular y Córnea, OPTOM (Consejo General de Colegios de Ópticos-Optometristas), SIMO/Congreso de optometría del COOOC, congresos de la Sociedad Oftalmológica de Madrid y de la Societat Catalana d'Oftalmologia; europeos e internacionales: ESCRS 2027 y 2028, EURETINA 2027 y 2028, World Ophthalmology Congress (WOC), AAO Annual Meeting 2027 y 2028, ARVO 2027 y 2028, EGS Congress 2028, World Glaucoma Congress 2027, SOE (European Society of Ophthalmology), EUPOS, ESOPRS, ISER, ASCRS 2027, APAO 2027 y 2028, RCOphth Annual Congress, College of Optometrists Optometry Tomorrow, Academy of Optometry (AAOpt) 2027, ECOO, WCO World Congress of Optometry, BCLA Clinical Conference, ISOPT, Macula Society, FLORetina, EVER. Añade otros relevantes.
+
+Para cada evento solo si encuentras fechas en una fuente oficial (o, si no hay web oficial aún, en una fuente fiable; márcalo):
+- id (slug), nombre (oficial, en su idioma), org (sociedad), ciudad, pais_es, pais_en, inicio (AAAA-MM-DD), fin (AAAA-MM-DD), url (web oficial del congreso), tipo ("internacional" | "europeo" | "americano" | "nacional" | "asia-pacifico" | "especializado"), tema_es y tema_en (una línea, p. ej. «Lupus y enfermedades autoinmunes sistémicas»), modalidad ("presencial" | "híbrido" | "online"), verificado (true si la fecha sale de la web oficial; false si es de otra fuente), fuente (URL donde viste la fecha), nota (opcional; p. ej. fechas de envío de resúmenes si las ves).
+Si un evento importante aún no tiene fecha, inclúyelo con inicio/fin vacíos y nota «Fecha por anunciar» y la ciudad si se sabe.
+
+Escribe el resultado como JSON (lista de objetos, ordenada por inicio) en /home/user/oculopedia/src/eventos.json y valida que carga con python3 -c "import json;json.load(open(...))". No inventes nada: si dudas, verificado=false o déjalo fuera.
+
+Informe final breve en español: cuántos eventos, cuáles con fecha por anunciar, cuáles no verificados.

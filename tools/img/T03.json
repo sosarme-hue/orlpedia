@@ -1,0 +1,7 @@
+{
+  "tmf": {"files": ["Clostridium difficile 01.jpg", "Pseudomembranous colitis 1.jpg"], "wiki": "Fecal microbiota transplant", "q": "gut bacteria microbiota micrograph"},
+  "fodmap": {"files": ["Onion on White.JPG", "Garlic.jpg", "Red Apple.jpg"], "wiki": "FODMAP", "q": "onion garlic vegetables", "unsplash": "onion garlic apples"},
+  "singluten": {"files": ["Gluten Free Rice Flour.jpg", "Gluten free pogaca.jpg", "Wheat close-up.JPG"], "wiki": "Gluten-free diet", "q": "gluten free bread", "unsplash": "gluten free bread"},
+  "enteral": {"files": [], "wiki": "Enteral administration", "q": "percutaneous endoscopic gastrostomy tube feeding", "unsplash": "hospital iv drip bag"},
+  "rehidratacion": {"files": ["Oral rehydration salts - Packet.jpg", "Oral Rehydration Salts BP-UNICEF.jpg", "ORT saches.JPG"], "wiki": "Oral rehydration therapy", "q": "oral rehydration salts packet", "unsplash": "glass of water"}
+}

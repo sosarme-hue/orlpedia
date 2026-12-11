@@ -1,0 +1,30 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 4 de Oralpedia (parte 1 de 4). Lee primero /home/user/oralpedia/tools/prompt-exam-oral.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/oralpedia/tools/exam/out/lote4/q1.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/boca-y-salud/13-la-articulacion-temporomandibular.md  → ref `boca-y-salud/la-articulacion-temporomandibular/`  → cat `boca-higiene`  (La articulación temporomandibular)
+- src/es/higiene-bucodental/07-limpieza-de-la-lengua.md  → ref `higiene-bucodental/limpieza-de-la-lengua/`  → cat `boca-higiene`  (Limpieza de la lengua)
+- src/es/sintomas/07-llagas-en-la-boca.md  → ref `sintomas/llagas-en-la-boca/`  → cat `salud-general-urgencias`  (Llagas en la boca)
+- src/es/enfermedades/04-lesiones-de-mancha-blanca-y-caries-incipiente.md  → ref `enfermedades/lesiones-de-mancha-blanca-y-caries-incipiente/`  → cat `caries-pulpa`  (Lesiones de mancha blanca y caries incipiente)
+- src/es/enfermedades/24-periodontitis.md  → ref `enfermedades/periodontitis/`  → cat `periodoncia-implantes`  (Periodontitis)
+- src/es/enfermedades/44-lengua-vellosa-negra.md  → ref `enfermedades/lengua-vellosa-negra/`  → cat `mucosa-cancer`  (Lengua vellosa negra)
+- src/es/enfermedades/64-tumores-odontogenicos-ameloblastoma-y-otros.md  → ref `enfermedades/tumores-odontogenicos-ameloblastoma-y-otros/`  → cat `mucosa-cancer`  (Tumores odontogénicos: ameloblastoma y otros)
+- src/es/enfermedades/84-maloclusiones-clases-de-angle.md  → ref `enfermedades/maloclusiones-clases-de-angle/`  → cat `ortodoncia-infantil`  (Maloclusiones: clases de Angle)
+- src/es/enfermedades/104-perdida-de-dientes-y-edentulismo.md  → ref `enfermedades/perdida-de-dientes-y-edentulismo/`  → cat `pruebas-tratamientos-farmacos`  (Pérdida de dientes y edentulismo)
+- src/es/boca-y-salud-general/03-anticoagulantes-antiagregantes-y-tratamiento-dental.md  → ref `boca-y-salud-general/anticoagulantes-antiagregantes-y-tratamiento-dental/`  → cat `salud-general-urgencias`  (Anticoagulantes, antiagregantes y tratamiento dental)
+- src/es/boca-y-salud-general/23-la-boca-en-atencion-primaria-que-ve-el-medico-y-la-enfermera-de-familia.md  → ref `boca-y-salud-general/la-boca-en-atencion-primaria-que-ve-el-medico-y-la-enfermera-de-familia/`  → cat `salud-general-urgencias`  (La boca en atención primaria: qué ve el médico y la enfermera de familia)
+- src/es/pruebas/03-exploracion-de-la-mucosa-oral-y-autoexploracion.md  → ref `pruebas/exploracion-de-la-mucosa-oral-y-autoexploracion/`  → cat `pruebas-tratamientos-farmacos`  (Exploración de la mucosa oral y autoexploración)
+- src/es/pruebas/23-escaner-intraoral-y-fotografia-clinica.md  → ref `pruebas/escaner-intraoral-y-fotografia-clinica/`  → cat `pruebas-tratamientos-farmacos`  (Escáner intraoral y fotografía clínica)
+- src/es/tratamientos/18-alargamiento-coronario.md  → ref `tratamientos/alargamiento-coronario/`  → cat `pruebas-tratamientos-farmacos`  (Alargamiento coronario)
+- src/es/tratamientos/38-retenedores.md  → ref `tratamientos/retenedores/`  → cat `pruebas-tratamientos-farmacos`  (Retenedores)
+- src/es/farmacos/07-metronidazol.md  → ref `farmacos/metronidazol/`  → cat `pruebas-tratamientos-farmacos`  (Metronidazol)
+- src/es/guias/05-guia-de-fluor-y-prevencion-de-la-caries.md  → ref `guias/guia-de-fluor-y-prevencion-de-la-caries/`  → cat `guias-historia`  (Guía de flúor y prevención de la caries)
+- src/es/novedades/11-vacunacion-frente-al-vph-y-cancer-orofaringeo.md  → ref `novedades/vacunacion-frente-al-vph-y-cancer-orofaringeo/`  → cat `guias-historia`  (Vacunación frente al VPH y cáncer orofaríngeo)
+- src/es/personajes/02-abulcasis.md  → ref `personajes/abulcasis/`  → cat `guias-historia`  (Abulcasis (Al-Zahrawi))
+- src/es/personajes/22-rafael-l-bowen-y-el-composite.md  → ref `personajes/rafael-l-bowen-y-el-composite/`  → cat `guias-historia`  (Rafael L. Bowen y el composite)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de higiene bucodental (nivel `hig`, con la cat indicada para la ficha): prevención, control de placa, técnicas de higiene, flúor y selladores, detección y criterios de derivación al dentista, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Antes de comprobar, si no existe /home/user/oralpedia/dist, ejecuta: cd /home/user/oralpedia && python3 build.py >/dev/null
+Comprueba con: cd /home/user/oralpedia && python3 tools/examenes/parse.py tools/exam/out/lote4 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

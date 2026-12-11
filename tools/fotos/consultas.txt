@@ -1,0 +1,412 @@
+boca-y-anatomia-del-diente|Tooth|tooth cross section;molar tooth extracted
+boca-y-esmalte-dentina-y-cemento|Tooth enamel|tooth enamel ground section;dentin microscopy
+boca-y-la-pulpa-dental|Pulp (tooth)|dental pulp histology;pulp chamber tooth section
+boca-y-el-periodonto-encia-ligamen|Periodontium|periodontal ligament histology;healthy gingiva
+boca-y-la-denticion-temporal-y-per|Dentition|mixed dentition skull;deciduous teeth skull
+boca-y-desarrollo-y-erupcion-de-lo|Tooth development|tooth germ histology;tooth bud development
+boca-y-calendario-de-erupcion-dent|Tooth eruption|child skull developing teeth;erupting permanent teeth
+boca-y-la-numeracion-dental-fdi-y-|Dental notation|human permanent teeth set;full set of teeth
+boca-y-la-saliva-y-las-glandulas-s|Salivary gland|parotid gland histology;submandibular gland histology
+boca-y-la-lengua-y-el-gusto|Tongue|taste bud;human tongue papillae
+boca-y-la-mucosa-oral|Oral mucosa|oral mucosa histology;buccal mucosa
+boca-y-oclusion-y-masticacion|Occlusion (dentistry)|dental occlusion model;teeth occlusion
+boca-y-la-articulacion-temporomand|Temporomandibular joint|temporomandibular joint skull;mandible condyle
+boca-y-los-nervios-de-la-boca-el-t|Trigeminal nerve|trigeminal nerve Gray;mandibular nerve Gray
+boca-y-microbioma-oral-y-biofilm|Dental plaque|dental plaque disclosing;Streptococcus mutans
+boca-y-revisiones-dentales-a-lo-la|Dental checkup|dental examination;dentist examining patient
+boca-y-azucares-libres-dieta-y-die|Sugar|sugar cubes;sweets candy
+boca-y-el-fluor-beneficios-y-segur|Fluoride therapy|fluoride toothpaste;fluorite crystal
+boca-y-fluoracion-del-agua-y-sal-f|Water fluoridation|drinking water tap;fluoridated salt
+boca-y-tabaco-vapeo-y-boca|Smoker's melanosis|electronic cigarette;tobacco stains teeth
+boca-y-alcohol-y-salud-oral|Alcohol and health|alcoholic drinks glasses;wine glass
+boca-y-piercings-orales|Tongue piercing|tongue piercing;lip piercing
+boca-y-la-salud-oral-en-el-mundo|Oral health|dental clinic Africa;mobile dental clinic
+boca-y-salud-oral-en-espana-encues|Dentistry|centro de salud dental Spain;dental clinic Spain
+boca-y-desigualdades-y-acceso-a-la|Dental public health|free dental clinic;dental care volunteers
+boca-y-odontologia-higiene-dental-|Dentistry|dental office;dental team
+higien-cepillado-dental-tecnica-y-|Tooth brushing|tooth brushing;toothbrushing
+higien-cepillo-manual-o-electrico|Electric toothbrush|electric toothbrush;toothbrushes
+higien-dentifricos-cuanto-fluor-y-|Toothpaste|toothpaste on toothbrush;toothpaste
+higien-limpieza-interdental-hilo-c|Dental floss|dental floss;interdental brush
+higien-irrigadores-bucales|Oral irrigator|oral irrigator;water flosser
+higien-colutorios-cuando-sirven-y-|Mouthwash|mouthwash;mouth rinse
+higien-limpieza-de-la-lengua|Tongue cleaner|tongue cleaner;tongue scraper
+higien-chicle-sin-azucar-y-xilitol|Xylitol|chewing gum;xylitol
+higien-higiene-oral-en-bebes-y-nin|Infant oral care|child brushing teeth;toddler toothbrush
+higien-higiene-oral-durante-la-ort|Dental braces|braces brushing;orthodontic toothbrush
+higien-cuidado-de-implantes-en-cas|Dental implant|dental implant crown;implant abutment
+higien-cuidado-y-limpieza-de-las-p|Dentures|denture cleaning;dentures glass
+higien-higiene-oral-en-personas-de|Oral hygiene,Caregiver|caregiver elderly care;nursing home care
+higien-limpieza-profesional-y-tart|Dental hygienist|scaling teeth;ultrasonic scaler
+higien-barniz-de-fluor-y-otros-flu|Fluoride varnish|fluoride varnish;fluoride application child
+higien-selladores-de-fosas-y-fisur|Dental sealant|dental sealant;fissure sealant
+higien-valoracion-del-riesgo-de-ca|Tooth decay,Caries risk assessment|caries risk;dental caries child
+higien-control-del-biofilm-y-motiv|Disclosing agent|plaque disclosing tablet;disclosed plaque teeth
+higien-programas-de-salud-bucodent|School dental service|school dental program;school children tooth brushing
+higien-la-higienista-dental-profes|Dental hygienist|dental hygienist;dental hygienist at work
+sintom-dolor-de-muelas|Toothache|toothache;toothache caricature
+sintom-sensibilidad-dental-al-frio|Dentin hypersensitivity|ice cream cold;exposed dentin
+sintom-encias-que-sangran|Gingivitis|bleeding gums;gingival bleeding
+sintom-encias-inflamadas-o-retraid|Gingival recession|gingival recession;receding gums
+sintom-mal-aliento|Halitosis|halitosis;bad breath
+sintom-boca-seca|Xerostomia|dry mouth;xerostomia
+sintom-llagas-en-la-boca|Aphthous stomatitis|mouth ulcer;canker sore
+sintom-manchas-blancas-o-rojas-en-|Leukoplakia|oral leukoplakia;white patch mouth
+sintom-bulto-en-la-boca-o-en-la-en|Torus palatinus|torus mandibularis;torus palatinus
+sintom-diente-flojo-o-que-se-mueve|Tooth mobility,Deciduous teeth|loose tooth;wobbly tooth child
+sintom-dolor-al-masticar|Mastication,Cracked tooth syndrome|chewing food;mastication
+sintom-dolor-o-chasquido-en-la-man|Temporomandibular joint dysfunction|jaw pain;temporomandibular joint
+sintom-dificultad-para-abrir-la-bo|Trismus|trismus;mouth opening
+sintom-hinchazon-de-la-cara-o-del-|Facial swelling|facial swelling dental;cheek swelling
+sintom-ardor-o-quemazon-en-la-boca|Burning mouth syndrome|burning mouth;hot pepper
+sintom-lengua-blanca-negra-o-depap|Coated tongue|coated tongue;white tongue
+sintom-mal-sabor-de-boca-y-alterac|Dysgeusia|taste buds;taste
+sintom-dientes-manchados-o-cambio-|Tooth discoloration|tooth discoloration;stained teeth
+sintom-dientes-desgastados-o-que-s|Tooth wear|tooth wear;worn teeth
+sintom-hormigueo-o-adormecimiento-|Paresthesia|mental nerve;numb chin
+sintom-labios-agrietados-y-boquera|Chapped lips|chapped lips;dry lips
+sintom-rechinar-de-dientes|Bruxism|bruxism;teeth grinding
+sintom-dientes-de-leche-que-no-se-|Shark teeth (dentistry)|shark teeth children;retained deciduous tooth
+enferm-caries-dental|Tooth decay|dental caries;tooth decay
+enferm-caries-de-la-primera-infanc|Early childhood caries|early childhood caries;baby bottle tooth decay
+enferm-caries-radicular|Root caries|root caries;cervical caries
+enferm-lesiones-de-mancha-blanca-y|White spot lesion|white spot lesion;demineralization enamel
+enferm-caries-secundaria-y-restaur|Secondary caries|secondary caries;old amalgam filling
+enferm-hipersensibilidad-dentinari|Dentin hypersensitivity|dentin tubules;dentinal tubules SEM
+enferm-erosion-dental|Acid erosion|dental erosion;tooth erosion
+enferm-desgaste-dental-atricion-ab|Tooth wear|attrition teeth;abfraction
+enferm-hipomineralizacion-incisivo|Molar incisor hypomineralisation|molar incisor hypomineralization;MIH teeth
+enferm-fluorosis-dental|Dental fluorosis|dental fluorosis;fluorosis teeth
+enferm-amelogenesis-imperfecta|Amelogenesis imperfecta|amelogenesis imperfecta;enamel hypoplasia
+enferm-dentinogenesis-imperfecta|Dentinogenesis imperfecta|dentinogenesis imperfecta;opalescent dentin
+enferm-diente-fisurado|Cracked tooth syndrome|cracked tooth;tooth crack
+enferm-tinciones-dentales-intrinse|Tooth discoloration|tetracycline teeth;tooth staining
+enferm-pulpitis-reversible-e-irrev|Pulpitis|pulpitis;deep caries pulp
+enferm-necrosis-pulpar|Pulp necrosis|pulp necrosis;discolored tooth
+enferm-periodontitis-apical|Apical periodontitis|periapical lesion radiograph;apical periodontitis
+enferm-absceso-dental|Dental abscess|dental abscess;periapical abscess
+enferm-quiste-radicular|Periapical cyst|radicular cyst;periapical cyst
+enferm-reabsorcion-radicular-inter|Root resorption|root resorption;internal resorption
+enferm-lesiones-endoperiodontales|Endodontic-periodontal lesion|endo perio lesion;periodontal bone loss radiograph
+enferm-diente-endodonciado-que-vue|Endodontic therapy|root canal filled tooth radiograph;root filling radiograph
+enferm-gingivitis|Gingivitis|gingivitis;inflamed gums
+enferm-periodontitis|Periodontal disease|periodontitis;periodontal disease
+enferm-periodontitis-estadios-y-gr|Periodontal disease,Periodontitis|periodontal bone loss;periodontitis radiograph
+enferm-periodontitis-en-jovenes|Aggressive periodontitis|aggressive periodontitis;juvenile periodontitis
+enferm-enfermedades-periodontales-|Necrotizing ulcerative gingivitis|necrotizing ulcerative gingivitis;trench mouth
+enferm-absceso-periodontal|Periodontal abscess|periodontal abscess;gum abscess
+enferm-recesion-gingival|Gingival recession|gingival recession;gum recession
+enferm-agrandamiento-gingival-y-fa|Gingival enlargement|gingival hyperplasia;gingival enlargement
+enferm-gingivitis-del-embarazo-y-e|Pyogenic granuloma|pyogenic granuloma gingiva;pregnancy epulis
+enferm-periodontitis-y-diabetes|Periodontal disease,Diabetes|blood glucose meter;diabetes insulin
+enferm-periodontitis-y-enfermedad-|Atherosclerosis,Periodontal disease|atherosclerosis;heart anatomy
+enferm-tabaco-y-periodontitis|Smoker's melanosis|cigarette smoking;smoker teeth
+enferm-aftas-y-estomatitis-aftosa-|Aphthous stomatitis|aphthous ulcer;aphtha
+enferm-herpes-labial-y-gingivoesto|Herpes labialis|herpes labialis;cold sore
+enferm-candidiasis-oral|Oral candidiasis|oral candidiasis;oral thrush
+enferm-liquen-plano-oral|Oral lichen planus|oral lichen planus;lichen planus buccal mucosa
+enferm-leucoplasia-oral|Leukoplakia|leukoplakia;oral leukoplakia
+enferm-eritroplasia|Erythroplakia|erythroplakia;erythroplasia
+enferm-penfigo-vulgar-y-penfigoide|Pemphigus vulgaris|pemphigus vulgaris histology;pemphigus
+enferm-eritema-multiforme-oral|Erythema multiforme|erythema multiforme;erythema multiforme lips
+enferm-lengua-geografica|Geographic tongue|geographic tongue;benign migratory glossitis
+enferm-lengua-vellosa-negra|Hairy tongue|black hairy tongue;hairy tongue
+enferm-queilitis-angular-y-otras-q|Angular cheilitis|angular cheilitis;cheilitis
+enferm-mucocele-y-ranula|Mucocele|mucocele lip;ranula
+enferm-fibroma-por-irritacion-y-ot|Irritation fibroma|irritation fibroma;oral fibroma
+enferm-papiloma-y-lesiones-orales-|Squamous cell papilloma|oral papilloma;squamous papilloma
+enferm-manifestaciones-orales-del-|Oral manifestations of HIV|oral hairy leukoplakia;HIV oral
+enferm-manifestaciones-orales-de-e|Pyostomatitis vegetans|oral Crohn;aphthous Crohn
+enferm-manifestaciones-orales-de-l|Glossitis|glossitis;atrophic glossitis
+enferm-pigmentaciones-de-la-mucosa|Oral melanosis|physiologic pigmentation gingiva;oral melanotic macule
+enferm-xerostomia-e-hiposalivacion|Xerostomia|xerostomia;dry mouth
+enferm-enfermedad-de-sjogren|Sjögren syndrome|Sjogren syndrome histology;labial gland biopsy
+enferm-calculos-salivales|Salivary gland stone|sialolith;salivary stone
+enferm-sialoadenitis-y-parotiditis|Mumps|mumps parotitis;parotitis
+enferm-tumores-de-las-glandulas-sa|Pleomorphic adenoma|pleomorphic adenoma histology;parotid tumor
+enferm-sialorrea-y-babeo|Drooling|drooling;sialorrhea
+enferm-cancer-oral|Oral cancer|oral squamous cell carcinoma histology;tongue cancer
+enferm-trastornos-orales-potencial|Leukoplakia|proliferative verrucous leukoplakia;oral submucous fibrosis
+enferm-cancer-de-orofaringe-y-vph|Oropharyngeal cancer|human papillomavirus;oropharynx
+enferm-cancer-de-labio|Lip cancer|actinic cheilitis;lip carcinoma
+enferm-quistes-odontogenicos|Odontogenic cyst|dentigerous cyst;odontogenic keratocyst
+enferm-tumores-odontogenicos-amelo|Ameloblastoma|ameloblastoma;ameloblastoma histology
+enferm-lesiones-fibrooseas-de-los-|Fibrous dysplasia of bone|cemento-osseous dysplasia;ossifying fibroma
+enferm-osteonecrosis-de-los-maxila|Osteonecrosis of the jaw|osteonecrosis of the jaw;bisphosphonate osteonecrosis
+enferm-osteorradionecrosis|Osteoradionecrosis|osteoradionecrosis;radiation therapy head neck
+enferm-mucositis-oral-por-tratamie|Mucositis|oral mucositis;mucositis
+enferm-osteomielitis-de-los-maxila|Osteomyelitis of the jaws|osteomyelitis mandible;osteomyelitis jaw
+enferm-muelas-del-juicio-incluidas|Wisdom tooth|impacted wisdom tooth;wisdom teeth panoramic
+enferm-pericoronaritis|Pericoronitis|pericoronitis;operculum
+enferm-alveolitis-seca|Dry socket|dry socket;alveolar osteitis
+enferm-infecciones-odontogenas-y-c|Odontogenic infection|facial cellulitis;odontogenic infection
+enferm-comunicacion-oroantral-y-si|Oroantral fistula|maxillary sinus;oroantral
+enferm-lesiones-del-nervio-dentari|Inferior alveolar nerve|inferior alveolar nerve;mandibular canal
+enferm-fracturas-de-mandibula-y-de|Mandibular fracture|mandible fracture;Le Fort fracture
+enferm-deformidades-dentofaciales|Dentofacial deformity|facial profile;mandibular prognathism
+enferm-fisura-labiopalatina|Cleft lip and cleft palate|cleft lip;cleft palate
+enferm-frenillos-y-anquiloglosia|Ankyloglossia|ankyloglossia;tongue tie
+enferm-mucositis-periimplantaria|Peri-implant mucositis|peri-implant mucositis;implant gingiva
+enferm-periimplantitis|Peri-implantitis|peri-implantitis;periimplantitis
+enferm-fracaso-de-implantes-dental|Dental implant,Peri-implantitis|failed dental implant;dental implant radiograph
+enferm-complicaciones-mecanicas-de|Dental implant,Abutment (dentistry)|implant screw;abutment screw
+enferm-maloclusiones-clases-de-ang|Malocclusion|malocclusion;Angle classification
+enferm-apinamiento-dental|Crowding of teeth|dental crowding;crooked teeth
+enferm-mordida-cruzada|Crossbite|crossbite;posterior crossbite
+enferm-mordida-abierta|Open bite malocclusion|open bite;anterior open bite
+enferm-sobremordida-profunda-y-res|Overbite|deep bite;overjet
+enferm-prognatismo-y-clase-iii|Prognathism|Habsburg jaw;mandibular prognathism
+enferm-caninos-incluidos-y-dientes|Impacted tooth|impacted canine;impacted tooth radiograph
+enferm-agenesias-dentales|Hypodontia|hypodontia;missing lateral incisor
+enferm-dientes-supernumerarios|Hyperdontia|supernumerary tooth;mesiodens
+enferm-anomalias-de-forma-y-tamano|Dental anomalies|dens invaginatus;fused teeth
+enferm-habitos-orales-chupete-succ|Thumb sucking|thumb sucking;pacifier
+enferm-recidiva-tras-la-ortodoncia|Retainer (orthodontics),Orthodontics|orthodontic relapse;lower incisor crowding
+enferm-la-denticion-temporal-y-sus|Deciduous teeth|baby teeth;deciduous teeth
+enferm-erupcion-dental-sintomas-y-|Teething|teething baby;teething ring
+enferm-caries-en-dientes-temporale|Early childhood caries|pediatric dentistry;stainless steel crown
+enferm-traumatismos-en-dientes-tem|Dental trauma,Deciduous teeth|primary tooth trauma;intruded primary incisor
+enferm-traumatismos-en-dientes-per|Dental trauma|dental trauma;fractured incisor
+enferm-perdida-prematura-de-diente|Space maintainer,Deciduous teeth|space maintainer;band and loop
+enferm-ninos-con-necesidades-espec|Special needs dentistry|special needs dentistry;child dentist
+enferm-ansiedad-dental-infantil|Dental fear|child at dentist;pediatric dental
+enferm-perdida-de-dientes-y-edentu|Edentulism|edentulous;toothless
+enferm-estomatitis-protesica|Denture-related stomatitis|denture stomatitis;palatal erythema denture
+enferm-problemas-con-la-dentadura-|Dentures|upper denture;complete denture
+enferm-reabsorcion-del-hueso-maxil|Alveolar ridge|edentulous mandible;alveolar resorption
+enferm-trastornos-temporomandibula|Temporomandibular joint dysfunction|TMJ;temporomandibular disorder
+enferm-dolor-miofascial-masticator|Masseter muscle|masseter muscle;muscles of mastication
+enferm-desplazamiento-del-disco-de|Articular disk of the temporomandibular joint|TMJ disc;articular disc temporomandibular
+enferm-artrosis-y-artritis-de-la-a|Temporomandibular joint,Osteoarthritis|TMJ osteoarthritis;condyle osteoarthritis
+enferm-luxacion-y-bloqueo-mandibul|Dislocation of jaw|jaw dislocation;mandible dislocation
+enferm-bruxismo|Bruxism|bruxism wear;night guard
+enferm-neuralgia-del-trigemino|Trigeminal neuralgia|trigeminal nerve;trigeminal ganglion
+enferm-sindrome-de-boca-ardiente|Burning mouth syndrome|burning tongue;tongue
+enferm-dolor-dentoalveolar-persist|Persistent idiopathic facial pain|facial pain;chronic pain
+enferm-dolor-dental-que-no-viene-d|Referred pain|maxillary sinusitis;referred pain
+enferm-halitosis|Halitosis|halimeter;halitosis
+enferm-ronquido-y-apnea-del-sueno-|Mandibular advancement splint|mandibular advancement device;sleep apnea oral appliance
+enferm-lesiones-dentales-en-el-dep|Mouthguard|mouthguard;rugby mouthguard
+enferm-alergias-en-odontologia-lat|Latex allergy|latex gloves;nitrile gloves
+boca-y-diabetes-y-salud-oral|Diabetes|glucose meter;insulin pen
+boca-y-corazon-endocarditis-y-prof|Infective endocarditis|infective endocarditis;vegetation heart valve
+boca-y-anticoagulantes-antiagregan|Anticoagulant|warfarin tablets;anticoagulant
+boca-y-bifosfonatos-denosumab-y-od|Bisphosphonate|alendronate;bisphosphonate
+boca-y-salud-oral-en-el-embarazo|Pregnancy|pregnant woman;pregnancy belly
+boca-y-cancer-quimioterapia-y-radi|Radiation therapy|radiotherapy head neck;chemotherapy
+boca-y-trasplantes-inmunosupresion|Organ transplantation|immunosuppressant;transplant surgery
+boca-y-enfermedades-autoinmunes-y-|Autoimmune disease|lupus oral;autoimmune
+boca-y-reflujo-gastroesofagico-y-d|Gastroesophageal reflux disease|acid erosion teeth;reflux
+boca-y-trastornos-de-la-conducta-a|Bulimia nervosa|perimolysis;bulimia
+boca-y-enfermedad-renal-cronica-y-|Hemodialysis|hemodialysis;dialysis machine
+boca-y-hepatopatias-y-trastornos-d|Hemophilia|liver cirrhosis;coagulation factor
+boca-y-salud-oral-y-neumonia-en-pe|Aspiration pneumonia|aspiration pneumonia;pneumonia x-ray
+boca-y-demencia-y-cuidado-de-la-bo|Dementia|dementia care;elderly hands
+boca-y-parkinson-ictus-y-salud-ora|Stroke|stroke brain CT;Parkinson
+boca-y-farmacos-que-afectan-a-la-b|Medication|pills;medication tablets
+boca-y-drogas-y-salud-oral|Methamphetamine|meth mouth;cannabis
+boca-y-infecciones-de-transmision-|Sexually transmitted infection|syphilis chancre lip;oral syphilis
+boca-y-odontogeriatria-la-boca-en-|Geriatric dentistry|elderly smile;older adult dentist
+boca-y-discapacidad-y-atencion-den|Special needs dentistry|wheelchair dental;disability dentistry
+boca-y-ansiedad-y-fobia-dental|Dental fear|dental anxiety;dentist chair
+boca-y-atencion-dental-en-residenc|Nursing home,Geriatric dentistry|nursing home;care home elderly
+boca-y-la-boca-en-atencion-primari|General practitioner|doctor examining mouth;tongue depressor
+boca-y-deportistas-y-salud-oral|Mouthguard,Sports drink|athlete mouthguard;sports drink
+urgenc-dolor-de-muelas-intenso-que|Toothache|toothache;toothache woodcut
+urgenc-flemon-e-hinchazon-facial|Dental abscess|gumboil;parulis
+urgenc-infeccion-dental-con-dificu|Deep neck infection|neck abscess CT;deep neck infection
+urgenc-angina-de-ludwig|Ludwig's angina|Ludwig's angina;submandibular space
+urgenc-diente-arrancado-de-un-golp|Avulsion (dental)|tooth avulsion;avulsed tooth
+urgenc-diente-roto-por-un-golpe|Tooth fracture|broken tooth;fractured tooth
+urgenc-diente-desplazado-o-hundido|Dental trauma|tooth luxation;dental splint trauma
+urgenc-golpes-en-los-dientes-de-le|Dental trauma,Pediatric dentistry|child dental injury;primary incisor trauma
+urgenc-hemorragia-tras-una-extracc|Dental extraction|extraction socket;gauze bite
+urgenc-heridas-en-labios-lengua-y-|Lip laceration|lip laceration;tongue laceration
+urgenc-mandibula-desencajada|Dislocation of jaw|jaw dislocation;mandible dislocation reduction
+urgenc-traumatismo-facial-fractura|Facial trauma|facial fracture;zygomatic fracture
+urgenc-reaccion-alergica-en-el-den|Anaphylaxis|epinephrine autoinjector;adrenaline
+urgenc-urgencias-medicas-en-la-con|Medical emergency|emergency kit;automated external defibrillator
+urgenc-cuerpo-extrano-tragado-o-as|Foreign body aspiration|foreign body aspiration;rubber dam
+urgenc-dolor-tras-una-endodoncia-o|Endodontic therapy|root canal treatment;endodontic files
+prueba-la-primera-visita-al-dentis|Dental examination|dental examination;dental mirror
+prueba-odontograma-y-registro-dent|Dental charting|dental chart;odontogram
+prueba-exploracion-de-la-mucosa-or|Oral cancer screening|oral examination;oral cancer screening
+prueba-sondaje-periodontal-y-perio|Periodontal probe|periodontal probe;periodontal probing
+prueba-indices-de-placa-y-de-sangr|Plaque index|plaque disclosing;bleeding on probing
+prueba-pruebas-de-vitalidad-pulpar|Pulp vitality test|electric pulp tester;pulp test
+prueba-deteccion-de-caries-visual-|Dental explorer|caries detection;dental explorer
+prueba-exploracion-de-la-atm-y-la-|Temporomandibular joint dysfunction,Temporomandibular joint|TMJ examination;jaw palpation
+prueba-analisis-de-la-oclusion|Articulating paper|articulating paper;dental articulator
+prueba-radiografia-de-aleta-de-mor|Bitewing|bitewing radiograph;bitewing x-ray
+prueba-radiografia-periapical|Dental radiography|periapical radiograph;dental x-ray
+prueba-ortopantomografia|Panoramic radiograph|orthopantomogram;panoramic radiograph
+prueba-telerradiografia-lateral-y-|Cephalometric analysis|lateral cephalogram;cephalometric radiograph
+prueba-tomografia-de-haz-conico|Cone beam computed tomography|cone beam CT dental;CBCT
+prueba-resonancia-magnetica-de-la-|Temporomandibular joint,Magnetic resonance imaging|temporomandibular joint MRI;TMJ MRI
+prueba-ecografia-de-glandulas-sali|Parotid gland,Medical ultrasound|parotid ultrasound;salivary gland ultrasound
+prueba-radiacion-en-odontologia-do|Dental radiography|dental x-ray machine;lead apron dental
+prueba-hallazgos-incidentales-en-l|Panoramic radiograph,Incidental imaging finding|panoramic radiograph incidental;calcified carotid
+prueba-biopsia-oral|Biopsy|oral biopsy;punch biopsy
+prueba-citologia-oral-y-pruebas-co|Cytology|oral cytology;exfoliative cytology
+prueba-sialometria-y-estudio-de-la|Saliva|saliva;salivary flow
+prueba-pruebas-microbiologicas-en-|Microbiology|petri dish bacteria;bacterial culture
+prueba-escaner-intraoral-y-fotogra|Intraoral scanner|intraoral scanner;dental photography
+prueba-estudio-del-sueno-y-valorac|Polysomnography|polysomnography;sleep study
+prueba-analisis-de-sangre-antes-de|Blood test|blood test tubes;blood sample
+tratam-empastes-de-composite|Dental composite|composite filling;dental composite
+tratam-amalgama-de-plata-uso-actua|Amalgam (dentistry)|amalgam filling;dental amalgam
+tratam-ionomero-de-vidrio-y-restau|Glass ionomer cement|glass ionomer cement;atraumatic restorative treatment
+tratam-odontologia-minimamente-inv|Minimally invasive dentistry|minimally invasive dentistry;dental bur
+tratam-remineralizacion-y-tratamie|Remineralisation of teeth|remineralization;fluoride gel
+tratam-infiltracion-de-resina|Resin infiltration,Tooth decay|resin infiltration;Icon resin infiltration
+tratam-incrustaciones-inlays-y-onl|Inlays and onlays|gold inlay;ceramic onlay
+tratam-endodoncia-o-tratamiento-de|Endodontic therapy|root canal treatment;endodontic files
+tratam-recubrimiento-pulpar-y-pulp|Pulpotomy|pulpotomy;pulp capping
+tratam-retratamiento-endodontico|Endodontic retreatment,Gutta-percha|endodontic retreatment;gutta-percha
+tratam-cirugia-apical|Apicoectomy|apicoectomy;apical surgery
+tratam-endodoncia-regenerativa|Regenerative endodontics|regenerative endodontics;revascularization
+tratam-raspado-y-alisado-radicular|Scaling and root planing|scaling and root planing;Gracey curette
+tratam-tratamiento-periodontal-por|Periodontology|periodontal therapy;periodontal treatment
+tratam-cirugia-periodontal-y-regen|Periodontal surgery|periodontal flap surgery;guided tissue regeneration
+tratam-injertos-de-encia-y-cirugia|Gingival graft|gingival graft;connective tissue graft
+tratam-mantenimiento-periodontal|Periodontology,Dental hygienist|periodontal maintenance;dental cleaning
+tratam-alargamiento-coronario|Crown lengthening|crown lengthening;gingivectomy
+tratam-extraccion-dental|Dental extraction|dental forceps;extraction forceps
+tratam-extraccion-de-las-muelas-de|Wisdom tooth|extracted wisdom tooth;third molar extraction
+tratam-implantes-dentales|Dental implant|dental implant;dental implant model
+tratam-regeneracion-osea-e-injerto|Bone grafting|bone graft dental;guided bone regeneration
+tratam-elevacion-del-seno-maxilar|Sinus lift|sinus lift;sinus augmentation
+tratam-cirugia-guiada-por-ordenado|Computer-guided implantology,Dental implant|surgical guide dental implant;implant planning
+tratam-cirugia-ortognatica|Orthognathic surgery|orthognathic surgery;bilateral sagittal split osteotomy
+tratam-frenectomia|Frenectomy|frenectomy;lingual frenulum
+tratam-coronas-dentales|Crown (dentistry)|dental crown;zirconia crown
+tratam-puentes-fijos|Bridge (dentistry)|dental bridge;fixed bridge
+tratam-protesis-parcial-removible|Removable partial denture|removable partial denture;cobalt chrome partial denture
+tratam-protesis-completa|Dentures|complete denture;full dentures
+tratam-sobredentaduras-sobre-impla|Implant-supported denture|implant overdenture;locator attachments
+tratam-rehabilitacion-completa-sob|All-on-4,Implant-supported denture|full arch implant;All-on-4
+tratam-materiales-ceramica-circoni|Zirconium dioxide|zirconia dental;dental ceramics
+tratam-ortodoncia-con-brackets|Dental braces|dental braces;orthodontic brackets
+tratam-alineadores-transparentes|Clear aligners|clear aligner;invisalign
+tratam-ortodoncia-interceptiva-inf|Palatal expansion|rapid palatal expander;palatal expander
+tratam-ortodoncia-en-adultos|Dental braces|adult braces;ceramic braces
+tratam-retenedores|Retainer (orthodontics)|orthodontic retainer;Hawley retainer
+tratam-ortodoncia-por-internet-sin|Clear aligners,Teledentistry|aligner trays;clear aligner case
+tratam-blanqueamiento-dental|Tooth whitening|tooth whitening;bleaching tray
+tratam-carillas-de-composite-y-de-|Veneer (dentistry)|porcelain veneers;dental veneer
+tratam-microabrasion-y-tratamiento|Microabrasion,Enamel hypoplasia|enamel microabrasion;enamel white spots
+tratam-diseno-de-sonrisa-expectati|Smile|smile teeth;smile
+tratam-anestesia-local-dental|Local anesthesia|dental syringe;dental anesthesia cartridge
+tratam-sedacion-consciente-y-anest|Sedation dentistry|nitrous oxide dental;inhalation sedation
+tratam-ferulas-de-descarga|Occlusal splint|occlusal splint;night guard
+tratam-dispositivos-de-avance-mand|Mandibular advancement splint|mandibular advancement splint;anti-snoring device
+tratam-protectores-bucales-deporti|Mouthguard|mouthguard;gum shield
+tratam-laser-en-odontologia|Dental laser|dental laser;Er:YAG laser
+tratam-odontologia-digital-cad-cam|CAD/CAM dentistry|CAD/CAM dental;dental milling machine
+tratam-fluoruro-diamino-de-plata|Silver diamine fluoride|silver diamine fluoride;SDF caries
+farmac-analgesicos-para-el-dolor-d|Analgesic|analgesic tablets;painkillers
+farmac-paracetamol-en-odontologia|Paracetamol|paracetamol tablets;acetaminophen
+farmac-ibuprofeno-y-otros-aine-en-|Ibuprofen|ibuprofen tablets;ibuprofen
+farmac-antibioticos-en-odontologia|Antibiotic|antibiotic capsules;antibiotics
+farmac-amoxicilina-y-amoxicilina-c|Amoxicillin|amoxicillin capsules;amoxicillin
+farmac-alergia-a-la-penicilina-en-|Penicillin drug reaction|penicillin;penicillin allergy
+farmac-metronidazol|Metronidazole|metronidazole tablets;metronidazole
+farmac-clindamicina-y-sus-riesgos|Clindamycin|clindamycin capsules;Clostridioides difficile
+farmac-profilaxis-antibiotica-en-o|Antibiotic prophylaxis|antibiotic prophylaxis;amoxicillin
+farmac-anestesicos-locales-articai|Articaine|articaine;anesthetic cartridge
+farmac-vasoconstrictores-en-aneste|Epinephrine|epinephrine ampoule;adrenaline ampoule
+farmac-clorhexidina|Chlorhexidine|chlorhexidine mouthwash;chlorhexidine
+farmac-fluoruros-de-uso-profesiona|Sodium fluoride|sodium fluoride;fluoride gel
+farmac-antifungicos-orales-y-topic|Antifungal|nystatin;miconazole
+farmac-antivirales-para-el-herpes-|Aciclovir|aciclovir;acyclovir cream
+farmac-corticoides-topicos-en-la-m|Topical steroid|triamcinolone;corticosteroid cream
+farmac-sustitutos-de-saliva-y-sial|Pilocarpine|pilocarpine;saliva substitute
+farmac-desensibilizantes-dentales|Dentin hypersensitivity,Potassium nitrate|desensitizing toothpaste;potassium nitrate
+farmac-acido-tranexamico-y-hemosta|Tranexamic acid|tranexamic acid;hemostatic gauze
+farmac-benzodiacepinas-y-oxido-nit|Nitrous oxide|nitrous oxide cylinder;midazolam
+farmac-antirresortivos-y-riesgo-de|Denosumab|denosumab;zoledronic acid
+farmac-interacciones-de-farmacos-e|Drug interaction|pill organizer;assorted pills
+guias-clasificacion-de-enfermedade|Periodontal disease|periodontal disease radiograph;periodontitis bone loss
+guias-guia-s3-de-la-efp-para-la-pe|Periodontology,European Federation of Periodontology|periodontal treatment;periodontist
+guias-guia-de-la-iadt-para-traumat|Dental trauma|dental trauma splint;tooth reimplantation
+guias-guias-de-antibioticos-en-odo|Antimicrobial resistance|antibiotic resistance;antibiotic susceptibility test
+guias-guia-de-fluor-y-prevencion-d|Fluoride|fluoride toothpaste tube;fluoride
+guias-delivering-better-oral-healt|National Health Service,NHS dentistry|NHS dentist;NHS dental
+guias-guias-del-sdcep|NHS Scotland,Dentistry|Scotland dental;Edinburgh dental
+guias-guias-nice-en-salud-oral|National Institute for Health and Care Excellence|NICE guidance;dental surgery UK
+guias-profilaxis-de-endocarditis-a|Infective endocarditis|endocarditis;heart valve
+guias-posicionamientos-sobre-osteo|Osteonecrosis of the jaw|exposed bone jaw;jaw osteonecrosis
+guias-criterios-dc-tmd-de-los-tras|Temporomandibular joint dysfunction|temporomandibular joint;TMJ examination
+guias-oms-salud-bucodental-mundial|Minamata Convention on Mercury|mercury element;Minamata
+guias-cartera-de-servicios-de-salu|Spanish National Health System,Healthcare in Spain|centro de salud Spain;Sistema Nacional de Salud
+guias-sociedades-cientificas-de-od|FDI World Dental Federation,American Dental Association|dental congress;dental conference
+noveda-inteligencia-artificial-en-|Artificial intelligence in healthcare,Dental radiography|artificial intelligence radiograph;dental radiograph AI
+noveda-fluoruro-diamino-de-plata-l|Silver diamine fluoride|silver fluoride;silver nitrate
+noveda-peptidos-autoensamblables-y|Tooth enamel,Hydroxyapatite|enamel prisms SEM;hydroxyapatite
+noveda-regeneracion-pulpar-y-celul|Dental pulp stem cells|dental pulp stem cells;stem cells
+noveda-farmacos-para-hacer-crecer-|Tooth regeneration,Human tooth development|tooth regeneration;tooth germ
+noveda-probioticos-orales|Probiotic|Lactobacillus;probiotic
+noveda-diagnostico-salival-y-bioma|Saliva,Salivary diagnostics|saliva test;salivary diagnostics
+noveda-cribado-del-cancer-oral-con|Oral cancer screening,VELscope|autofluorescence oral;VELscope
+noveda-implantes-cortos-estrechos-|Dental implant,Zirconium dioxide|zirconia implant;short dental implant
+noveda-impresion-3d-y-protesis-el-|3D printing,CAD/CAM dentistry|3D printed dental;dental 3D printer
+noveda-vacunacion-frente-al-vph-y-|HPV vaccine|HPV vaccine;Gardasil
+noveda-periodontitis-y-salud-gener|Periodontal disease,Inflammation|periodontitis systemic;inflammation
+noveda-fin-de-la-amalgama-en-la-un|Amalgam (dentistry)|amalgam capsules;dental amalgam mercury
+noveda-odontologia-sostenible|Toothbrush,Sustainability|sustainable dentistry;bamboo toothbrush
+histor-la-odontologia-en-la-antigu|History of dentistry|ancient dental bridge;Etruscan dental
+histor-el-gusano-dental-y-otras-cr|Tooth worm|tooth worm;tooth worm ivory
+histor-barberos-y-sacamuelas|Tooth puller|tooth puller painting;tooth drawer
+histor-pierre-fauchard-y-el-nacimi|Le Chirurgien Dentiste|Fauchard Le Chirurgien Dentiste;Fauchard
+histor-historia-de-las-dentaduras-|Dentures|George Washington dentures;Waterloo teeth
+histor-la-anestesia-nacio-en-el-de|Ether Dome|ether anesthesia 1846;first operation under ether
+histor-los-rayos-x-llegan-a-la-con|Dental radiography,Wilhelm Röntgen,X-ray|early dental x-ray;Röntgen
+histor-el-descubrimiento-del-fluor|Frederick McKay,Water fluoridation,Dental fluorosis|Colorado brown stain;Grand Rapids fluoridation
+histor-historia-del-cepillo-y-la-p|Toothbrush|miswak;antique toothbrush
+histor-la-amalgama-dos-siglos-de-c|Amalgam (dentistry)|amalgam war;antique amalgam
+histor-la-odontologia-adhesiva|Dental bonding,Michael Buonocore,Dental composite|acid etching enamel;dental bonding
+histor-la-osteointegracion-y-los-i|Osseointegration|osseointegration;titanium implant
+histor-historia-de-la-ortodoncia|Orthodontics,Edward Angle,Pierre Fauchard|antique orthodontic appliance;history of orthodontics
+histor-la-odontologia-en-espana-de|Florestán Aguilar,Dentistry in Spain|Escuela de Odontología Madrid;dentista antiguo España
+histor-el-ratoncito-perez-y-otras-|Ratoncito Pérez|Ratoncito Pérez;tooth fairy
+person-hesy-ra|Hesy-Ra|Hesy-Ra panel;Hesire
+person-abulcasis|Al-Zahrawi|Abulcasis;Al-Zahrawi instruments
+person-santa-apolonia|Apollonia of Alexandria|Saint Apollonia;Santa Apolonia
+person-ambroise-pare|Ambroise Paré|Ambroise Paré;Ambroise Pare portrait
+person-pierre-fauchard|Pierre Fauchard|Pierre Fauchard;Fauchard portrait
+person-john-hunter-y-la-denticion|John Hunter (surgeon)|John Hunter surgeon;Natural History of the Human Teeth
+person-paul-revere-dentista|Paul Revere|Paul Revere Copley;Paul Revere portrait
+person-horace-wells|Horace Wells|Horace Wells;Horace Wells portrait
+person-william-morton|William T. G. Morton|William T. G. Morton;William Morton ether
+person-chapin-harris-y-horace-hayd|Chapin A. Harris|Chapin Harris;Horace Hayden
+person-willoughby-d-miller|Willoughby D. Miller|Willoughby Miller dentist;W. D. Miller
+person-g-v-black|Greene Vardiman Black|Greene Vardiman Black;G. V. Black
+person-edward-angle|Edward Angle|Edward Angle;Edward H. Angle
+person-lucy-hobbs-taylor|Lucy Hobbs Taylor|Lucy Hobbs Taylor;Lucy Hobbs
+person-otto-walkhoff-y-la-radiogra|Otto Walkhoff|Otto Walkhoff;Walkhoff
+person-frederick-mckay-y-h-trendle|H. Trendley Dean|Trendley Dean;Frederick McKay
+person-michael-buonocore|Michael Buonocore|Michael Buonocore;Buonocore
+person-per-ingvar-branemark|Per-Ingvar Brånemark|Per-Ingvar Brånemark;Branemark
+person-harald-loe|Harald Löe|Harald Löe;Harald Loe
+person-florestan-aguilar|Florestán Aguilar|Florestán Aguilar;Florestan Aguilar
+person-bernhard-gottlieb|Bernhard Gottlieb (dentist)|Bernhard Gottlieb;Gottlieb dentist
+person-rafael-l-bowen-y-el-composi|Rafael Bowen|Rafael Bowen;Bis-GMA
+person-alan-wilson-y-el-ionomero-d|Alan Wilson (chemist)|Alan Wilson chemist;glass ionomer
+person-hugo-obwegeser|Hugo Obwegeser|Hugo Obwegeser;Obwegeser
+person-paul-keyes-y-la-triada-de-l|Paul Keyes|Paul Keyes;Streptococcus mutans
+person-jo-frencken-y-la-restauraci|Atraumatic restorative treatment,Glass ionomer cement|Jo Frencken;atraumatic restorative treatment
+pregun-cada-cuanto-hay-que-ir-al-d|Dentist|dentist;dental check-up
+pregun-cuantas-veces-al-dia-hay-qu|Tooth brushing,Toothbrush|brushing teeth;toothbrush cup
+pregun-hay-que-enjuagarse-despues-|Toothpaste,Oral hygiene|rinsing mouth;spitting toothpaste
+pregun-el-fluor-es-peligroso|Fluoride toothpaste,Water fluoridation controversy|fluoride toothpaste;toothpaste tube
+pregun-es-malo-el-blanqueamiento-d|Tooth whitening,Carbamide peroxide|whitening strips;white teeth
+pregun-hay-que-quitar-siempre-las-|Wisdom tooth|wisdom tooth;third molar
+pregun-implante-puente-o-dentadura|Bridge (dentistry),Dental implant,Dentures|implant bridge denture;missing tooth
+pregun-puedo-ir-al-dentista-embara|Pregnancy,Dentistry|pregnant dentist;pregnant woman
+pregun-un-antibiotico-quita-el-dol|Toothache,Antibiotic|antibiotic toothache;pills
+pregun-cuando-llevar-al-nino-al-de|Pediatric dentistry|child first dental visit;toddler dentist
+pregun-los-dientes-de-leche-hay-qu|Deciduous teeth,Early childhood caries|baby teeth;deciduous molars
+pregun-las-radiografias-dentales-s|Dental radiography,Radiation protection|dental x-ray;intraoral x-ray
+pregun-los-empastes-de-amalgama-so|Amalgam (dentistry),Amalgam (dentistry) controversy|amalgam fillings;silver fillings
+pregun-sirve-el-oil-pulling-o-el-c|Oil pulling|coconut oil;charcoal toothpaste
+pregun-que-hago-si-se-me-cae-un-di|Avulsion (dental),Dental trauma|knocked out tooth;tooth in milk

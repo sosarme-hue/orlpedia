@@ -1,0 +1,7 @@
+{
+  "ibp": {"files": ["Omeprazole 20mg.jpg", "Omeprazole 10mg UK.jpg", "Omeprazole 40mg vial white background.jpg"], "wiki": "Proton-pump inhibitor", "q": "omeprazole capsules", "unsplash": "medicine capsules"},
+  "antiacidos": {"files": ["Antacid-L478.jpg"], "wiki": "Antacid", "q": "antacid chewable tablets", "unsplash": "heartburn antacid tablets"},
+  "antiemeticos": {"files": ["Ondansetron 3.jpg", "Ondansetron (1).JPG", "Ondansetron vial crop.JPG"], "wiki": "Antiemetic", "q": "ondansetron tablets", "unsplash": "nausea woman"},
+  "laxantes": {"files": ["Psyllium seed husks.JPG", "Psyllium Husk.jpg", "2016-02-04 Flohsamenschalen (Plantago ovata) Psyllium Seed Husks anagoria.jpg"], "wiki": "Laxative", "q": "psyllium husk", "unsplash": "fiber psyllium"},
+  "antidiarreicos": {"files": [], "wiki": "Antidiarrheal", "q": "loperamide capsules", "unsplash": "medicine blister pack"}
+}

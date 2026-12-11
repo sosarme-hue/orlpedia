@@ -1,0 +1,7 @@
+{
+  "gilbert": {"files": ["Jaundice08.jpg", "Bilirubin ZZ.png", "Blausen 0428 Gallbladder-Liver-Pancreas Location.png"], "wiki": "Gilbert's syndrome", "q": "scleral icterus jaundice eye", "unsplash": "fasting healthy young adult"},
+  "calculos": {"files": ["Human gallstones 2015 G1.jpg", "Types of Gallstones.jpg", "Big Gallstone.JPG"], "wiki": "Gallstone", "q": "gallstones cholesterol removed gallbladder"},
+  "colecistitis": {"files": ["Blausen 0428 Gallbladder-Liver-Pancreas Location.png", "ERCP stone.jpg", "Ultrasonography of cholecystitis.jpg"], "wiki": "Cholecystitis", "q": "acute cholecystitis laparoscopic cholecystectomy"},
+  "pancreatitis": {"files": ["3D Medical Animation Acute Pancreatitis.jpg", "Akute exsudative Pankreatitis - CT axial.jpg", "Blausen 0699 PancreasAnatomy2.png"], "wiki": "Acute pancreatitis", "q": "acute pancreatitis CT scan"},
+  "pc": {"files": ["Chronische Pankreatitis mit Verkalkungen - CT axial.jpg", "CalcifiedPanDucStoneandSomefluid.png", "Blausen 0699 PancreasAnatomy2.png"], "wiki": "Chronic pancreatitis", "q": "chronic pancreatitis calcifications CT"}
+}

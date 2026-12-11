@@ -1,0 +1,30 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 1 de Oralpedia (parte 3 de 4). Lee primero /home/user/oralpedia/tools/prompt-exam-oral.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/oralpedia/tools/exam/out/lote1/q3.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/boca-y-salud/03-la-pulpa-dental.md  → ref `boca-y-salud/la-pulpa-dental/`  → cat `boca-higiene`  (La pulpa dental)
+- src/es/boca-y-salud/23-la-salud-oral-en-el-mundo.md  → ref `boca-y-salud/la-salud-oral-en-el-mundo/`  → cat `boca-higiene`  (La salud oral en el mundo)
+- src/es/higiene-bucodental/17-valoracion-del-riesgo-de-caries.md  → ref `higiene-bucodental/valoracion-del-riesgo-de-caries/`  → cat `boca-higiene`  (Valoración del riesgo de caries)
+- src/es/sintomas/17-mal-sabor-de-boca-y-alteraciones-del-gusto.md  → ref `sintomas/mal-sabor-de-boca-y-alteraciones-del-gusto/`  → cat `salud-general-urgencias`  (Mal sabor de boca y alteraciones del gusto)
+- src/es/enfermedades/14-tinciones-dentales-intrinsecas-y-extrinsecas.md  → ref `enfermedades/tinciones-dentales-intrinsecas-y-extrinsecas/`  → cat `caries-pulpa`  (Tinciones dentales intrínsecas y extrínsecas)
+- src/es/enfermedades/34-tabaco-y-periodontitis.md  → ref `enfermedades/tabaco-y-periodontitis/`  → cat `periodoncia-implantes`  (Tabaco y periodontitis)
+- src/es/enfermedades/54-enfermedad-de-sjogren.md  → ref `enfermedades/enfermedad-de-sjogren/`  → cat `mucosa-cancer`  (Enfermedad de Sjögren)
+- src/es/enfermedades/74-comunicacion-oroantral-y-sinusitis-odontogena.md  → ref `enfermedades/comunicacion-oroantral-y-sinusitis-odontogena/`  → cat `cirugia-atm`  (Comunicación oroantral y sinusitis odontógena)
+- src/es/enfermedades/94-habitos-orales-chupete-succion-del-dedo-y-respiracion-oral.md  → ref `enfermedades/habitos-orales-chupete-succion-del-dedo-y-respiracion-oral/`  → cat `ortodoncia-infantil`  (Hábitos orales: chupete, succión del dedo y respiración oral)
+- src/es/enfermedades/114-neuralgia-del-trigemino.md  → ref `enfermedades/neuralgia-del-trigemino/`  → cat `cirugia-atm`  (Neuralgia del trigémino)
+- src/es/boca-y-salud-general/13-salud-oral-y-neumonia-en-personas-mayores.md  → ref `boca-y-salud-general/salud-oral-y-neumonia-en-personas-mayores/`  → cat `salud-general-urgencias`  (Salud oral y neumonía en personas mayores)
+- src/es/urgencias/09-hemorragia-tras-una-extraccion.md  → ref `urgencias/hemorragia-tras-una-extraccion/`  → cat `salud-general-urgencias`  (Hemorragia tras una extracción)
+- src/es/pruebas/13-telerradiografia-lateral-y-cefalometria.md  → ref `pruebas/telerradiografia-lateral-y-cefalometria/`  → cat `pruebas-tratamientos-farmacos`  (Telerradiografía lateral y cefalometría)
+- src/es/tratamientos/08-endodoncia-o-tratamiento-de-conductos.md  → ref `tratamientos/endodoncia-o-tratamiento-de-conductos/`  → cat `pruebas-tratamientos-farmacos`  (Endodoncia o tratamiento de conductos)
+- src/es/tratamientos/28-puentes-fijos.md  → ref `tratamientos/puentes-fijos/`  → cat `pruebas-tratamientos-farmacos`  (Puentes fijos)
+- src/es/tratamientos/48-protectores-bucales-deportivos.md  → ref `tratamientos/protectores-bucales-deportivos/`  → cat `pruebas-tratamientos-farmacos`  (Protectores bucales deportivos)
+- src/es/farmacos/17-sustitutos-de-saliva-y-sialogogos.md  → ref `farmacos/sustitutos-de-saliva-y-sialogogos/`  → cat `pruebas-tratamientos-farmacos`  (Sustitutos de saliva y sialogogos)
+- src/es/novedades/01-inteligencia-artificial-en-el-diagnostico-dental.md  → ref `novedades/inteligencia-artificial-en-el-diagnostico-dental/`  → cat `guias-historia`  (Inteligencia artificial en el diagnóstico dental)
+- src/es/historia/07-los-rayos-x-llegan-a-la-consulta-dental.md  → ref `historia/los-rayos-x-llegan-a-la-consulta-dental/`  → cat `guias-historia`  (Los rayos X llegan a la consulta dental)
+- src/es/personajes/12-g-v-black.md  → ref `personajes/g-v-black/`  → cat `guias-historia`  (G. V. Black)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de higiene bucodental (nivel `hig`, con la cat indicada para la ficha): prevención, control de placa, técnicas de higiene, flúor y selladores, detección y criterios de derivación al dentista, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Antes de comprobar, si no existe /home/user/oralpedia/dist, ejecuta: cd /home/user/oralpedia && python3 build.py >/dev/null
+Comprueba con: cd /home/user/oralpedia && python3 tools/examenes/parse.py tools/exam/out/lote1 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

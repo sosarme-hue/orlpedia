@@ -1,0 +1,95 @@
+{
+ "name": "Pediatripedia",
+ "site": "@@OUT@@",
+ "domain": "https://pediatripedia.com",
+ "questions": "@@Q@@",
+ "date": "2026-12-05",
+ "version": "1",
+ "langs": [
+  {
+   "code": "es",
+   "path": "examenes/",
+   "bankslug": "banco/",
+   "template": "fuentes/",
+   "audience": "student",
+   "cats": {
+    "neonatologia": "Neonatología",
+    "nino-sano-vacunas": "Niño sano, alimentación, desarrollo y vacunas",
+    "infecciones": "Infecciones",
+    "resp-digestivo": "Respiratorio, alergia, digestivo y nutrición",
+    "cardio-renal-endo-hemato": "Corazón, riñón, endocrino, sangre y cáncer",
+    "neuro-desarrollo": "Neurología, desarrollo y salud mental",
+    "piel-huesos": "Piel, huesos, ojos, oídos y otros",
+    "urgencias": "Urgencias pediátricas",
+    "pruebas-tratamientos-farmacos": "Pruebas, tratamientos y fármacos",
+    "enfermeria-ap": "Enfermería pediátrica y atención primaria",
+    "guias-historia": "Guías, novedades, historia y personajes"
+   },
+   "levels": {
+    "est": "Medicina",
+    "enf": "Enfermería"
+   },
+   "tx": {
+    "title": "Exámenes tipo test de pediatría",
+    "eyebrow": "Exámenes",
+    "desc": "%d preguntas tipo test de pediatría gratuitas, con cuatro respuestas y explicación. El examen completo, con suscripción en Medpedia.",
+    "lead": "Prueba gratuitamente %d preguntas con explicación y lecturas relacionadas. Los 5 exámenes completos de pediatría (200 preguntas cada uno, con el resultado en tu correo y en PDF) están disponibles con la suscripción anual a <a href=\"https://medpedia.net/cuenta/?banco=pediatria\">Medpedia</a> (45 €/año, todas las especialidades).",
+    "noscript": "El examen interactivo necesita JavaScript. Puedes estudiar todas las preguntas en el <a href=\"%s\">banco de preguntas</a>.",
+    "note": "Preguntas formativas basadas en el contenido de Pediatripedia y en sus fuentes. No sustituyen al temario oficial de ningún examen (MIR, EIR u otros) ni a la valoración de tu equipo médico. También puedes ver estas preguntas con sus soluciones en el <a href=\"%s\">banco de preguntas</a>.",
+    "bankTitle": "Banco de preguntas de pediatría",
+    "bankDesc": "Las %d preguntas gratuitas de pediatría con sus soluciones. El banco completo, con suscripción en Medpedia.",
+    "bankLead": "Las %d preguntas gratuitas, con la solución y la explicación ocultas hasta que las abras. <a href=\"%s\">Haz el examen de muestra</a>. O suscríbete a <a href=\"https://medpedia.net/cuenta/?banco=pediatria\">Medpedia</a> para acceder al banco completo.",
+    "block": "Bloques",
+    "showAnswer": "Ver respuesta",
+    "answerIs": "Respuesta",
+    "review": "Repasa:"
+   },
+   "jstx": "{setupTitle:'Prepara tu examen',block:'Bloque',level:'Nivel',howMany:'Número de preguntas',mode:'Modo',allCats:'Todos los bloques',allLevels:'Todos',all:'Todas',practice:'Práctica: corrige al momento',exam:'Examen: corrige al final',start:'Empezar',available:function(p,n){return p+' preguntas disponibles; harás '+n+'.';},practiceHint:'Verás la respuesta correcta y la explicación tras cada pregunta.',examHint:'Responde a todas y al final verás la nota y las explicaciones de los fallos.',qn:function(i,n){return 'Pregunta '+i+' de '+n;},ok:'¡Correcto!',ko:'Incorrecto.',rightWas:'La respuesta correcta era la',review:'Repasa:',prev:'← Anterior',next:'Siguiente →',finish:'Ver resultado',quit:'Terminar',result:'Tu resultado',b4:'Excelente: dominas el tema.',b3:'Muy bien: buena base, repasa los fallos.',b2:'Aprobado: vale la pena repasar las fichas.',b1:'Por debajo del 50 %: repasa las fichas enlazadas y vuelve a intentarlo.',stats:function(a,n,m){return 'Respondidas '+a+' de '+n+' · unos '+m+' min.';},hits:'Aciertos',redo:function(n){return 'Repetir los '+n+' fallos';},again:'Nuevo examen',toReview:'Para repasar',unanswered:'Sin responder.',yours:'Tu respuesta:',right:'Correcta:',perfect:'¡Sin fallos! Los exámenes completos de 200 preguntas te esperan en Medpedia.'}"
+  },
+  {
+   "code": "en",
+   "path": "en/exams/",
+   "bankslug": "question-bank/",
+   "template": "en/sources/",
+   "audience": "student",
+   "cats": {
+    "neonatologia": "Neonatology",
+    "nino-sano-vacunas": "Child health, feeding, development and vaccines",
+    "infecciones": "Infections",
+    "resp-digestivo": "Respiratory, allergy, digestive and nutrition",
+    "cardio-renal-endo-hemato": "Heart, kidney, endocrine, blood and cancer",
+    "neuro-desarrollo": "Neurology, development and mental health",
+    "piel-huesos": "Skin, bones, eyes, ears and others",
+    "urgencias": "Paediatric emergencies",
+    "pruebas-tratamientos-farmacos": "Tests, treatments and drugs",
+    "enfermeria-ap": "Paediatric nursing and primary care",
+    "guias-historia": "Guidelines, advances, history and people"
+   },
+   "levels": {
+    "est": "Medicine",
+    "enf": "Nursing"
+   },
+   "tx": {
+    "title": "Paediatrics multiple-choice exams",
+    "eyebrow": "Exams",
+    "desc": "%d free paediatrics multiple-choice questions with four answers and an explanation. The full exam is available with a Medpedia subscription.",
+    "lead": "Try %d free questions with explanations and related reading. The 5 full paediatrics exams (200 questions each, with your result by email and as a PDF) come with the annual <a href=\"https://medpedia.net/cuenta/?banco=pediatria\">Medpedia</a> subscription (€45/year, all specialties).",
+    "noscript": "The interactive exam needs JavaScript. You can study every question in the <a href=\"%s\">question bank</a>.",
+    "note": "Training questions based on Pediatripedia's content and sources. They do not replace the official syllabus of any exam or your medical team's advice. You can also see these questions with their answers in the <a href=\"%s\">question bank</a>.",
+    "bankTitle": "Paediatrics question bank",
+    "bankDesc": "The %d free paediatrics questions with their answers. The full bank is available with a Medpedia subscription.",
+    "bankLead": "The %d free questions, with the answer and explanation hidden until you open them. <a href=\"%s\">Take the sample exam</a>. Or subscribe to <a href=\"https://medpedia.net/cuenta/?banco=pediatria\">Medpedia</a> for the full bank.",
+    "block": "Topics",
+    "showAnswer": "Show answer",
+    "answerIs": "Answer",
+    "review": "Review:"
+   },
+   "jstx": "{setupTitle:'Set up your exam',block:'Topic',level:'Level',howMany:'Number of questions',mode:'Mode',allCats:'All topics',allLevels:'All',all:'All',practice:'Practice: instant feedback',exam:'Exam: marked at the end',start:'Start',available:function(p,n){return p+' questions available; you will answer '+n+'.';},practiceHint:'You will see the right answer and the explanation after each question.',examHint:'Answer them all and at the end you will see your score and explanations for any mistakes.',qn:function(i,n){return 'Question '+i+' of '+n;},ok:'Correct!',ko:'Incorrect.',rightWas:'The right answer was',review:'Review:',prev:'← Previous',next:'Next →',finish:'See result',quit:'Finish',result:'Your result',b4:'Excellent: you know this well.',b3:'Very good: a solid base, review your mistakes.',b2:'Pass: worth reviewing the articles.',b1:'Below 50%: review the linked articles and try again.',stats:function(a,n,m){return 'Answered '+a+' of '+n+' · about '+m+' min.';},hits:'Correct',redo:function(n){return 'Retry the '+n+' mistakes';},again:'New exam',toReview:'To review',unanswered:'Not answered.',yours:'Your answer:',right:'Correct:',perfect:'No mistakes! The full 200-question exams are waiting on Medpedia.'}"
+  }
+ ],
+ "public_levels": [
+  "est",
+  "enf"
+ ],
+ "public_limit": 5
+}

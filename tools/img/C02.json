@@ -1,0 +1,7 @@
+{
+  "c-seguridad": {"files": ["SalmonellaNIAID.jpg"], "wiki": "Food safety", "q": "washing hands kitchen sink food hygiene", "unsplash": "washing vegetables kitchen"},
+  "c-mitos": {"files": ["Orange juice 1.jpg"], "wiki": "Detoxification (alternative medicine)", "q": "green juice glasses vegetables", "unsplash": "green detox juice"},
+  "c-habitos": {"files": ["Bristol stool chart.svg", "BristolStoolChart.png", "Kiwi aka.jpg"], "wiki": "Bristol stool scale", "q": "kiwifruit cut half", "unsplash": "kiwi fruit sliced"},
+  "c-estres": {"files": ["Blausen 0811 VagusNerve.png"], "wiki": "Gut–brain axis", "q": "vagus nerve illustration", "unsplash": "tired woman bed insomnia"},
+  "c-suplementos": {"files": ["Curcuma longa roots.jpg", "Pills.jpg"], "wiki": "Hepatotoxicity", "q": "dietary supplement capsules herbal", "unsplash": "supplement capsules herbs"}
+}

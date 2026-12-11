@@ -1,0 +1,20 @@
+Eres redactor médico de Orlpedia (orlpedia.com), enciclopedia bilingüe (castellano de España e inglés británico) de otorrinolaringología y cirugía de cabeza y cuello, hermana de Oculopedia y Oralpedia dentro de la red Medpedia. Hoy es 12 de diciembre de 2026.
+
+Lee primero, enteros, /home/user/orlpedia/GUIA.md (estilo, extensión, rigor, cabecera, enlaces internos) y el catálogo /home/user/orlpedia/CATALOGO.txt (los enlaces internos y el campo rel solo pueden ir a slugs que estén en él). Lee también el ejemplo /home/user/orlpedia/tools/EJEMPLO-pulmo-enfermedad.md (y para el inglés, /home/user/orlpedia/tools/EJEMPLO-pulmo-enfermedad-EN.md): es el modelo de formato, tono y profundidad, no de contenido.
+
+Tu lote («O04»). Escribe cada ficha en español y su versión inglesa completa (inglés británico, misma profundidad, no un resumen), todas dentro de /home/user/orlpedia/:
+- src/es/oido-nariz-y-garganta/13-higiene-del-oido-lo-que-conviene-y-lo-que-no.md + src/en/ear-nose-and-throat/13-ear-care-what-to-do-and-what-to-avoid.md — «Higiene del oído: lo que conviene y lo que no» / «Ear care: what to do and what to avoid» (grupo: Salud y prevención / Health and prevention; img: oido-n-higiene-del-oido-lo-que-con)
+- src/es/oido-nariz-y-garganta/14-ruido-y-salud-auditiva.md + src/en/ear-nose-and-throat/14-noise-and-hearing-health.md — «Ruido y salud auditiva» / «Noise and hearing health» (grupo: Salud y prevención / Health and prevention; img: oido-n-ruido-y-salud-auditiva)
+- src/es/oido-nariz-y-garganta/15-escucha-segura-auriculares-conciertos-y-ocio.md + src/en/ear-nose-and-throat/15-safe-listening-headphones-concerts-and-leisure.md — «Escucha segura: auriculares, conciertos y ocio» / «Safe listening: headphones, concerts and leisure» (grupo: Salud y prevención / Health and prevention; img: oido-n-escucha-segura-auriculares-)
+- src/es/oido-nariz-y-garganta/16-cuidado-de-la-voz.md + src/en/ear-nose-and-throat/16-looking-after-your-voice.md — «Cuidado de la voz» / «Looking after your voice» (grupo: Salud y prevención / Health and prevention; img: oido-n-cuidado-de-la-voz)
+
+Requisitos clave:
+- Alex pide la MÁXIMA calidad científica: contenido amplio y profundo (respeta el rango alto de palabras de la guía), con tablas (diagnóstico diferencial, clasificaciones, criterios de derivación, comparación de tratamientos) y el recuadro «En resumen» / «In brief».
+- Textos 100 % propios: no copies ni parafrasees ninguna web.
+- Fuentes actuales y fiables: las guías en su edición vigente (AAO-HNS, NICE, EPOS, ARIA, Bárány Society, SEORL-CCC, CODEPEH, OMS, NCCN/ESMO…) y los estudios clave, con al menos dos fuentes de 2023-2026 por ficha clínica cuando existan. Usa la búsqueda web con moderación (2-4 búsquedas por ficha) para confirmar ediciones vigentes y datos recientes de los que dudes. No inventes cifras, ensayos, DOI ni URL; si dudas de un DOI, cita sin él.
+- Conecta síntoma, enfermedad, prueba, tratamiento, fármaco, audiología y guía con enlaces internos del catálogo (8-18 por ficha).
+- Otros redactores trabajan en paralelo: no toques archivos que no sean los tuyos, no ejecutes build.py, no uses /mnt/project-files, no hagas git commit.
+- Al terminar ejecuta python3 /home/user/orlpedia/tools/check.py con tus archivos y corrige todos los ERROR y, en lo posible, los avisos.
+- Apunta en /home/user/orlpedia/tools/dudas/O04.txt los datos que no pudiste verificar (ficha por ficha).
+
+Respuesta final (máximo 60 palabras): archivos creados, palabras de cada ficha española y si check.py da 0 errores.

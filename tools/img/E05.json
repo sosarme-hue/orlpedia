@@ -1,0 +1,7 @@
+{
+  "cdiff": {"files": ["Clostridium difficile 01.png", "Pseudomembranous colitis 2.jpg", "Pseudomembranous colitis.jpg"], "wiki": "Clostridioides difficile infection", "q": "pseudomembranous colitis endoscopy"},
+  "parasitos": {"files": ["Giardia lamblia SEM 8698 lores.jpg", "Ascaris lumbricoides.jpeg", "Enterobius vermicularis.JPG"], "wiki": "Intestinal parasite infection", "q": "Giardia lamblia trophozoite micrograph"},
+  "crohn": {"files": ["Blausen 0286 CrohnsDisease.png", "Crohn's disease.png"], "wiki": "Crohn's disease", "q": "Crohn's disease endoscopy cobblestone ileum"},
+  "cu": {"files": ["Ulcerative colitis.png", "Ulcerative colitis (1).jpg"], "wiki": "Ulcerative colitis", "q": "ulcerative colitis colonoscopy"},
+  "microscopica": {"files": ["Collagenous colitis - intermed mag.jpg", "Lymphocytic colitis - intermed mag.jpg", "Collagenous colitis - very high mag.jpg"], "wiki": "Microscopic colitis", "q": "collagenous colitis histology"}
+}

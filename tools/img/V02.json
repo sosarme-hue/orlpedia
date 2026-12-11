@@ -1,0 +1,8 @@
+{
+  "v-meld": {"files": ["Cirrhosis liver.jpg", "Cirrhosis of Alcoholic Liver Disease (5517625779).jpg", "Cirrhosis Liver 4x.jpg"], "wiki": "Model for End-Stage Liver Disease", "q": "liver cirrhosis gross pathology"},
+  "v-bristol": {"files": ["BristolStoolChart.png", "Bristol stool chart.svg"], "wiki": "Bristol stool scale", "q": "Bristol stool scale chart", "unsplash": "toilet paper roll bathroom"},
+  "v-blatchford": {"files": ["Duodenal ulcer with visible vessel.jpg", "Gastric ulcer.jpg", "Erosive gastric ulcer.jpg"], "wiki": "Glasgow-Blatchford score", "q": "bleeding peptic ulcer endoscopy", "unsplash": "hospital emergency department"},
+  "v-mayo": {"files": ["Ulcerative colitis (1).jpg", "Ulcerative colitis.png"], "wiki": "Ulcerative colitis", "q": "ulcerative colitis colonoscopy mucosa"},
+  "v-bisap": {"files": ["Akute exsudative Pankreatitis - CT axial.jpg", "3D Medical Animation Acute Pancreatitis.jpg", "Blausen 0699 PancreasAnatomy2.png"], "wiki": "BISAP score", "q": "acute pancreatitis CT scan"},
+  "v-marcadores": {"files": ["Vacutainer tubes.jpg", "Blood samples in tubes.jpg", "Blood test.jpg"], "wiki": "Tumor marker", "q": "blood sample tubes laboratory analyser", "unsplash": "blood test tubes laboratory"}
+}

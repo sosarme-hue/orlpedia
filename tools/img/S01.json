@@ -1,0 +1,7 @@
+{
+  "dolor": {"files": ["Abdominal pain hariadhi.svg", "Blausen 0604 LargeIntestine2.png", "Blausen 0316 DigestiveSystem.png"], "wiki": "Abdominal pain", "q": "abdominal pain illustration abdomen regions", "unsplash": "stomach ache woman"},
+  "ardor": {"files": ["GERD.png", "Hiatal Hernia.png"], "wiki": "Heartburn", "q": "reflux esophagitis endoscopy", "unsplash": "heartburn chest pain"},
+  "disfagia": {"files": ["Ringe und Furchen bei Eosinophiler Ösophagitis.jpg", "Achalasie im Roentgenbild 59W - CR pa - 001.jpg", "Barium imaging for Achalasia - Flickr - brewbooks.jpg"], "wiki": "Dysphagia", "q": "esophagus swallowing illustration pharynx", "unsplash": "elderly woman drinking water"},
+  "nauseas": {"files": ["Multiple rotavirus particles.jpg"], "wiki": "Nausea", "q": "vomiting center nausea illustration", "unsplash": "nausea woman sick"},
+  "diarrea": {"files": ["Multiple rotavirus particles.jpg", "EscherichiaColi NIAID.jpg", "SalmonellaNIAID.jpg"], "wiki": "Diarrhea", "q": "norovirus electron micrograph", "unsplash": "toilet paper roll"}
+}

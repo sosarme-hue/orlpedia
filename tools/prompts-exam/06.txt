@@ -1,0 +1,30 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 2 de Oralpedia (parte 2 de 4). Lee primero /home/user/oralpedia/tools/prompt-exam-oral.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/oralpedia/tools/exam/out/lote2/q2.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/boca-y-salud/06-desarrollo-y-erupcion-de-los-dientes.md  → ref `boca-y-salud/desarrollo-y-erupcion-de-los-dientes/`  → cat `boca-higiene`  (Desarrollo y erupción de los dientes)
+- src/es/boca-y-salud/26-odontologia-higiene-dental-y-atencion-primaria-quien-hace-que.md  → ref `boca-y-salud/odontologia-higiene-dental-y-atencion-primaria-quien-hace-que/`  → cat `boca-higiene`  (Odontología, higiene dental y atención primaria: quién hace qué)
+- src/es/higiene-bucodental/20-la-higienista-dental-profesion-y-competencias.md  → ref `higiene-bucodental/la-higienista-dental-profesion-y-competencias/`  → cat `boca-higiene`  (La higienista dental: profesión y competencias)
+- src/es/sintomas/20-hormigueo-o-adormecimiento-del-labio-o-la-barbilla.md  → ref `sintomas/hormigueo-o-adormecimiento-del-labio-o-la-barbilla/`  → cat `salud-general-urgencias`  (Hormigueo o adormecimiento del labio o la barbilla)
+- src/es/enfermedades/17-periodontitis-apical.md  → ref `enfermedades/periodontitis-apical/`  → cat `caries-pulpa`  (Periodontitis apical)
+- src/es/enfermedades/37-candidiasis-oral.md  → ref `enfermedades/candidiasis-oral/`  → cat `mucosa-cancer`  (Candidiasis oral)
+- src/es/enfermedades/57-tumores-de-las-glandulas-salivales.md  → ref `enfermedades/tumores-de-las-glandulas-salivales/`  → cat `mucosa-cancer`  (Tumores de las glándulas salivales)
+- src/es/enfermedades/77-deformidades-dentofaciales.md  → ref `enfermedades/deformidades-dentofaciales/`  → cat `cirugia-atm`  (Deformidades dentofaciales)
+- src/es/enfermedades/97-erupcion-dental-sintomas-y-mitos.md  → ref `enfermedades/erupcion-dental-sintomas-y-mitos/`  → cat `ortodoncia-infantil`  (Erupción dental: síntomas y mitos)
+- src/es/enfermedades/117-dolor-dental-que-no-viene-del-diente.md  → ref `enfermedades/dolor-dental-que-no-viene-del-diente/`  → cat `cirugia-atm`  (Dolor dental que no viene del diente)
+- src/es/boca-y-salud-general/16-farmacos-que-afectan-a-la-boca.md  → ref `boca-y-salud-general/farmacos-que-afectan-a-la-boca/`  → cat `salud-general-urgencias`  (Fármacos que afectan a la boca)
+- src/es/urgencias/12-traumatismo-facial-fracturas.md  → ref `urgencias/traumatismo-facial-fracturas/`  → cat `salud-general-urgencias`  (Traumatismo facial: fracturas)
+- src/es/pruebas/16-ecografia-de-glandulas-salivales-y-cuello.md  → ref `pruebas/ecografia-de-glandulas-salivales-y-cuello/`  → cat `pruebas-tratamientos-farmacos`  (Ecografía de glándulas salivales y cuello)
+- src/es/tratamientos/11-cirugia-apical.md  → ref `tratamientos/cirugia-apical/`  → cat `pruebas-tratamientos-farmacos`  (Cirugía apical)
+- src/es/tratamientos/31-sobredentaduras-sobre-implantes.md  → ref `tratamientos/sobredentaduras-sobre-implantes/`  → cat `pruebas-tratamientos-farmacos`  (Sobredentaduras sobre implantes)
+- src/es/tratamientos/51-fluoruro-diamino-de-plata.md  → ref `tratamientos/fluoruro-diamino-de-plata/`  → cat `pruebas-tratamientos-farmacos`  (Fluoruro diamino de plata)
+- src/es/farmacos/20-benzodiacepinas-y-oxido-nitroso-para-la-ansiedad-dental.md  → ref `farmacos/benzodiacepinas-y-oxido-nitroso-para-la-ansiedad-dental/`  → cat `pruebas-tratamientos-farmacos`  (Benzodiacepinas y óxido nitroso para la ansiedad dental)
+- src/es/novedades/04-regeneracion-pulpar-y-celulas-madre-dentales.md  → ref `novedades/regeneracion-pulpar-y-celulas-madre-dentales/`  → cat `guias-historia`  (Regeneración pulpar y células madre dentales)
+- src/es/historia/10-la-amalgama-dos-siglos-de-controversia.md  → ref `historia/la-amalgama-dos-siglos-de-controversia/`  → cat `guias-historia`  (La amalgama: dos siglos de controversia)
+- src/es/personajes/15-otto-walkhoff-y-la-radiografia-dental.md  → ref `personajes/otto-walkhoff-y-la-radiografia-dental/`  → cat `guias-historia`  (Otto Walkhoff y la radiografía dental)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de higiene bucodental (nivel `hig`, con la cat indicada para la ficha): prevención, control de placa, técnicas de higiene, flúor y selladores, detección y criterios de derivación al dentista, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Antes de comprobar, si no existe /home/user/oralpedia/dist, ejecuta: cd /home/user/oralpedia && python3 build.py >/dev/null
+Comprueba con: cd /home/user/oralpedia && python3 tools/examenes/parse.py tools/exam/out/lote2 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

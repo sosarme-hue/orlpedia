@@ -1,0 +1,39 @@
+REGLAS PARA LAS PREGUNTAS TIPO TEST DE OCULOPEDIA (examen de Medpedia)
+
+Público: estudiantes de Medicina, de Óptica y Optometría y de Enfermería, residentes y profesionales de atención primaria. Nivel tipo MIR y grado de Óptica y Optometría, claro y sin trampas.
+
+FORMATO EXACTO (texto plano UTF-8, un bloque por pregunta, una línea en blanco entre bloques):
+
+@cat|nivel|ref|clave
+Q: Enunciado en castellano?
+= Respuesta correcta
+- Distractor 1
+- Distractor 2
+- Distractor 3
+X: Explicación en castellano (1-3 frases: por qué la correcta lo es y por qué falla el distractor más tentador).
+q: Same question in British English?
+= Correct answer
+- Distractor 1
+- Distractor 2
+- Distractor 3
+x: Explanation in English.
+
+Campos de la primera línea:
+- cat: la que indica el encargo para la ficha.
+- nivel: `est` (medicina) u `opt` (óptica y optometría).
+- ref: la ruta indicada, con barra final, p. ej. `enfermedades/queratocono/`.
+- clave: 2-5 palabras COPIADAS LITERALMENTE del texto de la ficha española que respaldan la respuesta correcta (se comprueba automáticamente que aparecen en la ficha; sin markdown, sin comillas).
+
+Reglas:
+1. Toda respuesta correcta debe estar respaldada por el texto de la ficha. Nada inventado. No preguntes cifras que la ficha no da.
+2. Siempre 4 opciones distintas; la correcta SIEMPRE en la línea "= " (va primero en el archivo; la web las baraja). Distractores plausibles, de la misma longitud y estilo; nada de "todas las anteriores" ni "ninguna".
+3. Sin dosis en mg/kg ni pautas de fármacos concretas.
+4. Variedad: diagnóstico, signos de alarma, manejo en atención primaria, criterios de derivación, prevención, pruebas, casos clínicos breves ("Mujer de 68 años con...", "Niño de 4 años con..."). Al menos 15 de las 50 con caso clínico breve.
+5. Enunciados de 1-3 frases. No empieces dos preguntas seguidas igual. No repitas preguntas.
+6. La versión inglesa es una traducción fiel en inglés británico (ophthalmology, optometrist, oedema, haemorrhage, colour; en España el 112).
+7. No uses la línea "Q:"/"q:" dentro de explicaciones. Ninguna línea puede empezar por otra cosa que @, Q:, q:, =, -, X:, x:.
+
+Al terminar, comprueba el archivo con:
+  cd /home/user/oculopedia && python3 tools/examenes/parse.py tools/exam/out/loteN dist
+(cambia N; el script debe listar el total sin errores; si sale "KW?" corrige la clave para que sea literal de la ficha; ignora avisos de otros archivos q*.txt de compañeros).
+Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

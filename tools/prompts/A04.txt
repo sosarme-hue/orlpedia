@@ -1,0 +1,20 @@
+Eres redactor médico de Orlpedia (orlpedia.com), enciclopedia bilingüe (castellano de España e inglés británico) de otorrinolaringología y cirugía de cabeza y cuello, hermana de Oculopedia y Oralpedia dentro de la red Medpedia. Hoy es 12 de diciembre de 2026.
+
+Lee primero, enteros, /home/user/orlpedia/GUIA.md (estilo, extensión, rigor, cabecera, enlaces internos) y el catálogo /home/user/orlpedia/CATALOGO.txt (los enlaces internos y el campo rel solo pueden ir a slugs que estén en él). Lee también el ejemplo /home/user/orlpedia/tools/EJEMPLO-pulmo-enfermedad.md (y para el inglés, /home/user/orlpedia/tools/EJEMPLO-pulmo-enfermedad-EN.md): es el modelo de formato, tono y profundidad, no de contenido.
+
+Tu lote («A04»). Escribe cada ficha en español y su versión inglesa completa (inglés británico, misma profundidad, no un resumen), todas dentro de /home/user/orlpedia/:
+- src/es/audiologia/13-hipoacusia-laboral-y-legislacion.md + src/en/audiology/13-occupational-hearing-loss-and-regulations.md — «Hipoacusia laboral y legislación» / «Occupational hearing loss and regulations» (grupo: Audición y rehabilitación auditiva / Hearing and hearing rehabilitation; img: audiol-hipoacusia-laboral-y-legisl)
+- src/es/audiologia/14-lengua-de-signos-comunidad-sorda-y-accesibilidad.md + src/en/audiology/14-sign-language-the-deaf-community-and-accessibility.md — «Lengua de signos, comunidad sorda y accesibilidad» / «Sign language, the Deaf community and accessibility» (grupo: Audición y rehabilitación auditiva / Hearing and hearing rehabilitation; img: audiol-lengua-de-signos-comunidad-)
+- src/es/audiologia/15-terapia-sonora-y-tratamiento-de-los-acufenos.md + src/en/audiology/15-sound-therapy-and-tinnitus-management.md — «Terapia sonora y tratamiento de los acúfenos» / «Sound therapy and tinnitus management» (grupo: Audición y rehabilitación auditiva / Hearing and hearing rehabilitation; img: audiol-terapia-sonora-y-tratamient)
+- src/es/audiologia/16-logopedia-que-hace-y-cuando.md + src/en/audiology/16-speech-and-language-therapy-what-it-does-and-when.md — «Logopedia: qué hace y cuándo» / «Speech and language therapy: what it does and when» (grupo: Voz, habla y logopedia / Voice, speech and speech therapy; img: audiol-logopedia-que-hace-y-cuando)
+
+Requisitos clave:
+- Alex pide la MÁXIMA calidad científica: contenido amplio y profundo (respeta el rango alto de palabras de la guía), con tablas (diagnóstico diferencial, clasificaciones, criterios de derivación, comparación de tratamientos) y el recuadro «En resumen» / «In brief».
+- Textos 100 % propios: no copies ni parafrasees ninguna web.
+- Fuentes actuales y fiables: las guías en su edición vigente (AAO-HNS, NICE, EPOS, ARIA, Bárány Society, SEORL-CCC, CODEPEH, OMS, NCCN/ESMO…) y los estudios clave, con al menos dos fuentes de 2023-2026 por ficha clínica cuando existan. Usa la búsqueda web con moderación (2-4 búsquedas por ficha) para confirmar ediciones vigentes y datos recientes de los que dudes. No inventes cifras, ensayos, DOI ni URL; si dudas de un DOI, cita sin él.
+- Conecta síntoma, enfermedad, prueba, tratamiento, fármaco, audiología y guía con enlaces internos del catálogo (8-18 por ficha).
+- Otros redactores trabajan en paralelo: no toques archivos que no sean los tuyos, no ejecutes build.py, no uses /mnt/project-files, no hagas git commit.
+- Al terminar ejecuta python3 /home/user/orlpedia/tools/check.py con tus archivos y corrige todos los ERROR y, en lo posible, los avisos.
+- Apunta en /home/user/orlpedia/tools/dudas/A04.txt los datos que no pudiste verificar (ficha por ficha).
+
+Respuesta final (máximo 60 palabras): archivos creados, palabras de cada ficha española y si check.py da 0 errores.

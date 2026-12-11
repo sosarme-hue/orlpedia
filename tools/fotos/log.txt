@@ -1,0 +1,13 @@
+leads 255
+1 boca-y-esmalte-dentina-y-cemento 4
+2 boca-y-la-pulpa-dental 9
+3 boca-y-el-periodonto-encia-ligamen 5
+4 boca-y-la-denticion-temporal-y-per 4
+5 boca-y-desarrollo-y-erupcion-de-lo 6
+6 boca-y-calendario-de-erupcion-dent 7
+7 boca-y-la-numeracion-dental-fdi-y- 9
+8 boca-y-la-saliva-y-las-glandulas-s 9
+9 boca-y-la-lengua-y-el-gusto 9
+10 boca-y-la-mucosa-oral 7
+11 boca-y-oclusion-y-masticacion 4
+12 boca-y-la-articulacion-temporomand 9

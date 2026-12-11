@@ -1,0 +1,7 @@
+{
+  "cancer-esofago": {"files": [], "wiki": "Esophageal cancer", "q": "esophageal cancer endoscopy"},
+  "hpylori": {"files": ["Ulcer-causing Bacterium (H.Pylori) Crossing Mucus Layer of Stomach.jpg", "EMpylori.jpg"], "wiki": "Helicobacter pylori", "q": "Helicobacter pylori electron micrograph"},
+  "ulcera": {"files": ["Erosive gastric ulcer.jpg", "Peptic ulcer.jpg", "Duodenal ulcer, Forrest III, healing phase.jpg"], "wiki": "Peptic ulcer disease", "q": "gastric ulcer endoscopy"},
+  "gastritis": {"files": [], "wiki": "Gastritis", "q": "gastritis endoscopy"},
+  "dispepsia": {"files": [], "wiki": "Indigestion", "q": "stomach anatomy illustration", "unsplash": "stomach ache after meal"}
+}

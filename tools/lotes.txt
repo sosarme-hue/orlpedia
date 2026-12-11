@@ -1,0 +1,66 @@
+lanzados: E01 E02 E03 E05 E07 E10 G01 D01 F01 S01 (23:40 UTC)
+lanzado: E04
+terminado F01; lanzado E06
+terminado G01; lanzado E08
+terminado S01; lanzado E09
+terminado E05; lanzado E11
+terminado D01; lanzado E12
+terminado E10; lanzado E13
+terminado E03; lanzado E14
+terminado E02; lanzado E15
+terminado E01; lanzado E16
+terminado E07; lanzado E17
+terminado E04; lanzado E18
+terminado E06; lanzado E19
+terminado E09; lanzado E20
+terminado E08; lanzado S02
+terminado E11; lanzado S03
+terminado E12; lanzado D02
+terminado E15; lanzado D03
+terminado E16; lanzado D04
+terminado E17; lanzado T01
+terminado E14; lanzado T02
+terminado E13; lanzado T03
+terminado E18; lanzado F02
+terminado S02; lanzado F03
+terminado E20; lanzado F04
+terminado S03; lanzado G02
+terminado E19; lanzado G03
+terminado T01; lanzado G04
+terminado T03; lanzado V01
+terminado D03; lanzado V02
+terminado D04; lanzado C01
+terminado T02; lanzado C02
+terminado D02; lanzado C03
+terminado C03; lanzado N01
+terminado F04; lanzado N02
+terminado F02; lanzado P01
+terminado G02; lanzado P02
+terminado F03, G03, V01; lanzado Q01, Q02
+terminado C02
+terminado G04
+terminado C01
+terminado V02
+terminado P01
+terminado N01
+terminado Q01
+terminado P02
+terminado Q02
+terminado N02 — todos los lotes
+lanzados R1-R7 (revisión) y E01-E03 (examen)
+terminado R7; lanzado E04
+terminado R2; lanzado E05
+terminado R3; lanzado E06
+terminado R4; lanzado E07
+terminado R1; lanzado E08
+terminado E02; lanzado E09
+terminado E01; lanzado E10
+terminado E03
+terminado R5
+terminado E06
+terminado E04
+terminado E09
+terminado E07
+terminado E10
+terminado E05
+terminado E08 — exámenes completos

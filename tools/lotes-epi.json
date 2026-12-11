@@ -1,0 +1,391 @@
+[
+[
+"conceptos-y-metodos|methods|01|que-es-la-epidemiologia|what-is-epidemiology|Qué es la epidemiología|What is epidemiology",
+"conceptos-y-metodos|methods|02|historia-natural-de-la-enfermedad|natural-history-of-disease|Historia natural de la enfermedad|Natural history of disease",
+"conceptos-y-metodos|methods|03|causalidad-y-criterios-de-bradford-hill|causation-and-the-bradford-hill-criteria|Causalidad y criterios de Bradford Hill|Causation and the Bradford Hill criteria",
+"conceptos-y-metodos|methods|04|la-triada-epidemiologica|the-epidemiological-triad|La tríada epidemiológica|The epidemiological triad",
+"conceptos-y-metodos|methods|05|determinantes-de-la-salud|determinants-of-health|Determinantes de la salud|Determinants of health"
+],
+[
+"conceptos-y-metodos|methods|06|transicion-epidemiologica-y-demografica|epidemiological-and-demographic-transition|Transición epidemiológica y demográfica|Epidemiological and demographic transition",
+"conceptos-y-metodos|methods|07|incidencia-y-prevalencia|incidence-and-prevalence|Incidencia y prevalencia|Incidence and prevalence",
+"conceptos-y-metodos|methods|08|tasas-de-mortalidad-y-letalidad|mortality-and-case-fatality-rates|Tasas de mortalidad y letalidad|Mortality and case fatality rates",
+"conceptos-y-metodos|methods|09|estandarizacion-de-tasas|standardisation-of-rates|Estandarización de tasas|Standardisation of rates",
+"conceptos-y-metodos|methods|10|anos-de-vida-ajustados-por-discapacidad|disability-adjusted-life-years|Años de vida ajustados por discapacidad (AVAD)|Disability-adjusted life years (DALYs)"
+],
+[
+"conceptos-y-metodos|methods|11|esperanza-de-vida|life-expectancy|Esperanza de vida|Life expectancy",
+"conceptos-y-metodos|methods|12|exceso-de-mortalidad|excess-mortality|Exceso de mortalidad|Excess mortality",
+"conceptos-y-metodos|methods|13|riesgo-relativo|relative-risk|Riesgo relativo|Relative risk",
+"conceptos-y-metodos|methods|14|odds-ratio|odds-ratio|Odds ratio|Odds ratio",
+"conceptos-y-metodos|methods|15|hazard-ratio-y-analisis-de-supervivencia|hazard-ratio-and-survival-analysis|Hazard ratio y análisis de supervivencia|Hazard ratio and survival analysis"
+],
+[
+"conceptos-y-metodos|methods|16|riesgo-atribuible-y-fraccion-atribuible|attributable-risk-and-attributable-fraction|Riesgo atribuible y fracción atribuible|Attributable risk and attributable fraction",
+"conceptos-y-metodos|methods|17|numero-necesario-a-tratar|number-needed-to-treat|Número necesario a tratar (NNT)|Number needed to treat (NNT)",
+"conceptos-y-metodos|methods|18|intervalos-de-confianza-y-valor-p|confidence-intervals-and-p-values|Intervalos de confianza y valor p|Confidence intervals and p-values",
+"conceptos-y-metodos|methods|19|estudios-de-cohortes|cohort-studies|Estudios de cohortes|Cohort studies",
+"conceptos-y-metodos|methods|20|estudios-de-casos-y-controles|case-control-studies|Estudios de casos y controles|Case-control studies"
+],
+[
+"conceptos-y-metodos|methods|21|estudios-transversales|cross-sectional-studies|Estudios transversales|Cross-sectional studies",
+"conceptos-y-metodos|methods|22|estudios-ecologicos|ecological-studies|Estudios ecológicos|Ecological studies",
+"conceptos-y-metodos|methods|23|ensayos-clinicos-aleatorizados|randomised-controlled-trials|Ensayos clínicos aleatorizados|Randomised controlled trials",
+"conceptos-y-metodos|methods|24|revisiones-sistematicas-y-metaanalisis|systematic-reviews-and-meta-analyses|Revisiones sistemáticas y metaanálisis|Systematic reviews and meta-analyses",
+"conceptos-y-metodos|methods|25|piramide-de-la-evidencia-y-grade|evidence-hierarchy-and-grade|Pirámide de la evidencia y GRADE|Evidence hierarchy and GRADE"
+],
+[
+"conceptos-y-metodos|methods|26|sesgos-en-epidemiologia|bias-in-epidemiology|Sesgos en epidemiología|Bias in epidemiology",
+"conceptos-y-metodos|methods|27|confusion-y-modificacion-del-efecto|confounding-and-effect-modification|Confusión y modificación del efecto|Confounding and effect modification",
+"conceptos-y-metodos|methods|28|validez-interna-y-externa|internal-and-external-validity|Validez interna y externa|Internal and external validity",
+"conceptos-y-metodos|methods|29|correlacion-no-es-causalidad|correlation-is-not-causation|Correlación no es causalidad|Correlation is not causation",
+"conceptos-y-metodos|methods|30|sensibilidad-y-especificidad|sensitivity-and-specificity|Sensibilidad y especificidad|Sensitivity and specificity"
+],
+[
+"conceptos-y-metodos|methods|31|valores-predictivos-y-teorema-de-bayes|predictive-values-and-bayes-theorem|Valores predictivos y teorema de Bayes|Predictive values and Bayes' theorem",
+"conceptos-y-metodos|methods|32|criterios-de-un-buen-cribado|principles-of-screening|Criterios de un buen cribado|Principles of screening",
+"conceptos-y-metodos|methods|33|sobrediagnostico|overdiagnosis|Sobrediagnóstico|Overdiagnosis",
+"conceptos-y-metodos|methods|34|numero-reproductivo-basico-y-efectivo|basic-and-effective-reproduction-number|Número reproductivo básico (R0) y efectivo|Basic and effective reproduction number",
+"conceptos-y-metodos|methods|35|periodo-de-incubacion-e-intervalo-serial|incubation-period-and-serial-interval|Periodo de incubación e intervalo serial|Incubation period and serial interval"
+],
+[
+"conceptos-y-metodos|methods|36|cadena-de-transmision|chain-of-infection|Cadena de transmisión|Chain of infection",
+"conceptos-y-metodos|methods|37|modelos-epidemiologicos|epidemic-models|Modelos epidemiológicos (SIR)|Epidemic models (SIR)",
+"conceptos-y-metodos|methods|38|inmunidad-de-grupo|herd-immunity|Inmunidad de grupo|Herd immunity"
+],
+[
+"enfermedades|diseases|01|gripe|influenza|Gripe|Influenza",
+"enfermedades|diseases|02|covid-19|covid-19|COVID-19|COVID-19",
+"enfermedades|diseases|03|virus-respiratorio-sincitial|respiratory-syncytial-virus|Virus respiratorio sincitial|Respiratory syncytial virus",
+"enfermedades|diseases|04|tuberculosis|tuberculosis|Tuberculosis|Tuberculosis",
+"enfermedades|diseases|05|sarampion|measles|Sarampión|Measles"
+],
+[
+"enfermedades|diseases|06|tos-ferina|whooping-cough|Tos ferina|Whooping cough",
+"enfermedades|diseases|07|enfermedad-meningococica|meningococcal-disease|Enfermedad meningocócica|Meningococcal disease",
+"enfermedades|diseases|08|enfermedad-neumococica|pneumococcal-disease|Enfermedad neumocócica|Pneumococcal disease",
+"enfermedades|diseases|09|legionelosis|legionnaires-disease|Legionelosis|Legionnaires' disease",
+"enfermedades|diseases|10|varicela-y-herpes-zoster|chickenpox-and-shingles|Varicela y herpes zóster|Chickenpox and shingles"
+],
+[
+"enfermedades|diseases|11|difteria|diphtheria|Difteria|Diphtheria",
+"enfermedades|diseases|12|vih-y-sida|hiv-and-aids|VIH y sida|HIV and AIDS",
+"enfermedades|diseases|13|hepatitis-b|hepatitis-b|Hepatitis B|Hepatitis B",
+"enfermedades|diseases|14|hepatitis-c|hepatitis-c|Hepatitis C|Hepatitis C",
+"enfermedades|diseases|15|sifilis|syphilis|Sífilis|Syphilis"
+],
+[
+"enfermedades|diseases|16|gonorrea-y-clamidia|gonorrhoea-and-chlamydia|Gonorrea y clamidia|Gonorrhoea and chlamydia",
+"enfermedades|diseases|17|virus-del-papiloma-humano|human-papillomavirus|Virus del papiloma humano|Human papillomavirus",
+"enfermedades|diseases|18|mpox|mpox|Mpox|Mpox",
+"enfermedades|diseases|19|colera|cholera|Cólera|Cholera",
+"enfermedades|diseases|20|salmonelosis|salmonellosis|Salmonelosis|Salmonellosis"
+],
+[
+"enfermedades|diseases|21|listeriosis|listeriosis|Listeriosis|Listeriosis",
+"enfermedades|diseases|22|campilobacteriosis|campylobacteriosis|Campilobacteriosis|Campylobacteriosis",
+"enfermedades|diseases|23|hepatitis-a|hepatitis-a|Hepatitis A|Hepatitis A",
+"enfermedades|diseases|24|norovirus|norovirus|Norovirus|Norovirus",
+"enfermedades|diseases|25|poliomielitis|poliomyelitis|Poliomielitis|Poliomyelitis"
+],
+[
+"enfermedades|diseases|26|fiebre-tifoidea|typhoid-fever|Fiebre tifoidea|Typhoid fever",
+"enfermedades|diseases|27|malaria|malaria|Malaria|Malaria",
+"enfermedades|diseases|28|dengue|dengue|Dengue|Dengue",
+"enfermedades|diseases|29|zika|zika|Zika|Zika",
+"enfermedades|diseases|30|chikungunya|chikungunya|Chikungunya|Chikungunya"
+],
+[
+"enfermedades|diseases|31|fiebre-amarilla|yellow-fever|Fiebre amarilla|Yellow fever",
+"enfermedades|diseases|32|virus-del-nilo-occidental|west-nile-virus|Virus del Nilo Occidental|West Nile virus",
+"enfermedades|diseases|33|enfermedad-de-lyme|lyme-disease|Enfermedad de Lyme|Lyme disease",
+"enfermedades|diseases|34|leishmaniasis|leishmaniasis|Leishmaniasis|Leishmaniasis",
+"enfermedades|diseases|35|enfermedad-de-chagas|chagas-disease|Enfermedad de Chagas|Chagas disease"
+],
+[
+"enfermedades|diseases|36|rabia|rabies|Rabia|Rabies",
+"enfermedades|diseases|37|gripe-aviar|avian-influenza|Gripe aviar|Avian influenza",
+"enfermedades|diseases|38|enfermedad-por-el-virus-del-ebola|ebola-virus-disease|Enfermedad por el virus del Ébola|Ebola virus disease",
+"enfermedades|diseases|39|fiebre-hemorragica-de-crimea-congo|crimean-congo-haemorrhagic-fever|Fiebre hemorrágica de Crimea-Congo|Crimean-Congo haemorrhagic fever",
+"enfermedades|diseases|40|resistencia-a-los-antimicrobianos|antimicrobial-resistance|Resistencia a los antimicrobianos|Antimicrobial resistance"
+],
+[
+"enfermedades|diseases|41|infecciones-relacionadas-con-la-asistencia-sanitaria|healthcare-associated-infections|Infecciones relacionadas con la asistencia sanitaria|Healthcare-associated infections",
+"enfermedades|diseases|42|enfermedad-cardiovascular|cardiovascular-disease|Enfermedad cardiovascular|Cardiovascular disease",
+"enfermedades|diseases|43|cancer|cancer|Cáncer|Cancer",
+"enfermedades|diseases|44|diabetes-tipo-2|type-2-diabetes|Diabetes tipo 2|Type 2 diabetes",
+"enfermedades|diseases|45|obesidad|obesity|Obesidad|Obesity"
+],
+[
+"enfermedades|diseases|46|hipertension-arterial|high-blood-pressure|Hipertensión arterial|High blood pressure",
+"enfermedades|diseases|47|epoc|copd|EPOC|COPD",
+"enfermedades|diseases|48|demencia|dementia|Demencia|Dementia",
+"enfermedades|diseases|49|depresion-y-salud-mental|depression-and-mental-health|Depresión y salud mental|Depression and mental health",
+"enfermedades|diseases|50|suicidio|suicide|Suicidio|Suicide"
+],
+[
+"enfermedades|diseases|51|tabaquismo|smoking|Tabaquismo|Smoking",
+"enfermedades|diseases|52|alcohol|alcohol|Alcohol|Alcohol",
+"enfermedades|diseases|53|sedentarismo|physical-inactivity|Sedentarismo|Physical inactivity",
+"enfermedades|diseases|54|contaminacion-del-aire|air-pollution|Contaminación del aire|Air pollution",
+"enfermedades|diseases|55|calor-extremo-y-salud|extreme-heat-and-health|Calor extremo y salud|Extreme heat and health"
+],
+[
+"enfermedades|diseases|56|lesiones-por-trafico|road-traffic-injuries|Lesiones por tráfico|Road traffic injuries",
+"enfermedades|diseases|57|violencia-de-genero|gender-based-violence|Violencia de género|Gender-based violence",
+"enfermedades|diseases|58|cambio-climatico-y-salud|climate-change-and-health|Cambio climático y salud|Climate change and health"
+],
+[
+"brotes-y-pandemias|outbreaks|01|plaga-de-justiniano|plague-of-justinian|Plaga de Justiniano|Plague of Justinian",
+"brotes-y-pandemias|outbreaks|02|la-peste-negra|the-black-death|La peste negra|The Black Death",
+"brotes-y-pandemias|outbreaks|03|viruela-en-america|smallpox-in-the-americas|Viruela en América|Smallpox in the Americas",
+"brotes-y-pandemias|outbreaks|04|fiebre-amarilla-en-barcelona-1821|yellow-fever-in-barcelona-1821|Fiebre amarilla en Barcelona (1821)|Yellow fever in Barcelona (1821)",
+"brotes-y-pandemias|outbreaks|05|el-colera-de-broad-street-1854|the-broad-street-cholera-outbreak-1854|El cólera de Broad Street (1854)|The Broad Street cholera outbreak (1854)"
+],
+[
+"brotes-y-pandemias|outbreaks|06|la-fiebre-puerperal-en-viena|puerperal-fever-in-vienna|La fiebre puerperal en Viena|Puerperal fever in Vienna",
+"brotes-y-pandemias|outbreaks|07|gripe-de-1918|the-1918-influenza-pandemic|Gripe de 1918|The 1918 influenza pandemic",
+"brotes-y-pandemias|outbreaks|08|mary-mallon-maria-tifoidea|mary-mallon-typhoid-mary|Mary Mallon, «María Tifoidea»|Mary Mallon, 'Typhoid Mary'",
+"brotes-y-pandemias|outbreaks|09|polio-en-el-siglo-xx|polio-in-the-20th-century|Polio en el siglo XX|Polio in the 20th century",
+"brotes-y-pandemias|outbreaks|10|erradicacion-de-la-viruela|smallpox-eradication|Erradicación de la viruela|Smallpox eradication"
+],
+[
+"brotes-y-pandemias|outbreaks|11|sindrome-del-aceite-toxico-1981|toxic-oil-syndrome-1981|Síndrome del aceite tóxico (1981)|Toxic oil syndrome (1981)",
+"brotes-y-pandemias|outbreaks|12|la-epidemia-de-vih|the-hiv-epidemic|La epidemia de VIH|The HIV epidemic",
+"brotes-y-pandemias|outbreaks|13|encefalopatia-espongiforme-bovina|mad-cow-disease|Encefalopatía espongiforme bovina|Mad cow disease (BSE)",
+"brotes-y-pandemias|outbreaks|14|sars-2003|sars-2003|SARS (2003)|SARS (2003)",
+"brotes-y-pandemias|outbreaks|15|gripe-a-h1n1-2009|h1n1-influenza-2009|Gripe A H1N1 (2009)|H1N1 influenza (2009)"
+],
+[
+"brotes-y-pandemias|outbreaks|16|ebola-en-africa-occidental-2014-2016|ebola-in-west-africa-2014-2016|Ébola en África Occidental (2014-2016)|Ebola in West Africa (2014-2016)",
+"brotes-y-pandemias|outbreaks|17|zika-y-microcefalia-2015-2016|zika-and-microcephaly-2015-2016|Zika y microcefalia (2015-2016)|Zika and microcephaly (2015-2016)",
+"brotes-y-pandemias|outbreaks|18|pandemia-de-covid-19|the-covid-19-pandemic|Pandemia de COVID-19|The COVID-19 pandemic",
+"brotes-y-pandemias|outbreaks|19|mpox-2022|mpox-2022|Mpox (2022)|Mpox (2022)",
+"brotes-y-pandemias|outbreaks|20|brote-de-e-coli-en-alemania-2011|e-coli-outbreak-in-germany-2011|Brote de E. coli en Alemania (2011)|E. coli outbreak in Germany (2011)"
+],
+[
+"vigilancia-y-control|surveillance|01|vigilancia-epidemiologica|public-health-surveillance|Vigilancia epidemiológica|Public health surveillance",
+"vigilancia-y-control|surveillance|02|enfermedades-de-declaracion-obligatoria|notifiable-diseases|Enfermedades de declaración obligatoria|Notifiable diseases",
+"vigilancia-y-control|surveillance|03|vigilancia-de-aguas-residuales|wastewater-surveillance|Vigilancia de aguas residuales|Wastewater surveillance",
+"vigilancia-y-control|surveillance|04|vigilancia-sindromica-y-centinela|syndromic-and-sentinel-surveillance|Vigilancia sindrómica y centinela|Syndromic and sentinel surveillance",
+"vigilancia-y-control|surveillance|05|vigilancia-genomica|genomic-surveillance|Vigilancia genómica|Genomic surveillance"
+],
+[
+"vigilancia-y-control|surveillance|06|registros-de-cancer-y-de-mortalidad|cancer-and-mortality-registries|Registros de cáncer y de mortalidad|Cancer and mortality registries",
+"vigilancia-y-control|surveillance|07|investigacion-de-un-brote-paso-a-paso|investigating-an-outbreak-step-by-step|Investigación de un brote paso a paso|Investigating an outbreak step by step",
+"vigilancia-y-control|surveillance|08|la-curva-epidemica|the-epidemic-curve|La curva epidémica|The epidemic curve",
+"vigilancia-y-control|surveillance|09|estudio-de-contactos|contact-tracing|Estudio de contactos|Contact tracing",
+"vigilancia-y-control|surveillance|10|aislamiento-y-cuarentena|isolation-and-quarantine|Aislamiento y cuarentena|Isolation and quarantine"
+],
+[
+"vigilancia-y-control|surveillance|11|medidas-no-farmacologicas|non-pharmaceutical-interventions|Medidas no farmacológicas|Non-pharmaceutical interventions",
+"vigilancia-y-control|surveillance|12|comunicacion-de-riesgos|risk-communication|Comunicación de riesgos|Risk communication",
+"vigilancia-y-control|surveillance|13|reglamento-sanitario-internacional|international-health-regulations|Reglamento Sanitario Internacional|International Health Regulations",
+"vigilancia-y-control|surveillance|14|una-sola-salud|one-health|Una sola salud (One Health)|One Health",
+"vigilancia-y-control|surveillance|15|organismos-de-salud-publica|public-health-agencies|Organismos de salud pública|Public health agencies"
+],
+[
+"vigilancia-y-control|surveillance|16|preparacion-ante-pandemias|pandemic-preparedness|Preparación ante pandemias|Pandemic preparedness"
+],
+[
+"vacunas|vaccines|01|como-funciona-una-vacuna|how-a-vaccine-works|Cómo funciona una vacuna|How a vaccine works",
+"vacunas|vaccines|02|tipos-de-vacunas|types-of-vaccines|Tipos de vacunas|Types of vaccines",
+"vacunas|vaccines|03|vacunas-de-arnm|mrna-vaccines|Vacunas de ARNm|mRNA vaccines",
+"vacunas|vaccines|04|eficacia-y-efectividad-vacunal|vaccine-efficacy-and-effectiveness|Eficacia y efectividad vacunal|Vaccine efficacy and effectiveness",
+"vacunas|vaccines|05|seguridad-y-farmacovigilancia-de-vacunas|vaccine-safety-and-pharmacovigilance|Seguridad y farmacovigilancia de vacunas|Vaccine safety and pharmacovigilance"
+],
+[
+"vacunas|vaccines|06|calendario-de-vacunacion-infantil|childhood-immunisation-schedule|Calendario de vacunación infantil|Childhood immunisation schedule",
+"vacunas|vaccines|07|vacunacion-del-adulto|adult-vaccination|Vacunación del adulto|Adult vaccination",
+"vacunas|vaccines|08|vacunacion-en-el-embarazo|vaccination-in-pregnancy|Vacunación en el embarazo|Vaccination in pregnancy",
+"vacunas|vaccines|09|vacunas-del-viajero|travel-vaccines|Vacunas del viajero|Travel vaccines",
+"vacunas|vaccines|10|vacuna-de-la-gripe|flu-vaccine|Vacuna de la gripe|Flu vaccine"
+],
+[
+"vacunas|vaccines|11|vacuna-triple-virica|mmr-vaccine|Vacuna triple vírica|MMR vaccine",
+"vacunas|vaccines|12|vacuna-del-vph|hpv-vaccine|Vacuna del VPH|HPV vaccine",
+"vacunas|vaccines|13|vacunas-frente-al-neumococo|pneumococcal-vaccines|Vacunas frente al neumococo|Pneumococcal vaccines",
+"vacunas|vaccines|14|vacunas-frente-al-vrs|rsv-vaccines|Vacunas frente al VRS|RSV vaccines",
+"vacunas|vaccines|15|reticencia-vacunal|vaccine-hesitancy|Reticencia vacunal|Vaccine hesitancy"
+],
+[
+"vacunas|vaccines|16|mitos-sobre-las-vacunas|vaccine-myths|Mitos sobre las vacunas|Vaccine myths"
+],
+[
+"prevencion-y-salud-publica|prevention|01|niveles-de-prevencion|levels-of-prevention|Niveles de prevención|Levels of prevention",
+"prevencion-y-salud-publica|prevention|02|paradoja-de-la-prevencion-de-rose|roses-prevention-paradox|Paradoja de la prevención de Rose|Rose's prevention paradox",
+"prevencion-y-salud-publica|prevention|03|promocion-de-la-salud|health-promotion|Promoción de la salud|Health promotion",
+"prevencion-y-salud-publica|prevention|04|higiene-de-manos|hand-hygiene|Higiene de manos|Hand hygiene",
+"prevencion-y-salud-publica|prevention|05|cribado-de-cancer-de-mama|breast-cancer-screening|Cribado de cáncer de mama|Breast cancer screening"
+],
+[
+"prevencion-y-salud-publica|prevention|06|cribado-de-cancer-colorrectal|bowel-cancer-screening|Cribado de cáncer colorrectal|Bowel cancer screening",
+"prevencion-y-salud-publica|prevention|07|cribado-de-cancer-de-cuello-uterino|cervical-cancer-screening|Cribado de cáncer de cuello uterino|Cervical cancer screening",
+"prevencion-y-salud-publica|prevention|08|cribado-neonatal|newborn-screening|Cribado neonatal|Newborn screening",
+"prevencion-y-salud-publica|prevention|09|cribado-de-cancer-de-pulmon|lung-cancer-screening|Cribado de cáncer de pulmón|Lung cancer screening",
+"prevencion-y-salud-publica|prevention|10|desigualdades-sociales-en-salud|health-inequalities|Desigualdades sociales en salud|Health inequalities"
+],
+[
+"prevencion-y-salud-publica|prevention|11|salud-en-todas-las-politicas|health-in-all-policies|Salud en todas las políticas|Health in all policies",
+"prevencion-y-salud-publica|prevention|12|salud-global|global-health|Salud global|Global health",
+"prevencion-y-salud-publica|prevention|13|seguridad-alimentaria|food-safety|Seguridad alimentaria|Food safety",
+"prevencion-y-salud-publica|prevention|14|salud-laboral|occupational-health|Salud laboral|Occupational health"
+],
+[
+"calculadoras|calculators|01|calculadora-de-tabla-2-2|2-2-table-calculator|Calculadora de tabla 2×2|2×2 table calculator",
+"calculadoras|calculators|02|calculadora-de-sensibilidad-especificidad-y-valores-predictivos|sensitivity-specificity-and-predictive-value-calculator|Calculadora de sensibilidad, especificidad y valores predictivos|Sensitivity, specificity and predictive value calculator",
+"calculadoras|calculators|03|calculadora-de-tasas-estandarizadas|standardised-rate-calculator|Calculadora de tasas estandarizadas|Standardised rate calculator",
+"calculadoras|calculators|04|calculadora-de-tamano-muestral|sample-size-calculator|Calculadora de tamaño muestral|Sample size calculator",
+"calculadoras|calculators|05|calculadora-de-nnt|nnt-calculator|Calculadora de NNT|NNT calculator"
+],
+[
+"calculadoras|calculators|06|simulador-sir-de-una-epidemia|sir-epidemic-simulator|Simulador SIR de una epidemia|SIR epidemic simulator",
+"calculadoras|calculators|07|calculadora-de-inmunidad-de-grupo|herd-immunity-threshold-calculator|Calculadora de inmunidad de grupo|Herd immunity threshold calculator",
+"calculadoras|calculators|08|calculadora-de-intervalos-de-confianza|confidence-interval-calculator|Calculadora de intervalos de confianza|Confidence interval calculator"
+],
+[
+"guias-y-recursos|guidelines|01|strobe|strobe|STROBE|STROBE",
+"guias-y-recursos|guidelines|02|consort|consort|CONSORT|CONSORT",
+"guias-y-recursos|guidelines|03|prisma|prisma|PRISMA|PRISMA",
+"guias-y-recursos|guidelines|04|stard|stard|STARD|STARD",
+"guias-y-recursos|guidelines|05|organizacion-mundial-de-la-salud|world-health-organization|Organización Mundial de la Salud|World Health Organization"
+],
+[
+"guias-y-recursos|guidelines|06|ecdc|ecdc|ECDC|ECDC",
+"guias-y-recursos|guidelines|07|cdc|cdc|CDC|CDC",
+"guias-y-recursos|guidelines|08|centro-nacional-de-epidemiologia-y-renave|spains-national-centre-of-epidemiology-and-renave|Centro Nacional de Epidemiología y RENAVE|Spain's National Centre of Epidemiology and RENAVE",
+"guias-y-recursos|guidelines|09|carga-mundial-de-enfermedad|global-burden-of-disease|Carga mundial de enfermedad (GBD)|Global Burden of Disease (GBD)",
+"guias-y-recursos|guidelines|10|fuentes-de-datos-abiertos-de-salud|open-health-data-sources|Fuentes de datos abiertos de salud|Open health data sources"
+],
+[
+"personajes|people|01|hipocrates|hippocrates|Hipócrates|Hippocrates",
+"personajes|people|02|john-graunt|john-graunt|John Graunt|John Graunt",
+"personajes|people|03|james-lind|james-lind|James Lind|James Lind",
+"personajes|people|04|edward-jenner|edward-jenner|Edward Jenner|Edward Jenner",
+"personajes|people|05|ignaz-semmelweis|ignaz-semmelweis|Ignaz Semmelweis|Ignaz Semmelweis"
+],
+[
+"personajes|people|06|john-snow|john-snow|John Snow|John Snow",
+"personajes|people|07|william-farr|william-farr|William Farr|William Farr",
+"personajes|people|08|florence-nightingale|florence-nightingale|Florence Nightingale|Florence Nightingale",
+"personajes|people|09|robert-koch|robert-koch|Robert Koch|Robert Koch",
+"personajes|people|10|louis-pasteur|louis-pasteur|Louis Pasteur|Louis Pasteur"
+],
+[
+"personajes|people|11|jaume-ferran-i-clua|jaume-ferran-i-clua|Jaume Ferran i Clua|Jaume Ferran i Clua",
+"personajes|people|12|richard-doll-y-austin-bradford-hill|richard-doll-and-austin-bradford-hill|Richard Doll y Austin Bradford Hill|Richard Doll and Austin Bradford Hill",
+"personajes|people|13|geoffrey-rose|geoffrey-rose|Geoffrey Rose|Geoffrey Rose",
+"personajes|people|14|donald-a-henderson|donald-a-henderson|Donald A. Henderson|Donald A. Henderson",
+"personajes|people|15|hans-rosling|hans-rosling|Hans Rosling|Hans Rosling"
+],
+[
+"novedades|advances|01|vigilancia-de-aguas-residuales-tras-la-covid-19|wastewater-surveillance-after-covid-19|Vigilancia de aguas residuales tras la COVID-19|Wastewater surveillance after COVID-19",
+"novedades|advances|02|gripe-aviar-h5n1-en-mamiferos|h5n1-bird-flu-in-mammals|Gripe aviar H5N1 en mamíferos|H5N1 bird flu in mammals",
+"novedades|advances|03|vacunas-frente-al-vrs-en-mayores-y-lactantes|rsv-vaccines-for-older-adults-and-infants|Vacunas frente al VRS en mayores y lactantes|RSV vaccines for older adults and infants",
+"novedades|advances|04|lenacapavir-y-la-prevencion-del-vih|lenacapavir-and-hiv-prevention|Lenacapavir y la prevención del VIH|Lenacapavir and HIV prevention",
+"novedades|advances|05|nuevas-vacunas-contra-la-malaria|new-malaria-vaccines|Nuevas vacunas contra la malaria|New malaria vaccines"
+],
+[
+"novedades|advances|06|dengue-en-europa|dengue-in-europe|Dengue en Europa|Dengue in Europe",
+"novedades|advances|07|inteligencia-artificial-en-epidemiologia|artificial-intelligence-in-epidemiology|Inteligencia artificial en epidemiología|Artificial intelligence in epidemiology",
+"novedades|advances|08|el-acuerdo-de-la-oms-sobre-pandemias|the-who-pandemic-agreement|El Acuerdo de la OMS sobre Pandemias|The WHO Pandemic Agreement"
+],
+[
+"preguntas-frecuentes|faq|01|que-diferencia-hay-entre-epidemia-pandemia-y-endemia|what-is-the-difference-between-an-epidemic-a-pandemic-and-an-endemic-disease|¿Qué diferencia hay entre epidemia, pandemia y endemia?|What is the difference between an epidemic, a pandemic and an endemic disease?",
+"preguntas-frecuentes|faq|02|que-significa-que-un-riesgo-se-duplique|what-does-it-mean-when-a-risk-doubles|¿Qué significa que un riesgo se duplique?|What does it mean when a risk doubles?",
+"preguntas-frecuentes|faq|03|por-que-un-estudio-dice-una-cosa-y-otro-la-contraria|why-does-one-study-say-one-thing-and-another-the-opposite|¿Por qué un estudio dice una cosa y otro la contraria?|Why does one study say one thing and another the opposite?",
+"preguntas-frecuentes|faq|04|cuando-hay-que-hacer-cuarentena|when-do-you-need-to-quarantine|¿Cuándo hay que hacer cuarentena?|When do you need to quarantine?",
+"preguntas-frecuentes|faq|05|por-que-hay-que-vacunarse-de-la-gripe-cada-ano|why-do-you-need-a-flu-jab-every-year|¿Por qué hay que vacunarse de la gripe cada año?|Why do you need a flu jab every year?"
+],
+[
+"preguntas-frecuentes|faq|06|un-positivo-en-un-cribado-significa-que-tengo-la-enfermedad|does-a-positive-screening-test-mean-i-have-the-disease|¿Un positivo en un cribado significa que tengo la enfermedad?|Does a positive screening test mean I have the disease?",
+"preguntas-frecuentes|faq|07|por-que-vuelve-el-sarampion|why-is-measles-coming-back|¿Por qué vuelve el sarampión?|Why is measles coming back?",
+"preguntas-frecuentes|faq|08|que-es-una-enfermedad-de-declaracion-obligatoria|what-is-a-notifiable-disease|¿Qué es una enfermedad de declaración obligatoria?|What is a notifiable disease?",
+"preguntas-frecuentes|faq|09|como-se-trabaja-como-epidemiologo|how-do-you-become-an-epidemiologist|¿Cómo se trabaja como epidemiólogo?|How do you become an epidemiologist?",
+"preguntas-frecuentes|faq|10|que-es-la-proxima-enfermedad-x|what-is-disease-x|¿Qué es la próxima «enfermedad X»?|What is 'Disease X'?"
+],
+[
+"enfermedades|diseases|59|cardiopatia-isquemica|ischaemic-heart-disease|Cardiopatía isquémica|Ischaemic heart disease",
+"enfermedades|diseases|60|ictus|stroke|Ictus|Stroke",
+"enfermedades|diseases|61|insuficiencia-cardiaca|heart-failure|Insuficiencia cardiaca|Heart failure",
+"enfermedades|diseases|62|fibrilacion-auricular|atrial-fibrillation|Fibrilación auricular|Atrial fibrillation",
+"enfermedades|diseases|63|hipercolesterolemia|high-cholesterol|Hipercolesterolemia|High cholesterol"
+],
+[
+"enfermedades|diseases|64|enfermedad-renal-cronica|chronic-kidney-disease|Enfermedad renal crónica|Chronic kidney disease",
+"enfermedades|diseases|65|diabetes-tipo-1|type-1-diabetes|Diabetes tipo 1|Type 1 diabetes",
+"enfermedades|diseases|66|higado-graso|fatty-liver-disease|Hígado graso|Fatty liver disease",
+"enfermedades|diseases|67|cirrosis-hepatica|liver-cirrhosis|Cirrosis hepática|Liver cirrhosis",
+"enfermedades|diseases|68|cancer-de-pulmon|lung-cancer|Cáncer de pulmón|Lung cancer"
+],
+[
+"enfermedades|diseases|69|cancer-de-mama|breast-cancer|Cáncer de mama|Breast cancer",
+"enfermedades|diseases|70|cancer-colorrectal|colorectal-cancer|Cáncer colorrectal|Colorectal cancer",
+"enfermedades|diseases|71|cancer-de-prostata|prostate-cancer|Cáncer de próstata|Prostate cancer",
+"enfermedades|diseases|72|cancer-de-estomago|stomach-cancer|Cáncer de estómago|Stomach cancer",
+"enfermedades|diseases|73|cancer-de-higado|liver-cancer|Cáncer de hígado|Liver cancer"
+],
+[
+"enfermedades|diseases|74|cancer-de-pancreas|pancreatic-cancer|Cáncer de páncreas|Pancreatic cancer",
+"enfermedades|diseases|75|leucemias-y-linfomas|leukaemias-and-lymphomas|Leucemias y linfomas|Leukaemias and lymphomas",
+"enfermedades|diseases|76|melanoma-y-cancer-de-piel|melanoma-and-skin-cancer|Melanoma y cáncer de piel|Melanoma and skin cancer",
+"enfermedades|diseases|77|cancer-infantil|childhood-cancer|Cáncer infantil|Childhood cancer",
+"enfermedades|diseases|78|asma|asthma|Asma|Asthma"
+],
+[
+"enfermedades|diseases|79|alergias-y-rinitis-alergica|allergies-and-allergic-rhinitis|Alergias y rinitis alérgica|Allergies and allergic rhinitis",
+"enfermedades|diseases|80|trastornos-de-ansiedad|anxiety-disorders|Trastornos de ansiedad|Anxiety disorders",
+"enfermedades|diseases|81|esquizofrenia|schizophrenia|Esquizofrenia|Schizophrenia",
+"enfermedades|diseases|82|trastorno-bipolar|bipolar-disorder|Trastorno bipolar|Bipolar disorder",
+"enfermedades|diseases|83|trastorno-del-espectro-autista|autism-spectrum-disorder|Trastorno del espectro autista|Autism spectrum disorder"
+],
+[
+"enfermedades|diseases|84|tdah|adhd|TDAH|ADHD",
+"enfermedades|diseases|85|drogas-y-sobredosis-por-opioides|drugs-and-opioid-overdose|Drogas y sobredosis por opioides|Drugs and opioid overdose",
+"enfermedades|diseases|86|epilepsia|epilepsy|Epilepsia|Epilepsy",
+"enfermedades|diseases|87|migrana|migraine|Migraña|Migraine",
+"enfermedades|diseases|88|enfermedad-de-parkinson|parkinsons-disease|Enfermedad de Parkinson|Parkinson's disease"
+],
+[
+"enfermedades|diseases|89|esclerosis-multiple|multiple-sclerosis|Esclerosis múltiple|Multiple sclerosis",
+"enfermedades|diseases|90|artrosis|osteoarthritis|Artrosis|Osteoarthritis",
+"enfermedades|diseases|91|dolor-lumbar|low-back-pain|Dolor lumbar|Low back pain",
+"enfermedades|diseases|92|osteoporosis-y-fractura-de-cadera|osteoporosis-and-hip-fracture|Osteoporosis y fractura de cadera|Osteoporosis and hip fracture",
+"enfermedades|diseases|93|artritis-reumatoide|rheumatoid-arthritis|Artritis reumatoide|Rheumatoid arthritis"
+],
+[
+"enfermedades|diseases|94|perdida-de-audicion|hearing-loss|Pérdida de audición|Hearing loss",
+"enfermedades|diseases|95|ceguera-y-discapacidad-visual|blindness-and-visual-impairment|Ceguera y discapacidad visual|Blindness and visual impairment",
+"enfermedades|diseases|96|caries-y-enfermedad-periodontal|tooth-decay-and-gum-disease|Caries y enfermedad periodontal|Tooth decay and gum disease",
+"enfermedades|diseases|97|enfermedad-inflamatoria-intestinal|inflammatory-bowel-disease|Enfermedad inflamatoria intestinal|Inflammatory bowel disease",
+"enfermedades|diseases|98|enfermedad-celiaca|coeliac-disease|Enfermedad celíaca|Coeliac disease"
+],
+[
+"enfermedades|diseases|99|infeccion-por-helicobacter-pylori|helicobacter-pylori-infection|Infección por Helicobacter pylori|Helicobacter pylori infection",
+"enfermedades|diseases|100|neumonia|pneumonia|Neumonía|Pneumonia",
+"enfermedades|diseases|101|infeccion-urinaria|urinary-tract-infection|Infección urinaria|Urinary tract infection",
+"enfermedades|diseases|102|gastroenteritis-aguda-y-rotavirus|acute-gastroenteritis-and-rotavirus|Gastroenteritis aguda y rotavirus|Acute gastroenteritis and rotavirus",
+"enfermedades|diseases|103|sepsis|sepsis|Sepsis|Sepsis"
+],
+[
+"enfermedades|diseases|104|parotiditis|mumps|Parotiditis|Mumps",
+"enfermedades|diseases|105|rubeola|rubella|Rubéola|Rubella",
+"enfermedades|diseases|106|tetanos|tetanus|Tétanos|Tetanus",
+"enfermedades|diseases|107|brucelosis|brucellosis|Brucelosis|Brucellosis",
+"enfermedades|diseases|108|hepatitis-e|hepatitis-e|Hepatitis E|Hepatitis E"
+],
+[
+"enfermedades|diseases|109|toxoplasmosis|toxoplasmosis|Toxoplasmosis|Toxoplasmosis",
+"enfermedades|diseases|110|sarna|scabies|Sarna|Scabies",
+"enfermedades|diseases|111|helmintiasis-transmitidas-por-el-suelo|soil-transmitted-helminth-infections|Helmintiasis transmitidas por el suelo|Soil-transmitted helminth infections",
+"enfermedades|diseases|112|mortalidad-materna|maternal-mortality|Mortalidad materna|Maternal mortality",
+"enfermedades|diseases|113|prematuridad-y-bajo-peso-al-nacer|preterm-birth-and-low-birth-weight|Prematuridad y bajo peso al nacer|Preterm birth and low birth weight"
+],
+[
+"enfermedades|diseases|114|desnutricion-infantil|child-undernutrition|Desnutrición infantil|Child undernutrition",
+"enfermedades|diseases|115|anemia-ferropenica|iron-deficiency-anaemia|Anemia ferropénica|Iron-deficiency anaemia",
+"enfermedades|diseases|116|muerte-subita-del-lactante|sudden-infant-death|Muerte súbita del lactante|Sudden infant death",
+"enfermedades|diseases|117|caidas-en-personas-mayores|falls-in-older-people|Caídas en personas mayores|Falls in older people",
+"enfermedades|diseases|118|ahogamientos|drowning|Ahogamientos|Drowning"
+]
+]

@@ -1,0 +1,30 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 5 de Oralpedia (parte 1 de 4). Lee primero /home/user/oralpedia/tools/prompt-exam-oral.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/oralpedia/tools/exam/out/lote5/q1.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/boca-y-salud/17-azucares-libres-dieta-y-dientes.md  → ref `boca-y-salud/azucares-libres-dieta-y-dientes/`  → cat `boca-higiene`  (Azúcares libres, dieta y dientes)
+- src/es/higiene-bucodental/11-cuidado-de-implantes-en-casa.md  → ref `higiene-bucodental/cuidado-de-implantes-en-casa/`  → cat `boca-higiene`  (Cuidado de implantes en casa)
+- src/es/sintomas/11-dolor-al-masticar.md  → ref `sintomas/dolor-al-masticar/`  → cat `salud-general-urgencias`  (Dolor al masticar)
+- src/es/enfermedades/08-desgaste-dental-atricion-abrasion-y-abfraccion.md  → ref `enfermedades/desgaste-dental-atricion-abrasion-y-abfraccion/`  → cat `caries-pulpa`  (Desgaste dental: atrición, abrasión y abfracción)
+- src/es/enfermedades/28-absceso-periodontal.md  → ref `enfermedades/absceso-periodontal/`  → cat `periodoncia-implantes`  (Absceso periodontal)
+- src/es/enfermedades/48-papiloma-y-lesiones-orales-por-vph.md  → ref `enfermedades/papiloma-y-lesiones-orales-por-vph/`  → cat `mucosa-cancer`  (Papiloma y lesiones orales por VPH)
+- src/es/enfermedades/68-mucositis-oral-por-tratamiento-oncologico.md  → ref `enfermedades/mucositis-oral-por-tratamiento-oncologico/`  → cat `mucosa-cancer`  (Mucositis oral por tratamiento oncológico)
+- src/es/enfermedades/88-sobremordida-profunda-y-resalte-aumentado.md  → ref `enfermedades/sobremordida-profunda-y-resalte-aumentado/`  → cat `ortodoncia-infantil`  (Sobremordida profunda y resalte aumentado)
+- src/es/enfermedades/108-trastornos-temporomandibulares.md  → ref `enfermedades/trastornos-temporomandibulares/`  → cat `cirugia-atm`  (Trastornos temporomandibulares)
+- src/es/boca-y-salud-general/07-trasplantes-inmunosupresion-y-boca.md  → ref `boca-y-salud-general/trasplantes-inmunosupresion-y-boca/`  → cat `salud-general-urgencias`  (Trasplantes, inmunosupresión y boca)
+- src/es/urgencias/03-infeccion-dental-con-dificultad-para-tragar-o-respirar.md  → ref `urgencias/infeccion-dental-con-dificultad-para-tragar-o-respirar/`  → cat `salud-general-urgencias`  (Infección dental con dificultad para tragar o respirar)
+- src/es/pruebas/07-deteccion-de-caries-visual-icdas-y-dispositivos.md  → ref `pruebas/deteccion-de-caries-visual-icdas-y-dispositivos/`  → cat `pruebas-tratamientos-farmacos`  (Detección de caries: visual, ICDAS y dispositivos)
+- src/es/tratamientos/02-amalgama-de-plata-uso-actual-y-retirada.md  → ref `tratamientos/amalgama-de-plata-uso-actual-y-retirada/`  → cat `pruebas-tratamientos-farmacos`  (Amalgama de plata: uso actual y retirada)
+- src/es/tratamientos/22-regeneracion-osea-e-injertos.md  → ref `tratamientos/regeneracion-osea-e-injertos/`  → cat `pruebas-tratamientos-farmacos`  (Regeneración ósea e injertos)
+- src/es/tratamientos/42-microabrasion-y-tratamiento-de-manchas-del-esmalte.md  → ref `tratamientos/microabrasion-y-tratamiento-de-manchas-del-esmalte/`  → cat `pruebas-tratamientos-farmacos`  (Microabrasión y tratamiento de manchas del esmalte)
+- src/es/farmacos/11-vasoconstrictores-en-anestesia-dental.md  → ref `farmacos/vasoconstrictores-en-anestesia-dental/`  → cat `pruebas-tratamientos-farmacos`  (Vasoconstrictores en anestesia dental)
+- src/es/guias/09-profilaxis-de-endocarditis-aha-esc-y-nice.md  → ref `guias/profilaxis-de-endocarditis-aha-esc-y-nice/`  → cat `guias-historia`  (Profilaxis de endocarditis: AHA, ESC y NICE)
+- src/es/historia/01-la-odontologia-en-la-antiguedad.md  → ref `historia/la-odontologia-en-la-antiguedad/`  → cat `guias-historia`  (La odontología en la Antigüedad)
+- src/es/personajes/06-john-hunter-y-la-denticion.md  → ref `personajes/john-hunter-y-la-denticion/`  → cat `guias-historia`  (John Hunter y la dentición)
+- src/es/personajes/26-jo-frencken-y-la-restauracion-atraumatica.md  → ref `personajes/jo-frencken-y-la-restauracion-atraumatica/`  → cat `guias-historia`  (Jo Frencken y la restauración atraumática)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de higiene bucodental (nivel `hig`, con la cat indicada para la ficha): prevención, control de placa, técnicas de higiene, flúor y selladores, detección y criterios de derivación al dentista, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Antes de comprobar, si no existe /home/user/oralpedia/dist, ejecuta: cd /home/user/oralpedia && python3 build.py >/dev/null
+Comprueba con: cd /home/user/oralpedia && python3 tools/examenes/parse.py tools/exam/out/lote5 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

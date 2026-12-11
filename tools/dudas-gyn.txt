@@ -1,0 +1,32 @@
+Tandas 1-16 (ginecología 1-64): los redactores avisan de citas de memoria (páginas/volúmenes), cifras de España/Reino Unido sin comprobar (SEOM/REDECAN, INE, Cancer Research UK), NICE NG88/NG23 fechas, Lancet 2026 PMOS (SOP renombrado) solo por prensa, hiperprolactinemia sin 2 fuentes 2024-26 comprobadas, elinzanetant fecha UE, Orden SND/454/2025 título. Varias tandas agotaron el cupo de búsquedas web. Revisar en la pasada final.
+Tandas 17-24 (ginecología 65-72, obstetricia 1-24): escritas SIN búsquedas web (cupo de 200 búsquedas por turno agotado). Necesitan pasada de verificación completa. Colestasis (obst 21) con solo 1 fuente 2024-26.
+Tandas 25-28 (obst 25-40) y verificación de las 32: hechas. Pendiente: cifras de España de inducciones/cesáreas (prensa), Williams edición, NICE NG235 umbrales.
+Tandas 29-36 (obst 41-55, repro 1-16): pocas búsquedas (6-17 por tanda; cupo agotado). Tiroides (obst 51) y nalgas (obst 52) sin fuentes 2024-26. Verificar en pasada final.
+== Lotes 44-46 ==
+- RCOG GTG 45 (VBAC 2015) vigente? cifras 72-75% / 1:200 de memoria. ACOG CO 819 vigente?
+- Ensayos citados de memoria (Magpie, Term Breech, ASPRE, WOMAN, CHAP, E-MOTIVE): comprobar cifras.
+- Lancet OGWH 2026 paracetamol: primer autor (¿Khalil?) y título.
+- ADNEX Barreñada BMJ Med 2024 cita; ACR-ACOG-AIUM 2019 ¿revisión 2024?; ASCCP 2024 primer autor.
+- Williams 27.ª ed. fecha; GESO registro fuente primaria.
+== Lotes 47-54 (pruebas 6-23, tratamientos 1-20) ==
+- NICE NG257 (mar 2026) contenido no leído; NG12 CA-125 umbrales 2026; NG88 fecha; NG235 fecha y umbral 2 cm/4 h.
+- ESHRE estimulación 2025: GH/DHEA, PPOS, cita Hum Reprod 2026. ESHRE endometriosis 2022 ¿nueva?
+- OMS GDM nov 2025 título/contenido; ADA 2026 capítulo; GEDE 2020 umbrales NDDG de memoria.
+- Cribado mama 45-74: orden BOE pendiente (CISNS 23-10-2026).
+- Giant PANDA sin publicación; RATIO37 resultados; TRUST n; dostarlimab fecha UE.
+- Muchas cifras de ensayos clásicos de memoria (ALPS, CHAP, TOBOGM, MiG, SOLO1, KEYNOTE-A18, INTERLACE, RUBY, Legro, H2Oil, Dijkhuizen, Clark).
+- Fichas que pasan del máximo de palabras por URL: trat 16, 17, 20; pruebas 16, 17, 23.
+== Lotes 55-57 (trat 21-26, fármacos 1-5) ==
+- Financiación España fezolinetant/elinzanetant/tibolona/ospemifeno/prasterona; DAYLIGHT revista; NICE fezolinetant final.
+- Phillips BJOG 2026 láser resultado; LIGHT sede; NG126 actualización.
+- FEMME corregido a Manyonda I (trat 07).
+== Lotes 58-65 (fármacos 6-17, guías, novedades, historia 1-5) ==
+- Financiación SNS Ryeqo/Yselty/dienogest; EMA 17-OHPC año; SMFM Consult 70; FDA mifepristona revisión.
+- RCOG GTG 76 tiroides cita; NICE fechas varias; SEGO fundación.
+- Orden SND/356/2026 cribado preeclampsia; ISUTx Hum Reprod 2026; MASAI Lancet 2026; AI Act aplazamiento.
+- Cesáreas España 22,4/34,5 % (prensa); Semmelweis cifras; sinfisiotomías Irlanda.
+- Longitud: fármacos 11-15, guías 06 y 10, novedades 01 algo largas.
+== Lotes 66-73 (historia 6-15, personajes, FAQ) — cupo de búsquedas agotado a mitad ==
+- Muchas fechas históricas de memoria (Pagés, Curbelo, Simpson, Sims, Donald, Hamlin, talidomida, España).
+- FAQ 05 solo 1 fuente 2024-26; FAQ 12 plazas EIR/MIR 2026-27 sin BOE.
+- Historia 06 y 08 con <2 fuentes 2024-26 (exento).

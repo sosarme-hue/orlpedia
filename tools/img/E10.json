@@ -1,0 +1,7 @@
+{
+  "ascitis": {"files": ["Ascites in alcoholic liver disease.jpg", "Large volume paracentesis.jpg", "Ascites ultrasound.jpg"], "wiki": "Ascites", "q": "ascites ultrasound OR paracentesis", "unsplash": "doctor abdominal examination"},
+  "varices": {"files": ["Esophageal varices - wale sign.jpg", "Esophageal varices.jpg", "Esophageal varices with banding.jpg"], "wiki": "Esophageal varices", "q": "esophageal varices endoscopy"},
+  "encefalopatia": {"files": ["Asterixis.jpg", "Cirrhosis high mag.jpg"], "wiki": "Hepatic encephalopathy", "q": "hepatic encephalopathy OR asterixis", "unsplash": "elderly person confused caregiver"},
+  "hai": {"files": ["Autoimmune hepatitis - high mag.jpg", "Autoimmune hepatitis - very high mag.jpg", "Autoimmune hepatitis - intermed mag.jpg"], "wiki": "Autoimmune hepatitis", "q": "autoimmune hepatitis histology interface hepatitis"},
+  "cbp": {"files": ["Primary biliary cirrhosis intermed mag.jpg", "Primary biliary cirrhosis - very high mag.jpg", "Primary biliary cirrhosis - high mag.jpg"], "wiki": "Primary biliary cholangitis", "q": "primary biliary cholangitis histology florid duct lesion"}
+}

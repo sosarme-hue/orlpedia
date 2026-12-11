@@ -1,0 +1,7 @@
+{
+  "peso": {"files": ["Weighing scale.jpg", "Djerba Weighing scale 01.JPG"], "wiki": "Cachexia", "q": "bathroom scale weight measurement", "unsplash": "bathroom scale feet"},
+  "anemia": {"files": ["Iron deficiency anemia blood film.jpg", "Venipuncture.JPG"], "wiki": "Iron-deficiency anemia", "q": "iron deficiency anemia blood smear hypochromic microcytic", "unsplash": "iron rich food lentils spinach"},
+  "transaminasas": {"files": ["Venipuncture.JPG", "Laboratory Test Tubes; from a medical laboratory in Abuja, Nigeria.jpg", "Blausen 0428 Gallbladder-Liver-Pancreas Location.png"], "wiki": "Liver function tests", "q": "blood sample tubes laboratory", "unsplash": "blood test tubes laboratory"},
+  "eructos": {"files": ["Tongue.jpg", "Diaphragm.png"], "wiki": "Burping", "q": "human tongue dorsum", "unsplash": "man drinking sparkling water"},
+  "picor": {"files": ["Internal and external hemorrhoids.png", "Adult Enterobius vermicularis.jpg"], "wiki": "Pruritus ani", "q": "anal canal anatomy illustration", "unsplash": "toilet paper roll bathroom"}
+}

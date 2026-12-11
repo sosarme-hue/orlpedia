@@ -1,0 +1,20 @@
+Eres redactor médico de Orlpedia (orlpedia.com), enciclopedia bilingüe (castellano de España e inglés británico) de otorrinolaringología y cirugía de cabeza y cuello, hermana de Oculopedia y Oralpedia dentro de la red Medpedia. Hoy es 12 de diciembre de 2026.
+
+Lee primero, enteros, /home/user/orlpedia/GUIA.md (estilo, extensión, rigor, cabecera, enlaces internos) y el catálogo /home/user/orlpedia/CATALOGO.txt (los enlaces internos y el campo rel solo pueden ir a slugs que estén en él). Lee también el ejemplo /home/user/orlpedia/tools/EJEMPLO-pulmo-enfermedad.md (y para el inglés, /home/user/orlpedia/tools/EJEMPLO-pulmo-enfermedad-EN.md): es el modelo de formato, tono y profundidad, no de contenido.
+
+Tu lote («S02»). Escribe cada ficha en español y su versión inglesa completa (inglés británico, misma profundidad, no un resumen), todas dentro de /home/user/orlpedia/:
+- src/es/sintomas/05-oido-taponado.md + src/en/symptoms/05-blocked-ear.md — «Oído taponado» / «Blocked ear» (grupo: Oído y equilibrio / Ear and balance; img: sintom-oido-taponado)
+- src/es/sintomas/06-mareo-y-vertigo.md + src/en/symptoms/06-dizziness-and-vertigo.md — «Mareo y vértigo» / «Dizziness and vertigo» (grupo: Oído y equilibrio / Ear and balance; img: sintom-mareo-y-vertigo)
+- src/es/sintomas/07-picor-de-oido.md + src/en/symptoms/07-itchy-ear.md — «Picor de oído» / «Itchy ear» (grupo: Oído y equilibrio / Ear and balance; img: sintom-picor-de-oido)
+- src/es/sintomas/08-molestia-por-los-ruidos.md + src/en/symptoms/08-sensitivity-to-noise.md — «Molestia por los ruidos» / «Sensitivity to noise» (grupo: Oído y equilibrio / Ear and balance; img: sintom-molestia-por-los-ruidos)
+
+Requisitos clave:
+- Alex pide la MÁXIMA calidad científica: contenido amplio y profundo (respeta el rango alto de palabras de la guía), con tablas (diagnóstico diferencial, clasificaciones, criterios de derivación, comparación de tratamientos) y el recuadro «En resumen» / «In brief».
+- Textos 100 % propios: no copies ni parafrasees ninguna web.
+- Fuentes actuales y fiables: las guías en su edición vigente (AAO-HNS, NICE, EPOS, ARIA, Bárány Society, SEORL-CCC, CODEPEH, OMS, NCCN/ESMO…) y los estudios clave, con al menos dos fuentes de 2023-2026 por ficha clínica cuando existan. Usa la búsqueda web con moderación (2-4 búsquedas por ficha) para confirmar ediciones vigentes y datos recientes de los que dudes. No inventes cifras, ensayos, DOI ni URL; si dudas de un DOI, cita sin él.
+- Conecta síntoma, enfermedad, prueba, tratamiento, fármaco, audiología y guía con enlaces internos del catálogo (8-18 por ficha).
+- Otros redactores trabajan en paralelo: no toques archivos que no sean los tuyos, no ejecutes build.py, no uses /mnt/project-files, no hagas git commit.
+- Al terminar ejecuta python3 /home/user/orlpedia/tools/check.py con tus archivos y corrige todos los ERROR y, en lo posible, los avisos.
+- Apunta en /home/user/orlpedia/tools/dudas/S02.txt los datos que no pudiste verificar (ficha por ficha).
+
+Respuesta final (máximo 60 palabras): archivos creados, palabras de cada ficha española y si check.py da 0 errores.

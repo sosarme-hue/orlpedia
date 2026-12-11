@@ -1,0 +1,5 @@
+{
+  "rm": {"files": ["Modern 3T MRI.JPG", "MRI-Philips.JPG"], "wiki": "Magnetic resonance cholangiopancreatography", "q": "MRCP magnetic resonance cholangiopancreatography", "unsplash": "MRI scanner hospital"},
+  "bario": {"files": ["Achalasie im Roentgenbild 59W - CR pa - 001.jpg", "Barium imaging for Achalasia - Flickr - brewbooks.jpg"], "wiki": "Upper gastrointestinal series", "q": "barium swallow esophagus fluoroscopy"},
+  "genetica": {"files": ["DNA Overview.png", "DNA double helix horizontal.png"], "wiki": "Lynch syndrome", "q": "DNA double helix illustration", "unsplash": "dna genetics laboratory"}
+}

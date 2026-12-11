@@ -1,0 +1,8 @@
+{
+  "f-urgencias": {"files": ["Abdominal pain hariadhi.svg", "Blausen 0316 DigestiveSystem.png"], "wiki": "Acute abdomen", "q": "hospital emergency department entrance", "unsplash": "hospital emergency entrance"},
+  "f-omeprazol": {"files": ["Omeprazol Activis capsules.jpg", "Omeprazol 2012-10-14-0779.jpg", "Omeprazole 20mg.jpg"], "wiki": "Omeprazole", "q": "omeprazole capsules blister", "unsplash": "medicine capsules blister"},
+  "f-bano": {"files": ["BristolStoolChart.png", "Kiwifruit cross section.jpg", "Prunes.jpg"], "wiki": "Defecation", "q": "toilet paper roll bathroom", "unsplash": "toilet paper roll bathroom"},
+  "f-cribado": {"files": ["Fecal immunochemical test kit.jpg", "Colon polyp.jpg", "Diagram showing a colonoscopy CRUK 044.svg"], "wiki": "Colorectal cancer screening", "q": "fecal immunochemical test kit colorectal screening", "unsplash": "doctor patient consultation"},
+  "f-gluten": {"files": ["Wheat close-up.JPG", "Bread and wheat.jpg", "Gluten-free bread.jpg"], "wiki": "Gluten-free diet", "q": "wheat ears bread loaf", "unsplash": "bread wheat table"},
+  "f-higado": {"files": ["Blausen 0428 Gallbladder-Liver-Pancreas Location.png", "Non-alcoholic fatty liver disease1.jpg", "Fatty liver disease.jpg"], "wiki": "Metabolic dysfunction–associated steatotic liver disease", "q": "fatty liver steatosis histology", "unsplash": "mediterranean diet vegetables"}
+}

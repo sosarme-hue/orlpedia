@@ -1,0 +1,15 @@
+ENCARGO: verificar y corregir fichas de Pediatripedia (enciclopedia bilingüe de pediatría, repo /home/user/pediatripedia) que se escribieron sin búsqueda web. Trabaja en español.
+
+Tus archivos de dudas (te los da el mensaje): /home/user/pediatripedia/tools/dudas/NN.txt. Cada uno lista, ficha por ficha, los datos y fuentes que el redactor no pudo comprobar. Las fichas están en src/es/<sección>/ y src/en/<sección-en>/ (mismo número).
+
+Presupuesto: como máximo 8 búsquedas web (WebSearch, mode "standard") en total, más WebFetch si lo tienes. Si una búsqueda falla por cupo, sigue sin buscar.
+Prioridad (de más a menos): 1) datos clínicos que podrían dañar si son falsos (calendario vacunal y edades de vacunas en España 2026, criterios de derivación o alarma, cifras de umbral, recomendaciones de AEP/CAV-AEP/PrevInfad/NICE/AAP/OMS); 2) referencias de 2024-2026 que quizá no existan (título, año, organismo); 3) cifras epidemiológicas; 4) fechas históricas.
+
+Para cada dato:
+- Si lo confirmas, déjalo.
+- Si es erróneo, corrígelo en la ficha ES y en la EN.
+- Si no puedes confirmarlo y es dudoso, reescribe la frase de forma prudente y general (sin la cifra o sin el detalle) o quítalo; si es una referencia que puede no existir, sustitúyela por una real y verificada o elimínala (cada ficha debe conservar su sección final ## Fuentes / ## Sources). No inventes DOI ni URL.
+No cambies el front matter ni los títulos; no reescribas lo que está bien.
+
+Al acabar: cd /home/user/pediatripedia && python3 tools/check.py 2>&1 | tail -2 (0 errores; arregla lo tuyo si sale algo). Añade al final de cada archivo de dudas una línea «VERIFICADO: <resumen de 1 línea>».
+Responde en 2 líneas: cuántos datos corregidos/suavizados/confirmados y búsquedas usadas.

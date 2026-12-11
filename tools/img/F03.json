@@ -1,0 +1,7 @@
+{
+  "vedolizumab": {"files": ["Chemotherapy bags.jpg", "Monoclonal antibody.svg"], "wiki": "Vedolizumab", "q": "intravenous infusion bag hospital", "unsplash": "iv drip hospital"},
+  "jak": {"files": ["Tofacitinib.svg", "Upadacitinib.svg"], "wiki": "Janus kinase inhibitor", "q": "pills tablets medicine white background", "unsplash": "white pills tablets"},
+  "antivirales": {"files": ["Hepatitis B virus 01.jpg", "HCV EM picture 2.png", "Sofosbuvir.svg"], "wiki": "Direct-acting antivirals", "q": "hepatitis C virus electron micrograph", "unsplash": "medication blister pack"},
+  "urso": {"files": ["Ursodeoxycholic acid.svg", "Gallstones.jpg", "Primary biliary cirrhosis intermed mag.jpg"], "wiki": "Ursodeoxycholic acid", "q": "gallstones gallbladder specimen", "unsplash": "capsules medicine"},
+  "cirrosis-farmacos": {"files": ["Cirrhosis high mag.jpg", "Esophageal varices with banding.jpg", "Lactulose.svg"], "wiki": "Cirrhosis", "q": "liver cirrhosis gross pathology", "unsplash": "liver illustration"}
+}

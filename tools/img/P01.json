@@ -1,0 +1,8 @@
+{
+  "p-beaumont": {"files": ["William Beaumont.jpg"], "wiki": "William Beaumont", "q": "William Beaumont surgeon portrait"},
+  "p-pavlov": {"files": ["Ivan Pavlov 1934.jpg", "Ivan Pavlov NLM.jpg"], "wiki": "Ivan Pavlov", "q": "Ivan Pavlov portrait"},
+  "p-kussmaul": {"files": ["Adolf Kussmaul. Photogravure. Wellcome V0026661.jpg", "Adolf Kussmaul.jpg"], "wiki": "Adolf Kussmaul", "q": "Adolf Kussmaul portrait"},
+  "p-billroth": {"files": ["Christian Albert Theodor Billroth (1829-1894).jpg", "Christian Albert Theodor Billroth. Photogravure. Wellcome V0000550.jpg"], "wiki": "Theodor Billroth", "q": "Theodor Billroth portrait"},
+  "p-crohn": {"files": [], "wiki": "Burrill Bernard Crohn", "q": "Burrill Crohn"},
+  "p-dicke": {"files": [], "wiki": "Willem Karel Dicke", "q": "Willem Karel Dicke"}
+}

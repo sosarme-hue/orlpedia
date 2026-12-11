@@ -1,0 +1,6 @@
+{
+  "embarazo": {"files": ["Pregnancy 26 weeks 1.jpg", "Blausen 0453 Female Reproductive System 02.png", "Blausen 0428 Gallbladder-Liver-Pancreas Location.png"], "wiki": "Pregnancy", "q": "pregnant woman belly third trimester", "unsplash": "pregnant woman holding belly"},
+  "net": {"files": ["Small intestine neuroendocrine tumour - intermed mag.jpg", "Gastrointestinal stromal tumor - high mag.jpg", "Carcinoid tumour of the terminal ileum.jpg"], "wiki": "Neuroendocrine tumor", "q": "neuroendocrine tumor histology micrograph"},
+  "obstruccion": {"files": ["Small bowel obstruction.jpg", "Sigmoid volvulus.png", "Dilated small bowel loops CT.jpg"], "wiki": "Bowel obstruction", "q": "small bowel obstruction abdominal x-ray air fluid levels"},
+  "cuerpos": {"files": ["CR2032 battery.jpg", "Button cells.jpg", "Coin in esophagus.jpg"], "wiki": "Foreign body", "q": "button cell battery coin lithium", "unsplash": "button batteries coins"}
+}

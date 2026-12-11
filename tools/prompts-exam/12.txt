@@ -1,0 +1,30 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 3 de Oralpedia (parte 4 de 4). Lee primero /home/user/oralpedia/tools/prompt-exam-oral.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/oralpedia/tools/exam/out/lote3/q4.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/boca-y-salud/12-oclusion-y-masticacion.md  → ref `boca-y-salud/oclusion-y-masticacion/`  → cat `boca-higiene`  (Oclusión y masticación)
+- src/es/higiene-bucodental/06-colutorios-cuando-sirven-y-cuando-no.md  → ref `higiene-bucodental/colutorios-cuando-sirven-y-cuando-no/`  → cat `boca-higiene`  (Colutorios: cuándo sirven y cuándo no)
+- src/es/sintomas/06-boca-seca.md  → ref `sintomas/boca-seca/`  → cat `salud-general-urgencias`  (Boca seca)
+- src/es/enfermedades/03-caries-radicular.md  → ref `enfermedades/caries-radicular/`  → cat `caries-pulpa`  (Caries radicular)
+- src/es/enfermedades/23-gingivitis.md  → ref `enfermedades/gingivitis/`  → cat `periodoncia-implantes`  (Gingivitis)
+- src/es/enfermedades/43-lengua-geografica.md  → ref `enfermedades/lengua-geografica/`  → cat `mucosa-cancer`  (Lengua geográfica)
+- src/es/enfermedades/63-quistes-odontogenicos.md  → ref `enfermedades/quistes-odontogenicos/`  → cat `mucosa-cancer`  (Quistes odontogénicos)
+- src/es/enfermedades/83-complicaciones-mecanicas-de-las-protesis-sobre-implantes.md  → ref `enfermedades/complicaciones-mecanicas-de-las-protesis-sobre-implantes/`  → cat `periodoncia-implantes`  (Complicaciones mecánicas de las prótesis sobre implantes)
+- src/es/enfermedades/103-ansiedad-dental-infantil.md  → ref `enfermedades/ansiedad-dental-infantil/`  → cat `ortodoncia-infantil`  (Ansiedad dental infantil)
+- src/es/boca-y-salud-general/02-corazon-endocarditis-y-profilaxis-antibiotica.md  → ref `boca-y-salud-general/corazon-endocarditis-y-profilaxis-antibiotica/`  → cat `salud-general-urgencias`  (Corazón, endocarditis y profilaxis antibiótica)
+- src/es/boca-y-salud-general/22-atencion-dental-en-residencias-y-a-domicilio.md  → ref `boca-y-salud-general/atencion-dental-en-residencias-y-a-domicilio/`  → cat `salud-general-urgencias`  (Atención dental en residencias y a domicilio)
+- src/es/pruebas/02-odontograma-y-registro-dental.md  → ref `pruebas/odontograma-y-registro-dental/`  → cat `pruebas-tratamientos-farmacos`  (Odontograma y registro dental)
+- src/es/pruebas/22-pruebas-microbiologicas-en-odontologia.md  → ref `pruebas/pruebas-microbiologicas-en-odontologia/`  → cat `pruebas-tratamientos-farmacos`  (Pruebas microbiológicas en odontología)
+- src/es/tratamientos/17-mantenimiento-periodontal.md  → ref `tratamientos/mantenimiento-periodontal/`  → cat `pruebas-tratamientos-farmacos`  (Mantenimiento periodontal)
+- src/es/tratamientos/37-ortodoncia-en-adultos.md  → ref `tratamientos/ortodoncia-en-adultos/`  → cat `pruebas-tratamientos-farmacos`  (Ortodoncia en adultos)
+- src/es/farmacos/06-alergia-a-la-penicilina-en-el-dentista.md  → ref `farmacos/alergia-a-la-penicilina-en-el-dentista/`  → cat `pruebas-tratamientos-farmacos`  (Alergia a la penicilina en el dentista)
+- src/es/guias/04-guias-de-antibioticos-en-odontologia.md  → ref `guias/guias-de-antibioticos-en-odontologia/`  → cat `guias-historia`  (Guías de antibióticos en odontología (ADA y otras))
+- src/es/novedades/10-impresion-3d-y-protesis-el-mismo-dia.md  → ref `novedades/impresion-3d-y-protesis-el-mismo-dia/`  → cat `guias-historia`  (Impresión 3D y prótesis el mismo día)
+- src/es/personajes/01-hesy-ra.md  → ref `personajes/hesy-ra/`  → cat `guias-historia`  (Hesy-Ra)
+- src/es/personajes/21-bernhard-gottlieb.md  → ref `personajes/bernhard-gottlieb/`  → cat `guias-historia`  (Bernhard Gottlieb)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de higiene bucodental (nivel `hig`, con la cat indicada para la ficha): prevención, control de placa, técnicas de higiene, flúor y selladores, detección y criterios de derivación al dentista, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Antes de comprobar, si no existe /home/user/oralpedia/dist, ejecuta: cd /home/user/oralpedia && python3 build.py >/dev/null
+Comprueba con: cd /home/user/oralpedia && python3 tools/examenes/parse.py tools/exam/out/lote3 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

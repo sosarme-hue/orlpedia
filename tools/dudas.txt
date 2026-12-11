@@ -1,0 +1,26 @@
+E05: SELECT-TAK (Lancet Rheumatol nov 2026) de fuente secundaria; autores Curr Opin Rheumatol 2025 y Circulation 2026; BSH 2025 sin autores.
+S01: EPISER AR 0,82%; HLA-B27 6-8%; EULAR 2025 PMR/GCA Mukhtyar 2026 sin DOI.
+G01: EULAR 2025 AR sin DOI; obinutuzumab UE solo CHMP oct 2025.
+F01: BSR 2025 título/DOI; AAO 2025 sin DOI.
+D01: ERS/EULAR 2026 título; ACR/CHEST 2023 ILD años; CAP 2025 sin enlace.
+E10: inebilizumab UE solo CHMP; ACR 2025 VEXAS autores; MITIGATE páginas.
+E01: ACR 2026 EspA axial cita completa.
+E04: NEJM 2026 Allenbach/Benveniste genérica; brepocitinib UE; criterios CLASS.
+E06: ficha 19 (ACG) quizá cita mal la guía EULAR de vasos grandes; benralizumab UE fecha.
+E11: ACR 2026 artrosis (Kolasinski) revista y recomendaciones de fuentes secundarias.
+E15: fuentes 2024-26 citadas como descripción entre corchetes en 57-60: revisar.
+E17: secukinumab PMR FDA nov 2026 de una sola noticia; sarilumab CE fecha; EULAR 2025 PMR/LVV.
+E18: ACR 2026 AIJ texto; ensayo danés (artritis séptica?) resultado.
+F03: postura EULAR 2024 embarazo belimumab/anti-IL-1; indicación CV colchicina en UE; páginas TULIP-SC.
+G03: texto completo EULAR 2025 PMR/LVV (doi 10.1016/j.ard.2026.06.009); guía BSR PMR publicada?; incidencias; páginas ACR/CHEST 2023 EPI; financiación CIMA sarilumab/upadacitinib/benralizumab.
+V01: Konzett 2026, Georgiadis 2025, revisión ASDAS 2025, GRAPPA 2025, J Rheumatol 2025 sin DOI; umbrales PASDAS/cDAPSA.
+C02: guía ACR 2026 AIJ genérica; Costenbader 2024 y Marzo-Ortega 2025 sin páginas/DOI; páginas Drosos 2022, Constantin 2018; AIJ activa en adulto ~mitad.
+G04: EULAR 2024 embarazo plazos de resúmenes; 2 revisiones 2025 sin autores/páginas; EPISER y STEP 9 de memoria.
+C01: EULAR actividad física 2025 sin DOI; plazo MTX embarazo; VNC20, VRS, EULAR 2026 vacunas; Dures 2024 sin páginas; GBD 2021.
+V02: umbrales FRAX España (SEIOMM 2022, consenso AP 2026); autores EULAR AR 2025, criterios EULAR/ACR 2025, metaanálisis FRAX 2025; ACR 2022 muy alto riesgo.
+P01: muerte Hargraves 1982; nacimiento Landré-Beauvais 1772; EULAR 2025 AR sin autor; páginas Garrod 1848, Hench 1944, Haserick 1949, Snorrason 1952.
+N01: anifrolumab SC UE dic 2025; FDA obinutuzumab fecha; TULIP-SC, PHOENYCS GO, VEXAS UK Lancet Rheumatol 2025, FRENVEX Blood 2025 sin autores; Hadjadj 2024 sin vol/pág; NICE anifrolumab.
+Q01: cohorte Camargo 2024 y metaanálisis Ann Med 2023 sin autores; Ferreira 2024 iniciales; revisión fibromialgia 2026 sin autores; cifras Versus Arthritis; ciclobenzaprina FDA 2025 (Tonmya, ago 2025).
+P02: Hughes (vivo?, premio ILAR año, revista Lupus, MBE); Still 22 vs 19 niños; Adamantiades 1930/31; incidencia Kawasaki Japón.
+Q02: pauta dosis olvidada MTX; mortalidad artritis séptica 10%; HLA-B27 6-9%; Thomsen 2020, APIPPRA sin páginas; URL MedlinePlus ficha 10.
+N02: StopRA 2025 revista; ACR artrosis 2026 y PRP; upadacitinib ACG 2025; lorecivivint FDA; PROMOTE/METHODS.

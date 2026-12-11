@@ -1,0 +1,8 @@
+{
+  "vesicula": {"files": ["Gallstones.png", "Blausen 0428 Gallbladder-Liver-Pancreas Location.png"], "wiki": "Gallbladder", "q": "gallbladder anatomy illustration bile ducts"},
+  "pancreas": {"files": ["Blausen 0699 PancreasAnatomy2.png", "Blausen 0698 PancreasAnatomy.png", "Illu pancrease.svg"], "wiki": "Pancreas", "q": "pancreas anatomy illustration duodenum"},
+  "microbiota": {"files": ["EscherichiaColi NIAID.jpg", "E coli at 10000x, original.jpg", "Bifidobacterium adolescentis Gram.jpg"], "wiki": "Gut microbiota", "q": "gut bacteria scanning electron micrograph", "unsplash": "fermented food kefir yogurt"},
+  "eje": {"files": ["Gray793.png", "Blausen 0811 VagusNerve.png"], "wiki": "Gut–brain axis", "q": "vagus nerve illustration", "unsplash": "stress stomach ache"},
+  "inmune": {"files": ["Peyer's patch.jpg", "Small intestine low mag.jpg"], "wiki": "Gut-associated lymphoid tissue", "q": "Peyer's patch histology ileum"},
+  "digestion": {"files": ["Blausen 0316 DigestiveSystem.png", "Digestive system diagram en.svg"], "wiki": "Digestion", "q": "human digestive system illustration", "unsplash": "lentils rice healthy meal"}
+}

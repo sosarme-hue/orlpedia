@@ -1,0 +1,8 @@
+Comprueba si funcionan los enlaces de la lista /home/user/work/gastro/tools/linkcheck/urls_N.txt (una URL por línea), donde N es tu número de lote.
+Para cada URL usa la herramienta WebFetch (prompt corto: "¿Qué título y tema tiene esta página? ¿Es una página de error, 'no encontrado' o una portada genérica a la que se ha redirigido?"). No uses curl: la red del contenedor está bloqueada.
+Clasifica cada URL en:
+- "ok": la página existe y trata del tema esperado (o es la portada de un sitio cuando la URL es la portada).
+- "roto": 404, «página no encontrada», DOI inexistente («DOI not found»), dominio inexistente, o redirección a una portada o buscador genérico cuando la URL apuntaba a un documento concreto.
+- "dudoso": bloqueo anti-robots (403, captcha, Cloudflare), tiempo de espera u otro error que no permite saberlo.
+Escribe el resultado en /home/user/work/gastro/tools/linkcheck/res_N.json como un objeto JSON {url: {"estado": "ok|roto|dudoso", "titulo": "título real de la página si lo hay", "nota": "motivo breve"}}. Ve guardando el archivo cada 10 URLs para no perder trabajo. No modifiques ningún otro archivo. No lances subagentes.
+Respuesta final (máximo 40 palabras): cuántas ok, rotas y dudosas.

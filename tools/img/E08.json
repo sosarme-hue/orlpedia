@@ -1,0 +1,7 @@
+{
+  "fisura": {"files": ["Anal fissure.jpg", "Anal fistula.png", "Blausen 0604 LargeIntestine2.png"], "wiki": "Anal fissure", "q": "anal canal anatomy illustration", "unsplash": "doctor consultation clinic"},
+  "incontinencia": {"files": ["Blausen 0604 LargeIntestine2.png", "Gray1081.png"], "wiki": "Fecal incontinence", "q": "pelvic floor anal sphincter anatomy illustration", "unsplash": "pelvic floor physiotherapy"},
+  "hdb": {"files": ["Diverticulosis.jpg", "Colonic angiodysplasia.jpg", "Blausen 0603 LargeIntestine Anatomy.png"], "wiki": "Lower gastrointestinal bleeding", "q": "colon diverticulosis endoscopy", "unsplash": "hospital emergency department"},
+  "apendicitis": {"files": ["Appendicitis.jpg", "Acute appendicitis.jpg", "Blausen 0040 Appendicitis.png"], "wiki": "Appendicitis", "q": "appendicitis illustration OR appendicitis ultrasound", "unsplash": "abdominal pain man"},
+  "masld": {"files": ["Non-alcoholic fatty liver disease1.jpg", "Fatty liver disease.jpg", "Fatty liver, alcoholic 2.jpg"], "wiki": "Metabolic dysfunction–associated steatotic liver disease", "q": "hepatic steatosis histology", "unsplash": "mediterranean diet vegetables"}
+}

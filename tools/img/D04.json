@@ -1,0 +1,7 @@
+{
+  "perfil": {"files": ["Blood test.jpg", "Vacutainer tubes.jpg", "Blood samples in tubes.jpg"], "wiki": "Liver function tests", "q": "blood sample tubes laboratory", "unsplash": "blood test tubes laboratory"},
+  "serologia": {"files": ["Coeliac path.jpg", "Celiac disease - very high mag.jpg", "Celiac disease - intermed mag.jpg"], "wiki": "Coeliac disease", "q": "coeliac disease duodenum villous atrophy histology", "unsplash": "laboratory blood sample"},
+  "ecografia": {"files": ["Gallstones ultrasound.jpg", "Cholelithiasis ultrasound.jpg", "Ultrasound machine.jpg"], "wiki": "Abdominal ultrasonography", "q": "abdominal ultrasound liver gallbladder", "unsplash": "ultrasound scan abdomen"},
+  "elastografia": {"files": ["Fibroscan.jpg", "FibroScan 502 Touch.jpg"], "wiki": "Transient elastography", "q": "FibroScan transient elastography liver", "unsplash": "ultrasound examination clinic"},
+  "tc": {"files": ["UPMCEast CTscan.jpg", "CT colonography.jpg", "Virtual colonoscopy.jpg"], "wiki": "CT colonography", "q": "CT colonography virtual colonoscopy", "unsplash": "CT scanner hospital"}
+}

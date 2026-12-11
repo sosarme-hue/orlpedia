@@ -1,0 +1,297 @@
+{
+ "https://medlineplus.gov/diarrhea.html": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/digestivediseases.html": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/diverticulitis.html": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/diverticulosisanddiverticulitis.html": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/druginfo/meds/a693050.html": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/ency/article/000209.htm": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/ency/article/000245.htm": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/ency/article/000260.htm": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/ency/article/000267.htm": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/ency/article/000268.htm": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/ency/article/000281.htm": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/ency/article/000282.htm": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/ency/article/000285.htm": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/ency/article/000286.htm": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/ency/article/000302.htm": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/ency/article/000569.htm": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/ency/article/000978.htm": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/ency/article/001143.htm": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/ency/article/003006.htm": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/ency/article/003058.htm": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/ency/article/003107.htm": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/ency/article/003117.htm": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/ency/article/003120.htm": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/ency/article/003436.htm": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/ency/article/003464.htm": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/ency/article/003465.htm": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/ency/article/003777.htm": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/ency/article/003789.htm": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/ency/article/003796.htm": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/ency/article/003884.htm": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/ency/article/003886.htm": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/ency/article/003888.htm": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/esophagusdisorders.html": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/fattyliverdisease.html": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/foodallergy.html": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/foodsafety.html": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/gallbladderdiseases.html": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/gallstones.html": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/gas.html": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/gastrointestinalbleeding.html": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/gastroparesis.html": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/genetics/condition/familial-adenomatous-polyposis/": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/genetics/condition/gilbert-syndrome/": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/genetics/condition/lynch-syndrome/": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/gerd.html": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/heartburn.html": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/helicobacterpyloriinfections.html": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/hemochromatosis.html": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/hemorrhoids.html": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/hepatitis.html": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/hepatitisb.html": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/hepatitisc.html": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/hiatalhernia.html": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/indigestion.html": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/inflammatoryboweldisease.html": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/intestinalparasites.html": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/irritablebowelsyndrome.html": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/jaundice.html": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ },
+ "https://medlineplus.gov/lab-tests/liver-function-tests/": {
+  "estado": "dudoso",
+  "titulo": "",
+  "nota": "WebFetch: ENOTFOUND medlineplus.gov (dominio no permitido en la red de la sesion); no verificable"
+ }
+}

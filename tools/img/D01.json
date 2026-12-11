@@ -1,0 +1,7 @@
+{
+  "gastroscopia": {"files": ["Endoscopy nci-vol-1952-300.jpg", "Gastroscope.jpg"], "wiki": "Esophagogastroduodenoscopy", "q": "gastroscopy upper endoscopy procedure"},
+  "colonoscopia": {"files": ["Blausen 0255 Colonoscopy.png", "Diagram showing a colonoscopy CRUK 053.svg"], "wiki": "Colonoscopy", "q": "colonoscopy colonoscope illustration"},
+  "preparacion": {"files": [], "wiki": "Bowel preparation", "q": "bowel preparation colonoscopy polyethylene glycol", "unsplash": "glass of water drinking"},
+  "sedacion": {"files": ["Propofol bottle.jpg"], "wiki": "Procedural sedation and analgesia", "q": "endoscopy room patient monitor sedation", "unsplash": "hospital patient monitor"},
+  "capsula": {"files": ["CapsuleEndoscope.jpg", "Capsule endoscopy.jpg"], "wiki": "Capsule endoscopy", "q": "capsule endoscope pillcam"}
+}

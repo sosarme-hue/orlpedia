@@ -1,0 +1,8 @@
+{
+  "v-transaminasas": {"files": ["Vacutainer tubes.jpg", "Blood test.jpg", "Blausen 0428 Gallbladder-Liver-Pancreas Location.png"], "wiki": "Liver function tests", "q": "blood sample tubes clinical laboratory", "unsplash": "blood test tubes laboratory"},
+  "v-bilirrubina": {"files": ["Jaundice08.jpg", "Jaundice eye.jpg"], "wiki": "Bilirubin", "q": "jaundice scleral icterus eye"},
+  "v-ggt": {"files": ["Blausen 0428 Gallbladder-Liver-Pancreas Location.png", "Biliary system multilingual.svg"], "wiki": "Gamma-glutamyltransferase", "q": "liver gallbladder bile ducts illustration"},
+  "v-albumina": {"files": ["Blood test.jpg", "Vacutainer tubes.jpg"], "wiki": "Human serum albumin", "q": "coagulation test tubes laboratory", "unsplash": "laboratory blood sample analysis"},
+  "v-lipasa": {"files": ["Blausen 0699 PancreasAnatomy2.png", "Illu pancrease.svg"], "wiki": "Lipase", "q": "pancreas anatomy illustration"},
+  "v-ferritina": {"files": ["Iron deficiency anemia blood film.jpg", "Red White Blood cells.jpg", "Hypersegmented neutrophil.jpg"], "wiki": "Iron-deficiency anemia", "q": "iron deficiency anaemia blood smear microcytic hypochromic", "unsplash": "iron rich food spinach lentils"}
+}

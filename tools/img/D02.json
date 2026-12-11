@@ -1,0 +1,7 @@
+{
+  "ecoendoscopia": {"files": ["Mid esophageal mass.jpg", "Lul mass radial eus.jpg", "Endosonographiegerät.jpg"], "wiki": "Endoscopic ultrasound", "q": "endoscopic ultrasound pancreas EUS image"},
+  "cpre": {"files": ["Endoscopic retrograde cholangiopancreatography (ERCP).png", "Papilla vateri nach erfolgter endoskopischer Papillotomie.jpg", "Dormiakoerbchen im Gallengang ERCP 34W - RF - 001.jpg"], "wiki": "Endoscopic retrograde cholangiopancreatography", "q": "ERCP cholangiogram common bile duct stone"},
+  "biopsia": {"files": ["Barrett's mucosa, H&E.jpg", "Barrett's mucosa, high-grade dysplasia, H&E.jpg", "Barrett's mucosa, high-grade dysplasia, high-power magnification, H&E.jpg"], "wiki": "Biopsy", "q": "gastric biopsy histology H&E", "unsplash": "pathologist microscope laboratory"},
+  "test-hp": {"files": ["EMpylori.jpg"], "wiki": "Urea breath test", "q": "Helicobacter pylori gastritis histology", "unsplash": "breath test laboratory"},
+  "phmetria": {"files": ["PH-gramm with GERD.jpg", "Bravo tracing.jpg", "PH-zond for gastroenterology.jpg"], "wiki": "Esophageal pH monitoring", "q": "esophageal pH monitoring catheter"}
+}

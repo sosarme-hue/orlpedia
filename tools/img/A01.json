@@ -1,0 +1,8 @@
+{
+  "aparato": {"files": ["Blausen 0316 DigestiveSystem.png", "Digestive system diagram en.svg", "Digestive system without labels.svg"], "wiki": "Human digestive system", "q": "human digestive system anatomy illustration"},
+  "esofago": {"files": ["Illu esophagus.jpg"], "wiki": "Esophagus", "q": "esophagus anatomy illustration normal esophagus endoscopy"},
+  "estomago": {"files": ["Stomach diagram.svg", "Illu stomach2.jpg"], "wiki": "Stomach", "q": "stomach anatomy illustration gastric antrum endoscopy"},
+  "delgado": {"files": ["Blausen 0817 SmallIntestine Anatomy.png", "Small intestine low mag.jpg"], "wiki": "Small intestine", "q": "small intestine villi illustration"},
+  "colon": {"files": ["Blausen 0604 LargeIntestine2.png", "Blausen 0603 LargeIntestine Anatomy.png", "Stomach colon rectum diagram-en.svg"], "wiki": "Large intestine", "q": "large intestine anatomy illustration normal colon colonoscopy"},
+  "higado": {"files": ["Blausen 0428 Gallbladder-Liver-Pancreas Location.png", "Liver.svg"], "wiki": "Liver", "q": "human liver anatomy illustration", "unsplash": "healthy mediterranean food"}
+}

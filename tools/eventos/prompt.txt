@@ -1,0 +1,13 @@
+Encargo: compilar la lista verificada de congresos y reuniones internacionales de reumatología de los próximos 18 meses (desde el 1-12-2026 hasta el 31-05-2028), para la sección «Congresos» de Rheumatopedia (web bilingüe ES/EN). Trabaja solo, sin preguntar. Hoy es 30-11-2026.
+
+Usa WebSearch (mode "extended" si hace falta) y WebFetch si lo tienes; curl en la terminal no tiene red. Busca en las webs oficiales de cada sociedad o congreso.
+
+Incluye como mínimo, si tienen fecha anunciada: EULAR European Congress of Rheumatology 2027 (y 2028 si está), ACR Convergence 2027, Congreso Nacional de la SER 2027, BSR Annual Conference 2027, APLAR 2027, PANLAR 2027, AFLAR, congreso de la SFR (Francia) dic 2026, DGRh 2027, SIR (Italia) 2026/2027, Congreso Internacional de Lupus (LUPUS & KCR / International Congress on SLE), International Vasculitis Workshop (ANCA workshop), ISSS Sjögren, Scleroderma World Congress / Systemic Sclerosis World Congress, ACR/ARP, GRAPPA annual meeting, ASAS, OARSI World Congress 2027, WCO-IOF-ESCEO 2027, ASBMR 2027, G-CAN (gota), International Congress on Controversies in Rheumatology and Autoimmunity (CORA), Autoimmunity Congress (AUTO), EMEUNET, PReS (reumatología pediátrica), ISSAID (autoinflamatorias), ECCO no; y webinars o cursos EULAR solo si son grandes. Añade otros relevantes que encuentres.
+
+Para cada evento solo si encuentras fechas en una fuente oficial (o, si no hay web oficial aún, en una fuente fiable; márcalo):
+- id (slug), nombre (oficial, en su idioma), org (sociedad), ciudad, pais_es, pais_en, inicio (AAAA-MM-DD), fin (AAAA-MM-DD), url (web oficial del congreso), tipo ("internacional" | "europeo" | "americano" | "nacional" | "asia-pacifico" | "especializado"), tema_es y tema_en (una línea, p. ej. «Lupus y enfermedades autoinmunes sistémicas»), modalidad ("presencial" | "híbrido" | "online"), verificado (true si la fecha sale de la web oficial; false si es de otra fuente), fuente (URL donde viste la fecha), nota (opcional; p. ej. fechas de envío de resúmenes si las ves).
+Si un evento importante aún no tiene fecha, inclúyelo con inicio/fin vacíos y nota «Fecha por anunciar» y la ciudad si se sabe.
+
+Escribe el resultado como JSON (lista de objetos, ordenada por inicio) en /home/user/work/rheuma/tools/eventos/eventos.json y valida que carga con python3 -c "import json;json.load(open(...))". No inventes nada: si dudas, verificado=false o déjalo fuera.
+
+Informe final breve en español: cuántos eventos, cuáles con fecha por anunciar, cuáles no verificados.

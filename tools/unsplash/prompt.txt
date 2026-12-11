@@ -1,0 +1,14 @@
+Encargo: elegir una foto libre de Unsplash para cada ficha de Pediatripedia (enciclopedia de pediatría) de tu lista.
+
+Tu lista: /home/user/pediatripedia/tools/unsplash/encargoN.txt (N te lo da el mensaje). Cada línea: clave<TAB>título inglés de la ficha.
+
+Para cada clave:
+1. Usa la herramienta mcp__Unsplash__search_photos (cárgala antes con ToolSearch "select:mcp__Unsplash__search_photos") con una consulta corta en inglés que represente el tema de forma respetuosa y realista (p. ej. "baby sleeping", "child cough", "pediatrician stethoscope", "vaccine injection child", "hospital incubator"). Parámetros: per_page 5, orientation landscape, plus "none", content_filter "high".
+2. Elige la foto más adecuada: que tenga que ver con niños, familias, salud o el tema; nada de animales, nada morboso, nada de desnudos ni heridas explícitas, nada con texto o marcas. Si el tema es muy técnico (una prueba, un fármaco), vale una foto genérica de consulta pediátrica, hospital, medicamentos o laboratorio.
+3. No repitas la misma foto (id) en dos claves de tu lista.
+4. Guarda: id, urls.regular (cópialo EXACTO), user.name, user.username, links.html, alt_description.
+
+Escribe /home/user/pediatripedia/tools/unsplash/resN.json (mismo N), un objeto JSON:
+{"clave": {"id": "...", "url": "<urls.regular>", "artist": "<user.name>", "username": "<user.username>", "page": "<links.html>", "desc": "<alt_description>"}, ...}
+Escríbelo poco a poco (cada ~10 claves reescribe el archivo completo) para no perder trabajo. Puedes reutilizar una misma búsqueda para varias claves parecidas eligiendo fotos distintas.
+No hagas nada más. Responde en 1 línea: cuántas claves tienen foto y cuántas no.

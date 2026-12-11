@@ -1,0 +1,30 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 4 de Oralpedia (parte 2 de 4). Lee primero /home/user/oralpedia/tools/prompt-exam-oral.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/oralpedia/tools/exam/out/lote4/q2.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/boca-y-salud/14-los-nervios-de-la-boca-el-trigemino.md  → ref `boca-y-salud/los-nervios-de-la-boca-el-trigemino/`  → cat `boca-higiene`  (Los nervios de la boca: el trigémino)
+- src/es/higiene-bucodental/08-chicle-sin-azucar-y-xilitol.md  → ref `higiene-bucodental/chicle-sin-azucar-y-xilitol/`  → cat `boca-higiene`  (Chicle sin azúcar y xilitol)
+- src/es/sintomas/08-manchas-blancas-o-rojas-en-la-boca.md  → ref `sintomas/manchas-blancas-o-rojas-en-la-boca/`  → cat `salud-general-urgencias`  (Manchas blancas o rojas en la boca)
+- src/es/enfermedades/05-caries-secundaria-y-restauraciones-defectuosas.md  → ref `enfermedades/caries-secundaria-y-restauraciones-defectuosas/`  → cat `caries-pulpa`  (Caries secundaria y restauraciones defectuosas)
+- src/es/enfermedades/25-periodontitis-estadios-y-grados.md  → ref `enfermedades/periodontitis-estadios-y-grados/`  → cat `periodoncia-implantes`  (Periodontitis: estadios y grados)
+- src/es/enfermedades/45-queilitis-angular-y-otras-queilitis.md  → ref `enfermedades/queilitis-angular-y-otras-queilitis/`  → cat `mucosa-cancer`  (Queilitis angular y otras queilitis)
+- src/es/enfermedades/65-lesiones-fibrooseas-de-los-maxilares.md  → ref `enfermedades/lesiones-fibrooseas-de-los-maxilares/`  → cat `mucosa-cancer`  (Lesiones fibroóseas de los maxilares)
+- src/es/enfermedades/85-apinamiento-dental.md  → ref `enfermedades/apinamiento-dental/`  → cat `ortodoncia-infantil`  (Apiñamiento dental)
+- src/es/enfermedades/105-estomatitis-protesica.md  → ref `enfermedades/estomatitis-protesica/`  → cat `pruebas-tratamientos-farmacos`  (Estomatitis protésica)
+- src/es/boca-y-salud-general/04-bifosfonatos-denosumab-y-odontologia.md  → ref `boca-y-salud-general/bifosfonatos-denosumab-y-odontologia/`  → cat `salud-general-urgencias`  (Bifosfonatos, denosumab y odontología)
+- src/es/boca-y-salud-general/24-deportistas-y-salud-oral.md  → ref `boca-y-salud-general/deportistas-y-salud-oral/`  → cat `salud-general-urgencias`  (Deportistas y salud oral)
+- src/es/pruebas/04-sondaje-periodontal-y-periodontograma.md  → ref `pruebas/sondaje-periodontal-y-periodontograma/`  → cat `pruebas-tratamientos-farmacos`  (Sondaje periodontal y periodontograma)
+- src/es/pruebas/24-estudio-del-sueno-y-valoracion-para-dispositivos-de-avance.md  → ref `pruebas/estudio-del-sueno-y-valoracion-para-dispositivos-de-avance/`  → cat `pruebas-tratamientos-farmacos`  (Estudio del sueño y valoración para dispositivos de avance)
+- src/es/tratamientos/19-extraccion-dental.md  → ref `tratamientos/extraccion-dental/`  → cat `pruebas-tratamientos-farmacos`  (Extracción dental)
+- src/es/tratamientos/39-ortodoncia-por-internet-sin-control-presencial.md  → ref `tratamientos/ortodoncia-por-internet-sin-control-presencial/`  → cat `pruebas-tratamientos-farmacos`  (Ortodoncia por internet sin control presencial)
+- src/es/farmacos/08-clindamicina-y-sus-riesgos.md  → ref `farmacos/clindamicina-y-sus-riesgos/`  → cat `pruebas-tratamientos-farmacos`  (Clindamicina y sus riesgos)
+- src/es/guias/06-delivering-better-oral-health.md  → ref `guias/delivering-better-oral-health/`  → cat `guias-historia`  (Delivering Better Oral Health (Reino Unido))
+- src/es/novedades/12-periodontitis-y-salud-general-nuevas-pruebas.md  → ref `novedades/periodontitis-y-salud-general-nuevas-pruebas/`  → cat `guias-historia`  (Periodontitis y salud general: nuevas pruebas)
+- src/es/personajes/03-santa-apolonia.md  → ref `personajes/santa-apolonia/`  → cat `guias-historia`  (Santa Apolonia)
+- src/es/personajes/23-alan-wilson-y-el-ionomero-de-vidrio.md  → ref `personajes/alan-wilson-y-el-ionomero-de-vidrio/`  → cat `guias-historia`  (Alan Wilson y el ionómero de vidrio)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de higiene bucodental (nivel `hig`, con la cat indicada para la ficha): prevención, control de placa, técnicas de higiene, flúor y selladores, detección y criterios de derivación al dentista, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Antes de comprobar, si no existe /home/user/oralpedia/dist, ejecuta: cd /home/user/oralpedia && python3 build.py >/dev/null
+Comprueba con: cd /home/user/oralpedia && python3 tools/examenes/parse.py tools/exam/out/lote4 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

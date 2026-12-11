@@ -1,0 +1,7 @@
+{
+  "polipectomia": {"files": ["Polyp with stalk.jpg", "Endoscopy snare.jpg", "Polyp of sigmoid colon as revealed by colonoscopy. Approximately 1 cm in diameter. The polyp was removed by snare cautery.jpg"], "wiki": "Polypectomy", "q": "colonoscopy polypectomy snare polyp"},
+  "hemostasia": {"files": ["Esophageal varices with banding.jpg", "Duodenal ulcer with visible vessel.jpg", "Endoscopy snare.jpg"], "wiki": "Esophageal varices", "q": "endoscopic band ligation varices hemoclip", "unsplash": "endoscopy room hospital"},
+  "protesis": {"files": ["Esophageal stent.jpg", "Achalasie im Roentgenbild 59W - CR pa - 001.jpg", "Endoscopic retrograde cholangiopancreatography (ERCP).png"], "wiki": "Esophageal stent", "q": "esophageal stent self-expanding metal"},
+  "ablacion": {"files": ["Barretts esophagus.jpg", "Barrett's mucosa, H&E.jpg", "Seattle Protocol Biopsies.jpg"], "wiki": "Barrett's esophagus", "q": "Barrett esophagus radiofrequency ablation endoscopy"},
+  "colecistectomia": {"files": ["Laparoscopic cholecystectomy.jpg", "Human gallstones 2015 G1.jpg", "Blausen 0428 Gallbladder-Liver-Pancreas Location.png"], "wiki": "Cholecystectomy", "q": "laparoscopic cholecystectomy operating room", "unsplash": "laparoscopic surgery operating room"}
+}

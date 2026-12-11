@@ -1,0 +1,7 @@
+{
+  "quistes": {"files": ["Blausen 0699 PancreasAnatomy2.png", "Intraductal papillary mucinous neoplasm - very high mag.jpg", "MBq cystic-carcinoma-pancreas.jpg"], "wiki": "Intraductal papillary mucinous neoplasm", "q": "pancreatic cyst MRI IPMN"},
+  "cancer-pancreas": {"files": ["Pancreatic Cancer.jpg", "Blausen 0699 PancreasAnatomy2.png"], "wiki": "Pancreatic cancer", "q": "pancreatic adenocarcinoma CT"},
+  "colangio": {"files": ["Cholangiocarcinoma - high mag.jpg", "ERCP cholangioca.jpg", "Diagram showing type 4 perihilar bile duct cancer CRUK 425.svg"], "wiki": "Cholangiocarcinoma", "q": "cholangiocarcinoma bile duct"},
+  "ninos": {"files": [], "wiki": "Colic", "q": "infant crying baby", "unsplash": "crying baby parent"},
+  "aplv": {"files": [], "wiki": "Milk allergy", "q": "baby bottle formula milk", "unsplash": "baby bottle milk"}
+}

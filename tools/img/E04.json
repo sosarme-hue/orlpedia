@@ -1,0 +1,7 @@
+{
+  "lactosa": {"files": ["Milk glass.jpg", "Lactose.svg"], "wiki": "Lactose intolerance", "q": "glass of milk cheese dairy products", "unsplash": "glass of milk cheese"},
+  "sibo": {"files": ["Blausen 0817 SmallIntestine Anatomy.png", "EscherichiaColi NIAID.jpg"], "wiki": "Small intestinal bacterial overgrowth", "q": "small intestine anatomy illustration bacteria", "unsplash": "bloating stomach woman"},
+  "malabsorcion": {"files": ["Coeliac path.jpg", "Blausen 0817 SmallIntestine Anatomy.png"], "wiki": "Malabsorption", "q": "small intestine villi histology", "unsplash": "abdominal pain man"},
+  "gastroenteritis": {"files": ["Multiple rotavirus particles.jpg", "EscherichiaColi NIAID.jpg"], "wiki": "Gastroenteritis", "q": "norovirus rotavirus electron micrograph", "unsplash": "sick in bed glass of water"},
+  "intoxicacion": {"files": ["SalmonellaNIAID.jpg", "Amanita phalloides 1.JPG"], "wiki": "Foodborne illness", "q": "Salmonella electron micrograph food safety", "unsplash": "raw chicken kitchen cutting board"}
+}
