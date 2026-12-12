@@ -148,7 +148,7 @@ La microcirugía reconstructiva se hace en servicios de ORL y cirugía de cabeza
 5. Hidalgo DA. Fibula free flap: a new method of mandible reconstruction. *Plast Reconstr Surg*. 1989;84(1):71-9.
 6. Song YG, Chen GZ, Song YL. The free thigh flap: a new free flap concept based on the septocutaneous artery. *Br J Plast Surg*. 1984;37(2):149-59.
 7. Ariyan S. The pectoralis major myocutaneous flap: a versatile flap for reconstruction in the head and neck. *Plast Reconstr Surg*. 1979;63(1):73-81.
-8. Head and Neck Cancer: United Kingdom National Multidisciplinary Guidelines, sixth edition. *J Laryngol Otol*. 2024;138(S1).
+8. Homer JJ, Winter SC, et al. Head and Neck Cancer: United Kingdom National Multidisciplinary Guidelines, sixth edition. *J Laryngol Otol*. 2024;138(S1):S1-S224.
 9. National Comprehensive Cancer Network. [NCCN Clinical Practice Guidelines in Oncology: Head and Neck Cancers](https://www.nccn.org/guidelines). Versión 2026.
 10. National Institute for Health and Care Excellence. [Cancer of the upper aerodigestive tract: assessment and management in people aged 16 and over (NG36)](https://www.nice.org.uk/guidance/ng36).
 11. Flint PW, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7.ª ed. Elsevier; 2021.

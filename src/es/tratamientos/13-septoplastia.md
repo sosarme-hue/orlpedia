@@ -69,13 +69,13 @@ Variantes:
 
 | Estudio | Población y diseño | Resultado principal |
 |---|---|---|
-| **Van Egmond y colaboradores** (*Lancet*, 2019), Países Bajos | Adultos con desviación septal y obstrucción; septoplastia (con o sin cirugía de cornetes) frente a tratamiento no quirúrgico; ensayo pragmático | Mejor calidad de vida nasal y menos obstrucción con cirugía a los 12 y 24 meses |
+| **Van Egmond y colaboradores** (*Lancet*, 2019), Países Bajos | 203 adultos con desviación septal y obstrucción en 18 hospitales; septoplastia (con o sin cirugía de cornetes) frente a tratamiento no quirúrgico; ensayo pragmático | Mejor calidad de vida (Glasgow Health Status Inventory, resultado principal a los 12 meses) y menos obstrucción con la cirugía |
 | **NAIROS, Carrie y colaboradores** (*BMJ*, 2023), Reino Unido | 378 adultos con síntomas al menos moderados; septoplastia frente a 6 meses de corticoide intranasal y suero salino | SNOT-22 a los 6 meses de 19,9 puntos con cirugía frente a 39,5 con tratamiento médico (cuanto más bajo, mejor; diferencia muy superior al umbral de relevancia de unos 9 puntos); a los 12 meses, 21,2 frente a 30,4 |
 | **Consenso AAO-HNS** (Han y colaboradores, 2015) | Panel de expertos con metodología Delphi | La septoplastia, con o sin reducción de cornetes, es eficaz en pacientes bien seleccionados; recomienda valorar también la válvula y los cornetes |
 
 Los dos ensayos aleatorizados coinciden en que **operar a las personas bien seleccionadas mejora más que el tratamiento médico solo**, y que el beneficio es **mayor cuanto más intensos son los síntomas iniciales**. En NAIROS, el grupo no operado también mejoró algo y la diferencia se redujo al año, y los análisis económicos señalaron que la cirugía era probablemente coste-efectiva a medio plazo (24-36 meses). Ninguno de los ensayos pudo ser ciego, lo que es un límite inevitable en cirugía.
 
-Lo que la septoplastia **no** hace: no cura la rinitis alérgica, no hace desaparecer el ronquido en todos los casos, no trata la [apnea obstructiva del sueño](../../enfermedades/apnea-obstructiva-del-sueno-en-el-adulto/) por sí sola (aunque puede facilitar la CPAP) y no cambia la forma externa de la nariz, salvo que se combine con una rinoplastia. Una parte de los pacientes, en distintas series del orden de 1 de cada 10 o algo más, sigue con obstrucción, a menudo por una válvula nasal o unos cornetes no tratados o por una nueva desviación.
+Lo que la septoplastia **no** hace: no cura la rinitis alérgica, no hace desaparecer el ronquido en todos los casos, no trata la [apnea obstructiva del sueño](../../enfermedades/apnea-obstructiva-del-sueno-en-el-adulto/) por sí sola (aunque puede facilitar la CPAP) y no cambia la forma externa de la nariz, salvo que se combine con una rinoplastia. Una parte de los pacientes sigue con obstrucción, a menudo por una válvula nasal o unos cornetes no tratados o por una nueva desviación.
 
 ## Complicaciones y contraindicaciones
 
@@ -85,7 +85,7 @@ Lo que la septoplastia **no** hace: no cura la rinitis alérgica, no hace desapa
 | Sangrado que necesita taponamiento o volver a quirófano | Poco frecuente | Valoración urgente |
 | **Hematoma septal** | Raro | Drenaje urgente: si no se drena puede infectarse (absceso) y destruir el cartílago |
 | Infección o absceso septal | Raro | Antibióticos y drenaje |
-| **Perforación septal** | Poco frecuente (series clásicas en torno al 1-3 %) | Muchas no dan síntomas; si los dan, ver [perforación septal](../../enfermedades/perforacion-septal/) |
+| **Perforación septal** | Poco frecuente | Muchas no dan síntomas; si los dan, ver [perforación septal](../../enfermedades/perforacion-septal/) |
 | Adherencias (sinequias) con los cornetes | Poco frecuente | Se cortan en consulta |
 | Adormecimiento de los incisivos superiores o del paladar | Frecuente al principio, rara vez persistente | Suele mejorar en semanas o meses |
 | Hundimiento del dorso («nariz en silla de montar») o caída de la punta | Raro con técnica conservadora | Rinoplastia de reconstrucción |
@@ -156,8 +156,8 @@ La septoplastia con indicación funcional está incluida en la **cartera común 
 ## Fuentes
 
 1. Carrie S, O'Hara J, Fouweather T, et al. Clinical effectiveness of septoplasty versus medical management for nasal airways obstruction: multicentre, open label, randomised controlled trial (NAIROS). *BMJ*. 2023;383:e075445.
-2. van Egmond MMHT, Rovers MM, Hannink G, et al. Septoplasty with or without concurrent turbinate surgery versus non-surgical management for nasal obstruction in adults with a deviated septum: a pragmatic, randomised controlled trial. *Lancet*. 2019;394:314-21.
-3. Han JK, Stringer SP, Rosenfeld RM, et al. Clinical consensus statement: septoplasty with or without inferior turbinate reduction. *Otolaryngol Head Neck Surg*. 2015;153:708-20.
+2. van Egmond MMHT, Rovers MM, Hannink G, et al. Septoplasty with or without concurrent turbinate surgery versus non-surgical management for nasal obstruction in adults with a deviated septum: a pragmatic, randomised controlled trial. *Lancet*. 2019;394(10195):314-21. doi:10.1016/S0140-6736(19)30354-X.
+3. Han JK, Stringer SP, Rosenfeld RM, et al. Clinical consensus statement: septoplasty with or without inferior turbinate reduction. *Otolaryngol Head Neck Surg*. 2015;153(5):708-20.
 4. Stewart MG, Witsell DL, Smith TL, et al. Development and validation of the Nasal Obstruction Symptom Evaluation (NOSE) scale. *Otolaryngol Head Neck Surg*. 2004;130:157-63.
 5. Hopkins C, Gillett S, Slack R, Lund VJ, Browne JP. Psychometric validity of the 22-item Sinonasal Outcome Test. *Clin Otolaryngol*. 2009;34:447-54.
 6. Wise SK, Damask C, Roland LT, et al. International consensus statement on allergy and rhinology: allergic rhinitis – 2023. *Int Forum Allergy Rhinol*. 2023;13:293-859.

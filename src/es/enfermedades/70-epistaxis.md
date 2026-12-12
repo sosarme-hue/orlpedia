@@ -187,8 +187,8 @@ La gran mayoría de las epistaxis son **benignas y autolimitadas**. Las recurren
 1. Tunkel DE, Anne S, Payne SC, et al. Clinical practice guideline: nosebleed (epistaxis). *Otolaryngol Head Neck Surg*. 2020;162(1 Suppl):S1-S38.
 2. Seikaly H. Epistaxis. *N Engl J Med*. 2021;384:944-51.
 3. Pallin DJ, Chng YM, McKay MP, et al. Epidemiology of epistaxis in US emergency departments, 1992 to 2001. *Ann Emerg Med*. 2005;46:77-81.
-4. INTEGRATE (The UK ENT Trainee Research Network). Epistaxis 2016: national audit of management. *J Laryngol Otol*. 2017;131:1131-41.
-5. Reuben A, Appelboam A, Stevens KN, et al. The use of tranexamic acid to reduce the need for nasal packing in epistaxis (NoPAC): randomized controlled trial. *Ann Emerg Med*. 2021;77:631-40.
+4. INTEGRATE (The UK ENT Trainee Research Network). Epistaxis 2016: national audit of management. *J Laryngol Otol*. 2017;131(12):1131-41.
+5. Reuben A, Appelboam A, Stevens KN, et al. The use of tranexamic acid to reduce the need for nasal packing in epistaxis (NoPAC): randomized controlled trial. *Ann Emerg Med*. 2021;77(6):631-40.
 6. Joseph J, Martinez-Devesa P, Bellorini J, Burton MJ. Tranexamic acid for patients with nasal haemorrhage (epistaxis). *Cochrane Database Syst Rev*. 2018;12:CD004328.
 7. Qureshi A, Burton MJ. Interventions for recurrent idiopathic epistaxis (nosebleeds) in children. *Cochrane Database Syst Rev*. 2012;9:CD004461.
 8. Faughnan ME, Mager JJ, Hetts SW, et al. Second international guidelines for the diagnosis and management of hereditary hemorrhagic telangiectasia. *Ann Intern Med*. 2020;173:989-1001.

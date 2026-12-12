@@ -42,7 +42,7 @@ The AAO-HNS recommends **not treating** asymptomatic cerumen unless it prevents 
 
 [Ear drops](../../farmacos/gotas-oticas/) for wax may be **water-based** (water, saline, sodium bicarbonate, hydrogen peroxide or urea hydrogen peroxide/carbamide peroxide), **oil-based** (olive oil, almond oil, mineral oils) or **neither water- nor oil-based**. They are put in with the head tilted, keeping the ear uppermost for a few minutes, over several days. They may be enough on their own for soft wax and make later irrigation or suction much easier.
 
-Which is best? The systematic reviews (the NHS health technology assessment by **Clegg and colleagues, 2010**, and the **Cochrane review by Aaron and colleagues, 2018**) conclude that drops **are better than no treatment**, but that there is **no robust evidence** that any product is superior to another, not even to water or saline. **NICE guideline NG98** advises using drops for **3 to 5 days** before irrigation or microsuction without recommending a specific product. They are not used when a perforation is known or suspected, unless a specialist advises it.
+Which is best? The systematic reviews (the NHS health technology assessment by **Clegg and colleagues, 2010**, and the **Cochrane review by Aaron and colleagues, 2018**) conclude that drops **are better than no treatment**, but that there is **no robust evidence** that any product is superior to another, not even to water or saline. **NICE guideline NG98** allows drops to be used immediately before or **for up to 5 days before** irrigation or microsuction, without recommending a specific product. They are not used when a perforation is known or suspected, unless a specialist advises it.
 
 ### 2. Ear irrigation (washing)
 

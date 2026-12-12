@@ -36,7 +36,7 @@ La recuperación exige que las nuevas neuronas maduren y vuelvan a conectar corr
 - **Población general:** la disfunción olfativa medida con pruebas afecta a alrededor del **20 %** de los adultos y aumenta con la edad; la anosmia completa, a un pequeño porcentaje (metaanálisis de Desiato y colaboradores, *American Journal of Rhinology & Allergy*, 2021). En España, el estudio poblacional OLFACAT (Mullol y colaboradores, *BMJ Open*, 2012), realizado en Cataluña con olores en revistas, encontró alteraciones del olfato en aproximadamente **uno de cada cinco** participantes.
 - **Antes de la COVID-19:** la causa posvírica explicaba, según las series, entre el **10 % y el 40 %** de los pacientes de las consultas especializadas de olfato, igualada solo por la [rinosinusitis crónica](../rinosinusitis-cronica-con-polipos-nasales/); era más frecuente en mujeres y entre los 40 y los 60 años (documento de posición europeo de Hummel y colaboradores, 2017, actualizado por Whitcroft y colaboradores en 2023).
 - **Con la COVID-19:** la pérdida brusca de olfato fue uno de los síntomas más característicos de las primeras variantes, presente en cerca de la mitad de los infectados en Europa y Norteamérica en 2020. En el metaanálisis de **Tan y colaboradores** (*BMJ*, 2022; 18 estudios, 3.699 pacientes), los modelos estimaron que alrededor del 74 % había recuperado el olfato a los 30 días y en torno al 96 % a los 180 días, pero con un **5,6 %** de pérdida persistente a los 6 meses; las mujeres y quienes tenían una pérdida inicial más intensa se recuperaban peor. Con la variante ómicron y la inmunidad poblacional, la pérdida de olfato se ha vuelto **mucho menos frecuente**.
-- Los estudios de seguimiento con pruebas objetivas a 2 y 3 años (por ejemplo, los del grupo de Boscolo-Rizzo en Italia) muestran que **la recuperación puede continuar durante años**, aunque una parte de los pacientes mantiene una hiposmia leve que a veces no percibe.
+- Los estudios de seguimiento con pruebas objetivas a 2 y 3 años (por ejemplo, los del grupo de Boscolo-Rizzo en Italia) muestran que **la recuperación puede continuar durante años**: en su cohorte de COVID-19 leve, la disfunción olfativa medida pasó del 27,3 % a los 2 años al 13,6 % a los 3 años, ya sin diferencia significativa con los controles (10,2 %), aunque una parte de los pacientes mantiene una hiposmia leve que a veces no percibe.
 
 ## Causas y factores de riesgo
 
@@ -197,8 +197,8 @@ Las preguntas sobre la recuperación se responden en [¿recuperaré el olfato?](
 10. Cardesín A, Alobid I, Benítez P, et al. Barcelona Smell Test-24 (BAST-24): validation and smell characteristics in the healthy Spanish population. *Rhinology*. 2006;44:83-9.
 11. Oleszkiewicz A, Schriever VA, Croy I, et al. Updated Sniffin' Sticks normative data based on an extended sample of 9139 subjects. *Eur Arch Otorhinolaryngol*. 2019;276:719-28.
 12. Reden J, Mueller A, Mueller C, et al. Recovery of olfactory function following closed head injury or infections of the upper respiratory tract. *Arch Otolaryngol Head Neck Surg*. 2006;132:265-9.
-13. Yan CH, Jang SS, Lin HC, et al. Use of platelet-rich plasma for COVID-19-related olfactory loss: a randomized controlled trial. *Int Forum Allergy Rhinol*. 2023;13:989-97.
-14. Boscolo-Rizzo P, et al. Estudios de seguimiento psicofísico del olfato a 2 y 3 años tras la COVID-19 leve (*Rhinology* y *JAMA Otolaryngol Head Neck Surg*, 2023-2024).
+13. Yan CH, Jang SS, Lin HC, et al. Use of platelet-rich plasma for COVID-19-related olfactory loss: a randomized controlled trial. *Int Forum Allergy Rhinol*. 2023;13(6):989-97.
+14. Boscolo-Rizzo P, et al. Olfactory and gustatory function 3 years after mild COVID-19: a cohort psychophysical study. *JAMA Otolaryngol Head Neck Surg*. 2024;150(1):79-81.
 15. [Sociedad Española de Otorrinolaringología y Cirugía de Cabeza y Cuello (SEORL-CCC)](https://seorl.net/).
 
 *Fuentes revisadas en diciembre de 2026.*

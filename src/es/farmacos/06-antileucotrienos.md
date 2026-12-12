@@ -51,7 +51,7 @@ El montelukast está autorizado en muchos países para el alivio sintomático de
 - Frente a los **antihistamínicos orales**, la eficacia es parecida o algo inferior; la combinación de ambos es algo mejor que cada uno por separado, pero no supera al corticoide intranasal.
 - Frente a los **corticoides intranasales** es claramente inferior en todos los síntomas, incluida la congestión.
 
-Por eso la guía de rinitis alérgica de la **AAO-HNS (2015)** recomienda **no** usar antileucotrienos como tratamiento de primera línea; el *practice parameter* conjunto de las sociedades estadounidenses de alergia (**Rhinitis 2020**) desaconseja empezar por montelukast y lo reserva para quienes no toleran o no responden a otras opciones, recordando su perfil neuropsiquiátrico. [**ARIA**](../../guias/aria-rinitis-alergica/) (vías clínicas de 2019 y revisión posterior basada en GRADE) también lo sitúa por detrás de los corticoides intranasales y de los antihistamínicos, con un posible papel cuando la persona tiene **asma y rinitis** y se busca tratar ambas con un solo fármaco.
+Por eso la guía de rinitis alérgica de la **AAO-HNS (2015)** recomienda **no** usar antileucotrienos como tratamiento de primera línea; el *practice parameter* conjunto de las sociedades estadounidenses de alergia (**Rhinitis 2020**) desaconseja empezar por montelukast y lo reserva para quienes no toleran o no responden a otras opciones, recordando su perfil neuropsiquiátrico. [**ARIA**](../../guias/aria-rinitis-alergica/) (guías de nueva generación de 2020 y revisión ARIA-EAACI 2024-2025, que sugiere preferir el antihistamínico oral al antileucotrieno y no añadir un antileucotrieno al antihistamínico oral) también lo sitúa por detrás de los corticoides intranasales y de los antihistamínicos, con un posible papel cuando la persona tiene **asma y rinitis** y se busca tratar ambas con un solo fármaco.
 
 ### Asma y rinitis: la vía aérea única
 
@@ -135,14 +135,14 @@ El montelukast requiere **receta médica**, se comercializa con varias marcas y 
 
 1. Seidman MD, et al. Clinical practice guideline: allergic rhinitis. *Otolaryngol Head Neck Surg*. 2015;152(1 Suppl):S1-43.
 2. Dykewicz MS, et al. Rhinitis 2020: a practice parameter update. *J Allergy Clin Immunol*. 2020;146:721-67.
-3. Bousquet J, et al. ARIA digital care pathways for allergic rhinitis and asthma multimorbidity (2019). *Clin Transl Allergy*. 2020;10:2. Y la revisión posterior de las guías ARIA basada en GRADE (2024-2025).
+3. Bousquet J, Schünemann HJ, Togias A, et al. Next-generation Allergic Rhinitis and Its Impact on Asthma (ARIA) guidelines for allergic rhinitis based on GRADE and real-world evidence. *J Allergy Clin Immunol*. 2020;145(1):70-80.e3; Sousa-Pinto B, et al. Allergic Rhinitis and its Impact on Asthma (ARIA)-EAACI Guidelines 2024-2025 Revision: Part II — Guidelines on oral and ocular treatments. *Allergy*. 2026. doi:10.1111/all.70305.
 4. Wilson AM, O'Byrne PM, Parameswaran K. Leukotriene receptor antagonists for allergic rhinitis: a systematic review and meta-analysis. *Am J Med*. 2004;116:338-44.
 5. Fokkens WJ, et al. European Position Paper on Rhinosinusitis and Nasal Polyps 2020 (EPOS 2020). *Rhinology*. 2020;58(Suppl S29):1-464.
 6. Alobid I, et al. Spanish Consensus on the Management of Chronic Rhinosinusitis With Nasal Polyps (POLINA 2.0). *J Investig Allergol Clin Immunol*. 2023;33:317-31.
 7. Kuhle S, et al. Anti-inflammatory medications for obstructive sleep apnoea in children. *Cochrane Database Syst Rev*. 2020;1:CD007074.
 8. U.S. Food and Drug Administration. [FDA requires Boxed Warning about serious mental health side effects for asthma and allergy drug montelukast (Singulair)](https://www.fda.gov/drugs/drug-safety-and-availability). Marzo de 2020.
-9. European Medicines Agency, PRAC. Montelukast: new safety information on neuropsychiatric reactions (actualización de la información de producto). 2019.
-10. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2025 update](https://ginasthma.org/reports/).
+9. European Medicines Agency, PRAC/CMDh. [Montelukast: conclusiones científicas de la evaluación periódica de seguridad (PSUSA/00002087/201807) y modificación de la información de producto (tartamudeo y síntomas obsesivo-compulsivos)](https://www.ema.europa.eu/en/documents/psusa/montelukast-cmdh-scientific-conclusions-and-grounds-variation-amendments-product-information-and-timetable-implementation-psusa00002087201807_en.pdf). Marzo de 2019.
+10. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/2026-gina-strategy-report/).
 11. GEMA 5.5. Guía Española para el Manejo del Asma. 2025. [gemasma.com](https://www.gemasma.com/).
 12. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: ficha técnica de montelukast](https://cima.aemps.es/).
 

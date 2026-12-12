@@ -25,7 +25,7 @@ El tratamiento de referencia en la AOS moderada o grave con síntomas es la **CP
 
 ## Indicaciones y quién es candidato
 
-La guía de la **Academia Estadounidense de Medicina del Sueño (AASM)** sobre derivación quirúrgica (Kent y colaboradores, 2021) recomienda **ofrecer una valoración por un cirujano del sueño** a los adultos con AOS y un índice de masa corporal (IMC) inferior a 40 kg/m² que **no toleran o no aceptan la CPAP**, y derivar a **cirugía bariátrica** a quienes tienen un IMC de 35 o más y no se adaptan a la presión positiva. También sugiere considerar la cirugía cuando una obstrucción anatómica dificulta el uso de la CPAP. El **documento internacional de consenso sobre AOS** (Mediano y colaboradores, *Arch Bronconeumol*, 2022), coordinado desde España, va en la misma línea: la cirugía es una opción para pacientes seleccionados, decidida en una unidad multidisciplinar de sueño. En el Reino Unido, la guía NICE NG202 (2021) sitúa la cirugía después de la CPAP y de los dispositivos orales, y el NICE ha publicado una guía de procedimientos intervencionistas sobre la estimulación del hipogloso (IPG598).
+La guía de la **Academia Estadounidense de Medicina del Sueño (AASM)** sobre derivación quirúrgica (Kent y colaboradores, 2021) recomienda **ofrecer una valoración por un cirujano del sueño** a los adultos con AOS y un índice de masa corporal (IMC) inferior a 40 kg/m² que **no toleran o no aceptan la CPAP**, y derivar a **cirugía bariátrica** a quienes tienen un IMC de 35 o más y no se adaptan a la presión positiva. También sugiere considerar la cirugía cuando una obstrucción anatómica dificulta el uso de la CPAP. El **documento internacional de consenso sobre AOS** (Mediano y colaboradores, *Arch Bronconeumol*, 2022), coordinado desde España, va en la misma línea: la cirugía es una opción para pacientes seleccionados, decidida en una unidad multidisciplinar de sueño. En el Reino Unido, la guía NICE NG202 (2021) sitúa la cirugía después de la CPAP y de los dispositivos orales, y el NICE ha publicado una guía de procedimientos intervencionistas sobre la estimulación del hipogloso (IPG598, 2017; hoy HTG455): la evidencia se consideró limitada en cantidad y calidad, por lo que solo debe hacerse con medidas especiales de gobernanza clínica, consentimiento y auditoría o investigación.
 
 Antes de plantear una cirugía se hace:
 
@@ -84,7 +84,7 @@ El **nervio hipogloso** (XII par craneal) mueve la lengua; su rama medial activa
 2. Un **generador** (similar a un marcapasos) bajo la piel del tórax.
 3. En el sistema más extendido, un **sensor respiratorio** entre las costillas que detecta la inspiración para estimular en sincronía.
 
-El paciente lo **enciende al acostarse** con un mando y lo apaga al levantarse; se activa unas 4 semanas después de la intervención y se ajusta en una polisomnografía de titulación. Existen otros sistemas con estimulación **bilateral** y una batería externa que se coloca bajo el mentón por la noche (sistema Genio, con marcado CE en Europa). Las novedades se recogen en [estimulación del hipogloso y nuevos fármacos para la apnea](../../novedades/estimulacion-del-hipogloso-y-nuevos-farmacos-para-la-apnea/).
+El paciente lo **enciende al acostarse** con un mando y lo apaga al levantarse; se activa unas 4 semanas después de la intervención y se ajusta en una polisomnografía de titulación. Existen otros sistemas con estimulación **bilateral** y una batería externa que se coloca bajo el mentón por la noche (sistema Genio, con marcado CE en Europa y aprobado por la FDA en 2025, para un IAH de 15 a 65, tras el estudio DREAM). Las novedades se recogen en [estimulación del hipogloso y nuevos fármacos para la apnea](../../novedades/estimulacion-del-hipogloso-y-nuevos-farmacos-para-la-apnea/).
 
 Criterios habituales de candidatura (varían según el dispositivo, el país y la financiación): AOS **moderada o grave** (IAH aproximadamente entre 15 y 65-100 eventos/hora), **fracaso o intolerancia a la CPAP**, IMC generalmente **≤ 32-35 kg/m²** (la FDA amplió en 2023 el límite a 40 para el sistema Inspire), **apneas centrales por debajo del 25 %** del total y **ausencia de colapso concéntrico completo** del velo del paladar en la DISE. En Estados Unidos también está autorizado en adolescentes con **síndrome de Down** y AOS persistente tras la adenoamigdalectomía.
 
@@ -95,7 +95,7 @@ Criterios habituales de candidatura (varían según el dispositivo, el país y l
 | Cirugía nasal aislada | Poco efecto sobre el IAH; menor presión de CPAP y mejor adherencia | Útil como complemento |
 | Amigdalectomía en adultos con amígdalas grandes | Reducciones importantes del IAH en series observacionales | La mejor indicación faríngea en adultos |
 | UPPP clásica no seleccionada | Éxito en torno al 40 % (Sher, 1996) | Hoy en desuso |
-| Cirugía multinivel (paladar + lengua) | IAH −17,6 frente a −1,5 eventos/h con tratamiento médico a 6 meses (SAMS, 2020) | Mejoría de la somnolencia y la calidad de vida |
+| Cirugía multinivel (paladar + lengua) | IAH de 47,9 a 20,8 frente a 45,3 a 34,5 eventos/h con tratamiento médico a 6 meses; diferencia ajustada −17,6 (SAMS, 2020) | Mejoría de la somnolencia y la calidad de vida |
 | Estimulación del hipogloso | IAH de 29,3 a 9,0 a los 12 meses, reducción mediana del 68 % (STAR, 2014); éxito mantenido en la mayoría a 5 años (Woodson, 2018) | Uso medio de unas 5-6 horas por noche en registros |
 | Avance maxilomandibular | Éxito ~85 %, curación ~38 % (Zaghi, 2016) | La más eficaz, también la más agresiva |
 | CPAP (referencia) | Normaliza el IAH en casi todos los que la usan | El problema es la adherencia |
@@ -157,14 +157,14 @@ Además de la CPAP y los dispositivos de avance mandibular, la **pérdida de pes
 2. Mediano O, González Mangado N, Montserrat JM, et al. Documento internacional de consenso sobre apnea obstructiva del sueño. *Arch Bronconeumol*. 2022;58:52-68.
 3. Strollo PJ Jr, Soose RJ, Maurer JT, et al. Upper-airway stimulation for obstructive sleep apnea (STAR). *N Engl J Med*. 2014;370:139-49.
 4. Woodson BT, Strohl KP, Soose RJ, et al. Upper airway stimulation for obstructive sleep apnea: 5-year outcomes. *Otolaryngol Head Neck Surg*. 2018;159:194-202.
-5. MacKay S, Carney AS, Catcheside PG, et al. Effect of multilevel upper airway surgery vs medical management on the apnea-hypopnea index and patient-reported daytime sleepiness among patients with moderate or severe obstructive sleep apnea: the SAMS randomized clinical trial. *JAMA*. 2020;324:1168-79.
+5. MacKay S, Carney AS, Catcheside PG, et al. Effect of multilevel upper airway surgery vs medical management on the apnea-hypopnea index and patient-reported daytime sleepiness among patients with moderate or severe obstructive sleep apnea: the SAMS randomized clinical trial. *JAMA*. 2020;324:1168-79. doi:10.1001/jama.2020.14265
 6. Zaghi S, Holty JE, Certal V, et al. Maxillomandibular advancement for treatment of obstructive sleep apnea: a meta-analysis. *JAMA Otolaryngol Head Neck Surg*. 2016;142:58-66.
 7. Sher AE, Schechtman KB, Piccirillo JF. The efficacy of surgical modifications of the upper airway in adults with obstructive sleep apnea syndrome. *Sleep*. 1996;19:156-77.
 8. Kezirian EJ, Hohenhorst W, de Vries N. Drug-induced sleep endoscopy: the VOTE classification. *Eur Arch Otorhinolaryngol*. 2011;268:1233-6.
 9. Malhotra A, Grunstein RR, Fietze I, et al. Tirzepatide for the treatment of obstructive sleep apnea and obesity (SURMOUNT-OSA). *N Engl J Med*. 2024;391:1193-205.
-10. National Institute for Health and Care Excellence. [Hypoglossal nerve stimulation for moderate to severe obstructive sleep apnoea (IPG598)](https://www.nice.org.uk/guidance/ipg598). 2017.
+10. National Institute for Health and Care Excellence. [Hypoglossal nerve stimulation for moderate to severe obstructive sleep apnoea (IPG598, actualmente HTG455)](https://www.nice.org.uk/guidance/htg455). 2017.
 11. National Institute for Health and Care Excellence. [Obstructive sleep apnoea/hypopnoea syndrome and obesity hypoventilation syndrome in over 16s (NG202)](https://www.nice.org.uk/guidance/ng202). 2021.
-12. U.S. Food and Drug Administration. Inspire Upper Airway Stimulation, aprobación PMA P130008 y suplementos (ampliación de indicaciones de 2023). [accessdata.fda.gov](https://www.accessdata.fda.gov/).
+12. U.S. Food and Drug Administration. Inspire Upper Airway Stimulation, aprobación PMA P130008 y suplementos (ampliación de indicaciones de 2023). [P130008/S090](https://www.fda.gov/medical-devices/recently-approved-devices/inspire-upper-airway-stimulation-p130008s090).
 13. Camacho M, Certal V, Abdullatif J, et al. Myofunctional therapy to treat obstructive sleep apnea: a systematic review and meta-analysis. *Sleep*. 2015;38:669-75.
 14. Flint PW, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7.ª ed. Elsevier; 2021.
 

@@ -73,7 +73,7 @@ El protocolo original duraba **12 semanas**, pero hoy se recomienda mantenerlo *
 - **Metaanálisis de Kattar y colaboradores (*Otolaryngol Head Neck Surg*, 2021):** en la pérdida posvírica, más pacientes alcanzan una mejoría clínicamente relevante con entrenamiento que sin él.
 - **Consenso del Clinical Olfactory Working Group (Addison y colaboradores, *J Allergy Clin Immunol*, 2021)** y **documento de posición europeo de 2023:** recomiendan el entrenamiento para la pérdida posinfecciosa y postraumática y desaconsejan muchos otros tratamientos por falta de pruebas.
 - **Revisión Cochrane sobre la pérdida de olfato persistente tras la COVID-19 (O'Byrne y colaboradores, 2022):** la evidencia específica es escasa y de baja certeza, aunque el entrenamiento se mantiene como opción razonable por su seguridad y bajo coste.
-- **Seguimiento a largo plazo:** el grupo de Konstantinidis (*Rhinology*, 2016) observó que prolongar el entrenamiento hasta 56 semanas aumentaba la proporción de pacientes que mejoraban respecto a hacerlo solo 16 semanas.
+- **Seguimiento a largo plazo:** el grupo de Konstantinidis (*Rhinology*, 2016), en 111 pacientes con pérdida posinfecciosa, observó que los dos grupos entrenados (16 y 56 semanas) mejoraban más que los controles, que el entrenamiento de 56 semanas daba mejores resultados que el de 16 y que lo ganado en 16 semanas se mantenía hasta el final del seguimiento.
 
 Hay que poner la eficacia en contexto. Muchas pérdidas posvíricas **mejoran solas**: en la COVID-19, un metaanálisis publicado en el *BMJ* (Tan y colaboradores, 2022) estimó que alrededor del **5 %** de los afectados mantenía una alteración persistente del olfato a los seis meses, mientras que la mayoría se recuperaba antes. En las pérdidas posvíricas de otras causas, entre un tercio y dos tercios mejoran en uno o dos años. El entrenamiento **suma** a esa recuperación natural; no garantiza recuperar el olfato completo. Tienen mejor pronóstico las personas jóvenes, las mujeres, quienes conservan algo de olfato (hiposmia más que anosmia), quienes no fuman y quienes empiezan pronto. La parosmia, aunque desagradable, suele ser un **signo de regeneración**.
 
@@ -132,10 +132,11 @@ En España el entrenamiento no requiere receta y no está financiado; su coste e
 5. Sorokowska A, Drechsler E, Karwowski M, Hummel T. Effects of olfactory training: a meta-analysis. *Rhinology*. 2017;55:17-26.
 6. Kattar N, Do TM, Unis GD, et al. Olfactory training for postviral olfactory dysfunction: systematic review and meta-analysis. *Otolaryngol Head Neck Surg*. 2021;164:244-54.
 7. Addison AB, Wong B, Ahmed T, et al. Clinical Olfactory Working Group consensus statement on the treatment of postinfectious olfactory dysfunction. *J Allergy Clin Immunol*. 2021;147:1704-19.
-8. Konstantinidis I, Tsakiropoulou E, Constantinidis J. Long term effects of olfactory training in patients with post-infectious olfactory loss. *Rhinology*. 2016;54:170-5.
+8. Konstantinidis I, Tsakiropoulou E, Constantinidis J. Long term effects of olfactory training in patients with post-infectious olfactory loss. *Rhinology*. 2016;54(2):170-5.
 9. O'Byrne L, Webster KE, MacKeith S, Philpott C, Hopkins C, Burton MJ. Interventions for the treatment of persistent post-COVID-19 olfactory dysfunction. *Cochrane Database Syst Rev*. 2022;9:CD013876.
 10. Tan BKJ, Han R, Zhao JJ, et al. Prognosis and persistence of smell and taste dysfunction in patients with covid-19: meta-analysis with parametric cure modelling of recovery curves. *BMJ*. 2022;378:e069503.
 11. Hummel T, Whitcroft KL, Rueter G, Haehner A. Intranasal vitamin A is beneficial in post-infectious olfactory loss. *Eur Arch Otorhinolaryngol*. 2017;274:2819-25.
 12. Desiato VM, Levy DA, Byun YJ, et al. The prevalence of olfactory dysfunction in the general population: a systematic review and meta-analysis. *Am J Rhinol Allergy*. 2021;35:195-205.
+13. Gudziol V, Lötsch J, Hähner A, Zahnert T, Hummel T. Clinical significance of results from olfactory testing. *Laryngoscope*. 2006;116(10):1858-63.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

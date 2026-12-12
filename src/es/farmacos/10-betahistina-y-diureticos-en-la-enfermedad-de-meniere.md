@@ -12,7 +12,7 @@ rel: enfermedades/enfermedad-de-meniere, tratamientos/tratamientos-intratimpanic
 
 - **Qué es:** La **betahistina** es un análogo de la histamina que se receta para reducir las crisis de vértigo; los **diuréticos** (sobre todo hidroclorotiazida, a veces con amilorida o triamtereno, y acetazolamida) buscan disminuir el exceso de líquido del oído interno. Se usan como **tratamiento de fondo**, no en la crisis.
 - **Para qué se usa:** Para intentar reducir la frecuencia y la intensidad de las crisis de vértigo en la [enfermedad de Ménière](../../enfermedades/enfermedad-de-meniere/) definida o probable, junto con la reducción de sal y los cambios de hábitos.
-- **Beneficios y riesgos:** Son baratos y bien tolerados, pero **su eficacia no está demostrada con solidez**: el gran ensayo BEMED (2016) no encontró beneficio de la betahistina frente a placebo, y las revisiones Cochrane de 2023 califican la evidencia de ambos como de certeza baja o muy baja. Los diuréticos pueden alterar el potasio, el sodio y la tensión.
+- **Beneficios y riesgos:** Son baratos y bien tolerados, pero **su eficacia no está demostrada con solidez**: el gran ensayo BEMED (2016) no encontró beneficio de la betahistina frente a placebo, y la revisión Cochrane de 2023 de tratamientos sistémicos califica la evidencia de ambos como de certeza baja o muy baja. Los diuréticos pueden alterar el potasio, el sodio y la tensión.
 - **Alternativas:** Información y apoyo, reducción de sal, cafeína y alcohol con moderación, sueño y manejo del estrés, tratamiento de la migraña si coexiste, **corticoides intratimpánicos**, gentamicina intratimpánica, cirugía y rehabilitación vestibular y audífonos para las secuelas.
 
 ## La enfermedad que tratan
@@ -31,7 +31,7 @@ La betahistina es un **agonista débil de los receptores H1** y un **antagonista
 
 - **Ensayos antiguos y revisiones previas**: durante décadas se publicaron ensayos pequeños, con métodos heterogéneos y diagnóstico poco uniforme, que sugerían algún beneficio. Una revisión Cochrane de 2001 (actualizada después) ya concluía que no había pruebas suficientes.
 - **Ensayo BEMED (Adrion y colaboradores, *BMJ*, 2016)**: multicéntrico, alemán, doble ciego, con **221 pacientes** con Ménière definida, que comparó placebo, betahistina a dosis bajas y a dosis altas durante **9 meses**. El número de crisis de vértigo disminuyó mucho en los tres grupos, **sin diferencias entre placebo y betahistina**, ni a dosis bajas ni a dosis altas.
-- **Revisión Cochrane de intervenciones farmacológicas sistémicas (Webster y colaboradores, 2023)**: analizó betahistina, diuréticos y otros fármacos orales. Concluyó que la betahistina **podría reducir algo** la proporción de personas con mejoría del vértigo, pero con **certeza baja o muy baja**, ensayos con alto riesgo de sesgo y gran incertidumbre sobre cualquier efecto en la audición o los acúfenos.
+- **Revisión Cochrane de intervenciones farmacológicas sistémicas (Webster y colaboradores, 2023)**: analizó betahistina, diuréticos y otros fármacos orales. Concluyó que la betahistina **podría aumentar algo** la proporción de personas con mejoría del vértigo, pero con **certeza baja o muy baja**, ensayos con alto riesgo de sesgo y gran incertidumbre sobre cualquier efecto en la audición o los acúfenos.
 - **Guías**: la guía de la AAO-HNS (2020) considera el tratamiento de mantenimiento con diuréticos y/o betahistina una **opción** para reducir los síntomas, no una recomendación firme, tras informar de la incertidumbre. La declaración de posición europea de 2018 y la práctica en España y buena parte de Europa siguen situándola como primer escalón, por su seguridad.
 
 | Estudio o documento | Año | Diseño | Resultado principal |
@@ -61,7 +61,7 @@ La lógica es sencilla: si sobra líquido en el oído interno, reducir el volume
 
 ### Eficacia
 
-La revisión Cochrane específica de diuréticos (2023) y la revisión de intervenciones sistémicas encontraron **muy pocos ensayos**, pequeños y con alto riesgo de sesgo; la evidencia sobre su efecto en el vértigo es de **certeza muy baja**, y no hay pruebas de que preserven la audición. Algunos estudios observacionales describen menos crisis con diurético y dieta pobre en sal, pero sin grupo control fiable. La AAO-HNS los recoge, como a la betahistina, como **opción**.
+La revisión Cochrane específica de diuréticos (Burgess y Kundu, 2006) no encontró ningún ensayo de calidad suficiente, y la de intervenciones sistémicas (2023) encontró **muy pocos ensayos**, pequeños y con alto riesgo de sesgo; la evidencia sobre su efecto en el vértigo es de **certeza muy baja**, y no hay pruebas de que preserven la audición. Algunos estudios observacionales describen menos crisis con diurético y dieta pobre en sal, pero sin grupo control fiable. La AAO-HNS los recoge, como a la betahistina, como **opción**.
 
 ### Efectos adversos
 
@@ -136,9 +136,9 @@ La betahistina es un medicamento de prescripción, con varios genéricos comerci
 2. Basura GJ, Adams ME, Monfared A, et al. Clinical practice guideline: Ménière's disease. *Otolaryngol Head Neck Surg*. 2020;162(2 Suppl):S1-S55.
 3. Magnan J, Özgirgin ON, Trabalzini F, et al. European position statement on diagnosis, and treatment of Meniere's disease. *J Int Adv Otol*. 2018;14(2):317-21.
 4. Adrion C, Fischer CS, Wagner J, et al. Efficacy and safety of betahistine treatment in patients with Meniere's disease: primary results of a long term, multicentre, double blind, randomised, placebo controlled, dose defining trial (BEMED trial). *BMJ*. 2016;352:h6816.
-5. Webster KE, Galbraith K, Harrington-Benton NA, et al. Systemic pharmacological interventions for Ménière's disease. *Cochrane Database Syst Rev*. 2023.
-6. Webster KE, et al. Diuretics for Ménière's disease. *Cochrane Database Syst Rev*. 2023.
-7. Webster KE, et al. Lifestyle and dietary interventions for Ménière's disease. *Cochrane Database Syst Rev*. 2023.
+5. Webster KE, Galbraith K, Harrington-Benton NA, et al. Systemic pharmacological interventions for Ménière's disease. *Cochrane Database Syst Rev*. 2023;2(2):CD015171. doi:10.1002/14651858.CD015171.pub2.
+6. Burgess A, Kundu S. Diuretics for Ménière's disease or syndrome. *Cochrane Database Syst Rev*. 2006;(3):CD003599. doi:10.1002/14651858.CD003599.pub2.
+7. Webster KE, George B, Lee A, et al. Lifestyle and dietary interventions for Ménière's disease. *Cochrane Database Syst Rev*. 2023;2(2):CD015244. doi:10.1002/14651858.CD015244.pub2.
 8. Patel M, Agarwal K, Arshad Q, et al. Intratympanic methylprednisolone versus gentamicin in patients with unilateral Ménière's disease: a randomised, double-blind, comparative effectiveness trial. *Lancet*. 2016;388(10061):2753-62.
 9. Nakashima T, Pyykkö I, Arroll MA, et al. Meniere's disease. *Nat Rev Dis Primers*. 2016;2:16028.
 10. Edlow JA, Carpenter C, Akhter M, et al. GRACE-3: acute dizziness and vertigo in the emergency department. *Acad Emerg Med*. 2023;30(5):442-86.

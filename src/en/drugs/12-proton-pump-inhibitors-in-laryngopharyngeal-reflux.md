@@ -139,7 +139,7 @@ The GP asks about how long symptoms have lasted, heartburn and regurgitation, sm
 ## Sources
 
 1. O'Hara J, Stocken DD, Watson GC, et al. Use of proton pump inhibitors to treat persistent throat symptoms: multicentre, double blind, randomised, placebo controlled trial (TOPPITS). *BMJ*. 2021;372:m4903.
-2. Lechien JR, Vaezi MF, Chan WW, et al. The Dubai definition and diagnostic criteria of laryngopharyngeal reflux: the IFOS consensus. *Laryngoscope*. 2024.
+2. Lechien JR, Vaezi MF, Chan WW, et al. The Dubai definition and diagnostic criteria of laryngopharyngeal reflux: the IFOS consensus. *Laryngoscope*. 2024;134(4):1614-24. doi:10.1002/lary.31134.
 3. Katz PO, Dunbar KB, Schnoll-Sussman FH, et al. ACG clinical guideline for the diagnosis and management of gastroesophageal reflux disease. *Am J Gastroenterol*. 2022;117(1):27-56.
 4. Chen JW, Vela MF, Peterson KA, Carlson DA. AGA clinical practice update on the diagnosis and management of extraesophageal gastroesophageal reflux disease: expert review. *Clin Gastroenterol Hepatol*. 2023;21(6):1414-21.
 5. Targownik LE, Fisher DA, Saini SD. AGA clinical practice update on de-prescribing of proton pump inhibitors: expert review. *Gastroenterology*. 2022;162(4):1334-42.

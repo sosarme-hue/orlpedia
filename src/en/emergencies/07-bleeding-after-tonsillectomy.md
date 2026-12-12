@@ -40,10 +40,10 @@ Many serious bleeds are preceded by a **sentinel bleed**: a few drops or a small
 ## How common it is
 
 - The **AAO-HNS paediatric tonsillectomy guideline (2019 update)** reports **primary** haemorrhage rates of **0.2% to 2.2%** and **secondary** rates of **0.1% to 3%**, and urges every surgeon to audit their own figures at least once a year.
-- The **National Prospective Tonsillectomy Audit** in England and Northern Ireland (Royal College of Surgeons, 2005), with more than 33,000 patients, found an overall postoperative haemorrhage rate of about **3-4%** and a return to theatre of around **1%**, with more bleeding after "hot" techniques (diathermy, coblation) than after cold dissection.
+- The **National Prospective Tonsillectomy Audit** in England and Northern Ireland (Royal College of Surgeons, 2005), with more than 33,000 patients, found an overall postoperative haemorrhage rate of **3.5%** (0.6% primary and 3% secondary; Lowe and colleagues, 2007), with more bleeding after "hot" techniques (diathermy, coblation) than after cold dissection.
 - **Adults** bleed roughly twice as often as children, and males more than females.
 - **Tonsillotomy** (partial, intracapsular removal), increasingly used in children with sleep apnoea, is associated in national registries such as Sweden's with fewer bleeds than complete tonsillectomy.
-- **Death** from haemorrhage is exceptional (in the order of 1 per several tens of thousands of operations in European series), but it is the main cause of mortality from this surgery.
+- **Death** from haemorrhage is exceptional, but it is the main cause of mortality from this surgery.
 
 Tonsillectomy is one of the most common operations in children in both Spain and the UK; current indications are explained in [when should tonsils be removed?](../../preguntas-frecuentes/cuando-hay-que-operar-las-amigdalas/) and in [sore throat and tonsillectomy guidelines](../../guias/guias-de-faringoamigdalitis-y-amigdalectomia/).
 
@@ -100,7 +100,7 @@ In A&E, the team:
 
 - **Resuscitation**: oxygen, fluids, transfusion if the loss is large; correct clotting if abnormal.
 - **Local measures** in a cooperative adult or a minor bleed: cold water or dilute hydrogen peroxide gargles, clot removal, pressure with a swab soaked in vasoconstrictor (dilute adrenaline) and **silver nitrate cautery** under local anaesthetic.
-- **Tranexamic acid**: used intravenously, orally, topically or nebulised to treat active bleeding according to local hospital protocols. Reviews from 2024 and 2025 of its **prophylactic** use during surgery show inconclusive results, with no clear benefit in children. See [tranexamic acid in epistaxis and ENT surgery](../../farmacos/acido-tranexamico-en-la-epistaxis-y-la-cirugia-orl/).
+- **Tranexamic acid**: used intravenously, orally, topically or nebulised to treat active bleeding according to local hospital protocols. Reviews from 2024 and 2025 of its **prophylactic** use during surgery show inconclusive results: the meta-analysis by Smaily and Cherfane (10 trials) found a non-significant reduction in haemorrhage (relative risk 0.62; 95% CI 0.35-1.10), and in children the evidence is still too limited to recommend it routinely. See [tranexamic acid in epistaxis and ENT surgery](../../farmacos/acido-tranexamico-en-la-epistaxis-y-la-cirugia-orl/).
 - **Theatre** if bleeding does not settle, is heavy or recurs, or in children (in whom bedside procedures are not feasible): under general anaesthesia with **rapid sequence induction** (the stomach is full of blood and the patient may be hypovolaemic), by an experienced anaesthetist; the surgeon cauterises, ties or sutures the pillars.
 - **Exceptional cases**: embolisation by interventional radiology or ligation of the external carotid artery if bleeding cannot be controlled or there is a pseudoaneurysm.
 - **Antibiotics**: they do not reduce bleeding; the AAO-HNS guideline advises against routine use after tonsillectomy.
@@ -126,7 +126,7 @@ The GP, practice nurse and the day-surgery nurses at discharge are key to **educ
 
 ## Follow-up and outlook
 
-Most bleeds are minor and settle with observation or local measures; between a quarter and a third of patients admitted with bleeding need a return to theatre, depending on the series. After a controlled bleed the outlook is excellent and healing is complete in 2-3 weeks. Patients and families should know the warning signs until the throat has healed. If bleeds recur or are unexplained, clotting is investigated.
+Most bleeds are minor and settle with observation or local measures; some patients admitted with bleeding need a return to theatre. After a controlled bleed the outlook is excellent and healing is complete in 2-3 weeks. Patients and families should know the warning signs until the throat has healed. If bleeds recur or are unexplained, clotting is investigated.
 
 **Warning signs**: call the emergency services if there is **continuous red blood**, **difficulty breathing**, **dizziness or fainting**, **marked pallor** or a child who is **drowsy or breathing fast**. Go to A&E the same day for any bleed, even if it has stopped, or for dark vomit.
 
@@ -149,11 +149,11 @@ Most bleeds are minor and settle with observation or local measures; between a q
 ## Sources
 
 1. Mitchell RB, et al. Clinical practice guideline: tonsillectomy in children (update). *Otolaryngol Head Neck Surg*. 2019;160(1 Suppl):S1-S42.
-2. Royal College of Surgeons of England. *National Prospective Tonsillectomy Audit: final report of an audit carried out in England and Northern Ireland between July 2003 and September 2004*. London: RCS; 2005.
+2. Royal College of Surgeons of England. *National Prospective Tonsillectomy Audit: final report of an audit carried out in England and Northern Ireland between July 2003 and September 2004*. London: RCS; 2005. Results published in: Lowe D, van der Meulen J, Cromwell D, et al. Key messages from the National Prospective Tonsillectomy Audit. *Laryngoscope*. 2007;117(4):717-24.
 3. Lewis SR, et al. Nonsteroidal anti-inflammatory drugs and perioperative bleeding in paediatric tonsillectomy. *Cochrane Database Syst Rev*. 2013;(7):CD003591.
 4. Wilson JA, et al. Tonsillectomy versus conservative management for adults with recurrent acute tonsillitis in the UK (NATTINA): a multicentre, open-label, randomised controlled trial. *Lancet*. 2023;401(10393):2051-9.
-5. Smaily H, et al. Prophylactic tranexamic acid in tonsillectomy: a systematic review and meta-analysis of randomized controlled trials. *Otolaryngol Head Neck Surg*. 2024.
-6. The efficacy of tranexamic acid in pediatric tonsillectomy: a systematic review and meta-analysis (randomised trials to June 2024). 2025.
+5. Smaily H, Cherfane P. The utility and safety of prophylactic tranexamic acid in tonsillectomy: a systematic review and meta-analysis. *Otolaryngol Head Neck Surg*. 2025;172(1). doi:10.1002/ohn.973.
+6. Almotairi, et al. The efficacy of tranexamic acid in pediatric tonsillectomy: a systematic review and meta-analysis. *Cureus*. 2025. doi:10.7759/cureus.92834.
 7. ENT UK. [Post-tonsillectomy haemorrhage: guidance and patient information](https://www.entuk.org/).
 8. NICE. [Tonsillectomy using electrosurgery (interventional procedures guidance IPG150)](https://www.nice.org.uk/guidance/ipg150). 2005.
 9. Sociedad Española de Otorrinolaringología y Cirugía de Cabeza y Cuello (SEORL-CCC). [Patient information: tonsillectomy](https://seorl.net/) (in Spanish).

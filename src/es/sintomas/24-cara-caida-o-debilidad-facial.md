@@ -145,7 +145,7 @@ El **otorrinolaringólogo** estudia las parálisis atípicas, completas o con ca
 
 1. Baugh RF, Basura GJ, Ishii LE, et al. Clinical practice guideline: Bell's palsy. *Otolaryngol Head Neck Surg*. 2013;149(3 Suppl):S1-27.
 2. Summary of Japanese clinical practice guidelines for Bell's palsy (idiopathic facial palsy), 2023 update, edited by the Japan Society of Facial Nerve Research. *Auris Nasus Larynx*. 2024.
-3. Martínez Pascual P, et al. Parálisis facial: guía de práctica clínica de la Sociedad Española de ORL. *Acta Otorrinolaringol Esp*. 2020;71(2):99-118.
+3. Lassaletta L, Morales-Puebla JM, Altuna X, et al. Parálisis facial: guía de práctica clínica de la Sociedad Española de ORL. *Acta Otorrinolaringol Esp*. 2020;71(2):99-118. doi:10.1016/j.otorri.2018.12.004.
 4. Sullivan FM, Swan IR, Donnan PT, et al. Early treatment with prednisolone or acyclovir in Bell's palsy. *N Engl J Med*. 2007;357(16):1598-607.
 5. Engström M, Berg T, Stjernquist-Desatnik A, et al. Prednisolone and valaciclovir in Bell's palsy: a randomised, double-blind, placebo-controlled, multicentre trial. *Lancet Neurol*. 2008;7(11):993-1000.
 6. Madhok VB, Gagyor I, Daly F, et al. Corticosteroids for Bell's palsy (idiopathic facial paralysis). *Cochrane Database Syst Rev*. 2016;7:CD001942.

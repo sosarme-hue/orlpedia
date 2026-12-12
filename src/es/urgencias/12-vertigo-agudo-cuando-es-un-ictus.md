@@ -45,8 +45,8 @@ Un dato que sorprende: el ictus que se presenta **solo con vértigo**, sin otros
 
 - El mareo y el vértigo suponen alrededor del **2-4 % de las visitas a urgencias** en EE. UU., según la guía GRACE-3 (2023).
 - En un estudio poblacional de Kerber y colaboradores (2006), el ictus fue la causa en torno al **3 %** de las personas atendidas en urgencias por mareo, vértigo o inestabilidad; la proporción es mucho mayor en el **síndrome vestibular agudo** atendido en centros de referencia, donde las series reunidas por Tarnutzer y colaboradores (2011) encontraron un origen central en alrededor de **1 de cada 4** casos.
-- Los ictus de la circulación posterior representan aproximadamente **1 de cada 5** ictus isquémicos, y son los que con más frecuencia se diagnostican mal en urgencias: un metaanálisis de Tarnutzer y colaboradores (*Neurology*, 2017) estimó que alrededor del 9 % de los ictus se pasan por alto en la primera visita, con un riesgo claramente mayor cuando el síntoma principal es el mareo.
-- En **España**, la Sociedad Española de Neurología estima que cada año se producen en torno a 100.000-120.000 ictus; el ictus es una de las primeras causas de muerte y la primera de discapacidad adquirida en el adulto.
+- Los ictus de la circulación posterior representan aproximadamente **1 de cada 5** ictus isquémicos, y son los que con más frecuencia se diagnostican mal en urgencias: un metaanálisis de Tarnutzer y colaboradores (*Neurology*, 2017) estimó que alrededor del 9 % de los episodios cerebrovasculares (ictus, accidente isquémico transitorio y hemorragia subaracnoidea) se pasan por alto en la primera visita, con un riesgo mucho mayor cuando el síntoma principal es el mareo (falsos negativos del 39 % frente al 4 % con síntomas motores).
+- En **España**, la Sociedad Española de Neurología estimó en 2024 unos **90.000 casos nuevos de ictus al año** y más de 23.000 muertes (sus cifras han oscilado según el año); el ictus es una de las primeras causas de muerte y la primera de discapacidad adquirida en el adulto.
 
 ## Causas y factores de riesgo
 
@@ -94,7 +94,7 @@ Otras herramientas: el algoritmo **STANDING** (nistagmo espontáneo, dirección,
 
 - **TC craneal**: útil para descartar una **hemorragia**, pero su sensibilidad para el **infarto de fosa posterior** en las primeras horas es **muy baja**. La guía GRACE-3 desaconseja usar la TC sin contraste para descartar un ictus isquémico en el mareo.
 - **Angio-TC**: muestra oclusiones de la basilar o de las vertebrales y disecciones; es clave si se plantea una trombectomía.
-- **Resonancia magnética con difusión**: es la mejor prueba, pero **puede ser normal en las primeras 24-48 horas**. Saber Tehrani y colaboradores (*Neurology*, 2014) describieron falsos negativos en alrededor de **1 de cada 8** ictus que causaban vértigo, más en los infartos pequeños. Si la exploración es central y la RM es normal, se trata como ictus y se repite la RM.
+- **Resonancia magnética con difusión**: es la mejor prueba, pero **puede ser normal en las primeras 24-48 horas**. Saber Tehrani y colaboradores (*Neurology*, 2014) describieron falsos negativos de la primera RM (hecha entre 6 y 48 horas) en alrededor de **1 de cada 7** ictus que causaban un síndrome vestibular agudo (15 de 105), y en **la mitad de los infartos pequeños** (≤ 10 mm: 8 de 15). Si la exploración es central y la RM es normal, se trata como ictus y se repite la RM.
 
 ### Diagnóstico diferencial
 

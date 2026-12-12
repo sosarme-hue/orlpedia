@@ -110,7 +110,7 @@ No medicine shrinks the bone.
 | Aspect | Options and data |
 |---|---|
 | **Approach** | **Transcanal** (through the canal, with no visible external incision or a small one) or **postauricular** (behind the ear, giving more room for large exostoses). The choice depends on size and the surgeon's experience |
-| **Instrument** | **Drill** or **osteotome and chisel**. A meta-analysis published in *Ann Otol Rhinol Laryngol* (2023) compared complication rates; both methods are acceptable in experienced hands |
+| **Instrument** | **Drill** or **osteotome and chisel**. A meta-analysis published in *Ann Otol Rhinol Laryngol* (2023) (15 studies, 1,788 ears) found more eardrum perforations with the osteotome (5.3% vs 3.8%) and more sensorineural hearing loss (4.3% vs 0.7%) and stenosis (4.1% vs 1.1%) with the drill, across heterogeneous studies; both methods are acceptable in experienced hands |
 | **Osteoma** | Being pedunculated, it is usually easy to remove through the canal; recurrence is rare if the base is removed |
 | **Recovery** | Canal packing for days to weeks; keeping water out until the skin heals (usually several weeks) |
 | **Complications** | Eardrum perforation, canal stenosis, exposure of the temporomandibular joint, infection, sensorineural hearing loss from drill noise (uncommon) and, very rarely, facial nerve injury |
@@ -169,8 +169,8 @@ The outlook is **excellent**: these are benign lesions that do not become malign
 
 ## Sources
 
-1. Vallée et al. External auditory exostosis among surfers: a comprehensive and systematic review. *Eur Arch Otorhinolaryngol*. 2023 (PubMed 37777626).
-2. Complication rates in osteotome and drill techniques in external auditory canal exostoses: a meta-analysis. *Ann Otol Rhinol Laryngol*. 2023;132(10).
+1. Vallée A. External auditory exostosis among surfers: a comprehensive and systematic review. *Eur Arch Otorhinolaryngol*. 2024;281(2):573-8. doi:10.1007/s00405-023-08258-5 (PMID 37777626).
+2. Complication rates in osteotome and drill techniques in external auditory canal exostoses: a systematic review and meta-analysis. *Ann Otol Rhinol Laryngol*. 2023;132(10):1249-60.
 3. Leclère et al. External ear canal exostectomy: influence of surgeon's experience on 3-years recurrence and occurrence of complications. *Ear Nose Throat J*. 2024.
 4. Kroon DF, et al. Surfer's ear: external auditory exostoses are more prevalent in cold water surfers. *Otolaryngol Head Neck Surg*. 2002;126:499-504.
 5. Wong BJ, et al. Prevalence of external auditory canal exostoses in surfers. *Arch Otolaryngol Head Neck Surg*. 1999;125:969-72.

@@ -70,14 +70,14 @@ It is performed under **general anaesthetic** with intubation, the mouth held op
 | **Partial (intracapsular) tonsillectomy, tonsillotomy** | Most of the tissue is removed, leaving a thin layer over the capsule | Less pain, faster recovery, less bleeding; mainly for childhood sleep apnoea | Regrowth needing revision in a minority; less used for infections |
 | **Laser** | Dissection or vaporisation with a laser | Useful in specific cases | Equipment; limited experience |
 
-The **UK National Prospective Tonsillectomy Audit** (Lowe and colleagues, *Lancet*, 2004), with more than 33,000 operations, found that "hot" techniques were associated with **more secondary haemorrhage** than cold dissection, and since then the lowest possible diathermy power has been recommended. The Cochrane review by Blackshaw and colleagues (2020) concluded that in childhood sleep apnoea, partial tonsillotomy gives similar breathing outcomes with a somewhat faster recovery.
+The **UK National Prospective Tonsillectomy Audit** (Lowe and colleagues, *Lancet*, 2004), with 33,921 operations analysed, found that "hot" techniques were associated with **more secondary haemorrhage** than cold dissection, and since then the lowest possible diathermy power has been recommended. The Cochrane review by Blackshaw and colleagues (2020) concluded that in childhood sleep apnoea, partial tonsillotomy gives similar breathing outcomes with a somewhat faster recovery.
 
 In healthy children over 3 without severe sleep apnoea, it is usually a **day-case** procedure or involves one night in hospital. The AAO-HNS recommends **overnight inpatient monitoring** for children under 3 and those with severe sleep apnoea or other medical conditions. A single dose of **dexamethasone** during surgery is recommended (it reduces nausea and pain), and routine perioperative **antibiotics are not**.
 
 ## How well it works
 
 - **Children with recurrent infections:** the Cochrane review by **Burton and colleagues (2014)** concluded that tonsillectomy reduces sore throat episodes and days off school in the first year, with greater benefit in the most severely affected children; part of this benefit comes from swapping several future episodes for the one "worst" postoperative sore throat. The UK **NESSTAC** study (Lock and colleagues, 2010) found a modest benefit in children meeting less strict criteria.
-- **Adults with recurrent tonsillitis:** the **NATTINA** trial (Wilson and colleagues, *Lancet*, 2023), with 453 adults at 27 UK hospitals, compared immediate tonsillectomy with watchful waiting. Over 24 months, those operated on had a median of **6 days of sore throat versus 30** in the watchful waiting group (about **half as many** after adjustment), with fewer tonsillitis episodes, at the cost of the discomfort and risks of surgery.
+- **Adults with recurrent tonsillitis:** the **NATTINA** trial (Wilson and colleagues, *Lancet*, 2023), with 453 adults at 27 UK hospitals, compared immediate tonsillectomy with watchful waiting. Over 24 months, those operated on had a median of **23 days of sore throat (including those after surgery) versus 30** in the watchful waiting group (adjusted incidence rate ratio 0.53, roughly half), with fewer tonsillitis episodes, at the cost of the discomfort and risks of surgery.
 - **Childhood sleep apnoea:** see CHAT and PATS. Sleep apnoea may persist after surgery, especially in children with obesity, severe apnoea or Down syndrome, so their sleep study is repeated.
 
 ## Risks and complications
@@ -85,16 +85,16 @@ In healthy children over 3 without severe sleep apnoea, it is usually a **day-ca
 | Complication | Approximate frequency | Comment |
 |---|---|---|
 | Throat and ear **pain** | Almost everyone; 7-14 days | Usually worse between days 3 and 7 |
-| **Primary haemorrhage** (first 24 hours) | Around 1% | May require return to theatre |
-| **Secondary haemorrhage** (after 24 hours, typically days 5-10) | Around 2-3% | More common in adults and with hot techniques. See [post-tonsillectomy haemorrhage](../../urgencias/hemorragia-tras-amigdalectomia/) |
+| **Primary haemorrhage** (first 24 hours) | About 0.6% in the UK audit | May require return to theatre |
+| **Secondary haemorrhage** (after 24 hours, typically days 5-10) | About 3% in the UK audit (3.5% of all haemorrhages combined) | More common in adults and with hot techniques. See [post-tonsillectomy haemorrhage](../../urgencias/hemorragia-tras-amigdalectomia/) |
 | Nausea, vomiting, dehydration | Common in children | Reduced by dexamethasone and good pain relief |
 | Postoperative breathing problems | More in severe apnoea and under-3s | Reason for overnight monitoring |
 | Injury to teeth, lips or jaw joint | Rare | From the mouth gag |
 | Nasal voice or nasal regurgitation (velopharyngeal insufficiency) | Rare, almost always temporary | Higher risk with a submucous cleft palate |
 | Taste disturbance | Rare | Usually temporary |
-| Death | Exceptional | In the order of 1 per several tens of thousands of operations, mainly from bleeding or breathing complications |
+| Death | Exceptional | Very rare; when it happens, it is usually due to bleeding or breathing complications |
 
-**Codeine:** the European Medicines Agency and the UK MHRA **contraindicate codeine** in children under 12 and in under-18s having tonsil or adenoid surgery for sleep apnoea, because of the risk of respiratory depression in ultra-rapid metabolisers. Pain relief is based on regular **paracetamol and ibuprofen**; ibuprofen has not been shown to increase bleeding requiring return to theatre. See [pain relief after ENT surgery](../../farmacos/analgesia-tras-la-cirugia-orl/).
+**Codeine:** the European Medicines Agency and the UK MHRA **restrict codeine** for pain to children over 12 and **contraindicate** it in under-18s having tonsil or adenoid surgery for sleep apnoea, because of the risk of respiratory depression in ultra-rapid metabolisers. Pain relief is based on regular **paracetamol and ibuprofen**; ibuprofen has not been shown to increase bleeding requiring return to theatre. See [pain relief after ENT surgery](../../farmacos/analgesia-tras-la-cirugia-orl/).
 
 ## Before and after
 
@@ -145,17 +145,17 @@ In healthy children over 3 without severe sleep apnoea, it is usually a **day-ca
 
 1. Mitchell RB, Archer SM, Ishman SL, et al. Clinical practice guideline: tonsillectomy in children (update). *Otolaryngol Head Neck Surg*. 2019;160(1 Suppl):S1-S42.
 2. Wilson JA, O'Hara J, Fouweather T, et al. Conservative management versus tonsillectomy in adults with recurrent acute tonsillitis in the UK (NATTINA): a multicentre, open-label, randomised controlled trial. *Lancet*. 2023;401:2051-9.
-3. Redline S, Cook K, Chervin RD, et al. Adenotonsillectomy for snoring and mild sleep apnea in children: the PATS randomized clinical trial. *JAMA*. 2023;330:2084-95.
+3. Redline S, Cook K, Chervin RD, et al. Adenotonsillectomy for snoring and mild sleep apnea in children: the PATS randomized clinical trial. *JAMA*. 2023;330(21):2084-95.
 4. Marcus CL, Moore RH, Rosen CL, et al. A randomized trial of adenotonsillectomy for childhood sleep apnea. *N Engl J Med*. 2013;368:2366-76.
 5. Paradise JL, Bluestone CD, Bachman RZ, et al. Efficacy of tonsillectomy for recurrent throat infection in severely affected children. *N Engl J Med*. 1984;310:674-83.
 6. Burton MJ, Glasziou PP, Chong LY, Venekamp RP. Tonsillectomy or adenotonsillectomy versus non-surgical treatment for chronic/recurrent acute tonsillitis. *Cochrane Database Syst Rev*. 2014;(11):CD001802.
-7. Scottish Intercollegiate Guidelines Network. SIGN 117: Management of sore throat and indications for tonsillectomy. 2010.
-8. Cervera Escario J, del Castillo Martín F, Gómez Campderá JA, et al. Indicaciones de amigdalectomía y adenoidectomía: documento de consenso entre la Sociedad Española de Otorrinolaringología y Patología Cérvico-Facial y la Asociación Española de Pediatría. *Acta Otorrinolaringol Esp*. 2006;57:59-65.
+7. Scottish Intercollegiate Guidelines Network. SIGN 117: Management of sore throat and indications for tonsillectomy. 2010 (now flagged as out of date by SIGN).
+8. Cervera Escario J, del Castillo Martín F, Gómez Campderá JA, et al. Indicaciones de adenoidectomía y amigdalectomía: documento de consenso entre la Sociedad Española de Otorrinolaringología y Patología Cérvico-Facial y la Asociación Española de Pediatría. *Acta Otorrinolaringol Esp*. 2006;57(2):59-65. doi:10.1016/S0001-6519(06)78665-4.
 9. Lowe D, van der Meulen J; National Prospective Tonsillectomy Audit. Tonsillectomy technique as a risk factor for postoperative haemorrhage. *Lancet*. 2004;364:697-702.
 10. Blackshaw H, Springford LR, Zhang LY, Wang B, Venekamp RP, Schilder AGM. Tonsillectomy versus tonsillotomy for obstructive sleep-disordered breathing in children. *Cochrane Database Syst Rev*. 2020;4:CD011365.
 11. Burton MJ, Pollard AJ, Ramsden JD, Chong LY, Venekamp RP. Tonsillectomy for periodic fever, aphthous stomatitis, pharyngitis and cervical adenitis syndrome (PFAPA). *Cochrane Database Syst Rev*. 2019;12:CD008669.
 12. Lock C, Wilson J, Steen N, et al. North of England and Scotland Study of Tonsillectomy and Adeno-tonsillectomy in Children (NESSTAC): a pragmatic randomised controlled trial with a parallel non-randomised preference study. *Health Technol Assess*. 2010;14(13).
 13. Byars SG, Stearns SC, Boomsma JJ. Association of long-term risk of respiratory, allergic, and infectious diseases with removal of adenoids and tonsils in childhood. *JAMA Otolaryngol Head Neck Surg*. 2018;144:594-603.
-14. European Medicines Agency, PRAC. Restrictions on the use of codeine for pain relief in children. 2013. [EMA](https://www.ema.europa.eu/).
+14. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). [Codeine: restrictions on use as an analgesic in children. Safety note MUH (FV) 17/2013](https://www.aemps.gob.es/informa/notasinformativas/medicamentosusohumano-3/seguridad-1/2013/ni-muh_fv_17-2013-codeina/) (implementing the EMA PRAC review). 2013.
 
 *Sources reviewed and updated in December 2026.*

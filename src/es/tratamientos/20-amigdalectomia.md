@@ -70,14 +70,14 @@ Se realiza bajo **anestesia general** con intubación, con la boca abierta media
 | **Amigdalectomía parcial (intracapsular, amigdalotomía)** | Se elimina la mayor parte del tejido dejando una fina capa sobre la cápsula | Menos dolor, recuperación más rápida, menos hemorragia; indicada sobre todo en la apnea infantil | Posible recrecimiento con necesidad de reintervención en una minoría; menos usada en infecciones |
 | **Láser** | Disección o vaporización con láser | Útil en casos concretos | Equipamiento; experiencia limitada |
 
-La **auditoría nacional británica de amigdalectomía** (Lowe y colaboradores, *Lancet*, 2004), con más de 33.000 operaciones, encontró que las técnicas «calientes» se asociaban a **más hemorragia secundaria** que la disección fría, y desde entonces se recomienda usar la diatermia con la menor potencia posible. La revisión Cochrane de Blackshaw y colaboradores (2020) concluyó que, en la apnea infantil, la amigdalotomía parcial ofrece resultados respiratorios similares con una recuperación algo más rápida.
+La **auditoría nacional británica de amigdalectomía** (Lowe y colaboradores, *Lancet*, 2004), con 33.921 operaciones analizadas, encontró que las técnicas «calientes» se asociaban a **más hemorragia secundaria** que la disección fría, y desde entonces se recomienda usar la diatermia con la menor potencia posible. La revisión Cochrane de Blackshaw y colaboradores (2020) concluyó que, en la apnea infantil, la amigdalotomía parcial ofrece resultados respiratorios similares con una recuperación algo más rápida.
 
 En niños sanos mayores de 3 años sin apnea grave suele hacerse en **cirugía mayor ambulatoria** o con una noche de ingreso. La AAO-HNS recomienda **ingreso con vigilancia nocturna** en menores de 3 años y en niños con apnea grave o enfermedades asociadas. Se recomienda una dosis única de **dexametasona** durante la intervención (reduce las náuseas y el dolor) y **no dar antibióticos** perioperatorios de rutina.
 
 ## Eficacia
 
 - **Niños con infecciones de repetición:** la revisión Cochrane de **Burton y colaboradores (2014)** concluyó que la amigdalectomía reduce los episodios de dolor de garganta y los días de baja escolar en el primer año, con un beneficio mayor en los niños más afectados; parte de ese beneficio se debe a que el niño pasa por el «peor» episodio postoperatorio en lugar de varios episodios futuros. El estudio británico **NESSTAC** (Lock y colaboradores, 2010) encontró un beneficio modesto en niños con criterios menos estrictos.
-- **Adultos con amigdalitis recurrente:** el ensayo **NATTINA** (Wilson y colaboradores, *Lancet*, 2023), con 453 adultos de 27 hospitales del Reino Unido, comparó la amigdalectomía inmediata con la vigilancia. En 24 meses, los operados tuvieron una mediana de **6 días de dolor de garganta frente a 30** en el grupo de vigilancia (unas **dos veces menos** tras ajustar), con menos episodios de amigdalitis, a costa de las molestias y riesgos de la cirugía.
+- **Adultos con amigdalitis recurrente:** el ensayo **NATTINA** (Wilson y colaboradores, *Lancet*, 2023), con 453 adultos de 27 hospitales del Reino Unido, comparó la amigdalectomía inmediata con la vigilancia. En 24 meses, los operados tuvieron una mediana de **23 días de dolor de garganta (contando los del posoperatorio) frente a 30** en el grupo de vigilancia (cociente de tasas ajustado de 0,53, es decir, aproximadamente la mitad), con menos episodios de amigdalitis, a costa de las molestias y riesgos de la cirugía.
 - **Apnea infantil:** véanse CHAT y PATS. La apnea puede persistir tras la cirugía, sobre todo en niños con obesidad, apnea grave o síndrome de Down, por lo que en ellos se repite el estudio del sueño.
 
 ## Riesgos y complicaciones
@@ -85,16 +85,16 @@ En niños sanos mayores de 3 años sin apnea grave suele hacerse en **cirugía m
 | Complicación | Frecuencia aproximada | Comentario |
 |---|---|---|
 | **Dolor** de garganta y de oídos | Casi todos; 7-14 días | Suele empeorar entre los días 3 y 7 |
-| **Hemorragia primaria** (primeras 24 horas) | Alrededor del 1 % | Puede requerir volver a quirófano |
-| **Hemorragia secundaria** (a partir de las 24 horas, típica entre los días 5 y 10) | Alrededor del 2-3 % | Más frecuente en adultos y con técnicas calientes. Ver [hemorragia tras amigdalectomía](../../urgencias/hemorragia-tras-amigdalectomia/) |
+| **Hemorragia primaria** (primeras 24 horas) | Alrededor del 0,6 % en la auditoría británica | Puede requerir volver a quirófano |
+| **Hemorragia secundaria** (a partir de las 24 horas, típica entre los días 5 y 10) | Alrededor del 3 % en la auditoría británica (3,5 % de hemorragias en total) | Más frecuente en adultos y con técnicas calientes. Ver [hemorragia tras amigdalectomía](../../urgencias/hemorragia-tras-amigdalectomia/) |
 | Náuseas, vómitos, deshidratación | Frecuentes en niños | Se reducen con dexametasona y buena analgesia |
 | Complicaciones respiratorias tras la operación | Más en apnea grave y menores de 3 años | Motivo de ingreso con vigilancia |
 | Lesión dental, de labios o de la articulación temporomandibular | Rara | Por el abrebocas |
 | Voz nasal o regurgitación nasal (insuficiencia velofaríngea) | Rara, casi siempre transitoria | Más riesgo si hay fisura submucosa del paladar |
 | Alteración del gusto | Rara | Habitualmente transitoria |
-| Muerte | Excepcional | Del orden de 1 por varias decenas de miles de operaciones, sobre todo por hemorragia o complicaciones respiratorias |
+| Muerte | Excepcional | Muy rara; cuando ocurre, suele deberse a hemorragia o a complicaciones respiratorias |
 
-**Codeína:** la Agencia Europea de Medicamentos y la AEMPS **contraindican la codeína** en menores de 12 años y en menores de 18 operados de amígdalas o vegetaciones por apnea, por el riesgo de depresión respiratoria en metabolizadores ultrarrápidos. El tratamiento del dolor se basa en **paracetamol e ibuprofeno** pautados; el ibuprofeno no ha demostrado aumentar las hemorragias que requieren reintervención. Ver [analgesia tras la cirugía ORL](../../farmacos/analgesia-tras-la-cirugia-orl/).
+**Codeína:** la Agencia Europea de Medicamentos y la AEMPS **restringen la codeína** como analgésico a mayores de 12 años y la **contraindican** en menores de 18 operados de amígdalas o vegetaciones por apnea (nota informativa MUH (FV) 17/2013 de la AEMPS), por el riesgo de depresión respiratoria en metabolizadores ultrarrápidos. El tratamiento del dolor se basa en **paracetamol e ibuprofeno** pautados; el ibuprofeno no ha demostrado aumentar las hemorragias que requieren reintervención. Ver [analgesia tras la cirugía ORL](../../farmacos/analgesia-tras-la-cirugia-orl/).
 
 ## Antes y después
 
@@ -145,17 +145,17 @@ El **pediatra** y el **médico de familia** diagnostican cada faringoamigdalitis
 
 1. Mitchell RB, Archer SM, Ishman SL, et al. Clinical practice guideline: tonsillectomy in children (update). *Otolaryngol Head Neck Surg*. 2019;160(1 Suppl):S1-S42.
 2. Wilson JA, O'Hara J, Fouweather T, et al. Conservative management versus tonsillectomy in adults with recurrent acute tonsillitis in the UK (NATTINA): a multicentre, open-label, randomised controlled trial. *Lancet*. 2023;401:2051-9.
-3. Redline S, Cook K, Chervin RD, et al. Adenotonsillectomy for snoring and mild sleep apnea in children: the PATS randomized clinical trial. *JAMA*. 2023;330:2084-95.
+3. Redline S, Cook K, Chervin RD, et al. Adenotonsillectomy for snoring and mild sleep apnea in children: the PATS randomized clinical trial. *JAMA*. 2023;330(21):2084-95.
 4. Marcus CL, Moore RH, Rosen CL, et al. A randomized trial of adenotonsillectomy for childhood sleep apnea. *N Engl J Med*. 2013;368:2366-76.
 5. Paradise JL, Bluestone CD, Bachman RZ, et al. Efficacy of tonsillectomy for recurrent throat infection in severely affected children. *N Engl J Med*. 1984;310:674-83.
 6. Burton MJ, Glasziou PP, Chong LY, Venekamp RP. Tonsillectomy or adenotonsillectomy versus non-surgical treatment for chronic/recurrent acute tonsillitis. *Cochrane Database Syst Rev*. 2014;(11):CD001802.
-7. Scottish Intercollegiate Guidelines Network. SIGN 117: Management of sore throat and indications for tonsillectomy. 2010.
-8. Cervera Escario J, del Castillo Martín F, Gómez Campderá JA, et al. Indicaciones de amigdalectomía y adenoidectomía: documento de consenso entre la Sociedad Española de Otorrinolaringología y Patología Cérvico-Facial y la Asociación Española de Pediatría. *Acta Otorrinolaringol Esp*. 2006;57:59-65.
+7. Scottish Intercollegiate Guidelines Network. SIGN 117: Management of sore throat and indications for tonsillectomy. 2010 (el propio SIGN la considera desactualizada).
+8. Cervera Escario J, del Castillo Martín F, Gómez Campderá JA, et al. Indicaciones de adenoidectomía y amigdalectomía: documento de consenso entre la Sociedad Española de Otorrinolaringología y Patología Cérvico-Facial y la Asociación Española de Pediatría. *Acta Otorrinolaringol Esp*. 2006;57(2):59-65. doi:10.1016/S0001-6519(06)78665-4.
 9. Lowe D, van der Meulen J; National Prospective Tonsillectomy Audit. Tonsillectomy technique as a risk factor for postoperative haemorrhage. *Lancet*. 2004;364:697-702.
 10. Blackshaw H, Springford LR, Zhang LY, Wang B, Venekamp RP, Schilder AGM. Tonsillectomy versus tonsillotomy for obstructive sleep-disordered breathing in children. *Cochrane Database Syst Rev*. 2020;4:CD011365.
 11. Burton MJ, Pollard AJ, Ramsden JD, Chong LY, Venekamp RP. Tonsillectomy for periodic fever, aphthous stomatitis, pharyngitis and cervical adenitis syndrome (PFAPA). *Cochrane Database Syst Rev*. 2019;12:CD008669.
 12. Lock C, Wilson J, Steen N, et al. North of England and Scotland Study of Tonsillectomy and Adeno-tonsillectomy in Children (NESSTAC): a pragmatic randomised controlled trial with a parallel non-randomised preference study. *Health Technol Assess*. 2010;14(13).
 13. Byars SG, Stearns SC, Boomsma JJ. Association of long-term risk of respiratory, allergic, and infectious diseases with removal of adenoids and tonsils in childhood. *JAMA Otolaryngol Head Neck Surg*. 2018;144:594-603.
-14. Agencia Europea de Medicamentos (EMA), PRAC. Restricciones de uso de la codeína para el dolor en niños. 2013. [AEMPS: notas informativas de seguridad](https://www.aemps.gob.es/).
+14. Agencia Española de Medicamentos y Productos Sanitarios. [Codeína: restricciones de uso como analgésico en pediatría. Nota informativa MUH (FV) 17/2013](https://www.aemps.gob.es/informa/notasinformativas/medicamentosusohumano-3/seguridad-1/2013/ni-muh_fv_17-2013-codeina/). 2013.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

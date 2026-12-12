@@ -36,7 +36,7 @@ The criteria have broadened over time. In general:
 | **After meningitis** | Profound deafness with risk of cochlear ossification | **Priority implantation**, within weeks, before bone closes the cochlea |
 | **Far-advanced otosclerosis**, sudden deafness without recovery, burnt-out Ménière's, ototoxicity | Profound loss | Individual assessment |
 
-In the United States, the **American Cochlear Implant Alliance** published adult candidacy guidelines in 2024 recommending referral of people who struggle to understand speech despite hearing aids, and the practical "60/60" rule (mean threshold of 60 dB or worse and word recognition of 60% or less in the better ear; Zwolan, 2020) is used to decide who should be referred for full assessment.
+In the United States, the **American Cochlear Implant Alliance** published adult candidacy recommendations in 2024 (*Laryngoscope* supplement; online since 2023) that assess **each ear separately** and regard as a candidate an ear that, with a well-fitted hearing aid, recognises **50% or fewer words**; as a referral rule they include a revised version of the practical "60/60" rule (mean threshold of 60 dB or worse and word recognition of 60% or less in the better ear; Zwolan, 2020), which helps decide who should be referred for full assessment.
 
 ### Contraindications
 
@@ -139,7 +139,7 @@ Cochlear implantation, unilateral or bilateral according to criteria, and **repl
 
 ## Sources
 
-1. American Cochlear Implant Alliance Task Force. Guidelines for determining cochlear implant candidacy in adults. *Laryngoscope*. 2024 (supplement).
+1. Zeitler DM, Prentiss SM, Sydlowski SA, Dunn CC. American Cochlear Implant Alliance Task Force: recommendations for determining cochlear implant candidacy in adults. *Laryngoscope*. 2024;134(Suppl 3):S1-S14.
 2. National Institute for Health and Care Excellence. [Cochlear implants for children and adults with severe to profound deafness (TA566)](https://www.nice.org.uk/guidance/ta566). 2019.
 3. Manrique M, Ramos Á, de Paula Vernetta C, et al. Guideline on cochlear implants. *Acta Otorrinolaringol Esp*. 2019;70(1):47-54.
 4. Buchman CA, Gifford RH, Haynes DS, et al. Unilateral cochlear implants for severe, profound, or moderate sloping to profound bilateral sensorineural hearing loss: a systematic review and consensus statements. *JAMA Otolaryngol Head Neck Surg*. 2020;146(10):942-53.

@@ -218,8 +218,8 @@ Es una enfermedad **crónica y de por vida**: la intolerancia a los AINE no desa
 9. Morales DR, Lipworth BJ, Guthrie B, et al. Safety risks for patients with aspirin-exacerbated respiratory disease after acute exposure to selective nonsteroidal anti-inflammatory drugs and COX-2 inhibitors: meta-analysis of controlled clinical trials. *J Allergy Clin Immunol*. 2014;134(1):40-5.
 10. Świerczyńska-Krępa M, Sanak M, Bochenek G, et al. Aspirin desensitization in patients with aspirin-induced and aspirin-tolerant asthma: a double-blind study. *J Allergy Clin Immunol*. 2014;134(4):883-90.
 11. Laidlaw TM, Mullol J, Fan C, et al. Dupilumab improves nasal polyp burden and asthma control in patients with CRSwNP and AERD. *J Allergy Clin Immunol Pract*. 2021;9(3):1133-41.
-12. Lipworth BJ, et al. Tezepelumab in adults with severe chronic rhinosinusitis with nasal polyps (WAYPOINT). *N Engl J Med*. 2025.
-13. Alobid I, et al. Spanish consensus on the management of chronic rhinosinusitis with nasal polyps (POLINA 2.0). *J Investig Allergol Clin Immunol*. 2023.
+12. Lipworth BJ, Han JK, Desrosiers M, et al. Tezepelumab in adults with severe chronic rhinosinusitis with nasal polyps (WAYPOINT). *N Engl J Med*. 2025;392(12):1178-88.
+13. Alobid I, Colás C, Castillo JA, et al. Spanish consensus on the management of chronic rhinosinusitis with nasal polyps (POLIposis NAsal/POLINA 2.0). *J Investig Allergol Clin Immunol*. 2023;33(5):317-31.
 14. Samter M, Beers RF Jr. Intolerance to aspirin: clinical studies and consideration of its pathogenesis. *Ann Intern Med*. 1968;68(5):975-83.
 15. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: centro de información de medicamentos](https://cima.aemps.es/). Consultado en diciembre de 2026.
 

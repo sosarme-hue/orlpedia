@@ -35,7 +35,7 @@ Cada localización tiene su ficha propia: [cáncer de cavidad oral](../../enferm
 
 - En conjunto, los cánceres de cabeza y cuello rondan los **900.000 casos y más de 450.000 muertes al año** en el mundo, con la mayor carga en el sur y el sudeste de Asia (por el tabaco de mascar y el betel) y en Europa central y oriental (por tabaco y alcohol).
 - En **Europa**, son más frecuentes en hombres, aunque la diferencia se estrecha porque las mujeres empezaron a fumar más tarde.
-- En **España**, las estimaciones de la Red Española de Registros de Cáncer (REDECAN) recogidas por la SEOM sitúan los cánceres de **cavidad oral y faringe** y de **laringe** en torno a **11.000-12.000 casos nuevos al año** en conjunto. España tuvo durante décadas una de las tasas de cáncer de laringe en hombres más altas de Europa, que ha ido bajando a medida que caía el tabaquismo masculino.
+- En **España**, las estimaciones de la Red Española de Registros de Cáncer (REDECAN) recogidas por la SEOM estiman unos **7.600 casos nuevos de cáncer de cavidad oral y faringe** en 2024, a los que se suman varios miles de cánceres de **laringe** cada año (SEOM, *Las cifras del cáncer en España 2025*). España tuvo durante décadas una de las tasas de cáncer de laringe en hombres más altas de Europa, que ha ido bajando a medida que caía el tabaquismo masculino.
 - La mayoría se diagnostican **a partir de los 50-60 años**, excepto el cáncer de orofaringe por VPH, que aparece en personas algo más jóvenes y a menudo no fumadoras.
 
 ## Cómo dañan el tabaco y el alcohol
@@ -46,7 +46,7 @@ El humo del tabaco contiene **más de 70 sustancias cancerígenas** reconocidas,
 
 - El riesgo crece con la **cantidad** (cigarrillos al día) y, sobre todo, con la **duración** (años fumando). Los **paquetes-año** resumen ambas cosas.
 - **Puros y pipa** no son más seguros: el humo, aunque no se inhale, baña la boca y la faringe.
-- La **laringe** es especialmente sensible al tabaco: más del 80-90 % de los cánceres de laringe aparecen en fumadores o exfumadores.
+- La **laringe** es especialmente sensible al tabaco: la gran mayoría de los cánceres de laringe aparecen en fumadores o exfumadores (IARC, 2012).
 - El **tabaquismo pasivo** se asocia también a un aumento del riesgo, menor que el del fumador activo.
 
 ### El alcohol
@@ -155,11 +155,11 @@ Cuando el tumor se detecta pronto, la cirugía o la radioterapia suelen bastar y
 6. Anderson BO, Berdzuli N, Ilbawi A, et al. Health and cancer risks associated with low levels of alcohol consumption. *Lancet Public Health*. 2023;8(1):e6-e7.
 7. U.S. Department of Health and Human Services. *Alcohol and Cancer Risk: The U.S. Surgeon General's Advisory*. Washington, DC; 2025.
 8. Ministerio de Sanidad. *Límites de consumo de bajo riesgo de alcohol. Actualización del riesgo relacionado con los niveles de consumo de alcohol, el patrón de consumo y el tipo de bebida*. Madrid; 2020.
-9. Sociedad Española de Oncología Médica (SEOM). *Las cifras del cáncer en España* (edición vigente, con estimaciones de REDECAN).
+9. Sociedad Española de Oncología Médica (SEOM) y Red Española de Registros de Cáncer (REDECAN). *Las cifras del cáncer en España 2025*. Madrid: SEOM; 2025.
 10. National Institute for Health and Care Excellence. *Suspected cancer: recognition and referral* (NG12), y *Cancer of the upper aerodigestive tract: assessment and management in people aged 16 and over* (NG36). Londres: NICE (versiones vigentes).
 11. Machiels JP, René Leemans C, Golusinski W, et al. Squamous cell carcinoma of the oral cavity, larynx, oropharynx and hypopharynx: EHNS-ESMO-ESTRO Clinical Practice Guidelines. *Ann Oncol*. 2020;31(11):1462-1475.
 12. Sankaranarayanan R, Ramadas K, Thomas G, et al. Effect of screening on oral cancer mortality in Kerala, India: a cluster-randomised controlled trial. *Lancet*. 2005;365(9475):1927-1933.
-13. Lindson N, Butler AR, McRobbie H, et al. Electronic cigarettes for smoking cessation. *Cochrane Database Syst Rev* (revisión sistemática viva; actualización vigente). CD010216.
+13. Lindson N, et al. Electronic cigarettes for smoking cessation. *Cochrane Database Syst Rev*. 2025;(11):CD010216.pub10 (revisión sistemática viva, con actualizaciones posteriores; versión de 2026: CD010216.pub11).
 14. Browman GP, Wong G, Hodson I, et al. Influence of cigarette smoking on the efficacy of radiation therapy in head and neck cancer. *N Engl J Med*. 1993;328(3):159-163.
 15. National Comprehensive Cancer Network. *NCCN Clinical Practice Guidelines in Oncology: Head and Neck Cancers* (versión vigente).
 

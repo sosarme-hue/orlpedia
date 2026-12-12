@@ -167,7 +167,7 @@ No se puede prevenir la forma idiopática, pero ayuda controlar la tensión, la 
 ## Fuentes
 
 1. Chandrasekhar SS, Tsai Do BS, Schwartz SR, et al. Clinical Practice Guideline: Sudden Hearing Loss (Update). *Otolaryngol Head Neck Surg*. 2019;161(1_suppl):S1-S45.
-2. Herrera M, García Berrocal JR, García Arumí A, Lavilla MJ, Plaza G; Comisión de Audiología de la SEORL-CCC. Update on consensus on diagnosis and treatment of idiopathic sudden sensorineural hearing loss. *Acta Otorrinolaringol Esp*. 2019;70(5):290-300.
+2. Herrera M, García Berrocal JR, García Arumí A, Lavilla MJ, Plaza G; Comisión de Audiología de la SEORL-CCC. Update on consensus on diagnosis and treatment of idiopathic sudden sensorineural hearing loss. *Acta Otorrinolaringol Esp*. 2019;70(5):290-300. doi:10.1016/j.otorri.2018.04.010.
 3. Plontke SK, et al. High-Dose Glucocorticoids for the Treatment of Sudden Hearing Loss (HODOKORT). *NEJM Evid*. 2024;3(1):EVIDoa2300172.
 4. Plontke SK, et al. Intratympanic corticosteroids for sudden sensorineural hearing loss. *Cochrane Database Syst Rev*. 2022;7:CD008080.
 5. Joshua TG, Ayub A, Wijesinghe P, Nunez DA. Hyperbaric oxygen therapy for patients with sudden sensorineural hearing loss: a systematic review and meta-analysis. *JAMA Otolaryngol Head Neck Surg*. 2022;148(1):5-11.

@@ -45,7 +45,7 @@ Choking on an object that sticks in the **pharynx or oesophagus** (fish bone, bo
 
 ## How common it is
 
-- In **Spain**, death statistics from the national statistics institute (INE), as reported by health organisations, show that asphyxia from airway obstruction by food or objects causes **more than 2,500 deaths a year** in recent years with data (2,511 in 2020, according to the Valencian nursing council using INE data), and that about **6 in 10 of those who die are over 80**.
+- In **Spain**, the cause-of-death statistics of the national statistics institute (INE) record **more than 2,000 deaths** a year from accidents that obstruct breathing (choking on food or objects and other accidental obstructions), mostly in **older people**; the figures quoted publicly vary widely depending on the category counted (food only or the whole group).
 - **Worldwide** and in high-income countries, including the **UK**, the pattern is similar: risk is concentrated at the **two ends of life**, children under 4 and older people, especially those with dementia, stroke, Parkinson's disease or [oropharyngeal dysphagia](../../enfermedades/disfagia-orofaringea/).
 - In **children**, foreign body aspiration peaks between **1 and 3 years**: they explore with their mouths, do not yet have molars to grind food, and run and cry while eating. **Nuts** are the most common bronchial foreign body in European series.
 
@@ -106,7 +106,7 @@ The **2025 guidelines** of the **European Resuscitation Council (ERC)** and the 
 
 The AHA change in 2025 was to recommend **alternating back blows and abdominal thrusts** in adults too (it previously prioritised thrusts), a sequence the ERC had recommended for years. Abdominal thrusts can cause rib fractures, injuries to the liver, spleen or stomach and, rarely, to the aorta: so **anyone who has received them should be checked**.
 
-As for the **anti-choking suction devices** sold for home use, the 2025 guidelines consider that there is **not enough evidence** to recommend them instead of the standard manoeuvres; if used, they must never delay them.
+As for the **anti-choking suction devices** sold for home use, the Resuscitation Council UK does not endorse them, citing a **lack of evidence** on their safety and effectiveness, and the US FDA warned in 2024 that they must not replace or delay the standard manoeuvres; if used, never before them.
 
 ### In hospital
 

@@ -125,7 +125,7 @@ The society takes part in public campaigns, often on international awareness day
 3. Plaza G, et al. Consensus on the diagnosis and treatment of sudden hearing loss [in Spanish]. *Acta Otorrinolaringol Esp*. 2011;62(2):144-57.
 4. Herrera M, García Berrocal JR, García Arumí A, Lavilla MJ, Plaza G. Update on consensus on diagnosis and treatment of idiopathic sudden sensorineural hearing loss. *Acta Otorrinolaringol Esp*. 2019;70(5):290-300.
 5. Manrique M, et al. Clinical guideline on cochlear implants. *Acta Otorrinolaringol Esp*. 2019;70(1):47-54.
-6. Martínez Pascual P, et al. Clinical practice guideline on idiopathic peripheral facial palsy (Bell's palsy). *Acta Otorrinolaringol Esp*. 2020;71(2):99-118.
+6. Lassaletta L, Morales-Puebla JM, Altuna X, et al. Parálisis facial: guía de práctica clínica de la Sociedad Española de ORL. *Acta Otorrinolaringol Esp*. 2020;71(2):99-118. doi:10.1016/j.otorri.2018.12.004.
 7. Cervera Escario J, et al. Indications for tonsillectomy and adenoidectomy: consensus document of the SEORL and the AEP [in Spanish]. *Acta Otorrinolaringol Esp*. 2006;57(2):59-65.
 8. Alobid I, et al. Spanish consensus on the management of chronic rhinosinusitis with nasal polyps (POLINA 2.0). *J Investig Allergol Clin Immunol*. 2023;33(5):317-31.
 9. Mediano O, et al. International consensus document on obstructive sleep apnoea. *Arch Bronconeumol*. 2022;58(1):52-68.

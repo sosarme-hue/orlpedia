@@ -96,7 +96,7 @@ Treatment is **stepwise**, from simplest to most invasive. The page on [packing,
 | **2. Cautery** | Silver nitrate or electrocautery after topical anaesthesia | Only on the bleeding point; avoid cauterising both sides of the septum at once (risk of perforation) |
 | **3. Anterior packing** | Expanding sponges, balloon devices or absorbable materials | Absorbable if anticoagulated or with a bleeding disorder; removed after 1-3 days |
 | **4. Posterior packing** | Posterior balloon or balloon catheter plus anterior pack | Requires admission and monitoring; uncomfortable; risk of low oxygen and mucosal injury |
-| **5. Endoscopic sphenopalatine artery ligation or cautery** | Surgery through the nose | High success rate; a 2024 review (16 studies, 454 patients) found rebleeding in 12% |
+| **5. Endoscopic sphenopalatine artery ligation or cautery** | Surgery through the nose | High success rate; a 2024 review (Dispenza, 454 patients) found rebleeding in 12.1% and complications in 3% |
 | **6. Arterial embolisation** | Interventional radiology | Similar effectiveness to surgery, but a small risk of stroke and skin necrosis |
 
 ### Tranexamic acid
@@ -161,10 +161,10 @@ The vast majority of nosebleeds, even those seen in A&E, are controlled without 
 
 1. Tunkel DE, Anne S, Payne SC, et al. Clinical Practice Guideline: Nosebleed (Epistaxis). *Otolaryngol Head Neck Surg*. 2020;162(1_suppl):S1-S38.
 2. Seikaly H. Epistaxis. *N Engl J Med*. 2021;384(10):944-51.
-3. Reuben A, Appelboam A, Stevens KN, et al. The use of tranexamic acid to reduce the need for nasal packing in epistaxis (NoPAC): randomized controlled trial. *Ann Emerg Med*. 2021;77(6):631-40.
+3. Reuben A, Appelboam A, Stevens KN, et al. The use of tranexamic acid to reduce the need for nasal packing in epistaxis (NoPAC): randomized controlled trial. *Ann Emerg Med*. 2021;77(6):631-40. doi:10.1016/j.annemergmed.2020.12.013.
 4. Joseph J, Martinez-Devesa P, Bellorini J, Burton MJ. Tranexamic acid for patients with nasal haemorrhage (epistaxis). *Cochrane Database Syst Rev*. 2018;12:CD004328.
 5. Swords C, Patel A, Smith ME, et al. Surgical and interventional radiological management of adult epistaxis: systematic review. *J Laryngol Otol*. 2017;131(12):1108-30.
-6. Scoping review: management of uncontrolled or recurrent epistaxis by ligation or cauterisation of the sphenopalatine artery (16 studies, 454 patients). 2024. Available in [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC11564265/).
+6. Dispenza F, et al. Management of uncontrolled/recurrent epistaxis by ligation or cauterization of the sphenopalatine artery: a scoping review. *Eur Arch Otorhinolaryngol*. 2024;281(12):6229-38. [PMC11564265](https://pmc.ncbi.nlm.nih.gov/articles/PMC11564265/).
 7. National Institute for Health and Care Excellence. [Clinical Knowledge Summaries: Epistaxis (nosebleeds)](https://cks.nice.org.uk/topics/epistaxis-nosebleeds/).
 8. American Academy of Otolaryngology–Head and Neck Surgery. [ENT Health: Nosebleeds](https://www.enthealth.org/).
 

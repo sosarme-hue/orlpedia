@@ -69,13 +69,13 @@ Variations:
 
 | Study | Population and design | Main result |
 |---|---|---|
-| **Van Egmond and colleagues** (*Lancet*, 2019), Netherlands | Adults with septal deviation and obstruction; septoplasty (with or without turbinate surgery) versus non-surgical management; pragmatic trial | Better nasal quality of life and less obstruction with surgery at 12 and 24 months |
+| **Van Egmond and colleagues** (*Lancet*, 2019), Netherlands | 203 adults with septal deviation and obstruction in 18 hospitals; septoplasty (with or without turbinate surgery) versus non-surgical management; pragmatic trial | Better quality of life (Glasgow Health Status Inventory, primary outcome at 12 months) and less obstruction with surgery |
 | **NAIROS, Carrie and colleagues** (*BMJ*, 2023), UK | 378 adults with at least moderate symptoms; septoplasty versus 6 months of nasal steroid and saline | SNOT-22 at 6 months 19.9 with surgery versus 39.5 with medical treatment (lower is better; a difference well above the clinically important threshold of about 9 points); at 12 months, 21.2 versus 30.4 |
 | **AAO-HNS consensus** (Han and colleagues, 2015) | Expert panel using Delphi methods | Septoplasty, with or without turbinate reduction, is effective in well-selected patients; the valve and turbinates should also be assessed |
 
 The two randomised trials agree that **surgery in well-selected people achieves more than medical treatment alone**, and that the benefit is **greater the worse the initial symptoms**. In NAIROS the non-surgical group also improved somewhat and the difference narrowed by one year; the economic analyses suggested surgery was probably cost-effective in the medium term (24-36 months). Neither trial could be blinded, an unavoidable limitation in surgery.
 
-What septoplasty does **not** do: it does not cure allergic rhinitis, does not stop snoring in everyone, does not treat [obstructive sleep apnoea](../../enfermedades/apnea-obstructiva-del-sueno-en-el-adulto/) on its own (although it can make CPAP easier) and does not change the external shape of the nose unless combined with rhinoplasty. A proportion of patients, in various series around 1 in 10 or slightly more, remain blocked, often because of an untreated nasal valve or turbinates or a recurrent deviation.
+What septoplasty does **not** do: it does not cure allergic rhinitis, does not stop snoring in everyone, does not treat [obstructive sleep apnoea](../../enfermedades/apnea-obstructiva-del-sueno-en-el-adulto/) on its own (although it can make CPAP easier) and does not change the external shape of the nose unless combined with rhinoplasty. A proportion of patients remain blocked, often because of an untreated nasal valve or turbinates or a recurrent deviation.
 
 ## Complications and contraindications
 
@@ -85,7 +85,7 @@ What septoplasty does **not** do: it does not cure allergic rhinitis, does not s
 | Bleeding needing packing or a return to theatre | Uncommon | Urgent assessment |
 | **Septal haematoma** | Rare | Urgent drainage: if left it can become infected (abscess) and destroy the cartilage |
 | Septal infection or abscess | Rare | Antibiotics and drainage |
-| **Septal perforation** | Uncommon (classic series around 1-3%) | Many cause no symptoms; if they do, see [septal perforation](../../enfermedades/perforacion-septal/) |
+| **Septal perforation** | Uncommon | Many cause no symptoms; if they do, see [septal perforation](../../enfermedades/perforacion-septal/) |
 | Adhesions (synechiae) to the turbinates | Uncommon | Divided in clinic |
 | Numbness of the upper incisors or palate | Common at first, rarely persistent | Usually improves over weeks or months |
 | Collapse of the bridge ("saddle nose") or drooping tip | Rare with conservative technique | Reconstructive rhinoplasty |
@@ -156,8 +156,8 @@ In Spain, septoplasty for functional reasons is included in the **National Healt
 ## Sources
 
 1. Carrie S, O'Hara J, Fouweather T, et al. Clinical effectiveness of septoplasty versus medical management for nasal airways obstruction: multicentre, open label, randomised controlled trial (NAIROS). *BMJ*. 2023;383:e075445.
-2. van Egmond MMHT, Rovers MM, Hannink G, et al. Septoplasty with or without concurrent turbinate surgery versus non-surgical management for nasal obstruction in adults with a deviated septum: a pragmatic, randomised controlled trial. *Lancet*. 2019;394:314-21.
-3. Han JK, Stringer SP, Rosenfeld RM, et al. Clinical consensus statement: septoplasty with or without inferior turbinate reduction. *Otolaryngol Head Neck Surg*. 2015;153:708-20.
+2. van Egmond MMHT, Rovers MM, Hannink G, et al. Septoplasty with or without concurrent turbinate surgery versus non-surgical management for nasal obstruction in adults with a deviated septum: a pragmatic, randomised controlled trial. *Lancet*. 2019;394(10195):314-21. doi:10.1016/S0140-6736(19)30354-X.
+3. Han JK, Stringer SP, Rosenfeld RM, et al. Clinical consensus statement: septoplasty with or without inferior turbinate reduction. *Otolaryngol Head Neck Surg*. 2015;153(5):708-20.
 4. Stewart MG, Witsell DL, Smith TL, et al. Development and validation of the Nasal Obstruction Symptom Evaluation (NOSE) scale. *Otolaryngol Head Neck Surg*. 2004;130:157-63.
 5. Hopkins C, Gillett S, Slack R, Lund VJ, Browne JP. Psychometric validity of the 22-item Sinonasal Outcome Test. *Clin Otolaryngol*. 2009;34:447-54.
 6. Wise SK, Damask C, Roland LT, et al. International consensus statement on allergy and rhinology: allergic rhinitis – 2023. *Int Forum Allergy Rhinol*. 2023;13:293-859.

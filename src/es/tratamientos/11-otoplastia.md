@@ -38,7 +38,7 @@ La otoplastia es una **cirugía funcional-estética**: no es necesaria por salud
 
 **Edad.** El pabellón alcanza alrededor del 85-90 % de su tamaño adulto hacia los **5-6 años**, por lo que la cirugía suele ofrecerse **a partir de esa edad**, cuando el niño puede colaborar con los cuidados y antes de que las burlas se intensifiquen en la escuela. No hay pruebas de que operar a esa edad frene el crecimiento de la oreja. En adultos el cartílago es más rígido, y a menudo se usan técnicas que lo debilitan.
 
-**El moldeado neonatal, una oportunidad que caduca.** En los recién nacidos, el cartílago es muy maleable durante las **primeras semanas de vida** (en parte por los estrógenos maternos). Las férulas o moldes auriculares colocados de forma precoz pueden corregir muchas orejas prominentes y otras deformidades sin cirugía. En una serie amplia de Byrd y colaboradores (*Plastic and Reconstructive Surgery*, 2010), los mejores resultados se obtenían cuando el tratamiento empezaba en las primeras semanas, con una eficacia que cae mucho si se comienza después de los 2-3 meses. Por eso es útil que la matrona, la enfermera y el pediatra **reconozcan la deformidad en la primera revisión** y deriven pronto. El moldeado se lleva entre 2 y 6 semanas según la edad de inicio.
+**El moldeado neonatal, una oportunidad que caduca.** En los recién nacidos, el cartílago es muy maleable durante las **primeras semanas de vida** (en parte por los estrógenos maternos). Las férulas o moldes auriculares colocados de forma precoz pueden corregir muchas orejas prominentes y otras deformidades sin cirugía. En una serie amplia de Byrd y colaboradores (*Plastic and Reconstructive Surgery*, 2010), con más de 800 orejas, los mejores resultados se obtenían cuando el tratamiento empezaba en la **primera semana de vida**; si se iniciaba después de las 3 semanas, solo alrededor de la mitad de los niños respondía bien. Los mismos autores señalan que solo en torno al 30 % de estas deformidades se corrige sola. Por eso es útil que la matrona, la enfermera y el pediatra **reconozcan la deformidad en la primera revisión** y deriven pronto. El moldeado se lleva entre 2 y 6 semanas según la edad de inicio.
 
 ## Cómo se hace
 
@@ -63,14 +63,14 @@ No hay grandes ensayos aleatorizados que comparen las técnicas: la evidencia pr
 
 - La **satisfacción** de pacientes y familias es alta en la mayoría de las series (más del 80-90 %).
 - La otoplastia **reduce las burlas y mejora la autoestima**: en un estudio británico de Horlock y colaboradores (*Annals of Plastic Surgery*, 2005), con más de 170 pacientes, la gran mayoría refería una mejora de su bienestar y de su confianza tras la intervención.
-- La **recidiva** (la oreja vuelve a separarse en parte) varía entre técnicas: es más frecuente con suturas solas y menos con técnicas que debilitan el cartílago. La revisión de Limandjaja y colaboradores (*Journal of Plastic, Reconstructive & Aesthetic Surgery*, 2009) describió tasas muy variables, en general por debajo del 10-20 % según la técnica y la definición usada.
+- La **recidiva** (la oreja vuelve a separarse en parte) varía entre técnicas: es más frecuente con suturas solas y menos con técnicas que debilitan el cartílago. La revisión de Limandjaja y colaboradores (*Journal of Plastic, Reconstructive & Aesthetic Surgery*, 2009) describió tasas muy variables, según la técnica y la definición de recidiva usada.
 - Una pequeña proporción de pacientes necesita una **revisión** quirúrgica, más a menudo por asimetría o recidiva.
 
 ## Efectos adversos, complicaciones y contraindicaciones
 
 | Complicación | Cuándo aparece | Frecuencia orientativa | Qué hacer |
 |---|---|---|---|
-| **Hematoma** | Primeras 24-72 horas | Poco frecuente (alrededor del 1-3 %) | **Urgente**: dolor intenso y creciente en una oreja; requiere drenaje para evitar necrosis del cartílago y la «oreja en coliflor». Ver [otohematoma](../../enfermedades/otohematoma/) |
+| **Hematoma** | Primeras 24-72 horas | Poco frecuente | **Urgente**: dolor intenso y creciente en una oreja; requiere drenaje para evitar necrosis del cartílago y la «oreja en coliflor». Ver [otohematoma](../../enfermedades/otohematoma/) |
 | **Infección y pericondritis** | Primeras 1-2 semanas | Poco frecuente | [Antibiótico](../../farmacos/antibioticos-en-las-infecciones-orl/) precoz; la [pericondritis](../../enfermedades/pericondritis-del-pabellon-auricular/) puede deformar la oreja |
 | **Recidiva** parcial | Meses | Variable según la técnica | Revisión si molesta |
 | **Extrusión o granuloma de las suturas** | Meses o años | Frecuente con suturas permanentes en algunas series | Retirada de la sutura |
@@ -126,7 +126,7 @@ El pediatra, la enfermera y el médico de familia tienen dos papeles: **detectar
 
 ## Situación en España
 
-La otoplastia por orejas prominentes se realiza en servicios de ORL y de cirugía plástica. La cartera común de servicios del Sistema Nacional de Salud excluye la cirugía estética que no guarde relación con accidente, enfermedad o malformación congénita; en la práctica, la cobertura de la otoplastia en la sanidad pública **varía entre comunidades autónomas y centros**, y suele limitarse a niños con deformidad clara o repercusión psicosocial. En el Reino Unido, el programa *Evidence-Based Interventions* del NHS England restringe la otoplastia financiada a casos seleccionados, sobre todo en menores con impacto psicológico significativo.
+La otoplastia por orejas prominentes se realiza en servicios de ORL y de cirugía plástica. La cartera común de servicios del Sistema Nacional de Salud excluye la cirugía estética que no guarde relación con accidente, enfermedad o malformación congénita; en la práctica, la cobertura de la otoplastia en la sanidad pública **varía entre comunidades autónomas y centros**, y suele limitarse a niños con deformidad clara o repercusión psicosocial. En el Reino Unido, el NHS considera la otoplastia un procedimiento de baja prioridad que no se financia de forma rutinaria; las políticas locales la limitan a menores (habitualmente de 5-7 a 18 años) con deformidad importante y malestar psicológico o problema funcional, con criterios que varían entre zonas.
 
 ## Fuentes
 
@@ -137,7 +137,7 @@ La otoplastia por orejas prominentes se realiza en servicios de ORL y de cirugí
 5. Furnas DW. Correction of prominent ears by conchamastoid sutures. *Plast Reconstr Surg*. 1968;42(3):189-93.
 6. Stenström SJ. A «natural» technique for correction of congenitally prominent ears. *Plast Reconstr Surg*. 1963;32:509-18.
 7. Matsuo K, Hirose T, Tomono T, et al. Nonsurgical correction of congenital auricular deformities in the early neonate: a preliminary report. *Plast Reconstr Surg*. 1984;73(1):38-51.
-8. NHS England / Academy of Medical Royal Colleges. [Evidence-Based Interventions: guidance for clinical commissioning](https://www.aomrc.org.uk/ebi/). Programa vigente.
+8. Royal College of Surgeons of England, British Association of Plastic, Reconstructive and Aesthetic Surgeons. [Pinnaplasty: commissioning guide](https://www.rcseng.ac.uk/library-and-publications/rcs-publications/docs/pinnaplasty-commisioning-guide/). Documento de 2013.
 9. Real Decreto 1030/2006, de 15 de septiembre, por el que se establece la cartera de servicios comunes del Sistema Nacional de Salud. *BOE*. 2006.
 10. Watkinson JC, Clarke RW (eds.). *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8.ª ed. CRC Press; 2018.
 

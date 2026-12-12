@@ -128,7 +128,7 @@ Los **tubos de ventilación** (drenajes, diábolos, *grommets*) son pequeños tu
 
 | Aspecto | Datos |
 |---|---|
-| **Indicaciones principales** | Derrame **bilateral de 3 meses o más** con **pérdida auditiva documentada** (AAO-HNS 2022). NICE NG233 los indica en el derrame bilateral persistente con hipoacusia en el mejor oído de **25-30 dB HL o peor**, o cuando la pérdida afecta de forma importante al desarrollo, la educación o la vida social |
+| **Indicaciones principales** | Derrame **bilateral de 3 meses o más** con **pérdida auditiva documentada** (AAO-HNS 2022). NICE NG233 los contempla en el derrame bilateral persistente, confirmado durante 3 meses, con hipoacusia en el mejor oído (las políticas del NHS que la aplican usan umbrales de unos **20-30 dB HL**), o cuando la pérdida afecta de forma importante al desarrollo, la educación o la vida social |
 | **Otras indicaciones** | Derrame de 3 meses o más con síntomas atribuibles (problemas de equilibrio, escolares o de conducta, molestias, peor calidad de vida); niños de riesgo con derrame que probablemente no se resolverá pronto; alteraciones estructurales del tímpano (bolsas de retracción) |
 | **No se ponen** | En derrames de **menos de 3 meses** en niños sin riesgo, ni en otitis recurrentes sin derrame |
 | **Eficacia** | La revisión Cochrane de MacKeith y colaboradores (2023) encontró una mejora de la audición pequeña y sobre todo **a corto plazo** (primeros meses), que se atenúa al año; las pruebas sobre beneficios en lenguaje y desarrollo son inciertas |
@@ -212,12 +212,12 @@ El pronóstico es **muy bueno**: la mayoría de los derrames desaparecen solos y
 1. Rosenfeld RM, et al. Clinical practice guideline: otitis media with effusion (update). *Otolaryngol Head Neck Surg*. 2016;154(1 Suppl):S1-S41.
 2. National Institute for Health and Care Excellence (NICE). [Otitis media with effusion in under 12s (NG233)](https://www.nice.org.uk/guidance/ng233). Agosto de 2023 (corrección menor en marzo de 2024); sustituye a CG60 (2008).
 3. Rosenfeld RM, et al. Clinical practice guideline: tympanostomy tubes in children (update). *Otolaryngol Head Neck Surg*. 2022;166(1 Suppl):S1-S55.
-4. MacKeith S, et al. Ventilation tubes (grommets) for otitis media with effusion (OME) in children. *Cochrane Database Syst Rev*. 2023.
+4. MacKeith S, Mulvaney CA, Galbraith K, et al. Ventilation tubes (grommets) for otitis media with effusion (OME) in children. *Cochrane Database Syst Rev*. 2023;11:CD015215. doi:10.1002/14651858.CD015215.pub2.
 5. Francis NA, et al. Oral steroids for resolution of otitis media with effusion in children (OSTRICH): a double-blinded, placebo-controlled randomised trial. *Lancet*. 2018;392:557-68.
 6. Williamson I, et al. Effect of nasal balloon autoinflation in children with otitis media with effusion in primary care: an open randomized controlled trial. *CMAJ*. 2015;187(13):961-9.
 7. Venekamp RP, et al. Antibiotics for otitis media with effusion in children. *Cochrane Database Syst Rev*. 2016;6:CD009163.
 8. Griffin G, Flynn CA. Antihistamines and/or decongestants for otitis media with effusion (OME) in children. *Cochrane Database Syst Rev*. 2011;9:CD003423.
-9. López Martín D, et al. Actualización del documento de consenso sobre etiología, diagnóstico y tratamiento de la otitis media aguda y sinusitis. *An Pediatr (Barc)*. 2023;98(5):362-72.
+9. López Martín D, Piñeiro Pérez R, Martínez Campos L, et al. Actualización del documento de consenso sobre etiología, diagnóstico y tratamiento de la otitis media aguda y sinusitis. *An Pediatr (Barc)*. 2023;98(5):362-72. doi:10.1016/j.anpedi.2023.03.003
 10. Schilder AGM, et al. Otitis media. *Nat Rev Dis Primers*. 2016;2:16063.
 11. Comisión para la Detección Precoz de la Hipoacusia (CODEPEH). Recomendaciones sobre el seguimiento de la audición en la infancia (ediciones vigentes).
 

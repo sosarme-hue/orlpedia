@@ -43,7 +43,7 @@ The role of tranexamic acid at this stage has been much debated:
 
 - Single-centre trials, such as that by **Zahed and colleagues** (*American Journal of Emergency Medicine*, 2013), compared the injectable solution applied in the nose with anterior packing and found that it stopped bleeding sooner with fewer recurrences.
 - The 2018 **Cochrane** review (Joseph and colleagues) concluded, on low- to moderate-quality evidence, that tranexamic acid (topical or oral) probably **reduces the risk of re-bleeding** over the following days compared with placebo, but that larger trials were needed.
-- The UK **NoPAC** trial (Reuben and colleagues, *Annals of Emergency Medicine*, 2021), in **496 patients** in UK emergency departments whose bleeding persisted after first-aid measures, compared topical tranexamic acid with placebo and **found no difference** in the need for anterior nasal packing (around 41-44% in both groups).
+- The UK **NoPAC** trial (Reuben and colleagues, *Annals of Emergency Medicine*, 2021), in **496 patients** in UK emergency departments whose bleeding persisted after first-aid measures, compared topical tranexamic acid with placebo and **found no difference** in the need for anterior nasal packing (43.7% with tranexamic acid versus 41.3% with placebo).
 
 The **AAO-HNS** epistaxis guideline (Tunkel and colleagues, 2020) does not include tranexamic acid among its key action statements; it prioritises pressure, vasoconstrictors, cautery and packing, and identifying factors such as anticoagulants or telangiectasia. In practice, many departments use it topically in selected cases because it is cheap and well tolerated, but **without expecting more than the trials have shown**. For bleeding that cannot be controlled, see [severe nosebleeds](../../urgencias/epistaxis-grave/).
 
@@ -55,7 +55,7 @@ In [hereditary haemorrhagic telangiectasia](../../enfermedades/telangiectasia-he
 
 ### Sinus surgery, rhinoplasty and septoplasty
 
-In [endoscopic sinus surgery](../../tratamientos/cirugia-endoscopica-nasosinusal/), a clear surgical field is crucial for safety: the orbit and the skull base are millimetres away. Meta-analyses of randomised trials suggest that intravenous or topical tranexamic acid **modestly reduces blood loss and improves the quality of the field**, without an increase in thrombotic complications in healthy patients. In [rhinoplasty](../../tratamientos/rinoplastia-funcional-y-estetica/) it has also been linked with less swelling and bruising around the eyes in the first few days. In [septoplasty](../../tratamientos/septoplastia/), bleeding is usually small and the benefit less relevant.
+In [endoscopic sinus surgery](../../tratamientos/cirugia-endoscopica-nasosinusal/), a clear surgical field is crucial for safety: the orbit and the skull base are millimetres away. Meta-analyses of randomised trials (for example, Pundir and colleagues, *Rhinology* 2013; Kang and Hwang, *Brazilian Journal of Otorhinolaryngology* 2020) suggest that intravenous or topical tranexamic acid **modestly reduces blood loss and improves the quality of the field**, without an increase in thrombotic complications in healthy patients. In [rhinoplasty](../../tratamientos/rinoplastia-funcional-y-estetica/) it has also been linked with less swelling and bruising around the eyes in the first few days. In [septoplasty](../../tratamientos/septoplastia/), bleeding is usually small and the benefit less relevant.
 
 ### Tonsillectomy and post-operative bleeding
 
@@ -117,7 +117,7 @@ Oral and intravenous tranexamic acid is authorised by the Spanish **AEMPS** and 
 ## Sources
 
 1. Joseph J, Martinez-Devesa P, Bellorini J, Burton MJ. Tranexamic acid for patients with nasal haemorrhage (epistaxis). *Cochrane Database Syst Rev*. 2018;12:CD004328.
-2. Reuben A, et al. The use of tranexamic acid to reduce the need for nasal packing in epistaxis (NoPAC): randomized controlled trial. *Ann Emerg Med*. 2021;77:631-40.
+2. Reuben A, et al. The use of tranexamic acid to reduce the need for nasal packing in epistaxis (NoPAC): randomized controlled trial. *Ann Emerg Med*. 2021;77(6):631-40. doi:10.1016/j.annemergmed.2020.12.013.
 3. Zahed R, et al. A new and rapid method for epistaxis treatment using injectable form of tranexamic acid topically: a randomized controlled trial. *Am J Emerg Med*. 2013;31:1389-92.
 4. Tunkel DE, et al. Clinical practice guideline: nosebleed (epistaxis). *Otolaryngol Head Neck Surg*. 2020;162(1 Suppl):S1-S38.
 5. Faughnan ME, et al. Second International Guidelines for the Diagnosis and Management of Hereditary Hemorrhagic Telangiectasia. *Ann Intern Med*. 2020;173:989-1001.
@@ -130,5 +130,7 @@ Oral and intravenous tranexamic acid is authorised by the Spanish **AEMPS** and 
 12. Devereaux PJ, et al. Tranexamic acid in patients undergoing noncardiac surgery (POISE-3). *N Engl J Med*. 2022;386:1986-97.
 13. Taeuber I, et al. Association of intravenous tranexamic acid with thromboembolic events and mortality: a systematic review, meta-analysis, and meta-regression. *JAMA Surg*. 2021;156:e210884.
 14. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: summary of product characteristics for tranexamic acid](https://cima.aemps.es/). Accessed December 2026.
+15. Pundir V, Pundir J, Georgalas C, Fokkens WJ. Role of tranexamic acid in endoscopic sinus surgery: a systematic review and meta-analysis. *Rhinology*. 2013;51(4):291-7.
+16. Kang H, Hwang SH. Does topical application of tranexamic acid reduce intraoperative bleeding in sinus surgery during general anesthesia? *Braz J Otorhinolaryngol*. 2020;86(1).
 
 *Sources reviewed in December 2026.*

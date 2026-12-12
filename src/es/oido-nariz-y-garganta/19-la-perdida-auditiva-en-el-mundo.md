@@ -39,7 +39,7 @@ En **2017**, la Asamblea Mundial de la Salud aprobó la resolución **WHA70.13**
 
 - La **Encuesta de Discapacidad, Autonomía personal y situaciones de Dependencia** (EDAD 2020, INE) estima que **más de un millón de personas** residentes en hogares tienen discapacidad auditiva en España, la mayoría mayores de 65 años.
 - España tiene desde comienzos de los años 2000 un **programa de cribado auditivo neonatal universal**, con coberturas superiores al 95 % de los recién nacidos, y la **CODEPEH** publica sus recomendaciones de detección y seguimiento (ver [cribado auditivo neonatal](../../audiologia/cribado-auditivo-neonatal/)).
-- El Sistema Nacional de Salud financia los audífonos para **menores de 26 años** con hipoacusia bilateral permanente que cumplan los criterios, y los implantes cocleares a cualquier edad cuando están indicados. Para los adultos, el coste de los audífonos recae en gran parte en el usuario, salvo ayudas autonómicas.
+- El Sistema Nacional de Salud financia los audífonos para **menores de 26 años** con hipoacusia bilateral permanente que cumplan los criterios (la actualización de la cartera ortoprotésica de 2019 amplió el límite de forma escalonada desde los 16 años), y los implantes cocleares a cualquier edad cuando están indicados. Para los adultos, el coste de los audífonos recae en gran parte en el usuario, salvo ayudas autonómicas.
 
 ## Grados de pérdida auditiva
 
@@ -140,5 +140,6 @@ La OMS calcula que invertir en atención auditiva es rentable: por cada dólar i
 12. Brock PR, Maibach R, Childs M, et al. Sodium thiosulfate for protection from cisplatin-induced hearing loss. *N Engl J Med*. 2018;378(25):2376-2385.
 13. Ley 27/2007, de 23 de octubre, por la que se reconocen las lenguas de signos españolas y se regulan los medios de apoyo a la comunicación oral de las personas sordas, con discapacidad auditiva y sordociegas. *BOE*. 2007;255.
 14. World Health Organization. *Chronic suppurative otitis media: burden of illness and management options*. Ginebra: OMS; 2004.
+15. Ministerio de Sanidad. Actualización de la cartera común de prestación ortoprotésica del Sistema Nacional de Salud. [*BOE*, 27 de abril de 2019](https://www.boe.es/boe/dias/2019/04/27/pdfs/BOE-A-2019-6277.pdf).
 
 *Fuentes revisadas en diciembre de 2026.*

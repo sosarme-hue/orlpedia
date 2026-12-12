@@ -45,7 +45,7 @@ El atragantamiento con un objeto que queda en la **faringe o el esófago** (espi
 
 ## Cuánto afecta
 
-- En **España**, los datos de defunción del INE recogidos por sociedades sanitarias indican que la asfixia por obstrucción de la vía aérea con alimentos u objetos causa **más de 2.500 muertes al año** en los últimos años con datos (2.511 en 2020, según el Consejo de Enfermería de la Comunidad Valenciana a partir del INE), y que cerca de **6 de cada 10 fallecidos tienen más de 80 años**.
+- En **España**, la estadística de causas de muerte del INE recoge cada año **más de 2.000 muertes** por accidentes que obstruyen la respiración (atragantamiento con alimentos u objetos y otras obstrucciones accidentales), la mayoría en **personas de edad avanzada**; las cifras que se difunden varían mucho según la categoría que se cuente (solo alimentos o todo el grupo).
 - En el **mundo** y en los países de ingresos altos el patrón es similar: el riesgo se concentra en los **dos extremos de la vida**, los niños menores de 4 años y las personas mayores, sobre todo con demencia, ictus, enfermedad de Parkinson o [disfagia orofaríngea](../../enfermedades/disfagia-orofaringea/).
 - En los **niños**, la aspiración de cuerpos extraños tiene su pico entre **1 y 3 años**: exploran con la boca, aún no tienen molares para triturar, corren y lloran mientras comen. Los **frutos secos** son el cuerpo extraño bronquial más frecuente en las series europeas.
 
@@ -106,7 +106,7 @@ Las **guías de 2025** del Consejo Europeo de Resucitación (**ERC**) y de la **
 
 La novedad de la AHA en 2025 fue recomendar también en adultos **alternar golpes en la espalda y compresiones abdominales** (antes priorizaba las compresiones), una secuencia que el ERC ya recomendaba desde hace años. Las compresiones abdominales pueden causar fracturas costales, lesiones de hígado, bazo o estómago y, raramente, de la aorta: por eso **toda persona que las haya recibido debe ser revisada**.
 
-Sobre los **dispositivos de succión antiatragantamiento** que se venden para uso doméstico, las guías de 2025 consideran que **no hay pruebas suficientes** para recomendarlos en lugar de las maniobras habituales; si se usan, nunca deben retrasarlas.
+Sobre los **dispositivos de succión antiatragantamiento** que se venden para uso doméstico, el Resuscitation Council UK no los respalda por **falta de pruebas** sobre su seguridad y eficacia, y la FDA de EE. UU. advirtió en 2024 que no deben sustituir ni retrasar las maniobras habituales; si se usan, nunca antes de ellas.
 
 ### En el hospital
 

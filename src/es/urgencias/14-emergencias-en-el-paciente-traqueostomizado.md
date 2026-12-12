@@ -51,7 +51,7 @@ Las cánulas tienen **cánula externa**, a menudo una **cánula interna** extra�
 ## Cuánto afecta
 
 - No hay un registro español de personas con traqueostomía. En los hospitales, la mayoría se hacen en **unidades de cuidados intensivos** a pacientes con ventilación prolongada, y una parte creciente vive en su domicilio con la cánula.
-- El **Cuarto Proyecto Nacional de Auditoría** británico (NAP4, Cook y colaboradores, 2011) encontró que alrededor de la mitad de los incidentes graves de vía aérea en las UCI estaban relacionados con traqueostomías, casi siempre por **desplazamiento** de la cánula, a menudo en pacientes obesos y fuera de horario.
+- El **Cuarto Proyecto Nacional de Auditoría** británico (NAP4, Cook y colaboradores, 2011) recogió 36 incidentes graves de vía aérea en las UCI: la mitad fueron **desplazamientos** accidentales de la vía aérea, 14 de ellos de una cánula de traqueostomía (con 7 muertes), a menudo en pacientes obesos y fuera de horario.
 - El informe británico **NCEPOD *On the right trach?*** (2014) señaló carencias frecuentes en formación, equipamiento a pie de cama, señalización y planificación del alta.
 - Los programas de mejora de la calidad, como la **Global Tracheostomy Collaborative** y el programa británico de 20 hospitales (McGrath y colaboradores, *Br J Anaesth*, 2020), muestran que la formación del personal, los carteles de cabecera y las cajas de emergencia reducen los incidentes.
 
@@ -185,7 +185,7 @@ Muchas traqueostomías son temporales y se retiran cuando se resuelve la causa, 
 7. Brenner MJ, Pandian V, Milliren CE, et al. Global Tracheostomy Collaborative: data-driven improvements in patient safety through multidisciplinary teamwork, standardisation, education, and patient partnership. *Br J Anaesth*. 2020;125(1):e104-18.
 8. Mitchell RB, Hussey HM, Setzen G, et al. Clinical consensus statement: tracheostomy care. *Otolaryngol Head Neck Surg*. 2013;148(1):6-20.
 9. Ahmad I, et al. Difficult Airway Society 2025 guidelines for management of unanticipated difficult tracheal intubation in adults. *Br J Anaesth*. 2026;136(1):283-307. doi:10.1016/j.bja.2025.10.006.
-10. European Resuscitation Council. *ERC Guidelines 2025* (capítulos de soporte vital avanzado y circunstancias especiales). 2025.
+10. European Resuscitation Council. [*ERC Guidelines 2025*](https://www.cprguidelines.eu/) (capítulos de soporte vital avanzado y circunstancias especiales). 2025.
 11. Grant CA, Dempsey G, Harrison J, Jones T. Tracheo-innominate artery fistula after percutaneous tracheostomy: three case reports and a clinical review. *Br J Anaesth*. 2006;96(1):127-31.
 12. Flint PW, et al., eds. *Cummings Otolaryngology–Head and Neck Surgery*. 7.ª ed. Elsevier; 2021 (capítulos de traqueotomía y de laringectomía).
 

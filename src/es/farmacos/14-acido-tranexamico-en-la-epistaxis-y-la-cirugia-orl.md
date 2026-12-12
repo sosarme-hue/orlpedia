@@ -43,7 +43,7 @@ El papel del ácido tranexámico en ese momento ha sido muy debatido:
 
 - Ensayos de un solo centro, como el de **Zahed y colaboradores** (*American Journal of Emergency Medicine*, 2013), compararon la solución inyectable aplicada en la nariz con el taponamiento anterior y encontraron que detenía antes el sangrado y con menos recidivas.
 - La revisión **Cochrane** de 2018 (Joseph y colaboradores) concluyó, con pruebas de calidad baja a moderada, que el ácido tranexámico (tópico u oral) probablemente **reduce el riesgo de resangrado** en los días siguientes comparado con placebo, pero que hacían falta ensayos mayores.
-- El ensayo británico **NoPAC** (Reuben y colaboradores, *Annals of Emergency Medicine*, 2021), con **496 pacientes** atendidos en servicios de urgencias del Reino Unido cuya hemorragia persistía tras las medidas iniciales, comparó el ácido tranexámico tópico con placebo y **no encontró diferencias** en la necesidad de taponamiento anterior (en torno al 41-44 % en ambos grupos).
+- El ensayo británico **NoPAC** (Reuben y colaboradores, *Annals of Emergency Medicine*, 2021), con **496 pacientes** atendidos en servicios de urgencias del Reino Unido cuya hemorragia persistía tras las medidas iniciales, comparó el ácido tranexámico tópico con placebo y **no encontró diferencias** en la necesidad de taponamiento anterior (43,7 % con ácido tranexámico frente a 41,3 % con placebo).
 
 La guía de la **AAO-HNS** sobre epistaxis (Tunkel y colaboradores, 2020) no incluye el ácido tranexámico entre sus recomendaciones clave; prioriza la compresión, los vasoconstrictores, la cauterización y el taponamiento, y la identificación de factores como los anticoagulantes o la telangiectasia. En la práctica, muchos servicios lo usan de forma tópica en casos seleccionados, porque es barato y bien tolerado, pero **sin esperar de él más de lo que han demostrado los ensayos**. Para el sangrado que no se controla, ver [epistaxis grave](../../urgencias/epistaxis-grave/).
 
@@ -55,7 +55,7 @@ En la [telangiectasia hemorrágica hereditaria](../../enfermedades/telangiectasi
 
 ### Cirugía nasosinusal, rinoplastia y septoplastia
 
-En la [cirugía endoscópica nasosinusal](../../tratamientos/cirugia-endoscopica-nasosinusal/), un campo quirúrgico limpio es decisivo para la seguridad: la órbita y la base del cráneo están a milímetros. Los metanálisis de ensayos aleatorizados indican que el ácido tranexámico intravenoso o tópico **reduce de forma modesta la pérdida de sangre y mejora la calidad del campo**, sin aumento de complicaciones trombóticas en pacientes sanos. En la [rinoplastia](../../tratamientos/rinoplastia-funcional-y-estetica/) también se ha asociado a menos edema y equimosis periorbitarios en los primeros días. En la [septoplastia](../../tratamientos/septoplastia/) el sangrado suele ser pequeño y el beneficio, menos relevante.
+En la [cirugía endoscópica nasosinusal](../../tratamientos/cirugia-endoscopica-nasosinusal/), un campo quirúrgico limpio es decisivo para la seguridad: la órbita y la base del cráneo están a milímetros. Los metanálisis de ensayos aleatorizados (por ejemplo, Pundir y colaboradores, *Rhinology* 2013; Kang y Hwang, *Brazilian Journal of Otorhinolaryngology* 2020) indican que el ácido tranexámico intravenoso o tópico **reduce de forma modesta la pérdida de sangre y mejora la calidad del campo**, sin aumento de complicaciones trombóticas en pacientes sanos. En la [rinoplastia](../../tratamientos/rinoplastia-funcional-y-estetica/) también se ha asociado a menos edema y equimosis periorbitarios en los primeros días. En la [septoplastia](../../tratamientos/septoplastia/) el sangrado suele ser pequeño y el beneficio, menos relevante.
 
 ### Amigdalectomía y hemorragia posoperatoria
 
@@ -117,7 +117,7 @@ El ácido tranexámico oral e intravenoso está autorizado por la **AEMPS** y fi
 ## Fuentes
 
 1. Joseph J, Martinez-Devesa P, Bellorini J, Burton MJ. Tranexamic acid for patients with nasal haemorrhage (epistaxis). *Cochrane Database Syst Rev*. 2018;12:CD004328.
-2. Reuben A, et al. The use of tranexamic acid to reduce the need for nasal packing in epistaxis (NoPAC): randomized controlled trial. *Ann Emerg Med*. 2021;77:631-40.
+2. Reuben A, et al. The use of tranexamic acid to reduce the need for nasal packing in epistaxis (NoPAC): randomized controlled trial. *Ann Emerg Med*. 2021;77(6):631-40. doi:10.1016/j.annemergmed.2020.12.013.
 3. Zahed R, et al. A new and rapid method for epistaxis treatment using injectable form of tranexamic acid topically: a randomized controlled trial. *Am J Emerg Med*. 2013;31:1389-92.
 4. Tunkel DE, et al. Clinical practice guideline: nosebleed (epistaxis). *Otolaryngol Head Neck Surg*. 2020;162(1 Suppl):S1-S38.
 5. Faughnan ME, et al. Second International Guidelines for the Diagnosis and Management of Hereditary Hemorrhagic Telangiectasia. *Ann Intern Med*. 2020;173:989-1001.
@@ -130,5 +130,7 @@ El ácido tranexámico oral e intravenoso está autorizado por la **AEMPS** y fi
 12. Devereaux PJ, et al. Tranexamic acid in patients undergoing noncardiac surgery (POISE-3). *N Engl J Med*. 2022;386:1986-97.
 13. Taeuber I, et al. Association of intravenous tranexamic acid with thromboembolic events and mortality: a systematic review, meta-analysis, and meta-regression. *JAMA Surg*. 2021;156:e210884.
 14. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: ficha técnica de ácido tranexámico](https://cima.aemps.es/). Consultado en diciembre de 2026.
+15. Pundir V, Pundir J, Georgalas C, Fokkens WJ. Role of tranexamic acid in endoscopic sinus surgery: a systematic review and meta-analysis. *Rhinology*. 2013;51(4):291-7.
+16. Kang H, Hwang SH. Does topical application of tranexamic acid reduce intraoperative bleeding in sinus surgery during general anesthesia? *Braz J Otorhinolaryngol*. 2020;86(1).
 
 *Fuentes revisadas en diciembre de 2026.*

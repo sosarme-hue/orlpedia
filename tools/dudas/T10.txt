@@ -1,22 +1,7 @@
-Lote T10 — datos no verificados del todo (12/12/2026)
-Nota general: la búsqueda web no estuvo disponible en esta sesión (cupo de búsquedas agotado), así que nada se pudo contrastar en línea; todo lo siguiente procede de memoria y debería revisarse.
+Lote T10 — revisión científica (12-12-2026)
 
-37 Reconstrucción con colgajos en cabeza y cuello
-- No pude verificar fuentes de 2023-2026 específicas de reconstrucción con colgajos. Las únicas recientes citadas son las guías multidisciplinares del Reino Unido, 6.ª ed. (J Laryngol Otol 2024;138(S1): volumen/suplemento de memoria, sin páginas) y la NCCN Head and Neck Cancers «versión 2026» (sin número exacto de versión). Convendría añadir una revisión o metaanálisis de 2023-2026 (p. ej., sobre planificación virtual o monitorización del colgajo).
-- Tasas: supervivencia del colgajo libre >95 %, reintervención por compromiso vascular ~5 %, pérdida total <5 %, trombosis en los primeros 2-3 días y más a menudo venosa: cifras habituales en la literatura (Wong y Wei 2010), de memoria.
-- «Hasta unos 25 cm de hueso» en el peroné; duración de 6-12 h; ingreso de 1-3 semanas; inicio de la radioterapia adyuvante idealmente en ≤6 semanas: de memoria.
-- Referencias bibliográficas (volumen y páginas) de Gottlieb 1994, Wong y Wei 2010, Dort 2017, Paleri 2014, Hidalgo 1989, Song 1984 y Ariyan 1979: de memoria; Paleri 2014 citado como «systematic review» (el texto lo llama metaanálisis: comprobar).
-- Nombre exacto de la comisión de la SEORL-CCC («Cabeza y Cuello y Base de Cráneo»): de memoria.
-- Versión inglesa: frase sobre centros especializados del NHS dentro de las redes de cáncer, genérica, sin fuente.
+Corregido: 38 Sialendoscopia (ES/EN): Iro 2009 con cifras exactas (80,5 % libres de cálculos, 16,7 % parcial, 2,9 % glandulectomía, en vez de «< 5 %»); Strychowsky 2012 (éxito 86 % sola, 93 % combinada, en vez de «conservación > 90 %»); clasificación LSD atribuida a Marchal 2008 (no a la ESGS) y referencia añadida; añadidos metaanálisis Oral Dis 2024;30(4):1843-60 (91 estudios, 80,9 %; cálculos 89,6 %, estenosis 56,3 %, PRJ 67 %) y NICE HTG140 (antigua IPG218, 2007). 37 Colgajos: guía multidisciplinar del Reino Unido 6.ª ed. completada (Homer JJ, Winter SC, et al. J Laryngol Otol 2024;138(S1):S1-S224).
 
-38 Sialendoscopia
-- No pude verificar ninguna fuente de 2023-2026 (el encargo pide al menos dos). Las citadas son de 2003-2017. Faltaría un documento reciente de la European Salivary Gland Society o una revisión actualizada.
-- Clasificación LSD de la ESGS: descrita en términos generales; no pude confirmar la publicación original ni los grados exactos (por eso no se dan).
-- Umbrales de extracción con cesta (~4 mm submandibular, ~3 mm parótida): de memoria (criterios de Marchal).
-- Iro 2009: «≈80 % libres de cálculos y extirpación de la glándula en <5 %»: de memoria (recuerdo ~80,5 % y <3 %); revisar cifras exactas.
-- Strychowsky 2012: «conservación de la glándula en más del 90 %»: de memoria, sin cifra exacta.
-- Koch & Iro 2017 (Acta Otorhinolaryngol Ital 37:132-41) y Koch, Zenk, Iro 2009 (Otolaryngol Clin North Am 42:1173-92): datos bibliográficos de memoria.
-- Proporción de cálculos submandibulares 80-90 %; diámetro de los endoscopios 0,8-1,6 mm; stent 2-4 semanas: de memoria.
-- Situación en España (disponibilidad desigual, litotricia extracorpórea en muy pocos centros) y en el Reino Unido (unidades salivales del NHS): impresión general, sin fuente.
-
-[Revisión 12-12-2026] Verificación NO realizada: el cupo compartido de búsquedas web del turno estaba agotado desde la primera búsqueda y PubMed/NCBI no es accesible desde la sesión. Corregido: nada. Todo lo anterior sigue pendiente.
+Queda pendiente (cupo agotado):
+- 37: no se localizó revisión/metaanálisis 2023-2026 específico de colgajos libres en cabeza y cuello; tasas (> 95 % supervivencia, ~5 % reintervención), 25 cm de peroné, duraciones, ≤ 6 semanas hasta RT; Gottlieb 1994, Wong 2010, Dort 2017, Paleri 2014, Hidalgo 1989, Song 1984, Ariyan 1979 (paginación de memoria); nombre de la comisión SEORL-CCC.
+- 38: autores del metaanálisis Oral Dis 2024 (citado sin autores, no pudieron confirmarse); coautores de Marchal 2008; umbrales de cesta (4/3 mm); Koch & Iro 2017, Koch 2009 paginación; diámetros de endoscopios y stent; situación en España/RU.

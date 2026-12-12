@@ -125,7 +125,7 @@ La sociedad participa en campañas dirigidas a la población, a menudo coincidie
 3. Plaza G, et al. Consenso sobre el diagnóstico y tratamiento de la sordera súbita. *Acta Otorrinolaringol Esp*. 2011;62(2):144-57.
 4. Herrera M, García Berrocal JR, García Arumí A, Lavilla MJ, Plaza G. Actualización del consenso sobre el diagnóstico y tratamiento de la sordera súbita idiopática. *Acta Otorrinolaringol Esp*. 2019;70(5):290-300.
 5. Manrique M, et al. Guía clínica sobre implantes cocleares. *Acta Otorrinolaringol Esp*. 2019;70(1):47-54.
-6. Martínez Pascual P, et al. Guía de práctica clínica sobre la parálisis facial periférica idiopática (parálisis de Bell). *Acta Otorrinolaringol Esp*. 2020;71(2):99-118.
+6. Lassaletta L, Morales-Puebla JM, Altuna X, et al. Parálisis facial: guía de práctica clínica de la Sociedad Española de ORL. *Acta Otorrinolaringol Esp*. 2020;71(2):99-118. doi:10.1016/j.otorri.2018.12.004.
 7. Cervera Escario J, et al. Indicaciones de amigdalectomía y adenoidectomía: documento de consenso entre la SEORL y la AEP. *Acta Otorrinolaringol Esp*. 2006;57(2):59-65.
 8. Alobid I, et al. Spanish consensus on the management of chronic rhinosinusitis with nasal polyps (POLINA 2.0). *J Investig Allergol Clin Immunol*. 2023;33(5):317-31.
 9. Mediano O, et al. Documento internacional de consenso sobre la apnea obstructiva del sueño. *Arch Bronconeumol*. 2022;58(1):52-68.

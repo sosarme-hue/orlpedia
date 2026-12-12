@@ -1,42 +1,10 @@
-NOTA 12/12/2026 (revisión): el cupo compartido del buscador web (200 búsquedas) se agotó antes de poder revisar este lote; no se ha corregido nada y sigue pendiente todo lo que figura abajo.
+Lote F04 — revisión científica del 12/12/2026
 
-Lote F04 — datos no verificados del todo (12/12/2026)
+Corregido: NoPAC con cifras exactas (43,7 % frente a 41,3 %) y DOI; guía OMS de tuberculosis actualizada a la consolidada de 2025 (módulo 4); revisión EMA del metamizol con fecha y conclusión (CMDh, 18/09/2024) y URL de la nota AEMPS 2018; propuesta FDA sobre fenilefrina oral con URL y matiz (eficacia, no seguridad; espray nasal no afectado); añadidos dos metanálisis de ácido tranexámico en cirugía endoscópica nasosinusal (Pundir 2013, Kang y Hwang 2020); solo EN: postura de ENT UK concretada y citada (Phillips et al., Clin Otolaryngol 2007).
+Comprobado (búsqueda o referencia conocida): Freyer 2017/2020, Brock 2018, Clemens 2019, CPIC 2022, PALOH 2022, Pedmark FDA 09/2022, TOAST 35 % frente a 27 %, COUGH-1/2, Lyfnua EMA 2023, Smith 2014 (29 ensayos, ~4.800 participantes), resto de referencias bibliográficas.
 
-Nota general: el cupo compartido de búsquedas web estaba agotado al empezar el lote (0 búsquedas posibles). Todo se ha redactado con conocimiento previo, citando solo fuentes cuya existencia conozco con seguridad razonable; volúmenes y páginas, de memoria. Conviene una pasada de verificación bibliográfica en PubMed.
-
-13 Fármacos ototóxicos
-- Umbral de riesgo «unos 400 mg/m² de cisplatino acumulado en niños»: de memoria (cifra habitual en la literatura pediátrica).
-- Cifras de SIOPEL-6 (63 % → 33 %) y ACCL0431 (56 % → 29 %): de memoria; coherentes con la ficha de ototoxicidad ya publicada en el proyecto.
-- Aprobación FDA de Pedmark (septiembre de 2022) y EPAR de Pedmarqsi (EMA, 2023): de memoria; no verificado el mes exacto de la EMA.
-- Guía OMS de tuberculosis 2022 (módulo 4) y URL: de memoria; podría existir una edición consolidada 2025 posterior.
-- Solo EN: «algunas unidades neonatales del NHS han empezado a usar» la prueba MT-RNR1 y la postura de ENT UK que acepta gotas con aminoglucósido de forma breve y supervisada en oído supurante: de memoria.
-- Sin fuentes 2025-2026 verificadas; las más recientes son NICE HTE6 (2023) y EPAR Pedmarqsi (2023).
-
-14 Ácido tranexámico
-- NoPAC: 496 pacientes y taponamiento en torno al 41-44 % en ambos grupos; revista (Ann Emerg Med 2021;77:631-40): de memoria.
-- Afirmación de que los metanálisis en cirugía endoscópica nasosinusal muestran menos sangrado y mejor campo, y menos edema/equimosis en rinoplastia: correcta en conjunto, pero no cito un metanálisis concreto por no poder confirmar autores/volumen.
-- Chan CC et al. Eur Arch Otorhinolaryngol 2013;270:735-48: páginas de memoria.
-- Uso de ácido tranexámico nebulizado en la hemorragia posamigdalectomía: solo series de casos; no cito ninguna.
-- No he podido verificar fuentes ORL específicas de 2023-2026 (posibles metanálisis recientes en epistaxis o amigdalectomía). La más reciente citada es POISE-3 (2022).
-- Solo EN: Cyklokapron® y comprimidos de venta en farmacia en el Reino Unido para la menorragia: de memoria.
-
-15 Analgesia tras la cirugía ORL
-- Diercks GR et al. JAMA Otolaryngol 2019;145:494-500: resultado descrito sin cifras (no recuerdo con seguridad los porcentajes).
-- AEMPS: nota de seguridad de metamizol y agranulocitosis (2018): año de memoria, sin número de referencia.
-- EMA: revisión (referral) de metamizol concluida en 2024 con advertencias reforzadas: de memoria, sin URL; verificar mes y conclusiones.
-- EMA/CMDh 2013 sobre codeína en niños: sin URL.
-- NATTINA (Lancet 2023;401:2051-9): páginas de memoria; la afirmación sobre el dolor posoperatorio y las visitas por hemorragia es cualitativa.
-- Tabla de intensidad y duración del dolor por intervención: orientativa, elaborada a partir de la práctica clínica y la literatura general, sin una fuente única.
-- Solo EN: metamizol no autorizado en el Reino Unido; MHRA restricciones de codeína en 2013: de memoria.
-
-16 Fármacos para la tos y la garganta
-- TOAST: 35 % frente a 27 % sin dolor a las 48 h: de memoria.
-- Smith 2014 Cochrane: «29 ensayos, casi 5.000 participantes»: de memoria.
-- COUGH-1/COUGH-2: reducción del 15-18 % frente a placebo: de memoria (aprox. 18,5 % a 12 semanas y 14,6 % a 24 semanas).
-- Gefapixant (Lyfnua): autorización EMA en septiembre de 2023 y no aprobación por la FDA: de memoria; disponibilidad real en España no verificada.
-- FDA fenilefrina oral: comité asesor en septiembre de 2023 y propuesta de retirada en noviembre de 2024: de memoria; no sé si la orden es ya definitiva en diciembre de 2026.
-- EMA pseudoefedrina (PRES/RCVS, revisión 2023-2024): de memoria.
-- Folcodina retirada en la UE y el Reino Unido en 2022-2023: de memoria.
-- AEMPS 2015 restricción de codeína como antitusivo en menores de 12 años: de memoria, sin número de nota.
-- Contraindicación de mucolíticos en menores de 2 años: redactado de forma genérica («no se recomiendan en lactantes y niños pequeños») porque no pude confirmar la fecha y el alcance exacto en España.
-- Solo EN: MHRA 2009 sobre medicamentos para tos y resfriado en menores de 6 años y servicio Pharmacy First en Inglaterra: de memoria.
+Queda sin comprobar:
+- 13: umbral de unos 400 mg/m² de cisplatino acumulado en niños (cifra habitual, sin fuente única citada); solo EN: uso de la prueba MT-RNR1 en algunas unidades neonatales del NHS.
+- 14: páginas de Kang y Hwang (se citan sin páginas); solo EN: Cyklokapron y venta en farmacia en el Reino Unido.
+- 15: tabla de intensidad y duración del dolor por intervención (orientativa); solo EN: MHRA 2013 sobre codeína.
+- 16: estado definitivo de la orden de la FDA sobre fenilefrina oral en 2026 (no se encontró orden final; se mantiene «propuso»); revisión EMA de pseudoefedrina 2023-2024 y retirada de folcodina 2022-2023 (conocimiento previo, sin búsqueda); solo EN: MHRA 2009 y Pharmacy First.

@@ -49,7 +49,7 @@ Son antibióticos potentes frente a bacilos gramnegativos y micobacterias, insus
 
 **Importante:** alrededor de **1 de cada 500 personas** de origen europeo porta la variante mitocondrial **m.1555A>G** del gen *MT-RNR1* (1 de cada 520 en una cohorte británica de nacimientos, *NEJM* 2009). En ellas, **una sola dosis normal** de aminoglucósido puede causar sordera profunda e irreversible. Se hereda por vía materna, de modo que una historia de «sordera tras un antibiótico inyectado» en la familia de la madre es un aviso. El consorcio **CPIC** (2022) recomienda evitar los aminoglucósidos en los portadores salvo que no haya alternativa ante una infección grave, y **NICE** (HTE6, 2023) ha evaluado una prueba genética rápida a pie de cuna para recién nacidos que van a recibir gentamicina, con resultado en menos de una hora (estudio PALOH, *JAMA Pediatrics* 2022).
 
-En la **tuberculosis multirresistente**, la amikacina y la kanamicina causaban hipoacusia en una proporción elevada de pacientes; las directrices de la **OMS** (2022) priorizan ya regímenes totalmente orales, sin inyectables.
+En la **tuberculosis multirresistente**, la amikacina y la kanamicina causaban hipoacusia en una proporción elevada de pacientes; las directrices consolidadas de la **OMS** (2025) priorizan ya regímenes totalmente orales, sin inyectables.
 
 ### Diuréticos de asa, salicilatos y antipalúdicos
 
@@ -144,7 +144,7 @@ Las fichas técnicas autorizadas por la **AEMPS** (consultables en CIMA) recogen
 10. Rosenfeld RM, et al. Clinical practice guideline: acute otitis externa. *Otolaryngol Head Neck Surg*. 2014;150(1 Suppl):S1-S24.
 11. Roland PS, et al. Consensus panel on role of potentially ototoxic antibiotics for topical middle ear use. *Otolaryngol Head Neck Surg*. 2004;130(3 Suppl):S51-6.
 12. Lanvers-Kaminsky C, et al. Drug-induced ototoxicity: mechanisms, pharmacogenetics, and protective strategies. *Clin Pharmacol Ther*. 2017;101:491-500.
-13. World Health Organization. [WHO consolidated guidelines on tuberculosis. Module 4: treatment. Drug-resistant tuberculosis treatment, 2022 update](https://www.who.int/publications/i/item/9789240063129). Ginebra: WHO; 2022.
+13. World Health Organization. [WHO consolidated guidelines on tuberculosis. Module 4: treatment and care](https://www.who.int/publications/i/item/9789240107243). Ginebra: WHO; 2025.
 14. World Health Organization. [World report on hearing](https://www.who.int/publications/i/item/9789240020481). Ginebra: WHO; 2021.
 15. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: fichas técnicas de cisplatino, gentamicina, amikacina y furosemida](https://cima.aemps.es/). Consultado en diciembre de 2026.
 

@@ -96,7 +96,7 @@ El tratamiento es **escalonado**: de lo más sencillo a lo más invasivo. La fic
 | **2. Cauterización** | Nitrato de plata o electrocauterio tras anestesia tópica | Solo sobre el punto sangrante; evitar cauterizar a la vez ambos lados del tabique (riesgo de perforación) |
 | **3. Taponamiento anterior** | Esponjas expansibles, dispositivos con balón o materiales reabsorbibles | Reabsorbible si hay anticoagulación o coagulopatía; se retira en 1-3 días |
 | **4. Taponamiento posterior** | Balón posterior o sonda con balón y taponamiento anterior | Requiere ingreso y monitorización; molesto; riesgo de hipoxemia y de lesión de la mucosa |
-| **5. Ligadura o cauterización endoscópica de la arteria esfenopalatina** | Cirugía por vía nasal | Alta tasa de éxito; una revisión de 2024 (16 estudios, 454 pacientes) halló un resangrado del 12 % |
+| **5. Ligadura o cauterización endoscópica de la arteria esfenopalatina** | Cirugía por vía nasal | Alta tasa de éxito; una revisión de 2024 (Dispenza, 454 pacientes) halló un resangrado del 12,1 % y complicaciones en el 3 % |
 | **6. Embolización arterial** | Radiología intervencionista | Eficacia similar a la cirugía, pero con un riesgo pequeño de ictus y necrosis cutánea |
 
 ### Ácido tranexámico
@@ -161,10 +161,10 @@ La gran mayoría de las epistaxis, incluso las que llevan a urgencias, se contro
 
 1. Tunkel DE, Anne S, Payne SC, et al. Clinical Practice Guideline: Nosebleed (Epistaxis). *Otolaryngol Head Neck Surg*. 2020;162(1_suppl):S1-S38.
 2. Seikaly H. Epistaxis. *N Engl J Med*. 2021;384(10):944-51.
-3. Reuben A, Appelboam A, Stevens KN, et al. The use of tranexamic acid to reduce the need for nasal packing in epistaxis (NoPAC): randomized controlled trial. *Ann Emerg Med*. 2021;77(6):631-40.
+3. Reuben A, Appelboam A, Stevens KN, et al. The use of tranexamic acid to reduce the need for nasal packing in epistaxis (NoPAC): randomized controlled trial. *Ann Emerg Med*. 2021;77(6):631-40. doi:10.1016/j.annemergmed.2020.12.013.
 4. Joseph J, Martinez-Devesa P, Bellorini J, Burton MJ. Tranexamic acid for patients with nasal haemorrhage (epistaxis). *Cochrane Database Syst Rev*. 2018;12:CD004328.
 5. Swords C, Patel A, Smith ME, et al. Surgical and interventional radiological management of adult epistaxis: systematic review. *J Laryngol Otol*. 2017;131(12):1108-30.
-6. Revisión de alcance: manejo de la epistaxis no controlada o recurrente mediante ligadura o cauterización de la arteria esfenopalatina (16 estudios, 454 pacientes). 2024. Disponible en [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC11564265/).
+6. Dispenza F, et al. Management of uncontrolled/recurrent epistaxis by ligation or cauterization of the sphenopalatine artery: a scoping review. *Eur Arch Otorhinolaryngol*. 2024;281(12):6229-38. [PMC11564265](https://pmc.ncbi.nlm.nih.gov/articles/PMC11564265/).
 7. National Institute for Health and Care Excellence. [Clinical Knowledge Summaries: Epistaxis (nosebleeds)](https://cks.nice.org.uk/topics/epistaxis-nosebleeds/).
 8. American Academy of Otolaryngology–Head and Neck Surgery. [ENT Health: Nosebleeds](https://www.enthealth.org/).
 

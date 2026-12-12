@@ -45,7 +45,7 @@ Los gérmenes suelen ser **mixtos**: estreptococos (incluidos los del grupo *ang
 
 ## Cuánto afecta
 
-- El **absceso periamigdalino** es la infección profunda del cuello más frecuente. En Dinamarca, los estudios de Klug y colaboradores estimaron una incidencia del orden de **30-40 casos por 100.000 habitantes y año**, con un pico entre los 15 y los 30 años.
+- El **absceso periamigdalino** es la infección profunda del cuello más frecuente. En la región danesa de Aarhus, Klug (2014) calculó una incidencia media de **41 casos por 100.000 habitantes y año** (2001-2006), una de las más altas publicadas (otras series dan desde 9 por 100.000), sobre todo en adolescentes y adultos jóvenes.
 - Entre las infecciones de los espacios profundos propiamente dichos, en adultos predominan las de **origen dental** y las de los espacios **submandibular y parafaríngeo**; en niños menores de 5 años, el **absceso retrofaríngeo** por supuración de ganglios. En la serie italiana de Boscolo-Rizzo y colaboradores (2012), con **365 pacientes**, la causa dental fue la más frecuente y la **diabetes** y la afectación de varios espacios se asociaron a complicaciones.
 - La **mortalidad** global es baja en los hospitales con medios (en torno al 1-2 % en las grandes series), pero la de la **mediastinitis necrosante descendente** sigue siendo elevada, con cifras de entre el 10 y el 40 % según las series.
 - En **España** no hay registros poblacionales; las infecciones profundas del cuello son una causa habitual de ingreso en los servicios de ORL y de cirugía maxilofacial.
@@ -172,7 +172,7 @@ En el centro de salud se ve la mayoría de las faringoamigdalitis y de las infec
 
 1. Boscolo-Rizzo P, Stellin M, Muzzi E, et al. Deep neck infections: a study of 365 cases highlighting recommendations for management and treatment. *Eur Arch Otorhinolaryngol*. 2012;269(4):1241-9.
 2. Huang TT, Liu TC, Chen PR, et al. Deep neck infection: analysis of 185 cases. *Head Neck*. 2004;26(10):854-60.
-3. Klug TE, Rusan M, Fuursted K, Ovesen T. Peritonsillar abscess: complication of acute tonsillitis or Weber's glands infection? *Otolaryngol Head Neck Surg*. 2016;155(2):199-207.
+3. Klug TE. Incidence and microbiology of peritonsillar abscess: the influence of season, age, and gender. *Eur J Clin Microbiol Infect Dis*. 2014;33(7):1163-7. doi:10.1007/s10096-014-2052-8.
 4. Cheng J, Elden L. Children with deep space neck infections: our experience with 178 children. *Otolaryngol Head Neck Surg*. 2013;148(6):1037-42.
 5. Riordan T. Human infection with *Fusobacterium necrophorum* (necrobacillosis), with a focus on Lemierre's syndrome. *Clin Microbiol Rev*. 2007;20(4):622-59.
 6. Estrera AS, Landay MJ, Grisham JM, et al. Descending necrotizing mediastinitis. *Surg Gynecol Obstet*. 1983;157(6):545-52.

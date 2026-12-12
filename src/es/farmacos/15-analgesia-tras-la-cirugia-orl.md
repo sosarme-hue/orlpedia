@@ -53,7 +53,7 @@ La combinación de **paracetamol y un AINE** alivia más que cualquiera de los d
 
 ### Metamizol
 
-En España se usa mucho, tanto en el hospital como al alta. Es un analgésico potente, pero puede causar **agranulocitosis** (desaparición de los glóbulos blancos que defienden de las infecciones), rara pero potencialmente mortal. La **AEMPS** ha emitido notas de seguridad (2018) que recomiendan usarlo durante el menor tiempo posible, evitarlo en quien tenga antecedentes de reacciones hematológicas y vigilar síntomas como **fiebre, dolor de garganta intenso o llagas en la boca**. Esto tiene una trampa en la cirugía ORL: tras una amigdalectomía, el dolor de garganta y la fiebre pueden confundirse con los primeros signos de agranulocitosis. Ante fiebre alta o empeoramiento general con metamizol, hay que consultar y pedir un hemograma. La **EMA** revisó en 2024 este riesgo y mantuvo el medicamento con advertencias reforzadas.
+En España se usa mucho, tanto en el hospital como al alta. Es un analgésico potente, pero puede causar **agranulocitosis** (desaparición de los glóbulos blancos que defienden de las infecciones), rara pero potencialmente mortal. La **AEMPS** ha emitido notas de seguridad (2018) que recomiendan usarlo durante el menor tiempo posible, evitarlo en quien tenga antecedentes de reacciones hematológicas y vigilar síntomas como **fiebre, dolor de garganta intenso o llagas en la boca**. Esto tiene una trampa en la cirugía ORL: tras una amigdalectomía, el dolor de garganta y la fiebre pueden confundirse con los primeros signos de agranulocitosis. Ante fiebre alta o empeoramiento general con metamizol, hay que consultar y pedir un hemograma. La **EMA** revisó en 2024 este riesgo (posición del CMDh de septiembre de 2024): concluyó que el beneficio sigue superando a los riesgos en sus indicaciones y reforzó las advertencias de la ficha técnica para detectar antes la agranulocitosis.
 
 ### Corticoides
 
@@ -120,8 +120,8 @@ Paracetamol, ibuprofeno, metamizol y dexametasona están autorizados por la **AE
 8. Wilson JA, et al. Tonsillectomy versus conservative management for adults with recurrent acute tonsillitis in the UK (NATTINA): a multicentre, open-label, randomised controlled trial. *Lancet*. 2023;401:2051-9.
 9. European Medicines Agency. Restrictions on use of codeine for pain relief in children: CMDh endorses PRAC recommendation. 2013.
 10. U.S. Food and Drug Administration. [FDA Drug Safety Communication: FDA restricts use of prescription codeine pain and cough medicines and tramadol pain medicines in children](https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-restricts-use-prescription-codeine-pain-and-cough-medicines-and). 2017.
-11. Agencia Española de Medicamentos y Productos Sanitarios. Metamizol y riesgo de agranulocitosis. Nota informativa de seguridad. 2018.
-12. European Medicines Agency. Metamizole-containing medicinal products: referral (riesgo de agranulocitosis). 2024.
+11. Agencia Española de Medicamentos y Productos Sanitarios. [Metamizol y riesgo de agranulocitosis](https://www.aemps.gob.es/informa/metamizol-y-riesgo-de-agranulocitosis/). Nota informativa de seguridad. 2018.
+12. European Medicines Agency. [Metamizole-containing medicinal products: referral](https://www.ema.europa.eu/en/medicines/human/referrals/metamizole-containing-medicinal-products-0) (riesgo de agranulocitosis; posición del CMDh de 18 de septiembre de 2024).
 13. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: fichas técnicas de paracetamol, ibuprofeno, metamizol, dexametasona y codeína](https://cima.aemps.es/). Consultado en diciembre de 2026.
 
 *Fuentes revisadas en diciembre de 2026.*

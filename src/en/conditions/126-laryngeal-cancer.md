@@ -35,7 +35,7 @@ Laryngeal cancer often passes through earlier stages: mucosa exposed to tobacco 
 - **Worldwide**: about 189,000 new cases and 103,000 deaths in 2022 (GLOBOCAN; Bray, 2024). It is far more common in men (a ratio of roughly 6-7 to 1), although the gap narrows as smoking rises among women.
 - **Spain**: estimates from the Spanish Network of Cancer Registries (REDECAN), reported annually by the Spanish Society of Medical Oncology (SEOM), put new cases at around **3,000-3,500 a year**, more than 85% in men. For decades Spain had one of the highest incidences in Europe in men; the trend has been downward since the late twentieth century.
 - **United Kingdom**: Cancer Research UK reports roughly 2,000-2,200 new cases a year, again mostly in men over 60.
-- **United States**: the American Cancer Society estimated around 12,000-13,000 new cases for 2025 (Siegel, 2025), with incidence falling by about 2-3% a year.
+- **United States**: the American Cancer Society estimated about 13,000 new cases (13,020) and about 3,900 deaths for 2025 (Siegel, 2025; NCI SEER), with incidence falling by about 2-3% a year.
 - **Age**: most cases are diagnosed between 55 and 75.
 - **Survival**: in the United States (SEER programme), 5-year relative survival is around **60-62%** overall, about **78-80%** if the tumour is confined to the larynx and around **30-35%** with distant metastases. In T1 glottic cancer it exceeds 90%. It is one of the few cancers in which survival **did not improve** between the 1980s and 2000s in some countries, which has been linked to overuse of non-surgical treatment in very advanced tumours.
 

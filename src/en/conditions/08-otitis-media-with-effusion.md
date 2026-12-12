@@ -128,7 +128,7 @@ For children **without risk factors**, all guidelines recommend **watching for 3
 
 | Aspect | Data |
 |---|---|
-| **Main indications** | **Bilateral** effusion lasting **3 months or more** with **documented hearing loss** (AAO-HNS 2022). NICE NG233 recommends them for persistent bilateral OME with hearing loss in the better ear of **25-30 dB HL or worse**, or when the loss significantly affects development, education or social life |
+| **Main indications** | **Bilateral** effusion lasting **3 months or more** with **documented hearing loss** (AAO-HNS 2022). NICE NG233 considers them for persistent bilateral OME, confirmed over 3 months, with hearing loss in the better ear (NHS commissioning policies applying it use thresholds of about **20-30 dB HL**), or when the loss significantly affects development, education or social life |
 | **Other indications** | Effusion of 3 months or more with attributable symptoms (balance, school or behaviour problems, discomfort, reduced quality of life); at-risk children with fluid unlikely to resolve quickly; structural changes of the eardrum (retraction pockets) |
 | **Not offered** | For effusions of **less than 3 months** in children not at risk, or for recurrent otitis without fluid |
 | **Effectiveness** | The Cochrane review by MacKeith and colleagues (2023) found a small improvement in hearing, mainly **in the short term** (first months), that fades by one year; evidence on benefits for language and development is uncertain |
@@ -212,12 +212,12 @@ The outlook is **very good**: most effusions disappear on their own and hearing 
 1. Rosenfeld RM, et al. Clinical practice guideline: otitis media with effusion (update). *Otolaryngol Head Neck Surg*. 2016;154(1 Suppl):S1-S41.
 2. National Institute for Health and Care Excellence (NICE). [Otitis media with effusion in under 12s (NG233)](https://www.nice.org.uk/guidance/ng233). August 2023 (minor correction March 2024); replaces CG60 (2008).
 3. Rosenfeld RM, et al. Clinical practice guideline: tympanostomy tubes in children (update). *Otolaryngol Head Neck Surg*. 2022;166(1 Suppl):S1-S55.
-4. MacKeith S, et al. Ventilation tubes (grommets) for otitis media with effusion (OME) in children. *Cochrane Database Syst Rev*. 2023.
+4. MacKeith S, Mulvaney CA, Galbraith K, et al. Ventilation tubes (grommets) for otitis media with effusion (OME) in children. *Cochrane Database Syst Rev*. 2023;11:CD015215. doi:10.1002/14651858.CD015215.pub2.
 5. Francis NA, et al. Oral steroids for resolution of otitis media with effusion in children (OSTRICH): a double-blinded, placebo-controlled randomised trial. *Lancet*. 2018;392:557-68.
 6. Williamson I, et al. Effect of nasal balloon autoinflation in children with otitis media with effusion in primary care: an open randomized controlled trial. *CMAJ*. 2015;187(13):961-9.
 7. Venekamp RP, et al. Antibiotics for otitis media with effusion in children. *Cochrane Database Syst Rev*. 2016;6:CD009163.
 8. Griffin G, Flynn CA. Antihistamines and/or decongestants for otitis media with effusion (OME) in children. *Cochrane Database Syst Rev*. 2011;9:CD003423.
-9. López Martín D, et al. Update of the consensus document on the aetiology, diagnosis and treatment of acute otitis media and sinusitis. *An Pediatr (Barc)*. 2023;98(5):362-72.
+9. López Martín D, Piñeiro Pérez R, Martínez Campos L, et al. Update of the consensus document on the aetiology, diagnosis and treatment of acute otitis media and sinusitis. *An Pediatr (Barc)*. 2023;98(5):362-72 (English edition doi:10.1016/j.anpede.2023.03.006).
 10. Schilder AGM, et al. Otitis media. *Nat Rev Dis Primers*. 2016;2:16063.
 11. Comisión para la Detección Precoz de la Hipoacusia (CODEPEH, Spain). Recommendations on hearing follow-up in childhood (current editions).
 

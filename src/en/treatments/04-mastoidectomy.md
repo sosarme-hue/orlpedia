@@ -61,9 +61,9 @@ The operation is done under **general anaesthetic** and usually takes **2 to 4 h
 ## Effectiveness
 
 - **Disease control:** mastoidectomy removes cholesteatoma and leaves a **dry** ear in most cases. The main problem is **recidivism**: **residual** cholesteatoma (remnants left behind) and **recurrent** cholesteatoma (a new retraction pocket).
-- **How often it returns:** a large meta-analysis (**Massoud and colleagues, *BJS Open*, 2025**; 84 studies and over 12,800 patients) puts overall recurrence at around **10-12%**, slightly higher in children (about 13%) than in adults (about 10%), and shows that the cumulative risk **keeps rising over the years**: hence the need for long follow-up.
+- **How often it returns:** a large meta-analysis (**Massoud and colleagues, *Biomedicines*, 2025**; 84 studies and over 12,800 patients) puts overall recurrence at around **10-12%**, slightly higher in children (about 13%) than in adults (about 10%), and lower with canal wall down than canal wall up surgery; the same group's companion analysis in *BJS Open* (2025) stresses that the cumulative risk **keeps rising over the years**: hence the need for long follow-up.
 - **Canal wall up versus canal wall down:** systematic reviews, from **Tomlin and colleagues (2013)** to the 2025 meta-analyses, including paediatric studies, show **more recidivism with canal wall up** (around 16% in the 2025 pooled data) than with canal wall down (around 7%). Staged operations and planned second-look procedures are also associated with fewer recurrences.
-- **Children:** paediatric cholesteatoma is more aggressive and returns more often (between 16% and over 50% in different series), so follow-up must be especially long.
+- **Children:** paediatric cholesteatoma is more aggressive and returns more often (13% versus 10% in adults in the 2025 meta-analysis, and considerably more in some series), so follow-up must be especially long.
 - **Modern MRI surveillance:** **non-echo-planar diffusion-weighted MRI** (non-EPI DWI) detects cholesteatoma remnants of a few millimetres with high sensitivity and specificity (systematic review by **van Egmond and colleagues, 2016**), and in many centres has replaced routine second-look surgery at 9-12 months. See [CT and MRI of the temporal bone](../../pruebas/tc-y-rm-del-hueso-temporal/).
 - **Hearing:** the main goal is a **safe, dry ear**; hearing may improve, stay the same or worsen depending on the state of the ossicles beforehand. Ossicular reconstruction is often planned as a second stage.
 
@@ -135,8 +135,8 @@ In Spain, mastoidectomy is performed by National Health System ENT departments a
 1. Yung M, Tono T, Olszewska E, et al. EAONO/JOS joint consensus statements on the definitions, classification and staging of middle ear cholesteatoma. *J Int Adv Otol*. 2017;13:1-8.
 2. Tomlin J, Chang D, McCutcheon B, Harris J. Surgical technique and recurrence in cholesteatoma: a meta-analysis. *Audiol Neurootol*. 2013;18:135-42.
 3. van Egmond SL, Stegeman I, Grolman W, Aarts MCJ. A systematic review of non-echo planar diffusion-weighted magnetic resonance imaging for detection of primary and postoperative cholesteatoma. *Otolaryngol Head Neck Surg*. 2016;154:233-40.
-4. Massoud et al. Long-term recurrence of cholesteatoma after surgery: pooled rates and determinants. *BJS Open*. 2025. doi:10.1093/bjsopen/zraf131.
-5. Incidence rate and determinants of recurrent cholesteatoma following surgical management: a systematic review, subgroup, and meta-regression analysis. *Biomedicines*. 2025;13(10):2506.
+4. Massoud et al. Long-term recurrence of cholesteatoma after surgery: pooled rates and determinants. *BJS Open*. 2025;9(6):zraf131. doi:10.1093/bjsopen/zraf131.
+5. Massoud et al. Incidence rate and determinants of recurrent cholesteatoma following surgical management: a systematic review, subgroup, and meta-regression analysis. *Biomedicines*. 2025;13(10):2506. doi:10.3390/biomedicines13102506.
 6. Yung M, James A, Merkus P, et al. International Otology Outcome Group and the International Consensus on the Categorization of Tympanomastoid Surgery. *J Int Adv Otol*. 2018;14:216-26.
 7. National Institute for Health and Care Excellence. [Otitis media (acute): antimicrobial prescribing (NG91)](https://www.nice.org.uk/guidance/ng91). 2018.
 8. Watkinson JC, Clarke RW (eds.). *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8th ed. CRC Press; 2018.

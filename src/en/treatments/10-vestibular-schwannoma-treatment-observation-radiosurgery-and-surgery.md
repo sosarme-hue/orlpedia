@@ -60,7 +60,7 @@ This means repeating the MRI, usually **6 months** after diagnosis and then year
 - Rare risks: hydrocephalus, worsening balance and, exceptionally, malignant transformation or radiation-induced tumours (estimated risk well below 1 in 1,000).
 - Indicated for **small or medium-sized** growing tumours (generally up to about 2.5-3 cm in the angle) and for people at high surgical risk.
 
-**The V-REX trial.** Dhayalan and colleagues (*JAMA*, 2023) published the first randomised trial comparing upfront radiosurgery with observation in about **100 Norwegian patients** with newly diagnosed small or medium-sized tumours. At 4 years, radiosurgery achieved a **smaller tumour volume** than observation, with no clear difference in hearing between the groups; a substantial share of the observation group eventually needed treatment because of growth. The study supports offering early radiosurgery to those who prefer it, but does not make observation a poor choice: each patient's risk of growth and priorities need to be discussed.
+**The V-REX trial.** Dhayalan and colleagues (*JAMA*, 2023) published the first randomised trial comparing upfront radiosurgery with observation in **100 Norwegian patients** with a newly diagnosed tumour under 2 cm. At 4 years, radiosurgery achieved a **smaller tumour volume** than observation (the primary outcome), with no difference in almost all secondary outcomes, including hearing; in the observation group **42%** received radiosurgery because of growth and just over half remained untreated. The study supports offering early radiosurgery to those who prefer it, but does not make observation a poor choice: each patient's risk of growth and priorities need to be discussed.
 
 ### 3. Microsurgery
 
@@ -92,7 +92,7 @@ The modern translabyrinthine approach was popularised in the 1960s by [William H
 
 ## Neurofibromatosis type 2 (NF2-related schwannomatosis)
 
-When there are vestibular schwannomas **on both sides**, especially in young people, the genetic condition now called **NF2-related schwannomatosis** is suspected (Plotkin and colleagues, *Genetics in Medicine*, 2022). Management is different: the aim is to preserve hearing for as long as possible; **bevacizumab**, an anti-angiogenic drug, is sometimes used — in studies such as that of Plotkin and colleagues (*NEJM*, 2009) it shrank some tumours and improved hearing in a proportion of patients — and an [auditory brainstem implant](../../audiologia/implante-auditivo-de-tronco-cerebral/) or a cochlear implant may be considered. Care is provided in specialist centres (in England, through the NHS NF2 service).
+When there are vestibular schwannomas **on both sides**, especially in young people, the genetic condition now called **NF2-related schwannomatosis** is suspected (Plotkin and colleagues, *Genetics in Medicine*, 2022). Management is different: the aim is to preserve hearing for as long as possible; **bevacizumab**, an anti-angiogenic drug, is sometimes used — in studies such as that of Plotkin and colleagues (*NEJM*, 2009) it shrank some tumours and improved hearing in a proportion of patients — and an [auditory brainstem implant](../../audiologia/implante-auditivo-de-tronco-cerebral/) or a cochlear implant may be considered. Care is provided in specialist centres (in England, through NHS England's highly specialised NF2 service).
 
 ## Rehabilitation: hearing, balance and the face
 
@@ -134,9 +134,9 @@ The GP is often the person who picks up **asymmetric hearing**. Guidelines (such
 ## Sources
 
 1. Goldbrunner R, Weller M, Regis J, et al. EANO guideline on the diagnosis and treatment of vestibular schwannoma. *Neuro Oncol*. 2020;22(1):31-45.
-2. Dhayalan D, Tveiten ØV, Finnkirk M, et al. Upfront radiosurgery vs a wait-and-scan approach for small- or medium-sized vestibular schwannoma: the V-REX randomized clinical trial. *JAMA*. 2023;330(5):421-31.
+2. Dhayalan D, Tveiten ØV, Finnkirk M, et al. Upfront radiosurgery vs a wait-and-scan approach for small- or medium-sized vestibular schwannoma: the V-REX randomized clinical trial. *JAMA*. 2023;330(5):421-31. doi:10.1001/jama.2023.12222.
 3. Carlson ML, Link MJ. Vestibular schwannomas. *N Engl J Med*. 2021;384(14):1335-48.
-4. Congress of Neurological Surgeons. Guidelines on the management of patients with vestibular schwannoma. *Neurosurgery*. 2018;82(2).
+4. Congress of Neurological Surgeons. Systematic review and evidence-based guidelines on the management of patients with vestibular schwannomas. *Neurosurgery*. 2018;82(2):E32-4.
 5. Stangerup SE, Caye-Thomasen P, Tos M, Thomsen J. The natural history of vestibular schwannoma. *Otol Neurotol*. 2006;27(4):547-52.
 6. Marinelli JP, Lohse CM, Carlson ML. Incidence of vestibular schwannoma over the past half-century: a population-based study of Olmsted County, Minnesota. *Otolaryngol Head Neck Surg*. 2018;159(4):717-23.
 7. Marinelli JP, Lohse CM, Carlson ML. Prevalence of sporadic vestibular schwannoma: reconciling temporal bone, radiologic, and population-based studies. *Otol Neurotol*. 2019;40(3):384-90.

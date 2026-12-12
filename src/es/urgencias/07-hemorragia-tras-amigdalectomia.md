@@ -40,10 +40,10 @@ Muchas hemorragias graves vienen precedidas por un **sangrado centinela**: unas 
 ## Cuánto afecta
 
 - La **guía de amigdalectomía infantil de la AAO-HNS (actualización de 2019)** recoge tasas de hemorragia **primaria del 0,2 al 2,2 %** y **secundaria del 0,1 al 3 %**, e insta a cada cirujano a registrar sus propias cifras al menos una vez al año.
-- La **auditoría nacional prospectiva de amigdalectomía** de Inglaterra e Irlanda del Norte (Royal College of Surgeons, 2005), con más de 33.000 pacientes, encontró una hemorragia posoperatoria global en torno al **3-4 %** y una reintervención en quirófano cercana al **1 %**, con más sangrado con las técnicas «calientes» (diatermia, coblación) que con la disección fría.
+- La **auditoría nacional prospectiva de amigdalectomía** de Inglaterra e Irlanda del Norte (Royal College of Surgeons, 2005), con más de 33.000 pacientes, encontró una hemorragia posoperatoria global del **3,5 %** (0,6 % primaria y 3 % secundaria; Lowe y colaboradores, 2007), con más sangrado con las técnicas «calientes» (diatermia, coblación) que con la disección fría.
 - Los **adultos** sangran aproximadamente el doble que los niños, y los hombres más que las mujeres.
 - La **amigdalotomía** (extirpación parcial, intracapsular), cada vez más usada en niños con apnea del sueño, se asocia en registros nacionales como el sueco a menos hemorragias que la amigdalectomía completa.
-- La **muerte** por hemorragia es excepcional (del orden de 1 por varias decenas de miles de operaciones en las series europeas), pero es la principal causa de mortalidad de esta cirugía.
+- La **muerte** por hemorragia es excepcional, pero es la principal causa de mortalidad de esta cirugía.
 
 La amigdalectomía es una de las operaciones más frecuentes en niños en España y en el Reino Unido; sus indicaciones actuales se explican en [¿cuándo hay que operar las amígdalas?](../../preguntas-frecuentes/cuando-hay-que-operar-las-amigdalas/) y en [guías de faringoamigdalitis y amigdalectomía](../../guias/guias-de-faringoamigdalitis-y-amigdalectomia/).
 
@@ -100,7 +100,7 @@ En urgencias, el equipo:
 
 - **Reanimación**: oxígeno, sueros, transfusión si la pérdida es grande; corregir la coagulación si está alterada.
 - **Medidas locales** en el adulto colaborador o el sangrado leve: enjuagues con agua fría o con agua oxigenada diluida, retirada del coágulo, presión con una gasa empapada en vasoconstrictor (adrenalina diluida) y **cauterización con nitrato de plata** con anestesia local.
-- **Ácido tranexámico**: se usa por vía intravenosa, oral, tópica o nebulizada para tratar el sangrado activo según los protocolos de cada hospital. Las revisiones de 2024 y 2025 sobre su uso **profiláctico** durante la operación muestran resultados poco concluyentes, sin un beneficio claro en niños. Ver [ácido tranexámico en la epistaxis y la cirugía ORL](../../farmacos/acido-tranexamico-en-la-epistaxis-y-la-cirugia-orl/).
+- **Ácido tranexámico**: se usa por vía intravenosa, oral, tópica o nebulizada para tratar el sangrado activo según los protocolos de cada hospital. Las revisiones de 2024 y 2025 sobre su uso **profiláctico** durante la operación muestran resultados poco concluyentes: el metaanálisis de Smaily y Cherfane (10 ensayos) halló una reducción no significativa de la hemorragia (riesgo relativo 0,62; IC 95 % 0,35-1,10), y en niños las pruebas siguen siendo escasas para recomendarlo de rutina. Ver [ácido tranexámico en la epistaxis y la cirugía ORL](../../farmacos/acido-tranexamico-en-la-epistaxis-y-la-cirugia-orl/).
 - **Quirófano** si el sangrado no cede, es abundante o recidiva, o en niños (en los que no se pueden hacer maniobras en la consulta): bajo anestesia general con **inducción de secuencia rápida** (el estómago está lleno de sangre y el paciente puede estar hipovolémico), por un anestesista experto; el cirujano cauteriza, liga o sutura los pilares.
 - **Casos excepcionales**: embolización por radiología intervencionista o ligadura de la arteria carótida externa si el sangrado no se controla o hay un seudoaneurisma.
 - **Antibióticos**: no reducen la hemorragia; la guía de la AAO-HNS desaconseja usarlos de rutina tras la amigdalectomía.
@@ -126,7 +126,7 @@ El médico, la pediatra y la enfermera de familia, y la enfermería de cirugía 
 
 ## Seguimiento y pronóstico
 
-La mayoría de las hemorragias son leves y ceden con observación o medidas locales; entre un cuarto y un tercio de los pacientes ingresados por sangrado necesitan volver a quirófano según las series. Tras una hemorragia controlada, el pronóstico es excelente y la cicatrización termina en 2-3 semanas. Los pacientes y familias deben conocer los signos de alarma hasta que la garganta esté curada. Si los sangrados se repiten o son inexplicados, se estudia la coagulación.
+La mayoría de las hemorragias son leves y ceden con observación o medidas locales; una parte de los pacientes ingresados por sangrado necesita volver a quirófano. Tras una hemorragia controlada, el pronóstico es excelente y la cicatrización termina en 2-3 semanas. Los pacientes y familias deben conocer los signos de alarma hasta que la garganta esté curada. Si los sangrados se repiten o son inexplicados, se estudia la coagulación.
 
 **Señales de alarma**: llama al **112** si hay **sangre roja continua**, **dificultad para respirar**, **mareo o desmayo**, **palidez intensa** o un niño **adormilado o con respiración rápida**. Acude a urgencias el mismo día ante cualquier sangrado, aunque haya parado, o ante vómitos oscuros.
 
@@ -149,11 +149,11 @@ La mayoría de las hemorragias son leves y ceden con observación o medidas loca
 ## Fuentes
 
 1. Mitchell RB, et al. Clinical practice guideline: tonsillectomy in children (update). *Otolaryngol Head Neck Surg*. 2019;160(1 Suppl):S1-S42.
-2. Royal College of Surgeons of England. *National Prospective Tonsillectomy Audit: final report of an audit carried out in England and Northern Ireland between July 2003 and September 2004*. Londres: RCS; 2005.
+2. Royal College of Surgeons of England. *National Prospective Tonsillectomy Audit: final report of an audit carried out in England and Northern Ireland between July 2003 and September 2004*. Londres: RCS; 2005. Resultados publicados en: Lowe D, van der Meulen J, Cromwell D, et al. Key messages from the National Prospective Tonsillectomy Audit. *Laryngoscope*. 2007;117(4):717-24.
 3. Lewis SR, et al. Nonsteroidal anti-inflammatory drugs and perioperative bleeding in paediatric tonsillectomy. *Cochrane Database Syst Rev*. 2013;(7):CD003591.
 4. Wilson JA, et al. Tonsillectomy versus conservative management for adults with recurrent acute tonsillitis in the UK (NATTINA): a multicentre, open-label, randomised controlled trial. *Lancet*. 2023;401(10393):2051-9.
-5. Smaily H, et al. Prophylactic tranexamic acid in tonsillectomy: a systematic review and meta-analysis of randomized controlled trials. *Otolaryngol Head Neck Surg*. 2024.
-6. The efficacy of tranexamic acid in pediatric tonsillectomy: a systematic review and meta-analysis (ensayos aleatorizados hasta junio de 2024). 2025.
+5. Smaily H, Cherfane P. The utility and safety of prophylactic tranexamic acid in tonsillectomy: a systematic review and meta-analysis. *Otolaryngol Head Neck Surg*. 2025;172(1). doi:10.1002/ohn.973.
+6. Almotairi, et al. The efficacy of tranexamic acid in pediatric tonsillectomy: a systematic review and meta-analysis. *Cureus*. 2025. doi:10.7759/cureus.92834.
 7. ENT UK. [Post-tonsillectomy haemorrhage: guidance and patient information](https://www.entuk.org/).
 8. NICE. [Tonsillectomy using electrosurgery (interventional procedures guidance IPG150)](https://www.nice.org.uk/guidance/ipg150). 2005.
 9. Sociedad Española de Otorrinolaringología y Cirugía de Cabeza y Cuello (SEORL-CCC). [Información para pacientes: amigdalectomía](https://seorl.net/).

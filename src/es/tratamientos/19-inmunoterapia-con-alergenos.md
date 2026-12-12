@@ -79,10 +79,10 @@ En España, con una gran variedad de pólenes (gramíneas, olivo, cupresáceas, 
 ## Eficacia
 
 - **Revisiones Cochrane:** tanto la vía subcutánea (Calderón y colaboradores, 2007) como la sublingual (Radulovic y colaboradores, 2010) reducen de forma significativa los síntomas y la necesidad de medicación frente a placebo en la rinitis alérgica estacional.
-- **Ensayos con comprimidos sublinguales** de gramíneas, ácaros, abedul y ambrosía: mejoras de la puntuación combinada de síntomas y medicación frente a placebo que, por lo general, superan el umbral del 20 % que exigen las agencias reguladoras europeas. En la alergia a ácaros, el ensayo de Demoly y colaboradores (*J Allergy Clin Immunol*, 2016) confirmó el beneficio en rinitis perenne.
+- **Ensayos con comprimidos sublinguales** de gramíneas, ácaros, abedul y ambrosía: mejoras de la puntuación combinada de síntomas y medicación frente a placebo que, por lo general, superan el 20 % de mejoría frente a placebo que suele tomarse como umbral de relevancia clínica. En la alergia a ácaros, el ensayo de Demoly y colaboradores (*J Allergy Clin Immunol*, 2016) confirmó el beneficio en rinitis perenne.
 - **Efecto duradero:** Durham y colaboradores (*N Engl J Med*, 1999) mostraron que 3-4 años de SCIT de gramíneas mantenían el beneficio **al menos 3 años después** de suspenderla. El ensayo **GRASS** (Scadding y colaboradores, *JAMA*, 2017) demostró que **2 años no bastan**: un año después de terminar, el efecto ya no difería del placebo, lo que respalda la duración de 3 años.
 - **Prevención del asma:** el estudio **PAT** con SCIT en niños con rinitis por pólenes observó menos asma a los 10 años. El ensayo **GAP** (Valovirta y colaboradores, *J Allergy Clin Immunol*, 2018), con comprimidos de gramíneas en niños de 5 a 12 años durante 3 años, no alcanzó su objetivo principal (tiempo hasta el diagnóstico de asma), pero redujo el riesgo de síntomas de asma y de uso de medicación para el asma. El estudio de vida real **REACT** (Fritzsching y colaboradores, *Lancet Regional Health Europe*, 2022), con decenas de miles de pacientes alemanes, asoció la inmunoterapia a menos medicación para la rinitis y el asma y a menos agudizaciones de asma durante años.
-- **Revisión reciente:** Durham y Shamji (*Nature Reviews Immunology*, 2023) resumen los mecanismos de tolerancia y los biomarcadores en estudio, y la revisión de las guías **ARIA 2024-2025** mantiene la inmunoterapia como opción para pacientes seleccionados con rinitis alérgica no controlada.
+- **Revisión reciente:** Durham y Shamji (*Nature Reviews Immunology*, 2023) resumen los mecanismos de tolerancia y los biomarcadores en estudio; las guías de la **EAACI** (2018) y las vías asistenciales de **ARIA** para la inmunoterapia (2019) la mantienen como opción para pacientes seleccionados con rinitis alérgica no controlada.
 
 En la práctica, quien completa el tratamiento suele notar una mejoría progresiva desde la primera o segunda estación, con menos días de síntomas y menos fármacos. No todos responden: si tras 1-2 años no hay mejoría clara, se revisa el diagnóstico y la indicación.
 
@@ -139,16 +139,15 @@ En España la inmunoterapia la indica y supervisa, sobre todo, el **alergólogo*
 
 1. Roberts G, Pfaar O, Akdis CA, et al. EAACI Guidelines on Allergen Immunotherapy: allergic rhinoconjunctivitis. *Allergy*. 2018;73:765-98.
 2. Bousquet J, Pfaar O, Togias A, et al. 2019 ARIA care pathways for allergen immunotherapy. *Allergy*. 2019;74:2087-102.
-3. Sousa-Pinto B, Vieira RJ, Bognanni A, et al. Allergic Rhinitis and its Impact on Asthma (ARIA) guidelines: 2024-2025 revision. *J Allergy Clin Immunol*. 2025.
-4. Durham SR, Shamji MH. Allergen immunotherapy: past, present and future. *Nat Rev Immunol*. 2023;23:317-28.
-5. Durham SR, Walker SM, Varga EM, et al. Long-term clinical efficacy of grass-pollen immunotherapy. *N Engl J Med*. 1999;341:468-75.
-6. Scadding GW, Calderon MA, Shamji MH, et al. Effect of 2 years of treatment with sublingual grass pollen immunotherapy on nasal response to allergen challenge at 3 years among patients with moderate to severe seasonal allergic rhinitis: the GRASS randomized clinical trial. *JAMA*. 2017;317:615-25.
-7. Valovirta E, Petersen TH, Piotrowska T, et al. Results from the 5-year SQ grass sublingual immunotherapy tablet asthma prevention (GAP) trial in children with grass pollen allergy. *J Allergy Clin Immunol*. 2018;141:529-38.
-8. Fritzsching B, Contoli M, Porsbjerg C, et al. Long-term real-world effectiveness of allergy immunotherapy in patients with allergic rhinitis and asthma: results from the REACT study, a retrospective cohort study. *Lancet Reg Health Eur*. 2022;13:100275.
-9. Demoly P, Emminger W, Rehm D, Backer V, Tommerup L, Kleine-Tebbe J. Effective treatment of house dust mite-induced allergic rhinitis with 2 doses of the SQ HDM SLIT-tablet: results from a randomized, double-blind, placebo-controlled phase III trial. *J Allergy Clin Immunol*. 2016;137:444-51.
-10. Calderon MA, Alves B, Jacobson M, Hurwitz B, Sheikh A, Durham S. Allergen injection immunotherapy for seasonal allergic rhinitis. *Cochrane Database Syst Rev*. 2007;(1):CD001936.
-11. Radulovic S, Calderon MA, Wilson D, Durham S. Sublingual immunotherapy for allergic rhinitis. *Cochrane Database Syst Rev*. 2010;(12):CD002893.
-12. Jacobsen L, Niggemann B, Dreborg S, et al. Specific immunotherapy has long-term preventive effect of seasonal and perennial asthma: 10-year follow-up on the PAT study. *Allergy*. 2007;62:943-8.
-13. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention](https://ginasthma.org/reports/). Actualización vigente.
+3. Durham SR, Shamji MH. Allergen immunotherapy: past, present and future. *Nat Rev Immunol*. 2023;23(5):317-28. doi:10.1038/s41577-022-00786-1.
+4. Durham SR, Walker SM, Varga EM, et al. Long-term clinical efficacy of grass-pollen immunotherapy. *N Engl J Med*. 1999;341:468-75.
+5. Scadding GW, Calderon MA, Shamji MH, et al. Effect of 2 years of treatment with sublingual grass pollen immunotherapy on nasal response to allergen challenge at 3 years among patients with moderate to severe seasonal allergic rhinitis: the GRASS randomized clinical trial. *JAMA*. 2017;317:615-25.
+6. Valovirta E, Petersen TH, Piotrowska T, et al. Results from the 5-year SQ grass sublingual immunotherapy tablet asthma prevention (GAP) trial in children with grass pollen allergy. *J Allergy Clin Immunol*. 2018;141:529-38.
+7. Fritzsching B, Contoli M, Porsbjerg C, et al. Long-term real-world effectiveness of allergy immunotherapy in patients with allergic rhinitis and asthma: results from the REACT study, a retrospective cohort study. *Lancet Reg Health Eur*. 2022;13:100275.
+8. Demoly P, Emminger W, Rehm D, Backer V, Tommerup L, Kleine-Tebbe J. Effective treatment of house dust mite-induced allergic rhinitis with 2 doses of the SQ HDM SLIT-tablet: results from a randomized, double-blind, placebo-controlled phase III trial. *J Allergy Clin Immunol*. 2016;137:444-51.
+9. Calderon MA, Alves B, Jacobson M, Hurwitz B, Sheikh A, Durham S. Allergen injection immunotherapy for seasonal allergic rhinitis. *Cochrane Database Syst Rev*. 2007;(1):CD001936.
+10. Radulovic S, Calderon MA, Wilson D, Durham S. Sublingual immunotherapy for allergic rhinitis. *Cochrane Database Syst Rev*. 2010;(12):CD002893.
+11. Jacobsen L, Niggemann B, Dreborg S, et al. Specific immunotherapy has long-term preventive effect of seasonal and perennial asthma: 10-year follow-up on the PAT study. *Allergy*. 2007;62:943-8.
+12. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention](https://ginasthma.org/reports/). Actualización vigente.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

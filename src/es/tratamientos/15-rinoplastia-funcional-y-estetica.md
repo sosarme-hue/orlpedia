@@ -42,7 +42,7 @@ Muchas personas consultan por un motivo estético y, al explorarlas, tienen tamb
 - **Fotografías estandarizadas** y, a veces, simulación digital, dejando claro que es orientativa y no una promesa.
 - **Edad**: salvo indicación funcional o reconstructiva clara, se espera a que termine el crecimiento facial (en torno a los 15-16 años en chicas y 17-18 en chicos).
 
-La guía de la AAO-HNS sobre rinoplastia (Ishii y colaboradores, 2017), todavía la referencia principal sobre este tema, recomienda valorar en todos los candidatos la obstrucción nasal y las enfermedades que puedan modificar el resultado, preguntar por síntomas de trastorno dismórfico corporal, explicar de forma realista los resultados esperables y el tiempo de recuperación, y no prolongar de rutina los antibióticos después de la cirugía. Ver [guías de la AAO-HNS](../../guias/guias-de-la-aao-hns/).
+La guía de la AAO-HNS sobre rinoplastia (Ishii y colaboradores, 2017), todavía la referencia principal sobre este tema, recomienda valorar en todos los candidatos la obstrucción nasal y las enfermedades que puedan modificar el resultado, preguntar por síntomas de trastorno dismórfico corporal, y explicar de forma realista los resultados esperables y el tiempo de recuperación. Ver [guías de la AAO-HNS](../../guias/guias-de-la-aao-hns/).
 
 ## Técnicas
 
@@ -146,7 +146,7 @@ La rinoplastia o septorrinoplastia con **finalidad funcional, postraumática o r
 3. Carrie S, O'Hara J, Fouweather T, et al. Clinical effectiveness of septoplasty versus medical management for nasal airways obstruction (NAIROS). *BMJ*. 2023;383:e075445.
 4. Wise SK, Damask C, Roland LT, et al. International consensus statement on allergy and rhinology: allergic rhinitis – 2023. *Int Forum Allergy Rhinol*. 2023;13:293-859.
 5. Stewart MG, Witsell DL, Smith TL, et al. Development and validation of the Nasal Obstruction Symptom Evaluation (NOSE) scale. *Otolaryngol Head Neck Surg*. 2004;130:157-63.
-6. Han JK, Stringer SP, Rosenfeld RM, et al. Clinical consensus statement: septoplasty with or without inferior turbinate reduction. *Otolaryngol Head Neck Surg*. 2015;153:708-20.
+6. Han JK, Stringer SP, Rosenfeld RM, et al. Clinical consensus statement: septoplasty with or without inferior turbinate reduction. *Otolaryngol Head Neck Surg*. 2015;153(5):708-20.
 7. American Psychiatric Association. *Manual diagnóstico y estadístico de los trastornos mentales (DSM-5-TR)*. 2022.
 8. National Institute for Health and Care Excellence. [Obsessive-compulsive disorder and body dysmorphic disorder: treatment (CG31)](https://www.nice.org.uk/guidance/cg31). 2005.
 9. Flint PW, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7.ª ed. Elsevier; 2021.

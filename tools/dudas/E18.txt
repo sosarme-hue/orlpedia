@@ -1,49 +1,11 @@
-Lote E18 — datos no verificados del todo (12/12/2026)
+Lote E18 — revisión científica (12-12-2026)
 
-AVISO GENERAL: el cupo de búsquedas web del turno estaba agotado al empezar este lote (límite compartido entre agentes). No pude hacer NINGUNA búsqueda de verificación; todas las fichas se han redactado con conocimiento previo. Conviene revisar especialmente volúmenes, páginas y cifras exactas de las referencias que se listan abajo.
+Corregido: Boscolo-Rizzo (ref. genérica sustituida por JAMA Otolaryngol Head Neck Surg 2024;150(1):79-81 y cifras a 2-3 años añadidas en ES/EN); Yan 2023 (n.º 6); NoPAC (Ann Emerg Med 2021;77(6):631-40, revista confirmada); INTEGRATE (J Laryngol Otol 2017;131(12):1131-41 confirmada); Basheeth 2015 (4.º autor corregido: Shandilya M, no «Munish S»; 125(12):2677-84).
 
-69 Pérdida de olfato tras infecciones víricas
-- Whitcroft KL et al. Position paper on olfactory dysfunction: 2023 (Rhinology 2023;61 Suppl 33:1-108): existencia segura; paginación de memoria.
-- Hummel 2017 (Rhinology 54 Suppl 26): volumen de memoria (el suplemento se publicó con fecha 2016/2017).
-- Tan BKJ et al. BMJ 2022;378:e069503: cifras (18 estudios, 3.699 pacientes, 74 % a 30 días, 96 % a 180 días, 5,6 % persistente) de memoria; comprobar.
-- O'Byrne L et al. Cochrane 2022, CD013876: número y año de memoria; puede existir una actualización posterior.
-- Desiato 2021 (~22 % de disfunción olfativa medida): cifra de memoria, en el texto puse «alrededor del 20 %».
-- OLFACAT (Mullol 2012, BMJ Open): «uno de cada cinco» de memoria (recuerdo ~19,4 %).
-- Rango 10-40 % de causa posvírica en consultas especializadas: rango aproximado de series clásicas.
-- Reden 2006 (mejoría en un tercio a dos tercios en 1-3 años): formulación aproximada.
-- Yan CH et al. 2023 PRP (Int Forum Allergy Rhinol 13:989-97): volumen/páginas de memoria.
-- Boscolo-Rizzo: cito de forma genérica (estudios de 2 y 3 años, 2023-2024) sin título ni volumen porque no pude verificarlos.
-- Teofilina intranasal (fase 2 sin beneficio claro) y vitamina A (ensayo en curso): de memoria.
-- Fifth Sense (charity británica) mencionada en la versión inglesa sin enlace.
+Comprobado sin cambios: Cochrane CD013876 (última versión 2022, pub3, sin actualización posterior localizada); guías internacionales de THH 2020 (Faughnan, Ann Intern Med) siguen siendo las vigentes (no consta 3.ª edición); teofilina intranasal (SCENT2, fase 2, resultado no concluyente: coincide con el texto); Tan BMJ 2022 (18 estudios, 3.699 pacientes, 5,6 % persistente).
 
-70 Epistaxis
-- 60 % de prevalencia en la vida y 6 % que consulta (AAO-HNS 2020): cifras clásicas citadas en la guía.
-- Pallin 2005: «1 de cada 200 visitas a urgencias» (≈0,46 %) de memoria.
-- INTEGRATE, Epistaxis 2016 (J Laryngol Otol 2017;131:1131-41): referencia de memoria, comprobar volumen y páginas.
-- NoPAC: lo cito en Ann Emerg Med 2021;77:631-40; no estoy seguro de la revista exacta (podría ser Emerg Med J). Comprobar.
-- Joseph J et al. Cochrane 2018 CD004328 (ácido tranexámico): de memoria.
-- Qureshi & Burton Cochrane 2012 CD004461: de memoria.
-- Seikaly H. NEJM 2021;384:944-51: de memoria.
-- No encontré (sin búsqueda) fuentes de epistaxis general de 2023-2026; las únicas de ese periodo son relacionadas (pomalidomida en THH, NEJM 2024). URL de NICE CKS epistaxis sin comprobar.
-- Versión inglesa: Naseptin contiene aceite de cacahuete (arachis); dato conocido, no verificado en la ficha técnica actual.
-- No hay cifras españolas nacionales; se dice así.
-
-71 Telangiectasia hemorrágica hereditaria
-- Guía de referencia: «Second International Guidelines» (Faughnan 2020, Ann Intern Med 173:989-1001). No pude comprobar si existe ya una actualización posterior (tercera/cuarta edición); revisar.
-- Pomalidomida PATH-HHT: NEJM 2024;391:1015-27 de memoria (volumen/páginas y lista de autores a verificar). No di cifras del efecto.
-- InHIBIT-Bleeding (Haematologica 2021;106:2161-9): páginas de memoria.
-- Boyer 2015 (escleroterapia, IFAR 5:435-40) y Hoag 2010 (ESS, Laryngoscope 120:838-43): de memoria.
-- Frecuencias de MAV (pulmón 30-50 %, cerebro ~10 %, hígado 40-70 % en imagen, sangrado digestivo 25-30 %) y rendimiento genético 85-90 %: rangos aproximados de la literatura.
-- Prevalencia 1/5.000-8.000; estimación de afectados en España (varios miles) y Reino Unido (8.000-13.000) calculada a partir de esa prevalencia, no de registros.
-- Asociación HHT España y HHTUK citadas sin URL (no comprobadas). URL de VASCERN y Orphanet genéricas.
-- Pazopanib «en estudio»: no verifiqué el estado actual de sus ensayos.
-
-72 Fractura nasal
-- 40-50 % de las fracturas faciales y «una de las fracturas más frecuentes del esqueleto»: cifras habituales en la literatura, sin fuente concreta verificada.
-- Stranc & Robertson 1979 (Ann Plast Surg 2:468-74), Al-Moraissi & Ellis 2015 (J Oral Maxillofac Surg 73:606-15), Kelley 2010 (Semin Plast Surg), Basheeth 2015 (Laryngoscope 125:2677-84): referencias de memoria; Basheeth en particular conviene comprobarla.
-- Plazo de reducción (1-2 semanas en adultos, antes en niños) y revisión a 5-7 días: práctica estándar (ENT UK); no comprobé el documento concreto de ENT UK.
-- Proporción de deformidad residual tras reducción cerrada («puede alcanzar un tercio»): rango amplio de series, formulado de forma prudente.
-- NICE NG232 (2023) existe; uso solo para criterios de traumatismo craneal.
-- Fuentes de 2023-2026: solo NICE NG232 y Whitcroft 2023 (olfato tras traumatismo).
-
-[Revisión 12-12-2026] Verificación NO realizada: el cupo compartido de búsquedas web del turno estaba agotado desde la primera búsqueda y PubMed/NCBI no es accesible desde la sesión. Corregido: nada. Todo lo anterior sigue pendiente.
+Queda pendiente (cupo de búsquedas agotado, 28/28; bmj.com, core.ac.uk y PubMed no accesibles por WebFetch):
+69: cifras de Tan de recuperación a 30 días (74 %) y 180 días (96 %); paginación de Whitcroft 2023 y Hummel 2017; Desiato (~22 %); OLFACAT (~19,4 %); rango 10-40 % posvírico; Reden 2006 (formulación aproximada); vitamina A intranasal (ensayo en curso).
+70: 60 %/6 % (AAO-HNS 2020); Pallin 1/200; Joseph 2018, Qureshi 2012, Seikaly 2021 (citas de memoria, coherentes); URL NICE CKS; Naseptin y cacahuete (EN).
+71: PATH-HHT (NEJM 2024;391:1015-27) volumen/páginas; InHIBIT, Boyer 2015, Hoag 2010 paginación; frecuencias de MAV y prevalencias; pazopanib; URLs de asociaciones.
+72: 40-50 % de fracturas faciales; Stranc 1979, Al-Moraissi 2015, Kelley 2010 (de memoria); plazos ENT UK; deformidad residual.

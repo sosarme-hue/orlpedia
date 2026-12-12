@@ -116,7 +116,7 @@ El tratamiento depende **por completo del tipo**; por eso es tan importante el d
 
 ### Sinusitis fúngica invasiva aguda
 
-Es una **urgencia médica y quirúrgica** que requiere un equipo multidisciplinar (ORL, enfermedades infecciosas, hematología o endocrinología, oftalmología, neurocirugía y cuidados intensivos). Las guías internacionales (ECMM y MSG para la mucormicosis, 2019; IDSA y ESCMID-ECMM-ERS para la aspergilosis) coinciden en tres pilares:
+Es una **urgencia médica y quirúrgica** que requiere un equipo multidisciplinar (ORL, enfermedades infecciosas, hematología o endocrinología, oftalmología, neurocirugía y cuidados intensivos). Las guías internacionales (ECMM y MSG para la mucormicosis, 2019; IDSA y ESCMID-ECMM-ERS para la aspergilosis) y el consenso multidisciplinar sobre la sinusitis fúngica invasiva aguda (Roland y colaboradores, *Int Forum Allergy Rhinol*, 2023) coinciden en tres pilares:
 
 1. **Corregir la causa de la inmunodepresión**: controlar la glucemia y la cetoacidosis, reducir o retirar corticoides e inmunosupresores cuando sea posible, y tratar la neutropenia.
 2. **Cirugía urgente y repetida** para retirar todo el tejido necrótico (por vía endoscópica o abierta), que puede incluir el paladar, el maxilar o incluso el contenido de la órbita si está invadido.
@@ -186,5 +186,6 @@ El médico de familia sospecha una forma no invasiva ante una **sinusitis unilat
 10. World Health Organization. [WHO fungal priority pathogens list to guide research, development and public health action](https://www.who.int/publications/i/item/9789240060241). Ginebra: OMS; 2022.
 11. Turner JH, Soudry E, Nayak JV, Hwang PH. Survival outcomes in acute invasive fungal sinusitis: a systematic review and quantitative synthesis of published evidence. *Laryngoscope*. 2013;123(5):1112-8.
 12. Grosjean P, Weber R. Fungus balls of the paranasal sinuses: a review. *Eur Arch Otorhinolaryngol*. 2007;264(5):461-70.
+13. Roland LT, Humphreys IM, Le CH, et al. Diagnosis, prognosticators, and management of acute invasive fungal rhinosinusitis: multidisciplinary consensus statement and evidence-based review with recommendations. *Int Forum Allergy Rhinol*. 2023;13(9):1615-714.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

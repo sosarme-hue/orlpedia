@@ -57,7 +57,7 @@ Before the vaccine, **Hib** caused almost all childhood epiglottitis, an emergen
 
 - **Rubella:** infection in pregnancy causes **congenital rubella syndrome**, whose most frequent consequence is sensorineural hearing loss, together with cataracts and heart defects. Universal vaccination has almost eliminated it in Europe.
 - **Mumps:** besides inflammation of the parotid glands (see [sialadenitis and mumps](../../enfermedades/sialadenitis-y-parotiditis/)), it can cause **sudden sensorineural hearing loss, almost always in one ear and often permanent**. Spain and the UK have had outbreaks among vaccinated teenagers and young adults, because the mumps component is less protective and wanes over the years; even so, vaccinated people have fewer complications.
-- **Measles:** otitis media is its most frequent complication and can leave deafness. In 2024 the WHO European Region recorded the highest number of measles cases in more than two decades, because of pockets of unvaccinated people.
+- **Measles:** otitis media is its most frequent complication and can leave deafness. In 2024 the WHO European Region recorded about 127,000 measles cases, the highest figure since 1997, because of pockets of unvaccinated people (WHO Europe and UNICEF, 2025).
 
 ### Influenza and ear infections
 
@@ -67,7 +67,7 @@ Flu predisposes children to otitis media. The Cochrane review of influenza vacci
 
 - **Recurrent respiratory papillomatosis** is caused by HPV 6 and 11, both included in the 9-valent vaccine. In its juvenile form, it is acquired at birth from a mother with genital warts; the papillomas grow in the larynx, cause hoarseness and obstruction and require repeated surgery. In **Australia**, which has vaccinated since 2007, the incidence of the juvenile form fell sharply in less than a decade (Novakovic and colleagues, *Journal of Infectious Diseases*, 2018).
 - **HPV 16** causes most oropharyngeal cancers in high-income countries. In young adults in the United States, vaccination was associated with a reduction of nearly 90% in oral infection with vaccine types (Chaturvedi and colleagues, *Journal of Clinical Oncology*, 2018). Because the cancer appears decades after infection, the effect on tumours will take time to show, but reducing infection is the necessary first step.
-- In the **UK**, girls and boys have been vaccinated since 2019, and the programme moved to a **single-dose schedule** in 2023. In **Spain**, girls have been vaccinated at age 12 since 2007-2008 and **boys since 2023**, with catch-up for some cohorts and risk groups. WHO has accepted single-dose schedules since 2022. Exact schedules depend on each country's current programme.
+- In the **UK**, girls and boys have been vaccinated since 2019, and the programme moved to a **single-dose schedule** in 2023. In **Spain**, girls have been vaccinated at age 12 since 2007-2008 and **boys since 2023**, with catch-up for some cohorts and risk groups; since the 2025 schedule, routine vaccination at 12 is a **single dose** (immunocompromised people and other risk groups follow their own schedules). WHO has accepted single-dose schedules since 2022. Exact schedules depend on each country's current programme.
 
 ### Meningitis, deafness and cochlear implants
 
@@ -88,7 +88,7 @@ The varicella-zoster virus can reactivate in the geniculate ganglion and cause *
 
 ## Vaccines and hearing: what is not true
 
-- **"Vaccines cause sudden deafness."** Large population studies carried out after the COVID-19 vaccination campaign have not shown a clear increase in [sudden hearing loss](../../enfermedades/hipoacusia-subita/) attributable to the vaccine. Any sudden hearing loss, vaccinated or not, should be assessed within hours or a few days.
+- **"Vaccines cause sudden deafness."** After COVID-19 vaccination, an analysis of the US vaccine safety reporting system found no more [sudden hearing loss](../../enfermedades/hipoacusia-subita/) than expected (Formeister and colleagues, 2022), and a large Israeli cohort found at most a very small excess in absolute terms (Yanir and colleagues, 2022); the benefit of vaccination far outweighs that possible risk. Any sudden hearing loss, vaccinated or not, should be assessed within hours or a few days.
 - **"The HPV vaccine is only for girls."** False: it also protects males against cancers of the oropharynx, anus and penis, and it reduces circulation of the virus.
 - **"If my child has had the pneumococcal vaccine, they won't get ear infections."** False: the vaccine reduces severe disease and some ear infections, but colds and other bacteria still cause them.
 - **"Catching measles or mumps strengthens the immune system."** False: their complications (deafness, encephalitis, pneumonia) are far more serious than the side effects of the vaccine.
@@ -131,5 +131,7 @@ The **practice nurse and health visitor** are at the centre of vaccination: they
 13. WHO Regional Office for Europe and UNICEF. Statement on measles cases in the European Region in 2024. Copenhagen; 2025.
 14. Lal H, Cunningham AL, Godeaux O, et al. Efficacy of an adjuvanted herpes zoster subunit vaccine in older adults (ZOE-50). *N Engl J Med*. 2015;372(22):2087-2096.
 15. Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP). *Calendario de vacunaciones de la AEP* (current edition).
+16. Formeister EJ, Wu MJ, Chari DA, et al. Assessment of sudden sensorineural hearing loss after COVID-19 vaccination. *JAMA Otolaryngol Head Neck Surg*. 2022;148(4):307-315.
+17. Yanir Y, Doweck I, Shibli R, et al. Association between the BNT162b2 messenger RNA COVID-19 vaccine and the risk of sudden sensorineural hearing loss. *JAMA Otolaryngol Head Neck Surg*. 2022;148(4):299-306.
 
 *Sources reviewed in December 2026.*

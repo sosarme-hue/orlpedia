@@ -49,7 +49,7 @@ En la consulta se recoge la historia típica del **«cólico salival»** (hincha
 
 ### Cómo se clasifican las obstrucciones
 
-La **European Salivary Gland Society** propuso la **clasificación LSD**, que describe por separado tres componentes vistos en la endoscopia: **L** (litiasis: tamaño, movilidad y si el cálculo está enclavado), **S** (estenosis: número y extensión) y **D** (dilatación del conducto). Sirve para elegir la técnica y comparar resultados entre centros. De forma práctica:
+El grupo de Marchal (European Sialendoscopy Training Centre, 2008) propuso la **clasificación LSD**, que describe por separado tres componentes vistos en la endoscopia: **L** (litiasis: tamaño, movilidad y si el cálculo está enclavado), **S** (estenosis: número y extensión) y **D** (dilatación del conducto). Sirve para elegir la técnica y comparar resultados entre centros. De forma práctica:
 
 | Hallazgo | Tratamiento habitual |
 |---|---|
@@ -72,8 +72,9 @@ La duración va de 20-30 minutos en una exploración sencilla a más de una hora
 
 ## Eficacia
 
-- Una revisión sistemática con metaanálisis de **Strychowsky y colaboradores** (*Archives of Otolaryngology–Head & Neck Surgery*, 2012) concluyó que la sialendoscopia, sola o combinada, es **eficaz y segura** para la enfermedad obstructiva, con alivio de los síntomas en la gran mayoría de los pacientes y **conservación de la glándula en más del 90 %**.
-- En la serie multicéntrica de **Iro y colaboradores** (*The Laryngoscope*, 2009), con **4.691 pacientes** con cálculos tratados con técnicas mínimamente invasivas (sialendoscopia, litotricia y cirugía transoral), alrededor de **8 de cada 10 quedaron libres de cálculos** y fue necesario extirpar la glándula en **menos del 5 %**.
+- Una revisión sistemática con metaanálisis de **Strychowsky y colaboradores** (*Archives of Otolaryngology–Head & Neck Surgery*, 2012) concluyó que la sialendoscopia, sola o combinada, es **eficaz y segura** para la enfermedad obstructiva, con un éxito combinado del **86 %** con la sialendoscopia sola y del **93 %** cuando se asocia a cirugía, y con muy pocas extirpaciones de la glándula.
+- En la serie multicéntrica de **Iro y colaboradores** (*The Laryngoscope*, 2009), con **4.691 pacientes** con cálculos tratados con técnicas mínimamente invasivas (sialendoscopia, litotricia y cirugía transoral), el **80,5 %** quedaron libres de cálculos (y otro 16,7 % con eliminación parcial) y fue necesario extirpar la glándula en solo el **2,9 %**.
+- Un metaanálisis más reciente (*Oral Diseases*, 2024), con 91 estudios y más de 8.200 pacientes, situó el éxito global en torno al **81 %**: cerca del 90 % en los cálculos, alrededor del 56 % en las estenosis y del 67 % en la parotiditis recurrente juvenil. Casi todos los estudios eran observacionales y retrospectivos.
 - Los mejores resultados se obtienen con **cálculos pequeños y móviles**; en cálculos grandes o enclavados, los abordajes combinados alcanzan también tasas de éxito altas.
 - En las **estenosis**, la mejoría es frecuente pero menos completa, y pueden necesitarse varias sesiones. En la **parotiditis recurrente juvenil** y la **sialadenitis por yodo radiactivo**, la mayoría de los pacientes tienen menos episodios tras el procedimiento, aunque las series son pequeñas y sin grupo control.
 - Una glándula submandibular que se conserva tras retirar el cálculo **recupera su función** en la mayoría de los casos, según los estudios con gammagrafía salival y ecografía.
@@ -149,5 +150,8 @@ La sialendoscopia se realiza en servicios de ORL y de cirugía oral y maxilofaci
 6. Flint PW, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7.ª ed. Elsevier; 2021.
 7. Watkinson JC, Clarke RW (eds.). *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8.ª ed. CRC Press; 2018.
 8. Sociedad Española de Otorrinolaringología y Cirugía de Cabeza y Cuello. [Comisión de Cabeza y Cuello y Base de Cráneo](https://seorl.net/).
+9. Success rate of sialendoscopy: a systematic review and meta-analysis. *Oral Dis*. 2024;30(4):1843-60.
+10. Marchal F, et al. Salivary stones and stenosis: a comprehensive classification. *Rev Stomatol Chir Maxillofac*. 2008;109(4):233-6.
+11. National Institute for Health and Care Excellence. [Therapeutic sialendoscopy (HTG140; publicada en 2007 como IPG218)](https://www.nice.org.uk/guidance/htg140).
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

@@ -70,7 +70,7 @@ La revisión **Cochrane** de los fármacos de venta libre para la tos aguda (Smi
 
 ### Descongestionantes
 
-Los descongestionantes **tópicos** (oximetazolina, xilometazolina) alivian la nariz tapada, pero **no más de 5-7 días** por el riesgo de [rinitis medicamentosa](../../enfermedades/rinitis-medicamentosa/) (ver [descongestionantes nasales](../descongestionantes-nasales/)). Los **orales** (pseudoefedrina, fenilefrina) suben la tensión arterial y pueden causar insomnio y palpitaciones. En **septiembre de 2023**, un comité asesor de la **FDA** concluyó que la **fenilefrina oral**, presente en muchos antigripales, **no es eficaz** como descongestionante a las dosis comercializadas, y en noviembre de 2024 la FDA propuso retirarla de los productos de venta libre en Estados Unidos. En Europa, la EMA revisó en 2023-2024 los riesgos cardiovasculares y neurológicos raros (síndrome de encefalopatía posterior reversible y vasoconstricción cerebral) de la **pseudoefedrina** y reforzó las advertencias.
+Los descongestionantes **tópicos** (oximetazolina, xilometazolina) alivian la nariz tapada, pero **no más de 5-7 días** por el riesgo de [rinitis medicamentosa](../../enfermedades/rinitis-medicamentosa/) (ver [descongestionantes nasales](../descongestionantes-nasales/)). Los **orales** (pseudoefedrina, fenilefrina) suben la tensión arterial y pueden causar insomnio y palpitaciones. En **septiembre de 2023**, un comité asesor de la **FDA** concluyó que la **fenilefrina oral**, presente en muchos antigripales, **no es eficaz** como descongestionante a las dosis comercializadas, y en noviembre de 2024 la FDA propuso retirarla de los productos de venta libre en Estados Unidos (por falta de eficacia, no por seguridad; la fenilefrina en espray nasal no está afectada). En Europa, la EMA revisó en 2023-2024 los riesgos cardiovasculares y neurológicos raros (síndrome de encefalopatía posterior reversible y vasoconstricción cerebral) de la **pseudoefedrina** y reforzó las advertencias.
 
 ## La tos crónica: buscar la causa, no tapar el síntoma
 
@@ -129,7 +129,7 @@ Muchos antitusivos y mucolíticos son medicamentos sin receta o de venta en farm
 11. Ryan NM, Birring SS, Gibson PG. Gabapentin for refractory chronic cough: a randomised, double-blind, placebo-controlled trial. *Lancet*. 2012;380:1583-9.
 12. Gibson P, et al. Treatment of unexplained chronic cough: CHEST guideline and expert panel report. *Chest*. 2016;149:27-44.
 13. European Medicines Agency. [Lyfnua (gefapixant): EPAR](https://www.ema.europa.eu/en/medicines/human/EPAR/lyfnua). 2023.
-14. U.S. Food and Drug Administration. Proposed order to remove oral phenylephrine as an active ingredient in over-the-counter nasal decongestant products. Noviembre de 2024.
+14. U.S. Food and Drug Administration. [FDA proposes ending use of oral phenylephrine as OTC monograph nasal decongestant active ingredient after extensive review](https://www.fda.gov/news-events/press-announcements/fda-proposes-ending-use-oral-phenylephrine-otc-monograph-nasal-decongestant-active-ingredient-after). Noviembre de 2024.
 15. Agencia Española de Medicamentos y Productos Sanitarios. Codeína: restricciones de uso como antitusígeno en pediatría. Nota informativa de seguridad. 2015.
 
 *Fuentes revisadas en diciembre de 2026.*

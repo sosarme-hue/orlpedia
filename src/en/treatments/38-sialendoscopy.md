@@ -49,7 +49,7 @@ In clinic, the doctor takes the typical history of **"salivary colic"** (painful
 
 ### How obstructions are classified
 
-The **European Salivary Gland Society** proposed the **LSD classification**, which separately describes three components seen at endoscopy: **L** (lithiasis: size, mobility and whether the stone is impacted), **S** (stenosis: number and extent) and **D** (duct dilatation). It helps choose the technique and compare results between centres. In practice:
+Marchal's group (European Sialendoscopy Training Centre, 2008) proposed the **LSD classification**, which separately describes three components seen at endoscopy: **L** (lithiasis: size, mobility and whether the stone is impacted), **S** (stenosis: number and extent) and **D** (duct dilatation). It helps choose the technique and compare results between centres. In practice:
 
 | Finding | Usual treatment |
 |---|---|
@@ -72,8 +72,9 @@ It takes from 20-30 minutes for a simple examination to more than an hour for co
 
 ## How well it works
 
-- A systematic review and meta-analysis by **Strychowsky and colleagues** (*Archives of Otolaryngology–Head & Neck Surgery*, 2012) concluded that sialendoscopy, alone or combined, is **effective and safe** for obstructive disease, relieving symptoms in the great majority of patients and **preserving the gland in more than 90%**.
-- In the multicentre series by **Iro and colleagues** (*The Laryngoscope*, 2009), of **4,691 patients** with stones treated with minimally invasive techniques (sialendoscopy, lithotripsy and transoral surgery), about **8 in 10 became stone-free** and gland removal was needed in **fewer than 5%**.
+- A systematic review and meta-analysis by **Strychowsky and colleagues** (*Archives of Otolaryngology–Head & Neck Surgery*, 2012) concluded that sialendoscopy, alone or combined, is **effective and safe** for obstructive disease, with a pooled success rate of **86%** for sialendoscopy alone and **93%** when combined with surgery, and very few gland removals.
+- In the multicentre series by **Iro and colleagues** (*The Laryngoscope*, 2009), of **4,691 patients** with stones treated with minimally invasive techniques (sialendoscopy, lithotripsy and transoral surgery), **80.5%** became stone-free (with partial clearance in another 16.7%) and gland removal was needed in only **2.9%**.
+- A more recent meta-analysis (*Oral Diseases*, 2024) of 91 studies and more than 8,200 patients put overall success at about **81%**: close to 90% for stones, about 56% for strictures and 67% for juvenile recurrent parotitis. Almost all the studies were observational and retrospective.
 - Results are best with **small, mobile stones**; for large or impacted stones, combined approaches also achieve high success rates.
 - For **strictures**, improvement is common but less complete, and several sessions may be needed. In **juvenile recurrent parotitis** and **radioactive iodine sialadenitis**, most patients have fewer episodes afterwards, although series are small and uncontrolled.
 - A submandibular gland preserved after stone removal **recovers function** in most cases, according to studies using salivary scintigraphy and ultrasound.
@@ -149,5 +150,8 @@ In Spain, sialendoscopy is performed by ENT and oral and maxillofacial surgery d
 6. Flint PW, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Elsevier; 2021.
 7. Watkinson JC, Clarke RW (eds.). *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8th ed. CRC Press; 2018.
 8. Spanish Society of Otorhinolaryngology and Head and Neck Surgery (SEORL-CCC). [Head and Neck and Skull Base Committee](https://seorl.net/).
+9. Success rate of sialendoscopy: a systematic review and meta-analysis. *Oral Dis*. 2024;30(4):1843-60.
+10. Marchal F, et al. Salivary stones and stenosis: a comprehensive classification. *Rev Stomatol Chir Maxillofac*. 2008;109(4):233-6.
+11. National Institute for Health and Care Excellence. [Therapeutic sialendoscopy (HTG140; first published in 2007 as IPG218)](https://www.nice.org.uk/guidance/htg140).
 
 *Sources reviewed and updated in December 2026.*

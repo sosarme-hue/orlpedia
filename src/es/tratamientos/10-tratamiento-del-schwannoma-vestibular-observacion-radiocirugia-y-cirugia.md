@@ -60,7 +60,7 @@ La **radiocirugía** administra una dosis alta y muy precisa de radiación en **
 - Riesgos raros: hidrocefalia, empeoramiento del equilibrio y, de forma excepcional, transformación maligna o tumores inducidos por la radiación (riesgo estimado muy inferior a 1 por 1.000).
 - Indicada en tumores **pequeños o medianos** (en general hasta unos 2,5-3 cm en el ángulo) que crecen, y en personas con riesgo quirúrgico alto.
 
-**El ensayo V-REX.** Dhayalan y colaboradores (*JAMA*, 2023) publicaron el primer ensayo aleatorizado que comparó la radiocirugía inmediata con la observación en unos **100 pacientes** noruegos con tumores pequeños o medianos de diagnóstico reciente. A los 4 años, la radiocirugía consiguió un **menor volumen tumoral** que la observación, sin diferencias claras en la audición entre ambos grupos; una parte importante de los pacientes del grupo de observación acabó necesitando tratamiento por crecimiento. El estudio apoya ofrecer radiocirugía precoz a quienes la prefieran, pero no convierte la observación en una mala opción: hay que hablar con cada paciente sobre su riesgo de crecimiento y sus prioridades.
+**El ensayo V-REX.** Dhayalan y colaboradores (*JAMA*, 2023) publicaron el primer ensayo aleatorizado que comparó la radiocirugía inmediata con la observación en **100 pacientes** noruegos con un tumor de diagnóstico reciente de menos de 2 cm. A los 4 años, la radiocirugía consiguió un **menor volumen tumoral** que la observación (el resultado principal), sin diferencias en casi ninguno de los resultados secundarios, incluida la audición; en el grupo de observación, el **42 %** recibió radiocirugía por crecimiento y algo más de la mitad siguió sin tratamiento. El estudio apoya ofrecer radiocirugía precoz a quienes la prefieran, pero no convierte la observación en una mala opción: hay que hablar con cada paciente sobre su riesgo de crecimiento y sus prioridades.
 
 ### 3. Microcirugía
 
@@ -134,9 +134,9 @@ El médico de familia es a menudo quien detecta la **asimetría auditiva**. Las 
 ## Fuentes
 
 1. Goldbrunner R, Weller M, Regis J, et al. EANO guideline on the diagnosis and treatment of vestibular schwannoma. *Neuro Oncol*. 2020;22(1):31-45.
-2. Dhayalan D, Tveiten ØV, Finnkirk M, et al. Upfront radiosurgery vs a wait-and-scan approach for small- or medium-sized vestibular schwannoma: the V-REX randomized clinical trial. *JAMA*. 2023;330(5):421-31.
+2. Dhayalan D, Tveiten ØV, Finnkirk M, et al. Upfront radiosurgery vs a wait-and-scan approach for small- or medium-sized vestibular schwannoma: the V-REX randomized clinical trial. *JAMA*. 2023;330(5):421-31. doi:10.1001/jama.2023.12222.
 3. Carlson ML, Link MJ. Vestibular schwannomas. *N Engl J Med*. 2021;384(14):1335-48.
-4. Congress of Neurological Surgeons. Guidelines on the management of patients with vestibular schwannoma. *Neurosurgery*. 2018;82(2).
+4. Congress of Neurological Surgeons. Systematic review and evidence-based guidelines on the management of patients with vestibular schwannomas. *Neurosurgery*. 2018;82(2):E32-4.
 5. Stangerup SE, Caye-Thomasen P, Tos M, Thomsen J. The natural history of vestibular schwannoma. *Otol Neurotol*. 2006;27(4):547-52.
 6. Marinelli JP, Lohse CM, Carlson ML. Incidence of vestibular schwannoma over the past half-century: a population-based study of Olmsted County, Minnesota. *Otolaryngol Head Neck Surg*. 2018;159(4):717-23.
 7. Marinelli JP, Lohse CM, Carlson ML. Prevalence of sporadic vestibular schwannoma: reconciling temporal bone, radiologic, and population-based studies. *Otol Neurotol*. 2019;40(3):384-90.

@@ -25,7 +25,7 @@ The reference treatment for symptomatic moderate or severe OSA is **CPAP**, whic
 
 ## Indications and who is a candidate
 
-The **American Academy of Sleep Medicine (AASM)** guideline on surgical referral (Kent and colleagues, 2021) recommends **offering assessment by a sleep surgeon** to adults with OSA and a body mass index (BMI) below 40 kg/m² who **cannot tolerate or will not accept CPAP**, and referring those with a BMI of 35 or more who cannot use positive pressure for **bariatric surgery**. It also suggests considering surgery when an anatomical obstruction gets in the way of CPAP. The **international consensus document on OSA** (Mediano and colleagues, *Arch Bronconeumol*, 2022), coordinated from Spain, takes the same line: surgery is an option for selected patients, decided by a multidisciplinary sleep unit. In the UK, NICE NG202 (2021) places surgery after CPAP and oral devices, and NICE has issued interventional procedures guidance on hypoglossal nerve stimulation (IPG598).
+The **American Academy of Sleep Medicine (AASM)** guideline on surgical referral (Kent and colleagues, 2021) recommends **offering assessment by a sleep surgeon** to adults with OSA and a body mass index (BMI) below 40 kg/m² who **cannot tolerate or will not accept CPAP**, and referring those with a BMI of 35 or more who cannot use positive pressure for **bariatric surgery**. It also suggests considering surgery when an anatomical obstruction gets in the way of CPAP. The **international consensus document on OSA** (Mediano and colleagues, *Arch Bronconeumol*, 2022), coordinated from Spain, takes the same line: surgery is an option for selected patients, decided by a multidisciplinary sleep unit. In the UK, NICE NG202 (2021) places surgery after CPAP and oral devices, and NICE has issued interventional procedures guidance on hypoglossal nerve stimulation (IPG598, 2017; now HTG455): the evidence was judged limited in quantity and quality, so it should only be used with special arrangements for clinical governance, consent and audit or research.
 
 Before surgery is considered:
 
@@ -84,7 +84,7 @@ The **hypoglossal nerve** (cranial nerve XII) moves the tongue; its medial branc
 2. A **generator** (similar to a pacemaker) under the skin of the chest.
 3. In the most widely used system, a **breathing sensor** between the ribs that detects inspiration so that stimulation is synchronised.
 
-The patient **switches it on at bedtime** with a remote and off on waking; it is activated about 4 weeks after the operation and adjusted during a titration sleep study. Other systems use **bilateral** stimulation with an external battery worn under the chin at night (the Genio system, CE-marked in Europe). Recent developments are covered in [hypoglossal nerve stimulation and new drugs for apnoea](../../novedades/estimulacion-del-hipogloso-y-nuevos-farmacos-para-la-apnea/).
+The patient **switches it on at bedtime** with a remote and off on waking; it is activated about 4 weeks after the operation and adjusted during a titration sleep study. Other systems use **bilateral** stimulation with an external battery worn under the chin at night (the Genio system, CE-marked in Europe and approved by the FDA in 2025 for an AHI of 15 to 65, on the basis of the DREAM study). Recent developments are covered in [hypoglossal nerve stimulation and new drugs for apnoea](../../novedades/estimulacion-del-hipogloso-y-nuevos-farmacos-para-la-apnea/).
 
 Usual candidacy criteria (they vary with the device, country and funding): **moderate or severe** OSA (AHI roughly between 15 and 65-100 events/hour), **failure of or intolerance to CPAP**, BMI generally **≤ 32-35 kg/m²** (in 2023 the FDA raised the limit to 40 for the Inspire system), **central apnoeas below 25%** of the total and **no complete concentric collapse** of the velum on DISE. In the United States it is also approved in adolescents with **Down syndrome** and OSA persisting after adenotonsillectomy.
 
@@ -95,7 +95,7 @@ Usual candidacy criteria (they vary with the device, country and funding): **mod
 | Nasal surgery alone | Little effect on AHI; lower CPAP pressure and better adherence | Useful as an add-on |
 | Tonsillectomy in adults with large tonsils | Large AHI reductions in observational series | The best pharyngeal indication in adults |
 | Unselected classic UPPP | Success around 40% (Sher, 1996) | Now largely abandoned |
-| Multilevel surgery (palate + tongue) | AHI −17.6 vs −1.5 events/h with medical management at 6 months (SAMS, 2020) | Better sleepiness and quality of life |
+| Multilevel surgery (palate + tongue) | AHI 47.9 to 20.8 vs 45.3 to 34.5 events/h with medical management at 6 months; adjusted difference −17.6 (SAMS, 2020) | Better sleepiness and quality of life |
 | Hypoglossal nerve stimulation | AHI from 29.3 to 9.0 at 12 months, median reduction 68% (STAR, 2014); success maintained in most at 5 years (Woodson, 2018) | Average use of about 5-6 hours a night in registries |
 | Maxillomandibular advancement | Success ~85%, cure ~38% (Zaghi, 2016) | The most effective, and the most invasive |
 | CPAP (reference) | Normalises the AHI in almost all users | Adherence is the problem |
@@ -157,14 +157,14 @@ As well as CPAP and mandibular advancement devices, **weight loss** is fundament
 2. Mediano O, González Mangado N, Montserrat JM, et al. Documento internacional de consenso sobre apnea obstructiva del sueño. *Arch Bronconeumol*. 2022;58:52-68.
 3. Strollo PJ Jr, Soose RJ, Maurer JT, et al. Upper-airway stimulation for obstructive sleep apnea (STAR). *N Engl J Med*. 2014;370:139-49.
 4. Woodson BT, Strohl KP, Soose RJ, et al. Upper airway stimulation for obstructive sleep apnea: 5-year outcomes. *Otolaryngol Head Neck Surg*. 2018;159:194-202.
-5. MacKay S, Carney AS, Catcheside PG, et al. Effect of multilevel upper airway surgery vs medical management on the apnea-hypopnea index and patient-reported daytime sleepiness among patients with moderate or severe obstructive sleep apnea: the SAMS randomized clinical trial. *JAMA*. 2020;324:1168-79.
+5. MacKay S, Carney AS, Catcheside PG, et al. Effect of multilevel upper airway surgery vs medical management on the apnea-hypopnea index and patient-reported daytime sleepiness among patients with moderate or severe obstructive sleep apnea: the SAMS randomized clinical trial. *JAMA*. 2020;324:1168-79. doi:10.1001/jama.2020.14265
 6. Zaghi S, Holty JE, Certal V, et al. Maxillomandibular advancement for treatment of obstructive sleep apnea: a meta-analysis. *JAMA Otolaryngol Head Neck Surg*. 2016;142:58-66.
 7. Sher AE, Schechtman KB, Piccirillo JF. The efficacy of surgical modifications of the upper airway in adults with obstructive sleep apnea syndrome. *Sleep*. 1996;19:156-77.
 8. Kezirian EJ, Hohenhorst W, de Vries N. Drug-induced sleep endoscopy: the VOTE classification. *Eur Arch Otorhinolaryngol*. 2011;268:1233-6.
 9. Malhotra A, Grunstein RR, Fietze I, et al. Tirzepatide for the treatment of obstructive sleep apnea and obesity (SURMOUNT-OSA). *N Engl J Med*. 2024;391:1193-205.
-10. National Institute for Health and Care Excellence. [Hypoglossal nerve stimulation for moderate to severe obstructive sleep apnoea (IPG598)](https://www.nice.org.uk/guidance/ipg598). 2017.
+10. National Institute for Health and Care Excellence. [Hypoglossal nerve stimulation for moderate to severe obstructive sleep apnoea (IPG598, now HTG455)](https://www.nice.org.uk/guidance/htg455). 2017.
 11. National Institute for Health and Care Excellence. [Obstructive sleep apnoea/hypopnoea syndrome and obesity hypoventilation syndrome in over 16s (NG202)](https://www.nice.org.uk/guidance/ng202). 2021.
-12. U.S. Food and Drug Administration. Inspire Upper Airway Stimulation, PMA P130008 and supplements (2023 expansion of indications). [accessdata.fda.gov](https://www.accessdata.fda.gov/).
+12. U.S. Food and Drug Administration. Inspire Upper Airway Stimulation, PMA P130008 and supplements (2023 expansion of indications). [P130008/S090](https://www.fda.gov/medical-devices/recently-approved-devices/inspire-upper-airway-stimulation-p130008s090).
 13. Camacho M, Certal V, Abdullatif J, et al. Myofunctional therapy to treat obstructive sleep apnea: a systematic review and meta-analysis. *Sleep*. 2015;38:669-75.
 14. Flint PW, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Elsevier; 2021.
 

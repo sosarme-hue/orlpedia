@@ -79,7 +79,7 @@ The current trend in polyposis with type 2 inflammation (eosinophilic, with asth
 
 | Study or guideline | Main result |
 |---|---|
-| **English national audit** (Hopkins and colleagues, 2006; long-term follow-up 2009), more than 3,000 patients | Major improvement in SNOT-22 at 3 months, sustained at 3 and 5 years; greatest benefit in polyposis; about 1 in 5 patients with polyps needed further surgery by 5 years |
+| **English national audit** (Hopkins and colleagues, 2006; long-term follow-up 2009), 3,128 patients | Major improvement in SNOT-22 at 3 months, sustained at 3 and 5 years; greatest benefit in polyposis; about 1 in 5 patients with polyps (20.6% of responders) needed further surgery by 5 years |
 | **DeConde and colleagues** (*Laryngoscope*, 2017) | Polyp recurrence of about 40% at 18 months after surgery, higher in patients with asthma, N-ERD or previous surgery |
 | **EPOS 2020** | Surgery is effective in chronic rhinosinusitis that does not respond to adequate medical treatment; it must always be followed by topical treatment |
 | **AAO-HNS adult sinusitis guideline update** (Payne and colleagues, 2025) | Keeps surgery as an option after appropriate medical treatment and emphasises shared decision-making |
@@ -170,11 +170,11 @@ In Spain, endoscopic sinus surgery is performed in virtually all hospital ENT de
 4. Orlandi RR, Kingdom TT, Smith TL, et al. International consensus statement on allergy and rhinology: rhinosinusitis 2021 (ICAR-RS-2021). *Int Forum Allergy Rhinol*. 2021;11:213-739.
 5. Rudmik L, Soler ZM, Hopkins C, et al. Defining appropriateness criteria for endoscopic sinus surgery during management of uncomplicated adult chronic rhinosinusitis: a RAND/UCLA appropriateness study. *Int Forum Allergy Rhinol*. 2016;6:557-67.
 6. Hopkins C, Browne JP, Slack R, et al. The national comparative audit of surgery for nasal polyposis and chronic rhinosinusitis. *Clin Otolaryngol*. 2006;31:390-8.
-7. Hopkins C, Slack R, Lund V, et al. Long-term outcomes from the English national comparative audit of surgery for nasal polyposis and chronic rhinosinusitis. *Laryngoscope*. 2009;119:2459-65.
+7. Hopkins C, Slack R, Lund V, et al. Long-term outcomes from the English national comparative audit of surgery for nasal polyposis and chronic rhinosinusitis. *Laryngoscope*. 2009;119(12):2459-65.
 8. DeConde AS, Mace JC, Levy JM, et al. Prevalence of polyp recurrence after endoscopic sinus surgery for chronic rhinosinusitis with nasal polyposis. *Laryngoscope*. 2017;127:550-5.
 9. Ramakrishnan VR, Kingdom TT, Nayak JV, Hwang PH, Orlandi RR. Nationwide incidence of major complications in endoscopic sinus surgery. *Int Forum Allergy Rhinol*. 2012;2:34-9.
 10. Bachert C, Han JK, Desrosiers M, et al. Efficacy and safety of dupilumab in patients with severe chronic rhinosinusitis with nasal polyps (LIBERTY NP SINUS-24 and LIBERTY NP SINUS-52). *Lancet*. 2019;394:1638-50.
-11. Alobid I, et al. Spanish consensus on the management of chronic rhinosinusitis with nasal polyps (POLINA 2.0). *J Investig Allergol Clin Immunol*. 2023.
+11. Alobid I, Colás C, Castillo JA, et al. Spanish consensus on the management of chronic rhinosinusitis with nasal polyps (POLIposis NAsal/POLINA 2.0). *J Investig Allergol Clin Immunol*. 2023;33(5):317-31.
 12. Stammberger H. Endoscopic endonasal surgery: concepts in treatment of recurring rhinosinusitis. *Otolaryngol Head Neck Surg*. 1986;94:143-56.
 13. National Institute for Health and Care Excellence. [Chronic rhinosinusitis: technology appraisals and interventional procedures guidance](https://www.nice.org.uk/).
 

@@ -32,6 +32,7 @@ rel: enfermedades/apnea-obstructiva-del-sueno-en-el-adulto, enfermedades/apnea-o
 | Guideline on non-CPAP therapies for OSA | ERS | 2021 | Mandibular advancement, positional therapy, hypoglossal nerve stimulation, surgery, medicines |
 | ICSD-3-TR (International Classification of Sleep Disorders) | AASM | 2023 | Diagnostic criteria |
 | Scoring manual, version 3 | AASM | 2023 | Definitions of apnoea and hypopnoea |
+| *Management of OSA in medically hospitalized adults* | AASM | 2025 | Screening and treatment of OSA during hospital admission (conditional recommendations) |
 | Diagnosis and management of childhood OSA | AAP | 2012 | Children and adolescents |
 | Statement on OSA in children aged 2-18 years | ERS | 2016 | Diagnosis and stepwise treatment in children |
 | Clinical practice guideline: tonsillectomy in children (update) | AAO-HNS | 2019 | Pre-operative polysomnography and surgery in children with sleep-disordered breathing |
@@ -85,7 +86,7 @@ An important new feature of the Spanish consensus is that **severity should not 
 | Hypoglossal nerve stimulation | Moderate to severe OSA, CPAP intolerance, no complete concentric palatal collapse on sleep endoscopy | In the STAR trial (NEJM, 2014) the median AHI fell by 68% at 12 months. Conditional recommendation (ERS 2021) |
 | Maxillomandibular advancement | Severe OSA with skeletal abnormality, selected cases | Highly effective, but major surgery |
 | Bariatric surgery | Obesity with BMI ≥ 35 and CPAP intolerance | Conditional referral (AASM 2021) |
-| Weight-loss medicines | OSA with obesity | Tirzepatide (SURMOUNT-OSA, NEJM 2024) lowered the AHI by about 25-29 events per hour versus about 5 with placebo; the FDA approved it for this indication in December 2024 |
+| Weight-loss medicines | OSA with obesity | Tirzepatide (SURMOUNT-OSA, NEJM 2024) lowered the AHI by about 25-29 events per hour versus about 5 with placebo; the FDA approved it for this indication in December 2024; in 2024 the EMA concluded that this benefit is already covered by its obesity indication and added the data to the product information, without a separate indication |
 
 Surgical options are described in [sleep apnoea surgery and hypoglossal nerve stimulation](../../tratamientos/cirugia-de-la-apnea-del-sueno-y-estimulacion-del-hipogloso/), and medicines under investigation in [new drugs for sleep apnoea](../../novedades/estimulacion-del-hipogloso-y-nuevos-farmacos-para-la-apnea/).
 
@@ -121,7 +122,7 @@ The GP suspects apnoea, asks the bed partner, scores the Epworth and STOP-Bang, 
 - **Definition**: the Spanish consensus and ICSD-3-TR accept a diagnosis with an AHI of 15 or more without symptoms, but the Spanish consensus insists on individualising severity using hypoxaemia and clinical impact; NICE grades by AHI and symptoms.
 - **Tests**: NICE accepts **pulse oximetry** if polygraphy is not available; the AASM does not recommend it as a diagnostic test.
 - **CPAP in mild apnoea**: NICE and the Spanish consensus consider it if symptoms affect daily life; the AASM recommends it mainly when there is sleepiness or poor quality of life.
-- **Hypoglossal nerve stimulation**: approved in the USA since 2014; NICE (IPG598, 2017) restricts it to special arrangements because evidence is limited, and in Spain its availability is very limited.
+- **Hypoglossal nerve stimulation**: approved in the USA since 2014; NICE (IPG598, 2017, now listed as HTG455) restricts it to special arrangements for clinical governance, consent and audit or research because evidence is limited, and in Spain its availability is very limited.
 
 ## Common mistakes
 
@@ -152,5 +153,7 @@ The GP suspects apnoea, asks the bed partner, scores the Epworth and STOP-Bang, 
 17. Sánchez-de-la-Torre M, Gracia-Lavedan E, Benítez ID, et al. Adherence to CPAP treatment and the risk of recurrent cardiovascular events: a meta-analysis. *JAMA*. 2023;330(13):1255-1265.
 18. De Vito A, Carrasco Llatas M, Ravesloot MJ, et al. European position paper on drug-induced sleep endoscopy: 2017 update. *Clin Otolaryngol*. 2018;43(6):1541-1552.
 19. Commission Directive 2014/85/EU and Spanish Royal Decree 1055/2014 of 12 December (General Driver Regulations); DVLA guidance on excessive sleepiness and driving.
+20. American Academy of Sleep Medicine. Management of obstructive sleep apnea in medically hospitalized adults: an American Academy of Sleep Medicine clinical practice guideline. *J Clin Sleep Med*. 2025;21(12):2193-2203.
+21. European Medicines Agency. [Questions and answers on the outcome of assessment for the use of Mounjaro in the treatment of obstructive sleep apnoea](https://www.ema.europa.eu/en/documents/medicine-qa/questions-answers-outcome-assessment-use-mounjaro-treatment-obstructive-sleep-apnoea_en.pdf). Amsterdam: EMA; 2024.
 
 *Sources reviewed in December 2026.*

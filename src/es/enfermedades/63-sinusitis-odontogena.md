@@ -26,7 +26,7 @@ La **sinusitis odontógena** es la inflamación del seno maxilar causada por un 
 2. **Los gérmenes son los de la boca**: flora mixta con predominio de **anaerobios** (como *Prevotella*, *Fusobacterium* o *Peptostreptococcus*) y estreptococos orales, lo que explica el **mal olor** y que algunos antibióticos habituales en la sinusitis fallen.
 3. **No se cura si no se trata el diente**: mientras persista la fuente, el seno se reinfecta.
 
-En 2021, un grupo internacional de otorrinolaringólogos, odontólogos, cirujanos maxilofaciales y radiólogos publicó el primer **consenso multidisciplinar para su diagnóstico** (Craig y colaboradores, *Int Forum Allergy Rhinol*), seguido en 2024 de un consenso sobre su tratamiento.
+En 2021, un grupo internacional de otorrinolaringólogos, odontólogos, cirujanos maxilofaciales y radiólogos publicó el primer **consenso multidisciplinar internacional para su diagnóstico** (Craig y colaboradores, *Int Forum Allergy Rhinol*); un año antes, en 2020, un grupo multidisciplinar coordinado por el mismo autor había publicado un consenso sobre su tratamiento.
 
 ## Cuánto afecta
 
@@ -119,7 +119,7 @@ El principio clave es que **hay que tratar las dos partes del problema**: la fue
 | Fístula oroantral con sinusitis | Limpiar el seno (endoscopia nasal) y cerrar la fístula, en el mismo tiempo o en dos tiempos |
 | Complicación orbitaria o intracraneal | **Urgente**: antibiótico intravenoso, imagen y cirugía según el caso |
 
-Con el tratamiento combinado, las series publicadas describen **tasas de resolución muy altas**, en general superiores al 90 %. Algunas series observan que una parte de las personas mejora con la cirugía endoscópica aunque el diente aún no se haya tratado, pero la mayoría de los expertos insiste en no dejar sin tratar una fuente dental demostrada.
+Con el tratamiento combinado, las series publicadas describen **tasas de resolución muy altas**, en general superiores al 90 % (Craig, Saibene y Felisati, *Otolaryngologic Clinics of North America*, 2024). Algunas series observan que una parte de las personas mejora con la cirugía endoscópica aunque el diente aún no se haya tratado, pero la mayoría de los expertos insiste en no dejar sin tratar una fuente dental demostrada.
 
 ## Qué se hace en atención primaria y cuándo derivar
 
@@ -171,7 +171,7 @@ Las complicaciones son raras, pero las sinusitis de origen dental, por su flora 
 ## Fuentes
 
 1. Craig JR, Poetker DM, Aksoy U, et al. Diagnosing odontogenic sinusitis: an international multidisciplinary consensus statement. *Int Forum Allergy Rhinol*. 2021;11(8):1235-48.
-2. Craig JR, et al. Management of odontogenic sinusitis: multidisciplinary consensus statement. *Int Forum Allergy Rhinol*. 2024.
+2. Craig JR, Tataryn RW, Aghaloo TL, et al. Management of odontogenic sinusitis: multidisciplinary consensus statement. *Int Forum Allergy Rhinol*. 2020;10(7):901-12.
 3. Fokkens WJ, Lund VJ, Hopkins C, et al. European Position Paper on Rhinosinusitis and Nasal Polyps 2020 (EPOS 2020). *Rhinology*. 2020;58(Suppl S29):1-464.
 4. Payne SC, et al. Clinical practice guideline: adult sinusitis update. *Otolaryngol Head Neck Surg*. 2025;173(Suppl 1):S1-S56.
 5. Little RE, Long CM, Loehrl TA, Poetker DM. Odontogenic sinusitis: a review of the current literature. *Laryngoscope Investig Otolaryngol*. 2018;3(2):110-4.
@@ -180,5 +180,6 @@ Las complicaciones son raras, pero las sinusitis de origen dental, por su flora 
 8. Saibene AM, Collurà F, Pipolo C, et al. Odontogenic rhinosinusitis and sinonasal complications of dental disease or treatment: prospective validation of a classification and treatment protocol. *Eur Arch Otorhinolaryngol*. 2019;276(2):401-6.
 9. Orlandi RR, Kingdom TT, Smith TL, et al. International consensus statement on allergy and rhinology: rhinosinusitis 2021 (ICAR-RS-2021). *Int Forum Allergy Rhinol*. 2021;11(3):213-739.
 10. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: centro de información de medicamentos](https://cima.aemps.es/). Consultado en diciembre de 2026.
+11. Craig JR, Saibene AM, Felisati G. Sinusitis management in odontogenic sinusitis. *Otolaryngol Clin North Am*. 2024.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

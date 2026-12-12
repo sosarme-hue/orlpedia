@@ -53,7 +53,7 @@ The combination of **paracetamol and an NSAID** relieves pain better than either
 
 ### Metamizole
 
-Metamizole (dipyrone) is widely used in Spain and other European countries, both in hospital and on discharge; it is not licensed in the UK. It is a potent painkiller but can cause **agranulocytosis** (loss of the white cells that fight infection), rare but potentially fatal. The Spanish **AEMPS** issued safety notes (2018) advising use for the shortest possible time, avoiding it in people with previous blood reactions and watching for symptoms such as **fever, severe sore throat or mouth ulcers**. This is a trap in ENT surgery: after tonsillectomy, sore throat and fever can be mistaken for the first signs of agranulocytosis. Anyone with high fever or general deterioration on metamizole should seek advice and have a blood count. The **EMA** reviewed this risk in 2024 and kept the medicine on the market with strengthened warnings.
+Metamizole (dipyrone) is widely used in Spain and other European countries, both in hospital and on discharge; it is not licensed in the UK. It is a potent painkiller but can cause **agranulocytosis** (loss of the white cells that fight infection), rare but potentially fatal. The Spanish **AEMPS** issued safety notes (2018) advising use for the shortest possible time, avoiding it in people with previous blood reactions and watching for symptoms such as **fever, severe sore throat or mouth ulcers**. This is a trap in ENT surgery: after tonsillectomy, sore throat and fever can be mistaken for the first signs of agranulocytosis. Anyone with high fever or general deterioration on metamizole should seek advice and have a blood count. The **EMA** reviewed this risk in 2024 (CMDh position, September 2024): it concluded that the benefits still outweigh the risks in the authorised indications and strengthened the product information to help detect agranulocytosis earlier.
 
 ### Steroids
 
@@ -120,8 +120,8 @@ Paracetamol, ibuprofen, metamizole and dexamethasone are authorised by the Spani
 8. Wilson JA, et al. Tonsillectomy versus conservative management for adults with recurrent acute tonsillitis in the UK (NATTINA): a multicentre, open-label, randomised controlled trial. *Lancet*. 2023;401:2051-9.
 9. European Medicines Agency. Restrictions on use of codeine for pain relief in children: CMDh endorses PRAC recommendation. 2013.
 10. U.S. Food and Drug Administration. [FDA Drug Safety Communication: FDA restricts use of prescription codeine pain and cough medicines and tramadol pain medicines in children](https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-restricts-use-prescription-codeine-pain-and-cough-medicines-and). 2017.
-11. Agencia Española de Medicamentos y Productos Sanitarios. Metamizol y riesgo de agranulocitosis (safety note). 2018.
-12. European Medicines Agency. Metamizole-containing medicinal products: referral (risk of agranulocytosis). 2024.
+11. Agencia Española de Medicamentos y Productos Sanitarios. [Metamizol y riesgo de agranulocitosis](https://www.aemps.gob.es/informa/metamizol-y-riesgo-de-agranulocitosis/) (safety note). 2018.
+12. European Medicines Agency. [Metamizole-containing medicinal products: referral](https://www.ema.europa.eu/en/medicines/human/referrals/metamizole-containing-medicinal-products-0) (risk of agranulocytosis; CMDh position of 18 September 2024).
 13. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: summaries of product characteristics for paracetamol, ibuprofen, metamizole, dexamethasone and codeine](https://cima.aemps.es/). Accessed December 2026.
 
 *Sources reviewed in December 2026.*

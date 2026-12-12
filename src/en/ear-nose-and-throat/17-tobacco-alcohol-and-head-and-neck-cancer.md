@@ -35,7 +35,7 @@ Each site has its own page: [oral cavity cancer](../../enfermedades/cancer-de-ca
 
 - Altogether, head and neck cancers account for roughly **900,000 cases and more than 450,000 deaths a year** worldwide, with the heaviest burden in South and South-East Asia (chewing tobacco and betel) and in Central and Eastern Europe (tobacco and alcohol).
 - In **Europe** they are more common in men, although the gap is narrowing because women took up smoking later.
-- In **Spain**, estimates from the Spanish Network of Cancer Registries (REDECAN), compiled by the Spanish Society of Medical Oncology (SEOM), put cancers of the **oral cavity and pharynx** and of the **larynx** at around **11,000-12,000 new cases a year** combined. For decades Spain had one of the highest rates of laryngeal cancer in men in Europe, and it has fallen as male smoking has declined.
+- In **Spain**, estimates from the Spanish Network of Cancer Registries (REDECAN), compiled by the Spanish Society of Medical Oncology (SEOM), estimate about **7,600 new cancers of the oral cavity and pharynx** in 2024, plus several thousand **laryngeal** cancers each year (SEOM, *Las cifras del cáncer en España 2025*). For decades Spain had one of the highest rates of laryngeal cancer in men in Europe, and it has fallen as male smoking has declined.
 - In the **UK**, Cancer Research UK reports around 12,000-13,000 new head and neck cancers a year, and the incidence of oropharyngeal cancer has risen markedly over recent decades, largely because of HPV.
 - Most are diagnosed **from the age of 50-60**, except HPV-related oropharyngeal cancer, which affects somewhat younger people who often do not smoke.
 
@@ -47,7 +47,7 @@ Tobacco smoke contains **more than 70 recognised carcinogens**, including **toba
 
 - Risk rises with **amount** (cigarettes per day) and, above all, with **duration** (years of smoking). **Pack-years** combine the two.
 - **Cigars and pipes** are no safer: even if the smoke is not inhaled, it bathes the mouth and pharynx.
-- The **larynx** is especially sensitive to tobacco: more than 80-90% of laryngeal cancers occur in current or former smokers.
+- The **larynx** is especially sensitive to tobacco: the great majority of laryngeal cancers occur in current or former smokers (IARC, 2012).
 - **Second-hand smoke** is also associated with increased risk, smaller than that of active smoking.
 
 ### Alcohol
@@ -158,11 +158,11 @@ When the tumour is found early, surgery or radiotherapy alone is often enough an
 7. U.S. Department of Health and Human Services. *Alcohol and Cancer Risk: The U.S. Surgeon General's Advisory*. Washington, DC; 2025.
 8. Ministerio de Sanidad. *Límites de consumo de bajo riesgo de alcohol*. Madrid; 2020.
 9. UK Chief Medical Officers. *UK Chief Medical Officers' Low Risk Drinking Guidelines*. London: Department of Health; 2016.
-10. Sociedad Española de Oncología Médica (SEOM). *Las cifras del cáncer en España* (current edition, with REDECAN estimates).
+10. Sociedad Española de Oncología Médica (SEOM) and Spanish Network of Cancer Registries (REDECAN). *Las cifras del cáncer en España 2025*. Madrid: SEOM; 2025.
 11. National Institute for Health and Care Excellence. *Suspected cancer: recognition and referral* (NG12) and *Cancer of the upper aerodigestive tract: assessment and management in people aged 16 and over* (NG36). London: NICE (current versions).
 12. Machiels JP, René Leemans C, Golusinski W, et al. Squamous cell carcinoma of the oral cavity, larynx, oropharynx and hypopharynx: EHNS-ESMO-ESTRO Clinical Practice Guidelines. *Ann Oncol*. 2020;31(11):1462-1475.
 13. Sankaranarayanan R, Ramadas K, Thomas G, et al. Effect of screening on oral cancer mortality in Kerala, India: a cluster-randomised controlled trial. *Lancet*. 2005;365(9475):1927-1933.
-14. Lindson N, Butler AR, McRobbie H, et al. Electronic cigarettes for smoking cessation. *Cochrane Database Syst Rev* (living systematic review; current update). CD010216.
+14. Lindson N, et al. Electronic cigarettes for smoking cessation. *Cochrane Database Syst Rev*. 2025;(11):CD010216.pub10 (living systematic review with later updates; 2026 version: CD010216.pub11).
 15. Browman GP, Wong G, Hodson I, et al. Influence of cigarette smoking on the efficacy of radiation therapy in head and neck cancer. *N Engl J Med*. 1993;328(3):159-163.
 16. National Comprehensive Cancer Network. *NCCN Clinical Practice Guidelines in Oncology: Head and Neck Cancers* (current version).
 17. Cancer Research UK. Head and neck cancers statistics (current figures).

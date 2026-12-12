@@ -85,10 +85,10 @@ The laser can open the footplate with almost no contact, which in theory lowers 
 ## Effectiveness
 
 - The large prospective series by **Vincent and colleagues** (*Otology & Neurotology*, 2006), with **3,050 primary stapedotomies**, achieved a final air-bone gap of **10 dB or less in around 94%** of ears, with a dead-ear rate below 1%.
-- Series from different centres and recent reviews, such as that by Shrikrishna and Deepa (*Cureus*, 2025) on fenestra size and piston diameter, put closure of the gap to 10 dB or less at **75 to 95%**, depending on team experience, technique and how it is measured. 0.6 mm pistons seem to give slightly more low-frequency gain than 0.4 mm ones, with no difference at high frequencies.
+- Series from different centres and recent reviews, such as that by Shrikrishna and Deepa (*Cureus*, 2025) on fenestra size and piston diameter, report very variable rates of gap closure to 10 dB or less (between 57% and 89% of cases across the 11 studies in that review; over 90% in large series from highly experienced centres), depending on team experience, technique and how it is measured. Some studies find slightly greater gain with 0.6 mm pistons than with 0.4 mm ones, but the review found no clearly superior combination of fenestra size and piston.
 - The improvement usually lasts for **decades**, although bone conduction (cochlear reserve) may decline with age and with otosclerosis itself, as in any ear.
 - Many people also notice their [tinnitus](../../enfermedades/acufenos/) improves, although this is not guaranteed and in some it gets worse.
-- **Revision surgery** (for a displaced prosthesis, incus erosion, fibrosis or refixation) gives clearly poorer results than the first operation and carries more risk to the inner ear. A 2025 systematic review (*Frontiers in Audiology and Otology*) noted that when a first operation has failed, a hearing aid is a reasonable alternative to further surgery.
+- **Revision surgery** (for a displaced prosthesis, incus erosion, fibrosis or refixation) gives clearly poorer results than the first operation and carries more risk to the inner ear. When a first operation has failed, a hearing aid is a reasonable alternative to further surgery.
 
 **Surgeon experience** matters: higher-volume centres report higher success and lower complication rates. It is reasonable to ask how many of these operations the team performs each year.
 
@@ -160,15 +160,14 @@ Stapes surgery is part of the common portfolio of services of the Spanish Nation
 ## Sources
 
 1. Vincent R, Sperling NM, Oates J, Jindal M. Surgical findings and long-term hearing results in 3,050 stapedotomies for primary otosclerosis: a prospective study with the otology-neurotology database. *Otol Neurotol*. 2006;27(8 Suppl 2):S25-47.
-2. Shrikrishna BH, Deepa G. Impact of fenestration size and prosthesis diameter on hearing outcomes after stapedotomy: a review. *Cureus*. 2025;17(8):e89692.
-3. Systematic review on revision stapes surgery and hearing aids in otosclerosis. *Front Audiol Otol*. 2025. doi:10.3389/fauot.2025.1569666.
-4. Wegner I, Kamalski DM, Tange RA, et al. Laser versus conventional fenestration in stapedotomy for otosclerosis: a systematic review. *Laryngoscope*. 2014;124(7):1687-93.
-5. Hentschel MA, Huizinga P, van der Velden DL, et al. Limited evidence for the effect of sodium fluoride on deterioration of hearing loss in patients with otosclerosis: a systematic review of the literature. *Otol Neurotol*. 2014;35(6):1052-7.
-6. Declau F, Van Spaendonck M, Timmermans JP, et al. Prevalence of otosclerosis in an unselected series of temporal bones. *Otol Neurotol*. 2001;22(5):596-602.
-7. Shea JJ Jr. Fenestration of the oval window. *Ann Otol Rhinol Laryngol*. 1958;67(4):932-51.
-8. National Institute for Health and Care Excellence (NICE). [Hearing loss in adults: assessment and management (NG98)](https://www.nice.org.uk/guidance/ng98). 2018.
-9. Livingston G, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. *Lancet*. 2024;404:572-628.
-10. Flint PW, et al. (eds.). *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Elsevier; 2021.
-11. Watkinson JC, Clarke RW (eds.). *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8th ed. CRC Press; 2018.
+2. Shrikrishna BH, Deepa G. Impact of fenestration size and prosthesis diameter on hearing outcomes after stapedotomy: a review. *Cureus*. 2025;17(8):e89692. doi:10.7759/cureus.89692.
+3. Wegner I, Kamalski DM, Tange RA, et al. Laser versus conventional fenestration in stapedotomy for otosclerosis: a systematic review. *Laryngoscope*. 2014;124(7):1687-93.
+4. Hentschel MA, Huizinga P, van der Velden DL, et al. Limited evidence for the effect of sodium fluoride on deterioration of hearing loss in patients with otosclerosis: a systematic review of the literature. *Otol Neurotol*. 2014;35(6):1052-7.
+5. Declau F, Van Spaendonck M, Timmermans JP, et al. Prevalence of otosclerosis in an unselected series of temporal bones. *Otol Neurotol*. 2001;22(5):596-602.
+6. Shea JJ Jr. Fenestration of the oval window. *Ann Otol Rhinol Laryngol*. 1958;67(4):932-51.
+7. National Institute for Health and Care Excellence (NICE). [Hearing loss in adults: assessment and management (NG98)](https://www.nice.org.uk/guidance/ng98). 2018.
+8. Livingston G, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. *Lancet*. 2024;404:572-628.
+9. Flint PW, et al. (eds.). *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Elsevier; 2021.
+10. Watkinson JC, Clarke RW (eds.). *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8th ed. CRC Press; 2018.
 
 *Sources reviewed in December 2026.*

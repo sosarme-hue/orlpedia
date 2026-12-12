@@ -32,7 +32,7 @@ Por eso se habla de **pericondritis** (inflamación del pericondrio) y, cuando e
 
 - No hay datos fiables de incidencia en la población general; se considera una infección **poco frecuente**.
 - La revisión sistemática de Sosin y colaboradores (2015) reunió 66 casos publicados de infección tras piercing transcartilaginoso: *Pseudomonas aeruginosa* causó el **87,2 %** de las infecciones con cultivo positivo, y en el **53,3 %** de los casos el primer antibiótico oral recetado **no cubría** la bacteria aislada. El retraso en consultar y los piercings en la escafa se asociaron a peores resultados estéticos.
-- Un estudio retrospectivo de un hospital de ORL de la Universidad Fudan (Shanghái), con casos de 2013 a 2022 y publicado en *Infection and Drug Resistance* (2024), confirmó a *Pseudomonas* como patógeno más frecuente y advirtió del aumento de **resistencias a las fluoroquinolonas**.
+- Un estudio retrospectivo de un hospital de ORL de la Universidad Fudan (Shanghái), con 127 pacientes ingresados por pericondritis rebelde entre 2013 y 2022 y publicado en *Infection and Drug Resistance* (2024), confirmó a *Pseudomonas aeruginosa* como el germen más frecuente (49 % de los 61 aislamientos) y halló **hongos** en el 23 % de los cultivos; la causa más común fue la infección tras una cirugía del oído (38 %), seguida de los traumatismos (18 %).
 - En España no hay registros específicos; el auge de los piercings altos en adolescentes y adultos jóvenes hace que los servicios de urgencias y de ORL la vean cada vez con más frecuencia, sobre todo en verano.
 
 ## Causas y factores de riesgo
@@ -167,8 +167,8 @@ Con un tratamiento **precoz y adecuado**, la mayoría de las pericondritis se cu
 
 ## Fuentes
 
-1. Sosin M, et al. Transcartilaginous ear piercing and infectious complications: a systematic review and critical analysis of outcomes. *Laryngoscope*. 2015;125(8):1827-34.
-2. Etiology, microbiological isolates and antibiotic susceptibilities in infectious auricular perichondritis (Eye & ENT Hospital of Fudan University, 2013-2022). *Infect Drug Resist*. 2024;17.
+1. Sosin M, Weissler J, Pulcrano M, Rodriguez E. Transcartilaginous ear piercing and infectious complications: a systematic review and critical analysis of outcomes. *Laryngoscope*. 2015;125(8):1827-34. doi:10.1002/lary.25238.
+2. Zhang X, et al. Etiology, microbiological isolates, and antibiotic susceptibilities in inpatients with refractory auricular perichondritis: a 10-year retrospective study. *Infect Drug Resist*. 2024;17:377-86. doi:10.2147/IDR.S434522.
 3. European Medicines Agency. Quinolone and fluoroquinolone antibiotics: PRAC reminds healthcare professionals of restrictions of use (2023) y restricciones de uso de 2018-2019.
 4. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). [CIMA: fichas técnicas de ciprofloxacino y levofloxacino](https://cima.aemps.es/).
 5. Prasad HK, et al. Perichondritis of the auricle and its management. *J Laryngol Otol*. 2007;121(6):530-4.

@@ -12,7 +12,7 @@ rel: enfermedades/enfermedad-de-meniere, tratamientos/tratamientos-intratimpanic
 
 - **What it is:** **Betahistine** is a histamine analogue prescribed to reduce attacks of vertigo; **diuretics** (mainly hydrochlorothiazide, sometimes with amiloride or triamterene, and acetazolamide) aim to reduce excess fluid in the inner ear. They are **maintenance treatments**, not for the attack itself.
 - **What it is used for:** To try to reduce the frequency and severity of vertigo attacks in definite or probable [Ménière's disease](../../enfermedades/enfermedad-de-meniere/), together with salt reduction and lifestyle changes.
-- **Benefits and risks:** They are cheap and well tolerated, but **their effectiveness is not robustly proven**: the large BEMED trial (2016) found no benefit of betahistine over placebo, and the 2023 Cochrane reviews rate the evidence for both as low or very low certainty. Diuretics can upset potassium, sodium and blood pressure.
+- **Benefits and risks:** They are cheap and well tolerated, but **their effectiveness is not robustly proven**: the large BEMED trial (2016) found no benefit of betahistine over placebo, and the 2023 Cochrane review of systemic treatments rates the evidence for both as low or very low certainty. Diuretics can upset potassium, sodium and blood pressure.
 - **Alternatives:** Information and support, reducing salt, moderating caffeine and alcohol, sleep and stress management, treating coexisting migraine, **intratympanic corticosteroids**, intratympanic gentamicin, surgery, and vestibular rehabilitation and hearing aids for the after-effects.
 
 ## The disease they treat
@@ -61,7 +61,7 @@ The logic is simple: if there is too much fluid in the inner ear, reducing extra
 
 ### Effectiveness
 
-The specific Cochrane review of diuretics (2023) and the review of systemic interventions found **very few trials**, small and at high risk of bias; the evidence on vertigo is of **very low certainty**, and there is no evidence that they preserve hearing. Some observational studies describe fewer attacks with a diuretic and low-salt diet, but without a reliable control group. The AAO-HNS lists them, like betahistine, as an **option**.
+The specific Cochrane review of diuretics (Burgess and Kundu, 2006) found no trial of sufficient quality, and the review of systemic interventions (2023) found **very few trials**, small and at high risk of bias; the evidence on vertigo is of **very low certainty**, and there is no evidence that they preserve hearing. Some observational studies describe fewer attacks with a diuretic and low-salt diet, but without a reliable control group. The AAO-HNS lists them, like betahistine, as an **option**.
 
 ### Side effects
 
@@ -136,9 +136,9 @@ In Spain, betahistine is a prescription-only medicine with several generics on t
 2. Basura GJ, Adams ME, Monfared A, et al. Clinical practice guideline: Ménière's disease. *Otolaryngol Head Neck Surg*. 2020;162(2 Suppl):S1-S55.
 3. Magnan J, Özgirgin ON, Trabalzini F, et al. European position statement on diagnosis, and treatment of Meniere's disease. *J Int Adv Otol*. 2018;14(2):317-21.
 4. Adrion C, Fischer CS, Wagner J, et al. Efficacy and safety of betahistine treatment in patients with Meniere's disease: primary results of a long term, multicentre, double blind, randomised, placebo controlled, dose defining trial (BEMED trial). *BMJ*. 2016;352:h6816.
-5. Webster KE, Galbraith K, Harrington-Benton NA, et al. Systemic pharmacological interventions for Ménière's disease. *Cochrane Database Syst Rev*. 2023.
-6. Webster KE, et al. Diuretics for Ménière's disease. *Cochrane Database Syst Rev*. 2023.
-7. Webster KE, et al. Lifestyle and dietary interventions for Ménière's disease. *Cochrane Database Syst Rev*. 2023.
+5. Webster KE, Galbraith K, Harrington-Benton NA, et al. Systemic pharmacological interventions for Ménière's disease. *Cochrane Database Syst Rev*. 2023;2(2):CD015171. doi:10.1002/14651858.CD015171.pub2.
+6. Burgess A, Kundu S. Diuretics for Ménière's disease or syndrome. *Cochrane Database Syst Rev*. 2006;(3):CD003599. doi:10.1002/14651858.CD003599.pub2.
+7. Webster KE, George B, Lee A, et al. Lifestyle and dietary interventions for Ménière's disease. *Cochrane Database Syst Rev*. 2023;2(2):CD015244. doi:10.1002/14651858.CD015244.pub2.
 8. Patel M, Agarwal K, Arshad Q, et al. Intratympanic methylprednisolone versus gentamicin in patients with unilateral Ménière's disease: a randomised, double-blind, comparative effectiveness trial. *Lancet*. 2016;388(10061):2753-62.
 9. Nakashima T, Pyykkö I, Arroll MA, et al. Meniere's disease. *Nat Rev Dis Primers*. 2016;2:16028.
 10. Edlow JA, Carpenter C, Akhter M, et al. GRACE-3: acute dizziness and vertigo in the emergency department. *Acad Emerg Med*. 2023;30(5):442-86.

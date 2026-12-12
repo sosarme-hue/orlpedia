@@ -28,7 +28,7 @@ In most European adults with nasal polyps, the sinus lining is dominated by **ty
 | **Mepolizumab** | IL-5 | Reduces eosinophil production and survival |
 | **Tezepelumab** | TSLP (epithelial alarmin) | Acts "upstream", on several inflammatory pathways |
 | **Benralizumab** | IL-5 receptor | Depletes eosinophils; not licensed for polyps |
-| **Depemokimab** | IL-5 (ultra-long-acting) | Under evaluation or recently licensed; given every six months |
+| **Depemokimab** | IL-5 (ultra-long-acting) | Authorised in the European Union (2026) for chronic rhinosinusitis with nasal polyps and severe asthma; in the US, for asthma only; given every six months |
 
 ## Who they are for
 
@@ -55,9 +55,9 @@ All trials compared the biologic with placebo, **added** to an intranasal steroi
 | **Dupilumab** – SINUS-24 and SINUS-52 | Bachert and colleagues, *Lancet* 2019 | Polyp score reduced by about 2 points (0-8 scale) at 24 weeks; better blockage, smell (UPSIT) and SNOT-22; less need for oral steroids or surgery (around three-quarters fewer in the pooled analysis) |
 | **Omalizumab** – POLYP 1 and POLYP 2 | Gevaert and colleagues, *J Allergy Clin Immunol* 2020 | Polyp score reduced by about 1 point; better blockage, smell and SNOT-22 |
 | **Mepolizumab** – SYNAPSE | Han and colleagues, *Lancet Respir Med* 2021 | Fewer polyps and less blockage at 52 weeks; risk of needing surgery reduced by just over half; less oral steroid |
-| **Tezepelumab** – WAYPOINT | Lipworth, Han and colleagues, *N Engl J Med* 2025 | Polyp score reduced by about 2 points and less congestion at 52 weeks; very marked reduction in need for surgery and oral steroids; effective also in patients without asthma |
+| **Tezepelumab** – WAYPOINT | Lipworth, Han and colleagues, *N Engl J Med* 2025 | Polyp score reduced by about 2 points (−2.07 vs placebo) and less congestion at 52 weeks; surgery indicated in 0.5% vs 22.1% with placebo and systemic steroid use in 5.2% vs 18.3%; effective also in patients without asthma |
 | **Benralizumab** – OSTRO | Bachert and colleagues, *J Allergy Clin Immunol* 2022 | Fewer polyps and less blockage, but no improvement in smell or need for surgery; not licensed for this indication |
-| **Dupilumab vs omalizumab** – EVEREST | First head-to-head trial, results published in 2024-2025 | Dupilumab superior on polyp score and, especially, smell, in patients with polyps and asthma |
+| **Dupilumab vs omalizumab** – EVEREST | De Corso, Hellings and colleagues, *Lancet Respir Med* 2025 | First head-to-head trial (360 patients, 24 weeks): dupilumab superior on polyp score (1.6 points greater reduction) and smell, in patients with polyps and asthma |
 
 Some points for interpreting these figures:
 
@@ -120,7 +120,7 @@ GPs suspect nasal polyps when there is **persistent bilateral nasal blockage wit
 
 ## Availability in Spain, the UK and Europe
 
-Dupilumab (since 2019), omalizumab (2020) and mepolizumab (2021) are authorised by the **European Medicines Agency** for severe chronic rhinosinusitis with nasal polyps in adults not controlled by systemic steroids or surgery. Tezepelumab received US FDA approval for this indication in 2025; its European status should be checked with the EMA and national agencies at the time of reading. In Spain these drugs are **hospital-diagnosis medicines** dispensed by hospital pharmacies; funding for polyposis is subject to National Health System conditions and to the criteria of each region and hospital pharmacy committee, which usually require criteria similar to those of EPOS and POLINA. In the **UK**, NICE has not issued a positive recommendation for routine NHS use of biologics for nasal polyps alone (appraisals have been terminated without a recommendation), so access is mainly through their use for severe asthma, clinical trials or individual funding requests. Developments are covered in [biologic drugs for nasal polyps](../../novedades/farmacos-biologicos-en-la-poliposis-nasal/).
+Dupilumab (since 2019), omalizumab (2020) and mepolizumab (2021) are authorised by the **European Medicines Agency** for severe chronic rhinosinusitis with nasal polyps in adults not controlled by systemic steroids or surgery. Tezepelumab received US FDA approval for this indication in October 2025 and is also authorised by the EMA for severe chronic rhinosinusitis with nasal polyps in adults; depemokimab has been authorised in the European Union since February 2026 (in the US, only for asthma). In Spain these drugs are **hospital-diagnosis medicines** dispensed by hospital pharmacies; funding for polyposis is subject to National Health System conditions and to the criteria of each region and hospital pharmacy committee, which usually require criteria similar to those of EPOS and POLINA. In the **UK**, NICE has not issued a positive recommendation for routine NHS use of biologics for nasal polyps alone (appraisals have been terminated without a recommendation), so access is mainly through their use for severe asthma, clinical trials or individual funding requests. Developments are covered in [biologic drugs for nasal polyps](../../novedades/farmacos-biologicos-en-la-poliposis-nasal/).
 
 ## What we still need to know
 
@@ -138,11 +138,11 @@ Dupilumab (since 2019), omalizumab (2020) and mepolizumab (2021) are authorised 
 4. Bachert C, et al. Efficacy and safety of dupilumab in patients with severe chronic rhinosinusitis with nasal polyps (LIBERTY NP SINUS-24 and LIBERTY NP SINUS-52). *Lancet*. 2019;394:1638-50.
 5. Gevaert P, et al. Efficacy and safety of omalizumab in nasal polyposis: 2 randomized phase 3 trials. *J Allergy Clin Immunol*. 2020;146:595-605.
 6. Han JK, et al. Mepolizumab for chronic rhinosinusitis with nasal polyps (SYNAPSE): a randomised, double-blind, placebo-controlled, phase 3 trial. *Lancet Respir Med*. 2021;9:1141-53.
-7. Lipworth BJ, Han JK, et al. Tezepelumab in adults with severe chronic rhinosinusitis with nasal polyps (WAYPOINT). *N Engl J Med*. 2025.
+7. Lipworth BJ, Han JK, Desrosiers M, et al. Tezepelumab in adults with severe chronic rhinosinusitis with nasal polyps (WAYPOINT). *N Engl J Med*. 2025;392(12):1178-88. doi:10.1056/NEJMoa2414482.
 8. Bachert C, et al. Efficacy and safety of benralizumab in chronic rhinosinusitis with nasal polyps: a randomized, placebo-controlled trial (OSTRO). *J Allergy Clin Immunol*. 2022;149:1309-17.
-9. EVEREST trial: dupilumab versus omalizumab in chronic rhinosinusitis with nasal polyps and coexisting asthma (Sanofi/Regeneron; results presented in 2024 and published in 2025).
+9. De Corso E, Canonica GW, Heffler E, et al. Dupilumab versus omalizumab in patients with chronic rhinosinusitis with nasal polyps and coexisting asthma (EVEREST): a multicentre, randomised, double-blind, head-to-head phase 4 trial. *Lancet Respir Med*. 2025;13(12):1067-77. doi:10.1016/S2213-2600(25)00287-5.
 10. Orlandi RR, et al. International consensus statement on allergy and rhinology: rhinosinusitis 2021 (ICAR-RS-2021). *Int Forum Allergy Rhinol*. 2021;11:213-739.
-11. European Medicines Agency. [Product information (EPAR) for Dupixent, Xolair and Nucala](https://www.ema.europa.eu/).
+11. European Medicines Agency. [Product information (EPAR) for Dupixent, Xolair, Nucala and Tezspire](https://www.ema.europa.eu/en/medicines/human/EPAR/tezspire).
 12. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: product information for dupilumab, omalizumab and mepolizumab](https://cima.aemps.es/).
 
 *Sources reviewed in December 2026.*

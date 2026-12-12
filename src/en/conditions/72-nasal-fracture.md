@@ -189,7 +189,7 @@ The GP, paediatrician or emergency doctor assesses the overall injury, controls 
 2. Stranc MF, Robertson GA. A classification of injuries of the nasal skeleton. *Ann Plast Surg*. 1979;2:468-74.
 3. Al-Moraissi EA, Ellis E 3rd. Local versus general anesthesia for the management of nasal bone fractures: a systematic review and meta-analysis. *J Oral Maxillofac Surg*. 2015;73:606-15.
 4. Kelley BP, Downey CR, Stal S. Evaluation and reduction of nasal trauma. *Semin Plast Surg*. 2010;24:339-47.
-5. Basheeth N, Donnelly M, David S, Munish S. Acute nasal fracture management: a prospective study and literature review. *Laryngoscope*. 2015;125:2677-84.
+5. Basheeth N, Donnelly M, David S, Shandilya M. Acute nasal fracture management: a prospective study and literature review. *Laryngoscope*. 2015;125(12):2677-84.
 6. Whitcroft KL, Altundag A, Balungwe P, et al. Position paper on olfactory dysfunction: 2023. *Rhinology*. 2023;61(Suppl 33):1-108.
 7. Tunkel DE, Anne S, Payne SC, et al. Clinical practice guideline: nosebleed (epistaxis). *Otolaryngol Head Neck Surg*. 2020;162(1 Suppl):S1-S38.
 8. Flint PW, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Philadelphia: Elsevier; 2021 (nasal trauma chapters).

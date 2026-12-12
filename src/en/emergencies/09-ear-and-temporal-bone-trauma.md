@@ -47,7 +47,7 @@ That is why ear trauma can affect several levels:
 
 The **traditional** classification distinguishes **longitudinal** fractures (parallel to the axis of the petrous pyramid, 70-90% depending on the series; from lateral blows, with bleeding from the ear and conductive hearing loss) and **transverse** fractures (perpendicular, from occipital or frontal blows, more serious for the inner ear and the facial nerve). In practice many are **mixed or oblique**.
 
-The **modern** classification, which predicts complications better, uses CT to determine whether the fracture **spares or violates the otic capsule**. In the study by Little and Kesser (2006), **otic capsule-violating** fractures carried a several-fold higher risk of **facial palsy, cerebrospinal fluid leak and profound sensorineural hearing loss** than capsule-sparing fractures, which are the great majority.
+The **modern** classification, which predicts complications better, uses CT to determine whether the fracture **spares or violates the otic capsule**. In the study by Little and Kesser (2006), **otic capsule-violating** fractures compared with capsule-sparing fractures (the great majority), were about **5 times more likely to cause facial palsy, 8 times more likely to cause cerebrospinal fluid otorrhoea and 25 times more likely to cause sensorineural hearing loss**.
 
 | Type | Approximate frequency | Hearing | Facial nerve | Cerebrospinal fluid |
 |---|---|---|---|---|

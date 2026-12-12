@@ -32,6 +32,7 @@ La [apnea obstructiva del sueño del adulto](../../enfermedades/apnea-obstructiv
 | *Guideline on non-CPAP therapies for OSA* | ERS | 2021 | Avance mandibular, postura, estimulación del hipogloso, cirugía, fármacos |
 | ICSD-3-TR (clasificación internacional de los trastornos del sueño) | AASM | 2023 | Criterios diagnósticos |
 | Manual de codificación de eventos, versión 3 | AASM | 2023 | Definición de apnea e hipopnea |
+| *Management of OSA in medically hospitalized adults* | AASM | 2025 | Cribado y tratamiento de la AOS durante el ingreso hospitalario (recomendaciones condicionales) |
 | *Diagnosis and management of childhood OSA* | AAP | 2012 | Niños y adolescentes |
 | *Statement on OSA in children 2-18 years* | ERS | 2016 | Diagnóstico y tratamiento escalonado en niños |
 | Guía de amigdalectomía en niños (actualización) | AAO-HNS | 2019 | Polisomnografía previa y cirugía en el niño con trastorno respiratorio del sueño |
@@ -85,7 +86,7 @@ La [polisomnografía y la poligrafía respiratoria](../../pruebas/polisomnografi
 | Estimulación del nervio hipogloso | AOS moderada-grave, intolerancia a la CPAP, sin colapso concéntrico completo del velo en la somnoendoscopia | En el estudio STAR (NEJM, 2014) el IAH mediano bajó un 68 % a los 12 meses. Recomendación condicional (ERS 2021) |
 | Avance maxilomandibular | AOS grave con alteración esquelética, casos seleccionados | Muy eficaz, pero es cirugía mayor |
 | Cirugía bariátrica | Obesidad con IMC ≥ 35 e intolerancia a la CPAP | Derivación condicional (AASM 2021) |
-| Fármacos para adelgazar | AOS con obesidad | La tirzepatida (SURMOUNT-OSA, NEJM 2024) redujo el IAH en unos 25-29 eventos/hora frente a unos 5 con placebo; la FDA la aprobó para esta indicación en diciembre de 2024 |
+| Fármacos para adelgazar | AOS con obesidad | La tirzepatida (SURMOUNT-OSA, NEJM 2024) redujo el IAH en unos 25-29 eventos/hora frente a unos 5 con placebo; la FDA la aprobó para esta indicación en diciembre de 2024; la EMA concluyó en 2024 que este beneficio ya queda cubierto por su indicación en la obesidad y añadió los datos a la ficha técnica, sin crear una indicación aparte |
 
 Las opciones quirúrgicas se detallan en [cirugía de la apnea del sueño y estimulación del hipogloso](../../tratamientos/cirugia-de-la-apnea-del-sueno-y-estimulacion-del-hipogloso/), y los fármacos en investigación en [nuevos fármacos para la apnea](../../novedades/estimulacion-del-hipogloso-y-nuevos-farmacos-para-la-apnea/).
 
@@ -121,7 +122,7 @@ El médico de familia sospecha la apnea, interroga a la pareja, calcula el Epwor
 - **Definición**: el consenso español y la ICSD-3-TR aceptan el diagnóstico con IAH ≥ 15 sin síntomas, pero el consenso español insiste en individualizar la gravedad con la hipoxemia y la clínica; NICE gradúa por IAH y síntomas.
 - **Pruebas**: NICE admite la **pulsioximetría** si no hay poligrafía disponible; la AASM no la recomienda como prueba diagnóstica.
 - **CPAP en la apnea leve**: NICE y el consenso español la contemplan si hay síntomas que afectan a la vida diaria; la AASM la recomienda sobre todo cuando hay somnolencia o mala calidad de vida.
-- **Estimulación del hipogloso**: está aprobada en EE. UU. desde 2014; NICE (IPG598, 2017) la limita a acuerdos especiales por la evidencia escasa, y en España su disponibilidad es muy limitada.
+- **Estimulación del hipogloso**: está aprobada en EE. UU. desde 2014; NICE (IPG598, 2017, hoy catalogada como HTG455) la limita a acuerdos especiales de gobernanza clínica, consentimiento y auditoría o investigación por la evidencia escasa, y en España su disponibilidad es muy limitada.
 
 ## Errores frecuentes
 
@@ -152,5 +153,7 @@ El médico de familia sospecha la apnea, interroga a la pareja, calcula el Epwor
 17. Sánchez-de-la-Torre M, Gracia-Lavedan E, Benítez ID, et al. Adherence to CPAP treatment and the risk of recurrent cardiovascular events: a meta-analysis. *JAMA*. 2023;330(13):1255-1265.
 18. De Vito A, Carrasco Llatas M, Ravesloot MJ, et al. European position paper on drug-induced sleep endoscopy: 2017 update. *Clin Otolaryngol*. 2018;43(6):1541-1552.
 19. Directiva 2014/85/UE de la Comisión y Real Decreto 1055/2014, de 12 de diciembre (Reglamento General de Conductores).
+20. American Academy of Sleep Medicine. Management of obstructive sleep apnea in medically hospitalized adults: an American Academy of Sleep Medicine clinical practice guideline. *J Clin Sleep Med*. 2025;21(12):2193-2203.
+21. European Medicines Agency. [Questions and answers on the outcome of assessment for the use of Mounjaro in the treatment of obstructive sleep apnoea](https://www.ema.europa.eu/en/documents/medicine-qa/questions-answers-outcome-assessment-use-mounjaro-treatment-obstructive-sleep-apnoea_en.pdf). Ámsterdam: EMA; 2024.
 
 *Fuentes revisadas en diciembre de 2026.*

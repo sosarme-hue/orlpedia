@@ -148,7 +148,7 @@ Si la pila se retira pronto y la lesión es superficial, la recuperación es com
 4. Litovitz T, et al. Emerging battery-ingestion hazard: clinical implications. *Pediatrics*. 2010;125(6):1168-77.
 5. Chandler MD, et al. Pediatric battery-related emergency department visits in the United States: 2010-2019. *Pediatrics*. 2022;150(3):e2022056709.
 6. Kramer RE, et al. Management of ingested foreign bodies in children: a clinical report of the NASPGHAN Endoscopy Committee. *J Pediatr Gastroenterol Nutr*. 2015;60(4):562-74.
-7. ESPGHAN. Position paper on magnet ingestion in children. *J Pediatr Gastroenterol Nutr*. 2023.
+7. Nugud AA, Tzivinikos C, Assa A, et al. Pediatric magnet ingestion, diagnosis, management, and prevention: a European Society for Paediatric Gastroenterology Hepatology and Nutrition (ESPGHAN) position paper. *J Pediatr Gastroenterol Nutr*. 2023;76(4):523-32. doi:10.1097/MPG.0000000000003702.
 8. Jatana KR, et al. Pediatric button battery injuries: 2013 task force update. *Int J Pediatr Otorhinolaryngol*. 2013;77(9):1392-9.
 9. Instituto Nacional de Toxicología y Ciencias Forenses. [Servicio de Información Toxicológica](https://www.mjusticia.gob.es/es/ministerio/organismos-ministerio/instituto-nacional/servicio-informacion): 91 562 04 20.
 10. U.S. Consumer Product Safety Commission. [Reese's Law: button cell and coin batteries](https://www.cpsc.gov/).

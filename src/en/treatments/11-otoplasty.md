@@ -38,7 +38,7 @@ Otoplasty is **functional-aesthetic surgery**: it is not needed for physical hea
 
 **Age.** The pinna reaches about 85-90% of its adult size by **5-6 years**, so surgery is usually offered **from that age**, when the child can cooperate with care and before teasing intensifies at school. There is no evidence that operating at that age stops the ear from growing. In adults the cartilage is stiffer, and techniques that weaken it are often used.
 
-**Neonatal moulding: a window that closes.** In newborns the cartilage is very malleable during the **first weeks of life** (partly due to maternal oestrogens). Ear splints or moulds applied early can correct many prominent ears and other deformities without surgery. In a large series by Byrd and colleagues (*Plastic and Reconstructive Surgery*, 2010), the best results were seen when treatment began in the first weeks, with effectiveness falling sharply if started after 2-3 months. That is why it helps if the midwife, health visitor, nurse or paediatrician **recognises the deformity at the first check** and refers early. Moulding is worn for 2 to 6 weeks depending on the age at which it starts.
+**Neonatal moulding: a window that closes.** In newborns the cartilage is very malleable during the **first weeks of life** (partly due to maternal oestrogens). Ear splints or moulds applied early can correct many prominent ears and other deformities without surgery. In a large series by Byrd and colleagues (*Plastic and Reconstructive Surgery*, 2010), covering more than 800 ears, the best results were seen when treatment began in the **first week of life**; when it started after 3 weeks, only about half of infants responded well. The same authors note that only around 30% of these deformities correct themselves. That is why it helps if the midwife, health visitor, nurse or paediatrician **recognises the deformity at the first check** and refers early. Moulding is worn for 2 to 6 weeks depending on the age at which it starts.
 
 ## How it is done
 
@@ -63,14 +63,14 @@ There are no large randomised trials comparing techniques: the evidence comes fr
 
 - **Satisfaction** among patients and families is high in most series (more than 80-90%).
 - Otoplasty **reduces teasing and improves self-esteem**: in a British study by Horlock and colleagues (*Annals of Plastic Surgery*, 2005) of more than 170 patients, the great majority reported improved wellbeing and confidence after surgery.
-- **Recurrence** (the ear partly springs back) varies between techniques: it is more common with sutures alone and less so with cartilage-weakening techniques. The review by Limandjaja and colleagues (*Journal of Plastic, Reconstructive & Aesthetic Surgery*, 2009) described widely varying rates, generally below 10-20% depending on technique and definition.
+- **Recurrence** (the ear partly springs back) varies between techniques: it is more common with sutures alone and less so with cartilage-weakening techniques. The review by Limandjaja and colleagues (*Journal of Plastic, Reconstructive & Aesthetic Surgery*, 2009) described widely varying rates, depending on technique and on how recurrence was defined.
 - A small proportion of patients need **revision** surgery, most often for asymmetry or recurrence.
 
 ## Adverse effects, complications and contraindications
 
 | Complication | When it appears | Approximate frequency | What to do |
 |---|---|---|---|
-| **Haematoma** | First 24-72 hours | Uncommon (around 1-3%) | **Urgent**: severe, increasing pain in one ear; needs draining to prevent cartilage necrosis and "cauliflower ear". See [auricular haematoma](../../enfermedades/otohematoma/) |
+| **Haematoma** | First 24-72 hours | Uncommon | **Urgent**: severe, increasing pain in one ear; needs draining to prevent cartilage necrosis and "cauliflower ear". See [auricular haematoma](../../enfermedades/otohematoma/) |
 | **Infection and perichondritis** | First 1-2 weeks | Uncommon | Early [antibiotics](../../farmacos/antibioticos-en-las-infecciones-orl/); [perichondritis](../../enfermedades/pericondritis-del-pabellon-auricular/) can deform the ear |
 | Partial **recurrence** | Months | Varies with technique | Revision if bothersome |
 | **Suture extrusion or granuloma** | Months or years | Common with permanent sutures in some series | Suture removal |
@@ -126,7 +126,7 @@ The paediatrician or GP, health visitor and practice nurse have two roles: **spo
 
 ## Availability in Spain and the UK
 
-Otoplasty for prominent ears is performed by ENT and plastic surgery departments. Spain's common portfolio of NHS services excludes cosmetic surgery unrelated to accident, illness or congenital malformation; in practice, public funding for otoplasty **varies between regions and hospitals** and is usually limited to children with a clear deformity or psychosocial impact. In the UK, NHS England's *Evidence-Based Interventions* programme restricts funded pinnaplasty to selected cases, mainly children and young people with significant psychological impact, and local criteria apply.
+Otoplasty for prominent ears is performed by ENT and plastic surgery departments. Spain's common portfolio of NHS services excludes cosmetic surgery unrelated to accident, illness or congenital malformation; in practice, public funding for otoplasty **varies between regions and hospitals** and is usually limited to children with a clear deformity or psychosocial impact. In the UK, the NHS treats pinnaplasty as a low-priority procedure that is not routinely funded; local policies limit it to young people (usually from 5-7 to 18 years) with a significant deformity and psychological distress or a functional problem, with criteria that vary between areas.
 
 ## Sources
 
@@ -137,7 +137,7 @@ Otoplasty for prominent ears is performed by ENT and plastic surgery departments
 5. Furnas DW. Correction of prominent ears by conchamastoid sutures. *Plast Reconstr Surg*. 1968;42(3):189-93.
 6. Stenström SJ. A "natural" technique for correction of congenitally prominent ears. *Plast Reconstr Surg*. 1963;32:509-18.
 7. Matsuo K, Hirose T, Tomono T, et al. Nonsurgical correction of congenital auricular deformities in the early neonate: a preliminary report. *Plast Reconstr Surg*. 1984;73(1):38-51.
-8. NHS England / Academy of Medical Royal Colleges. [Evidence-Based Interventions: guidance for clinical commissioning](https://www.aomrc.org.uk/ebi/). Current programme.
+8. Royal College of Surgeons of England, British Association of Plastic, Reconstructive and Aesthetic Surgeons. [Pinnaplasty: commissioning guide](https://www.rcseng.ac.uk/library-and-publications/rcs-publications/docs/pinnaplasty-commisioning-guide/). 2013 document.
 9. Real Decreto 1030/2006, de 15 de septiembre, por el que se establece la cartera de servicios comunes del Sistema Nacional de Salud. *BOE*. 2006.
 10. Watkinson JC, Clarke RW (eds.). *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8th ed. CRC Press; 2018.
 

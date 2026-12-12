@@ -60,8 +60,8 @@ The **Chandler** classification (1970) remains the reference, although its stage
 
 ## How common it is
 
-- Complications are **rare**. A Dutch population study (Hansen and colleagues, *Family Practice*, 2012), cited by EPOS 2020, estimated about **3 cases per million people per year**, roughly one complication for every 12,000 episodes of sinusitis in children and every 32,000 in adults.
-- **Orbital** complications are the most frequent (about two thirds or more), mostly in children; **intracranial** ones, less frequent but more serious, predominate in teenagers and young men.
+- Complications are **rare**. A Dutch study of patients admitted to hospital in 2004 (Hansen and colleagues, *Family Practice*, 2012), cited by EPOS 2020, gathered 48 complications in 47 patients and estimated roughly **one severe complication for every 12,000 episodes of sinusitis in children and every 32,000 in adults**.
+- **Orbital** complications are the most frequent (two thirds in the Dutch series: 32 of 48), mostly in children; **intracranial** ones, less frequent but more serious, predominate in teenagers and young men.
 - In 2022, the US CDC investigated a rise in brain abscesses and empyemas in children caused by *anginosus* group streptococci after the pandemic (Accorsi and colleagues, *MMWR*, 2022), in parallel with the rebound in respiratory infections.
 - There are no recent population figures for Spain or the UK; hospital series in both countries describe the same profile.
 
@@ -203,7 +203,7 @@ GPs and paediatricians see most cases of sinusitis and are therefore the first w
 4. Hansen FS, Hoffmans R, Georgalas C, Fokkens WJ. Complications of acute rhinosinusitis in The Netherlands. *Fam Pract*. 2012;29(2):147-53.
 5. Garcia GH, Harris GJ. Criteria for nonsurgical management of subperiosteal abscess of the orbit: analysis of outcomes 1988-1998. *Ophthalmology*. 2000;107(8):1454-6.
 6. Germiller JA, Monin DL, Sparano AM, Tom LW. Intracranial complications of sinusitis in children and adolescents and their outcomes. *Arch Otolaryngol Head Neck Surg*. 2006;132(9):969-76.
-7. Accorsi EK, Chochua S, Moline HL, et al. Pediatric brain abscesses, epidural empyemas, and subdural empyemas associated with *Streptococcus* species — United States, January 2016–August 2022. *MMWR Morb Mortal Wkly Rep*. 2022;71(37):1169-73.
+7. Accorsi EK, Chochua S, Moline HL, et al. Pediatric brain abscesses, epidural empyemas, and subdural empyemas associated with *Streptococcus* species — United States, January 2016–August 2022. *MMWR Morb Mortal Wkly Rep*. 2022;71(37):1169-73. doi:10.15585/mmwr.mm7137a2.
 8. National Institute for Health and Care Excellence. [Sinusitis (acute): antimicrobial prescribing (NG79)](https://www.nice.org.uk/guidance/ng79). 2017.
 9. Chow AW, Benninger MS, Brook I, et al. IDSA clinical practice guideline for acute bacterial rhinosinusitis in children and adults. *Clin Infect Dis*. 2012;54(8):e72-112.
 10. Flint PW, et al., eds. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Elsevier; 2021 (complications of rhinosinusitis chapters).

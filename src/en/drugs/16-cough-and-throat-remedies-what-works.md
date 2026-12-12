@@ -70,7 +70,7 @@ The **Cochrane** review of over-the-counter medicines for acute cough (Smith and
 
 ### Decongestants
 
-**Topical** decongestants (oxymetazoline, xylometazoline) relieve a blocked nose but should be used **for no more than 5-7 days** because of the risk of [rhinitis medicamentosa](../../enfermedades/rinitis-medicamentosa/) (see [nasal decongestants](../descongestionantes-nasales/)). **Oral** ones (pseudoephedrine, phenylephrine) raise blood pressure and can cause insomnia and palpitations. In **September 2023**, an **FDA** advisory committee concluded that **oral phenylephrine**, found in many cold and flu remedies, **is not effective** as a decongestant at marketed doses, and in November 2024 the FDA proposed removing it from over-the-counter products in the United States. In Europe, the EMA reviewed in 2023-2024 the rare cardiovascular and neurological risks (posterior reversible encephalopathy syndrome and reversible cerebral vasoconstriction) of **pseudoephedrine** and strengthened the warnings.
+**Topical** decongestants (oxymetazoline, xylometazoline) relieve a blocked nose but should be used **for no more than 5-7 days** because of the risk of [rhinitis medicamentosa](../../enfermedades/rinitis-medicamentosa/) (see [nasal decongestants](../descongestionantes-nasales/)). **Oral** ones (pseudoephedrine, phenylephrine) raise blood pressure and can cause insomnia and palpitations. In **September 2023**, an **FDA** advisory committee concluded that **oral phenylephrine**, found in many cold and flu remedies, **is not effective** as a decongestant at marketed doses, and in November 2024 the FDA proposed removing it from over-the-counter products in the United States (on grounds of effectiveness, not safety; phenylephrine nasal spray is not affected). In Europe, the EMA reviewed in 2023-2024 the rare cardiovascular and neurological risks (posterior reversible encephalopathy syndrome and reversible cerebral vasoconstriction) of **pseudoephedrine** and strengthened the warnings.
 
 ## Chronic cough: find the cause, do not mask the symptom
 
@@ -129,7 +129,7 @@ In Spain many cough suppressants and mucolytics are non-prescription or pharmacy
 11. Ryan NM, Birring SS, Gibson PG. Gabapentin for refractory chronic cough: a randomised, double-blind, placebo-controlled trial. *Lancet*. 2012;380:1583-9.
 12. Gibson P, et al. Treatment of unexplained chronic cough: CHEST guideline and expert panel report. *Chest*. 2016;149:27-44.
 13. European Medicines Agency. [Lyfnua (gefapixant): EPAR](https://www.ema.europa.eu/en/medicines/human/EPAR/lyfnua). 2023.
-14. U.S. Food and Drug Administration. Proposed order to remove oral phenylephrine as an active ingredient in over-the-counter nasal decongestant products. November 2024.
+14. U.S. Food and Drug Administration. [FDA proposes ending use of oral phenylephrine as OTC monograph nasal decongestant active ingredient after extensive review](https://www.fda.gov/news-events/press-announcements/fda-proposes-ending-use-oral-phenylephrine-otc-monograph-nasal-decongestant-active-ingredient-after). November 2024.
 15. Agencia Española de Medicamentos y Productos Sanitarios. Codeína: restricciones de uso como antitusígeno en pediatría (safety note). 2015.
 
 *Sources reviewed in December 2026.*

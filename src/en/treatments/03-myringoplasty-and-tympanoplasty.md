@@ -87,7 +87,7 @@ Small, recent perforations can also be closed in clinic with paper or biological
 
 ## Effectiveness
 
-- **Closure of the eardrum:** in large series and reviews, graft success in primary myringoplasty is between **85% and 95%**. Meta-analyses comparing grafts (**Jalali and colleagues, 2017**, using comparative studies, and **Lajdam and colleagues, 2023**, using only randomised trials in type I tympanoplasty) find **slightly higher closure rates with cartilage**, particularly in the long term and in difficult ears, with **similar hearing results** to fascia.
+- **Closure of the eardrum:** in large series and reviews, graft success in primary myringoplasty is between **85% and 95%**. The meta-analysis of comparative studies by **Jalali and colleagues (2017)** found **slightly higher closure rates with cartilage**, particularly in difficult ears, with **similar hearing results** to fascia; **Lajdam and colleagues (2023)** have revisited the question in a meta-analysis restricted to randomised trials in type I tympanoplasty.
 - **Hearing:** with an intact ossicular chain, most people recover much of their loss; the usual goal is to bring the gap between air and bone conduction on [audiometry](../../pruebas/audiometria-tonal-liminar/) below **20 dB**. With ossiculoplasty, results are more variable and depend on the stapes and the condition of the mucosa.
 - **Discharge:** most ears are **dry** after surgery, often the benefit patients value most.
 - **Poorer prognosis:** large, anterior or marginal perforation; revision surgery; discharging ear; poor tube function; smoking; perforation in the other ear; limited team experience.
@@ -160,8 +160,8 @@ In Spain, myringoplasty and tympanoplasty are included in the common services po
 ## Sources
 
 1. Wullstein H. Theory and practice of tympanoplasty. *Laryngoscope*. 1956;66:1076-93.
-2. Lajdam GB, et al. Temporalis fascia versus cartilage grafts in type 1 tympanoplasty: meta-analysis of randomised controlled trials (descriptive title). *Eur Arch Otorhinolaryngol*. 2023;280(12):5153-65.
-3. Crotty TJ, Cleere EF, Keogh IJ. Endoscopic versus microscopic type-1 tympanoplasty: a meta-analysis of randomized trials. *Laryngoscope*. 2023;133:1550-7.
+2. Lajdam et al. Comparison of temporalis muscle fascia and cartilage grafts for primary type 1 tympanoplasty: a meta-analysis of randomized controlled trials. *Eur Arch Otorhinolaryngol*. 2023;280(12):5153-65.
+3. Crotty TJ, Cleere EF, Keogh IJ. Endoscopic versus microscopic type-1 tympanoplasty: a meta-analysis of randomized trials. *Laryngoscope*. 2023;133(7):1550-7.
 4. Jalali MM, Motasaddi M, Kouhi A, Dabiri S, Soleimani R. Comparison of cartilage with temporalis fascia tympanoplasty: a meta-analysis of comparative studies. *Laryngoscope*. 2017;127:2139-48.
 5. Hardman J, Muzaffar J, Nankivell P, Coulson C. Tympanoplasty for chronic tympanic membrane perforation in children: systematic review and meta-analysis. *Otol Neurotol*. 2015;36:796-804.
 6. World Health Organization. *Chronic suppurative otitis media: burden of illness and management options*. Geneva: WHO; 2004.

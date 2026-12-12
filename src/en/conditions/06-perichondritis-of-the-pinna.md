@@ -32,7 +32,7 @@ Hence the term **perichondritis** (inflammation of the perichondrium) and, when 
 
 - There are no reliable incidence figures for the general population; it is regarded as an **uncommon** infection.
 - The systematic review by Sosin and colleagues (2015) pooled 66 published cases of infection after transcartilaginous piercing: *Pseudomonas aeruginosa* caused **87.2%** of culture-positive infections, and in **53.3%** of cases the first oral antibiotic prescribed **did not cover** the organism isolated. Late presentation and piercings in the scapha were associated with worse cosmetic outcomes.
-- A retrospective study from an ENT hospital of Fudan University (Shanghai), covering 2013 to 2022 and published in *Infection and Drug Resistance* (2024), confirmed *Pseudomonas* as the most common pathogen and warned of rising **fluoroquinolone resistance**.
+- A retrospective study from an ENT hospital of Fudan University (Shanghai), covering 127 inpatients with refractory perichondritis between 2013 and 2022 and published in *Infection and Drug Resistance* (2024), confirmed *Pseudomonas aeruginosa* as the most common organism (49% of 61 isolates) and found **fungi** in 23% of cultures; the commonest cause was infection after ear surgery (38%), followed by trauma (18%).
 - Neither Spain nor the UK has specific registries; the popularity of high ear piercings among teenagers and young adults means A&E departments and ENT services see it increasingly often, especially in summer. A well-known 2004 outbreak in the United States linked to one piercing kiosk (Keene, *JAMA*) showed how a single unhygienic practice can cause a cluster of *Pseudomonas* infections.
 
 ## Causes and risk factors
@@ -167,8 +167,8 @@ With **early and appropriate** treatment, most cases of perichondritis heal with
 
 ## Sources
 
-1. Sosin M, et al. Transcartilaginous ear piercing and infectious complications: a systematic review and critical analysis of outcomes. *Laryngoscope*. 2015;125(8):1827-34.
-2. Etiology, microbiological isolates and antibiotic susceptibilities in infectious auricular perichondritis (Eye & ENT Hospital of Fudan University, 2013-2022). *Infect Drug Resist*. 2024;17.
+1. Sosin M, Weissler J, Pulcrano M, Rodriguez E. Transcartilaginous ear piercing and infectious complications: a systematic review and critical analysis of outcomes. *Laryngoscope*. 2015;125(8):1827-34. doi:10.1002/lary.25238.
+2. Zhang X, et al. Etiology, microbiological isolates, and antibiotic susceptibilities in inpatients with refractory auricular perichondritis: a 10-year retrospective study. *Infect Drug Resist*. 2024;17:377-86. doi:10.2147/IDR.S434522.
 3. European Medicines Agency. Quinolone and fluoroquinolone antibiotics: PRAC reminds healthcare professionals of restrictions of use (2023), and 2018-2019 restrictions of use.
 4. Medicines and Healthcare products Regulatory Agency (MHRA). Fluoroquinolone antibiotics: Drug Safety Update communications on restrictions and precautions for use (2019 and 2024).
 5. Prasad HK, et al. Perichondritis of the auricle and its management. *J Laryngol Otol*. 2007;121(6):530-4.

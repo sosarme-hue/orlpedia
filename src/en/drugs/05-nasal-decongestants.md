@@ -153,12 +153,12 @@ In Spain, topical decongestants and many cold remedies containing pseudoephedrin
 1. Fokkens WJ, et al. European Position Paper on Rhinosinusitis and Nasal Polyps 2020 (EPOS 2020). *Rhinology*. 2020;58(Suppl S29):1-464.
 2. Deckx L, et al. Nasal decongestants in monotherapy for the common cold. *Cochrane Database Syst Rev*. 2016;10:CD009612.
 3. Taverner D, Latte J. Nasal decongestants for the common cold. *Cochrane Database Syst Rev*. 2007;(1):CD001953.
-4. European Medicines Agency. [PRAC: Pseudoephedrine-containing medicines – risk of posterior reversible encephalopathy syndrome and reversible cerebral vasoconstriction syndrome](https://www.ema.europa.eu/). February 2023.
-5. U.S. Food and Drug Administration. [Nonprescription Drugs Advisory Committee: efficacy of oral phenylephrine](https://www.fda.gov/). September 2023; and proposed removal of oral phenylephrine from the OTC monograph, November 2024.
+4. European Medicines Agency. [PRAC: Pseudoephedrine-containing medicines – risk of posterior reversible encephalopathy syndrome and reversible cerebral vasoconstriction syndrome](https://www.ema.europa.eu/en/medicines/human/referrals/pseudoephedrine-containing-medicinal-products). February 2023.
+5. U.S. Food and Drug Administration. [FDA proposes ending use of oral phenylephrine as OTC monograph nasal decongestant active ingredient after extensive review](https://www.fda.gov/news-events/press-announcements/fda-proposes-ending-use-oral-phenylephrine-otc-monograph-nasal-decongestant-active-ingredient-after). Nonprescription Drugs Advisory Committee: September 2023; and proposed removal of oral phenylephrine from the OTC monograph, November 2024.
 6. Seidman MD, et al. Clinical practice guideline: allergic rhinitis. *Otolaryngol Head Neck Surg*. 2015;152(1 Suppl):S1-43.
 7. Dykewicz MS, et al. Rhinitis 2020: a practice parameter update. *J Allergy Clin Immunol*. 2020;146:721-67.
 8. Bousquet J, et al. Next-generation Allergic Rhinitis and Its Impact on Asthma (ARIA) guidelines for allergic rhinitis based on GRADE and real-world evidence. *J Allergy Clin Immunol*. 2020;145:70-80.
-9. Baroody FM, et al. Oxymetazoline adds to the effectiveness of fluticasone furoate in the treatment of perennial allergic rhinitis. *J Allergy Clin Immunol*. 2011;127:927-34.
+9. Baroody FM, Brown D, Gavanescu L, DeTineo M, Naclerio RM. Oxymetazoline adds to the effectiveness of fluticasone furoate in the treatment of perennial allergic rhinitis. *J Allergy Clin Immunol*. 2011;127(4):927-34.
 10. Coleman C, Moore M. Decongestants and antihistamines for acute otitis media in children. *Cochrane Database Syst Rev*. 2008;(3):CD001727.
 11. Rosenfeld RM, et al. Clinical practice guideline: otitis media with effusion (update). *Otolaryngol Head Neck Surg*. 2016;154(1 Suppl):S1-41.
 12. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: product information for oxymetazoline, xylometazoline, naphazoline and pseudoephedrine](https://cima.aemps.es/).

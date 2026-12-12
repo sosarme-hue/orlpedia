@@ -49,7 +49,7 @@ These are powerful antibiotics against Gram-negative bacilli and mycobacteria, i
 
 **Important:** about **1 in 500 people** of European ancestry carry the mitochondrial **m.1555A>G** variant of the *MT-RNR1* gene (1 in 520 in a British birth cohort, *NEJM* 2009). In carriers, **a single normal dose** of an aminoglycoside can cause profound, irreversible deafness. It is inherited through the mother, so a history of "deafness after an antibiotic injection" in the mother's family is a warning sign. The **CPIC** consortium (2022) advises avoiding aminoglycosides in carriers unless there is no alternative for a serious infection, and **NICE** (HTE6, 2023) has assessed a rapid bedside genetic test for newborns about to receive gentamicin, with a result in under an hour (PALOH study, *JAMA Pediatrics* 2022). Some NHS neonatal units have begun using it.
 
-In **multidrug-resistant tuberculosis**, amikacin and kanamycin caused hearing loss in a high proportion of patients; **WHO** guidance (2022) now prioritises fully oral regimens without injectables.
+In **multidrug-resistant tuberculosis**, amikacin and kanamycin caused hearing loss in a high proportion of patients; **WHO** consolidated guidelines (2025) now prioritise fully oral regimens without injectables.
 
 ### Loop diuretics, salicylates and antimalarials
 
@@ -57,7 +57,7 @@ In **multidrug-resistant tuberculosis**, amikacin and kanamycin caused hearing l
 
 ### Ear drops and eardrum perforation
 
-With an **intact eardrum**, drops do not reach the inner ear. But if there is an [eardrum perforation](../../enfermedades/perforacion-timpanica/) or [grommets](../../tratamientos/tubos-de-ventilacion/), the drug reaches the round window. The **AAO-HNS** guideline on otitis externa (2014) and the 2004 consensus on topical antibiotics advise that, when the eardrum is not intact or cannot be seen, **non-ototoxic drops** (quinolones such as ciprofloxacin or ofloxacin) should be used, avoiding those containing aminoglycosides, alcohol or antiseptics. In the UK, many combined steroid-antibiotic drops contain aminoglycosides, and ENT UK advice accepts their short, supervised use in an actively discharging ear when the benefit outweighs the risk. See [ear drops](../gotas-oticas/).
+With an **intact eardrum**, drops do not reach the inner ear. But if there is an [eardrum perforation](../../enfermedades/perforacion-timpanica/) or [grommets](../../tratamientos/tubos-de-ventilacion/), the drug reaches the round window. The **AAO-HNS** guideline on otitis externa (2014) and the 2004 consensus on topical antibiotics advise that, when the eardrum is not intact or cannot be seen, **non-ototoxic drops** (quinolones such as ciprofloxacin or ofloxacin) should be used, avoiding those containing aminoglycosides, alcohol or antiseptics. In the UK, many combined steroid-antibiotic drops contain aminoglycosides, and the ENT UK consensus (Phillips and colleagues, *Clinical Otolaryngology*, 2007) accepts them in an ear with a perforation or patent grommet only when there is obvious infection, for no longer than 2 weeks, explaining the reason to the patient and, where practical, with a baseline hearing test. See [ear drops](../gotas-oticas/).
 
 ## Who is most at risk
 
@@ -144,8 +144,9 @@ The summaries of product characteristics authorised by the Spanish **AEMPS** (se
 10. Rosenfeld RM, et al. Clinical practice guideline: acute otitis externa. *Otolaryngol Head Neck Surg*. 2014;150(1 Suppl):S1-S24.
 11. Roland PS, et al. Consensus panel on role of potentially ototoxic antibiotics for topical middle ear use. *Otolaryngol Head Neck Surg*. 2004;130(3 Suppl):S51-6.
 12. Lanvers-Kaminsky C, et al. Drug-induced ototoxicity: mechanisms, pharmacogenetics, and protective strategies. *Clin Pharmacol Ther*. 2017;101:491-500.
-13. World Health Organization. [WHO consolidated guidelines on tuberculosis. Module 4: treatment. Drug-resistant tuberculosis treatment, 2022 update](https://www.who.int/publications/i/item/9789240063129). Geneva: WHO; 2022.
+13. World Health Organization. [WHO consolidated guidelines on tuberculosis. Module 4: treatment and care](https://www.who.int/publications/i/item/9789240107243). Geneva: WHO; 2025.
 14. World Health Organization. [World report on hearing](https://www.who.int/publications/i/item/9789240020481). Geneva: WHO; 2021.
 15. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: summaries of product characteristics for cisplatin, gentamicin, amikacin and furosemide](https://cima.aemps.es/). Accessed December 2026.
+16. Phillips JS, Yung MW, Burton MJ, Swan IR. Evidence review and ENT-UK consensus report for the use of aminoglycoside-containing ear drops in the presence of an open middle ear. *Clin Otolaryngol*. 2007;32(5):330-6.
 
 *Sources reviewed in December 2026.*

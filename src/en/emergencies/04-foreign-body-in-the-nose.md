@@ -155,8 +155,8 @@ The vast majority of nasal foreign bodies are removed without lasting harm. Comp
 1. Cook S, Burton M, Glasziou P. Efficacy and safety of the "mother's kiss" technique: a systematic review of case reports and case series. *CMAJ*. 2012;184(17):E904-12.
 2. Heim SW, Maughan KL. Foreign bodies in the ear, nose, and throat. *Am Fam Physician*. 2007;76(8):1185-9.
 3. Oyama LC. Foreign bodies of the ear, nose and throat. *Emerg Med Clin North Am*. 2019;37(1):121-30.
-4. Characteristics and treatment of pediatric nasal foreign bodies with button batteries: a retrospective analysis of 176 cases. *PLoS One*. 2024.
-5. Audit of ear and nose foreign bodies at a tertiary paediatric hospital in Queensland. *Aust J Gen Pract*. 2024 (November).
+4. Yan et al. Characteristics and treatment of pediatric nasal foreign bodies with button batteries: a retrospective analysis of 176 cases. *PLoS One*. 2024;19(8):e0309261. doi:10.1371/journal.pone.0309261.
+5. Lee J, Yau S. [Foreign bodies in the ear and nose of the Australian paediatric population](https://www1.racgp.org.au/ajgp/2024/november/foreign-bodies-in-the-ear-and-nose-of-the-australi) (clinical audit, 144 cases). *Aust J Gen Pract*. 2024;53(11).
 6. Children's Health Queensland. [Foreign body in nose: emergency management in children](https://www.childrens.health.qld.gov.au/for-health-professionals/queensland-paediatric-emergency-care-qpec/queensland-paediatric-clinical-guidelines/foreign-body-nose). Paediatric clinical guideline.
 7. Perth Children's Hospital. [Emergency Department Guidelines: Foreign body – nasal](https://pch.health.wa.gov.au/For-health-professionals/Emergency-Department-Guidelines/Foreign-body-Nasal).
 8. American Academy of Otolaryngology–Head and Neck Surgery. [ENT Health: Foreign bodies in the nose](https://www.enthealth.org/).

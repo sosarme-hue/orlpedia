@@ -116,7 +116,7 @@ Treatment depends **entirely on the type**, which is why getting the diagnosis r
 
 ### Acute invasive fungal sinusitis
 
-This is a **medical and surgical emergency** needing a multidisciplinary team (ENT, infectious diseases, haematology or endocrinology, ophthalmology, neurosurgery and intensive care). International guidelines (ECMM and MSG for mucormycosis, 2019; IDSA and ESCMID-ECMM-ERS for aspergillosis) agree on three pillars:
+This is a **medical and surgical emergency** needing a multidisciplinary team (ENT, infectious diseases, haematology or endocrinology, ophthalmology, neurosurgery and intensive care). International guidelines (ECMM and MSG for mucormycosis, 2019; IDSA and ESCMID-ECMM-ERS for aspergillosis) and the multidisciplinary consensus on acute invasive fungal sinusitis (Roland and colleagues, *Int Forum Allergy Rhinol*, 2023) agree on three pillars:
 
 1. **Correct the cause of immune deficiency**: control blood glucose and ketoacidosis, reduce or stop steroids and immunosuppressants where possible, and treat neutropenia.
 2. **Urgent and repeated surgery** to remove all necrotic tissue (endoscopically or by open surgery), which may include the palate, the maxilla or even the orbital contents if invaded.
@@ -186,5 +186,6 @@ The GP suspects a non-invasive form in **persistent one-sided sinusitis** and re
 10. World Health Organization. [WHO fungal priority pathogens list to guide research, development and public health action](https://www.who.int/publications/i/item/9789240060241). Geneva: WHO; 2022.
 11. Turner JH, Soudry E, Nayak JV, Hwang PH. Survival outcomes in acute invasive fungal sinusitis: a systematic review and quantitative synthesis of published evidence. *Laryngoscope*. 2013;123(5):1112-8.
 12. Grosjean P, Weber R. Fungus balls of the paranasal sinuses: a review. *Eur Arch Otorhinolaryngol*. 2007;264(5):461-70.
+13. Roland LT, Humphreys IM, Le CH, et al. Diagnosis, prognosticators, and management of acute invasive fungal rhinosinusitis: multidisciplinary consensus statement and evidence-based review with recommendations. *Int Forum Allergy Rhinol*. 2023;13(9):1615-714.
 
 *Sources reviewed and updated in December 2026.*

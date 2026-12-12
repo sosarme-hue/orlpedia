@@ -87,7 +87,7 @@ Para perforaciones pequeñas y recientes también se usan en consulta parches de
 
 ## Eficacia
 
-- **Cierre del tímpano:** en series amplias y revisiones, la tasa de éxito del injerto en la miringoplastia primaria se sitúa entre el **85 % y el 95 %**. Los metaanálisis que comparan injertos (**Jalali y colaboradores, 2017**, con estudios comparativos, y **Lajdam y colaboradores, 2023**, solo con ensayos aleatorizados en la timpanoplastia tipo I) encuentran tasas de cierre **algo mayores con cartílago**, sobre todo a largo plazo y en oídos difíciles, con **resultados auditivos similares** a los de la fascia.
+- **Cierre del tímpano:** en series amplias y revisiones, la tasa de éxito del injerto en la miringoplastia primaria se sitúa entre el **85 % y el 95 %**. El metaanálisis de estudios comparativos de **Jalali y colaboradores (2017)** encontró tasas de cierre **algo mayores con cartílago**, sobre todo en oídos difíciles, con **resultados auditivos similares** a los de la fascia; **Lajdam y colaboradores (2023)** han vuelto a revisar la cuestión con un metaanálisis limitado a ensayos aleatorizados en la timpanoplastia tipo I.
 - **Audición:** con la cadena osicular íntegra, la mayoría de las personas recupera buena parte de la pérdida; la meta habitual es reducir la diferencia entre la vía aérea y la ósea de la [audiometría](../../pruebas/audiometria-tonal-liminar/) por debajo de **20 dB**. Con osiculoplastia, los resultados son más variables y dependen del estado del estribo y de la mucosa.
 - **Supuración:** la mayoría de los oídos quedan **secos** tras la cirugía, lo que suele ser el beneficio más valorado por los pacientes.
 - **Factores de peor pronóstico:** perforación grande, anterior o marginal; reintervención; oído supurando; mala función tubárica; tabaquismo; perforación en el oído contralateral; experiencia limitada del equipo.
@@ -160,8 +160,8 @@ En España la miringoplastia y la timpanoplastia están incluidas en la cartera 
 ## Fuentes
 
 1. Wullstein H. Theory and practice of tympanoplasty. *Laryngoscope*. 1956;66:1076-93.
-2. Lajdam GB, et al. Comparación de los injertos de fascia temporal y de cartílago en la timpanoplastia tipo 1: metaanálisis de ensayos controlados aleatorizados. *Eur Arch Otorhinolaryngol*. 2023;280(12):5153-65.
-3. Crotty TJ, Cleere EF, Keogh IJ. Endoscopic versus microscopic type-1 tympanoplasty: a meta-analysis of randomized trials. *Laryngoscope*. 2023;133:1550-7.
+2. Lajdam et al. Comparison of temporalis muscle fascia and cartilage grafts for primary type 1 tympanoplasty: a meta-analysis of randomized controlled trials. *Eur Arch Otorhinolaryngol*. 2023;280(12):5153-65.
+3. Crotty TJ, Cleere EF, Keogh IJ. Endoscopic versus microscopic type-1 tympanoplasty: a meta-analysis of randomized trials. *Laryngoscope*. 2023;133(7):1550-7.
 4. Jalali MM, Motasaddi M, Kouhi A, Dabiri S, Soleimani R. Comparison of cartilage with temporalis fascia tympanoplasty: a meta-analysis of comparative studies. *Laryngoscope*. 2017;127:2139-48.
 5. Hardman J, Muzaffar J, Nankivell P, Coulson C. Tympanoplasty for chronic tympanic membrane perforation in children: systematic review and meta-analysis. *Otol Neurotol*. 2015;36:796-804.
 6. Organización Mundial de la Salud. *Chronic suppurative otitis media: burden of illness and management options*. Ginebra: OMS; 2004.

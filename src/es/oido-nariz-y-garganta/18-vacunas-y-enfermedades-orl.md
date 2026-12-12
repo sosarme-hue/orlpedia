@@ -57,7 +57,7 @@ Antes de la vacuna, el **Hib** era la causa de casi todas las epiglotitis infant
 
 - **Rubéola:** la infección en el embarazo causa el **síndrome de rubéola congénita**, cuya secuela más frecuente es la sordera neurosensorial, junto con cataratas y cardiopatía. La vacunación universal la ha hecho casi desaparecer en Europa.
 - **Parotiditis (paperas):** además de la inflamación de las parótidas (ver [sialadenitis y parotiditis](../../enfermedades/sialadenitis-y-parotiditis/)), puede causar una **sordera neurosensorial súbita, casi siempre de un solo oído y a menudo permanente**. En España ha habido brotes en adolescentes y adultos jóvenes vacunados, porque el componente de parotiditis protege menos y su efecto disminuye con los años; aun así, las personas vacunadas tienen menos complicaciones.
-- **Sarampión:** la otitis media es su complicación más frecuente, y puede dejar sordera. En 2024 la Región Europea de la OMS registró el mayor número de casos de sarampión en más de dos décadas, por las bolsas de población no vacunada.
+- **Sarampión:** la otitis media es su complicación más frecuente, y puede dejar sordera. En 2024 la Región Europea de la OMS registró unos 127.000 casos de sarampión, la cifra más alta desde 1997, por las bolsas de población no vacunada (OMS Europa y UNICEF, 2025).
 
 ### Gripe y otitis
 
@@ -67,7 +67,7 @@ La gripe favorece la otitis media en los niños. La revisión Cochrane sobre la 
 
 - La **papilomatosis respiratoria recurrente** la causan los VPH 6 y 11, que la vacuna nonavalente incluye. En su forma juvenil, se contagia en el parto desde una madre con condilomas; sus papilomas crecen en la laringe, causan ronquera y obstrucción y obligan a operar muchas veces. En **Australia**, que vacuna desde 2007, la incidencia de la forma juvenil cayó drásticamente en menos de una década (Novakovic y colaboradores, *Journal of Infectious Diseases*, 2018).
 - El **VPH 16** causa la mayoría de los cánceres de orofaringe en los países ricos. En jóvenes estadounidenses, la vacuna se asoció a una reducción cercana al 90 % de la infección oral por los tipos vacunales (Chaturvedi y colaboradores, *Journal of Clinical Oncology*, 2018). Como el cáncer aparece décadas después de la infección, el efecto sobre los tumores se verá con el tiempo, pero la reducción de la infección es el paso previo.
-- En **España**, la vacuna se administra a las niñas a los 12 años desde 2007-2008 y también a los **niños desde 2023**, con rescate de cohortes y grupos de riesgo. En el **Reino Unido**, se vacuna a niñas y niños desde 2019 y se pasó a una **pauta de una sola dosis** en 2023. La OMS acepta las pautas de una dosis desde 2022. Los esquemas concretos dependen del calendario vigente de cada país.
+- En **España**, la vacuna se administra a las niñas a los 12 años desde 2007-2008 y también a los **niños desde 2023**, con rescate de cohortes y grupos de riesgo; desde el calendario de 2025 la vacunación sistemática a los 12 años es de **una sola dosis** (salvo en inmunodeprimidos y otros grupos de riesgo, con pautas propias). En el **Reino Unido**, se vacuna a niñas y niños desde 2019 y se pasó a una **pauta de una sola dosis** en 2023. La OMS acepta las pautas de una dosis desde 2022. Los esquemas concretos dependen del calendario vigente de cada país.
 
 ### Meningitis, sordera e implante coclear
 
@@ -88,7 +88,7 @@ El virus varicela-zóster puede reactivarse en el ganglio geniculado y causar el
 
 ## Vacunas y oído: lo que no es cierto
 
-- **«Las vacunas causan sordera súbita.»** Los grandes estudios poblacionales realizados tras la campaña de vacunación frente a la COVID-19 no han demostrado un aumento claro de la [hipoacusia súbita](../../enfermedades/hipoacusia-subita/) atribuible a la vacuna. Cualquier sordera brusca, vacunada o no la persona, debe valorarse en horas o pocos días.
+- **«Las vacunas causan sordera súbita.»** Tras la vacunación frente a la COVID-19, un análisis del sistema de farmacovigilancia de EE. UU. no encontró más [hipoacusia súbita](../../enfermedades/hipoacusia-subita/) de la esperada (Formeister y colaboradores, 2022), y una gran cohorte israelí halló como mucho un exceso muy pequeño en términos absolutos (Yanir y colaboradores, 2022); el beneficio de vacunarse supera con mucho ese posible riesgo. Cualquier sordera brusca, vacunada o no la persona, debe valorarse en horas o pocos días.
 - **«La vacuna del VPH es solo para chicas.»** Falso: protege también a los varones frente al cáncer de orofaringe, ano y pene, y reduce la circulación del virus.
 - **«Si mi hijo está vacunado contra el neumococo, ya no tendrá otitis.»** Falso: la vacuna reduce las formas graves y parte de las otitis, pero los catarros y otras bacterias siguen causándolas.
 - **«Pasar el sarampión o las paperas fortalece las defensas.»** Falso: sus complicaciones (sordera, encefalitis, neumonía) son mucho más graves que los efectos de la vacuna.
@@ -131,5 +131,7 @@ La consulta de **enfermería pediátrica y de adultos** es el centro de la vacun
 13. WHO Regional Office for Europe y UNICEF. Comunicado sobre los casos de sarampión en la Región Europea en 2024. Copenhague; 2025.
 14. Lal H, Cunningham AL, Godeaux O, et al. Efficacy of an adjuvanted herpes zoster subunit vaccine in older adults (ZOE-50). *N Engl J Med*. 2015;372(22):2087-2096.
 15. Comité Asesor de Vacunas de la Asociación Española de Pediatría (CAV-AEP). *Calendario de vacunaciones de la AEP* (edición vigente).
+16. Formeister EJ, Wu MJ, Chari DA, et al. Assessment of sudden sensorineural hearing loss after COVID-19 vaccination. *JAMA Otolaryngol Head Neck Surg*. 2022;148(4):307-315.
+17. Yanir Y, Doweck I, Shibli R, et al. Association between the BNT162b2 messenger RNA COVID-19 vaccine and the risk of sudden sensorineural hearing loss. *JAMA Otolaryngol Head Neck Surg*. 2022;148(4):299-306.
 
 *Fuentes revisadas en diciembre de 2026.*

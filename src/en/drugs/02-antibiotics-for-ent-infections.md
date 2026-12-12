@@ -147,7 +147,7 @@ In Spain all antibiotics are **prescription-only**; dispensing without a prescri
 15. Lemiengre MB, van Driel ML, Merenstein D, et al. Antibiotics for acute rhinosinusitis in adults. *Cochrane Database Syst Rev*. 2018;(9):CD006089.
 16. World Health Organization. [The WHO AWaRe (Access, Watch, Reserve) antibiotic book](https://www.who.int/publications/i/item/9789240062382). Geneva: WHO; 2022.
 17. UK Health Security Agency. Group A streptococcal infections: report on seasonal activity in England, 2022 to 2023. London: UKHSA; 2023.
-18. European Medicines Agency. Quinolone and fluoroquinolone antibiotics: restrictions on use due to disabling and potentially permanent side effects. 2018-2019.
+18. European Medicines Agency. [Quinolone- and fluoroquinolone-containing medicinal products: Article 31 referral](https://www.ema.europa.eu/en/medicines/human/referrals/quinolone-fluoroquinolone-containing-medicinal-products). PRAC/CHMP recommendation November 2018; European Commission decision March 2019.
 19. Plan Nacional frente a la Resistencia a los Antibióticos (PRAN). [Recommendations and consumption data](https://resistenciaantibioticos.es/). Accessed December 2026.
 
 *Sources reviewed in December 2026.*

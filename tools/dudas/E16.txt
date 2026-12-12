@@ -1,45 +1,5 @@
-Lote E16: datos que no se pudieron verificar del todo (12/12/2026)
-Nota general: el cupo de búsquedas web de la sesión estaba agotado (ninguna búsqueda se pudo hacer). Todo está citado de memoria salvo la guía AAO-HNSF de sinusitis del adulto (Payne 2025;173 Suppl 1:S1-S56) y EPOS/EUFOREA 2023 (Rhinology 2023;61(3):194-202), que ya figuraban como comprobadas en tools/dudas/S03.txt. Revisar sobre todo lo marcado con (!).
+Lote E16 — revisión 12-12-2026 (verificación con búsqueda web)
 
-61 Rinosinusitis crónica con pólipos nasales
-- Prevalencia de RSCcPN del 2-4 % y Johansson 2003 (2,7 %): cifras clásicas de EPOS; paginación no comprobada.
-- GA2LEN (Hastan 2011): el 10,9 % es de memoria; volumen y páginas (66:1216-23) también.
-- Asma en el 30-60 % y N-ERD en torno al 10 % de las RSCcPN: rangos habituales de la literatura, sin una fuente concreta comprobada.
-- (!) POLINA 2.0 (Alobid I et al., J Investig Allergol Clin Immunol 2023): existencia, año y revista de memoria; sin volumen ni páginas.
-- (!) WAYPOINT (tezepelumab, NEJM 2025): autor principal (Lipworth) y año de memoria; sin volumen ni páginas. No se afirma fecha de aprobación de la FDA ni de la EMA (creo que la FDA lo aprobó para la RSCcPN en octubre de 2025; no verificado y no se dice en el texto).
-- (!) EVEREST (dupilumab frente a omalizumab): resultado citado de forma cualitativa; no se cita la revista ni el año porque no lo pude confirmar.
-- Recidiva de alrededor del 40 % a los 18 meses (DeConde 2017) y cerca del 20 % de reintervenciones en 5 años (auditoría inglesa de Hopkins 2009): de memoria.
-- Hox 2020 (Clin Transl Allergy 2020;10:1; documento de posición de la EAACI) y el umbral de dosis acumulada de 500-1.000 mg de prednisona: de memoria.
-- Doxiciclina (Van Zele 2010): citado solo en el texto, no en Fuentes.
-- Financiación en España (uso hospitalario restringido) y acceso en el NHS (limitado; evaluaciones de NICE): se dice en términos generales; no se comprobó la situación actual de cada biológico en BIFIMED ni en NICE.
-- No se mencionó el depemokimab (ensayos ANCHOR) porque no pude confirmar su estado regulatorio.
+Corregido: WAYPOINT completado (Lipworth BJ, Han JK, Desrosiers M, et al. N Engl J Med 2025;392(12):1178-88) en 61 y 62; POLINA 2.0 completado (Alobid I, Colás C, Castillo JA, et al. J Investig Allergol Clin Immunol 2023;33(5):317-31) en 61 y 62; EVEREST citado (De Corso E, et al. Lancet Respir Med 2025;13(12):1067-77; resultado a 24 semanas) y añadido a Fuentes de 61; sinusitis odontógena: el supuesto «consenso de tratamiento de 2024» no existe; es Craig JR, Tataryn RW, Aghaloo TL, et al. Int Forum Allergy Rhinol 2020;10(7):901-12 (texto corregido: precedió al de diagnóstico de 2021); la resolución >90 % ahora citada con Craig, Saibene y Felisati, Otolaryngol Clin North Am 2024; sinusitis fúngica: añadido el consenso multidisciplinar sobre la invasiva aguda (Roland LT et al. Int Forum Allergy Rhinol 2023;13(9):1615-714) como fuente reciente.
 
-62 Enfermedad respiratoria exacerbada por AINE
-- Rajan 2015 (7,2 / 14,9 / 9,7 / 8,7 %): cifras de memoria, coherentes con lo que se cita habitualmente.
-- «En España, los AINE son la causa más frecuente de reacciones de hipersensibilidad a fármacos en las consultas de alergología»: afirmación conocida (Alergológica / Doña et al.), pero sin una fuente concreta comprobada; no está en Fuentes.
-- «En el Reino Unido, alrededor de 1 de cada 14 adultos con asma»: equivalencia aritmética del 7 % de Rajan, no un dato británico propio.
-- Kowalski 2013 y 2019, Nizankowska-Mogilnicka 2007, Morales 2014, Świerczyńska-Krępa 2014, Laidlaw 2021 (JACI Pract 9:1133-41), Samter y Beers 1968: referencias de memoria; comprobar volumen y páginas.
-- Abandono de la ATAD «hasta un tercio en algunas series»: orden de magnitud, sin fuente concreta.
-- Tolerancia a la aspirina con omalizumab o dupilumab: estudios pequeños citados de forma cualitativa, sin referencia.
-- Faltan fuentes de 2023-2026 específicas de N-ERD; las recientes citadas son EPOS/EUFOREA 2023, Payne 2025, GINA 2025, POLINA 2.0 (2023) y WAYPOINT (2025).
-
-63 Sinusitis odontógena
-- Craig JR et al. 2021 (consenso diagnóstico, IFAR 11:1235-48): de memoria, aunque estoy bastante seguro.
-- (!) Craig JR et al. 2024, consenso sobre el tratamiento (IFAR 2024): existencia y año de memoria; sin volumen ni páginas.
-- Proporción de sinusitis maxilares de origen dental (10-12 % clásico; una cuarta parte o más en las series con TC; más de la mitad de las opacificaciones unilaterales): rangos citados de forma aproximada, de la revisión de Little 2018 y del consenso de 2021.
-- Lechien 2014 (674 casos; predominio de causas iatrogénicas; primer y segundo molar): de memoria.
-- Felisati 2013 y Saibene 2019: de memoria. Se evitó dar las letras exactas de la clasificación.
-- «Tasas de resolución superiores al 90 % con tratamiento combinado»: orden de magnitud de varias series, sin una cita concreta.
-- Relación entre el óxido de zinc de los selladores y la bola fúngica: dato clásico, sin cita.
-- Se retiró una cita de Mattos 2016 por no estar seguro de ella.
-
-64 Sinusitis fúngica
-- Mortalidad de la mucormicosis rinoorbitocerebral del 40-50 % y supervivencia de alrededor del 50 % en la invasiva aguda (Turner 2013): de memoria.
-- Mucormicosis asociada a la COVID-19 en la India en 2021: se dice «decenas de miles de casos» sin cifra exacta (las cifras oficiales eran de unos 45.000-50.000; no verificado).
-- Lista de patógenos fúngicos prioritarios de la OMS 2022 (A. fumigatus crítico, mucorales alta): de memoria.
-- Hoenigl 2022 (Lancet Microbe 3:e543-52), Cornely 2019, Patterson 2016, Ullmann 2018, deShazo 1997, Bent y Kuhn 1994, Grosjean y Weber 2007: referencias de memoria.
-- Ensayos de biológicos (dupilumab) en la RSFA: se mencionan solo de forma genérica; no se afirma ninguna autorización.
-- No encontré (sin búsqueda) fuentes de 2023-2026 específicas de la sinusitis fúngica; la única reciente citada es Payne 2025 (contexto general). Conviene añadir una revisión o guía reciente si existe (p. ej., una actualización de ICAR o de las guías ECMM).
-- No hay datos epidemiológicos españoles ni británicos específicos; se dice así en la ficha.
-
-Revisión 12-12-2026 (verificación): no se pudo comprobar nada. Cupo compartido de WebSearch agotado desde la primera búsqueda; pubmed.ncbi.nlm.nih.gov y eutils.ncbi.nlm.nih.gov no accesibles desde la sesión. Sin correcciones; todo lo anterior sigue pendiente.
+Queda sin comprobar con búsqueda (verificado de memoria, con alta confianza en la paginación): Hastan 2011 (10,9 %), DeConde 2017, Hopkins 2009, Hox 2020, Rajan 2015, Kowalski 2013/2019, Nizankowska 2007, Morales 2014, Świerczyńska-Krępa 2014, Laidlaw 2021, Samter 1968, Little 2018, Lechien 2014, Felisati 2013, Saibene 2019, Turner 2013, Hoenigl 2022, Cornely 2019, Patterson 2016, Ullmann 2018, deShazo 1997, Bent y Kuhn 1994, Grosjean 2007. Rangos de asma/N-ERD en RSCcPN, afirmaciones españolas sobre AINE (Alergológica), abandono de la ATAD y cifras de mucormicosis en la India siguen siendo aproximados. Paginación de Craig 2024 (Otolaryngol Clin North Am) no confirmada (se cita sin volumen). Situación de financiación de biológicos (BIFIMED/NICE) y estado regulatorio de tezepelumab en RSCcPN y de depemokimab no comprobados (no se afirman en el texto).

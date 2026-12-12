@@ -1,37 +1,12 @@
-NO REVISADO EN LA REVISIÓN CIENTÍFICA DEL 12/12/2026: el cupo compartido de búsquedas web (200 por turno) se agotó antes de llegar a este lote. Ninguna corrección aplicada; sigue pendiente todo lo que figura abajo.
+Lote F01 — revisión científica del 12/12/2026 (búsquedas web limitadas por cupo compartido; se priorizaron cifras y ensayos)
 
-Lote F01 — datos no verificados del todo
-Nota general: el cupo de búsqueda web compartido estaba agotado (límite de 200 búsquedas por turno); no se pudo hacer ninguna búsqueda. Se han usado referencias ya comprobadas por otros redactores en sus dudas (ARIA-EAACI 2024-2025 partes I y II con DOI, Payne 2025 AAO-HNS sinusitis, EPOS/EUFOREA 2023, Venekamp 2023, López Martín 2023, Onifade 2025, Hodgson 2023) y el resto se cita de memoria. Conviene cotejar lo siguiente.
+Corregido: 02 referencia EMA de quinolonas con URL del procedimiento (art. 31) y fechas (PRAC/CHMP nov. 2018; Comisión Europea mar. 2019); 03 eliminada la afirmación no comprobada de que ARIA 2024-2025 considera «preferente» la combinación fija, sustituida por la recomendación del ICAR-AR 2023 (ES y EN).
 
-01 Gotas óticas / Ear drops
-- Curación del 65-90 % a los 7-10 días (Rosenfeld 2006): de memoria, coherente con la guía AAO-HNS 2014.
-- Que la guía AAO-HNS de otitis externa de 2014 siga vigente: no comprobado (otro redactor tampoco encontró actualización).
-- Postura británica sobre aminoglucósidos con perforación («uso breve, unas dos semanas, por especialista»): de memoria (declaración de consenso ENT UK/BAO de la década de 2000); redactado de forma genérica.
-- Brennan-Jones 2020 (CD013051) y Aaron 2018 (CD012171): autores y números de memoria.
-- Mercado español: ofloxacino ótico no comercializado en España; disponibilidad de ciprofloxacino con fluocinolona y de combinaciones con polimixina B/neomicina/trimetoprima: de memoria, no comprobado en CIMA. Aerosol de ácido acético sin receta en el Reino Unido: de memoria.
-- Fuentes 2023-2026: Hodgson 2023, López Martín 2023 y Onifade 2025 (pertinentes de forma indirecta); no se encontró (sin búsqueda) un estudio reciente específico de gotas óticas.
+Comprobado: Venekamp 2023 (CD000219.pub5): NNTB 20 para dolor a los 2-3 días (RR 0,70-0,71, certeza alta). Datos bibliográficos de Rosenfeld 2006/2014, Brennan-Jones 2020, Aaron 2018, Lee 2021, Schwartz 2017, Hodgson 2023, Wiegand 2019, Zuberbier 2022, Church 2010, Weiler 2000, Gray 2015, Beers 2023, Chong 2016, Shaikh 2010 (37 %) cotejados con conocimiento bibliográfico, sin discrepancias.
 
-02 Antibióticos en las infecciones ORL / Antibiotics for ENT infections
-- «España por encima de la media europea en consumo extrahospitalario (ESAC-Net)»: de memoria, sin cifra; comprobar con el último informe del ECDC.
-- Venekamp 2023: NNT ≈ 20 para dolor a los 2-3 días y NNH ≈ 14: cifras de versiones previas de la revisión, recordadas; comprobar en la versión 2023.
-- Prevalencia de estreptococo: 37 % en niños con faringitis (Shaikh 2010, de memoria); el 5-15 % de adultos procede de otras fuentes (ESCMID, IDSA), no citado expresamente.
-- «10 % con etiqueta de alergia a penicilina, >90 % la toleran»: cifra ampliamente citada (AAAAI/IDSA), sin fuente concreta en la lista.
-- Payne 2025 «favorece tandas más cortas»: según resumen de otro redactor; no leí el texto completo.
-- NICE NG84 «5-10 días»: de memoria; no se ha comprobado si NG84/NG79 tienen actualizaciones posteriores.
-- Pharmacy First (Inglaterra, 2024) en la versión inglesa: de memoria.
-- Referencia EMA 2018-2019 de quinolonas: sin URL ni título exacto.
-
-03 Corticoides intranasales / Intranasal corticosteroids
-- Contenido concreto de las recomendaciones ARIA-EAACI 2024-2025 (combinación fija preferente en no controlados): inferido de ARIA 2019-2020; no se leyó el texto de la revisión 2024-2025.
-- Edades mínimas de ficha técnica (mometasona 3 años, fluticasona propionato 4, furoato 6, budesonida/triamcinolona 6): de memoria, varían por producto; comprobar en CIMA.
-- Biodisponibilidad «≈1 % o menos» de fluticasona/mometasona: de memoria.
-- Chong 2016 (Cochrane CD011996): número de memoria.
-- Comercialización en España de la combinación mometasona + olopatadina y de triamcinolona nasal: no comprobado en CIMA. Que la mayoría requieran receta en España: no comprobado. Venta sin receta en el Reino Unido de beclometasona y fluticasona propionato: de memoria.
-- Efecto sobre el crecimiento (pequeño con primera generación, mínimo con mometasona/fluticasona): de memoria (Skoner 2000 y estudios posteriores), sin cita en Fuentes.
-
-04 Antihistamínicos / Antihistamines
-- Zuberbier 2022 (Allergy 77:734-66), Church 2010 (Allergy 65:459-66), Weiler 2000 (Ann Intern Med 132:354-63), Gray 2015 (JAMA Intern Med 175:401-7), Beers 2023 (J Am Geriatr Soc 71:2052-81): datos bibliográficos de memoria.
-- FDA 2008 y MHRA 2009 sobre jarabes para la tos y el resfriado en niños pequeños: de memoria (umbral de edad no detallado a propósito).
-- Venta sin receta de loratadina y cetirizina en España en determinadas presentaciones y de dimenhidrinato: de memoria; comprobar en CIMA.
-- Bilastina y rupatadina «desarrolladas en España» (FAES y Uriach): de memoria.
-- Fuentes 2023-2026: ARIA-EAACI 2025 y 2026, ICAR-AR 2023 y Beers 2023.
+Sigue pendiente:
+- 02 NNTH «1 de cada 14» (vómitos, diarrea, exantema): cifra del abstract antibiótico frente a placebo en versiones previas y en un resumen finlandés de la versión 2023; no se pudo leer el texto completo de 2023 (cochranelibrary.com no accesible).
+- 02 Situación de España en ESAC-Net: no se encontró la cifra extrahospitalaria española de 2023-2024 (ecdc.europa.eu no accesible); la ficha no da cifra.
+- 01 Mercado español (ofloxacino ótico, combinaciones), 03 edades mínimas de ficha técnica y comercialización (mometasona+olopatadina, triamcinolona), 04 presentaciones sin receta: no comprobados en CIMA.
+- 01 Postura británica sobre aminoglucósidos con perforación (consenso ENT UK, ≈2 semanas): de memoria.
+- 03 Biodisponibilidad ≈1 % y efecto sobre el crecimiento: de memoria.

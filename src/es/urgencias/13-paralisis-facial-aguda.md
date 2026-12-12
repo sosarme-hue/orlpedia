@@ -182,14 +182,14 @@ La parálisis de Bell no se puede prevenir. Sí algunas causas: la **vacuna fren
 ## Fuentes
 
 1. Baugh RF, Basura GJ, Ishii LE, et al. Clinical practice guideline: Bell's palsy. *Otolaryngol Head Neck Surg*. 2013;149(3 Suppl):S1-27.
-2. Martínez Pascual P, et al. Parálisis facial: guía de práctica clínica de la Sociedad Española de ORL. *Acta Otorrinolaringol Esp*. 2020;71(2):99-118.
-3. Japan Society of Facial Nerve Research. Summary of Japanese clinical practice guidelines for Bell's palsy (idiopathic facial palsy), 2023 update. *Auris Nasus Larynx*. 2024.
+2. Lassaletta L, Morales-Puebla JM, Altuna X, et al. Parálisis facial: guía de práctica clínica de la Sociedad Española de ORL. *Acta Otorrinolaringol Esp*. 2020;71(2):99-118. doi:10.1016/j.otorri.2018.12.004.
+3. Fujiwara T, Hato N, et al.; Japan Society of Facial Nerve Research. Summary of Japanese clinical practice guidelines for Bell's palsy (idiopathic facial palsy), 2023 update. *Auris Nasus Larynx*. 2024;51(5):840-5. doi:10.1016/j.anl.2024.07.003.
 4. Fieux M, et al. French Society of ENT (SFORL) guidelines (short version): management of primary facial palsy. *Eur Ann Otorhinolaryngol Head Neck Dis*. 2020;137(6):483-8.
 5. Sullivan FM, Swan IR, Donnan PT, et al. Early treatment with prednisolone or acyclovir in Bell's palsy. *N Engl J Med*. 2007;357(16):1598-607.
 6. Engström M, Berg T, Stjernquist-Desatnik A, et al. Prednisolone and valaciclovir in Bell's palsy: a randomised, double-blind, placebo-controlled, multicentre trial. *Lancet Neurol*. 2008;7(11):993-1000.
 7. Madhok VB, Gagyor I, Daly F, et al. Corticosteroids for Bell's palsy (idiopathic facial paralysis). *Cochrane Database Syst Rev*. 2016;7:CD001942.
 8. Gagyor I, Madhok VB, Daly F, Sullivan F. Antiviral treatment for Bell's palsy (idiopathic facial paralysis). *Cochrane Database Syst Rev*. 2019;9:CD001869.
-9. Babl FE, et al. Efficacy of prednisolone for Bell palsy in children: a randomized, double-blind, placebo-controlled, multicenter trial. *Neurology*. 2022;99(20):e2241-52.
+9. Babl FE, Herd D, Borland M, et al. Efficacy of prednisolone for Bell palsy in children: a randomized, double-blind, placebo-controlled, multicenter trial. *Neurology*. 2022;99(20):e2241-52.
 10. Peitersen E. Bell's palsy: the spontaneous course of 2,500 peripheral facial nerve palsies of different etiologies. *Acta Otolaryngol Suppl*. 2002;(549):4-30.
 11. House JW, Brackmann DE. Facial nerve grading system. *Otolaryngol Head Neck Surg*. 1985;93(2):146-7.
 12. BMJ Best Practice. [Bell's palsy](https://bestpractice.bmj.com/topics/en-gb/118). Revisado en 2025.

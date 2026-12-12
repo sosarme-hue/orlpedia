@@ -62,7 +62,7 @@ La revisión Cochrane de Head y colaboradores (2018) encontró que los lavados s
 
 ### Catarro común y rinosinusitis aguda
 
-En el [resfriado](../../enfermedades/resfriado-comun/), la revisión Cochrane de King y colaboradores (2015) halló beneficios **pequeños** y evidencia escasa: alivio de la congestión y quizá menos uso de descongestionantes, sobre todo en niños. Un ensayo piloto escocés (ELVIS; Ramalingam y colaboradores, *Scientific Reports*, 2019) sugirió que los lavados y gárgaras con agua salada hipertónica, empezados pronto, acortaban la duración del catarro en unos dos días; los resultados de un ensayo posterior en niños presentado por el mismo grupo en 2024 fueron en la misma dirección, pero hacen falta más estudios. En la [rinosinusitis aguda](../../enfermedades/rinosinusitis-aguda/), la guía NICE NG79 (2017) y la EPOS 2020 los consideran una medida de alivio razonable.
+En el [resfriado](../../enfermedades/resfriado-comun/), la revisión Cochrane de King y colaboradores (2015) halló beneficios **pequeños** y evidencia escasa: alivio de la congestión y quizá menos uso de descongestionantes, sobre todo en niños. Un ensayo piloto escocés (ELVIS; Ramalingam y colaboradores, *Scientific Reports*, 2019) sugirió que los lavados y gárgaras con agua salada hipertónica, empezados pronto, acortaban la duración del catarro en unos dos días; en un ensayo posterior en niños de hasta 6 años (ELVIS Kids, presentado en el Congreso de la European Respiratory Society de 2024 y pendiente de publicación en revista), quienes usaron gotas nasales de agua salada tuvieron síntomas una media de **6 días frente a 8** con la atención habitual, y hubo menos contagios en casa; hace falta ver el estudio completo publicado. En la [rinosinusitis aguda](../../enfermedades/rinosinusitis-aguda/), la guía NICE NG79 (2017) y la EPOS 2020 los consideran una medida de alivio razonable.
 
 ### Otras situaciones
 
@@ -146,7 +146,7 @@ El suero fisiológico en monodosis y muchos sistemas de lavado se venden en farm
 7. Kanjanawasee D, Seresirikachorn K, Chitsuthipakorn W, Snidvongs K. Hypertonic saline versus isotonic saline nasal irrigation: systematic review and meta-analysis. *Am J Rhinol Allergy*. 2018;32(4):269-79.
 8. Bousquet J, Schünemann HJ, Togias A, et al. Next-generation Allergic Rhinitis and Its Impact on Asthma (ARIA) guidelines for allergic rhinitis based on GRADE and real-world evidence. *J Allergy Clin Immunol*. 2020;145(1):70-80.
 9. National Institute for Health and Care Excellence. [Sinusitis (acute): antimicrobial prescribing (NG79)](https://www.nice.org.uk/guidance/ng79). 2017.
-10. Rosenfeld RM, Piccirillo JF, Chandrasekhar SS, et al. Clinical practice guideline (update): adult sinusitis. *Otolaryngol Head Neck Surg*. 2015;152(2 Suppl):S1-S39.
+10. Payne SC, McKenna M, Buckley J, et al. Clinical practice guideline: adult sinusitis update. *Otolaryngol Head Neck Surg*. 2025;173(Suppl 1):S1-S56. doi:10.1002/ohn.1344.
 11. U.S. Food and Drug Administration. [Is rinsing your sinuses with neti pots safe?](https://www.fda.gov/consumers/consumer-updates/rinsing-your-sinuses-neti-pots-safe).
 12. Centers for Disease Control and Prevention. [Naegleria fowleri: sinus rinsing for health or religious practice](https://www.cdc.gov/naegleria/).
 

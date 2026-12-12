@@ -62,7 +62,7 @@ The Cochrane review by Head and colleagues (2018) found that saline irrigation *
 
 ### Common cold and acute rhinosinusitis
 
-For the [common cold](../../enfermedades/resfriado-comun/), the Cochrane review by King and colleagues (2015) found **small** benefits and limited evidence: relief of congestion and perhaps less decongestant use, especially in children. A Scottish pilot trial (ELVIS; Ramalingam and colleagues, *Scientific Reports*, 2019) suggested that hypertonic saline nasal irrigation and gargling, started early, shortened colds by about two days; results of a later trial in children presented by the same group in 2024 pointed the same way, but more studies are needed. For [acute rhinosinusitis](../../enfermedades/rinosinusitis-aguda/), NICE NG79 (2017) and EPOS 2020 regard it as a reasonable self-care measure.
+For the [common cold](../../enfermedades/resfriado-comun/), the Cochrane review by King and colleagues (2015) found **small** benefits and limited evidence: relief of congestion and perhaps less decongestant use, especially in children. A Scottish pilot trial (ELVIS; Ramalingam and colleagues, *Scientific Reports*, 2019) suggested that hypertonic saline nasal irrigation and gargling, started early, shortened colds by about two days; in a later trial in children aged up to 6 (ELVIS Kids, presented at the 2024 European Respiratory Society Congress and not yet published in a journal), children given salt-water nose drops had symptoms for an average of **6 days versus 8** with usual care, with less spread within the household; the full published study is still awaited. For [acute rhinosinusitis](../../enfermedades/rinosinusitis-aguda/), NICE NG79 (2017) and EPOS 2020 regard it as a reasonable self-care measure.
 
 ### Other situations
 
@@ -146,7 +146,7 @@ In Spain, single-dose saline and many irrigation systems are sold in pharmacies 
 7. Kanjanawasee D, Seresirikachorn K, Chitsuthipakorn W, Snidvongs K. Hypertonic saline versus isotonic saline nasal irrigation: systematic review and meta-analysis. *Am J Rhinol Allergy*. 2018;32(4):269-79.
 8. Bousquet J, Schünemann HJ, Togias A, et al. Next-generation Allergic Rhinitis and Its Impact on Asthma (ARIA) guidelines for allergic rhinitis based on GRADE and real-world evidence. *J Allergy Clin Immunol*. 2020;145(1):70-80.
 9. National Institute for Health and Care Excellence. [Sinusitis (acute): antimicrobial prescribing (NG79)](https://www.nice.org.uk/guidance/ng79). 2017.
-10. Rosenfeld RM, Piccirillo JF, Chandrasekhar SS, et al. Clinical practice guideline (update): adult sinusitis. *Otolaryngol Head Neck Surg*. 2015;152(2 Suppl):S1-S39.
+10. Payne SC, McKenna M, Buckley J, et al. Clinical practice guideline: adult sinusitis update. *Otolaryngol Head Neck Surg*. 2025;173(Suppl 1):S1-S56. doi:10.1002/ohn.1344.
 11. U.S. Food and Drug Administration. [Is rinsing your sinuses with neti pots safe?](https://www.fda.gov/consumers/consumer-updates/rinsing-your-sinuses-neti-pots-safe).
 12. Centers for Disease Control and Prevention. [Naegleria fowleri: sinus rinsing for health or religious practice](https://www.cdc.gov/naegleria/).
 

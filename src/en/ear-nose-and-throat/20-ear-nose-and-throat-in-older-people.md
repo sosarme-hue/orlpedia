@@ -37,11 +37,11 @@ Older people consult more than anyone about ear, nose and throat problems, and y
 
 [Age-related hearing loss](../../enfermedades/presbiacusia/) is the most common cause of hearing loss in adults. It affects **high-pitched sounds** first, so the person "hears but doesn't understand", particularly in noisy places, in groups or with high-pitched voices. Age, genetics, lifetime noise exposure, smoking, diabetes and cardiovascular disease all play a part.
 
-- **How common:** in the United States, about two in three people aged 70 or over have hearing loss (Goman and Lin, *American Journal of Public Health*, 2016). WHO estimates that more than 25% of over-60s have disabling hearing loss. In the UK, RNID estimates that most people over 70 have some hearing loss.
+- **How common:** in the United States, nearly two in three people aged 70 or over have hearing loss (Lin and colleagues, *Journal of Gerontology*, 2011, using NHANES survey data). WHO estimates that more than 25% of over-60s have disabling hearing loss.
 - **Consequences:** isolation, depression, poorer quality of life, more falls and **cognitive decline**. The 2024 Lancet Commission on dementia attributes about 7% of dementia cases to hearing loss. In the **ACHIEVE** trial (Lin and colleagues, *Lancet*, 2023), supported hearing aid fitting did not slow cognitive decline across all participants, but it did so in those at higher risk; see [hearing and cognitive decline](../../audiologia/audicion-y-deterioro-cognitivo/).
 - **Hearing loss can be mistaken for dementia:** people who cannot hear well score worse on cognitive tests. Hearing should be checked before a memory assessment.
 - **Treatment:** [hearing aids](../../audiologia/audifonos-tipos-y-adaptacion/) (free through NHS audiology in the UK; for mild to moderate loss, over-the-counter hearing aids where they are authorised), a [cochlear implant](../../audiologia/implante-coclear-en-adultos/) if the loss is severe or profound and hearing aids are not enough (age is not a contraindication), assistive devices (hearing loops, captions, telephone amplifiers) and communication strategies.
-- **Earwax:** [earwax impaction](../../enfermedades/tapon-de-cerumen/) is much more common in older people, especially in care homes and among hearing aid users; the AAO-HNS guideline (2017) describes it in more than 30% of older people and people with learning disabilities. Removing it can improve hearing instantly (see earwax removal).
+- **Earwax:** [earwax impaction](../../enfermedades/tapon-de-cerumen/) is much more common in older people, especially in care homes and among hearing aid users; the AAO-HNS guideline (2017) cites figures of up to 57% in older people living in care homes and around a third in people with learning disabilities. Removing it can improve hearing instantly (see earwax removal).
 - **Tinnitus:** becomes more common with age; a meta-analysis estimated its prevalence at about 24% in people over 65 (Jarach and colleagues, *JAMA Neurology*, 2022). See tinnitus.
 
 ### Tips for talking with an older person with hearing loss
@@ -153,7 +153,7 @@ In the GP surgery, the doctor or practice nurse can ask about hearing (or use a 
 1. World Health Organization. *World Report on Hearing*. Geneva: WHO; 2021.
 2. Livingston G, Huntley J, Liu KY, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. *Lancet*. 2024;404(10452):572-628.
 3. Lin FR, Pike JR, Albert MS, et al. Hearing intervention versus health education control to reduce cognitive decline in older adults with hearing loss in the USA (ACHIEVE). *Lancet*. 2023;402(10404):786-797.
-4. Goman AM, Lin FR. Prevalence of hearing loss by severity in the United States. *Am J Public Health*. 2016;106(10):1820-1822.
+4. Lin FR, Thorpe R, Gordon-Salant S, Ferrucci L. Hearing loss prevalence and risk factors among older adults in the United States. *J Gerontol A Biol Sci Med Sci*. 2011;66(5):582-590.
 5. Schwartz SR, Magit AE, Rosenfeld RM, et al. Clinical practice guideline (update): earwax (cerumen impaction). *Otolaryngol Head Neck Surg*. 2017;156(1 Suppl):S1-S29.
 6. Jarach CM, Lugo A, Scala M, et al. Global prevalence and incidence of tinnitus: a systematic review and meta-analysis. *JAMA Neurol*. 2022;79(9):888-900.
 7. Agrawal Y, Van de Berg R, Wuyts F, et al. Presbyvestibulopathy: diagnostic criteria. Consensus document of the classification committee of the Bárány Society. *J Vestib Res*. 2019;29(4):161-170.

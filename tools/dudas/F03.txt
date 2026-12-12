@@ -1,42 +1,9 @@
-REVISIÓN CIENTÍFICA 12/12/2026: NO REALIZADA. El cupo de búsquedas web (200 por turno, compartido) se agotó antes de llegar a este lote; no se ha corregido nada. Todo lo de abajo sigue pendiente.
+Lote F03 — revisión científica del 12/12/2026
 
-Lote F03 — datos no verificados del todo (12/12/2026)
+Corregido (ES y EN): 09 URLs de los procedimientos EMA de metoclopramida (2013) y domperidona (2014). 10 Webster 2023 sistémicos con CD015171 y DOI; la supuesta revisión Cochrane «Diuretics for Ménière's disease» de 2023 no se encontró y se sustituyó por Burgess y Kundu 2006 (CD003599) ajustando el texto; revisión de estilo de vida con CD015244 y DOI; corregido error en ES («podría reducir» → «podría aumentar» la proporción con mejoría del vértigo). 11 primer autor de la guía SEORL corregido (Lassaletta L, no «Martínez Pascual P»); guía japonesa con volumen y páginas (Auris Nasus Larynx 2024;51(5):840-5) y su postura real (corticoide recomendación fuerte; antiviral recomendación débil según gravedad). 12 Definición de Dubái con volumen, páginas y DOI (Laryngoscope 2024;134(4):1614-24); confirmado el criterio de más de un episodio de reflujo faríngeo en 24 h.
 
-Nota general: el cupo compartido de búsquedas web estaba agotado al empezar el lote (0 búsquedas posibles). Todo se ha redactado con fuentes conocidas de memoria; conviene comprobar lo siguiente.
-
-09 Sedantes vestibulares y antieméticos
-- Marill KA et al. Ann Emerg Med 2000;36(4):310-9 (lorazepam iv vs dimenhidrinato iv): referencia y resultado de memoria.
-- Shih RD et al. J Emerg Med 2017;52(1):23-7 (diazepam vs meclizina): referencia y resultado de memoria.
-- O'Mahony D et al. STOPP/START v3, Eur Geriatr Med 2023;14(4):625-32: páginas de memoria.
-- AGS Beers 2023, J Am Geriatr Soc 2023;71(7):2052-81: páginas de memoria.
-- Restricciones EMA: metoclopramida 2013 (máx. 5 días, contraindicada <1 año) y domperidona 2014 (máx. ~1 semana): de memoria; URLs genéricas a ema.europa.eu.
-- Disponibilidad en España de tietilperazina, sulpirida, cinarizina y escopolamina; en el Reino Unido de cinarizina-dimenhidrinato: no comprobada en CIMA/BNF.
-- Afirmación de que la guía AAO-HNS de VPPB 2017 desaconseja supresores vestibulares de rutina: de memoria (coherente con la guía); no comprobé si existe una actualización posterior a 2017.
-
-10 Betahistina y diuréticos en la enfermedad de Ménière
-- Revisiones Cochrane 2023 de Webster KE et al. (intervenciones sistémicas, diuréticos, estilo de vida): títulos aproximados; citadas sin número CD ni volumen. Conclusiones (certeza baja/muy baja) de memoria.
-- BEMED: 221 pacientes y 9 meses, de memoria.
-- Revisión Cochrane de betahistina de 2001 (James y Burton) mencionada sin cita formal.
-- Indicación en ficha técnica española («síndrome de Ménière») y existencia de varios genéricos: no comprobado en CIMA.
-- NICE CKS Ménière: que recoja la betahistina como opción, de memoria.
-- Proporción de bilateralidad («un tercio o más»): orientativa, de memoria.
-
-11 Antivirales en la parálisis facial y el herpes zóster ótico
-- Sullivan 2007: 551 pacientes; recuperación a 9 meses ~94 % vs ~82 %: de memoria.
-- Engström 2008: 839 pacientes: de memoria.
-- Gagyor 2019 Cochrane: conclusiones resumidas sin cifras (no recordadas con seguridad).
-- Guía japonesa 2023 (Auris Nasus Larynx 2024): postura sobre antivirales simplificada; no verificada.
-- Guía SEORL 2020 y SFORL 2020: postura «opción en formas graves» de memoria.
-- Incidencia de Bell 15-30/100.000/año: rango orientativo de memoria.
-- Avisos de seguridad de la AEMPS sobre brivudina + fluoropirimidinas: existen según recuerdo, sin fecha concreta.
-- Financiación de Shingrix en España por cohortes: descrita de forma genérica; no comprobado el calendario vigente 2026.
-- Peitersen 2002: ~70 % de recuperación completa sin tratamiento (cifra global de memoria; en Bell idiopática es ~71 %).
-
-12 Inhibidores de la bomba de protones en el reflujo laringofaríngeo
-- Vaezi 2006: 145 pacientes, 16 semanas: de memoria.
-- TOPPITS: 346 pacientes, lansoprazol 30 mg/12 h 16 semanas, sin diferencias a 16 semanas y 12 meses: de memoria (coherente con el artículo).
-- Chen JW et al. AGA 2023 Clin Gastroenterol Hepatol 21(6):1414-21: volumen y páginas de memoria.
-- Targownik 2022 Gastroenterology 162(4):1334-42: de memoria.
-- Definición de Dubái (IFOS, Laryngoscope 2024): criterio de «más de un episodio de reflujo faríngeo en 24 h» de memoria; sin volumen ni páginas.
-- Omeprazol sin receta en España (dosis baja, envase pequeño) y en el Reino Unido: conocimiento general, sin comprobar presentaciones vigentes.
-- Vonoprazán: autorización en Japón y EE. UU. de memoria; no comprobada su situación en la UE/España (por eso no se menciona España).
+Sigue pendiente:
+- 09 Disponibilidad en España/Reino Unido de tietilperazina, sulpirida, cinarizina, escopolamina (CIMA/BNF); actualización de la guía AAO-HNS de VPPB posterior a 2017 no buscada.
+- 10 Indicación española de betahistina (CIMA); proporción de bilateralidad.
+- 11 Avisos AEMPS sobre brivudina (fecha), calendario de Shingrix 2026, incidencia de Bell 15-30/100.000.
+- 12 Presentaciones sin receta de omeprazol; situación de vonoprazán en la UE.

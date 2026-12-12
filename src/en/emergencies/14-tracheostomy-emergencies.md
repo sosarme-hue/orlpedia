@@ -51,7 +51,7 @@ Tubes have an **outer cannula**, often a removable **inner cannula** for cleanin
 ## How common it is
 
 - There is no Spanish or UK-wide register of people with a tracheostomy. In hospitals, most are performed in **intensive care units** for patients needing prolonged ventilation, and a growing number of people live at home with a tube.
-- The UK **Fourth National Audit Project** (NAP4, Cook and colleagues, 2011) found that about half of serious airway incidents in intensive care involved tracheostomies, usually through **displacement** of the tube, often in obese patients and out of hours.
+- The UK **Fourth National Audit Project** (NAP4, Cook and colleagues, 2011) collected 36 serious airway incidents in intensive care: half were accidental airway **displacements**, 14 of them of a tracheostomy tube (with 7 deaths), often in obese patients and out of hours.
 - The UK **NCEPOD report *On the right trach?*** (2014) found frequent gaps in training, bedside equipment, signage and discharge planning.
 - Quality improvement programmes such as the **Global Tracheostomy Collaborative** and the UK 20-hospital programme (McGrath and colleagues, *Br J Anaesth*, 2020) show that staff training, bed-head signs and emergency boxes reduce incidents.
 
@@ -185,7 +185,7 @@ Many tracheostomies are temporary and are removed once the cause resolves, after
 7. Brenner MJ, Pandian V, Milliren CE, et al. Global Tracheostomy Collaborative: data-driven improvements in patient safety through multidisciplinary teamwork, standardisation, education, and patient partnership. *Br J Anaesth*. 2020;125(1):e104-18.
 8. Mitchell RB, Hussey HM, Setzen G, et al. Clinical consensus statement: tracheostomy care. *Otolaryngol Head Neck Surg*. 2013;148(1):6-20.
 9. Ahmad I, et al. Difficult Airway Society 2025 guidelines for management of unanticipated difficult tracheal intubation in adults. *Br J Anaesth*. 2026;136(1):283-307. doi:10.1016/j.bja.2025.10.006.
-10. European Resuscitation Council. *ERC Guidelines 2025* (advanced life support and special circumstances chapters). 2025.
+10. European Resuscitation Council. [*ERC Guidelines 2025*](https://www.cprguidelines.eu/) (advanced life support and special circumstances chapters). 2025.
 11. Grant CA, Dempsey G, Harrison J, Jones T. Tracheo-innominate artery fistula after percutaneous tracheostomy: three case reports and a clinical review. *Br J Anaesth*. 2006;96(1):127-31.
 12. Flint PW, et al., eds. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Elsevier; 2021 (tracheotomy and laryngectomy chapters).
 

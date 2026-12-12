@@ -144,7 +144,7 @@ The **vestibular physiotherapist** designs habituation and gaze-stabilisation ex
 9. Hall CD, Herdman SJ, Whitney SL, et al. Vestibular rehabilitation for peripheral vestibular hypofunction: an updated clinical practice guideline from the Academy of Neurologic Physical Therapy of the APTA. *J Neurol Phys Ther*. 2022;46(2):118-77.
 10. 2023 American Geriatrics Society Beers Criteria Update Expert Panel. American Geriatrics Society 2023 updated AGS Beers Criteria for potentially inappropriate medication use in older adults. *J Am Geriatr Soc*. 2023;71(7):2052-81.
 11. O'Mahony D, Cherubini A, Guiteras AR, et al. STOPP/START criteria for potentially inappropriate prescribing in older people: version 3. *Eur Geriatr Med*. 2023;14(4):625-32.
-12. European Medicines Agency. [Metoclopramide-containing medicines: restrictions on use (2013)](https://www.ema.europa.eu/) and [Domperidone-containing medicines (2014)](https://www.ema.europa.eu/).
+12. European Medicines Agency. [Metoclopramide-containing medicines: restrictions on use (2013)](https://www.ema.europa.eu/en/medicines/human/referrals/metoclopramide-containing-medicines) and [Domperidone-containing medicines (2014)](https://www.ema.europa.eu/en/medicines/human/referrals/domperidone-containing-medicines).
 13. National Institute for Health and Care Excellence. [Clinical Knowledge Summaries: Vertigo](https://cks.nice.org.uk/topics/vertigo/).
 14. Spanish Agency of Medicines and Medical Devices (AEMPS). [CIMA: product information for dimenhydrinate, sulpiride, thiethylperazine, metoclopramide, diazepam and ondansetron](https://cima.aemps.es/).
 15. Flint PW, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Elsevier; 2021.

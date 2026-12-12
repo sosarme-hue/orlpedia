@@ -45,8 +45,8 @@ A surprising fact: stroke presenting **with vertigo alone**, without other obvio
 
 - Dizziness and vertigo account for about **2-4% of emergency department visits** in the USA, according to the GRACE-3 guideline (2023).
 - In a population-based study by Kerber and colleagues (2006), stroke was the cause in around **3%** of people seen in the emergency department with dizziness, vertigo or imbalance; the proportion is much higher in the **acute vestibular syndrome** seen in referral centres, where the series pooled by Tarnutzer and colleagues (2011) found a central cause in about **1 in 4** cases.
-- Posterior circulation strokes make up roughly **1 in 5** ischaemic strokes, and are the ones most often misdiagnosed in emergency departments: a meta-analysis by Tarnutzer and colleagues (*Neurology*, 2017) estimated that about 9% of strokes are missed at the first visit, with a clearly higher risk when the main symptom is dizziness.
-- In **Spain**, the Spanish Society of Neurology estimates around 100,000-120,000 strokes a year. In the **UK**, stroke is one of the leading causes of death and the leading cause of acquired adult disability.
+- Posterior circulation strokes make up roughly **1 in 5** ischaemic strokes, and are the ones most often misdiagnosed in emergency departments: a meta-analysis by Tarnutzer and colleagues (*Neurology*, 2017) estimated that about 9% of cerebrovascular events (stroke, transient ischaemic attack and subarachnoid haemorrhage) are missed at the first visit, with a much higher risk when the main symptom is dizziness (false negatives of 39% versus 4% with motor symptoms).
+- In **Spain**, the Spanish Society of Neurology estimated in 2024 about **90,000 new strokes a year** and more than 23,000 deaths (its figures have varied from year to year). In the **UK**, stroke is one of the leading causes of death and the leading cause of acquired adult disability.
 
 ## Causes and risk factors
 
@@ -94,7 +94,7 @@ Other tools: the **STANDING** algorithm (spontaneous nystagmus, direction, head 
 
 - **CT head**: useful to rule out **haemorrhage**, but its sensitivity for **posterior fossa infarction** in the first hours is **very low**. GRACE-3 advises against using non-contrast CT to rule out ischaemic stroke in dizziness.
 - **CT angiography**: shows basilar or vertebral occlusion and dissection; it is key if thrombectomy is being considered.
-- **Diffusion-weighted MRI**: the best test, but **it can be normal in the first 24-48 hours**. Saber Tehrani and colleagues (*Neurology*, 2014) described false negatives in about **1 in 8** strokes causing vertigo, more in small infarcts. If the examination is central and MRI is normal, the patient is treated as having a stroke and MRI is repeated.
+- **Diffusion-weighted MRI**: the best test, but **it can be normal in the first 24-48 hours**. Saber Tehrani and colleagues (*Neurology*, 2014) described false-negative initial MRI (done at 6-48 hours) in about **1 in 7** strokes causing an acute vestibular syndrome (15 of 105), and in **half of small infarcts** (≤ 10 mm: 8 of 15). If the examination is central and MRI is normal, the patient is treated as having a stroke and MRI is repeated.
 
 ### Differential diagnosis
 

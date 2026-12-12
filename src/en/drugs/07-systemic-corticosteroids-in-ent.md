@@ -98,7 +98,7 @@ Granulomatosis with polyangiitis and other vasculitides, sarcoidosis, perichondr
 - **Insomnia, restlessness, euphoria or irritability**; rarely psychosis or depression.
 - Increased appetite, indigestion (more so with NSAIDs), acne, facial flushing.
 - Raised eye pressure in susceptible people.
-- A large US study (Waljee and colleagues, *BMJ*, 2017) found that even courses of **less than 30 days** were associated, in the following month, with more **sepsis, venous thrombosis and fractures**; in children, data from Taiwan (Yao, *Ann Intern Med*, 2021) showed more gastrointestinal bleeding, sepsis and pneumonia after short bursts. Absolute risks are low, but real.
+- A large US study (Waljee and colleagues, *BMJ*, 2017) found that even courses of **less than 30 days** were associated, in the following month, with more **sepsis, venous thrombosis and fractures**; in children, data from Taiwan (Yao, *JAMA Pediatr*, 2021) showed more gastrointestinal bleeding, sepsis and pneumonia after short bursts. Absolute risks are low, but real.
 
 ### Repeated courses or long-term treatment
 
@@ -158,7 +158,7 @@ In Spain, prednisone, methylprednisolone, deflazacort and dexamethasone are fund
 3. Plontke SK, et al. Intratympanic corticosteroids for sudden sensorineural hearing loss. *Cochrane Database Syst Rev*. 2022;7:CD008080.
 4. Nosrati-Zarenoe R, Hultcrantz E. Corticosteroid treatment of idiopathic sudden sensorineural hearing loss: randomized triple-blind placebo-controlled trial. *Otol Neurotol*. 2012;33:523-31.
 5. Rauch SD, et al. Oral vs intratympanic corticosteroid therapy for idiopathic sudden sensorineural hearing loss. *JAMA*. 2011;305:2071-9.
-6. Sullivan FM, et al. Early treatment with prednisolone or acyclovir in Bell's palsy. *N Engl J Med*. 2007;357:1598-607.
+6. Sullivan FM, Swan IR, Donnan PT, et al. Early treatment with prednisolone or acyclovir in Bell's palsy. *N Engl J Med*. 2007;357(16):1598-607.
 7. Engström M, et al. Prednisolone and valaciclovir in Bell's palsy: a randomised, double-blind, placebo-controlled, multicentre trial. *Lancet Neurol*. 2008;7:993-1000.
 8. Baugh RF, et al. Clinical practice guideline: Bell's palsy. *Otolaryngol Head Neck Surg*. 2013;149(3 Suppl):S1-27.
 9. Madhok VB, et al. Corticosteroids for Bell's palsy (idiopathic facial paralysis). *Cochrane Database Syst Rev*. 2016;7:CD001942.
@@ -174,7 +174,7 @@ In Spain, prednisone, methylprednisolone, deflazacort and dexamethasone are fund
 19. Hayward GN, et al. Effect of oral dexamethasone without immediate antibiotics vs placebo on acute sore throat in adults (TOAST). *JAMA*. 2017;317:1535-43.
 20. Mitchell RB, et al. Clinical practice guideline: tonsillectomy in children (update). *Otolaryngol Head Neck Surg*. 2019;160(1 Suppl):S1-42.
 21. Waljee AK, et al. Short term use of oral corticosteroids and related harms among adults in the United States: population based cohort study. *BMJ*. 2017;357:j1415.
-22. Yao TC, et al. Association between oral corticosteroid bursts and severe adverse events in children. *Ann Intern Med*. 2021;174:1062-73.
+22. Yao TC, Wang JY, Chang SM, et al. Association of oral corticosteroid bursts with severe adverse events in children. *JAMA Pediatr*. 2021;175(7):723-9.
 23. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: product information for prednisone, methylprednisolone, deflazacort and dexamethasone](https://cima.aemps.es/).
 
 *Sources reviewed in December 2026.*

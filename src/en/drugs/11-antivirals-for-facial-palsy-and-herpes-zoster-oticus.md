@@ -49,7 +49,7 @@ Doses for zoster are higher than for herpes simplex. They are decided by the pre
 | AAO-HNS, Bell's palsy | 2013 | Strong recommendation in adults within 72 hours | **Not alone**; option combined with a steroid |
 | SEORL-CCC (Spain), facial palsy | 2020 | Yes, early | Option in severe or complete palsy |
 | SFORL (France) | 2020 | Yes | Option in severe forms |
-| Japanese guideline (update) | 2023 | Yes | Combination as an option in severe forms |
+| Japanese guideline (update) | 2023 | Yes (strong recommendation) | Weak recommendation; decide according to severity |
 | NICE CKS | Current | Prednisolone within 72 hours in people over 16 | Not routinely recommended in primary care |
 
 Sensible practice is therefore a **corticosteroid for all adults without contraindications** presenting within 72 hours, and **considering an added antiviral** when the palsy is **complete or near-complete** (House-Brackmann V-VI), explaining that the added benefit is small and uncertain. More in [systemic corticosteroids in ENT](../corticoides-sistemicos-en-orl/).
@@ -131,9 +131,9 @@ In Bell's palsy, the natural history of 2,500 cases described by Peitersen (2002
 ## Sources
 
 1. Baugh RF, Basura GJ, Ishii LE, et al. Clinical practice guideline: Bell's palsy. *Otolaryngol Head Neck Surg*. 2013;149(3 Suppl):S1-27.
-2. Martínez Pascual P, et al. Parálisis facial: guía de práctica clínica de la Sociedad Española de ORL. *Acta Otorrinolaringol Esp*. 2020;71(2):99-118.
+2. Lassaletta L, et al. Parálisis facial: guía de práctica clínica de la Sociedad Española de ORL. *Acta Otorrinolaringol Esp*. 2020;71(2):99-118.
 3. Fieux M, et al. French Society of ENT (SFORL) guidelines (short version): management of primary facial palsy. *Eur Ann Otorhinolaryngol Head Neck Dis*. 2020;137(6):483-8.
-4. Japan Society of Facial Nerve Research. Summary of Japanese clinical practice guidelines for Bell's palsy (idiopathic facial palsy), 2023 update. *Auris Nasus Larynx*. 2024.
+4. Japan Society of Facial Nerve Research. Summary of Japanese clinical practice guidelines for Bell's palsy (idiopathic facial palsy), 2023 update. *Auris Nasus Larynx*. 2024;51(5):840-5.
 5. Sullivan FM, Swan IR, Donnan PT, et al. Early treatment with prednisolone or acyclovir in Bell's palsy. *N Engl J Med*. 2007;357(16):1598-607.
 6. Engström M, Berg T, Stjernquist-Desatnik A, et al. Prednisolone and valaciclovir in Bell's palsy: a randomised, double-blind, placebo-controlled, multicentre trial. *Lancet Neurol*. 2008;7(11):993-1000.
 7. Gagyor I, Madhok VB, Daly F, Sullivan F. Antiviral treatment for Bell's palsy (idiopathic facial paralysis). *Cochrane Database Syst Rev*. 2019;9:CD001869.

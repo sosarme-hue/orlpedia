@@ -73,7 +73,7 @@ The original protocol lasted **12 weeks**, but now training for **at least 3-6 m
 - **Meta-analysis by Kattar and colleagues (*Otolaryngol Head Neck Surg*, 2021):** in post-viral loss, more patients reach a clinically meaningful improvement with training than without.
 - **Clinical Olfactory Working Group consensus (Addison and colleagues, *J Allergy Clin Immunol*, 2021)** and the **2023 European position paper:** recommend training for post-infectious and post-traumatic loss and advise against many other treatments for lack of evidence.
 - **Cochrane review of persistent post-COVID-19 smell loss (O'Byrne and colleagues, 2022):** specific evidence is sparse and of low certainty, although training remains a reasonable option because it is safe and cheap.
-- **Long-term follow-up:** Konstantinidis's group (*Rhinology*, 2016) found that extending training to 56 weeks increased the proportion of patients who improved compared with 16 weeks.
+- **Long-term follow-up:** Konstantinidis's group (*Rhinology*, 2016), in 111 patients with post-infectious loss, found that both trained groups (16 and 56 weeks) improved more than controls, that 56 weeks of training gave better results than 16, and that gains made in 16 weeks were maintained to the end of follow-up.
 
 Efficacy needs context. Many post-viral losses **improve on their own**: for COVID-19, a meta-analysis in the *BMJ* (Tan and colleagues, 2022) estimated that around **5%** of those affected still had persistent smell dysfunction at six months, while most recovered earlier. In post-viral loss from other causes, between one-third and two-thirds improve within one or two years. Training **adds to** this natural recovery; it does not guarantee a full return of smell. Prognosis is better in younger people, women, those with some remaining smell (hyposmia rather than anosmia), non-smokers and those who start early. Parosmia, although unpleasant, is often a **sign of regeneration**.
 
@@ -132,10 +132,11 @@ In Spain smell training needs no prescription and is not funded; in the UK it is
 5. Sorokowska A, Drechsler E, Karwowski M, Hummel T. Effects of olfactory training: a meta-analysis. *Rhinology*. 2017;55:17-26.
 6. Kattar N, Do TM, Unis GD, et al. Olfactory training for postviral olfactory dysfunction: systematic review and meta-analysis. *Otolaryngol Head Neck Surg*. 2021;164:244-54.
 7. Addison AB, Wong B, Ahmed T, et al. Clinical Olfactory Working Group consensus statement on the treatment of postinfectious olfactory dysfunction. *J Allergy Clin Immunol*. 2021;147:1704-19.
-8. Konstantinidis I, Tsakiropoulou E, Constantinidis J. Long term effects of olfactory training in patients with post-infectious olfactory loss. *Rhinology*. 2016;54:170-5.
+8. Konstantinidis I, Tsakiropoulou E, Constantinidis J. Long term effects of olfactory training in patients with post-infectious olfactory loss. *Rhinology*. 2016;54(2):170-5.
 9. O'Byrne L, Webster KE, MacKeith S, Philpott C, Hopkins C, Burton MJ. Interventions for the treatment of persistent post-COVID-19 olfactory dysfunction. *Cochrane Database Syst Rev*. 2022;9:CD013876.
 10. Tan BKJ, Han R, Zhao JJ, et al. Prognosis and persistence of smell and taste dysfunction in patients with covid-19: meta-analysis with parametric cure modelling of recovery curves. *BMJ*. 2022;378:e069503.
 11. Hummel T, Whitcroft KL, Rueter G, Haehner A. Intranasal vitamin A is beneficial in post-infectious olfactory loss. *Eur Arch Otorhinolaryngol*. 2017;274:2819-25.
 12. Desiato VM, Levy DA, Byun YJ, et al. The prevalence of olfactory dysfunction in the general population: a systematic review and meta-analysis. *Am J Rhinol Allergy*. 2021;35:195-205.
+13. Gudziol V, Lötsch J, Hähner A, Zahnert T, Hummel T. Clinical significance of results from olfactory testing. *Laryngoscope*. 2006;116(10):1858-63.
 
 *Sources reviewed and updated in December 2026.*

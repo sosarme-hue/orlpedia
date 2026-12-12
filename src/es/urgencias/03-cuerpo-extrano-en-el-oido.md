@@ -166,7 +166,7 @@ La gran mayoría de los cuerpos extraños del oído se extraen sin secuelas. Las
 1. Heim SW, Maughan KL. Foreign bodies in the ear, nose, and throat. *Am Fam Physician*. 2007;76(8):1185-9.
 2. Schulze SL, Kerschner J, Beste D. Pediatric external auditory canal foreign bodies: a review of 698 cases. *Otolaryngol Head Neck Surg*. 2002;127(1):73-8.
 3. Oyama LC. Foreign bodies of the ear, nose and throat. *Emerg Med Clin North Am*. 2019;37(1):121-30.
-4. Auditoría de cuerpos extraños en el oído y la nariz en un hospital pediátrico terciario de Queensland. *Aust J Gen Pract*. 2024 (noviembre).
+4. Lee J, Yau S. [Foreign bodies in the ear and nose of the Australian paediatric population](https://www1.racgp.org.au/ajgp/2024/november/foreign-bodies-in-the-ear-and-nose-of-the-australi) (auditoría clínica, 144 casos). *Aust J Gen Pract*. 2024;53(11).
 5. Estudio retrospectivo de cuerpos extraños óticos en 162 pacientes. *Pakistan Journal of Medicine and Dentistry*. 2024 (mayo).
 6. Children's Health Queensland. [Foreign body in ear: emergency management in children](https://www.childrens.health.qld.gov.au/). Guía clínica pediátrica.
 7. American Academy of Otolaryngology–Head and Neck Surgery. [ENT Health: Foreign bodies in the ear](https://www.enthealth.org/).

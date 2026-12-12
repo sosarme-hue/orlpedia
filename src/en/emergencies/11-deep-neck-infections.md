@@ -45,7 +45,7 @@ The organisms are usually **mixed**: streptococci (including the *anginosus* gro
 
 ## How common it is
 
-- **Peritonsillar abscess** is the commonest deep neck infection. In Denmark, studies by Klug and colleagues estimated an incidence of the order of **30-40 cases per 100,000 people per year**, peaking between ages 15 and 30.
+- **Peritonsillar abscess** is the commonest deep neck infection. In the Danish region of Aarhus, Klug (2014) calculated a mean incidence of **41 cases per 100,000 people per year** (2001-2006), one of the highest reported (other series give figures from 9 per 100,000), mainly in teenagers and young adults.
 - Among infections of the deep spaces proper, adults mainly have **dental-origin** infections and those of the **submandibular and parapharyngeal** spaces; children under 5 mainly have **retropharyngeal abscess** from suppurating nodes. In the Italian series by Boscolo-Rizzo and colleagues (2012), with **365 patients**, dental causes were the most frequent, and **diabetes** and involvement of several spaces were associated with complications.
 - Overall **mortality** is low in well-equipped hospitals (around 1-2% in large series), but that of **descending necrotising mediastinitis** remains high, between 10% and 40% depending on the series.
 - **Spain** and the **UK** have no population registers; deep neck infections are a common reason for admission to ENT and oral and maxillofacial surgery departments.
@@ -172,7 +172,7 @@ General practice sees most cases of pharyngotonsillitis and dental infection, an
 
 1. Boscolo-Rizzo P, Stellin M, Muzzi E, et al. Deep neck infections: a study of 365 cases highlighting recommendations for management and treatment. *Eur Arch Otorhinolaryngol*. 2012;269(4):1241-9.
 2. Huang TT, Liu TC, Chen PR, et al. Deep neck infection: analysis of 185 cases. *Head Neck*. 2004;26(10):854-60.
-3. Klug TE, Rusan M, Fuursted K, Ovesen T. Peritonsillar abscess: complication of acute tonsillitis or Weber's glands infection? *Otolaryngol Head Neck Surg*. 2016;155(2):199-207.
+3. Klug TE. Incidence and microbiology of peritonsillar abscess: the influence of season, age, and gender. *Eur J Clin Microbiol Infect Dis*. 2014;33(7):1163-7. doi:10.1007/s10096-014-2052-8.
 4. Cheng J, Elden L. Children with deep space neck infections: our experience with 178 children. *Otolaryngol Head Neck Surg*. 2013;148(6):1037-42.
 5. Riordan T. Human infection with *Fusobacterium necrophorum* (necrobacillosis), with a focus on Lemierre's syndrome. *Clin Microbiol Rev*. 2007;20(4):622-59.
 6. Estrera AS, Landay MJ, Grisham JM, et al. Descending necrotizing mediastinitis. *Surg Gynecol Obstet*. 1983;157(6):545-52.

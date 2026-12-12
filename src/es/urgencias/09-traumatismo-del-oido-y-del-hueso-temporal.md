@@ -47,7 +47,7 @@ Por eso un traumatismo del oído puede afectar a varios niveles:
 
 La clasificación **clásica** distingue fracturas **longitudinales** (paralelas al eje de la pirámide petrosa, del 70 al 90 % según las series; por golpes laterales, sangrado por el oído e hipoacusia de transmisión) y **transversales** (perpendiculares, por golpes occipitales o frontales, más graves para el oído interno y el facial). En la práctica muchas son **mixtas u oblicuas**.
 
-La clasificación **moderna**, más útil para predecir complicaciones, distingue según la tomografía si la fractura **respeta o atraviesa la cápsula ótica**. En el estudio de Little y Kesser (2006), las fracturas que **atraviesan la cápsula ótica** se asociaron con un riesgo varias veces mayor de **parálisis facial, fístula de líquido cefalorraquídeo e hipoacusia neurosensorial profunda** que las que la respetan, que son la gran mayoría.
+La clasificación **moderna**, más útil para predecir complicaciones, distingue según la tomografía si la fractura **respeta o atraviesa la cápsula ótica**. En el estudio de Little y Kesser (2006), las fracturas que **atraviesan la cápsula ótica** se asociaron, frente a las que la respetan (la gran mayoría), con una probabilidad unas **5 veces mayor de parálisis facial, 8 veces mayor de salida de líquido cefalorraquídeo por el oído y 25 veces mayor de hipoacusia neurosensorial**.
 
 | Tipo | Frecuencia aproximada | Audición | Facial | Líquido cefalorraquídeo |
 |---|---|---|---|---|

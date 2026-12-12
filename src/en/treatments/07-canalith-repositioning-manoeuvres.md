@@ -87,7 +87,7 @@ For people with neck or back problems or obesity, and for complex or recurrent B
 - **Epley and Semont** give similar results in comparative studies. **Brandt-Daroff exercises** are less effective as first treatment, although they may help habituation.
 - **Post-manoeuvre restrictions** (sleeping propped up, a neck collar, not bending the head for days) **do not improve** the result, and the AAO-HNS guideline recommends against imposing them. Mastoid vibration is not needed either.
 - In the emergency department, the **GRACE-3** guideline (Edlow and colleagues, 2023) recommends that emergency physicians themselves diagnose posterior canal BPPV with the Dix-Hallpike and treat it with the repositioning manoeuvre, rather than simply giving anti-vertigo drugs.
-- A recent systematic review (Alolayet and Murdin, *Frontiers in Neurology*, 2025) notes that comorbidities such as osteoporosis, vitamin D deficiency, diabetes and migraine are associated with poorer response and more recurrences.
+- A recent systematic review (Alolayet and Murdin, *Frontiers in Neurology*, 2025) (50 studies published between 2019 and 2024) notes that head trauma, vitamin D deficiency, migraine, other inner ear disorders such as Ménière's disease, hypertension, diabetes, osteoporosis and reduced neck mobility are associated with failure of the first manoeuvre; post-traumatic BPPV needs the most sessions.
 
 ## Side effects, risks and contraindications
 
@@ -155,7 +155,7 @@ The manoeuvres need no equipment and cost nothing: they are performed in health 
 2. von Brevern M, Bertholon P, Brandt T, et al. Benign paroxysmal positional vertigo: diagnostic criteria. Consensus document of the Committee for the Classification of Vestibular Disorders of the Bárány Society. *J Vestib Res*. 2015;25(3-4):105-17.
 3. Hilton MP, Pinder DK. The Epley (canalith repositioning) manoeuvre for benign paroxysmal positional vertigo. *Cochrane Database Syst Rev*. 2014;(12):CD003162.
 4. Edlow JA, Carpenter C, Akhter M, et al. Guidelines for reasonable and appropriate care in the emergency department 3 (GRACE-3): Acute dizziness and vertigo in the emergency department. *Acad Emerg Med*. 2023;30(5):442-86.
-5. Alolayet R, Murdin L. Systematic review (2019-2024) of BPPV comorbidities and their influence on the success of repositioning manoeuvres. *Front Neurol*. 2025.
+5. Alolayet R, Murdin L. Benign paroxysmal positional vertigo: a systematic review of the effects of comorbidities. *Front Neurol*. 2025;16:1595693. doi:10.3389/fneur.2025.1595693.
 6. Epley JM. The canalith repositioning procedure: for treatment of benign paroxysmal positional vertigo. *Otolaryngol Head Neck Surg*. 1992;107(3):399-404.
 7. Semont A, Freyss G, Vitte E. Curing the BPPV with a liberatory maneuver. *Adv Otorhinolaryngol*. 1988;42:290-3.
 8. Radtke A, von Brevern M, Tiel-Wilck K, et al. Self-treatment of benign paroxysmal positional vertigo: Semont maneuver vs Epley procedure. *Neurology*. 2004;63(1):150-2.

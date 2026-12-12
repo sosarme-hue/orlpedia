@@ -209,7 +209,7 @@ El pronóstico es **muy bueno**: la gran mayoría de los niños mejoran en 2-3 d
 ## Fuentes
 
 1. Lieberthal AS, et al. The diagnosis and management of acute otitis media. American Academy of Pediatrics clinical practice guideline. *Pediatrics*. 2013;131(3):e964-99.
-2. López Martín D, et al. Actualización del documento de consenso sobre etiología, diagnóstico y tratamiento de la otitis media aguda y sinusitis. *An Pediatr (Barc)*. 2023;98(5):362-72.
+2. López Martín D, Piñeiro Pérez R, Martínez Campos L, et al. Actualización del documento de consenso sobre etiología, diagnóstico y tratamiento de la otitis media aguda y sinusitis. *An Pediatr (Barc)*. 2023;98(5):362-72. doi:10.1016/j.anpedi.2023.03.003
 3. Venekamp RP, Sanders SL, Glasziou PP, Rovers MM. Antibiotics for acute otitis media in children. *Cochrane Database Syst Rev*. 2023;11:CD000219. doi:10.1002/14651858.CD000219.pub5.
 4. National Institute for Health and Care Excellence (NICE). [Otitis media (acute): antimicrobial prescribing (NG91)](https://www.nice.org.uk/guidance/ng91). 2018, actualizada en 2022.
 5. Rosenfeld RM, et al. Clinical practice guideline: tympanostomy tubes in children (update). *Otolaryngol Head Neck Surg*. 2022;166(1 Suppl):S1-S55.

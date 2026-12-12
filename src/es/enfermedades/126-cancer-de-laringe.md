@@ -34,7 +34,7 @@ El cáncer de laringe suele pasar por fases previas: la mucosa expuesta al tabac
 
 - **Mundo**: unos 189.000 casos nuevos y 103.000 muertes en 2022 (GLOBOCAN; Bray, 2024). Es mucho más frecuente en hombres (proporción de alrededor de 6-7 a 1), aunque la diferencia se reduce a medida que aumenta el tabaquismo femenino.
 - **España**: las estimaciones de la Red Española de Registros de Cáncer (REDECAN), recogidas por la Sociedad Española de Oncología Médica (SEOM) en su informe anual sobre las cifras del cáncer, sitúan el número de casos nuevos en torno a **3.000-3.500 al año**, más del 85 % en hombres. España tuvo durante décadas una de las incidencias más altas de Europa en hombres; la tendencia es descendente desde finales del siglo XX.
-- **Estados Unidos**: la American Cancer Society estimó para 2025 unos 12.000-13.000 casos nuevos (Siegel, 2025), con una incidencia que baja alrededor de un 2-3 % anual.
+- **Estados Unidos**: la American Cancer Society estimó para 2025 unos 13.000 casos nuevos (13.020) y unas 3.900 muertes (Siegel, 2025; NCI SEER), con una incidencia que baja alrededor de un 2-3 % anual.
 - **Edad**: la mayoría se diagnostica entre los 55 y los 75 años.
 - **Supervivencia**: en Estados Unidos (programa SEER), la supervivencia relativa a 5 años ronda el **60-62 %** en conjunto, cerca del **78-80 %** si el tumor está localizado en la laringe y en torno al **30-35 %** si hay metástasis a distancia. En el cáncer glótico T1 supera el 90 %. Es uno de los pocos cánceres en los que la supervivencia **no mejoró** en las décadas de 1980-2000 en algunos países, lo que se ha relacionado con un uso excesivo de tratamientos no quirúrgicos en tumores muy avanzados.
 

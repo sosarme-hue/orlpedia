@@ -147,7 +147,7 @@ Todos los antibióticos requieren **receta médica**; su dispensación sin recet
 15. Lemiengre MB, van Driel ML, Merenstein D, et al. Antibiotics for acute rhinosinusitis in adults. *Cochrane Database Syst Rev*. 2018;(9):CD006089.
 16. World Health Organization. [The WHO AWaRe (Access, Watch, Reserve) antibiotic book](https://www.who.int/publications/i/item/9789240062382). Ginebra: OMS; 2022.
 17. UK Health Security Agency. Group A streptococcal infections: report on seasonal activity in England, 2022 to 2023. Londres: UKHSA; 2023.
-18. European Medicines Agency. Quinolone and fluoroquinolone antibiotics: restrictions on use due to disabling and potentially permanent side effects. 2018-2019.
+18. European Medicines Agency. [Quinolone- and fluoroquinolone-containing medicinal products: Article 31 referral](https://www.ema.europa.eu/en/medicines/human/referrals/quinolone-fluoroquinolone-containing-medicinal-products). Recomendación del PRAC/CHMP de noviembre de 2018; decisión de la Comisión Europea de marzo de 2019.
 19. Plan Nacional frente a la Resistencia a los Antibióticos (PRAN). [Recomendaciones y datos de consumo](https://resistenciaantibioticos.es/). Consultado en diciembre de 2026.
 
 *Fuentes revisadas en diciembre de 2026.*

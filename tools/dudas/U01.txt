@@ -1,35 +1,8 @@
-REVISIÓN 12-12-2026 (verificación): NO REALIZADA. El cupo compartido de búsquedas web (200/turno) ya estaba agotado al empezar (0 búsquedas posibles) y pubmed.ncbi.nlm.nih.gov no es accesible en la sesión (DNS bloqueado). Corregido: nada. Todo lo de abajo sigue pendiente de comprobar.
+Lote U01 — revisión de verificación 12-12-2026 (cupo de 28 búsquedas compartido; WebFetch bloqueado para pubmed, cochranelibrary.com, nice.org.uk).
+Corregido: consenso SEORL-CCC 2019 (autores, 70(5):290-300 confirmados; DOI añadido); NoPAC (Ann Emerg Med 2021;77(6):631-40 confirmado; DOI añadido); revisión de alcance de la esfenopalatina identificada (Dispenza F et al., Eur Arch Otorhinolaryngol 2024;281(12):6229-38; 454 pacientes, resangrado 12,1 %, complicaciones 3 %; se quitó «16 estudios», no confirmado); auditoría AJGP (Lee J, Yau S, Aust J Gen Pract 2024;53(11), 144 casos, 37-53 % con anestesia general, confirmado, con URL); serie PLoS One de pilas nasales (Yan et al., 2024;19(8):e0309261, DOI; cifras confirmadas).
 
-Lote U01 — datos no verificados del todo (12-12-2026)
-Nota general: el acceso web a PubMed/PMC y RACGP estaba bloqueado en la sesión (WebFetch falló); solo se pudieron usar resúmenes de búsqueda.
-
-01 Sordera súbita (ES/EN)
-- HODOKORT: citado como NEJM Evid 2024;3(1):EVIDoa2300172 (publicación online en dic. 2023). Autores después de Plontke no comprobados (se cita «Plontke SK, et al.»). Tamaño muestral «más de 300» (protocolo: 312) sin confirmar el número final aleatorizado.
-- Cochrane intratimpánicos 2022 (CD008080.pub2): coautores no comprobados (se cita «et al.»).
-- Consenso SEORL-CCC: Herrera M, García Berrocal JR, García Arumí A, Lavilla MJ, Plaza G. Acta Otorrinolaringol Esp 2019;70(5):290-300 — volumen y páginas de memoria, sin verificar.
-- Joshua TG et al. JAMA Otolaryngol 2022;148(1):5-11 — páginas sin verificar.
-- Lin HC et al. Stroke 2008;39:2744-8; cifra «≈1,6 veces» (HR 1,64) de memoria.
-- Proporción de schwannoma vestibular entre sorderas súbitas: se dejó sin cifra («pequeña proporción»).
-- NICE NG98: criterios 24 h (<30 días) y 2 semanas (>30 días o empeoramiento en 4-90 días) de memoria.
-- No se encontró cifra española de incidencia.
-
-02 Epistaxis grave (ES/EN)
-- Solo se localizó una fuente 2023-2026 (revisión de alcance de 2024 sobre ligadura/cauterización de la esfenopalatina, 16 estudios, 454 pacientes, resangrado 12,1 %); revista y autores sin confirmar (citada por PMC11564265).
-- AAO-HNS 2020: la afirmación de que no recomienda antibióticos de rutina con taponamiento no se comprobó en el texto de la guía; se redactó de forma prudente.
-- NoPAC: tamaño (~500) y revista/páginas (Ann Emerg Med 2021;77(6):631-40) de memoria.
-- Swords C et al. J Laryngol Otol 2017;131(12):1108-30 — volumen y páginas sin verificar; riesgo de ictus por embolización 1,1-1,5 % (según resumen de búsqueda).
-- Seikaly H. NEJM 2021;384:944-51 — páginas de memoria.
-- «Urgencia ORL más frecuente / primera causa de ingreso urgente en ORL en España y Reino Unido»: afirmación habitual sin fuente concreta comprobada.
-- Joseph J et al. Cochrane 2018 CD004328: conclusión resumida de memoria.
-
-03 Cuerpo extraño en el oído (ES/EN)
-- Fuentes 2023-2026 sin autores: auditoría AJGP nov. 2024 (144 niños; 37-53 % con anestesia general, según resumen) y estudio de 162 pacientes en Pakistan Journal of Medicine and Dentistry, mayo 2024 (95,1 % en consulta, complicaciones 3,7 %). Datos tomados de resúmenes de búsqueda; autores, volumen y páginas pendientes.
-- Schulze SL et al. 2002 (698 casos): conclusiones sobre objetos esféricos e intentos repetidos de memoria.
-- No hay guías de sociedades (AAO-HNS, NICE, SEORL-CCC) específicas; se usaron revisiones y guías pediátricas australianas.
-- Enlaces a ENT Health genéricos (página principal), no a la página concreta.
-
-04 Cuerpo extraño en la nariz (ES/EN)
-- Serie PLoS One 2024 de 176 pilas nasales: autores, volumen y número de artículo sin confirmar (datos: 1,16 % de los CE nasales, 98,3 % de 1-5 años, perforación septal 17,6 %, 6,8 % con anestesia general).
-- Cook S et al. CMAJ 2012: tasa de éxito «≈60 %» de memoria (se recuerda 59,9 %).
-- Predominio en fosa derecha: dato clásico no verificado; redactado con prudencia.
-- Auditoría AJGP 2024: ver ficha 03.
+Sigue pendiente:
+01: HODOKORT: coautores y nº final aleatorizado (un resumen secundario da 308; «más de 300» es correcto); coautores de Cochrane CD008080.pub2; páginas de Joshua 2022; Lin 2008 (HR 1,64); criterios de NICE NG98.
+02: tamaño exacto de NoPAC (~500, sin confirmar 496); AAO-HNS 2020 y antibióticos con taponamiento; páginas de Swords 2017 y Seikaly 2021; «urgencia ORL más frecuente»; Cochrane Joseph 2018.
+03: estudio de 162 pacientes (Pakistan J Med Dent 2024) sin autores; Schulze 2002; enlaces genéricos a ENT Health.
+04: iniciales de los autores de Yan 2024; Cook 2012 (59,9 %); predominio en la fosa derecha.

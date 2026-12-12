@@ -74,12 +74,12 @@ La evidencia ha mejorado mucho en la última década, aunque sigue habiendo limi
 
 | Estudio | Diseño | Población | Resultado principal |
 |---|---|---|---|
-| **Poe y colaboradores**, *The Laryngoscope*, 2018 | Ensayo aleatorizado multicéntrico (EE. UU.) | Unos 320 adultos con disfunción obstructiva persistente | A las 6 semanas, el timpanograma se normalizó en alrededor del **52 %** con balón más tratamiento médico frente a un **14 %** con tratamiento médico solo; mejoría también en el ETDQ-7 |
+| **Poe y colaboradores**, *The Laryngoscope*, 2018 | Ensayo aleatorizado multicéntrico (EE. UU.) | Más de 200 adultos con disfunción obstructiva persistente, aleatorizados 2:1 | A las 6 semanas, el timpanograma se normalizó en el **51,8 %** con balón más tratamiento médico frente al **13,9 %** con tratamiento médico solo (62 % a las 24 semanas en el grupo del balón); los síntomas (ETDQ-7) se normalizaron en el 56 % frente al 8,5 %, sin efectos adversos graves |
 | **Meyer y colaboradores**, *Otology & Neurotology*, 2018 | Ensayo aleatorizado con seguimiento a 1 año | Adultos con disfunción obstructiva | Mayor mejoría del ETDQ-7 con el balón a las 6 semanas; la mejoría se mantenía al año en la mayoría |
 | **Froehlich y colaboradores**, *Otolaryngology–Head and Neck Surgery*, 2020 | Revisión sistemática y metaanálisis | Decenas de estudios, en su mayoría series de casos | Mejoría de síntomas, timpanometría y capacidad de autoinsuflación; complicaciones poco frecuentes y leves |
 | **Llewellyn y colaboradores**, *Health Technology Assessment*, 2014 | Revisión sistemática para el NIHR británico | Intervenciones en la disfunción tubárica del adulto | Evidencia entonces limitada y de baja calidad; pedía ensayos controlados (que llegaron después) |
 
-En conjunto, puede esperarse que **alrededor de dos de cada tres personas** bien seleccionadas noten una mejoría clara de los síntomas, con resultados que en las series se mantienen en los años siguientes en buena parte de ellas. Funciona peor cuando hay **enfermedad del oído medio establecida** (atelectasia avanzada, otitis crónica) o una causa nasal no controlada. La evidencia en **niños** procede sobre todo de series y metaanálisis de estudios pequeños; su papel frente a los tubos de ventilación todavía no está bien definido.
+En conjunto, en los ensayos **más de la mitad** de las personas bien seleccionadas notan una mejoría clara de los síntomas, con resultados que en las series se mantienen en los años siguientes en buena parte de ellas. Funciona peor cuando hay **enfermedad del oído medio establecida** (atelectasia avanzada, otitis crónica) o una causa nasal no controlada. La revisión **Cochrane** de 2025 (Swords y colaboradores) reunió los ensayos aleatorizados disponibles, que siguen siendo pocos; el resto de la evidencia procede de series de casos y estudios no aleatorizados con métodos heterogéneos. La evidencia en **niños** procede sobre todo de series y metaanálisis de estudios pequeños; su papel frente a los tubos de ventilación todavía no está bien definido.
 
 En la **barodisfunción** (dolor en aviones o al bucear) varias series describen que la mayoría de los pacientes pueden volar con menos molestias tras la dilatación, pero no hay ensayos aleatorizados de calidad. Quien bucea debe consultar además con un médico de medicina subacuática antes de volver a hacerlo.
 
@@ -90,7 +90,7 @@ Las complicaciones graves son **raras**. En las revisiones sistemáticas se han 
 | Complicación | Frecuencia aproximada | Comentario |
 |---|---|---|
 | Pequeño **sangrado nasal** | Frecuente, casi siempre mínimo | Cede solo |
-| **Enfisema subcutáneo** del cuello o la cara | Poco frecuente (alrededor del 1 % o menos en las series) | Por entrada de aire al sonarse o estornudar con fuerza; suele resolverse en días |
+| **Enfisema subcutáneo** del cuello o la cara | Poco frecuente | Por entrada de aire al sonarse o estornudar con fuerza; suele resolverse en días |
 | **Dolor de oído** o sensación de presión pasajera | Frecuente los primeros días | Analgesia simple |
 | Otitis media aguda tras la intervención | Poco frecuente | Tratamiento habitual |
 | **Trompa patulosa** inducida | Rara | Más probable si se seleccionó mal al paciente |
@@ -143,15 +143,16 @@ La dilatación con balón se realiza en servicios de ORL de hospitales públicos
 ## Fuentes
 
 1. Tucci DL, McCoul ED, Rosenfeld RM, et al. Clinical consensus statement: balloon dilation of the eustachian tube. *Otolaryngol Head Neck Surg*. 2019;161(1):6-17.
-2. National Institute for Health and Care Excellence. [Balloon dilation for chronic eustachian tube dysfunction (IPG665)](https://www.nice.org.uk/guidance/ipg665). 2019.
+2. National Institute for Health and Care Excellence. [Balloon dilation for chronic eustachian tube dysfunction (HTG534, antes IPG665)](https://www.nice.org.uk/guidance/htg534). 2019.
 3. Schilder AGM, Bhutta MF, Butler CC, et al. Eustachian tube dysfunction: consensus statement on definition, types, clinical presentation and diagnosis. *Clin Otolaryngol*. 2015;40(5):407-11.
-4. Poe D, Anand V, Dean M, et al. Balloon dilation of the eustachian tube for dilatory dysfunction: a randomized controlled trial. *Laryngoscope*. 2018;128(5):1200-6.
+4. Poe D, Anand V, Dean M, et al. Balloon dilation of the eustachian tube for dilatory dysfunction: a randomized controlled trial. *Laryngoscope*. 2018;128(5):1200-6. doi:10.1002/lary.26827.
 5. Meyer TA, O'Malley EM, Schlosser RJ, et al. A randomized controlled trial of balloon dilation as a treatment for persistent eustachian tube dysfunction with 1-year follow-up. *Otol Neurotol*. 2018;39(7):894-902.
 6. Froehlich MH, Le PT, Nguyen SA, McRackan TR, Rizk HG, Meyer TA. Eustachian tube balloon dilation: a systematic review and meta-analysis of treatment outcomes. *Otolaryngol Head Neck Surg*. 2020;163(5):870-82.
 7. McCoul ED, Anand VK, Christos PJ. Validating the clinical assessment of eustachian tube dysfunction: the Eustachian Tube Dysfunction Questionnaire (ETDQ-7). *Laryngoscope*. 2012;122(5):1137-41.
 8. Llewellyn A, Norman G, Harden M, et al. Interventions for adult Eustachian tube dysfunction: a systematic review. *Health Technol Assess*. 2014;18(46):1-180.
 9. Smith ME, Takwoingi Y, Deeks J, et al. Eustachian tube dysfunction: a diagnostic accuracy study and proposed diagnostic pathway. *PLoS One*. 2018;13(11):e0206946.
 10. Ockermann T, Reineke U, Upile T, Ebmeyer J, Sudhoff HH. Balloon dilation eustachian tuboplasty: a feasibility study. *Otol Neurotol*. 2010;31(7):1100-3.
-11. Watkinson JC, Clarke RW (eds.). *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8.ª ed. CRC Press; 2018.
+11. Swords C, Smith ME, Patel A, et al. Balloon dilatation of the Eustachian tube for obstructive Eustachian tube dysfunction in adults. *Cochrane Database Syst Rev*. 2025;2(2):CD013429. doi:10.1002/14651858.CD013429.pub2.
+12. Watkinson JC, Clarke RW (eds.). *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8.ª ed. CRC Press; 2018.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

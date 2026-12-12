@@ -128,7 +128,7 @@ Los anticuerpos monoclonales frenan la inflamación tipo 2. Se administran por v
 
 **Criterios de indicación (EPOS/EUFOREA, actualización de 2023)**: pólipos bilaterales en una persona **ya operada** (o que no puede operarse) con **al menos tres** de estos cinco criterios: signos de **inflamación tipo 2** (eosinófilos en tejido ≥ 10 por campo, en sangre ≥ 150/µL o IgE total ≥ 100 UI/mL); **necesidad de corticoides sistémicos** (dos o más ciclos al año o uso prolongado) o contraindicación para ellos; **calidad de vida muy afectada** (SNOT-22 ≥ 40); **pérdida importante del olfato** (anosmia en una prueba validada), y **asma** que requiere corticoides inhalados de forma regular. Sin cirugía previa, solo en casos excepcionales y con cuatro criterios. La respuesta se valora a los **6 meses** y al **año**; si no hay beneficio claro, se suspende o se cambia.
 
-En comparaciones indirectas (metaanálisis en red), el dupilumab suele quedar en cabeza para el olfato y el tamaño de los pólipos; el ensayo comparativo directo **EVEREST**, en pacientes con pólipos y asma, mostró ventaja del dupilumab sobre el omalizumab en pólipos y olfato. Los biológicos son caros, exigen seguimiento y no sustituyen al corticoide nasal. En **España** están autorizados en la UE y su financiación está restringida a la RSCcPN grave no controlada, con dispensación hospitalaria; la situación concreta de cada fármaco debe consultarse en la AEMPS (CIMA) y en el Ministerio de Sanidad. Ver [biológicos en la poliposis nasal](../../novedades/farmacos-biologicos-en-la-poliposis-nasal/).
+En comparaciones indirectas (metaanálisis en red), el dupilumab suele quedar en cabeza para el olfato y el tamaño de los pólipos; el ensayo comparativo directo **EVEREST**, en pacientes con pólipos y asma, mostró ventaja del dupilumab sobre el omalizumab en pólipos y olfato a las 24 semanas (De Corso y colaboradores, *Lancet Respiratory Medicine*, 2025). Los biológicos son caros, exigen seguimiento y no sustituyen al corticoide nasal. En **España** están autorizados en la UE y su financiación está restringida a la RSCcPN grave no controlada, con dispensación hospitalaria; la situación concreta de cada fármaco debe consultarse en la AEMPS (CIMA) y en el Ministerio de Sanidad. Ver [biológicos en la poliposis nasal](../../novedades/farmacos-biologicos-en-la-poliposis-nasal/).
 
 ### Medicina personalizada y equipo
 
@@ -183,18 +183,19 @@ La RSCcPN es **crónica**: con tratamiento la mayoría de las personas consigue 
 1. Fokkens WJ, Lund VJ, Hopkins C, et al. European Position Paper on Rhinosinusitis and Nasal Polyps 2020 (EPOS 2020). *Rhinology*. 2020;58(Suppl S29):1-464.
 2. Fokkens WJ, Viskens AS, Backer V, et al. EPOS/EUFOREA update on indication and evaluation of biologics in chronic rhinosinusitis with nasal polyps 2023. *Rhinology*. 2023;61(3):194-202.
 3. Payne SC, et al. Clinical practice guideline: adult sinusitis update. *Otolaryngol Head Neck Surg*. 2025;173(Suppl 1):S1-S56.
-4. Alobid I, et al. Spanish consensus on the management of chronic rhinosinusitis with nasal polyps (POLINA 2.0). *J Investig Allergol Clin Immunol*. 2023.
+4. Alobid I, Colás C, Castillo JA, et al. Spanish consensus on the management of chronic rhinosinusitis with nasal polyps (POLIposis NAsal/POLINA 2.0). *J Investig Allergol Clin Immunol*. 2023;33(5):317-31.
 5. Orlandi RR, Kingdom TT, Smith TL, et al. International consensus statement on allergy and rhinology: rhinosinusitis 2021 (ICAR-RS-2021). *Int Forum Allergy Rhinol*. 2021;11(3):213-739.
 6. Hastan D, Fokkens WJ, Bachert C, et al. Chronic rhinosinusitis in Europe – an underestimated disease. A GA²LEN study. *Allergy*. 2011;66(9):1216-23.
 7. Bachert C, Han JK, Desrosiers M, et al. Efficacy and safety of dupilumab in patients with severe chronic rhinosinusitis with nasal polyps (LIBERTY NP SINUS-24 and LIBERTY NP SINUS-52). *Lancet*. 2019;394:1638-50.
 8. Gevaert P, Omachi TA, Corren J, et al. Efficacy and safety of omalizumab in nasal polyposis: 2 randomized phase 3 trials. *J Allergy Clin Immunol*. 2020;146(3):595-605.
 9. Han JK, Bachert C, Fokkens W, et al. Mepolizumab for chronic rhinosinusitis with nasal polyps (SYNAPSE): a randomised, double-blind, placebo-controlled, phase 3 trial. *Lancet Respir Med*. 2021;9(10):1141-53.
-10. Lipworth BJ, et al. Tezepelumab in adults with severe chronic rhinosinusitis with nasal polyps (WAYPOINT). *N Engl J Med*. 2025.
+10. Lipworth BJ, Han JK, Desrosiers M, et al. Tezepelumab in adults with severe chronic rhinosinusitis with nasal polyps (WAYPOINT). *N Engl J Med*. 2025;392(12):1178-88.
 11. Chong LY, Head K, Hopkins C, et al. Intranasal steroids versus placebo or no intervention for chronic rhinosinusitis. *Cochrane Database Syst Rev*. 2016;4:CD011996.
 12. Chong LY, Head K, Hopkins C, et al. Saline irrigation for chronic rhinosinusitis. *Cochrane Database Syst Rev*. 2016;4:CD011995.
 13. Hopkins C, Slack R, Lund V, et al. Long-term outcomes from the English national comparative audit of surgery for nasal polyposis and chronic rhinosinusitis. *Laryngoscope*. 2009;119(12):2459-65.
 14. DeConde AS, Mace JC, Levy JM, et al. Prevalence of polyp recurrence after endoscopic sinus surgery for chronic rhinosinusitis with nasal polyposis. *Laryngoscope*. 2017;127(3):550-5.
 15. Hox V, Lourijsen E, Jordens A, et al. Benefits and harm of systemic steroids for short- and long-term use in rhinitis and rhinosinusitis: an EAACI position paper. *Clin Transl Allergy*. 2020;10:1.
 16. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: centro de información de medicamentos](https://cima.aemps.es/). Consultado en diciembre de 2026.
+17. De Corso E, et al. Dupilumab versus omalizumab in patients with chronic rhinosinusitis with nasal polyps and coexisting asthma (EVEREST): a multicentre, randomised, double-blind, head-to-head phase 4 trial. *Lancet Respir Med*. 2025;13(12):1067-77.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

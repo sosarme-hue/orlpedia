@@ -26,7 +26,7 @@ The **maxillary sinus** is the largest of the paranasal sinuses; it fills the ch
 2. **The bacteria are those of the mouth**: mixed flora dominated by **anaerobes** (such as *Prevotella*, *Fusobacterium* or *Peptostreptococcus*) and oral streptococci, which explains the **bad smell** and why some antibiotics commonly used for sinusitis fail.
 3. **It does not clear unless the tooth is treated**: while the source persists, the sinus becomes reinfected.
 
-In 2021 an international group of ENT surgeons, dentists, oral and maxillofacial surgeons and radiologists published the first **multidisciplinary consensus on its diagnosis** (Craig and colleagues, *Int Forum Allergy Rhinol*), followed in 2024 by a consensus on its management.
+In 2021 an international group of ENT surgeons, dentists, oral and maxillofacial surgeons and radiologists published the first **international multidisciplinary consensus on its diagnosis** (Craig and colleagues, *Int Forum Allergy Rhinol*); a year earlier, in 2020, a multidisciplinary group led by the same author had published a consensus on its management.
 
 ## How common it is
 
@@ -119,7 +119,7 @@ The key principle is that **both parts of the problem must be treated**: the den
 | Oroantral fistula with sinusitis | Clear the sinus (through the nose) and close the fistula, at the same sitting or in two stages |
 | Orbital or intracranial complication | **Emergency**: intravenous antibiotics, imaging and surgery as needed |
 
-With combined treatment, published series describe **very high resolution rates**, generally above 90%. Some series find that a proportion of patients improve with endoscopic surgery even before the tooth has been treated, but most experts insist that a proven dental source should not be left untreated.
+With combined treatment, published series describe **very high resolution rates**, generally above 90% (Craig, Saibene and Felisati, *Otolaryngologic Clinics of North America*, 2024). Some series find that a proportion of patients improve with endoscopic surgery even before the tooth has been treated, but most experts insist that a proven dental source should not be left untreated.
 
 ## What happens in primary care and when to refer
 
@@ -171,7 +171,7 @@ Complications are rare, but because of their anaerobic flora, sinusitis of denta
 ## Sources
 
 1. Craig JR, Poetker DM, Aksoy U, et al. Diagnosing odontogenic sinusitis: an international multidisciplinary consensus statement. *Int Forum Allergy Rhinol*. 2021;11(8):1235-48.
-2. Craig JR, et al. Management of odontogenic sinusitis: multidisciplinary consensus statement. *Int Forum Allergy Rhinol*. 2024.
+2. Craig JR, Tataryn RW, Aghaloo TL, et al. Management of odontogenic sinusitis: multidisciplinary consensus statement. *Int Forum Allergy Rhinol*. 2020;10(7):901-12.
 3. Fokkens WJ, Lund VJ, Hopkins C, et al. European Position Paper on Rhinosinusitis and Nasal Polyps 2020 (EPOS 2020). *Rhinology*. 2020;58(Suppl S29):1-464.
 4. Payne SC, et al. Clinical practice guideline: adult sinusitis update. *Otolaryngol Head Neck Surg*. 2025;173(Suppl 1):S1-S56.
 5. Little RE, Long CM, Loehrl TA, Poetker DM. Odontogenic sinusitis: a review of the current literature. *Laryngoscope Investig Otolaryngol*. 2018;3(2):110-4.
@@ -180,5 +180,6 @@ Complications are rare, but because of their anaerobic flora, sinusitis of denta
 8. Saibene AM, Collurà F, Pipolo C, et al. Odontogenic rhinosinusitis and sinonasal complications of dental disease or treatment: prospective validation of a classification and treatment protocol. *Eur Arch Otorhinolaryngol*. 2019;276(2):401-6.
 9. Orlandi RR, Kingdom TT, Smith TL, et al. International consensus statement on allergy and rhinology: rhinosinusitis 2021 (ICAR-RS-2021). *Int Forum Allergy Rhinol*. 2021;11(3):213-739.
 10. ENT UK. [Patient information: sinusitis](https://www.entuk.org/). Accessed December 2026.
+11. Craig JR, Saibene AM, Felisati G. Sinusitis management in odontogenic sinusitis. *Otolaryngol Clin North Am*. 2024.
 
 *Sources reviewed and updated in December 2026.*

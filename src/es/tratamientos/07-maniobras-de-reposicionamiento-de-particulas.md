@@ -87,7 +87,7 @@ Para personas con problemas de cuello, espalda u obesidad, y para VPPB complejos
 - **Epley y Semont** dan resultados similares en los estudios comparativos. Los **ejercicios de Brandt-Daroff** son menos eficaces como tratamiento inicial, aunque pueden ayudar a habituarse.
 - Las **restricciones posteriores** (dormir semisentado, collarín, no agachar la cabeza durante días) **no mejoran** el resultado y la guía de la AAO-HNS recomienda no imponerlas. Tampoco hace falta aplicar vibración en la mastoides.
 - En urgencias, la guía **GRACE-3** (Edlow y colaboradores, 2023) recomienda que los propios médicos de urgencias diagnostiquen el VPPB del conducto posterior con el Dix-Hallpike y lo traten con la maniobra de reposicionamiento, en lugar de limitarse a dar antivertiginosos.
-- Una revisión sistemática reciente (Alolayet y Murdin, *Frontiers in Neurology*, 2025) señala que comorbilidades como la osteoporosis, el déficit de vitamina D, la diabetes o la migraña se asocian a peor respuesta y a más recaídas.
+- Una revisión sistemática reciente (Alolayet y Murdin, *Frontiers in Neurology*, 2025) (50 estudios publicados entre 2019 y 2024) señala que el traumatismo craneal, el déficit de vitamina D, la migraña, otras enfermedades del oído interno como el Ménière, la hipertensión, la diabetes, la osteoporosis o la movilidad cervical reducida se asocian a más fracasos de la primera maniobra; los VPPB postraumáticos son los que más sesiones necesitan.
 
 ## Efectos adversos, riesgos y contraindicaciones
 
@@ -155,7 +155,7 @@ Las maniobras no necesitan aparatos ni tienen coste: se hacen en centros de salu
 2. von Brevern M, Bertholon P, Brandt T, et al. Benign paroxysmal positional vertigo: diagnostic criteria. Consensus document of the Committee for the Classification of Vestibular Disorders of the Bárány Society. *J Vestib Res*. 2015;25(3-4):105-17.
 3. Hilton MP, Pinder DK. The Epley (canalith repositioning) manoeuvre for benign paroxysmal positional vertigo. *Cochrane Database Syst Rev*. 2014;(12):CD003162.
 4. Edlow JA, Carpenter C, Akhter M, et al. Guidelines for reasonable and appropriate care in the emergency department 3 (GRACE-3): Acute dizziness and vertigo in the emergency department. *Acad Emerg Med*. 2023;30(5):442-86.
-5. Alolayet R, Murdin L. Revisión sistemática (2019-2024) sobre las comorbilidades del VPPB y su influencia en el éxito de las maniobras de reposicionamiento. *Front Neurol*. 2025.
+5. Alolayet R, Murdin L. Benign paroxysmal positional vertigo: a systematic review of the effects of comorbidities. *Front Neurol*. 2025;16:1595693. doi:10.3389/fneur.2025.1595693.
 6. Epley JM. The canalith repositioning procedure: for treatment of benign paroxysmal positional vertigo. *Otolaryngol Head Neck Surg*. 1992;107(3):399-404.
 7. Semont A, Freyss G, Vitte E. Curing the BPPV with a liberatory maneuver. *Adv Otorhinolaryngol*. 1988;42:290-3.
 8. Radtke A, von Brevern M, Tiel-Wilck K, et al. Self-treatment of benign paroxysmal positional vertigo: Semont maneuver vs Epley procedure. *Neurology*. 2004;63(1):150-2.

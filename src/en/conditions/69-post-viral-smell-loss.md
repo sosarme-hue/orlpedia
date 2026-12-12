@@ -36,7 +36,7 @@ Recovery requires new neurons to mature and reconnect correctly with the bulb. W
 - **General population:** smell dysfunction measured with tests affects about **20%** of adults and rises with age; complete anosmia affects a small percentage (meta-analysis by Desiato and colleagues, *American Journal of Rhinology & Allergy*, 2021). In Spain, the population-based OLFACAT study (Mullol and colleagues, *BMJ Open*, 2012), carried out in Catalonia with scented magazine inserts, found some smell impairment in roughly **one in five** participants. In the UK, the charity Fifth Sense supports people with smell and taste disorders and has helped raise awareness of their impact.
 - **Before COVID-19:** post-viral loss accounted, depending on the series, for **10% to 40%** of patients in specialist smell clinics, rivalled only by [chronic rhinosinusitis](../rinosinusitis-cronica-con-polipos-nasales/); it was commoner in women and between the ages of 40 and 60 (European position paper by Hummel and colleagues, 2017, updated by Whitcroft and colleagues in 2023).
 - **With COVID-19:** sudden smell loss was one of the most characteristic symptoms of the early variants, affecting around half of infected people in Europe and North America in 2020. In the meta-analysis by **Tan and colleagues** (*BMJ*, 2022; 18 studies, 3,699 patients), models estimated that about 74% had recovered smell by 30 days and around 96% by 180 days, but with **5.6%** persistent loss at 6 months; women and those with a more severe initial loss recovered less well. With the omicron variant and population immunity, smell loss has become **much less common**.
-- Follow-up studies with objective tests at 2 and 3 years (for example, those by Boscolo-Rizzo's group in Italy) show that **recovery can continue for years**, although some patients keep a mild hyposmia that they may not notice.
+- Follow-up studies with objective tests at 2 and 3 years (for example, those by Boscolo-Rizzo's group in Italy) show that **recovery can continue for years**: in their mild COVID-19 cohort, measured olfactory dysfunction fell from 27.3% at 2 years to 13.6% at 3 years, no longer significantly different from controls (10.2%), although some patients keep a mild hyposmia that they may not notice.
 
 ## Causes and risk factors
 
@@ -197,8 +197,8 @@ Questions about recovery are answered in [will I get my sense of smell back?](..
 10. Cardesín A, Alobid I, Benítez P, et al. Barcelona Smell Test-24 (BAST-24): validation and smell characteristics in the healthy Spanish population. *Rhinology*. 2006;44:83-9.
 11. Oleszkiewicz A, Schriever VA, Croy I, et al. Updated Sniffin' Sticks normative data based on an extended sample of 9139 subjects. *Eur Arch Otorhinolaryngol*. 2019;276:719-28.
 12. Reden J, Mueller A, Mueller C, et al. Recovery of olfactory function following closed head injury or infections of the upper respiratory tract. *Arch Otolaryngol Head Neck Surg*. 2006;132:265-9.
-13. Yan CH, Jang SS, Lin HC, et al. Use of platelet-rich plasma for COVID-19-related olfactory loss: a randomized controlled trial. *Int Forum Allergy Rhinol*. 2023;13:989-97.
-14. Boscolo-Rizzo P, et al. Psychophysical smell follow-up studies at 2 and 3 years after mild COVID-19 (*Rhinology* and *JAMA Otolaryngol Head Neck Surg*, 2023-2024).
+13. Yan CH, Jang SS, Lin HC, et al. Use of platelet-rich plasma for COVID-19-related olfactory loss: a randomized controlled trial. *Int Forum Allergy Rhinol*. 2023;13(6):989-97.
+14. Boscolo-Rizzo P, et al. Olfactory and gustatory function 3 years after mild COVID-19: a cohort psychophysical study. *JAMA Otolaryngol Head Neck Surg*. 2024;150(1):79-81.
 15. [ENT UK: patient information](https://www.entuk.org/).
 
 *Sources reviewed in December 2026.*

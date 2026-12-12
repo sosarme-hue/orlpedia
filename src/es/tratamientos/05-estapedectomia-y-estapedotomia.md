@@ -85,10 +85,10 @@ El láser permite abrir la platina sin tocarla apenas, lo que teóricamente redu
 ## Eficacia
 
 - La gran serie prospectiva de **Vincent y colaboradores** (*Otology & Neurotology*, 2006), con **3.050 estapedotomías** primarias, consiguió una diferencia aéreo-ósea final de **10 dB o menos en alrededor del 94 %** de los oídos, con una tasa de cofosis (pérdida total) inferior al 1 %.
-- Las series de distintos centros y las revisiones recientes, como la de Shrikrishna y Deepa (*Cureus*, 2025) sobre el tamaño de la fenestración y el diámetro del pistón, sitúan el cierre del gap a 10 dB o menos entre el **75 y el 95 %**, según la experiencia del equipo, la técnica y el criterio de medida. Los pistones de 0,6 mm parecen dar algo más de ganancia en graves que los de 0,4 mm, sin diferencias en agudos.
+- Las series de distintos centros y las revisiones recientes, como la de Shrikrishna y Deepa (*Cureus*, 2025) sobre el tamaño de la fenestración y el diámetro del pistón, sitúan el cierre del gap a 10 dB o menos en una proporción muy variable (entre el 57 y el 89 % de los casos en los 11 estudios de esa revisión; hasta más del 90 % en las grandes series de centros con mucha experiencia), según la experiencia del equipo, la técnica y el criterio de medida. Algunos estudios encuentran una ganancia algo mayor con pistones de 0,6 mm que con los de 0,4 mm, pero la revisión no halló una combinación de fenestración y pistón claramente superior.
 - La mejoría suele mantenerse durante **décadas**, aunque la vía ósea (la reserva coclear) puede ir empeorando con la edad y con la propia otosclerosis, como en cualquier oído.
 - Muchas personas notan también una **mejoría del [acúfeno](../../enfermedades/acufenos/)**, aunque no está garantizada y en algunas empeora.
-- La **cirugía de revisión** (por desplazamiento de la prótesis, erosión del yunque, fibrosis o nueva fijación) tiene resultados claramente peores que la primera operación y más riesgo para el oído interno. Una revisión sistemática de 2025 (*Frontiers in Audiology and Otology*) recordaba que, cuando una primera cirugía no ha funcionado, el audífono es una alternativa razonable a reoperar.
+- La **cirugía de revisión** (por desplazamiento de la prótesis, erosión del yunque, fibrosis o nueva fijación) tiene resultados claramente peores que la primera operación y más riesgo para el oído interno. Cuando una primera cirugía no ha funcionado, el audífono es una alternativa razonable a reoperar.
 
 La **experiencia del cirujano** importa: en los centros con más volumen las tasas de éxito son mayores y las de complicaciones menores. Es razonable preguntar cuántas operaciones de este tipo hace el equipo al año.
 
@@ -160,15 +160,14 @@ La cirugía del estribo forma parte de la cartera común de servicios del Sistem
 ## Fuentes
 
 1. Vincent R, Sperling NM, Oates J, Jindal M. Surgical findings and long-term hearing results in 3,050 stapedotomies for primary otosclerosis: a prospective study with the otology-neurotology database. *Otol Neurotol*. 2006;27(8 Suppl 2):S25-47.
-2. Shrikrishna BH, Deepa G. Impact of fenestration size and prosthesis diameter on hearing outcomes after stapedotomy: a review. *Cureus*. 2025;17(8):e89692.
-3. Revisión sistemática sobre cirugía de revisión del estribo y audífonos en la otosclerosis. *Front Audiol Otol*. 2025. doi:10.3389/fauot.2025.1569666.
-4. Wegner I, Kamalski DM, Tange RA, et al. Laser versus conventional fenestration in stapedotomy for otosclerosis: a systematic review. *Laryngoscope*. 2014;124(7):1687-93.
-5. Hentschel MA, Huizinga P, van der Velden DL, et al. Limited evidence for the effect of sodium fluoride on deterioration of hearing loss in patients with otosclerosis: a systematic review of the literature. *Otol Neurotol*. 2014;35(6):1052-7.
-6. Declau F, Van Spaendonck M, Timmermans JP, et al. Prevalence of otosclerosis in an unselected series of temporal bones. *Otol Neurotol*. 2001;22(5):596-602.
-7. Shea JJ Jr. Fenestration of the oval window. *Ann Otol Rhinol Laryngol*. 1958;67(4):932-51.
-8. National Institute for Health and Care Excellence (NICE). [Hearing loss in adults: assessment and management (NG98)](https://www.nice.org.uk/guidance/ng98). 2018.
-9. Livingston G, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. *Lancet*. 2024;404:572-628.
-10. Flint PW, et al. (eds.). *Cummings Otolaryngology–Head and Neck Surgery*. 7.ª ed. Elsevier; 2021.
-11. Watkinson JC, Clarke RW (eds.). *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8.ª ed. CRC Press; 2018.
+2. Shrikrishna BH, Deepa G. Impact of fenestration size and prosthesis diameter on hearing outcomes after stapedotomy: a review. *Cureus*. 2025;17(8):e89692. doi:10.7759/cureus.89692.
+3. Wegner I, Kamalski DM, Tange RA, et al. Laser versus conventional fenestration in stapedotomy for otosclerosis: a systematic review. *Laryngoscope*. 2014;124(7):1687-93.
+4. Hentschel MA, Huizinga P, van der Velden DL, et al. Limited evidence for the effect of sodium fluoride on deterioration of hearing loss in patients with otosclerosis: a systematic review of the literature. *Otol Neurotol*. 2014;35(6):1052-7.
+5. Declau F, Van Spaendonck M, Timmermans JP, et al. Prevalence of otosclerosis in an unselected series of temporal bones. *Otol Neurotol*. 2001;22(5):596-602.
+6. Shea JJ Jr. Fenestration of the oval window. *Ann Otol Rhinol Laryngol*. 1958;67(4):932-51.
+7. National Institute for Health and Care Excellence (NICE). [Hearing loss in adults: assessment and management (NG98)](https://www.nice.org.uk/guidance/ng98). 2018.
+8. Livingston G, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. *Lancet*. 2024;404:572-628.
+9. Flint PW, et al. (eds.). *Cummings Otolaryngology–Head and Neck Surgery*. 7.ª ed. Elsevier; 2021.
+10. Watkinson JC, Clarke RW (eds.). *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8.ª ed. CRC Press; 2018.
 
 *Fuentes revisadas en diciembre de 2026.*
