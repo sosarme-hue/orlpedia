@@ -1,0 +1,28 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 4 de Orlpedia (parte 3 de 4). Lee primero /home/user/orlpedia/tools/prompt-exam-orl.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/orlpedia/tools/exam/out/lote4/q3.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/oido-nariz-y-garganta/15-escucha-segura-auriculares-conciertos-y-ocio.md  → ref `oido-nariz-y-garganta/escucha-segura-auriculares-conciertos-y-ocio/`  → cat `urgencias-sintomas`  (Escucha segura: auriculares, conciertos y ocio)
+- src/es/sintomas/13-dolor-o-presion-en-la-cara.md  → ref `sintomas/dolor-o-presion-en-la-cara/`  → cat `urgencias-sintomas`  (Dolor o presión en la cara)
+- src/es/enfermedades/09-otitis-media-cronica.md  → ref `enfermedades/otitis-media-cronica/`  → cat `oido`  (Otitis media crónica)
+- src/es/enfermedades/29-vertigo-posicional-paroxistico-benigno.md  → ref `enfermedades/vertigo-posicional-paroxistico-benigno/`  → cat `equilibrio`  (Vértigo posicional paroxístico benigno)
+- src/es/enfermedades/49-rinitis-alergica.md  → ref `enfermedades/rinitis-alergica/`  → cat `nariz`  (Rinitis alérgica)
+- src/es/enfermedades/69-perdida-de-olfato-tras-infecciones-viricas.md  → ref `enfermedades/perdida-de-olfato-tras-infecciones-viricas/`  → cat `nariz`  (Pérdida de olfato tras infecciones víricas)
+- src/es/enfermedades/89-hipertrofia-amigdalar.md  → ref `enfermedades/hipertrofia-amigdalar/`  → cat `garganta-voz`  (Hipertrofia amigdalar)
+- src/es/enfermedades/109-disfagia-orofaringea.md  → ref `enfermedades/disfagia-orofaringea/`  → cat `garganta-voz`  (Disfagia orofaríngea)
+- src/es/enfermedades/129-cancer-de-nasofaringe.md  → ref `enfermedades/cancer-de-nasofaringe/`  → cat `cabeza-cuello`  (Cáncer de nasofaringe)
+- src/es/urgencias/08-estridor-y-obstruccion-aguda-de-la-via-aerea.md  → ref `urgencias/estridor-y-obstruccion-aguda-de-la-via-aerea/`  → cat `urgencias-sintomas`  (Estridor y obstrucción aguda de la vía aérea)
+- src/es/audiologia/13-hipoacusia-laboral-y-legislacion.md  → ref `audiologia/hipoacusia-laboral-y-legislacion/`  → cat `audiologia`  (Hipoacusia laboral y legislación)
+- src/es/pruebas/12-video-head-impulse-test.md  → ref `pruebas/video-head-impulse-test/`  → cat `pruebas-tratamientos-farmacos`  (Video head impulse test (vHIT))
+- src/es/tratamientos/02-tubos-de-ventilacion.md  → ref `tratamientos/tubos-de-ventilacion/`  → cat `pruebas-tratamientos-farmacos`  (Tubos de ventilación (drenajes transtimpánicos))
+- src/es/tratamientos/22-drenaje-del-absceso-periamigdalino.md  → ref `tratamientos/drenaje-del-absceso-periamigdalino/`  → cat `pruebas-tratamientos-farmacos`  (Drenaje del absceso periamigdalino)
+- src/es/farmacos/04-antihistaminicos.md  → ref `farmacos/antihistaminicos/`  → cat `pruebas-tratamientos-farmacos`  (Antihistamínicos)
+- src/es/guias/08-guias-de-otitis-media-en-la-infancia.md  → ref `guias/guias-de-otitis-media-en-la-infancia/`  → cat `guias-historia`  (Guías de otitis media en la infancia)
+- src/es/historia/03-historia-de-la-traqueotomia.md  → ref `historia/historia-de-la-traqueotomia/`  → cat `guias-historia`  (Historia de la traqueotomía)
+- src/es/personajes/11-chevalier-jackson.md  → ref `personajes/chevalier-jackson/`  → cat `guias-historia`  (Chevalier Jackson)
+- src/es/preguntas-frecuentes/07-que-hago-si-me-sangra-la-nariz.md  → ref `preguntas-frecuentes/que-hago-si-me-sangra-la-nariz/`  → cat `guias-historia`  (¿Qué hago si me sangra la nariz?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de audiología y logopedia (nivel `aud`, con la cat indicada para la ficha): audiometría, audífonos e implantes, cribado auditivo, rehabilitación vestibular, voz, deglución y logopedia, detección y criterios de derivación, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/orlpedia && python3 tools/examenes/parse.py tools/exam/out/lote4 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

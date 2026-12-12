@@ -1,0 +1,699 @@
+@urgencias-sintomas|est|oido-nariz-y-garganta/vacunas-y-enfermedades-orl/|No explorar la garganta con depresor
+Q: Niño de 3 años no vacunado que presenta fiebre alta, babeo, estridor y permanece sentado inclinado hacia delante. ¿Qué debe hacerse en atención primaria?
+= No explorar la garganta con depresor, llamar al 112 y trasladarlo acompañado
+- Explorar la orofaringe con depresor para confirmar el diagnóstico antes de derivar
+- Iniciar antibiótico oral y revisar en consulta a las 48 horas
+- Pedir una radiografía lateral de cuello en el centro de salud y esperar el resultado
+X: El cuadro sugiere epiglotitis por Hib en un niño no vacunado, una urgencia que puede cerrar la vía aérea en horas; no se explora con depresor y se llama al 112. Retrasar con pruebas o antibiótico oral expone a una obstrucción completa.
+q: A 3-year-old unvaccinated child has a high fever, drooling, stridor and sits leaning forward. What should be done in primary care?
+= Do not examine the throat with a tongue depressor, call 112 and transfer the child accompanied
+- Examine the oropharynx with a tongue depressor to confirm the diagnosis before referral
+- Start oral antibiotics and review in clinic after 48 hours
+- Request a lateral neck X-ray at the health centre and wait for the result
+x: The picture suggests Hib epiglottitis in an unvaccinated child, an emergency that can close the airway within hours; the throat is not examined with a depressor and 112 is called. Delaying for tests or oral antibiotics risks complete obstruction.
+
+@urgencias-sintomas|est|oido-nariz-y-garganta/vacunas-y-enfermedades-orl/|vacunados frente al neumococo
+Q: ¿Qué recomendación de vacunación se da a los candidatos a implante coclear y a las personas ya implantadas?
+= Estar vacunados frente al neumococo según su edad, idealmente al menos dos semanas antes de la cirugía
+- Recibir la vacuna triple vírica de recuerdo justo después de la activación del implante
+- Vacunarse frente al VPH antes de la cirugía para evitar la papilomatosis
+- Evitar cualquier vacuna durante el primer año tras el implante por riesgo de infección
+X: Los implantados tienen un riesgo algo mayor de meningitis neumocócica, por lo que deben estar protegidos frente al neumococo, idealmente al menos dos semanas antes de la cirugía. La triple vírica o el VPH no se relacionan con ese riesgo.
+q: What vaccination advice is given to cochlear implant candidates and to people who already have an implant?
+= Be vaccinated against pneumococcus according to age, ideally at least two weeks before surgery
+- Receive an MMR booster just after the implant is switched on
+- Be vaccinated against HPV before surgery to prevent papillomatosis
+- Avoid all vaccines during the first year after implantation because of infection risk
+x: Implant recipients have a somewhat higher risk of pneumococcal meningitis, so they should be protected against pneumococcus, ideally at least two weeks before surgery. MMR or HPV vaccines are unrelated to that risk.
+
+@urgencias-sintomas|aud|oido-nariz-y-garganta/vacunas-y-enfermedades-orl/|osificar la cóclea
+Q: Un niño de 6 años acaba de superar una meningitis neumocócica. ¿Por qué debe hacerse una audiometría cuanto antes?
+= Porque la inflamación puede osificar la cóclea en semanas o meses y dificultar un implante coclear
+- Porque la sordera tras meningitis siempre es transitoria y conviene documentar su recuperación
+- Porque la meningitis causa sobre todo hipoacusia de transmisión que se trata con tubos de ventilación
+- Porque la audiometría sustituye a la vacunación neumocócica en los supervivientes
+X: La meningitis bacteriana deja sordera en una proporción importante de supervivientes y la inflamación puede osificar la cóclea, lo que dificulta colocar un implante; por eso la audiometría y la valoración para implante deben ser rápidas. La sordera es neurosensorial, no de transmisión.
+q: A 6-year-old has just recovered from pneumococcal meningitis. Why should audiometry be performed as soon as possible?
+= Because inflammation can ossify the cochlea within weeks or months and hinder cochlear implantation
+- Because hearing loss after meningitis is always temporary and its recovery should be documented
+- Because meningitis mainly causes conductive hearing loss that is treated with grommets
+- Because audiometry replaces pneumococcal vaccination in survivors
+x: Bacterial meningitis leaves hearing loss in a significant proportion of survivors, and the inflammation can ossify the cochlea, making implantation difficult; hence audiometry and implant assessment must be prompt. The loss is sensorineural, not conductive.
+
+@urgencias-sintomas|est|sintomas/ronquera/|Vía rápida de sospecha de cáncer
+Q: Varón de 58 años, fumador de 30 paquetes-año, con ronquera de 4 semanas sin catarro previo ni otros síntomas. ¿Cuál es la actuación más adecuada?
+= Derivar a ORL por la vía rápida de sospecha de cáncer para ver la laringe
+- Pautar un antiácido durante dos meses y reevaluar la voz
+- Indicar reposo vocal y revisar en tres meses si no mejora
+- Pedir una TC de cuello antes de plantear cualquier derivación
+X: Una ronquera de más de 3 semanas en un fumador es un signo de alarma que exige laringoscopia por vía rápida, porque el cáncer de glotis da ronquera muy pronto. Los antiácidos a ciegas y la TC antes de ver la laringe no se recomiendan.
+q: A 58-year-old man who smokes 30 pack-years has had hoarseness for 4 weeks, with no preceding cold or other symptoms. What is the most appropriate action?
+= Refer to ENT via the urgent suspected cancer pathway for laryngeal examination
+- Prescribe an antacid for two months and reassess the voice
+- Advise voice rest and review in three months if no better
+- Request a neck CT scan before considering any referral
+x: Hoarseness lasting more than 3 weeks in a smoker is a red flag requiring urgent laryngoscopy, since glottic cancer causes hoarseness very early. Blind antacids and CT before seeing the larynx are not recommended.
+
+@urgencias-sintomas|est|sintomas/ronquera/|antes de ver la laringe
+Q: Según la guía de ronquera de la AAO-HNS de 2018, ¿cuál de estas actuaciones en un paciente con disfonía NO se recomienda?
+= Pedir una TC antes de ver la laringe
+- Revisar si toma corticoides inhalados o IECA
+- Palpar el cuello en busca de ganglios o bocio
+- Escuchar la voz y la respiración durante la consulta
+X: La guía desaconseja pedir una TC antes de la laringoscopia y dar antibióticos, corticoides o antiácidos a ciegas. Revisar fármacos, explorar el cuello y escuchar la voz forman parte de la exploración básica en atención primaria.
+q: According to the 2018 AAO-HNS hoarseness guideline, which of these actions in a patient with dysphonia is NOT recommended?
+= Requesting a CT scan before the larynx has been examined
+- Checking whether the patient uses inhaled corticosteroids or ACE inhibitors
+- Palpating the neck for lymph nodes or goitre
+- Listening to the voice and breathing during the consultation
+x: The guideline advises against CT before laryngoscopy and against blind antibiotics, corticosteroids or antacids. Reviewing medication, examining the neck and listening to the voice are part of the basic primary care examination.
+
+@urgencias-sintomas|aud|sintomas/ronquera/|logopedia de primera línea
+Q: Maestra de 34 años con ronquera que empeora a lo largo de la semana; la laringoscopia muestra nódulos en ambas cuerdas vocales. ¿Cuál es el tratamiento de primera línea?
+= Terapia de voz con logopeda
+- Microcirugía laríngea inmediata
+- Inyección de toxina botulínica en la laringe
+- Tratamiento antirreflujo empírico prolongado
+X: En los nódulos de cuerdas vocales la logopedia es el tratamiento de primera línea, igual que en la disfonía por tensión muscular y la presbifonía. La toxina botulínica es el tratamiento de elección de la distonía laríngea, no de los nódulos.
+q: A 34-year-old teacher has hoarseness that worsens through the week; laryngoscopy shows nodules on both vocal folds. What is the first-line treatment?
+= Voice therapy with a speech and language therapist
+- Immediate laryngeal microsurgery
+- Botulinum toxin injection into the larynx
+- Prolonged empirical anti-reflux treatment
+x: For vocal fold nodules, speech and language therapy is first-line, as in muscle tension dysphonia and presbyphonia. Botulinum toxin is the treatment of choice for laryngeal dystonia, not nodules.
+
+@oido|est|enfermedades/otosclerosis/|Rinne negativo
+Q: Mujer de 31 años con pérdida de audición lenta en el oído derecho desde hace dos años; su madre usa audífonos desde joven. Tímpano normal, Rinne negativo en el oído derecho y Weber lateralizado a la derecha. ¿Cuál es el diagnóstico más probable?
+= Otosclerosis
+- Otitis media con derrame
+- Presbiacusia
+- Hipoacusia neurosensorial por ruido
+X: Adulta joven con antecedentes familiares, tímpano normal y signos de hipoacusia de transmisión (Rinne negativo, Weber hacia el oído peor) orienta a otosclerosis. La otitis con derrame da un tímpano mate o retraído y las pérdidas neurosensoriales dan Rinne positivo.
+q: A 31-year-old woman has had slowly progressive hearing loss in her right ear for two years; her mother has worn hearing aids since a young age. The eardrum is normal, Rinne is negative on the right and Weber lateralises to the right. What is the most likely diagnosis?
+= Otosclerosis
+- Otitis media with effusion
+- Presbycusis
+- Noise-induced sensorineural hearing loss
+x: A young adult with a family history, a normal eardrum and signs of conductive loss (negative Rinne, Weber towards the worse ear) suggests otosclerosis. Otitis media with effusion shows a dull or retracted drum, and sensorineural losses give a positive Rinne.
+
+@oido|aud|enfermedades/otosclerosis/|muesca de Carhart
+Q: En la audiometría tonal de una persona con otosclerosis, ¿qué hallazgo es característico?
+= Gap aéreo-óseo con descenso aparente de la vía ósea en torno a 2.000 Hz
+- Caída neurosensorial en 4.000 Hz sin diferencia entre vías
+- Vía ósea mejor de lo normal en graves con reflejos estapediales presentes
+- Curva plana en ambas vías con mala discriminación de la palabra
+X: La muesca de Carhart es un descenso aparente de la vía ósea en torno a 2.000 Hz que mejora tras la cirugía, junto a una diferencia entre vía aérea y ósea. La vía ósea mejor de lo normal con reflejos presentes orienta a dehiscencia del canal superior.
+q: On pure-tone audiometry in a person with otosclerosis, which finding is characteristic?
+= An air-bone gap with an apparent dip in bone conduction around 2,000 Hz
+- A sensorineural notch at 4,000 Hz with no air-bone gap
+- Better-than-normal bone conduction in the low frequencies with stapedial reflexes present
+- A flat curve on both pathways with poor speech discrimination
+x: The Carhart notch is an apparent dip in bone conduction around 2,000 Hz that improves after surgery, together with an air-bone gap. Better-than-normal bone conduction with reflexes present suggests superior canal dehiscence.
+
+@oido|est|enfermedades/otosclerosis/|reflejos estapediales presentes
+Q: Ante un adulto con hipoacusia de transmisión en graves y tímpano normal, ¿qué hallazgo orienta a dehiscencia del canal semicircular superior y no a otosclerosis?
+= Reflejos estapediales presentes con VEMP aumentados
+- Reflejos estapediales ausentes con timpanograma tipo As
+- Signo de Schwartze en la otoscopia
+- Antecedentes familiares de hipoacusia en la madre
+X: En la dehiscencia del canal superior los reflejos estapediales están presentes y los VEMP aumentados, mientras que en la otosclerosis los reflejos y los VEMP están ausentes. El signo de Schwartze y la historia familiar apuntan a otosclerosis.
+q: In an adult with low-frequency conductive hearing loss and a normal eardrum, which finding suggests superior semicircular canal dehiscence rather than otosclerosis?
+= Present stapedial reflexes with enhanced VEMPs
+- Absent stapedial reflexes with a type As tympanogram
+- Schwartze sign on otoscopy
+- A family history of hearing loss in the mother
+x: In superior canal dehiscence the stapedial reflexes are present and VEMPs are enhanced, whereas in otosclerosis both reflexes and VEMPs are absent. The Schwartze sign and family history point to otosclerosis.
+
+@equilibrio|est|enfermedades/laberintitis/|vértigo y síntomas auditivos
+Q: Hombre de 44 años que, una semana después de un catarro, presenta vértigo rotatorio continuo desde hace dos días, con náuseas, acúfeno y pérdida de audición en el oído izquierdo. Otoscopia normal y exploración neurológica sin focalidad. ¿Cuál es el diagnóstico más probable?
+= Laberintitis vírica
+- Neuritis vestibular
+- Vértigo posicional paroxístico benigno
+- Laberintitis supurada por colesteatoma
+X: La laberintitis combina vértigo y síntomas auditivos en el mismo oído; tras un catarro y con tímpano normal, lo más probable es la forma vírica. En la neuritis vestibular el vértigo es similar pero la audición es normal.
+q: A 44-year-old man, one week after a cold, has had continuous rotatory vertigo for two days with nausea, tinnitus and hearing loss in the left ear. Otoscopy is normal and there are no focal neurological signs. What is the most likely diagnosis?
+= Viral labyrinthitis
+- Vestibular neuritis
+- Benign paroxysmal positional vertigo
+- Suppurative labyrinthitis due to cholesteatoma
+x: Labyrinthitis combines vertigo and auditory symptoms in the same ear; after a cold and with a normal eardrum, the viral form is most likely. In vestibular neuritis the vertigo is similar but hearing is normal.
+
+@equilibrio|est|enfermedades/laberintitis/|arteria cerebelosa anteroinferior
+Q: Mujer de 71 años, hipertensa y diabética, con vértigo agudo de inicio brusco y pérdida de audición nueva en un oído. ¿Qué afirmación es correcta?
+= La hipoacusia aguda con vértigo no descarta un ictus de la arteria cerebelosa anteroinferior
+- La pérdida de audición confirma un origen periférico y descarta un ictus
+- Basta con pautar sedantes vestibulares y revisar en una semana
+- La resonancia solo está indicada si el vértigo dura más de un mes
+X: La rama de la arteria cerebelosa anteroinferior irriga el oído interno, por lo que su ictus puede dar vértigo con hipoacusia; por eso el HINTS-plus incluye una prueba de audición. Considerar la hipoacusia como garantía de origen periférico es el error más peligroso.
+q: A 71-year-old woman with hypertension and diabetes presents with acute-onset vertigo and new hearing loss in one ear. Which statement is correct?
+= Acute hearing loss with vertigo does not rule out an anterior inferior cerebellar artery stroke
+- The hearing loss confirms a peripheral origin and excludes stroke
+- Prescribing vestibular sedatives and reviewing in a week is sufficient
+- MRI is only indicated if the vertigo lasts more than a month
+x: A branch of the anterior inferior cerebellar artery supplies the inner ear, so a stroke in its territory can cause vertigo with hearing loss; that is why HINTS-plus includes a hearing test. Taking hearing loss as proof of a peripheral cause is the most dangerous mistake.
+
+@equilibrio|aud|enfermedades/laberintitis/|Inestabilidad persistente más de 4-6 semanas
+Q: Paciente que superó una laberintitis vírica hace dos meses y sigue con inestabilidad al girar rápido la cabeza. ¿Qué actuación es la más adecuada?
+= Derivar de forma preferente a rehabilitación vestibular y otoneurología
+- Mantener sedantes vestibulares de forma indefinida hasta que ceda
+- Recomendar reposo y evitar los movimientos de cabeza
+- Explicar que no hay tratamiento y que la inestabilidad será permanente
+X: La inestabilidad que persiste más de 4-6 semanas se deriva de forma preferente a rehabilitación vestibular, con eficacia demostrada en la pérdida vestibular unilateral. Prolongar los sedantes o el reposo retrasa la compensación central.
+q: A patient who recovered from viral labyrinthitis two months ago still feels unsteady when turning the head quickly. What is the most appropriate action?
+= Refer soon to vestibular rehabilitation and neuro-otology
+- Continue vestibular sedatives indefinitely until it settles
+- Advise rest and avoidance of head movements
+- Explain that there is no treatment and the unsteadiness will be permanent
+x: Unsteadiness persisting beyond 4-6 weeks warrants soon referral to vestibular rehabilitation, which has proven efficacy in unilateral vestibular loss. Prolonging sedatives or rest delays central compensation.
+
+@nariz|est|enfermedades/resfriado-comun/|no es indicación de antibiótico
+Q: Mujer de 29 años con un catarro de 5 días; ahora el moco es espeso y verdoso, sin fiebre y con buen estado general. Pide un antibiótico. ¿Qué es lo correcto?
+= Explicar que el moco verde es parte normal de la evolución y no requiere antibiótico
+- Pautar amoxicilina porque el moco verde indica sobreinfección bacteriana
+- Pedir un cultivo del exudado nasal antes de decidir
+- Indicar vahos con agua caliente durante una semana
+X: Entre los días 4 y 7 el moco se vuelve espeso y amarillo o verdoso por las células de defensa; no es indicación de antibiótico, que no acorta el resfriado. Los vahos no tienen beneficio y pueden causar quemaduras.
+q: A 29-year-old woman has had a cold for 5 days; her mucus is now thick and green, she has no fever and is otherwise well. She asks for antibiotics. What is the right approach?
+= Explain that green mucus is a normal part of the course and does not require antibiotics
+- Prescribe amoxicillin because green mucus indicates bacterial superinfection
+- Request a nasal swab culture before deciding
+- Recommend steam inhalations with hot water for a week
+x: Between days 4 and 7 mucus becomes thick and yellow or green because of immune cells; it is not an indication for antibiotics, which do not shorten a cold. Steam inhalation has no benefit and can cause burns.
+
+@nariz|est|enfermedades/resfriado-comun/|riesgo de botulismo
+Q: Los padres de un lactante de 8 meses resfriado preguntan si pueden darle miel para la tos. ¿Qué se les responde?
+= No, la miel está contraindicada en menores de 12 meses por el riesgo de botulismo
+- Sí, la miel es el tratamiento más eficaz para la tos a cualquier edad
+- Sí, siempre que se mezcle con leche templada
+- No, porque la miel aumenta el riesgo de otitis media
+X: La miel mejora algo la tos nocturna en mayores de un año, pero nunca debe darse a menores de 12 meses por el riesgo de botulismo. No hay relación descrita con la otitis.
+q: The parents of an 8-month-old baby with a cold ask whether they can give honey for the cough. What should they be told?
+= No, honey is contraindicated under 12 months because of the risk of botulism
+- Yes, honey is the most effective cough treatment at any age
+- Yes, provided it is mixed with warm milk
+- No, because honey increases the risk of otitis media
+x: Honey modestly improves night-time cough in children over one year, but it must never be given under 12 months because of the risk of botulism. No link with otitis has been described.
+
+@nariz|est|enfermedades/resfriado-comun/|doble empeoramiento
+Q: ¿Qué dato orienta a una rinosinusitis aguda bacteriana en lugar de un resfriado común?
+= Empeoramiento de los síntomas tras una mejoría inicial
+- Moco espeso y verdoso al cuarto día
+- Tos que persiste dos semanas tras el catarro
+- Estornudos y moqueo acuoso los primeros días
+X: El doble empeoramiento, los síntomas de más de 10 días, la fiebre alta y el dolor facial intenso de un lado sugieren rinosinusitis bacteriana. El moco verde y la tos de hasta 3 semanas son parte de la evolución normal del resfriado.
+q: Which finding suggests acute bacterial rhinosinusitis rather than a common cold?
+= Worsening of symptoms after initial improvement
+- Thick green mucus on the fourth day
+- Cough persisting two weeks after the cold
+- Sneezing and watery rhinorrhoea in the first days
+x: Double worsening, symptoms beyond 10 days, high fever and severe one-sided facial pain suggest bacterial rhinosinusitis. Green mucus and cough lasting up to 3 weeks are part of the normal course of a cold.
+
+@nariz|est|enfermedades/fractura-nasal/|drenaje urgente
+Q: Joven de 22 años que recibió un puñetazo en la nariz hace dos días y nota la nariz cada vez más tapada y dolorosa. En la rinoscopia anterior se ve una hinchazón azulada, blanda y fluctuante a ambos lados del tabique. ¿Qué hay que hacer?
+= Derivar el mismo día a ORL para drenaje urgente del hematoma septal
+- Revisar en consulta de ORL a los 5-7 días, cuando baje la hinchazón
+- Pedir una radiografía de huesos propios y citar con el resultado
+- Pautar descongestionante nasal y frío local durante una semana
+X: El hematoma septal requiere drenaje urgente, porque puede infectarse, destruir el cartílago y dejar una nariz en silla de montar. La revisión a los 5-7 días es para valorar deformidad u obstrucción, no para esta urgencia.
+q: A 22-year-old was punched on the nose two days ago and feels his nose becoming increasingly blocked and painful. Anterior rhinoscopy shows a bluish, soft, fluctuant swelling on both sides of the septum. What should be done?
+= Refer to ENT the same day for urgent drainage of the septal haematoma
+- Review in the ENT clinic at 5-7 days, once the swelling settles
+- Request a nasal bone X-ray and arrange review with the result
+- Prescribe a nasal decongestant and local cold packs for a week
+x: A septal haematoma needs urgent drainage, as it can become infected, destroy the cartilage and leave a saddle-nose deformity. Review at 5-7 days is for assessing deformity or obstruction, not for this emergency.
+
+@nariz|est|enfermedades/fractura-nasal/|No se recomienda de rutina
+Q: Respecto a la radiografía simple de huesos propios ante una sospecha de fractura nasal, ¿qué es correcto?
+= No se recomienda de rutina porque no cambia el tratamiento y el diagnóstico es clínico
+- Es imprescindible antes de cualquier reducción cerrada
+- Es la mejor prueba para descartar un hematoma septal
+- Debe repetirse a los 5-7 días para confirmar la consolidación
+X: El diagnóstico de la fractura nasal es clínico; la radiografía no cambia el manejo y puede confundir con líneas antiguas o suturas normales. El hematoma septal se descarta mirando el tabique con rinoscopia anterior, no con radiografía.
+q: Regarding plain nasal bone X-rays for a suspected nasal fracture, which statement is correct?
+= They are not recommended routinely because they do not change treatment and the diagnosis is clinical
+- They are essential before any closed reduction
+- They are the best test to rule out a septal haematoma
+- They should be repeated at 5-7 days to confirm healing
+x: Nasal fracture is a clinical diagnosis; X-rays do not change management and can mislead with old fracture lines or normal sutures. A septal haematoma is excluded by examining the septum with anterior rhinoscopy, not by X-ray.
+
+@garganta-voz|est|enfermedades/globo-faringeo/|mejora al comer
+Q: Mujer de 42 años con sensación de nudo en la línea media del cuello desde hace cuatro meses, más evidente al tragar saliva y que mejora al comer. No tiene disfagia, odinofagia ni pérdida de peso, y la nasofibrolaringoscopia es normal. ¿Cuál es la base del tratamiento?
+= Explicar su naturaleza benigna y recomendar no carraspear
+- Pedir un esofagograma con bario y una TC cervical
+- Iniciar un inhibidor de la bomba de protones de forma indefinida
+- Derivar a cirugía para valorar una miotomía cricofaríngea
+X: Es un globo faríngeo típico: entre comidas, mejora al comer, sin disfagia y con exploración normal; explicar y tranquilizar es la base, con logopedia si persiste. Los inhibidores de la bomba de protones sin síntomas de reflujo no muestran beneficio claro y no deben mantenerse indefinidamente.
+q: A 42-year-old woman has had a sensation of a lump in the midline of her neck for four months, more noticeable when swallowing saliva and better when eating. She has no dysphagia, odynophagia or weight loss, and flexible nasendoscopy is normal. What is the mainstay of treatment?
+= Explaining its benign nature and advising her to stop throat clearing
+- Requesting a barium swallow and a neck CT scan
+- Starting a proton pump inhibitor indefinitely
+- Referring for surgery to consider cricopharyngeal myotomy
+x: This is typical globus pharyngeus: between meals, better with eating, no dysphagia and a normal examination; explanation and reassurance are the mainstay, with speech and language therapy if it persists. Proton pump inhibitors without reflux symptoms show no clear benefit and should not be continued indefinitely.
+
+@garganta-voz|est|enfermedades/globo-faringeo/|en un solo lado
+Q: En un paciente que consulta por sensación de nudo en la garganta, ¿cuál de estos datos NO es propio del globo y obliga a buscar otra causa?
+= Dolor de oído en un solo lado
+- Mejoría de la sensación al comer
+- Empeoramiento en épocas de estrés
+- Necesidad frecuente de carraspear
+X: La otalgia unilateral, la disfagia, la pérdida de peso o la ronquera persistente son señales de alarma que sugieren, por ejemplo, un cáncer de hipofaringe o laringe. Mejorar al comer, empeorar con el estrés y carraspear son rasgos típicos del globo.
+q: In a patient presenting with a sensation of a lump in the throat, which of these features is NOT typical of globus and requires a search for another cause?
+= Earache on one side only
+- Improvement of the sensation when eating
+- Worsening at times of stress
+- Frequent need to clear the throat
+x: Unilateral otalgia, dysphagia, weight loss or persistent hoarseness are red flags suggesting, for example, hypopharyngeal or laryngeal cancer. Improvement with eating, worsening with stress and throat clearing are typical of globus.
+
+@garganta-voz|est|enfermedades/estenosis-subglotica-y-laringotraqueal/|curva flujo-volumen
+Q: Mujer de 52 años que estuvo intubada tres semanas en la UCI por COVID-19. Cuatro meses después tiene disnea de esfuerzo progresiva y un ruido al respirar que se oye mejor en el cuello; los inhaladores para el «asma» no le han servido. ¿Qué prueba disponible en atención primaria puede dar la primera pista?
+= Espirometría con curva flujo-volumen
+- Radiografía de tórax posteroanterior
+- Prueba de broncodilatación con salbutamol repetida
+- Pulsioximetría nocturna
+X: Ante disnea o estridor progresivos tras una intubación hay que pensar en estenosis subglótica; la espirometría con curva flujo-volumen muestra el aplanamiento de ambas ramas propio de la obstrucción fija. Insistir en el tratamiento del asma retrasa el diagnóstico.
+q: A 52-year-old woman was intubated for three weeks in the ICU with COVID-19. Four months later she has progressive exertional breathlessness and a breathing noise heard best over the neck; inhalers for "asthma" have not helped. Which test available in primary care can give the first clue?
+= Spirometry with a flow-volume loop
+- Posteroanterior chest X-ray
+- Repeated bronchodilator reversibility testing with salbutamol
+- Overnight pulse oximetry
+x: Progressive breathlessness or stridor after intubation should raise suspicion of subglottic stenosis; spirometry with a flow-volume loop shows flattening of both limbs, typical of fixed obstruction. Persisting with asthma treatment delays diagnosis.
+
+@garganta-voz|est|enfermedades/estenosis-subglotica-y-laringotraqueal/|único anillo cartilaginoso completo
+Q: ¿Por qué una cicatriz o una inflamación en la subglotis reduce tanto el calibre de la vía aérea?
+= Porque el cricoides es el único anillo cartilaginoso completo y no puede expandirse
+- Porque la subglotis carece de mucosa y el cartílago queda expuesto
+- Porque los anillos traqueales son completos y rígidos en toda su longitud
+- Porque la subglotis es la parte más ancha de la vía aérea del adulto
+X: El cricoides es el único anillo completo de la vía aérea, así que cualquier cicatriz en su interior reduce directamente la luz; en el recién nacido, además, la subglotis es la zona más estrecha. Los anillos traqueales no son completos.
+q: Why does scarring or inflammation in the subglottis narrow the airway so markedly?
+= Because the cricoid is the only complete cartilaginous ring and cannot expand
+- Because the subglottis lacks mucosa and the cartilage is exposed
+- Because the tracheal rings are complete and rigid along their whole length
+- Because the subglottis is the widest part of the adult airway
+x: The cricoid is the only complete ring in the airway, so any scar within it directly reduces the lumen; in newborns the subglottis is also the narrowest part. Tracheal rings are not complete.
+
+@garganta-voz|est|enfermedades/estenosis-subglotica-y-laringotraqueal/|tasas de curación más altas
+Q: En la estenosis subglótica idiopática, ¿qué estrategia ofrece la recidiva más baja, a cambio de una cirugía mayor y más alteración inicial de la voz?
+= Resección cricotraqueal abierta con anastomosis
+- Dilatación endoscópica con balón
+- Inyecciones seriadas de corticoides en consulta
+- Mitomicina C tópica aislada
+X: La resección cricotraqueal o traqueal con anastomosis ofrece las tasas de curación más altas y la menor recidiva, pero es una intervención mayor. La dilatación endoscópica preserva la voz y es sencilla, aunque tiene la recidiva más alta.
+q: In idiopathic subglottic stenosis, which strategy offers the lowest recurrence, at the cost of major surgery and more initial voice change?
+= Open cricotracheal resection with anastomosis
+- Endoscopic balloon dilatation
+- Serial in-office corticosteroid injections
+- Topical mitomycin C alone
+x: Cricotracheal or tracheal resection with anastomosis offers the highest cure rates and lowest recurrence, but it is major surgery. Endoscopic dilatation preserves the voice and is simple, though it has the highest recurrence.
+
+@cabeza-cuello|est|enfermedades/tumores-de-las-glandulas-salivales/|maligno mientras no se demuestre
+Q: Varón de 63 años con un bulto parotídeo derecho que ha crecido en pocas semanas y, desde hace días, no puede cerrar bien el ojo derecho. ¿Cómo debe interpretarse?
+= Como un tumor maligno mientras no se demuestre lo contrario, con derivación por vía rápida
+- Como una parálisis de Bell casual, sin relación con el bulto
+- Como una parotiditis que debe tratarse con antibióticos antes de derivar
+- Como un tumor de Warthin que puede vigilarse con ecografía
+X: Un bulto parotídeo con debilidad facial indica invasión del nervio facial y es maligno mientras no se demuestre lo contrario. Etiquetarlo de parálisis de Bell sin palpar la parótida es un error clásico.
+q: A 63-year-old man has a right parotid lump that has grown over a few weeks and, for some days, he has been unable to close his right eye fully. How should this be interpreted?
+= As a malignant tumour until proven otherwise, with urgent suspected cancer referral
+- As a coincidental Bell's palsy unrelated to the lump
+- As parotitis to be treated with antibiotics before referral
+- As a Warthin tumour that can be monitored with ultrasound
+x: A parotid lump with facial weakness indicates facial nerve invasion and is malignant until proven otherwise. Labelling it Bell's palsy without palpating the parotid is a classic mistake.
+
+@cabeza-cuello|est|enfermedades/tumores-de-las-glandulas-salivales/|prácticamente nunca se maligniza
+Q: Hombre de 74 años, fumador y con varias enfermedades, con un bulto en la cola de la parótida; la punción confirma un tumor de Warthin. ¿Qué opción es razonable?
+= Vigilarlo con ecografía, porque prácticamente nunca se maligniza
+- Parotidectomía total con vaciamiento cervical
+- Radioterapia exclusiva sobre la parótida
+- Enucleación simple urgente para evitar la malignización
+X: El tumor de Warthin es benigno, típico de varones mayores fumadores, y prácticamente nunca se maligniza; confirmado por punción en una persona mayor o con otras enfermedades puede vigilarse. Es el adenoma pleomorfo el que se opera casi siempre por su riesgo de malignización.
+q: A 74-year-old man who smokes and has several comorbidities has a lump in the tail of the parotid; aspiration confirms a Warthin tumour. Which option is reasonable?
+= Monitoring with ultrasound, because it almost never becomes malignant
+- Total parotidectomy with neck dissection
+- Radiotherapy alone to the parotid
+- Urgent simple enucleation to prevent malignant change
+x: Warthin tumour is benign, typical of older male smokers, and almost never becomes malignant; once confirmed by aspiration in an older or comorbid person it can be monitored. It is pleomorphic adenoma that is almost always removed because of its risk of malignant transformation.
+
+@cabeza-cuello|est|enfermedades/tumores-de-las-glandulas-salivales/|riesgo de malignización a largo plazo
+Q: Ante un adenoma pleomorfo de parótida pequeño en una mujer de 38 años, ¿cuál es el tratamiento habitual?
+= Parotidectomía superficial o parcial identificando y protegiendo el nervio facial
+- Enucleación simple del tumor por una pequeña incisión
+- Vigilancia ecográfica anual sin cirugía
+- Radioterapia adyuvante sin cirugía previa
+X: El adenoma pleomorfo se opera casi siempre, incluso pequeño, por su crecimiento progresivo y su riesgo de malignización a largo plazo, protegiendo el nervio facial. La enucleación simple está desaconsejada por el alto riesgo de recidiva multinodular.
+q: For a small pleomorphic adenoma of the parotid in a 38-year-old woman, what is the usual treatment?
+= Superficial or partial parotidectomy, identifying and protecting the facial nerve
+- Simple enucleation of the tumour through a small incision
+- Annual ultrasound surveillance without surgery
+- Adjuvant radiotherapy without prior surgery
+x: Pleomorphic adenoma is almost always removed, even when small, because of its progressive growth and long-term risk of malignant transformation, while protecting the facial nerve. Simple enucleation is discouraged because of the high risk of multinodular recurrence.
+
+@urgencias-sintomas|est|urgencias/infecciones-profundas-del-cuello/|lengua elevada
+Q: Varón de 35 años con dolor de una muela inferior desde hace una semana que presenta fiebre, hinchazón bilateral del suelo de la boca de consistencia dura y la lengua elevada. ¿Qué cuadro sospechas?
+= Angina de Ludwig, con riesgo alto de obstrucción de la vía aérea
+- Absceso periamigdalino, que se drena con anestesia local en consulta
+- Sialolitiasis submandibular, que se trata con sialogogos
+- Linfadenitis cervical reactiva, que se vigila en casa
+X: La celulitis bilateral del suelo de la boca de consistencia leñosa con lengua elevada, de origen dental, es la angina de Ludwig, con alto riesgo de obstrucción de la vía aérea. El absceso periamigdalino es unilateral, con trismo y úvula desviada.
+q: A 35-year-old man with lower molar pain for a week presents with fever, bilateral firm swelling of the floor of the mouth and an elevated tongue. What condition do you suspect?
+= Ludwig's angina, with a high risk of airway obstruction
+- Peritonsillar abscess, drained under local anaesthesia in clinic
+- Submandibular sialolithiasis, treated with sialogogues
+- Reactive cervical lymphadenitis, monitored at home
+x: Bilateral woody cellulitis of the floor of the mouth with an elevated tongue, of dental origin, is Ludwig's angina, with a high risk of airway obstruction. Peritonsillar abscess is unilateral, with trismus and a deviated uvula.
+
+@urgencias-sintomas|est|urgencias/infecciones-profundas-del-cuello/|es la prueba de referencia
+Q: ¿Cuál es la prueba de imagen de referencia para distinguir una celulitis de un absceso profundo del cuello y definir los espacios afectados?
+= TC del cuello con contraste
+- Radiografía lateral de partes blandas del cuello
+- Ecografía abdominal
+- Resonancia magnética sin contraste del cráneo
+X: La TC del cuello con contraste es la prueba de referencia: distingue celulitis de absceso, define los espacios y su relación con vasos y vía aérea, y se amplía al tórax si se sospecha mediastinitis. La ecografía cervical es útil en niños y abscesos superficiales, pero no sustituye a la TC.
+q: What is the reference imaging test to distinguish cellulitis from a deep neck abscess and define the spaces involved?
+= Contrast-enhanced CT of the neck
+- Lateral soft-tissue X-ray of the neck
+- Abdominal ultrasound
+- Non-contrast MRI of the head
+x: Contrast-enhanced neck CT is the reference test: it distinguishes cellulitis from abscess, defines the spaces and their relation to vessels and airway, and is extended to the chest if mediastinitis is suspected. Neck ultrasound is useful in children and superficial abscesses, but does not replace CT.
+
+@urgencias-sintomas|est|urgencias/infecciones-profundas-del-cuello/|Fusobacterium necrophorum
+Q: Chico de 19 años que, días después de una amigdalitis, presenta fiebre alta, dolor e hinchazón a lo largo del cuello, tos y dolor torácico. ¿Qué diagnóstico debe sospecharse?
+= Síndrome de Lemierre por Fusobacterium necrophorum
+- Mononucleosis infecciosa no complicada
+- Faringoamigdalitis estreptocócica recidivante
+- Neumonía adquirida en la comunidad sin relación con la faringe
+X: El síndrome de Lemierre es una tromboflebitis séptica de la yugular interna con émbolos sépticos al pulmón tras una faringoamigdalitis, sobre todo en jóvenes. La mononucleosis da afectación amigdalar bilateral simétrica sin trombosis yugular ni émbolos.
+q: A 19-year-old, a few days after tonsillitis, presents with high fever, pain and swelling along the neck, cough and chest pain. Which diagnosis should be suspected?
+= Lemierre syndrome due to Fusobacterium necrophorum
+- Uncomplicated infectious mononucleosis
+- Recurrent streptococcal pharyngotonsillitis
+- Community-acquired pneumonia unrelated to the throat
+x: Lemierre syndrome is septic thrombophlebitis of the internal jugular vein with septic pulmonary emboli after pharyngotonsillitis, mainly in young people. Mononucleosis causes symmetrical bilateral tonsillar involvement without jugular thrombosis or emboli.
+
+@audiologia|aud|audiologia/logopedia-que-hace-y-cuando/|descartar una pérdida auditiva
+Q: Niño de 2 años que dice menos de 50 palabras y todavía no une dos palabras. Antes o a la vez que la derivación a logopedia, ¿qué es imprescindible?
+= Revisar la audición para descartar una pérdida auditiva
+- Esperar a los 4 años, porque la mayoría se pone al día solo
+- Dejar de hablarle en dos lenguas en casa
+- Cortar el frenillo lingual para facilitar el habla
+X: Toda sospecha de retraso del lenguaje requiere descartar una pérdida auditiva, por ejemplo una otitis media con derrame. Esperar a ver si habla retrasa la intervención temprana, y el bilingüismo no causa retraso del lenguaje.
+q: A 2-year-old says fewer than 50 words and does not yet combine two words. Before or alongside referral to speech and language therapy, what is essential?
+= Checking hearing to rule out hearing loss
+- Waiting until age 4, as most children catch up on their own
+- Stopping speaking two languages at home
+- Dividing the tongue tie to make speech easier
+x: Any suspected language delay requires ruling out hearing loss, for example otitis media with effusion. Waiting to see if the child talks delays early intervention, and bilingualism does not cause language delay.
+
+@audiologia|aud|audiologia/logopedia-que-hace-y-cuando/|sin laringoscopia
+Q: Una profesora de 45 años con ronquera de 5 semanas pide ir directamente al logopeda para empezar terapia de voz. ¿Cuál es el circuito adecuado?
+= Valoración por ORL con laringoscopia antes de iniciar la terapia de voz
+- Terapia de voz inmediata y laringoscopia solo si no mejora en seis meses
+- Reposo vocal absoluto durante dos meses sin más estudios
+- Tratamiento antirreflujo empírico y logopedia a la vez
+X: No debe empezarse terapia de voz por una ronquera persistente sin laringoscopia previa: el circuito es ORL (diagnóstico) y después logopeda. Retrasar la laringoscopia podría dejar pasar una lesión grave.
+q: A 45-year-old teacher with hoarseness for 5 weeks asks to go straight to a speech and language therapist to start voice therapy. What is the appropriate pathway?
+= ENT assessment with laryngoscopy before starting voice therapy
+- Immediate voice therapy, with laryngoscopy only if no improvement in six months
+- Complete voice rest for two months without further investigation
+- Empirical anti-reflux treatment and speech therapy at the same time
+x: Voice therapy should not begin for persistent hoarseness without prior laryngoscopy: the pathway is ENT (diagnosis) then speech and language therapist. Delaying laryngoscopy could miss a serious lesion.
+
+@audiologia|aud|audiologia/logopedia-que-hace-y-cuando/|cribado de disfagia
+Q: Varón de 76 años ingresado por un ictus hace 24 horas, consciente. Antes de darle de comer o beber por boca, ¿qué recomiendan las guías?
+= Hacer un cribado de disfagia
+- Darle líquidos finos para comprobar si tose
+- Espesar los líquidos de forma sistemática sin evaluación
+- Esperar a que pida comida para iniciar la dieta normal
+X: Las guías recomiendan un cribado de disfagia antes de dar de comer tras un ictus, porque la disfagia orofaríngea aumenta el riesgo de neumonía por aspiración. Espesar líquidos o cambiar la dieta sin evaluación no es correcto.
+q: A 76-year-old man was admitted with a stroke 24 hours ago and is alert. Before giving him anything to eat or drink by mouth, what do guidelines recommend?
+= Performing dysphagia screening
+- Giving thin fluids to see whether he coughs
+- Routinely thickening fluids without assessment
+- Waiting until he asks for food before starting a normal diet
+x: Guidelines recommend dysphagia screening before feeding after a stroke, because oropharyngeal dysphagia increases the risk of aspiration pneumonia. Thickening fluids or changing the diet without assessment is not appropriate.
+
+@pruebas-tratamientos-farmacos|est|pruebas/endoscopia-nasal/|al menos 12 semanas
+Q: Según EPOS 2020, ¿qué se necesita para diagnosticar una rinosinusitis crónica?
+= Síntomas durante al menos 12 semanas más signos en la endoscopia y/o cambios en la TC
+- Síntomas durante al menos 4 semanas y una radiografía de senos alterada
+- Dos episodios de rinosinusitis aguda en un año, sin necesidad de pruebas
+- Pérdida de olfato aislada durante más de 10 días
+X: El diagnóstico exige síntomas al menos 12 semanas más signos objetivos en la endoscopia (pólipos, secreción mucopurulenta o edema del meato medio) y/o en la TC; sin ellos se queda en sospecha. La radiografía simple no forma parte de los criterios.
+q: According to EPOS 2020, what is required to diagnose chronic rhinosinusitis?
+= Symptoms for at least 12 weeks plus endoscopic signs and/or CT changes
+- Symptoms for at least 4 weeks and an abnormal sinus X-ray
+- Two episodes of acute rhinosinusitis in a year, without tests
+- Isolated loss of smell for more than 10 days
+x: Diagnosis requires symptoms for at least 12 weeks plus objective signs on endoscopy (polyps, mucopurulent discharge or middle meatal oedema) and/or on CT; without them it remains a suspicion. Plain X-ray is not part of the criteria.
+
+@pruebas-tratamientos-farmacos|est|pruebas/endoscopia-nasal/|obstrucción nasal unilateral persistente
+Q: Hombre de 61 años con obstrucción de la fosa nasal izquierda desde hace dos meses y secreción con sangre por ese lado. ¿Qué actitud es la correcta?
+= Derivar por vía rápida de sospecha de cáncer para endoscopia nasal
+- Tratar con corticoide intranasal tres meses y reevaluar
+- Diagnosticar desviación septal y pautar lavados salinos
+- Pedir una radiografía de senos paranasales y esperar
+X: La obstrucción nasal unilateral persistente con sangrado obliga a descartar un tumor como el papiloma invertido o un tumor maligno nasosinusal, con derivación por vía rápida. Tratar meses con corticoide nasal retrasa el diagnóstico.
+q: A 61-year-old man has had left nasal obstruction for two months and blood-stained discharge on that side. What is the correct approach?
+= Refer via the urgent suspected cancer pathway for nasal endoscopy
+- Treat with intranasal corticosteroids for three months and reassess
+- Diagnose a deviated septum and prescribe saline rinses
+- Request a sinus X-ray and wait
+x: Persistent unilateral nasal obstruction with bleeding requires exclusion of a tumour such as inverted papilloma or a sinonasal malignancy, with urgent referral. Treating for months with nasal steroids delays diagnosis.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/estapedectomia-y-estapedotomia/|Oído único
+Q: Varón de 50 años con otosclerosis en el oído derecho y cofosis del izquierdo por una laberintitis antigua; pregunta por operarse. ¿Qué se le aconseja?
+= Evitar la cirugía del estribo en ese oído y usar audífono
+- Estapedotomía con láser, porque elimina el riesgo de cofosis
+- Estapedectomía total, más segura que la estapedotomía en oído único
+- Implante coclear inmediato en el oído derecho
+X: El oído único es una contraindicación de la cirugía del estribo por el riesgo, en torno al 1 % o menos, de pérdida total de audición del oído operado. El audífono es eficaz y sin riesgo quirúrgico en la otosclerosis.
+q: A 50-year-old man has otosclerosis in his right ear and a dead left ear after old labyrinthitis; he asks about surgery. What should he be advised?
+= Avoid stapes surgery on that ear and use a hearing aid
+- Laser stapedotomy, because it eliminates the risk of a dead ear
+- Total stapedectomy, which is safer than stapedotomy in an only hearing ear
+- Immediate cochlear implantation in the right ear
+x: An only hearing ear is a contraindication to stapes surgery because of the risk, about 1% or less, of total hearing loss in the operated ear. Hearing aids are effective and carry no surgical risk in otosclerosis.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/estapedectomia-y-estapedotomia/|urgencia hasta que se demuestre lo contrario
+Q: Mujer operada de estapedotomía hace 10 días que consulta por pérdida brusca de audición en el oído operado, vértigo creciente y vómitos. ¿Qué hacer?
+= Contactar con el servicio de ORL o urgencias el mismo día
+- Tranquilizar, porque el mareo es frecuente los primeros días
+- Atribuirlo a la progresión de la otosclerosis y citar en un mes
+- Pautar sedantes vestibulares y revisar en la consulta programada
+X: Una pérdida brusca con vértigo intenso tras una cirugía del estribo es una urgencia hasta que se demuestre lo contrario (fístula perilinfática, granuloma reparativo). El mareo leve y pasajero es frecuente, pero no el vértigo creciente con pérdida de audición.
+q: A woman who underwent stapedotomy 10 days ago presents with sudden hearing loss in the operated ear, increasing vertigo and vomiting. What should be done?
+= Contact the ENT service or the emergency department the same day
+- Reassure her, because dizziness is common in the first days
+- Attribute it to progression of otosclerosis and review in a month
+- Prescribe vestibular sedatives and review at the scheduled appointment
+x: Sudden hearing loss with severe vertigo after stapes surgery is an emergency until proven otherwise (perilymph fistula, reparative granuloma). Mild, transient dizziness is common, but not increasing vertigo with hearing loss.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/estapedectomia-y-estapedotomia/|Técnica preferida
+Q: ¿Por qué la estapedotomía es hoy la técnica preferida frente a la estapedectomía en la mayoría de los centros?
+= Abre mínimamente el oído interno y conserva mejor la audición en agudos con un cierre del gap similar
+- Consigue un cierre del gap aéreo-óseo claramente superior en todas las series
+- Permite operar sin anestesia y sin acceder al oído medio
+- Elimina por completo el riesgo de alteración del gusto
+X: La estapedotomía hace una fenestración de 0,6-0,8 mm, con menor riesgo para el oído interno y mejor conservación de los agudos, y un cierre del gap similar. La estapedectomía se reserva para platinas flotantes, fracturadas o muy gruesas y revisiones.
+q: Why is stapedotomy now preferred over stapedectomy in most centres?
+= It opens the inner ear minimally and better preserves high-frequency hearing, with similar gap closure
+- It achieves clearly superior air-bone gap closure in every series
+- It allows surgery without anaesthesia and without entering the middle ear
+- It completely eliminates the risk of taste disturbance
+x: Stapedotomy creates a 0.6-0.8 mm fenestration, with less risk to the inner ear and better preservation of high frequencies, and similar gap closure. Stapedectomy is reserved for floating, fractured or very thick footplates and revisions.
+
+@pruebas-tratamientos-farmacos|aud|tratamientos/traqueotomia-y-cuidados-de-la-traqueostomia/|balón completamente desinflado
+Q: Un paciente traqueostomizado va a empezar a usar una válvula fonatoria para hablar. ¿Qué condición es imprescindible?
+= Que el balón de la cánula esté completamente desinflado o que la cánula no tenga balón
+- Que el balón esté inflado para evitar la aspiración durante el habla
+- Que la cánula sea metálica y sin camisa interna
+- Que el paciente esté conectado al respirador
+X: La válvula fonatoria deja entrar el aire por la cánula y lo obliga a salir por la laringe; con el balón inflado el paciente no podría expulsar el aire y podría asfixiarse. Por eso solo se usa con el balón completamente desinflado o con cánula sin balón.
+q: A patient with a tracheostomy is about to start using a speaking valve. Which condition is essential?
+= The tube cuff must be fully deflated, or the tube must be uncuffed
+- The cuff must be inflated to prevent aspiration while speaking
+- The tube must be metal and have no inner cannula
+- The patient must be connected to the ventilator
+x: A speaking valve lets air in through the tube and forces it out through the larynx; with the cuff inflated the patient could not exhale and might suffocate. It is therefore used only with the cuff fully deflated or with an uncuffed tube.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/traqueotomia-y-cuidados-de-la-traqueostomia/|solo por el cuello
+Q: En una urgencia respiratoria, ¿qué diferencia clave hay entre una persona con traqueostomía y una persona laringectomizada?
+= En la laringectomía no hay comunicación con la nariz y la boca, y solo se puede oxigenar por el cuello
+- En la traqueostomía la vía aérea alta ha sido extirpada y solo se oxigena por el estoma
+- En ambas situaciones se puede oxigenar indistintamente por la boca o por el cuello
+- En la laringectomía siempre se puede intubar por la boca
+X: Tras una laringectomía total la tráquea se aboca de forma definitiva a la piel, así que la oxigenación y la reanimación se hacen solo por el cuello. En la traqueostomía la vía aérea alta sigue existiendo y a veces puede oxigenarse también por boca y nariz.
+q: In a respiratory emergency, what is the key difference between a person with a tracheostomy and a person who has had a laryngectomy?
+= After laryngectomy there is no connection with the nose and mouth, so oxygen can only be given via the neck
+- After tracheostomy the upper airway has been removed and oxygen can only be given via the stoma
+- In both cases oxygen can be given equally via the mouth or the neck
+- After laryngectomy the patient can always be intubated orally
+x: After total laryngectomy the trachea is permanently brought out to the skin, so oxygenation and resuscitation are via the neck only. With a tracheostomy the upper airway still exists and oxygen can sometimes also be given via the mouth and nose.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/traqueotomia-y-cuidados-de-la-traqueostomia/|fístula traqueoinnominada
+Q: Hombre de 67 años con traqueostomía desde hace tres semanas que presenta pequeños sangrados repetidos por la cánula, sin dificultad respiratoria. ¿Qué actitud es la correcta?
+= Valoración urgente el mismo día por ORL, porque puede anunciar una hemorragia mayor
+- Aumentar la frecuencia de aspiraciones profundas para limpiar la sangre
+- Observación domiciliaria y revisión en la próxima consulta programada
+- Cambiar las cintas de sujeción y aplicar gasas cortadas alrededor del estoma
+X: Un sangrado pequeño y repetido en una traqueostomía de semanas puede ser un sangrado centinela de una fístula traqueoinnominada, rara pero mortal. Las aspiraciones profundas rutinarias irritan la mucosa y favorecen sangrado y granulomas.
+q: A 67-year-old man with a tracheostomy for three weeks has small repeated bleeds through the tube, without breathing difficulty. What is the correct approach?
+= Urgent same-day ENT assessment, because it may herald a major haemorrhage
+- Increase the frequency of deep suctioning to clear the blood
+- Home observation and review at the next scheduled appointment
+- Change the tapes and place cut gauze around the stoma
+x: A small repeated bleed from a tracheostomy that is weeks old may be a sentinel bleed from a tracheo-innominate fistula, rare but fatal. Routine deep suctioning irritates the mucosa and promotes bleeding and granulomas.
+
+@pruebas-tratamientos-farmacos|est|farmacos/corticoides-sistemicos-en-orl/|primeras 72 h
+Q: Mujer de 39 años con parálisis facial periférica de Bell de 24 horas de evolución, sin otros hallazgos. ¿Qué tratamiento tiene mejor evidencia?
+= Corticoide oral iniciado en las primeras 72 horas
+- Antiviral oral en monoterapia
+- Corticoide solo si no mejora en tres semanas
+- Corticoide intratimpánico en el oído del lado afectado
+X: La parálisis de Bell es la indicación de corticoides con mejor evidencia: la prednisolona iniciada en las primeras 72 horas aumenta la recuperación completa. Los antivirales solos no aportan beneficio.
+q: A 39-year-old woman has had Bell's palsy for 24 hours, with no other findings. Which treatment has the best evidence?
+= An oral corticosteroid started within the first 72 hours
+- An oral antiviral alone
+- A corticosteroid only if there is no improvement after three weeks
+- An intratympanic corticosteroid in the ear on the affected side
+x: Bell's palsy is the corticosteroid indication with the best evidence: prednisolone started within the first 72 hours increases complete recovery. Antivirals alone add no benefit.
+
+@pruebas-tratamientos-farmacos|est|farmacos/corticoides-sistemicos-en-orl/|dos o más tandas al año
+Q: Paciente de 50 años con rinosinusitis crónica con pólipos que ha necesitado tres tandas de corticoide oral en el último año. ¿Qué se recomienda?
+= Derivar de forma preferente a ORL para valorar cirugía o un biológico
+- Seguir con tandas de corticoide oral cada vez que empeore
+- Pautar corticoide oral de mantenimiento a dosis bajas indefinidamente
+- Suspender el corticoide intranasal, que ya no aporta beneficio
+X: Necesitar dos o más tandas al año es criterio para considerar cirugía o un biológico (EPOS/EUFOREA 2023, POLINA), porque el daño de los corticoides sistémicos depende de la dosis acumulada. Repetir tandas sin plantear alternativas es un error frecuente.
+q: A 50-year-old with chronic rhinosinusitis with nasal polyps has needed three courses of oral corticosteroids in the past year. What is recommended?
+= Soon referral to ENT to consider surgery or a biologic
+- Continue oral corticosteroid courses whenever symptoms worsen
+- Prescribe long-term low-dose oral corticosteroids indefinitely
+- Stop the intranasal corticosteroid, as it no longer helps
+x: Needing two or more courses a year is a criterion for considering surgery or a biologic (EPOS/EUFOREA 2023, POLINA), because the harm of systemic corticosteroids depends on cumulative dose. Repeating courses without considering alternatives is a common error.
+
+@pruebas-tratamientos-farmacos|est|farmacos/corticoides-sistemicos-en-orl/|angioedema por bradicinina
+Q: Un varón de 64 años que toma un IECA presenta hinchazón de la lengua y los labios sin urticaria. ¿Qué afirmación sobre los corticoides sistémicos es correcta?
+= Son ineficaces en el angioedema por bradicinina, como el causado por IECA
+- Son el tratamiento de elección y bastan sin otras medidas
+- Deben darse en tandas largas para evitar recaídas
+- Solo son eficaces si se administran por vía intratimpánica
+X: Los corticoides son útiles en el angioedema alérgico junto con adrenalina y antihistamínicos, pero ineficaces en el angioedema por bradicinina (hereditario o por IECA), que tiene tratamientos específicos. Confiar en ellos puede retrasar el tratamiento adecuado.
+q: A 64-year-old man taking an ACE inhibitor develops swelling of the tongue and lips without urticaria. Which statement about systemic corticosteroids is correct?
+= They are ineffective in bradykinin-mediated angioedema, such as that caused by ACE inhibitors
+- They are the treatment of choice and are sufficient on their own
+- They should be given in long courses to prevent relapse
+- They are only effective when given intratympanically
+x: Corticosteroids are useful in allergic angioedema together with adrenaline and antihistamines, but ineffective in bradykinin-mediated angioedema (hereditary or ACE inhibitor-induced), which has specific treatments. Relying on them can delay appropriate treatment.
+
+@guias-historia|est|guias/guias-de-cancer-de-cabeza-y-cuello-nccn-esmo-y-nice/|biopsia abierta como primer paso
+Q: Varón de 58 años, fumador, con un bulto cervical de 4 semanas sin explicación. Según las guías de cáncer de cabeza y cuello, ¿cómo se estudia el ganglio?
+= Con ecografía y punción-aspiración con aguja fina, nunca con biopsia abierta como primer paso
+- Con biopsia abierta escisional del ganglio como primera prueba
+- Con tandas repetidas de antibiótico hasta que desaparezca
+- Con PET-TC directamente, sin exploración ORL previa
+X: En un ganglio cervical sospechoso se hace ecografía con PAAF, junto con exploración ORL con endoscopia; la biopsia abierta no debe ser el primer paso. Pautar antibióticos repetidos ante un bulto persistente retrasa el diagnóstico.
+q: A 58-year-old male smoker has an unexplained neck lump of 4 weeks' duration. According to head and neck cancer guidelines, how should the node be investigated?
+= With ultrasound and fine-needle aspiration, never with open biopsy as the first step
+- With open excisional biopsy of the node as the first test
+- With repeated courses of antibiotics until it disappears
+- With PET-CT directly, without prior ENT examination
+x: A suspicious neck node is investigated with ultrasound-guided FNA, together with ENT examination with endoscopy; open biopsy should not be the first step. Repeated antibiotics for a persistent lump delay diagnosis.
+
+@guias-historia|est|guias/guias-de-cancer-de-cabeza-y-cuello-nccn-esmo-y-nice/|PET-TC a las 12 semanas
+Q: Tras una quimiorradioterapia por un carcinoma de orofaringe con afectación ganglionar, ¿cómo se decide si hace falta un vaciamiento cervical?
+= Con una PET-TC a las 12 semanas, operando solo si hay enfermedad residual
+- Haciendo siempre un vaciamiento cervical programado al terminar
+- Con una radiografía de tórax al mes del tratamiento
+- Esperando a que aparezca un bulto palpable en el cuello
+X: Según el ensayo PET-NECK, la PET-TC a las 12 semanas permite reservar el vaciamiento para quien tiene enfermedad residual, evitando cirugías innecesarias. El vaciamiento sistemático no aporta beneficio frente a esta estrategia.
+q: After chemoradiotherapy for oropharyngeal carcinoma with nodal involvement, how is the need for neck dissection decided?
+= With a PET-CT at 12 weeks, operating only if there is residual disease
+- By always performing a planned neck dissection at the end of treatment
+- With a chest X-ray one month after treatment
+- By waiting for a palpable neck lump to appear
+x: According to the PET-NECK trial, PET-CT at 12 weeks allows neck dissection to be reserved for those with residual disease, avoiding unnecessary surgery. Routine dissection offers no benefit over this strategy.
+
+@guias-historia|est|historia/historia-de-la-cirugia-del-oido-y-el-microscopio-quirurgico/|Carl-Olof Nylén
+Q: ¿Quién utilizó por primera vez un microscopio quirúrgico, monocular, para operar el oído, en 1921?
+= Carl-Olof Nylén, en Estocolmo
+- Julius Lempert, en Nueva York
+- Hermann Schwartze, en Halle
+- John Shea, en Memphis
+X: En 1921 Carl-Olof Nylén adaptó en Estocolmo un microscopio monocular para operar el oído; al año siguiente Gunnar Holmgren usó uno binocular. Lempert popularizó la fenestración en 1938 y Shea hizo la primera estapedectomía en 1956.
+q: Who first used a monocular operating microscope for ear surgery, in 1921?
+= Carl-Olof Nylén, in Stockholm
+- Julius Lempert, in New York
+- Hermann Schwartze, in Halle
+- John Shea, in Memphis
+x: In 1921 Carl-Olof Nylén adapted a monocular microscope for ear surgery in Stockholm; the following year Gunnar Holmgren used a binocular one. Lempert popularised fenestration in 1938 and Shea performed the first stapedectomy in 1956.
+
+@guias-historia|est|historia/historia-de-la-cirugia-del-oido-y-el-microscopio-quirurgico/|Solo el tímpano
+Q: En la clasificación de las timpanoplastias de Wullstein, ¿qué se reconstruye en el tipo I?
+= Solo el tímpano, porque la cadena de huesecillos está íntegra y móvil
+- Un injerto sobre la cabeza del estribo porque faltan martillo y yunque
+- Una fenestración del conducto semicircular lateral por platina fija
+- La protección de la ventana redonda dejando la platina expuesta
+X: El tipo I de Wullstein corresponde a una perforación con cadena íntegra y móvil, y solo se reconstruye el tímpano (miringoplastia). El injerto sobre el estribo es el tipo III y la fenestración por platina fija, el tipo V.
+q: In Wullstein's classification of tympanoplasty, what is reconstructed in type I?
+= Only the eardrum, because the ossicular chain is intact and mobile
+- A graft onto the stapes head because the malleus and incus are missing
+- A fenestration of the lateral semicircular canal for a fixed footplate
+- Protection of the round window, leaving the footplate exposed
+x: Wullstein type I corresponds to a perforation with an intact, mobile chain, and only the eardrum is reconstructed (myringoplasty). A graft onto the stapes is type III and fenestration for a fixed footplate is type V.
+
+@guias-historia|est|personajes/william-house/|abordaje translaberíntico
+Q: ¿Qué aportación quirúrgica desarrolló William House junto al neurocirujano William Hitselberger?
+= El abordaje translaberíntico del neurinoma del acústico
+- La primera estapedectomía con prótesis de teflón
+- La timpanoplastia y su clasificación en tipos
+- Los tubos de ventilación transtimpánicos
+X: House y Hitselberger desarrollaron el abordaje translaberíntico del neurinoma del acústico, que redujo drásticamente su mortalidad y fundó la neurotología. La estapedectomía fue obra de Shea, la timpanoplastia de Wullstein y Zöllner, y los tubos de Armstrong.
+q: Which surgical contribution did William House develop with the neurosurgeon William Hitselberger?
+= The translabyrinthine approach to acoustic neuroma
+- The first stapedectomy with a Teflon prosthesis
+- Tympanoplasty and its classification into types
+- Transtympanic ventilation tubes
+x: House and Hitselberger developed the translabyrinthine approach to acoustic neuroma, which dramatically reduced its mortality and founded neuro-otology. Stapedectomy was Shea's work, tympanoplasty that of Wullstein and Zöllner, and grommets Armstrong's.
+
+@guias-historia|est|personajes/william-house/|primer implante coclear aprobado por la FDA
+Q: ¿Qué característica tenía el implante 3M/House, aprobado por la FDA en 1984?
+= Era monocanal y fue el primer implante coclear aprobado por la FDA
+- Era multicanal y permitía entender el habla sin lectura labial en la mayoría
+- Estimulaba el núcleo coclear del tronco cerebral
+- Se diseñó solo para niños con neurofibromatosis tipo 2
+X: El 3M/House, de un solo electrodo, fue el primer implante coclear aprobado por la FDA; ayudaba a percibir ritmo y sonidos ambientales y a leer los labios. El habla abierta llegó con los dispositivos multicanal de Clark y de los Hochmair.
+q: What characterised the 3M/House implant, approved by the FDA in 1984?
+= It was single-channel and was the first cochlear implant approved by the FDA
+- It was multichannel and allowed most users to understand speech without lip-reading
+- It stimulated the cochlear nucleus in the brainstem
+- It was designed only for children with neurofibromatosis type 2
+x: The single-electrode 3M/House device was the first cochlear implant approved by the FDA; it helped users perceive rhythm and environmental sounds and lip-read. Open-set speech came with the multichannel devices of Clark and the Hochmairs.
+
+@guias-historia|aud|preguntas-frecuentes/los-audifonos-funcionan-para-todos/|mala comprensión de la palabra pese al audífono
+Q: Mujer de 70 años con hipoacusia neurosensorial severa-profunda bilateral que, pese a llevar dos audífonos bien adaptados, apenas entiende las frases. ¿Qué opción debe valorarse?
+= Implante coclear
+- Cambiar a audífonos más potentes sin más estudios
+- Implante de conducción ósea
+- Audífono CROS en el mejor oído
+X: En la sordera profunda o severa con mala comprensión de la palabra pese al audífono el beneficio es insuficiente y debe valorarse un implante coclear. Los implantes de conducción ósea se reservan para ciertas pérdidas de transmisión u oídos que supuran.
+q: A 70-year-old woman has severe-to-profound bilateral sensorineural hearing loss and, despite two well-fitted hearing aids, can barely understand sentences. Which option should be considered?
+= Cochlear implant
+- Switching to more powerful hearing aids without further assessment
+- Bone-conduction implant
+- A CROS hearing aid on the better ear
+x: In severe or profound deafness with poor speech understanding despite hearing aids, the benefit is insufficient and a cochlear implant should be considered. Bone-conduction implants are reserved for certain conductive losses or discharging ears.
+
+@guias-historia|aud|preguntas-frecuentes/los-audifonos-funcionan-para-todos/|un solo oído o asimétrica
+Q: Hombre de 56 años con pérdida de audición y acúfeno solo en el oído derecho desde hace meses, que quiere comprarse un audífono directamente. ¿Qué se le recomienda?
+= Consultar antes con el médico para estudio por ORL, porque la pérdida es asimétrica
+- Comprar un audífono sin receta, ya que la pérdida es leve
+- Adaptar dos audífonos para equilibrar ambos oídos
+- Esperar a que la pérdida afecte a los dos oídos
+X: Antes de comprar un audífono hay que consultar si la pérdida es de un solo oído o asimétrica, brusca, o se acompaña de dolor, supuración, vértigo o acúfeno unilateral, porque requiere estudio por el ORL. Adaptar audífonos sin ese estudio podría retrasar el diagnóstico de una causa tratable o grave.
+q: A 56-year-old man has had hearing loss and tinnitus in his right ear only for months and wants to buy a hearing aid directly. What should he be advised?
+= See a doctor first for ENT assessment, because the loss is asymmetrical
+- Buy an over-the-counter hearing aid, as the loss is mild
+- Fit two hearing aids to balance both ears
+- Wait until the loss affects both ears
+x: Before buying a hearing aid, people should seek advice if the loss is in one ear only or asymmetrical, sudden, or accompanied by pain, discharge, vertigo or one-sided tinnitus, as it needs ENT assessment. Fitting aids without that assessment could delay diagnosis of a treatable or serious cause.

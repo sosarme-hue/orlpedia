@@ -1,0 +1,699 @@
+@urgencias-sintomas|est|oido-nariz-y-garganta/anatomia-del-oido/|dolor de oído referido
+Q: Hombre de 62 años, fumador, con otalgia derecha de 6 semanas y otoscopia normal. ¿Qué conducta es la más adecuada?
+= Explorar faringe y laringe por posible otalgia referida
+- Pautar gotas óticas antibióticas durante una semana
+- Tranquilizar y revisar solo si aparece supuración
+- Pedir una timpanometría como única prueba inicial
+X: El oído externo comparte inervación (V, VII, X, C2-C3) con faringe y laringe, por lo que una otalgia persistente con otoscopia normal en un fumador obliga a explorarlas. Las gotas no tienen sentido con un conducto y un tímpano normales.
+q: A 62-year-old male smoker has had right-sided earache for 6 weeks with a normal otoscopy. What is the most appropriate approach?
+= Examine the pharynx and larynx for possible referred otalgia
+- Prescribe antibiotic ear drops for one week
+- Reassure and review only if discharge appears
+- Request tympanometry as the only initial test
+x: The outer ear shares its nerve supply (V, VII, X, C2-C3) with the pharynx and larynx, so persistent otalgia with normal otoscopy in a smoker requires examining them. Ear drops make no sense with a normal canal and eardrum.
+
+@urgencias-sintomas|est|oido-nariz-y-garganta/anatomia-del-oido/|las primeras pérdidas suelen ser de agudos
+Q: ¿Por qué la pérdida auditiva por ruido o por la edad suele empezar por las frecuencias agudas?
+= Porque la base de la cóclea, que codifica los agudos, sufre antes
+- Porque el vértice de la cóclea se calcifica antes que la base
+- Porque el estribo transmite peor los sonidos agudos con la edad
+- Porque las células ciliadas internas se regeneran solo en graves
+X: La cóclea está ordenada por frecuencias: la base, junto a la ventana oval, responde a los agudos y es la primera en dañarse con el ruido y la edad. Las células ciliadas no se regeneran en el ser humano en ninguna zona.
+q: Why does hearing loss due to noise or age usually start in the high frequencies?
+= Because the base of the cochlea, which encodes high pitches, is damaged first
+- Because the apex of the cochlea calcifies earlier than the base
+- Because the stapes transmits high-pitched sounds worse with age
+- Because inner hair cells regenerate only in the low frequencies
+x: The cochlea is organised by frequency: the base, next to the oval window, responds to high pitches and is the first to be damaged by noise and age. Hair cells do not regenerate anywhere in the human cochlea.
+
+@urgencias-sintomas|aud|oido-nariz-y-garganta/anatomia-del-oido/|aunque la oreja parezca normal
+Q: Recién nacido con pabellones auriculares y conductos de aspecto completamente normal. ¿Qué indicación es correcta respecto a su audición?
+= Debe pasar el cribado auditivo neonatal igualmente
+- Puede omitirse el cribado si la otoscopia es normal
+- Basta con observar si se sobresalta con los ruidos
+- Solo precisa cribado si hay antecedentes familiares
+X: El oído interno (placoda ótica) y el pabellón tienen orígenes embriológicos distintos, por lo que una oreja normal no garantiza un oído interno sano; todos los recién nacidos pasan el cribado. Limitarlo a los niños con antecedentes dejaría sin detectar muchas hipoacusias.
+q: A newborn has completely normal-looking pinnae and ear canals. What is the correct recommendation regarding hearing?
+= The baby should still undergo newborn hearing screening
+- Screening can be skipped if otoscopy is normal
+- It is enough to see whether the baby startles at noises
+- Screening is only needed if there is a family history
+x: The inner ear (otic placode) and the pinna have different embryological origins, so a normal ear does not guarantee a healthy inner ear; all newborns are screened. Limiting screening to children with a family history would miss many cases of hearing loss.
+
+@urgencias-sintomas|est|oido-nariz-y-garganta/viajar-en-avion-bucear-y-oidos/|el despegue rara vez da problemas
+Q: ¿En qué fase de un vuelo comercial es más probable sufrir dolor de oídos y barotrauma del oído medio?
+= En el descenso y el aterrizaje
+- En el despegue y el ascenso inicial
+- En la fase de crucero a altitud estable
+- Al abrirse la puerta tras aterrizar
+X: Al subir la presión exterior durante el descenso hay que abrir activamente la trompa para que entre aire; si no se consigue, aparece presión negativa. En el despegue el aire sobrante sale solo por la trompa, por eso rara vez da problemas.
+q: In which phase of a commercial flight is ear pain and middle ear barotrauma most likely?
+= During descent and landing
+- During take-off and initial climb
+- During the cruise at stable altitude
+- When the door opens after landing
+x: As outside pressure rises during descent, the Eustachian tube must be actively opened to let air in; if this fails, negative pressure develops. On take-off excess air escapes passively through the tube, so it rarely causes problems.
+
+@urgencias-sintomas|est|oido-nariz-y-garganta/viajar-en-avion-bucear-y-oidos/|cámara hiperbárica
+Q: Buceador de 35 años que, media hora después de salir de una inmersión con aire comprimido, presenta vértigo intenso con vómitos e hipoacusia. ¿Cuál es la actuación inicial?
+= Oxígeno al 100 %, llamar al 112 y traslado a cámara hiperbárica
+- Analgesia, descongestionante nasal y revisión en una semana
+- Maniobra de Valsalva enérgica para reabrir la trompa
+- Sedante vestibular en domicilio y control por su médico
+X: Vértigo con vómitos en la primera hora tras bucear con aire comprimido sugiere enfermedad descompresiva del oído interno, una urgencia que requiere oxígeno al 100 % y cámara hiperbárica. Una Valsalva enérgica podría agravar un barotrauma del oído interno.
+q: A 35-year-old diver develops severe vertigo with vomiting and hearing loss half an hour after surfacing from a compressed-air dive. What is the initial management?
+= 100% oxygen, call 112 and transfer to a hyperbaric chamber
+- Analgesia, nasal decongestant and review in one week
+- A forceful Valsalva manoeuvre to reopen the tube
+- A vestibular sedative at home and follow-up by the GP
+x: Vertigo with vomiting within the first hour after a compressed-air dive suggests inner ear decompression sickness, an emergency requiring 100% oxygen and a hyperbaric chamber. A forceful Valsalva could worsen inner ear barotrauma.
+
+@urgencias-sintomas|est|oido-nariz-y-garganta/viajar-en-avion-bucear-y-oidos/|no se recomienda dar descongestionantes a los niños
+Q: Madre que va a volar con su lactante de 8 meses y pregunta cómo evitarle el dolor de oídos. ¿Qué consejo es el adecuado?
+= Ofrecer pecho, biberón o chupete durante el descenso
+- Darle pseudoefedrina oral una hora antes del vuelo
+- Mantenerlo dormido durante todo el aterrizaje
+- Ofrecer el pecho solo durante el despegue
+X: La succión durante el descenso facilita la apertura de la trompa; en el despegue no hace falta. En un ensayo en niños la pseudoefedrina no redujo el dolor y aumentó la somnolencia, por lo que no se recomienda.
+q: A mother about to fly with her 8-month-old baby asks how to prevent ear pain. What is the appropriate advice?
+= Offer the breast, a bottle or a dummy during descent
+- Give oral pseudoephedrine one hour before the flight
+- Keep the baby asleep throughout the landing
+- Offer the breast only during take-off
+x: Sucking during descent helps open the Eustachian tube; it is not needed on take-off. In a trial in children pseudoephedrine did not reduce pain and increased drowsiness, so it is not recommended.
+
+@urgencias-sintomas|est|sintomas/bulto-en-el-cuello/|metástasis quística
+Q: Hombre de 52 años, no fumador, con un bulto quístico e indoloro en el lateral alto del cuello desde hace 5 semanas. ¿Qué actitud es la correcta?
+= Derivar por vía rápida para descartar una metástasis quística
+- Diagnosticar un quiste branquial y programar su exéresis
+- Pautar antibiótico y revisar en un mes si no desaparece
+- Extirpar el ganglio en cirugía menor para analizarlo
+X: En el adulto, sobre todo pasados los 40, un bulto quístico lateral no debe darse por quiste branquial hasta descartar una metástasis quística, típica del cáncer de orofaringe por VPH, que afecta a menudo a no fumadores. La biopsia abierta sin evaluación completa puede complicar el tratamiento.
+q: A 52-year-old non-smoking man has had a painless cystic lump in the upper lateral neck for 5 weeks. What is the correct approach?
+= Urgent suspected-cancer referral to rule out a cystic metastasis
+- Diagnose a branchial cyst and schedule its excision
+- Prescribe an antibiotic and review in a month if it persists
+- Remove the node under minor surgery to analyse it
+x: In adults, especially over 40, a lateral cystic lump should not be labelled a branchial cyst until a cystic metastasis has been excluded, typical of HPV-related oropharyngeal cancer, which often affects non-smokers. An open biopsy before full assessment can complicate later treatment.
+
+@urgencias-sintomas|est|sintomas/bulto-en-el-cuello/|retrasan el diagnóstico
+Q: ¿Por qué la guía de la AAO-HNS desaconseja dar antibióticos de forma rutinaria ante un bulto cervical sin signos de infección bacteriana?
+= Porque retrasan el diagnóstico de una posible causa maligna
+- Porque aumentan el tamaño de los ganglios reactivos
+- Porque impiden realizar después una ecografía cervical
+- Porque los ganglios cervicales nunca se infectan
+X: Un antibiótico «por si acaso» ante un bulto sin datos de infección no aclara nada y retrasa el estudio de un posible cáncer. No interfiere con la ecografía, que sigue siendo útil.
+q: Why does the AAO-HNS guideline advise against routine antibiotics for a neck lump without signs of bacterial infection?
+= Because they delay the diagnosis of a possible malignant cause
+- Because they increase the size of reactive lymph nodes
+- Because they prevent a later neck ultrasound scan
+- Because cervical lymph nodes never become infected
+x: A "just in case" antibiotic for a lump with no signs of infection clarifies nothing and delays the work-up of a possible cancer. It does not interfere with ultrasound, which remains useful.
+
+@urgencias-sintomas|est|sintomas/bulto-en-el-cuello/|Siempre sospechoso
+Q: ¿Qué localización de una adenopatía cervical se considera siempre sospechosa de malignidad?
+= Supraclavicular
+- Submandibular
+- Yugulodigástrica alta
+- Preauricular
+X: Los ganglios supraclaviculares drenan tórax y abdomen (a la izquierda, ganglio de Virchow) y son siempre sospechosos de linfoma o cánceres de pulmón, mama o digestivos. Los submandibulares suelen reaccionar a infecciones dentales.
+q: Which location of a cervical lymph node is always considered suspicious for malignancy?
+= Supraclavicular
+- Submandibular
+- Upper jugulodigastric
+- Preauricular
+x: Supraclavicular nodes drain the chest and abdomen (on the left, Virchow's node) and are always suspicious for lymphoma or lung, breast or gastrointestinal cancers. Submandibular nodes usually react to dental infections.
+
+@oido|est|enfermedades/trompa-de-eustaquio-abierta/|mejora al tumbarse o al bajar la cabeza
+Q: Mujer de 29 años que ha perdido 15 kg tras una cirugía bariátrica y refiere oír su propia voz «retumbando» y su respiración en el oído; mejora al tumbarse. ¿Cuál es el diagnóstico más probable?
+= Trompa de Eustaquio abierta (patulosa)
+- Disfunción obstructiva de la trompa
+- Otitis media con derrame
+- Enfermedad de Ménière
+X: Autofonía, oír la propia respiración y mejoría al tumbarse, tras una pérdida de peso que reduce la grasa peritubárica, son típicos de la trompa patulosa. La disfunción obstructiva no da autofonía respiratoria ni mejora al tumbarse.
+q: A 29-year-old woman who has lost 15 kg after bariatric surgery reports hearing her own voice "booming" and her breathing in her ear; it improves when lying down. What is the most likely diagnosis?
+= Patulous (open) Eustachian tube
+- Obstructive Eustachian tube dysfunction
+- Otitis media with effusion
+- Ménière's disease
+x: Autophony, hearing one's own breathing and improvement when lying down, after weight loss that reduces peritubal fat, are typical of a patulous tube. Obstructive dysfunction does not cause respiratory autophony or improve on lying down.
+
+@oido|est|enfermedades/trompa-de-eustaquio-abierta/|Es el signo más característico
+Q: ¿Cuál es el signo exploratorio más característico de la trompa de Eustaquio abierta?
+= Movimiento del tímpano con la respiración nasal, con el paciente sentado
+- Tímpano abombado y rojo con nivel hidroaéreo
+- Timpanometría plana de tipo B en ambos oídos
+- Nistagmo al presionar el trago del lado afectado
+X: Con la persona sentada o de pie, el tímpano se desplaza hacia dentro y hacia fuera con la respiración, y el movimiento desaparece al tumbarse. La timpanometría plana orienta a otitis media con derrame.
+q: What is the most characteristic examination sign of a patulous Eustachian tube?
+= Movement of the eardrum with nasal breathing, with the patient sitting
+- A bulging red eardrum with an air-fluid level
+- Flat type B tympanometry in both ears
+- Nystagmus on pressing the tragus on the affected side
+x: With the patient sitting or standing, the eardrum moves in and out with breathing, and the movement disappears on lying down. Flat tympanometry suggests otitis media with effusion.
+
+@oido|est|enfermedades/trompa-de-eustaquio-abierta/|está contraindicada en la trompa abierta
+Q: En una persona con trompa de Eustaquio patulosa confirmada, ¿qué tratamiento debe evitarse?
+= Dilatación con balón de la trompa
+- Gotas nasales de suero salino
+- Hidratación adecuada y recuperar peso
+- Colocación de un tubo de ventilación
+X: La dilatación con balón está contraindicada porque abriría aún más la trompa; tampoco ayudan los descongestionantes ni los Valsalva repetidos. El tubo de ventilación es una opción poco invasiva que mejora a una parte de los pacientes.
+q: In a person with a confirmed patulous Eustachian tube, which treatment should be avoided?
+= Balloon dilation of the Eustachian tube
+- Saline nasal drops
+- Adequate hydration and regaining weight
+- Insertion of a ventilation tube (grommet)
+x: Balloon dilation is contraindicated because it would open the tube even further; decongestants and repeated Valsalva manoeuvres do not help either. A grommet is a minimally invasive option that helps some patients.
+
+@equilibrio|est|enfermedades/mareo-postural-perceptivo-persistente/|peor en supermercados
+Q: Mujer de 42 años con inestabilidad casi diaria desde una neuritis vestibular hace 5 meses; empeora de pie, en supermercados y mirando pantallas, y mejora tumbada. La exploración es normal. ¿Diagnóstico más probable?
+= Mareo postural perceptivo persistente
+- Vestibulopatía bilateral
+- Vértigo posicional paroxístico benigno
+- Enfermedad de Ménière
+X: Mareo no rotatorio la mayoría de los días durante 3 meses o más, agravado por la postura erguida, el movimiento y los estímulos visuales, tras un desencadenante, cumple los criterios de la Bárány Society. El VPPB da crisis de segundos con los cambios de postura.
+q: A 42-year-old woman has had almost daily unsteadiness since vestibular neuritis 5 months ago; it worsens when standing, in supermarkets and looking at screens, and improves lying down. Examination is normal. Most likely diagnosis?
+= Persistent postural-perceptual dizziness
+- Bilateral vestibulopathy
+- Benign paroxysmal positional vertigo
+- Ménière's disease
+x: Non-spinning dizziness on most days for 3 months or more, worsened by upright posture, movement and visual stimuli, after a trigger, meets the Bárány Society criteria. BPPV causes attacks lasting seconds with changes of position.
+
+@equilibrio|est|enfermedades/mareo-postural-perceptivo-persistente/|Primera línea farmacológica
+Q: En el tratamiento farmacológico del mareo postural perceptivo persistente, ¿qué grupo se considera de primera línea?
+= Inhibidores selectivos de la recaptación de serotonina (ISRS)
+- Benzodiacepinas de forma continuada
+- Sedantes vestibulares de mantenimiento
+- Betahistina a dosis altas
+X: Los ISRS son la primera línea farmacológica y mejoran el mareo incluso sin ansiedad ni depresión. Las benzodiacepinas y los sedantes vestibulares no se recomiendan porque frenan la habituación y crean dependencia.
+q: In the drug treatment of persistent postural-perceptual dizziness, which group is considered first line?
+= Selective serotonin reuptake inhibitors (SSRIs)
+- Long-term benzodiazepines
+- Maintenance vestibular sedatives
+- High-dose betahistine
+x: SSRIs are the first-line drug option and improve dizziness even without anxiety or depression. Benzodiazepines and vestibular sedatives are not recommended because they hinder habituation and cause dependence.
+
+@equilibrio|aud|enfermedades/mareo-postural-perceptivo-persistente/|un programa demasiado intenso empeora los síntomas
+Q: ¿Qué característica debe tener la rehabilitación vestibular adaptada al mareo postural perceptivo persistente?
+= Exposición gradual y lenta al movimiento y a estímulos visuales
+- Ejercicios intensos desde el primer día para acelerar la mejoría
+- Reposo y evitar supermercados hasta que cedan los síntomas
+- Maniobras de reposicionamiento repetidas cada semana
+X: La rehabilitación debe ser gradual, con habituación a estímulos visuales y vuelta progresiva a los lugares evitados; un programa demasiado intenso empeora los síntomas. Evitar los lugares mantiene el problema.
+q: What should vestibular rehabilitation adapted to persistent postural-perceptual dizziness be like?
+= Gradual, slow exposure to movement and visual stimuli
+- Intensive exercises from day one to speed up recovery
+- Rest and avoiding supermarkets until symptoms settle
+- Repositioning manoeuvres repeated every week
+x: Rehabilitation should be gradual, with habituation to visual stimuli and a progressive return to avoided places; an overly intensive programme worsens symptoms. Avoiding places keeps the problem going.
+
+@nariz|est|enfermedades/colapso-de-la-valvula-nasal/|Mejoría llamativa con las tiras nasales
+Q: Mujer de 50 años, operada de rinoplastia estética hace años, con nariz tapada que empeora al inspirar con fuerza y al hacer deporte y mejora mucho con tiras nasales. ¿Diagnóstico más probable?
+= Colapso de la válvula nasal
+- Hipertrofia de cornetes inferiores
+- Rinitis alérgica perenne
+- Desviación septal posterior
+X: La obstrucción que empeora con la inspiración forzada y el ejercicio, mejora con tiras y aparece tras una rinoplastia es típica del colapso valvular, su causa más frecuente de obstrucción persistente posrinoplastia. La desviación posterior da obstrucción fija con Cottle negativo.
+q: A 50-year-old woman who had cosmetic rhinoplasty years ago has a blocked nose that worsens on forceful inspiration and exercise and improves markedly with nasal strips. Most likely diagnosis?
+= Nasal valve collapse
+- Inferior turbinate hypertrophy
+- Perennial allergic rhinitis
+- Posterior septal deviation
+x: Obstruction that worsens with forced inspiration and exercise, improves with strips and appears after rhinoplasty is typical of valve collapse, the commonest cause of persistent obstruction after rhinoplasty. Posterior deviation causes fixed obstruction with a negative Cottle test.
+
+@nariz|est|enfermedades/colapso-de-la-valvula-nasal/|sensible pero poco específica
+Q: Sobre la maniobra de Cottle en la valoración de la obstrucción nasal, ¿qué afirmación es correcta?
+= Es sensible pero poco específica
+- Es específica pero muy poco sensible
+- Sustituye a la endoscopia nasal
+- Solo es valorable tras una TC de senos
+X: Tirar de la mejilla hacia fuera abre la válvula; si mejora la respiración es positiva, pero también mejora el flujo en otras causas, por eso es poco específica. La versión modificada, levantando la pared lateral en el punto exacto, es más precisa.
+q: Regarding the Cottle manoeuvre in assessing nasal obstruction, which statement is correct?
+= It is sensitive but not very specific
+- It is specific but very insensitive
+- It replaces nasal endoscopy
+- It can only be assessed after a sinus CT
+x: Pulling the cheek outwards opens the valve; if breathing improves the test is positive, but airflow also improves in other conditions, so it is poorly specific. The modified version, lifting the lateral wall at the exact point, is more precise.
+
+@nariz|est|enfermedades/papiloma-invertido/|debe biopsiarse o extirparse
+Q: Hombre de 58 años con obstrucción nasal izquierda progresiva desde hace 3 meses; en la endoscopia se ve una masa polipoide irregular, «en mora», solo en esa fosa. ¿Qué actitud es correcta?
+= Biopsiar o extirpar la lesión para estudio histológico
+- Pautar corticoides intranasales y revisar en 6 meses
+- Diagnosticar poliposis nasal y pautar lavados
+- Pedir pruebas de alergia antes de cualquier otra cosa
+X: Todo «pólipo» unilateral en un adulto debe biopsiarse o extirparse porque puede ser un papiloma invertido o un tumor maligno. Los pólipos inflamatorios suelen ser bilaterales, lisos y translúcidos, y el papiloma no responde a corticoides.
+q: A 58-year-old man has had progressive left nasal obstruction for 3 months; endoscopy shows an irregular, mulberry-like polypoid mass in that nasal cavity only. What is the correct approach?
+= Biopsy or excise the lesion for histology
+- Prescribe intranasal steroids and review in 6 months
+- Diagnose nasal polyposis and prescribe saline rinses
+- Request allergy tests before anything else
+x: Any unilateral "polyp" in an adult should be biopsied or removed because it may be an inverted papilloma or a malignant tumour. Inflammatory polyps are usually bilateral, smooth and translucent, and papilloma does not respond to steroids.
+
+@nariz|est|enfermedades/papiloma-invertido/|hiperostosis focal
+Q: En la TC de un papiloma invertido, ¿qué hallazgo suele marcar el punto de implantación del tumor y guía la cirugía?
+= Una hiperostosis focal del hueso
+- Calcificaciones centrales en el seno
+- Un nivel hidroaéreo en el seno maxilar
+- Una erosión ósea extensa y agresiva
+X: El engrosamiento óseo localizado suele señalar dónde nace el tumor, zona que se fresa en la cirugía para evitar recidivas. Las calcificaciones centrales orientan a bola fúngica y la destrucción agresiva, a tumor maligno.
+q: On CT of an inverted papilloma, which finding usually marks the tumour's attachment site and guides surgery?
+= Focal hyperostosis of the bone
+- Central calcifications within the sinus
+- An air-fluid level in the maxillary sinus
+- Extensive, aggressive bone erosion
+x: Localised bone thickening usually indicates where the tumour arises, an area that is drilled at surgery to prevent recurrence. Central calcifications suggest a fungal ball and aggressive destruction suggests a malignant tumour.
+
+@nariz|est|enfermedades/papiloma-invertido/|cerebriforme
+Q: ¿Qué patrón característico muestra el papiloma invertido en la resonancia magnética?
+= Patrón cerebriforme en circunvoluciones en T2 y con contraste
+- Imagen en «sal y pimienta» por vasos de alto flujo
+- Señal homogénea sin realce, igual que el moco retenido
+- Halo de calcificación periférica en anillo
+X: El patrón «cerebriforme» ayuda a distinguir el tumor de las secreciones retenidas; su pérdida, la necrosis o la invasión de partes blandas hacen sospechar malignidad. Una señal homogénea sin realce es más propia de secreciones o mucocele.
+q: What characteristic pattern does an inverted papilloma show on MRI?
+= A convoluted cerebriform pattern on T2 and after contrast
+- A "salt and pepper" appearance from high-flow vessels
+- Homogeneous non-enhancing signal, like retained mucus
+- A peripheral ring-like calcified halo
+x: The cerebriform pattern helps distinguish the tumour from retained secretions; its loss, necrosis or soft tissue invasion raise suspicion of malignancy. Homogeneous non-enhancing signal is more typical of secretions or a mucocele.
+
+@garganta-voz|est|enfermedades/laringitis-aguda/|Los antibióticos no sirven
+Q: Mujer de 34 años con catarro y afonía desde hace 4 días, sin fiebre alta ni dificultad respiratoria. ¿Cuál es el tratamiento adecuado?
+= Reposo relativo de la voz, líquidos y ambiente húmedo
+- Antibiótico oral durante siete días
+- Corticoide oral sin explorar la laringe
+- Reposo vocal absoluto hablando solo en susurro
+X: La laringitis aguda vírica se cura sola en 1-2 semanas; la revisión Cochrane no encontró beneficio de los antibióticos y la AAO-HNS desaconseja los corticoides antes de ver la laringe. El susurro forzado no es más descansado.
+q: A 34-year-old woman has had a cold and loss of voice for 4 days, without high fever or breathing difficulty. What is the appropriate treatment?
+= Relative voice rest, fluids and a humid environment
+- An oral antibiotic for seven days
+- Oral steroids without examining the larynx
+- Absolute voice rest, speaking only in a whisper
+x: Acute viral laryngitis resolves on its own in 1-2 weeks; the Cochrane review found no benefit from antibiotics and the AAO-HNS advises against steroids before the larynx has been examined. Forced whispering is not more restful.
+
+@garganta-voz|aud|enfermedades/laringitis-aguda/|el susurro forzado tensa la laringe
+Q: Profesor de 40 años con laringitis aguda que debe seguir comunicándose con su familia en casa. ¿Qué consejo de higiene vocal es correcto?
+= Hablar poco, con voz suave y cercana, sin susurrar forzado
+- Susurrar siempre, porque descansa más las cuerdas
+- Carraspear a menudo para despejar la mucosidad
+- Seguir dando clase si no hay dolor de garganta
+X: El susurro forzado tensa la laringe y no es más descansado; lo indicado es hablar poco y suave, beber agua en vez de carraspear y reducir o suspender la actividad vocal profesional. Forzar unas cuerdas inflamadas puede producir hemorragias, pólipos o nódulos.
+q: A 40-year-old teacher with acute laryngitis needs to keep communicating with his family at home. Which vocal hygiene advice is correct?
+= Speak little, softly and at close range, without forced whispering
+- Always whisper, as it rests the vocal folds more
+- Clear the throat often to shift the mucus
+- Keep teaching as long as there is no sore throat
+x: Forced whispering strains the larynx and is not more restful; the advice is to speak little and softly, sip water instead of throat clearing and reduce or stop professional voice use. Straining inflamed vocal folds can cause haemorrhage, polyps or nodules.
+
+@garganta-voz|est|enfermedades/tos-cronica-refractaria-y-laringe/|Retirar el IECA si lo toma
+Q: Mujer de 55 años con tos seca de 6 meses, radiografía de tórax y espirometría normales, que toma enalapril desde hace un año. ¿Cuál es el primer paso adecuado?
+= Retirar el IECA y valorar la evolución durante semanas
+- Iniciar gabapentina como neuromodulador
+- Pautar un inhibidor de la bomba de protones empírico
+- Diagnosticar tos refractaria y derivar a logopedia
+X: Los IECA causan tos por acumulación de bradicinina, a veces de aparición tardía, y la tos puede tardar 1-4 semanas o más en ceder al retirarlos. Solo tras corregir las causas habituales se habla de tos crónica refractaria.
+q: A 55-year-old woman has had a dry cough for 6 months, with normal chest X-ray and spirometry; she has been taking enalapril for a year. What is the appropriate first step?
+= Stop the ACE inhibitor and assess progress over several weeks
+- Start gabapentin as a neuromodulator
+- Prescribe an empirical proton pump inhibitor
+- Diagnose refractory cough and refer to speech therapy
+x: ACE inhibitors cause cough through bradykinin accumulation, sometimes with late onset, and the cough may take 1-4 weeks or longer to settle after stopping them. Refractory chronic cough is only diagnosed after the usual causes have been addressed.
+
+@garganta-voz|est|enfermedades/tos-cronica-refractaria-y-laringe/|a quien no tiene síntomas ni pruebas de reflujo ácido
+Q: Según la guía de la ERS de 2020, ¿qué se recomienda sobre los inhibidores de la bomba de protones en la tos crónica?
+= No usarlos sin síntomas ni pruebas de reflujo ácido
+- Darlos siempre a todos los pacientes durante tres meses
+- Usarlos como primera línea antes de la radiografía
+- Combinarlos siempre con morfina a dosis bajas
+X: Los ensayos no han mostrado beneficio de los IBP en la tos sin reflujo demostrado, por lo que la ERS desaconseja tratar así a quien no tiene síntomas ni pruebas de reflujo ácido. La radiografía y la espirometría forman parte del estudio básico inicial.
+q: According to the 2020 ERS guideline, what is recommended about proton pump inhibitors in chronic cough?
+= Do not use them without symptoms or evidence of acid reflux
+- Always give them to every patient for three months
+- Use them first line before the chest X-ray
+- Always combine them with low-dose morphine
+x: Trials have shown no benefit of PPIs in cough without proven reflux, so the ERS advises against treating patients who have no symptoms or evidence of acid reflux. Chest X-ray and spirometry are part of the basic initial work-up.
+
+@garganta-voz|aud|enfermedades/tos-cronica-refractaria-y-laringe/|Técnicas de supresión de la tos
+Q: ¿Qué componente forma parte de la terapia de control de la tos que realizan logopedas o fisioterapeutas en la tos crónica refractaria?
+= Técnicas de supresión, como tragar saliva o respirar por la nariz
+- Toser con fuerza para limpiar la laringe en cada acceso
+- Caramelos mentolados de forma continuada durante el día
+- Reposo vocal absoluto durante varias semanas
+X: La terapia incluye educación, técnicas de supresión (tragar saliva, sorber agua, respirar por la nariz con los labios cerrados), higiene vocal y reducción de la tensión laríngea; el ensayo PSALTI mostró beneficio. Cada golpe de tos irrita más la laringe, y los mentolados en exceso se desaconsejan.
+q: Which component is part of the cough control therapy delivered by speech and language therapists or physiotherapists in refractory chronic cough?
+= Suppression techniques, such as swallowing or nose breathing
+- Coughing hard to clear the larynx with every bout
+- Menthol sweets continuously throughout the day
+- Absolute voice rest for several weeks
+x: The therapy includes education, suppression techniques (swallowing, sipping water, breathing through the nose with lips closed), vocal hygiene and reducing laryngeal tension; the PSALTI trial showed benefit. Each cough further irritates the larynx, and excessive menthol sweets are discouraged.
+
+@cabeza-cuello|est|enfermedades/nodulo-tiroideo-y-cirugia-del-tiroides/|no necesita punción
+Q: Ante un nódulo tiroideo con TSH baja, ¿cuál es el paso diagnóstico siguiente?
+= Gammagrafía tiroidea para valorar si es un nódulo autónomo
+- Punción con aguja fina inmediata en todos los casos
+- Tiroidectomía total sin más estudios
+- Determinación de tiroglobulina como cribado de cáncer
+X: Una TSH baja sugiere un nódulo autónomo; si la gammagrafía muestra un nódulo «caliente», casi nunca es maligno y no necesita punción. La tiroglobulina se usa en el seguimiento del cáncer ya operado, no para diagnosticarlo.
+q: For a thyroid nodule with a low TSH, what is the next diagnostic step?
+= Thyroid scintigraphy to assess whether it is an autonomous nodule
+- Immediate fine-needle aspiration in every case
+- Total thyroidectomy without further tests
+- Thyroglobulin measurement as a cancer screen
+x: A low TSH suggests an autonomous nodule; if scintigraphy shows a "hot" nodule, it is almost never malignant and does not need aspiration. Thyroglobulin is used in follow-up of operated cancer, not for diagnosis.
+
+@cabeza-cuello|est|enfermedades/nodulo-tiroideo-y-cirugia-del-tiroides/|Hematoma cervical
+Q: Mujer de 47 años a la que se realizó una tiroidectomía total hace 6 horas y que nota que el cuello se hincha con rapidez y una presión creciente. ¿Qué sospechar y cómo actuar?
+= Hematoma cervical que puede comprimir la vía aérea: urgencia inmediata
+- Hipocalcemia transitoria: calcio oral y control al día siguiente
+- Edema normal de la herida: frío local y analgesia
+- Lesión del nervio laríngeo superior: logopedia precoz
+X: El hematoma cervical aparece casi siempre en las primeras 24 horas y puede comprimir la vía aérea, por lo que es una urgencia. La hipocalcemia da hormigueos y calambres, no hinchazón brusca del cuello.
+q: A 47-year-old woman who had a total thyroidectomy 6 hours ago notices rapid neck swelling and increasing pressure. What should be suspected and how should it be managed?
+= Neck haematoma that can compress the airway: immediate emergency
+- Transient hypocalcaemia: oral calcium and review the next day
+- Normal wound oedema: local cold and analgesia
+- Superior laryngeal nerve injury: early speech therapy
+x: Neck haematoma almost always occurs within the first 24 hours and can compress the airway, so it is an emergency. Hypocalcaemia causes tingling and cramps, not sudden neck swelling.
+
+@cabeza-cuello|est|enfermedades/nodulo-tiroideo-y-cirugia-del-tiroides/|no se recomienda el cribado
+Q: ¿Qué se recomienda sobre la ecografía tiroidea de cribado en personas sin síntomas ni factores de riesgo?
+= No hacerla, porque aumenta el sobrediagnóstico sin reducir la mortalidad
+- Hacerla cada dos años a partir de los 40 años
+- Hacerla una vez en la vida a todas las mujeres
+- Hacerla solo junto con una determinación de calcitonina
+X: En Corea del Sur el cribado ecográfico multiplicó por quince los diagnósticos con una mortalidad estable; por eso no se recomienda el cribado en asintomáticos (USPSTF, 2017). La calcitonina sistemática en todos los nódulos es motivo de debate.
+q: What is recommended about screening thyroid ultrasound in people with no symptoms or risk factors?
+= Do not perform it, as it increases overdiagnosis without reducing mortality
+- Perform it every two years from the age of 40
+- Perform it once in a lifetime in all women
+- Perform it only together with a calcitonin test
+x: In South Korea ultrasound screening increased diagnoses fifteen-fold with stable mortality; screening is therefore not recommended in asymptomatic people (USPSTF, 2017). Routine calcitonin in all nodules remains debated.
+
+@urgencias-sintomas|est|urgencias/emergencias-en-el-paciente-traqueostomizado/|Saca la cánula interna
+Q: Varón de 70 años con traqueostomía que, en su domicilio, presenta dificultad respiratoria brusca y ruido por la cánula. Su cuidadora ya ha retirado la válvula de fonación. ¿Cuál es el siguiente paso?
+= Retirar la cánula interna y pasar una sonda de aspiración
+- Retirar de inmediato la cánula externa sin aspirar
+- Hiperinflar el balón de la cánula
+- Ventilarle por la boca tapando la cánula
+X: Muchas obstrucciones se resuelven al sacar la cánula interna, porque el moco se acumula dentro; después se aspira. Solo si la sonda no pasa y no mejora se desinfla el balón y, si persiste, se retira la cánula.
+q: A 70-year-old man with a tracheostomy develops sudden breathing difficulty and noisy breathing through the tube at home. His carer has already removed the speaking valve. What is the next step?
+= Remove the inner cannula and pass a suction catheter
+- Immediately remove the outer tube without suctioning
+- Overinflate the tube cuff
+- Ventilate through the mouth while occluding the tube
+x: Many obstructions resolve on removing the inner cannula, because mucus builds up inside it; suction is then performed. Only if the catheter does not pass and there is no improvement is the cuff deflated and, if it persists, the tube removed.
+
+@urgencias-sintomas|est|urgencias/emergencias-en-el-paciente-traqueostomizado/|solo puede respirar por el cuello
+Q: Hombre de 66 años con laringectomía total que entra en parada respiratoria. ¿Cómo debe administrarse la ventilación?
+= Exclusivamente a través del estoma
+- Por la boca con mascarilla facial, tapando el estoma
+- Por la nariz y la boca a la vez
+- Mediante intubación orotraqueal de entrada
+X: En la laringectomía total no hay conexión entre la boca y los pulmones, por lo que el oxígeno y la ventilación se aplican solo al estoma. Tapar el estoma e intentar ventilar por la boca es un error potencialmente mortal.
+q: A 66-year-old man with a total laryngectomy has a respiratory arrest. How should ventilation be delivered?
+= Exclusively through the stoma
+- Through the mouth with a face mask, occluding the stoma
+- Through the nose and mouth at the same time
+- By orotracheal intubation from the outset
+x: After total laryngectomy there is no connection between the mouth and the lungs, so oxygen and ventilation are applied only to the stoma. Covering the stoma and trying to ventilate through the mouth is a potentially fatal error.
+
+@urgencias-sintomas|est|urgencias/emergencias-en-el-paciente-traqueostomizado/|fístula traqueo-innominada
+Q: Un paciente con traqueotomía reciente presenta, a las dos semanas, un pequeño sangrado rojo vivo por la cánula que cede solo. ¿Por qué requiere valoración urgente?
+= Puede ser una hemorragia centinela de una fístula traqueo-innominada
+- Porque indica que el estoma ya está maduro y hay que retirar la cánula
+- Porque siempre se debe a un granuloma que hay que cauterizar
+- Porque obliga a cambiar la cánula por una de mayor tamaño
+X: Una pequeña hemorragia centinela puede preceder a una hemorragia masiva por erosión de la arteria braquiocefálica, de mortalidad alta; por eso cualquier sangrado rojo vivo en las primeras semanas se valora con urgencia. Los granulomas son otra causa, pero no permiten descartar la fístula sin estudio.
+q: Two weeks after a tracheostomy, a patient has a small bright-red bleed through the tube that stops on its own. Why does it need urgent assessment?
+= It may be a sentinel bleed from a tracheo-innominate fistula
+- Because it shows the stoma is mature and the tube should be removed
+- Because it is always due to a granuloma that needs cautery
+- Because it requires changing to a larger tube
+x: A small sentinel bleed may precede a massive haemorrhage from erosion of the brachiocephalic artery, which carries high mortality; any bright-red bleeding in the first weeks is therefore assessed urgently. Granulomas are another cause, but the fistula cannot be ruled out without investigation.
+
+@audiologia|aud|audiologia/rehabilitacion-de-la-deglucion/|antes de dar nada por boca
+Q: Varón de 74 años ingresado hace 2 horas por un ictus que pide un vaso de agua. ¿Qué es lo correcto?
+= No darle nada por boca hasta realizar el cribado de la deglución
+- Darle agua a sorbos pequeños, ya que no ha tosido
+- Darle líquidos espesados sin necesidad de valoración
+- Esperar 48 horas y después iniciar dieta normal
+X: Tras un ictus hay que cribar la disfagia antes de dar nada por boca (NICE pide hacerlo en las primeras 4 horas). Que no tosa no descarta la aspiración, porque una parte de las aspiraciones es silente.
+q: A 74-year-old man admitted 2 hours ago with a stroke asks for a glass of water. What is correct?
+= Give nothing by mouth until swallow screening has been done
+- Give water in small sips, as he has not coughed
+- Give thickened fluids without any assessment
+- Wait 48 hours and then start a normal diet
+x: After a stroke, dysphagia must be screened before anything is given by mouth (NICE asks for this within the first 4 hours). Absence of coughing does not exclude aspiration, as some aspiration is silent.
+
+@audiologia|aud|audiologia/rehabilitacion-de-la-deglucion/|menos espeso que sea seguro
+Q: Al pautar líquidos espesados con la escala IDDSI a una persona con disfagia orofaríngea, ¿qué criterio es el correcto?
+= Usar el nivel menos espeso que sea seguro y revisarlo a menudo
+- Usar siempre el nivel más espeso para máxima seguridad
+- Espesar a ojo según la tolerancia del paciente
+- Mantener el mismo nivel de forma indefinida
+X: Las bebidas espesas reducen la aspiración pero se beben menos y aumentan el riesgo de deshidratación, por lo que se elige el nivel menos espeso que sea seguro. Espesar más no siempre es más seguro: puede aumentar los residuos.
+q: When prescribing thickened fluids using the IDDSI framework for a person with oropharyngeal dysphagia, which criterion is correct?
+= Use the thinnest level that is safe and review it often
+- Always use the thickest level for maximum safety
+- Thicken by eye according to the patient's tolerance
+- Keep the same level indefinitely
+x: Thick drinks reduce aspiration but people drink less and the risk of dehydration rises, so the thinnest safe level is chosen. Thicker is not always safer: it can increase residue.
+
+@audiologia|aud|audiologia/rehabilitacion-de-la-deglucion/|Maniobra de Mendelsohn
+Q: ¿En qué consiste la maniobra de Mendelsohn utilizada en la rehabilitación de la deglución?
+= Mantener la laringe elevada unos segundos durante el trago
+- Tragar sujetando la punta de la lengua entre los dientes
+- Aguantar la respiración antes del trago y toser después
+- Elevar la cabeza en decúbito para fortalecer los suprahioideos
+X: La maniobra de Mendelsohn prolonga la apertura del esfínter esofágico superior al mantener la laringe elevada. Sujetar la lengua entre los dientes es la maniobra de Masako, y elevar la cabeza tumbado es el ejercicio de Shaker.
+q: What does the Mendelsohn manoeuvre used in swallowing rehabilitation involve?
+= Holding the larynx elevated for a few seconds during the swallow
+- Swallowing while holding the tongue tip between the teeth
+- Holding the breath before swallowing and coughing afterwards
+- Lifting the head while lying down to strengthen the suprahyoids
+x: The Mendelsohn manoeuvre prolongs opening of the upper oesophageal sphincter by keeping the larynx elevated. Holding the tongue between the teeth is the Masako manoeuvre, and lifting the head while lying down is the Shaker exercise.
+
+@pruebas-tratamientos-farmacos|est|pruebas/pruebas-de-alergia-en-rinitis/|Sensibilización sin relevancia clínica
+Q: Hombre de 30 años sin ningún síntoma nasal ni respiratorio al que un prick test de una revisión laboral resulta positivo a gramíneas. ¿Cómo se interpreta?
+= Sensibilización sin relevancia clínica; no requiere tratamiento
+- Rinitis alérgica que precisa inmunoterapia
+- Alergia que obliga a evitar el campo en primavera
+- Resultado no valorable que hay que repetir
+X: Una prueba positiva indica sensibilización; solo es alergia si encaja con los síntomas. Muchas personas sin síntomas tienen pruebas positivas, y la inmunoterapia exige un diagnóstico etiológico clínicamente relevante.
+q: A 30-year-old man with no nasal or respiratory symptoms has a positive skin prick test to grass pollen at an occupational check-up. How should it be interpreted?
+= Sensitisation without clinical relevance; no treatment needed
+- Allergic rhinitis requiring immunotherapy
+- Allergy that requires avoiding the countryside in spring
+- An invalid result that must be repeated
+x: A positive test indicates sensitisation; it is only allergy if it matches the symptoms. Many people without symptoms have positive tests, and immunotherapy requires a clinically relevant causal diagnosis.
+
+@pruebas-tratamientos-farmacos|est|pruebas/pruebas-de-alergia-en-rinitis/|Suspender los antihistamínicos orales
+Q: ¿Qué preparación es necesaria antes de realizar un prick test por sospecha de rinitis alérgica?
+= Suspender los antihistamínicos orales unos 5-7 días antes
+- Suspender los corticoides intranasales un mes antes
+- Acudir en ayunas al menos 8 horas
+- Suspender los antileucotrienos dos semanas antes
+X: Los antihistamínicos falsean el prick y deben suspenderse según las instrucciones del centro; los corticoides intranasales y los antileucotrienos no suelen interferir. Si el control positivo con histamina sale negativo, la prueba no es valorable.
+q: What preparation is needed before a skin prick test for suspected allergic rhinitis?
+= Stop oral antihistamines about 5-7 days beforehand
+- Stop intranasal steroids one month beforehand
+- Fast for at least 8 hours
+- Stop leukotriene antagonists two weeks beforehand
+x: Antihistamines distort the prick test and should be stopped as instructed by the centre; intranasal steroids and leukotriene antagonists do not usually interfere. If the histamine positive control is negative, the test cannot be interpreted.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/tratamientos-intratimpanicos/|sin diferencias significativas
+Q: En el ensayo de Patel y colaboradores (Lancet, 2016) en enfermedad de Ménière unilateral rebelde, ¿qué se observó al comparar metilprednisolona intratimpánica con gentamicina?
+= Reducción similar de las crisis de vértigo, sin diferencias significativas
+- La gentamicina fue muy superior y sin riesgo auditivo
+- El corticoide no redujo las crisis frente a placebo
+- El corticoide empeoró la audición más que la gentamicina
+X: A los dos años, las crisis se redujeron en torno al 87 % con metilprednisolona y al 90 % con gentamicina, sin diferencias significativas; el corticoide no destruye el oído, por lo que se ofrece antes de la gentamicina. La gentamicina sí conlleva riesgo de pérdida auditiva.
+q: In the trial by Patel et al. (Lancet, 2016) in refractory unilateral Ménière's disease, what was found when comparing intratympanic methylprednisolone with gentamicin?
+= A similar reduction in vertigo attacks, with no significant difference
+- Gentamicin was far superior and carried no hearing risk
+- The steroid did not reduce attacks compared with placebo
+- The steroid worsened hearing more than gentamicin
+x: At two years, attacks fell by about 87% with methylprednisolone and 90% with gentamicin, with no significant difference; the steroid does not destroy the ear, so it is offered before gentamicin. Gentamicin does carry a risk of hearing loss.
+
+@pruebas-tratamientos-farmacos|aud|tratamientos/tratamientos-intratimpanicos/|Audiometría reciente
+Q: Una persona va a recibir una pauta de corticoides intratimpánicos por una hipoacusia súbita. ¿Qué prueba audiológica es imprescindible antes del tratamiento y al terminarlo?
+= Audiometría tonal liminar
+- Otoemisiones acústicas
+- Potenciales evocados auditivos de tronco
+- Posturografía dinámica
+X: Se necesita una audiometría reciente como referencia y otra al terminar la pauta para valorar la respuesta; no hacerla es un error frecuente. La posturografía valora el equilibrio, no la audición.
+q: A person is about to receive a course of intratympanic steroids for sudden hearing loss. Which audiological test is essential before treatment and at the end of it?
+= Pure-tone audiometry
+- Otoacoustic emissions
+- Auditory brainstem response
+- Dynamic posturography
+x: A recent audiogram is needed as a baseline and another at the end of the course to assess the response; omitting it is a common error. Posturography assesses balance, not hearing.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/cpap-y-dispositivos-de-avance-mandibular/|al menos 4 horas por noche
+Q: ¿Qué nivel de uso de la CPAP se considera habitualmente una adherencia aceptable?
+= Al menos 4 horas por noche el 70 % de las noches
+- Al menos 2 horas por noche tres noches por semana
+- Solo los fines de semana, cuando se duerme más
+- Al menos 8 horas todas las noches sin excepción
+X: Se considera aceptable usarla al menos 4 horas por noche el 70 % de las noches, aunque el beneficio aumenta con más horas. En los ensayos SAVE e ISAACC el uso medio fue de unas 3 horas, lo que puede explicar la falta de beneficio cardiovascular.
+q: What level of CPAP use is usually considered acceptable adherence?
+= At least 4 hours per night on 70% of nights
+- At least 2 hours per night three nights a week
+- Only at weekends, when sleeping longer
+- At least 8 hours every night without exception
+x: Use of at least 4 hours per night on 70% of nights is considered acceptable, although the benefit increases with more hours. In the SAVE and ISAACC trials mean use was about 3 hours, which may explain the lack of cardiovascular benefit.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/cpap-y-dispositivos-de-avance-mandibular/|hechos a medida y regulables
+Q: Hombre de 55 años con apnea obstructiva leve sintomática, sin obesidad y con buena dentición, que no desea usar CPAP. ¿Qué alternativa es la más adecuada?
+= Dispositivo de avance mandibular a medida y regulable
+- Férula termoformable comprada por internet
+- Cirugía del paladar con láser como tratamiento fiable
+- Sedante nocturno para mejorar la calidad del sueño
+X: Los DAM hechos a medida y regulables, ajustados por un dentista formado en sueño, están indicados en la AOS leve-moderada o si no se tolera la CPAP. Los termoformables son menos eficaces y no se recomiendan, y los sedantes empeoran las apneas.
+q: A 55-year-old man with symptomatic mild obstructive sleep apnoea, no obesity and good dentition does not want to use CPAP. What is the most appropriate alternative?
+= A custom-made, adjustable mandibular advancement device
+- A boil-and-bite splint bought online
+- Laser palate surgery as a reliable treatment
+- A night-time sedative to improve sleep quality
+x: Custom-made adjustable MADs, fitted by a dentist trained in sleep medicine, are indicated in mild to moderate OSA or when CPAP is not tolerated. Boil-and-bite devices are less effective and not recommended, and sedatives worsen apnoeas.
+
+@pruebas-tratamientos-farmacos|est|farmacos/betahistina-y-diureticos-en-la-enfermedad-de-meniere/|sin diferencias entre placebo y betahistina
+Q: ¿Qué mostró el ensayo BEMED (BMJ, 2016) sobre la betahistina en la enfermedad de Ménière definida?
+= Las crisis disminuyeron en todos los grupos, sin diferencias frente a placebo
+- La dosis alta redujo las crisis a la mitad frente a placebo
+- La betahistina frenó la pérdida auditiva a nueve meses
+- La dosis baja fue eficaz y la dosis alta no
+X: En BEMED, con 221 pacientes durante 9 meses, el número de crisis disminuyó mucho en los tres grupos, sin diferencias entre placebo y betahistina a ninguna dosis. Ilustra la historia natural fluctuante y el efecto placebo del Ménière.
+q: What did the BEMED trial (BMJ, 2016) show about betahistine in definite Ménière's disease?
+= Attacks fell in all groups, with no difference from placebo
+- The high dose halved attacks compared with placebo
+- Betahistine slowed hearing loss at nine months
+- The low dose was effective but the high dose was not
+x: In BEMED, with 221 patients over 9 months, the number of attacks fell markedly in all three groups, with no difference between placebo and betahistine at either dose. It illustrates the fluctuating natural history and placebo effect in Ménière's disease.
+
+@pruebas-tratamientos-farmacos|est|farmacos/betahistina-y-diureticos-en-la-enfermedad-de-meniere/|una hiponatremia
+Q: Mujer de 78 años con enfermedad de Ménière tratada con hidroclorotiazida que consulta por más mareo e inestabilidad en las últimas semanas. ¿Qué conviene comprobar primero?
+= La tensión arterial y los iones, por posible hipotensión o hiponatremia
+- Solo aumentar la dosis del diurético por mal control del hidrops
+- Añadir betahistina a dosis altas sin más estudios
+- Programar gentamicina intratimpánica de inmediato
+X: En personas mayores, la hipotensión o la hiponatremia por tiazidas pueden causar mareo e inestabilidad y confundirse con el propio Ménière; por eso los iones y la tensión se vigilan periódicamente. Aumentar el diurético podría empeorar el cuadro.
+q: A 78-year-old woman with Ménière's disease treated with hydrochlorothiazide reports increased dizziness and unsteadiness over recent weeks. What should be checked first?
+= Blood pressure and electrolytes, for possible hypotension or hyponatraemia
+- Simply increase the diuretic dose for poor control of hydrops
+- Add high-dose betahistine without further tests
+- Arrange intratympanic gentamicin immediately
+x: In older people, thiazide-induced hypotension or hyponatraemia can cause dizziness and unsteadiness and be mistaken for Ménière's disease itself; electrolytes and blood pressure are therefore monitored periodically. Increasing the diuretic could make things worse.
+
+@guias-historia|est|novedades/terapia-genica-para-la-sordera/|otoferlina
+Q: ¿Cuál es la función de la otoferlina, cuya ausencia causa la sordera DFNB9?
+= Permitir la liberación del neurotransmisor de las células ciliadas internas
+- Amplificar los sonidos débiles en las células ciliadas externas
+- Mantener la concentración de potasio de la endolinfa
+- Formar las uniones entre las células de soporte de la cóclea
+X: Sin otoferlina, la célula ciliada interna detecta el sonido pero no puede liberar glutamato en la sinapsis con el nervio auditivo. La amplificación es función de las células ciliadas externas, que en la DFNB9 funcionan.
+q: What is the function of otoferlin, whose absence causes DFNB9 deafness?
+= To enable neurotransmitter release from the inner hair cells
+- To amplify faint sounds in the outer hair cells
+- To maintain the potassium concentration of the endolymph
+- To form the junctions between cochlear supporting cells
+x: Without otoferlin, the inner hair cell detects sound but cannot release glutamate at the synapse with the auditory nerve. Amplification is the role of the outer hair cells, which work normally in DFNB9.
+
+@guias-historia|aud|novedades/terapia-genica-para-la-sordera/|neuropatía auditiva
+Q: Lactante con sordera profunda bilateral por mutaciones del gen OTOF. ¿Qué patrón audiológico es el esperable al principio?
+= Otoemisiones presentes con potenciales auditivos de tronco ausentes
+- Otoemisiones ausentes con potenciales de tronco normales
+- Otoemisiones y potenciales de tronco normales
+- Timpanometría plana con reflejo estapedial presente
+X: La DFNB9 tiene una firma de neuropatía auditiva: las células ciliadas externas funcionan (otoemisiones presentes) pero los potenciales de tronco están ausentes. Por eso un cribado solo con otoemisiones puede no detectarla, y la CODEPEH recomienda potenciales automatizados en niños de riesgo.
+q: An infant has profound bilateral deafness due to OTOF mutations. What audiological pattern is expected initially?
+= Present otoacoustic emissions with absent auditory brainstem responses
+- Absent otoacoustic emissions with normal brainstem responses
+- Normal otoacoustic emissions and brainstem responses
+- Flat tympanometry with a present stapedial reflex
+x: DFNB9 has an auditory neuropathy signature: the outer hair cells work (emissions present) but brainstem responses are absent. This is why screening with emissions alone may miss it, and CODEPEH recommends automated ABR in at-risk babies.
+
+@guias-historia|est|historia/historia-de-la-laringectomia-y-la-voz-sin-laringe/|Primera laringectomía total por cáncer
+Q: ¿Quién realizó la primera laringectomía total por cáncer y en qué año?
+= Theodor Billroth, en Viena, en 1873
+- Justo Alonso, en Montevideo, en 1947
+- Enrico Bottini, en Turín, en 1866
+- Themistocles Gluck, en Berlín, en 1854
+X: Billroth extirpó la laringe completa el 31 de diciembre de 1873; Bottini consiguió en 1875 la primera supervivencia prolongada y Alonso describió en 1947 la laringectomía horizontal supraglótica. Gluck y Sørensen aportaron la técnica en un tiempo a finales del siglo XIX.
+q: Who performed the first total laryngectomy for cancer, and in what year?
+= Theodor Billroth, in Vienna, in 1873
+- Justo Alonso, in Montevideo, in 1947
+- Enrico Bottini, in Turin, in 1866
+- Themistocles Gluck, in Berlin, in 1854
+x: Billroth removed the entire larynx on 31 December 1873; Bottini achieved the first long-term survival in 1875 and Alonso described horizontal supraglottic laryngectomy in 1947. Gluck and Sørensen contributed the single-stage technique in the late 19th century.
+
+@guias-historia|aud|historia/historia-de-la-laringectomia-y-la-voz-sin-laringe/|punción traqueoesofágica
+Q: ¿Cómo produce la voz una persona laringectomizada con prótesis fonatoria traqueoesofágica (Blom y Singer, 1980)?
+= Al tapar el estoma, el aire pulmonar pasa por una válvula al esófago
+- Traga aire al esófago y lo expulsa sin usar los pulmones
+- Apoya un vibrador eléctrico en el cuello mientras articula
+- Une el estoma y la boca con un tubo con lengüeta vibrátil
+X: La punción traqueoesofágica aloja una válvula unidireccional que deja pasar el aire hacia el esófago pero no la saliva hacia la tráquea; la mayoría logra una voz más fluida. Tragar aire y expulsarlo es la voz esofágica, y el vibrador es la electrolaringe.
+q: How does a laryngectomee with a tracheo-oesophageal voice prosthesis (Blom and Singer, 1980) produce voice?
+= On occluding the stoma, lung air passes through a valve into the oesophagus
+- Air is swallowed into the oesophagus and expelled without using the lungs
+- An electric vibrator is held against the neck while articulating
+- A tube with a vibrating reed connects the stoma to the mouth
+x: The tracheo-oesophageal puncture holds a one-way valve that lets air into the oesophagus but stops saliva entering the trachea; most patients achieve more fluent voice. Swallowing and expelling air is oesophageal speech, and the vibrator is the electrolarynx.
+
+@guias-historia|est|personajes/walter-messerklinger/|etmoides anterior
+Q: ¿Cuál fue la principal conclusión de los estudios de Walter Messerklinger sobre la sinusitis?
+= La mayoría de las sinusitis maxilares y frontales nacen en el etmoides anterior
+- La sinusitis crónica se cura extirpando toda la mucosa del seno maxilar
+- Las antrostomías del meato inferior drenan bien el seno por gravedad
+- La sinusitis se origina casi siempre en el seno esfenoidal
+X: Al seguir el moco con endoscopios, Messerklinger vio que maxilar y frontal drenan por hendiduras estrechas del etmoides anterior, de modo que una pequeña inflamación allí bloquea senos grandes. Por eso propuso restaurar el drenaje en vez de raspar la mucosa, como en la operación de Caldwell-Luc.
+q: What was the main conclusion of Walter Messerklinger's studies on sinusitis?
+= Most maxillary and frontal sinusitis originates in the anterior ethmoid
+- Chronic sinusitis is cured by removing all maxillary sinus mucosa
+- Inferior meatal antrostomies drain the sinus well by gravity
+- Sinusitis almost always arises in the sphenoid sinus
+x: By tracking mucus with endoscopes, Messerklinger saw that the maxillary and frontal sinuses drain through narrow clefts of the anterior ethmoid, so minor inflammation there blocks large sinuses. He therefore proposed restoring drainage instead of stripping the mucosa, as in the Caldwell-Luc operation.
+
+@guias-historia|est|personajes/walter-messerklinger/|rutas fijas
+Q: Según las observaciones de Messerklinger, ¿por qué las ventanas artificiales en el meato inferior (antrostomías) no drenaban bien el seno maxilar?
+= Porque el moco sigue rutas fijas hacia el orificio natural, impulsado por los cilios
+- Porque la gravedad impide el paso del moco hacia la fosa nasal
+- Porque las ventanas se cerraban siempre en pocos días
+- Porque el seno maxilar no produce moco en condiciones normales
+X: El aclaramiento mucociliar lleva el moco por rutas fijas hacia el ostium natural, de modo que rodea la ventana artificial. Esto explicó el fracaso de las antrostomías y fundó la cirugía endoscópica funcional.
+q: According to Messerklinger's observations, why did artificial windows in the inferior meatus (antrostomies) fail to drain the maxillary sinus?
+= Because mucus follows fixed routes to the natural ostium, driven by cilia
+- Because gravity prevents mucus from reaching the nasal cavity
+- Because the windows always closed within a few days
+- Because the maxillary sinus produces no mucus in normal conditions
+x: Mucociliary clearance carries mucus along fixed routes to the natural ostium, so it bypasses the artificial window. This explained the failure of antrostomies and laid the foundation for functional endoscopic sinus surgery.
+
+@guias-historia|est|preguntas-frecuentes/es-peligroso-roncar/|pausas respiratorias
+Q: Hombre de 58 años, hipertenso, que ronca de forma irregular; su mujer observa pausas respiratorias y él se ha dormido conduciendo. ¿Qué es lo indicado?
+= Sospechar apnea obstructiva y solicitar un estudio de sueño
+- Tranquilizar, ya que el ronquido no es peligroso
+- Recomendar una pulsera antirronquidos y revisar en un año
+- Indicar cirugía del paladar con láser como primera opción
+X: Ronquido con pausas observadas, somnolencia al conducir e hipertensión orientan a apnea obstructiva, que requiere poligrafía o polisomnografía y consejo de no conducir con somnolencia. La cirugía láser del paladar no es un tratamiento fiable de la apnea.
+q: A 58-year-old hypertensive man snores irregularly; his wife has noticed pauses in breathing and he has fallen asleep while driving. What is indicated?
+= Suspect obstructive sleep apnoea and request a sleep study
+- Reassure him, as snoring is not dangerous
+- Recommend an anti-snoring wristband and review in a year
+- Offer laser palate surgery as the first option
+x: Snoring with witnessed pauses, sleepiness at the wheel and hypertension point to obstructive sleep apnoea, which requires polygraphy or polysomnography and advice not to drive when sleepy. Laser palate surgery is not a reliable treatment for apnoea.
+
+@guias-historia|est|preguntas-frecuentes/es-peligroso-roncar/|con adenoidectomía
+Q: Niña de 5 años que ronca casi todas las noches, hace pausas respiratorias, respira con la boca abierta y tiene amígdalas muy grandes. ¿Cuál es el tratamiento habitual?
+= Amigdalectomía con adenoidectomía
+- CPAP como primera línea
+- Dispositivo de avance mandibular
+- Observación sin tratamiento hasta la adolescencia
+X: La apnea infantil se debe sobre todo a amígdalas y vegetaciones grandes, y la amigdalectomía con adenoidectomía es el tratamiento habitual cuando hay hipertrofia amigdalar. La CPAP se reserva para los casos persistentes.
+q: A 5-year-old girl snores almost every night, has pauses in breathing, breathes with her mouth open and has very large tonsils. What is the usual treatment?
+= Tonsillectomy with adenoidectomy
+- CPAP as first line
+- A mandibular advancement device
+- Observation without treatment until adolescence
+x: Childhood sleep apnoea is mainly due to large tonsils and adenoids, and tonsillectomy with adenoidectomy is the usual treatment when there is tonsillar hypertrophy. CPAP is reserved for persistent cases.

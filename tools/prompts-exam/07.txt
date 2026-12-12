@@ -1,0 +1,28 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 2 de Orlpedia (parte 3 de 4). Lee primero /home/user/orlpedia/tools/prompt-exam-orl.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/orlpedia/tools/exam/out/lote2/q3.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/oido-nariz-y-garganta/07-anatomia-de-la-laringe.md  → ref `oido-nariz-y-garganta/anatomia-de-la-laringe/`  → cat `urgencias-sintomas`  (Anatomía de la laringe)
+- src/es/sintomas/05-oido-taponado.md  → ref `sintomas/oido-taponado/`  → cat `urgencias-sintomas`  (Oído taponado)
+- src/es/enfermedades/01-tapon-de-cerumen.md  → ref `enfermedades/tapon-de-cerumen/`  → cat `oido`  (Tapón de cerumen)
+- src/es/enfermedades/21-hipoacusia-inducida-por-ruido.md  → ref `enfermedades/hipoacusia-inducida-por-ruido/`  → cat `oido`  (Hipoacusia inducida por ruido)
+- src/es/enfermedades/41-hipoacusia-congenita.md  → ref `enfermedades/hipoacusia-congenita/`  → cat `oido`  (Hipoacusia congénita)
+- src/es/enfermedades/61-rinosinusitis-cronica-con-polipos-nasales.md  → ref `enfermedades/rinosinusitis-cronica-con-polipos-nasales/`  → cat `nariz`  (Rinosinusitis crónica con pólipos nasales)
+- src/es/enfermedades/81-angiofibroma-nasofaringeo-juvenil.md  → ref `enfermedades/angiofibroma-nasofaringeo-juvenil/`  → cat `nariz`  (Angiofibroma nasofaríngeo juvenil)
+- src/es/enfermedades/101-edema-de-reinke.md  → ref `enfermedades/edema-de-reinke/`  → cat `garganta-voz`  (Edema de Reinke)
+- src/es/enfermedades/121-frenillo-lingual-corto.md  → ref `enfermedades/frenillo-lingual-corto/`  → cat `cabeza-cuello`  (Frenillo lingual corto (anquiloglosia))
+- src/es/enfermedades/141-obstruccion-nasal-y-sueno.md  → ref `enfermedades/obstruccion-nasal-y-sueno/`  → cat `cabeza-cuello`  (Obstrucción nasal y sueño)
+- src/es/audiologia/05-audifonos-sin-receta.md  → ref `audiologia/audifonos-sin-receta/`  → cat `audiologia`  (Audífonos sin receta (OTC))
+- src/es/pruebas/04-logoaudiometria.md  → ref `pruebas/logoaudiometria/`  → cat `pruebas-tratamientos-farmacos`  (Logoaudiometría)
+- src/es/pruebas/24-test-rapido-de-estreptococo-y-escalas-centor-y-mcisaac.md  → ref `pruebas/test-rapido-de-estreptococo-y-escalas-centor-y-mcisaac/`  → cat `pruebas-tratamientos-farmacos`  (Test rápido de estreptococo y escalas Centor y McIsaac)
+- src/es/tratamientos/14-cirugia-de-cornetes.md  → ref `tratamientos/cirugia-de-cornetes/`  → cat `pruebas-tratamientos-farmacos`  (Cirugía de cornetes)
+- src/es/tratamientos/34-tiroidectomia.md  → ref `tratamientos/tiroidectomia/`  → cat `pruebas-tratamientos-farmacos`  (Tiroidectomía)
+- src/es/farmacos/16-farmacos-para-la-tos-y-la-garganta-que-funciona.md  → ref `farmacos/farmacos-para-la-tos-y-la-garganta-que-funciona/`  → cat `pruebas-tratamientos-farmacos`  (Fármacos para la tos y la garganta: qué funciona)
+- src/es/novedades/07-neuromodulacion-bimodal-para-los-acufenos.md  → ref `novedades/neuromodulacion-bimodal-para-los-acufenos/`  → cat `guias-historia`  (Neuromodulación bimodal para los acúfenos)
+- src/es/personajes/03-prosper-meniere.md  → ref `personajes/prosper-meniere/`  → cat `guias-historia`  (Prosper Ménière)
+- src/es/personajes/23-john-epley.md  → ref `personajes/john-epley/`  → cat `guias-historia`  (John Epley)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de audiología y logopedia (nivel `aud`, con la cat indicada para la ficha): audiometría, audífonos e implantes, cribado auditivo, rehabilitación vestibular, voz, deglución y logopedia, detección y criterios de derivación, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/orlpedia && python3 tools/examenes/parse.py tools/exam/out/lote2 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

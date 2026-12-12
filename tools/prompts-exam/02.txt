@@ -1,0 +1,29 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 1 de Orlpedia (parte 2 de 4). Lee primero /home/user/orlpedia/tools/prompt-exam-orl.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/orlpedia/tools/exam/out/lote1/q2.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/oido-nariz-y-garganta/02-como-oimos-del-sonido-al-cerebro.md  → ref `oido-nariz-y-garganta/como-oimos-del-sonido-al-cerebro/`  → cat `urgencias-sintomas`  (Cómo oímos: del sonido al cerebro)
+- src/es/oido-nariz-y-garganta/22-otorrinolaringologia-audiologia-logopedia-y-atencion-primaria-quien-hace-que.md  → ref `oido-nariz-y-garganta/otorrinolaringologia-audiologia-logopedia-y-atencion-primaria-quien-hace-que/`  → cat `urgencias-sintomas`  (Otorrinolaringología, audiología, logopedia y atención primaria: quién hace qué)
+- src/es/sintomas/20-ronquido.md  → ref `sintomas/ronquido/`  → cat `urgencias-sintomas`  (Ronquido)
+- src/es/enfermedades/16-barotrauma-otico.md  → ref `enfermedades/barotrauma-otico/`  → cat `oido`  (Barotrauma ótico)
+- src/es/enfermedades/36-schwannoma-vestibular.md  → ref `enfermedades/schwannoma-vestibular/`  → cat `equilibrio`  (Schwannoma vestibular)
+- src/es/enfermedades/56-hipertrofia-adenoidea.md  → ref `enfermedades/hipertrofia-adenoidea/`  → cat `nariz`  (Hipertrofia adenoidea)
+- src/es/enfermedades/76-tumores-malignos-nasosinusales.md  → ref `enfermedades/tumores-malignos-nasosinusales/`  → cat `nariz`  (Tumores malignos nasosinusales)
+- src/es/enfermedades/96-laringitis-cronica.md  → ref `enfermedades/laringitis-cronica/`  → cat `garganta-voz`  (Laringitis crónica)
+- src/es/enfermedades/116-angioedema-de-las-vias-altas.md  → ref `enfermedades/angioedema-de-las-vias-altas/`  → cat `garganta-voz`  (Angioedema de las vías altas)
+- src/es/enfermedades/136-hiperparatiroidismo-y-cirugia-de-paratiroides.md  → ref `enfermedades/hiperparatiroidismo-y-cirugia-de-paratiroides/`  → cat `cabeza-cuello`  (Hiperparatiroidismo y cirugía de paratiroides)
+- src/es/urgencias/15-complicaciones-orbitarias-e-intracraneales-de-la-sinusitis.md  → ref `urgencias/complicaciones-orbitarias-e-intracraneales-de-la-sinusitis/`  → cat `urgencias-sintomas`  (Complicaciones orbitarias e intracraneales de la sinusitis)
+- src/es/audiologia/20-rehabilitacion-vestibular.md  → ref `audiologia/rehabilitacion-vestibular/`  → cat `audiologia`  (Rehabilitación vestibular)
+- src/es/pruebas/19-nasofibrolaringoscopia.md  → ref `pruebas/nasofibrolaringoscopia/`  → cat `pruebas-tratamientos-farmacos`  (Nasofibrolaringoscopia)
+- src/es/tratamientos/09-dilatacion-con-balon-de-la-trompa-de-eustaquio.md  → ref `tratamientos/dilatacion-con-balon-de-la-trompa-de-eustaquio/`  → cat `pruebas-tratamientos-farmacos`  (Dilatación con balón de la trompa de Eustaquio)
+- src/es/tratamientos/29-cirugia-de-la-apnea-del-sueno-y-estimulacion-del-hipogloso.md  → ref `tratamientos/cirugia-de-la-apnea-del-sueno-y-estimulacion-del-hipogloso/`  → cat `pruebas-tratamientos-farmacos`  (Cirugía de la apnea del sueño y estimulación del hipogloso)
+- src/es/farmacos/11-antivirales-en-la-paralisis-facial-y-el-herpes-zoster-otico.md  → ref `farmacos/antivirales-en-la-paralisis-facial-y-el-herpes-zoster-otico/`  → cat `pruebas-tratamientos-farmacos`  (Antivirales en la parálisis facial y el herpes zóster ótico)
+- src/es/novedades/02-regeneracion-de-celulas-ciliadas.md  → ref `novedades/regeneracion-de-celulas-ciliadas/`  → cat `guias-historia`  (Regeneración de células ciliadas)
+- src/es/historia/10-historia-de-la-educacion-de-las-personas-sordas.md  → ref `historia/historia-de-la-educacion-de-las-personas-sordas/`  → cat `guias-historia`  (Historia de la educación de las personas sordas)
+- src/es/personajes/18-heinz-stammberger.md  → ref `personajes/heinz-stammberger/`  → cat `guias-historia`  (Heinz Stammberger)
+- src/es/preguntas-frecuentes/14-un-bulto-en-el-cuello-es-cancer.md  → ref `preguntas-frecuentes/un-bulto-en-el-cuello-es-cancer/`  → cat `guias-historia`  (¿Un bulto en el cuello es cáncer?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de audiología y logopedia (nivel `aud`, con la cat indicada para la ficha): audiometría, audífonos e implantes, cribado auditivo, rehabilitación vestibular, voz, deglución y logopedia, detección y criterios de derivación, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/orlpedia && python3 tools/examenes/parse.py tools/exam/out/lote1 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

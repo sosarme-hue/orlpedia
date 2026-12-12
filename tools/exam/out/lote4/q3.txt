@@ -1,0 +1,699 @@
+@urgencias-sintomas|est|oido-nariz-y-garganta/escucha-segura-auriculares-conciertos-y-ocio/|80 dB(A) durante 40 horas
+Q: Según el estándar OMS-UIT H.870, ¿cuál es el presupuesto sonoro semanal de referencia para un adulto que usa dispositivos de escucha personales?
+= El equivalente a 80 dB(A) durante 40 horas a la semana
+- El equivalente a 90 dB(A) durante 40 horas a la semana
+- El equivalente a 85 dB(A) durante 8 horas al día
+- El equivalente a 75 dB(A) durante 20 horas a la semana
+X: El modo para adultos del estándar H.870 equivale a 80 dB(A) durante 40 horas semanales; 75 dB(A) es la referencia para niños y personas sensibles, no para adultos.
+q: According to the WHO-ITU H.870 standard, what is the reference weekly sound allowance for an adult using personal listening devices?
+= The equivalent of 80 dB(A) for 40 hours a week
+- The equivalent of 90 dB(A) for 40 hours a week
+- The equivalent of 85 dB(A) for 8 hours a day
+- The equivalent of 75 dB(A) for 20 hours a week
+x: The adult mode of the H.870 standard equals 80 dB(A) for 40 hours a week; 75 dB(A) is the reference for children and sensitive people, not for adults.
+
+@urgencias-sintomas|aud|oido-nariz-y-garganta/escucha-segura-auriculares-conciertos-y-ocio/|el doble de rápido
+Q: En el cálculo del presupuesto sonoro con la regla de intercambio de 3 dB, ¿qué ocurre si el nivel medio de escucha sube 3 dB?
+= El presupuesto semanal se gasta el doble de rápido
+- El presupuesto semanal se gasta tres veces más rápido
+- El presupuesto semanal apenas cambia
+- El presupuesto semanal se gasta un 10 % más rápido
+X: Con la regla de intercambio de 3 dB, cada 3 dB más duplican la energía y gastan el presupuesto el doble de rápido (por eso 83 dB(A) permiten la mitad de tiempo que 80 dB(A)).
+q: When calculating the sound allowance with the 3 dB exchange rule, what happens if the average listening level rises by 3 dB?
+= The weekly allowance is used up twice as fast
+- The weekly allowance is used up three times as fast
+- The weekly allowance barely changes
+- The weekly allowance is used up 10% faster
+x: Under the 3 dB exchange rule, every extra 3 dB doubles the energy and uses up the allowance twice as fast (so 83 dB(A) allows half the time of 80 dB(A)).
+
+@urgencias-sintomas|est|oido-nariz-y-garganta/escucha-segura-auriculares-conciertos-y-ocio/|de media en 15 minutos
+Q: ¿Qué nivel sonoro máximo fija el estándar mundial de la OMS de 2022 para lugares y eventos de ocio, medido en el punto más ruidoso del público?
+= Un nivel medio de 100 dB(A) en 15 minutos
+- Un nivel medio de 85 dB(A) en 8 horas
+- Un pico máximo de 140 dB en cualquier momento
+- Un nivel medio de 110 dB(A) en 1 hora
+X: El estándar de 2022 recomienda no superar 100 dB(A) de media en 15 minutos, además de medir en tiempo real, ofrecer protectores y habilitar zonas de descanso; los 85 dB(A) corresponden al aviso de los reproductores personales.
+q: What maximum sound level does the 2022 WHO global standard for entertainment venues and events set, measured at the loudest point of the audience?
+= An average level of 100 dB(A) over 15 minutes
+- An average level of 85 dB(A) over 8 hours
+- A maximum peak of 140 dB at any time
+- An average level of 110 dB(A) over 1 hour
+x: The 2022 standard recommends not exceeding an average of 100 dB(A) over 15 minutes, together with real-time monitoring, available hearing protection and quiet zones; 85 dB(A) relates to the warning on personal music players.
+
+@urgencias-sintomas|aud|oido-nariz-y-garganta/escucha-segura-auriculares-conciertos-y-ocio/|ORL o audiología preferente
+Q: Chica de 19 años que, tras un festival, nota pitidos y oído tapado en ambos oídos que persisten 4 días después; la otoscopia es normal y no tiene vértigo. ¿Cuál es la actitud más adecuada?
+= Derivación preferente a ORL o audiología
+- Tranquilizar y revisar solo si persiste a los 6 meses
+- Derivación urgente el mismo día por sospecha de ictus
+- Indicar que suba el volumen de la música para enmascarar el pitido
+X: Los pitidos u oído tapado durante más de 48-72 horas tras una exposición justifican una valoración preferente por ORL o audiología, porque puede haber un desplazamiento permanente del umbral; lo urgente en el mismo día es la pérdida brusca o el vértigo.
+q: A 19-year-old woman has had ringing and a blocked feeling in both ears for 4 days after a music festival; otoscopy is normal and she has no vertigo. What is the most appropriate course of action?
+= Soon (priority) referral to ENT or audiology
+- Reassure and review only if it persists at 6 months
+- Same-day urgent referral for suspected stroke
+- Advise her to turn the music up to mask the ringing
+x: Ringing or a blocked ear lasting more than 48-72 hours after exposure warrants priority assessment by ENT or audiology, as there may be a permanent threshold shift; same-day urgency is for sudden hearing loss or vertigo.
+
+@urgencias-sintomas|est|sintomas/dolor-o-presion-en-la-cara/|obstrucción nasal o secreción
+Q: Según EPOS 2020, ¿qué requisito es imprescindible para diagnosticar una rinosinusitis en una persona con dolor o presión facial?
+= Que haya además obstrucción nasal o secreción
+- Que el dolor empeore al agacharse
+- Que la radiografía simple muestre engrosamiento mucoso
+- Que el dolor sea bilateral y pulsátil
+X: EPOS 2020 insiste en que el dolor facial por sí solo no basta: hace falta obstrucción nasal o secreción, con o sin pérdida de olfato; empeorar al agacharse es inespecífico y ocurre en casi cualquier dolor facial.
+q: According to EPOS 2020, what is essential for diagnosing rhinosinusitis in a person with facial pain or pressure?
+= That there is also nasal obstruction or discharge
+- That the pain worsens on bending forward
+- That a plain X-ray shows mucosal thickening
+- That the pain is bilateral and throbbing
+x: EPOS 2020 stresses that facial pain alone is not enough: nasal obstruction or discharge is required, with or without loss of smell; worsening on bending forward is non-specific and occurs with almost any facial pain.
+
+@urgencias-sintomas|est|sintomas/dolor-o-presion-en-la-cara/|riesgo de ceguera
+Q: Mujer de 74 años con dolor nuevo en la sien derecha, dolor al masticar, cansancio y visión borrosa desde hace dos días. ¿Qué actitud es la correcta?
+= Valoración el mismo día por sospecha de arteritis de células gigantes
+- Antibiótico oral por probable sinusitis frontal
+- Derivación normal a neurología por posible migraña
+- Derivación al dentista por probable trastorno temporomandibular
+X: Un dolor temporal nuevo en mayores de 50 años con dolor al masticar y síntomas visuales sugiere arteritis de células gigantes, urgente por riesgo de ceguera; el dolor al masticar puede hacer pensar en la mandíbula, pero los síntomas visuales obligan a valorarla el mismo día.
+q: A 74-year-old woman has new right temporal pain, pain on chewing, fatigue and blurred vision for two days. What is the correct action?
+= Same-day assessment for suspected giant cell arteritis
+- Oral antibiotics for probable frontal sinusitis
+- Routine referral to neurology for possible migraine
+- Referral to the dentist for probable temporomandibular disorder
+x: New temporal pain in someone over 50 with pain on chewing and visual symptoms suggests giant cell arteritis, which is urgent because of the risk of blindness; jaw pain may suggest the temporomandibular joint, but visual symptoms demand same-day assessment.
+
+@urgencias-sintomas|est|sintomas/dolor-o-presion-en-la-cara/|cumplía criterios de migraña
+Q: En el estudio SAMS (2004), con casi 3.000 personas convencidas de tener «cefaleas sinusales», ¿qué se encontró en la mayoría de ellas?
+= El 88 % cumplía criterios de migraña o de migraña probable
+- El 88 % tenía una rinosinusitis crónica en la TC
+- La mayoría tenía un origen dental del dolor
+- La mayoría tenía una neuralgia del trigémino
+X: El SAMS mostró que casi nueve de cada diez «cefaleas sinusales» autodiagnosticadas eran en realidad migraña o migraña probable, que puede dar congestión y lagrimeo y por eso se confunde con sinusitis.
+q: In the SAMS study (2004), involving almost 3,000 people convinced they had "sinus headaches", what was found in most of them?
+= 88% met criteria for migraine or probable migraine
+- 88% had chronic rhinosinusitis on CT
+- Most had a dental origin of the pain
+- Most had trigeminal neuralgia
+x: SAMS showed that almost nine in ten self-diagnosed "sinus headaches" were actually migraine or probable migraine, which can cause congestion and tearing and is therefore mistaken for sinusitis.
+
+@oido|est|enfermedades/otitis-media-cronica/|gotas antibióticas no ototóxicas
+Q: Ante una reagudización de otitis media crónica supurativa con perforación timpánica conocida, ¿qué tratamiento tópico es el de elección?
+= Gotas de quinolona tras limpiar el conducto
+- Gotas con gentamicina o neomicina
+- Gotas de aceite o de ajo en el conducto
+- Lavado del oído con agua a presión
+X: Se recomiendan limpieza del conducto y gotas antibióticas no ototóxicas (quinolonas); las gotas con aminoglucósidos son potencialmente ototóxicas con el tímpano perforado y no se deben irrigar oídos perforados.
+q: In a flare-up of chronic suppurative otitis media with a known tympanic membrane perforation, what is the topical treatment of choice?
+= Quinolone drops after cleaning the ear canal
+- Gentamicin or neomycin drops
+- Oil or garlic drops in the ear canal
+- Pressurised water irrigation of the ear
+x: Aural toilet and non-ototoxic antibiotic drops (quinolones) are recommended; aminoglycoside drops are potentially ototoxic with a perforated eardrum, and perforated ears should not be irrigated.
+
+@oido|est|enfermedades/otitis-media-cronica/|sospecha de colesteatoma
+Q: Hombre de 42 años con otorrea fétida persistente en el oído izquierdo e hipoacusia; en la otoscopia se ven escamas blancas en la región del ático. No tiene fiebre ni parálisis facial. ¿Qué actitud es la adecuada?
+= Derivación preferente a ORL por sospecha de colesteatoma
+- Gotas de quinolona durante meses sin derivar
+- Derivación urgente el mismo día a urgencias hospitalarias
+- Lavado del oído con agua y control en un año
+X: Las escamas de queratina en el ático con otorrea fétida persistente sugieren colesteatoma y requieren derivación preferente a ORL; la derivación urgente se reserva para signos de complicación como fiebre, vértigo intenso o parálisis facial.
+q: A 42-year-old man has persistent foul-smelling discharge from his left ear and hearing loss; otoscopy shows white keratin flakes in the attic region. He has no fever or facial palsy. What is the appropriate action?
+= Priority referral to ENT for suspected cholesteatoma
+- Quinolone drops for months without referral
+- Same-day urgent referral to the hospital emergency department
+- Water irrigation of the ear and review in a year
+x: Keratin flakes in the attic with persistent foul discharge suggest cholesteatoma and require priority ENT referral; same-day referral is reserved for signs of complications such as fever, severe vertigo or facial palsy.
+
+@oido|aud|enfermedades/otitis-media-cronica/|excelente opción en oídos que supuran
+Q: Paciente con cavidad de mastoidectomía que supura con frecuencia y no tolera un audífono convencional con molde. ¿Qué opción de rehabilitación auditiva es especialmente adecuada?
+= Un implante de conducción ósea
+- Un audífono intracanal con molde cerrado
+- Un amplificador personal de sonido sin adaptación
+- Esperar a que la cavidad deje de supurar para siempre
+X: Los implantes de conducción ósea son una excelente opción en oídos que supuran crónicamente o en cavidades de mastoidectomía; un molde cerrado puede favorecer la supuración en estos oídos.
+q: A patient with a mastoidectomy cavity that discharges frequently cannot tolerate a conventional hearing aid with an earmould. Which hearing rehabilitation option is especially suitable?
+= A bone conduction implant
+- An in-the-canal hearing aid with a closed mould
+- A personal sound amplifier without fitting
+- Waiting until the cavity stops discharging for good
+x: Bone conduction implants are an excellent option in chronically discharging ears or mastoidectomy cavities; a closed mould can promote discharge in these ears.
+
+@equilibrio|est|enfermedades/vertigo-posicional-paroxistico-benigno/|torsional y vertical hacia arriba
+Q: En la maniobra de Dix-Hallpike, ¿qué nistagmo es típico del VPPB del canal posterior por canalolitiasis?
+= Torsional y vertical hacia arriba, con latencia y de menos de un minuto
+- Vertical hacia abajo puro, sin latencia y que no se agota
+- Horizontal apogeotrópico que dura varios minutos
+- Horizontal espontáneo presente también en reposo
+X: El canal posterior da un nistagmo torsional con componente vertical hacia arriba, con latencia de pocos segundos y duración menor de un minuto; un nistagmo vertical hacia abajo puro sin latencia sugiere origen central.
+q: On the Dix-Hallpike manoeuvre, which nystagmus is typical of posterior canal BPPV due to canalithiasis?
+= Torsional and upbeating, with latency and lasting under a minute
+- Pure downbeating, without latency and non-fatiguing
+- Horizontal apogeotropic, lasting several minutes
+- Spontaneous horizontal nystagmus also present at rest
+x: The posterior canal produces torsional nystagmus with an upbeating component, a latency of a few seconds and a duration under one minute; pure downbeating nystagmus without latency suggests a central cause.
+
+@equilibrio|est|enfermedades/vertigo-posicional-paroxistico-benigno/|en la misma consulta
+Q: Mujer de 67 años con crisis de vértigo de segundos al darse la vuelta en la cama. La exploración neurológica es normal y la maniobra de Dix-Hallpike derecha es positiva y típica. ¿Qué es lo más adecuado en atención primaria?
+= Hacer una maniobra de Epley en la misma consulta y revisar en 1-2 semanas
+- Pautar sedantes vestibulares durante varias semanas
+- Solicitar una resonancia magnética antes de tratar
+- Derivar de forma urgente a neurología
+X: El VPPB típico se diagnostica y trata en atención primaria con Epley o Semont en la misma consulta; la guía de la AAO-HNS desaconseja de rutina la imagen y los sedantes vestibulares, que no curan.
+q: A 67-year-old woman has episodes of vertigo lasting seconds when turning over in bed. Neurological examination is normal and the right Dix-Hallpike manoeuvre is positive and typical. What is most appropriate in primary care?
+= Perform an Epley manoeuvre in the same consultation and review in 1-2 weeks
+- Prescribe vestibular sedatives for several weeks
+- Request an MRI scan before treating
+- Refer urgently to neurology
+x: Typical BPPV is diagnosed and treated in primary care with an Epley or Semont manoeuvre in the same consultation; the AAO-HNS guideline advises against routine imaging and vestibular sedatives, which do not cure it.
+
+@equilibrio|aud|enfermedades/vertigo-posicional-paroxistico-benigno/|ayuda al mareo residual
+Q: ¿Qué papel tiene la rehabilitación vestibular en el VPPB?
+= Ayuda al mareo residual y a la inestabilidad, pero no sustituye a la maniobra
+- Sustituye a las maniobras de reposicionamiento como primera opción
+- No tiene ningún papel y está contraindicada
+- Solo se usa antes de la maniobra de Dix-Hallpike
+X: La rehabilitación vestibular no sustituye a la maniobra de reposicionamiento, pero ayuda al mareo residual, a la inestabilidad de las personas mayores y a los casos que no responden o recidivan.
+q: What role does vestibular rehabilitation play in BPPV?
+= It helps residual dizziness and unsteadiness but does not replace the manoeuvre
+- It replaces repositioning manoeuvres as first-line treatment
+- It has no role and is contraindicated
+- It is only used before the Dix-Hallpike manoeuvre
+x: Vestibular rehabilitation does not replace the repositioning manoeuvre, but it helps residual dizziness, unsteadiness in older people and cases that fail to respond or recur.
+
+@nariz|est|enfermedades/rinitis-alergica/|4 semanas seguidas o más
+Q: Según la clasificación ARIA, ¿cuándo se considera persistente una rinitis alérgica?
+= Síntomas 4 días o más por semana y durante 4 semanas seguidas o más
+- Síntomas solo en primavera durante la polinización de gramíneas
+- Síntomas que alteran el sueño o el trabajo
+- Síntomas menos de 4 días por semana durante más de un año
+X: ARIA define la rinitis persistente por la duración (4 días o más por semana y 4 semanas seguidas o más); la alteración del sueño o del trabajo define la gravedad moderada-grave, no la duración.
+q: According to the ARIA classification, when is allergic rhinitis considered persistent?
+= Symptoms on 4 or more days a week and for 4 or more consecutive weeks
+- Symptoms only in spring during grass pollen season
+- Symptoms that disturb sleep or work
+- Symptoms on fewer than 4 days a week for over a year
+x: ARIA defines persistent rhinitis by duration (4 or more days a week and 4 or more consecutive weeks); disturbance of sleep or work defines moderate-severe severity, not duration.
+
+@nariz|est|enfermedades/rinitis-alergica/|sobre todo para la obstrucción
+Q: ¿Qué grupo farmacológico es el tratamiento en monoterapia más eficaz de la rinitis alérgica, sobre todo para la obstrucción nasal?
+= Los corticoides intranasales
+- Los antihistamínicos orales de segunda generación
+- Los antileucotrienos
+- Los descongestionantes nasales tópicos
+X: Los corticoides intranasales son la monoterapia más eficaz, especialmente para la obstrucción; los antihistamínicos orales actúan rápido sobre estornudos, picor y moqueo pero apenas mejoran la obstrucción.
+q: Which drug class is the most effective monotherapy for allergic rhinitis, particularly for nasal obstruction?
+= Intranasal corticosteroids
+- Second-generation oral antihistamines
+- Leukotriene receptor antagonists
+- Topical nasal decongestants
+x: Intranasal corticosteroids are the most effective monotherapy, especially for obstruction; oral antihistamines act quickly on sneezing, itching and rhinorrhoea but do little for obstruction.
+
+@nariz|est|enfermedades/rinitis-alergica/|mantiene su efecto años después de terminarla
+Q: ¿Cuál es la característica que distingue a la inmunoterapia con alérgenos del resto de tratamientos de la rinitis alérgica?
+= Mantiene su efecto años después de terminarla si se completan al menos 3 años
+- Cura la alergia en pocas semanas de tratamiento
+- Se indica en cualquier rinitis leve e intermitente
+- Su efecto desaparece en cuanto se suspende
+X: La inmunoterapia es la única opción que modifica el curso de la enfermedad y mantiene su efecto años después si se completan al menos 3 años; en el ensayo GRASS dos años no bastaron para un beneficio duradero.
+q: What feature sets allergen immunotherapy apart from other treatments for allergic rhinitis?
+= Its effect persists for years after stopping if at least 3 years are completed
+- It cures the allergy within a few weeks of treatment
+- It is indicated in any mild intermittent rhinitis
+- Its effect disappears as soon as it is stopped
+x: Immunotherapy is the only option that modifies the course of the disease and its effect persists for years if at least 3 years are completed; in the GRASS trial two years were not enough for a lasting benefit.
+
+@nariz|est|enfermedades/perdida-de-olfato-tras-infecciones-viricas/|células sustentaculares
+Q: Según los estudios de laboratorio, ¿qué células del epitelio olfativo infecta sobre todo el SARS-CoV-2?
+= Las células sustentaculares, que expresan ACE2 y TMPRSS2
+- Las neuronas del bulbo olfativo
+- Las células ciliadas del oído interno
+- Las células caliciformes del cornete inferior
+X: El SARS-CoV-2 infecta sobre todo las células de sostén o sustentaculares, que expresan ACE2 y TMPRSS2, más que las propias neuronas olfativas; la caída brusca del olfato se debe a la disfunción del epitelio y la inflamación local.
+q: According to laboratory studies, which cells of the olfactory epithelium does SARS-CoV-2 mainly infect?
+= The sustentacular cells, which express ACE2 and TMPRSS2
+- The neurons of the olfactory bulb
+- The hair cells of the inner ear
+- The goblet cells of the inferior turbinate
+x: SARS-CoV-2 mainly infects the supporting (sustentacular) cells, which express ACE2 and TMPRSS2, rather than the olfactory neurons themselves; the abrupt loss of smell is due to epithelial dysfunction and local inflammation.
+
+@nariz|est|enfermedades/perdida-de-olfato-tras-infecciones-viricas/|tratamiento con más respaldo
+Q: Mujer de 48 años que, tras una gripe, sigue sin oler casi nada 6 semanas después, con la nariz ya despejada y sin signos de alarma. ¿Qué tratamiento tiene más respaldo?
+= Entrenamiento olfativo dos veces al día durante al menos 12 semanas
+- Ciclos repetidos de corticoides orales
+- Antibiótico oral durante dos semanas
+- Suplementos de zinc y omega-3
+X: El entrenamiento olfativo es el tratamiento con más respaldo en la pérdida posvírica, sobre todo si se empieza pronto; los ciclos repetidos de corticoides orales tienen beneficio incierto y las guías los desaconsejan.
+q: A 48-year-old woman still can hardly smell anything 6 weeks after flu, although her nose is now clear and there are no red flags. Which treatment has the strongest support?
+= Olfactory training twice a day for at least 12 weeks
+- Repeated courses of oral corticosteroids
+- Oral antibiotics for two weeks
+- Zinc and omega-3 supplements
+x: Olfactory training is the best-supported treatment for post-viral smell loss, especially if started early; repeated courses of oral corticosteroids have uncertain benefit and guidelines advise against them.
+
+@nariz|est|enfermedades/perdida-de-olfato-tras-infecciones-viricas/|no es imprescindible
+Q: En una pérdida de olfato con historia posvírica clara, exploración nasal normal y sin signos de alarma, ¿qué indica el documento de posición europeo de 2023 sobre la resonancia magnética?
+= No es imprescindible y se reserva para casos atípicos
+- Debe pedirse siempre antes de iniciar el entrenamiento
+- Es la prueba diagnóstica de primera elección
+- Sustituye a las pruebas psicofísicas de olfato
+X: La RM no es imprescindible cuando la historia posvírica es clara y no hay alarma; se indica si la pérdida es unilateral, sin antecedente infeccioso, con síntomas neurológicos o sin ninguna mejoría.
+q: In smell loss with a clear post-viral history, normal nasal examination and no red flags, what does the 2023 European position paper say about MRI?
+= It is not essential and is reserved for atypical cases
+- It should always be requested before starting training
+- It is the first-line diagnostic test
+- It replaces psychophysical smell tests
+x: MRI is not essential when the post-viral history is clear and there are no red flags; it is indicated if the loss is unilateral, without preceding infection, with neurological symptoms or with no improvement at all.
+
+@garganta-voz|est|enfermedades/hipertrofia-amigdalar/|se correlaciona mal con la gravedad de la apnea
+Q: Respecto a la escala de Brodsky para graduar el tamaño de las amígdalas, ¿qué afirmación es correcta?
+= Se correlaciona mal con la gravedad de la apnea del sueño
+- Un grado 4 confirma por sí solo una apnea grave
+- Un grado 2 descarta la apnea obstructiva del sueño
+- Sustituye a la polisomnografía en los niños con síndrome de Down
+X: El grado de Brodsky se correlaciona mal con la gravedad de la apnea: hay niños con grado 4 sin apnea y niños con grado 2 y apnea importante por adenoides, obesidad o tono muscular.
+q: Regarding the Brodsky scale for grading tonsil size, which statement is correct?
+= It correlates poorly with the severity of sleep apnoea
+- Grade 4 on its own confirms severe apnoea
+- Grade 2 rules out obstructive sleep apnoea
+- It replaces polysomnography in children with Down syndrome
+x: Brodsky grade correlates poorly with apnoea severity: some children with grade 4 have no apnoea, while others with grade 2 have significant apnoea due to adenoids, obesity or muscle tone.
+
+@garganta-voz|est|enfermedades/hipertrofia-amigdalar/|Vía rápida de sospecha de cáncer
+Q: Hombre de 58 años, fumador, que nota desde hace unas semanas que la amígdala derecha es más grande que la izquierda; al palparla está dura y refiere dolor de oído derecho persistente. ¿Qué actitud es la correcta?
+= Derivación por vía rápida de sospecha de cáncer
+- Antibiótico oral y revisión en tres meses
+- Tranquilizar porque las amígdalas grandes son normales
+- Derivación normal a la unidad de sueño
+X: En el adulto, una amígdala asimétrica que crece, dura, ulcerada o con otalgia refleja obliga a descartar un carcinoma o un linfoma por vía rápida; los antibióticos no reducen el tamaño amigdalar y retrasan el diagnóstico.
+q: A 58-year-old male smoker has noticed over a few weeks that his right tonsil is larger than the left; on palpation it is firm and he reports persistent right earache. What is the correct action?
+= Urgent suspected cancer pathway referral
+- Oral antibiotics and review in three months
+- Reassure him because large tonsils are normal
+- Routine referral to the sleep clinic
+x: In an adult, an asymmetric tonsil that is enlarging, firm, ulcerated or associated with referred otalgia requires urgent suspected cancer referral to rule out carcinoma or lymphoma; antibiotics do not shrink tonsils and delay diagnosis.
+
+@garganta-voz|est|enfermedades/hipertrofia-amigdalar/|codeína está contraindicada
+Q: En la analgesia tras una amigdalectomía por apnea del sueño en un niño de 6 años, ¿qué fármaco está contraindicado según la Agencia Europea del Medicamento?
+= La codeína
+- El paracetamol
+- El ibuprofeno
+- La combinación de paracetamol e ibuprofeno
+X: La codeína está contraindicada en menores de 18 años operados de amígdalas o adenoides por apnea, por riesgo de depresión respiratoria en metabolizadores ultrarrápidos; el ibuprofeno no aumentó las hemorragias que requieren reintervención.
+q: For pain relief after tonsillectomy for sleep apnoea in a 6-year-old child, which drug is contraindicated according to the European Medicines Agency?
+= Codeine
+- Paracetamol
+- Ibuprofen
+- The combination of paracetamol and ibuprofen
+x: Codeine is contraindicated in under-18s undergoing tonsil or adenoid surgery for sleep apnoea because of the risk of respiratory depression in ultra-rapid metabolisers; ibuprofen did not increase bleeds requiring return to theatre.
+
+@garganta-voz|aud|enfermedades/hipertrofia-amigdalar/|respiración oral y alteraciones de la función orofacial
+Q: Niño de 7 años operado de adenoamigdalectomía por apnea que, meses después, mantiene la boca abierta y respira por la boca de día. ¿Qué profesional debe intervenir sobre este problema?
+= El logopeda, para trabajar la respiración oral y la función orofacial
+- El audioprotesista, para adaptar un audífono
+- El alergólogo, para iniciar inmunoterapia sin estudio
+- Ninguno, porque siempre se corrige sola con la edad
+X: El logopeda interviene si persisten la respiración oral y las alteraciones de la función orofacial tras la cirugía; esperar sin más puede perpetuar un patrón funcional alterado.
+q: A 7-year-old child who underwent adenotonsillectomy for sleep apnoea still keeps his mouth open and mouth-breathes during the day months later. Which professional should address this problem?
+= The speech and language therapist, to work on mouth breathing and orofacial function
+- The hearing aid audiologist, to fit a hearing aid
+- The allergist, to start immunotherapy without testing
+- None, because it always corrects itself with age
+x: The speech and language therapist is involved if mouth breathing and orofacial function problems persist after surgery; simply waiting may perpetuate an abnormal functional pattern.
+
+@garganta-voz|aud|enfermedades/disfagia-orofaringea/|suma de 3 o más
+Q: En el cuestionario de cribado de disfagia EAT-10, ¿qué puntuación total sugiere riesgo de disfagia?
+= Una suma de 3 o más puntos
+- Una suma de 10 o más puntos
+- Una suma de 20 o más puntos
+- Solo la puntuación máxima de 40
+X: El EAT-10 tiene diez preguntas puntuadas de 0 a 4; una suma de 3 o más sugiere riesgo de disfagia y justifica una evaluación más completa.
+q: In the EAT-10 dysphagia screening questionnaire, what total score suggests a risk of dysphagia?
+= A total of 3 or more points
+- A total of 10 or more points
+- A total of 20 or more points
+- Only the maximum score of 40
+x: The EAT-10 has ten questions scored 0 to 4; a total of 3 or more suggests a risk of dysphagia and warrants a fuller assessment.
+
+@garganta-voz|aud|enfermedades/disfagia-orofaringea/|antes de darles cualquier alimento
+Q: Hombre de 76 años ingresado por un ictus agudo; está consciente y no tose al tomar un sorbo de agua que le ofrece un familiar. ¿Qué es lo correcto según las guías europeas?
+= Hacer un cribado formal de disfagia antes de darle cualquier alimento, bebida o medicación oral
+- Iniciar dieta normal porque no tose
+- Esperar a que aparezca una neumonía para estudiar la deglución
+- Colocar una gastrostomía de forma sistemática
+X: La guía ESO-ESSD recomienda cribar a todos los pacientes con ictus antes de darles cualquier alimento, bebida o medicación por boca; la ausencia de tos no garantiza seguridad porque hasta la mitad de las aspiraciones en el ictus pueden ser silentes.
+q: A 76-year-old man is admitted with an acute stroke; he is alert and does not cough when a relative gives him a sip of water. What is correct according to European guidelines?
+= Carry out formal dysphagia screening before giving any food, drink or oral medication
+- Start a normal diet because he does not cough
+- Wait for pneumonia to develop before assessing swallowing
+- Place a gastrostomy routinely
+x: The ESO-ESSD guideline recommends screening all stroke patients before giving any food, drink or medication by mouth; absence of cough does not guarantee safety, as up to half of aspirations after stroke may be silent.
+
+@garganta-voz|aud|enfermedades/disfagia-orofaringea/|ocho niveles numerados
+Q: ¿Qué es el marco internacional IDDSI utilizado en la disfagia orofaríngea?
+= Una clasificación de texturas y líquidos en ocho niveles numerados de 0 a 7
+- Una escala de penetración-aspiración de 1 a 8
+- Un cuestionario de cribado de diez preguntas
+- Una técnica de estimulación eléctrica faríngea
+X: IDDSI define ocho niveles numerados, de 0 (líquido fino) a 7 (normal), con pruebas sencillas que unifican el lenguaje; la escala de 1 a 8 es la de penetración-aspiración de Rosenbek.
+q: What is the international IDDSI framework used in oropharyngeal dysphagia?
+= A classification of food textures and drinks into eight numbered levels from 0 to 7
+- A penetration-aspiration scale from 1 to 8
+- A ten-question screening questionnaire
+- A pharyngeal electrical stimulation technique
+x: IDDSI defines eight numbered levels, from 0 (thin liquid) to 7 (regular), with simple tests that standardise terminology; the 1 to 8 scale is Rosenbek's penetration-aspiration scale.
+
+@garganta-voz|est|enfermedades/disfagia-orofaringea/|alimentación de confort
+Q: Mujer de 88 años con demencia avanzada, disfagia progresiva y episodios de atragantamiento. ¿Qué recomiendan las guías sobre la nutrición en esta situación?
+= Evitar la sonda sistemática y preferir la alimentación de confort tras decisión compartida
+- Colocar siempre una gastrostomía para evitar la neumonía
+- Mantener una sonda nasogástrica de forma indefinida
+- Suspender toda alimentación oral de inmediato
+X: En la demencia avanzada las guías desaconsejan la sonda de forma sistemática porque no prolonga la vida ni evita la neumonía; se prefiere la alimentación de confort, a mano y con cuidado, decidida con la familia.
+q: An 88-year-old woman with advanced dementia has progressive dysphagia and choking episodes. What do guidelines recommend regarding nutrition in this situation?
+= Avoid routine tube feeding and favour comfort feeding after shared decision-making
+- Always place a gastrostomy to prevent pneumonia
+- Keep a nasogastric tube in place indefinitely
+- Stop all oral intake immediately
+x: In advanced dementia guidelines advise against routine tube feeding because it neither prolongs life nor prevents pneumonia; careful hand feeding for comfort is preferred, agreed with the family.
+
+@cabeza-cuello|est|enfermedades/cancer-de-nasofaringe/|endoscopia de la nasofaringe
+Q: Hombre de 50 años, originario del sur de China, con oído derecho taponado desde hace 7 semanas sin catarro previo; la otoscopia muestra líquido en el oído medio derecho. ¿Cuál es la actitud correcta?
+= Derivación preferente a ORL para endoscopia de la nasofaringe
+- Antibióticos repetidos hasta que se resuelva
+- Colocar un drenaje timpánico sin más estudios
+- Tranquilizar y revisar en un año
+X: Una otitis media con derrame unilateral persistente en un adulto, sobre todo de zona endémica, obliga a mirar la nasofaringe para descartar un cáncer; no debe tratarse con antibióticos repetidos ni colocarse un drenaje sin endoscopia previa.
+q: A 50-year-old man from southern China has had a blocked right ear for 7 weeks without a preceding cold; otoscopy shows fluid in the right middle ear. What is the correct action?
+= Priority referral to ENT for endoscopy of the nasopharynx
+- Repeated antibiotics until it resolves
+- Insert a grommet without further investigation
+- Reassure and review in a year
+x: Persistent unilateral otitis media with effusion in an adult, especially from an endemic area, requires examination of the nasopharynx to rule out cancer; it should not be treated with repeated antibiotics nor should a grommet be inserted without prior endoscopy.
+
+@cabeza-cuello|est|enfermedades/cancer-de-nasofaringe/|fosita de Rosenmüller
+Q: ¿En qué localización anatómica se origina la mayoría de los carcinomas de nasofaringe?
+= En la fosita de Rosenmüller, detrás del orificio tubárico
+- En la amígdala palatina
+- En el seno piriforme
+- En el cornete inferior
+X: La mayoría de estos tumores nace en la fosita de Rosenmüller, por detrás del orificio de la trompa de Eustaquio, lo que explica que bloqueen la trompa y produzcan derrame en el oído medio del mismo lado.
+q: In which anatomical site do most nasopharyngeal carcinomas arise?
+= In the fossa of Rosenmüller, behind the Eustachian tube opening
+- In the palatine tonsil
+- In the pyriform sinus
+- In the inferior turbinate
+x: Most of these tumours arise in the fossa of Rosenmüller, behind the opening of the Eustachian tube, which explains why they block the tube and cause middle ear effusion on the same side.
+
+@urgencias-sintomas|est|urgencias/estridor-y-obstruccion-aguda-de-la-via-aerea/|asegurar la vía aérea en quirófano
+Q: Niño de 4 años no vacunado con fiebre alta de pocas horas, babeo, voz apagada y sentado en posición de trípode. ¿Qué es lo correcto?
+= No explorar la garganta y asegurar la vía aérea en quirófano con anestesista y ORL
+- Explorar la orofaringe con depresor para confirmar el diagnóstico
+- Tumbarle y separarle de sus padres para hacer una radiografía
+- Hacer una nasofibrolaringoscopia en la sala de urgencias
+X: Ante la sospecha de epiglotitis no se explora la garganta y se asegura la vía aérea en quirófano; la exploración, tumbarle o separarle de los padres pueden desencadenar una obstrucción completa, y la endoscopia no se hace fuera del quirófano.
+q: An unvaccinated 4-year-old child has had a high fever for a few hours, is drooling, has a muffled voice and is sitting in the tripod position. What is the correct approach?
+= Do not examine the throat and secure the airway in theatre with an anaesthetist and ENT surgeon
+- Examine the oropharynx with a tongue depressor to confirm the diagnosis
+- Lay him down and separate him from his parents for an X-ray
+- Perform flexible nasendoscopy in the emergency department
+x: With suspected epiglottitis the throat is not examined and the airway is secured in theatre; examination, lying the child down or separating him from his parents can trigger complete obstruction, and endoscopy is not performed outside theatre.
+
+@urgencias-sintomas|est|urgencias/estridor-y-obstruccion-aguda-de-la-via-aerea/|Retirar el IECA para siempre
+Q: Hombre de 66 años en tratamiento con enalapril que presenta en horas una hinchazón de labios y lengua sin urticaria ni picor. ¿Qué medida es fundamental?
+= Retirar el IECA para siempre y vigilar la vía aérea
+- Mantener el enalapril y dar un antihistamínico oral en casa
+- Cambiar a otro IECA de vida media más corta
+- Confiar en que la adrenalina resolverá siempre el cuadro
+X: El angioedema por IECA está mediado por bradicinina: hay que retirar el IECA para siempre y vigilar la vía aérea; la adrenalina, los antihistamínicos y los corticoides funcionan poco, a diferencia del angioedema alérgico.
+q: A 66-year-old man taking enalapril develops swelling of the lips and tongue over a few hours, without urticaria or itching. Which measure is essential?
+= Stop the ACE inhibitor permanently and monitor the airway
+- Continue enalapril and give an oral antihistamine at home
+- Switch to another ACE inhibitor with a shorter half-life
+- Rely on adrenaline always resolving the condition
+x: ACE inhibitor angioedema is bradykinin-mediated: the ACE inhibitor must be stopped permanently and the airway monitored; adrenaline, antihistamines and corticosteroids work poorly, unlike in allergic angioedema.
+
+@audiologia|aud|audiologia/hipoacusia-laboral-y-legislacion/|muesca en 3.000-6.000 Hz
+Q: ¿Qué patrón audiométrico es típico de la hipoacusia inducida por ruido laboral?
+= Muesca neurosensorial bilateral en 3.000-6.000 Hz con máximo en 4.000 Hz y recuperación en 8.000 Hz
+- Hipoacusia de transmisión en graves con Rinne negativo
+- Caída unilateral en todas las frecuencias con vértigo
+- Curva plana neurosensorial de inicio brusco en un oído
+X: La hipoacusia por ruido es neurosensorial, bilateral y simétrica, con una muesca en 3.000-6.000 Hz que se recupera parcialmente en 8.000 Hz; una pérdida asimétrica, brusca o con vértigo no es típica del ruido.
+q: Which audiometric pattern is typical of occupational noise-induced hearing loss?
+= A bilateral sensorineural notch at 3,000-6,000 Hz, deepest at 4,000 Hz, with recovery at 8,000 Hz
+- Low-frequency conductive hearing loss with a negative Rinne test
+- Unilateral loss across all frequencies with vertigo
+- A flat sensorineural curve of sudden onset in one ear
+x: Noise-induced hearing loss is sensorineural, bilateral and symmetrical, with a notch at 3,000-6,000 Hz that partially recovers at 8,000 Hz; asymmetric or sudden loss, or loss with vertigo, is not typical of noise.
+
+@audiologia|est|audiologia/hipoacusia-laboral-y-legislacion/|límite de 87 dB(A) en el oído
+Q: Según el Real Decreto 286/2006, ¿qué significa el valor límite de exposición al ruido laboral?
+= Que no deben superarse 87 dB(A) en el oído del trabajador, teniendo en cuenta la atenuación del protector
+- Que a partir de 80 dB(A) los protectores son obligatorios
+- Que no deben superarse 90 dB(A) con regla de intercambio de 5 dB
+- Que a partir de 85 dB(A) basta con informar al trabajador
+X: El valor límite de 87 dB(A) se refiere al oído del trabajador, contando la atenuación del protector; a 80 dB(A) los protectores se ponen a disposición y a 85 dB(A) son obligatorios, mientras que los 90 dBA con intercambio de 5 dB son el criterio de OSHA.
+q: Under Spanish Royal Decree 286/2006, what does the occupational noise exposure limit value mean?
+= That 87 dB(A) must not be exceeded at the worker's ear, taking hearing protector attenuation into account
+- That hearing protectors are mandatory from 80 dB(A)
+- That 90 dB(A) must not be exceeded with a 5 dB exchange rate
+- That from 85 dB(A) it is enough to inform the worker
+x: The 87 dB(A) limit value applies at the worker's ear, including protector attenuation; at 80 dB(A) protectors must be made available and at 85 dB(A) they are mandatory, while 90 dBA with a 5 dB exchange rate is the OSHA criterion.
+
+@audiologia|est|audiologia/hipoacusia-laboral-y-legislacion/|No es típica del ruido
+Q: Hombre de 52 años, calderero en un astillero, con hipoacusia en el oído izquierdo claramente peor que en el derecho y acúfeno solo izquierdo; no practica tiro ni caza. ¿Qué actitud es la adecuada?
+= Derivación preferente a ORL para descartar otras causas, como un schwannoma vestibular
+- Atribuirlo al ruido y no hacer más estudios
+- Pautar suplementos antioxidantes para revertir la pérdida
+- Comunicar la enfermedad profesional sin valoración ORL
+X: Una pérdida asimétrica con acúfeno unilateral no es típica del ruido, que suele ser bilateral y simétrico; requiere derivación preferente a ORL para descartar otras causas como un schwannoma vestibular.
+q: A 52-year-old boilermaker at a shipyard has hearing loss clearly worse in the left ear than the right and tinnitus only on the left; he does not shoot or hunt. What is the appropriate action?
+= Priority ENT referral to exclude other causes, such as a vestibular schwannoma
+- Attribute it to noise and do no further tests
+- Prescribe antioxidant supplements to reverse the loss
+- Report an occupational disease without ENT assessment
+x: Asymmetric loss with unilateral tinnitus is not typical of noise, which is usually bilateral and symmetrical; it requires priority ENT referral to exclude other causes such as a vestibular schwannoma.
+
+@pruebas-tratamientos-farmacos|aud|pruebas/video-head-impulse-test/|rama superior del nervio vestibular
+Q: En un vHIT se obtiene ganancia baja con sacadas de corrección en los conductos horizontal y anterior derechos, con el posterior derecho normal. ¿Cuál es la interpretación más probable?
+= Hipofunción de la rama superior del nervio vestibular derecho
+- Vestibulopatía bilateral
+- Hipofunción de la rama inferior del nervio vestibular derecho
+- Reflejo vestíbulo-ocular normal
+X: El fallo del conducto horizontal y del anterior de un lado corresponde a la rama superior del nervio vestibular, la forma típica de neuritis vestibular; la afectación aislada del posterior sugiere la rama inferior.
+q: A vHIT shows low gain with corrective saccades in the right horizontal and anterior canals, with a normal right posterior canal. What is the most likely interpretation?
+= Hypofunction of the superior division of the right vestibular nerve
+- Bilateral vestibulopathy
+- Hypofunction of the inferior division of the right vestibular nerve
+- Normal vestibulo-ocular reflex
+x: Failure of the horizontal and anterior canals on one side corresponds to the superior division of the vestibular nerve, the typical form of vestibular neuritis; isolated posterior canal involvement suggests the inferior division.
+
+@pruebas-tratamientos-farmacos|est|pruebas/video-head-impulse-test/|Sospecha de origen central
+Q: Mujer de 61 años con vértigo agudo continuo desde hace 6 horas y nistagmo espontáneo; el vHIT muestra ganancia normal en todos los conductos sin sacadas. ¿Qué sugiere este hallazgo?
+= Sospecha de origen central, por lo que debe valorarse un ictus
+- Neuritis vestibular típica de la rama superior
+- Vértigo posicional paroxístico benigno del canal posterior
+- Pérdida vestibular unilateral completa
+X: En un síndrome vestibular agudo con nistagmo, un impulso cefálico normal orienta a un origen central y obliga a valorar un ictus; la neuritis vestibular daría ganancia baja con sacadas.
+q: A 61-year-old woman has had continuous acute vertigo for 6 hours with spontaneous nystagmus; vHIT shows normal gain in all canals without saccades. What does this finding suggest?
+= Suspected central cause, so stroke must be considered
+- Typical superior division vestibular neuritis
+- Posterior canal benign paroxysmal positional vertigo
+- Complete unilateral vestibular loss
+x: In an acute vestibular syndrome with nystagmus, a normal head impulse points to a central cause and requires stroke to be considered; vestibular neuritis would give low gain with saccades.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/tubos-de-ventilacion/|no con antibióticos orales
+Q: Niño de 5 años con tubos de ventilación que presenta otorrea por el tubo desde hace dos días, sin fiebre ni afectación general. ¿Cuál es el tratamiento recomendado?
+= Gotas antibióticas de quinolona, con o sin corticoide, sin antibiótico oral
+- Amoxicilina-clavulánico oral de entrada
+- Retirar el tubo de forma urgente
+- Gotas con aminoglucósidos
+X: La otorrea no complicada por tubo se trata con gotas antibióticas (quinolonas, no ototóxicas) y no con antibióticos orales; el ensayo de van Dongen mostró que las gotas con corticoide superan a la amoxicilina-clavulánico oral.
+q: A 5-year-old child with grommets has had discharge through the tube for two days, without fever or systemic upset. What is the recommended treatment?
+= Quinolone antibiotic drops, with or without corticosteroid, without oral antibiotics
+- Oral co-amoxiclav from the outset
+- Urgent removal of the grommet
+- Aminoglycoside drops
+x: Uncomplicated tube otorrhoea is treated with antibiotic drops (quinolones, which are not ototoxic) and not with oral antibiotics; the van Dongen trial showed that steroid-antibiotic drops outperform oral co-amoxiclav.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/tubos-de-ventilacion/|sin derrame
+Q: Niña de 2 años con 4 otitis medias agudas en el último año; en la valoración actual los tímpanos son normales y no hay líquido en el oído medio. Según la AAO-HNS 2022, ¿qué se recomienda respecto a los tubos de ventilación?
+= No colocar tubos, porque no hay derrame en el momento de la valoración
+- Colocar tubos bilaterales de inmediato
+- Colocar tubos de larga duración en T
+- Colocar un tubo solo en el oído con más episodios
+X: La AAO-HNS ofrece tubos en la otitis media aguda recurrente solo si hay líquido en el oído en el momento de la valoración; sin derrame no se recomiendan.
+q: A 2-year-old girl has had 4 episodes of acute otitis media in the past year; at the current assessment the eardrums are normal and there is no middle ear fluid. According to AAO-HNS 2022, what is recommended regarding grommets?
+= Do not insert grommets, because there is no effusion at the time of assessment
+- Insert bilateral grommets immediately
+- Insert long-term T-tubes
+- Insert a grommet only in the ear with more episodes
+x: The AAO-HNS offers grommets for recurrent acute otitis media only if middle ear fluid is present at the time of assessment; without effusion they are not recommended.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/drenaje-del-absceso-periamigdalino/|derivar al hospital de inmediato
+Q: Hombre de 24 años con odinofagia intensa izquierda que empeora, trismo, voz de «patata caliente» y úvula desplazada hacia la derecha. ¿Qué indica la guía NICE NG84?
+= Derivar al hospital de inmediato por sospecha de absceso periamigdalino
+- Calcular la escala de Centor y, si es baja, tratamiento sintomático
+- Antibiótico oral en casa y revisión en una semana
+- Puncionar el absceso en el centro de salud sin aspirador
+X: Ante sospecha de absceso periamigdalino NICE NG84 recomienda derivar al hospital de inmediato; las escalas Centor y McIsaac sirven para la faringitis no complicada, no para descartar un absceso.
+q: A 24-year-old man has worsening severe left-sided odynophagia, trismus, a "hot potato" voice and a uvula deviated to the right. What does NICE guideline NG84 advise?
+= Refer to hospital immediately for suspected peritonsillar abscess
+- Calculate the Centor score and, if low, give symptomatic treatment
+- Oral antibiotics at home and review in a week
+- Aspirate the abscess at the health centre without suction
+x: For suspected peritonsillar abscess NICE NG84 recommends immediate hospital referral; the Centor and McIsaac scores are for uncomplicated pharyngitis, not for ruling out an abscess.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/drenaje-del-absceso-periamigdalino/|Síndrome de Lemierre
+Q: ¿Qué complicación de un absceso periamigdalino consiste en una tromboflebitis séptica de la vena yugular interna, sobre todo por Fusobacterium necrophorum?
+= El síndrome de Lemierre
+- La angina de Ludwig
+- El tumor de Pott
+- El síndrome de Kallmann
+X: El síndrome de Lemierre es una tromboflebitis séptica de la yugular interna, típicamente por Fusobacterium necrophorum, con émbolos pulmonares; la angina de Ludwig es una infección del suelo de la boca.
+q: Which complication of a peritonsillar abscess consists of septic thrombophlebitis of the internal jugular vein, mainly due to Fusobacterium necrophorum?
+= Lemierre syndrome
+- Ludwig's angina
+- Pott's puffy tumour
+- Kallmann syndrome
+x: Lemierre syndrome is septic thrombophlebitis of the internal jugular vein, typically due to Fusobacterium necrophorum, with pulmonary emboli; Ludwig's angina is an infection of the floor of the mouth.
+
+@pruebas-tratamientos-farmacos|est|farmacos/antihistaminicos/|criterios de Beers
+Q: Mujer de 83 años que toma cada noche un antihistamínico de primera generación sin receta para dormir y ha tenido episodios de confusión y una caída. ¿Qué es lo más adecuado?
+= Retirarlo, porque sus efectos anticolinérgicos lo hacen desaconsejable en mayores
+- Mantenerlo porque es seguro a cualquier edad
+- Añadir un segundo antihistamínico para potenciar el efecto
+- Cambiarlo por un antigripal que contenga otro antihistamínico sedante
+X: Los antihistamínicos de primera generación tienen efectos anticolinérgicos (confusión, retención urinaria) con especial riesgo en mayores y figuran en los criterios de Beers como fármacos a evitar; tampoco se recomiendan para el insomnio.
+q: An 83-year-old woman takes an over-the-counter first-generation antihistamine every night to sleep and has had episodes of confusion and a fall. What is most appropriate?
+= Stop it, because its anticholinergic effects make it inadvisable in older people
+- Continue it because it is safe at any age
+- Add a second antihistamine to enhance the effect
+- Switch to a cold remedy containing another sedating antihistamine
+x: First-generation antihistamines have anticholinergic effects (confusion, urinary retention) that are particularly risky in older people, and they appear in the Beers criteria as drugs to avoid; they are also not recommended for insomnia.
+
+@pruebas-tratamientos-farmacos|est|farmacos/antihistaminicos/|debe tomarse en ayunas
+Q: ¿Qué precaución de administración es característica de la bilastina?
+= Debe tomarse en ayunas, porque los zumos de fruta y la comida reducen su absorción
+- Debe tomarse siempre con zumo de pomelo para aumentar su efecto
+- Debe aplicarse por vía nasal dirigida al tabique
+- Debe combinarse siempre con un descongestionante oral
+X: Los zumos de fruta reducen la absorción de la fexofenadina y la bilastina, que debe tomarse en ayunas; el pomelo, lejos de potenciarla, disminuye su absorción.
+q: Which administration precaution is characteristic of bilastine?
+= It should be taken on an empty stomach, as fruit juice and food reduce its absorption
+- It should always be taken with grapefruit juice to increase its effect
+- It should be sprayed nasally towards the septum
+- It should always be combined with an oral decongestant
+x: Fruit juices reduce the absorption of fexofenadine and bilastine, which should be taken on an empty stomach; grapefruit, far from enhancing it, reduces its absorption.
+
+@guias-historia|est|guias/guias-de-otitis-media-en-la-infancia/|un tímpano solo rojo no basta
+Q: Según las guías de otitis media aguda en la infancia, ¿qué hallazgo otoscópico es necesario para diagnosticarla?
+= Un tímpano abombado o una otorrea reciente
+- Un tímpano enrojecido en un niño que llora
+- Un reflejo luminoso ausente sin otros hallazgos
+- Cerumen que impide ver el tímpano
+X: La OMA exige un tímpano abombado o una otorrea reciente no debida a otitis externa; un tímpano solo rojo no basta, porque el llanto o la fiebre también lo enrojecen.
+q: According to childhood acute otitis media guidelines, which otoscopic finding is required to diagnose it?
+= A bulging eardrum or recent-onset otorrhoea
+- A red eardrum in a crying child
+- An absent light reflex with no other findings
+- Wax obscuring the eardrum
+x: AOM requires a bulging eardrum or recent otorrhoea not due to otitis externa; a red eardrum alone is not enough, because crying or fever can also redden it.
+
+@guias-historia|est|guias/guias-de-otitis-media-en-la-infancia/|menores de 2 años con OMA bilateral
+Q: Niño de 18 meses con otitis media aguda bilateral, fiebre de 38 °C y buen estado general, sin otorrea. Según la AAP 2013, ¿qué actitud corresponde?
+= Antibiótico, de primera elección amoxicilina, junto con analgesia
+- Observación vigilada sin antibiótico en todos los casos
+- Gotas óticas antibióticas con el tímpano íntegro
+- Antihistamínico y descongestionante oral
+X: En menores de 2 años con OMA bilateral la AAP indica antibiótico (amoxicilina de primera elección) además de analgesia; la observación se reserva en esa edad para la OMA unilateral sin gravedad, y no se recomiendan gotas antibióticas ni antihistamínicos.
+q: An 18-month-old child has bilateral acute otitis media, a temperature of 38 °C and is otherwise well, without otorrhoea. According to the AAP 2013 guideline, what is the appropriate approach?
+= Antibiotics, with amoxicillin as first choice, together with analgesia
+- Watchful waiting without antibiotics in all cases
+- Antibiotic ear drops with an intact eardrum
+- An oral antihistamine and decongestant
+x: In children under 2 with bilateral AOM the AAP recommends antibiotics (amoxicillin first-line) plus analgesia; at that age observation is reserved for non-severe unilateral AOM, and antibiotic drops and antihistamines are not recommended.
+
+@guias-historia|est|historia/historia-de-la-traqueotomia/|unidades de cuidados intensivos
+Q: ¿Qué consecuencia histórica tuvo el uso de la traqueostomía con ventilación manual con presión positiva en la epidemia de poliomielitis de Copenhague de 1952?
+= El nacimiento de los respiradores modernos y de las unidades de cuidados intensivos
+- La primera traqueotomía con éxito documentada
+- La aparición de la técnica percutánea por dilatación
+- La condena de la traqueotomía alta por estenosis
+X: La propuesta de Bjørn Ibsen redujo de forma drástica la mortalidad de la polio respiratoria y de ella nacieron los respiradores modernos y las unidades de cuidados intensivos; la primera traqueotomía con éxito documentada es de Brasavola en 1546.
+q: What was the historical consequence of using tracheostomy with manual positive-pressure ventilation during the 1952 Copenhagen polio epidemic?
+= The birth of modern ventilators and intensive care units
+- The first documented successful tracheotomy
+- The emergence of the percutaneous dilatational technique
+- The condemnation of high tracheotomy because of stenosis
+x: Bjørn Ibsen's proposal drastically reduced mortality from respiratory polio and gave rise to modern ventilators and intensive care units; the first documented successful tracheotomy was by Brasavola in 1546.
+
+@guias-historia|est|historia/historia-de-la-traqueotomia/|traqueostomía percutánea por dilatación
+Q: Pasquale Ciaglia describió en 1985 una técnica que hoy es la más empleada en muchas UCI. ¿Cuál es?
+= La traqueostomía percutánea por dilatación
+- La cricotirotomía de rescate con bisturí
+- La cánula con balón inflable para anestesia
+- La válvula de fonación unidireccional
+X: Ciaglia describió en 1985 la traqueostomía percutánea por dilatación, con punción, guía y dilatación a la cabecera del paciente; la cánula con balón fue de Trendelenburg (1869) y la válvula de fonación, de David Muir.
+q: Which technique did Pasquale Ciaglia describe in 1985, now the most widely used in many ICUs?
+= Percutaneous dilatational tracheostomy
+- Scalpel rescue cricothyroidotomy
+- The inflatable cuffed cannula for anaesthesia
+- The one-way speaking valve
+x: Ciaglia described percutaneous dilatational tracheostomy in 1985, using puncture, a guidewire and dilatation at the bedside; the cuffed cannula was Trendelenburg's (1869) and the speaking valve was David Muir's.
+
+@guias-historia|est|personajes/chevalier-jackson/|luz en el extremo distal
+Q: ¿Cuál fue la gran aportación técnica de Chevalier Jackson a la endoscopia peroral?
+= Broncoscopios y esofagoscopios con luz en el extremo distal y una técnica reglada
+- La primera broncoscopia directa de la historia, en 1897
+- La invención del laringoscopio de espejo
+- La primera traqueotomía con éxito documentada
+X: Jackson colocó una pequeña bombilla en el extremo distal del tubo y creó un método seguro y enseñable; la primera broncoscopia directa fue de Gustav Killian en 1897.
+q: What was Chevalier Jackson's great technical contribution to peroral endoscopy?
+= Bronchoscopes and oesophagoscopes with distal illumination and a standardised technique
+- The first direct bronchoscopy in history, in 1897
+- The invention of the mirror laryngoscope
+- The first documented successful tracheotomy
+x: Jackson placed a small bulb at the distal end of the tube and created a safe, teachable method; the first direct bronchoscopy was performed by Gustav Killian in 1897.
+
+@guias-historia|est|personajes/chevalier-jackson/|Ley Federal de Venenos Cáusticos
+Q: ¿Qué medida de salud pública se consiguió en 1927 gracias a la campaña de Chevalier Jackson?
+= La Ley Federal de Venenos Cáusticos, que obligó a etiquetar la sosa cáustica
+- La vacunación obligatoria frente a la difteria
+- La prohibición de las pilas de botón en juguetes
+- La obligación de vender frutos secos troceados
+X: Tras ver a muchos niños con el esófago destruido por sosa cáustica en envases sin advertencias, Jackson logró la Ley Federal de Venenos Cáusticos de 1927; las campañas sobre pilas de botón son actuales y continúan su legado.
+q: Which public health measure was achieved in 1927 thanks to Chevalier Jackson's campaign?
+= The Federal Caustic Poison Act, which required caustic soda to be labelled
+- Compulsory vaccination against diphtheria
+- A ban on button batteries in toys
+- An obligation to sell nuts chopped
+x: After seeing many children with oesophagi destroyed by caustic soda in unlabelled containers, Jackson secured the Federal Caustic Poison Act of 1927; current button battery campaigns continue his legacy.
+
+@guias-historia|est|preguntas-frecuentes/que-hago-si-me-sangra-la-nariz/|sin soltar durante 10-15 minutos
+Q: ¿Cuál es la primera medida correcta ante una epistaxis anterior en casa?
+= Sentarse inclinado hacia delante y apretar las aletas nasales sin soltar durante 10-15 minutos
+- Echar la cabeza hacia atrás y tumbarse boca arriba
+- Apretar el puente óseo de la nariz soltando cada minuto para mirar
+- Introducir algodón seco hondo en la fosa y esperar
+X: Hay que sentarse, inclinarse hacia delante y comprimir la parte blanda de la nariz de forma continua 10-15 minutos; echar la cabeza atrás hace tragar o aspirar la sangre y apretar el hueso no comprime el área de Kiesselbach.
+q: What is the correct first measure for an anterior nosebleed at home?
+= Sit leaning forward and pinch the soft part of the nose without letting go for 10-15 minutes
+- Tilt the head back and lie flat on the back
+- Press the bony bridge of the nose, releasing every minute to check
+- Push dry cotton wool deep into the nostril and wait
+x: The person should sit, lean forward and continuously compress the soft part of the nose for 10-15 minutes; tilting the head back causes blood to be swallowed or aspirated, and pressing the bone does not compress Kiesselbach's area.
+
+@guias-historia|est|preguntas-frecuentes/que-hago-si-me-sangra-la-nariz/|Urgencias el mismo día
+Q: Hombre de 74 años anticoagulado con epistaxis que no cede tras 20 minutos de compresión bien hecha. ¿Qué debe hacer?
+= Acudir a urgencias el mismo día sin suspender por su cuenta el anticoagulante
+- Suspender el anticoagulante por su cuenta y esperar en casa
+- Seguir apretando en casa durante varias horas
+- Pedir cita normal con el otorrinolaringólogo
+X: El sangrado que no cede en 20 minutos, abundante, con mareo o en anticoagulados requiere urgencias el mismo día; suspender por cuenta propia el anticoagulante puede ser peligroso.
+q: A 74-year-old man on anticoagulants has a nosebleed that has not stopped after 20 minutes of correct compression. What should he do?
+= Attend the emergency department the same day without stopping the anticoagulant himself
+- Stop the anticoagulant himself and wait at home
+- Keep pinching at home for several hours
+- Book a routine ENT appointment
+x: Bleeding that does not stop within 20 minutes, is heavy, causes dizziness or occurs in anticoagulated patients needs same-day emergency care; stopping the anticoagulant on one's own can be dangerous.

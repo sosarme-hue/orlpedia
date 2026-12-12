@@ -1,0 +1,29 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 1 de Orlpedia (parte 3 de 4). Lee primero /home/user/orlpedia/tools/prompt-exam-orl.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/orlpedia/tools/exam/out/lote1/q3.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/oido-nariz-y-garganta/03-el-sistema-vestibular-y-el-equilibrio.md  → ref `oido-nariz-y-garganta/el-sistema-vestibular-y-el-equilibrio/`  → cat `urgencias-sintomas`  (El sistema vestibular y el equilibrio)
+- src/es/sintomas/01-dolor-de-oido.md  → ref `sintomas/dolor-de-oido/`  → cat `urgencias-sintomas`  (Dolor de oído)
+- src/es/sintomas/21-ruido-al-respirar.md  → ref `sintomas/ruido-al-respirar/`  → cat `urgencias-sintomas`  (Ruido al respirar (estridor))
+- src/es/enfermedades/17-hipoacusia-conductiva.md  → ref `enfermedades/hipoacusia-conductiva/`  → cat `oido`  (Hipoacusia conductiva)
+- src/es/enfermedades/37-dehiscencia-del-canal-semicircular-superior.md  → ref `enfermedades/dehiscencia-del-canal-semicircular-superior/`  → cat `equilibrio`  (Dehiscencia del canal semicircular superior)
+- src/es/enfermedades/57-atresia-de-coanas.md  → ref `enfermedades/atresia-de-coanas/`  → cat `nariz`  (Atresia de coanas)
+- src/es/enfermedades/77-fistula-de-liquido-cefalorraquideo-nasal.md  → ref `enfermedades/fistula-de-liquido-cefalorraquideo-nasal/`  → cat `nariz`  (Fístula de líquido cefalorraquídeo nasal)
+- src/es/enfermedades/97-reflujo-laringofaringeo.md  → ref `enfermedades/reflujo-laringofaringeo/`  → cat `garganta-voz`  (Reflujo laringofaríngeo)
+- src/es/enfermedades/117-laringomalacia.md  → ref `enfermedades/laringomalacia/`  → cat `cabeza-cuello`  (Laringomalacia)
+- src/es/enfermedades/137-linfadenitis-cervical.md  → ref `enfermedades/linfadenitis-cervical/`  → cat `cabeza-cuello`  (Linfadenitis cervical)
+- src/es/audiologia/01-grados-de-perdida-auditiva.md  → ref `audiologia/grados-de-perdida-auditiva/`  → cat `audiologia`  (Grados de pérdida auditiva)
+- src/es/audiologia/21-voz-y-genero.md  → ref `audiologia/voz-y-genero/`  → cat `audiologia`  (Voz y género)
+- src/es/pruebas/20-videolaringoestroboscopia.md  → ref `pruebas/videolaringoestroboscopia/`  → cat `pruebas-tratamientos-farmacos`  (Videolaringoestroboscopia)
+- src/es/tratamientos/10-tratamiento-del-schwannoma-vestibular-observacion-radiocirugia-y-cirugia.md  → ref `tratamientos/tratamiento-del-schwannoma-vestibular-observacion-radiocirugia-y-cirugia/`  → cat `pruebas-tratamientos-farmacos`  (Tratamiento del schwannoma vestibular: observación, radiocirugía y cirugía)
+- src/es/tratamientos/30-laringectomia.md  → ref `tratamientos/laringectomia/`  → cat `pruebas-tratamientos-farmacos`  (Laringectomía)
+- src/es/farmacos/12-inhibidores-de-la-bomba-de-protones-en-el-reflujo-laringofaringeo.md  → ref `farmacos/inhibidores-de-la-bomba-de-protones-en-el-reflujo-laringofaringeo/`  → cat `pruebas-tratamientos-farmacos`  (Inhibidores de la bomba de protones en el reflujo laringofaríngeo)
+- src/es/novedades/03-farmacos-biologicos-en-la-poliposis-nasal.md  → ref `novedades/farmacos-biologicos-en-la-poliposis-nasal/`  → cat `guias-historia`  (Fármacos biológicos en la poliposis nasal)
+- src/es/historia/11-la-orl-en-espana.md  → ref `historia/la-orl-en-espana/`  → cat `guias-historia`  (La ORL en España)
+- src/es/personajes/19-theodor-billroth-y-la-primera-laringectomia.md  → ref `personajes/theodor-billroth-y-la-primera-laringectomia/`  → cat `guias-historia`  (Theodor Billroth y la primera laringectomía)
+- src/es/preguntas-frecuentes/15-puede-mi-hijo-nadar-con-drenajes-en-los-oidos.md  → ref `preguntas-frecuentes/puede-mi-hijo-nadar-con-drenajes-en-los-oidos/`  → cat `guias-historia`  (¿Puede mi hijo nadar con drenajes en los oídos?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de audiología y logopedia (nivel `aud`, con la cat indicada para la ficha): audiometría, audífonos e implantes, cribado auditivo, rehabilitación vestibular, voz, deglución y logopedia, detección y criterios de derivación, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/orlpedia && python3 tools/examenes/parse.py tools/exam/out/lote1 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

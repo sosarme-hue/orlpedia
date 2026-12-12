@@ -1,0 +1,28 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 1 de Orlpedia (parte 4 de 4). Lee primero /home/user/orlpedia/tools/prompt-exam-orl.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/orlpedia/tools/exam/out/lote1/q4.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/oido-nariz-y-garganta/04-anatomia-de-la-nariz-y-los-senos-paranasales.md  → ref `oido-nariz-y-garganta/anatomia-de-la-nariz-y-los-senos-paranasales/`  → cat `urgencias-sintomas`  (Anatomía de la nariz y los senos paranasales)
+- src/es/sintomas/02-oir-menos.md  → ref `sintomas/oir-menos/`  → cat `urgencias-sintomas`  (Oír menos)
+- src/es/sintomas/22-mal-aliento-de-origen-orl.md  → ref `sintomas/mal-aliento-de-origen-orl/`  → cat `urgencias-sintomas`  (Mal aliento de origen ORL)
+- src/es/enfermedades/18-hipoacusia-neurosensorial.md  → ref `enfermedades/hipoacusia-neurosensorial/`  → cat `oido`  (Hipoacusia neurosensorial)
+- src/es/enfermedades/38-fistula-perilinfatica.md  → ref `enfermedades/fistula-perilinfatica/`  → cat `equilibrio`  (Fístula perilinfática)
+- src/es/enfermedades/58-rinitis-atrofica-y-sindrome-de-la-nariz-vacia.md  → ref `enfermedades/rinitis-atrofica-y-sindrome-de-la-nariz-vacia/`  → cat `nariz`  (Rinitis atrófica y síndrome de la nariz vacía)
+- src/es/enfermedades/78-discinesia-ciliar-primaria.md  → ref `enfermedades/discinesia-ciliar-primaria/`  → cat `nariz`  (Discinesia ciliar primaria)
+- src/es/enfermedades/98-nodulos-de-cuerdas-vocales.md  → ref `enfermedades/nodulos-de-cuerdas-vocales/`  → cat `garganta-voz`  (Nódulos de cuerdas vocales)
+- src/es/enfermedades/118-crup.md  → ref `enfermedades/crup/`  → cat `cabeza-cuello`  (Crup)
+- src/es/enfermedades/138-ronquido-simple.md  → ref `enfermedades/ronquido-simple/`  → cat `cabeza-cuello`  (Ronquido simple)
+- src/es/audiologia/02-cribado-auditivo-neonatal.md  → ref `audiologia/cribado-auditivo-neonatal/`  → cat `audiologia`  (Cribado auditivo neonatal)
+- src/es/pruebas/01-otoscopia-y-otomicroscopia.md  → ref `pruebas/otoscopia-y-otomicroscopia/`  → cat `pruebas-tratamientos-farmacos`  (Otoscopia y otomicroscopia)
+- src/es/pruebas/21-analisis-acustico-y-perceptivo-de-la-voz.md  → ref `pruebas/analisis-acustico-y-perceptivo-de-la-voz/`  → cat `pruebas-tratamientos-farmacos`  (Análisis acústico y perceptivo de la voz)
+- src/es/tratamientos/11-otoplastia.md  → ref `tratamientos/otoplastia/`  → cat `pruebas-tratamientos-farmacos`  (Otoplastia)
+- src/es/tratamientos/31-cirugia-transoral-robotica-y-laser.md  → ref `tratamientos/cirugia-transoral-robotica-y-laser/`  → cat `pruebas-tratamientos-farmacos`  (Cirugía transoral robótica y láser)
+- src/es/farmacos/13-farmacos-ototoxicos.md  → ref `farmacos/farmacos-ototoxicos/`  → cat `pruebas-tratamientos-farmacos`  (Fármacos ototóxicos)
+- src/es/novedades/04-implantes-cocleares-nuevas-indicaciones.md  → ref `novedades/implantes-cocleares-nuevas-indicaciones/`  → cat `guias-historia`  (Implantes cocleares: nuevas indicaciones)
+- src/es/historia/12-beethoven-goya-y-otros-sordos-celebres.md  → ref `historia/beethoven-goya-y-otros-sordos-celebres/`  → cat `guias-historia`  (Beethoven, Goya y otros sordos célebres)
+- src/es/personajes/20-pedro-ponce-de-leon.md  → ref `personajes/pedro-ponce-de-leon/`  → cat `guias-historia`  (Pedro Ponce de León)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de audiología y logopedia (nivel `aud`, con la cat indicada para la ficha): audiometría, audífonos e implantes, cribado auditivo, rehabilitación vestibular, voz, deglución y logopedia, detección y criterios de derivación, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/orlpedia && python3 tools/examenes/parse.py tools/exam/out/lote1 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

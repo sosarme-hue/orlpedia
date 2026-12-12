@@ -1,0 +1,28 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 5 de Orlpedia (parte 4 de 4). Lee primero /home/user/orlpedia/tools/prompt-exam-orl.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/orlpedia/tools/exam/out/lote5/q4.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/oido-nariz-y-garganta/20-el-oido-la-nariz-y-la-garganta-en-las-personas-mayores.md  → ref `oido-nariz-y-garganta/el-oido-la-nariz-y-la-garganta-en-las-personas-mayores/`  → cat `urgencias-sintomas`  (El oído, la nariz y la garganta en las personas mayores)
+- src/es/sintomas/18-sensacion-de-nudo-en-la-garganta.md  → ref `sintomas/sensacion-de-nudo-en-la-garganta/`  → cat `urgencias-sintomas`  (Sensación de nudo en la garganta)
+- src/es/enfermedades/14-disfuncion-de-la-trompa-de-eustaquio.md  → ref `enfermedades/disfuncion-de-la-trompa-de-eustaquio/`  → cat `oido`  (Disfunción de la trompa de Eustaquio)
+- src/es/enfermedades/34-vestibulopatia-bilateral.md  → ref `enfermedades/vestibulopatia-bilateral/`  → cat `equilibrio`  (Vestibulopatía bilateral)
+- src/es/enfermedades/54-hipertrofia-de-cornetes.md  → ref `enfermedades/hipertrofia-de-cornetes/`  → cat `nariz`  (Hipertrofia de cornetes)
+- src/es/enfermedades/74-cuerpo-extrano-nasal.md  → ref `enfermedades/cuerpo-extrano-nasal/`  → cat `nariz`  (Cuerpo extraño nasal)
+- src/es/enfermedades/94-disfonia.md  → ref `enfermedades/disfonia/`  → cat `garganta-voz`  (Disfonía)
+- src/es/enfermedades/114-obstruccion-laringea-inducible.md  → ref `enfermedades/obstruccion-laringea-inducible/`  → cat `garganta-voz`  (Obstrucción laríngea inducible)
+- src/es/enfermedades/134-sialadenitis-y-parotiditis.md  → ref `enfermedades/sialadenitis-y-parotiditis/`  → cat `cabeza-cuello`  (Sialadenitis y parotiditis)
+- src/es/urgencias/13-paralisis-facial-aguda.md  → ref `urgencias/paralisis-facial-aguda/`  → cat `urgencias-sintomas`  (Parálisis facial aguda)
+- src/es/audiologia/18-voz-tras-la-laringectomia.md  → ref `audiologia/voz-tras-la-laringectomia/`  → cat `audiologia`  (Voz tras la laringectomía)
+- src/es/pruebas/17-rinomanometria-y-rinometria-acustica.md  → ref `pruebas/rinomanometria-y-rinometria-acustica/`  → cat `pruebas-tratamientos-farmacos`  (Rinomanometría y rinometría acústica)
+- src/es/tratamientos/07-maniobras-de-reposicionamiento-de-particulas.md  → ref `tratamientos/maniobras-de-reposicionamiento-de-particulas/`  → cat `pruebas-tratamientos-farmacos`  (Maniobras de reposicionamiento de partículas (Epley y otras))
+- src/es/tratamientos/27-laser-en-orl.md  → ref `tratamientos/laser-en-orl/`  → cat `pruebas-tratamientos-farmacos`  (Láser en ORL)
+- src/es/farmacos/09-sedantes-vestibulares-y-antiemeticos.md  → ref `farmacos/sedantes-vestibulares-y-antiemeticos/`  → cat `pruebas-tratamientos-farmacos`  (Sedantes vestibulares y antieméticos)
+- src/es/guias/13-guias-de-apnea-obstructiva-del-sueno.md  → ref `guias/guias-de-apnea-obstructiva-del-sueno/`  → cat `guias-historia`  (Guías de apnea obstructiva del sueño)
+- src/es/historia/08-historia-de-la-cirugia-endoscopica-nasosinusal.md  → ref `historia/historia-de-la-cirugia-endoscopica-nasosinusal/`  → cat `guias-historia`  (Historia de la cirugía endoscópica nasosinusal)
+- src/es/personajes/16-ingeborg-y-erwin-hochmair.md  → ref `personajes/ingeborg-y-erwin-hochmair/`  → cat `guias-historia`  (Ingeborg y Erwin Hochmair)
+- src/es/preguntas-frecuentes/12-recuperare-el-olfato.md  → ref `preguntas-frecuentes/recuperare-el-olfato/`  → cat `guias-historia`  (¿Recuperaré el olfato?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de audiología y logopedia (nivel `aud`, con la cat indicada para la ficha): audiometría, audífonos e implantes, cribado auditivo, rehabilitación vestibular, voz, deglución y logopedia, detección y criterios de derivación, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/orlpedia && python3 tools/examenes/parse.py tools/exam/out/lote5 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

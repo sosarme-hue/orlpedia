@@ -1,0 +1,29 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 1 de Orlpedia (parte 1 de 4). Lee primero /home/user/orlpedia/tools/prompt-exam-orl.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/orlpedia/tools/exam/out/lote1/q1.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/oido-nariz-y-garganta/01-anatomia-del-oido.md  → ref `oido-nariz-y-garganta/anatomia-del-oido/`  → cat `urgencias-sintomas`  (Anatomía del oído)
+- src/es/oido-nariz-y-garganta/21-viajar-en-avion-bucear-y-oidos.md  → ref `oido-nariz-y-garganta/viajar-en-avion-bucear-y-oidos/`  → cat `urgencias-sintomas`  (Viajar en avión, bucear y oídos)
+- src/es/sintomas/19-bulto-en-el-cuello.md  → ref `sintomas/bulto-en-el-cuello/`  → cat `urgencias-sintomas`  (Bulto en el cuello)
+- src/es/enfermedades/15-trompa-de-eustaquio-abierta.md  → ref `enfermedades/trompa-de-eustaquio-abierta/`  → cat `oido`  (Trompa de Eustaquio abierta (patulosa))
+- src/es/enfermedades/35-mareo-postural-perceptivo-persistente.md  → ref `enfermedades/mareo-postural-perceptivo-persistente/`  → cat `equilibrio`  (Mareo postural perceptivo persistente)
+- src/es/enfermedades/55-colapso-de-la-valvula-nasal.md  → ref `enfermedades/colapso-de-la-valvula-nasal/`  → cat `nariz`  (Colapso de la válvula nasal)
+- src/es/enfermedades/75-papiloma-invertido.md  → ref `enfermedades/papiloma-invertido/`  → cat `nariz`  (Papiloma invertido)
+- src/es/enfermedades/95-laringitis-aguda.md  → ref `enfermedades/laringitis-aguda/`  → cat `garganta-voz`  (Laringitis aguda)
+- src/es/enfermedades/115-tos-cronica-refractaria-y-laringe.md  → ref `enfermedades/tos-cronica-refractaria-y-laringe/`  → cat `garganta-voz`  (Tos crónica refractaria y laringe)
+- src/es/enfermedades/135-nodulo-tiroideo-y-cirugia-del-tiroides.md  → ref `enfermedades/nodulo-tiroideo-y-cirugia-del-tiroides/`  → cat `cabeza-cuello`  (Nódulo tiroideo y cirugía del tiroides)
+- src/es/urgencias/14-emergencias-en-el-paciente-traqueostomizado.md  → ref `urgencias/emergencias-en-el-paciente-traqueostomizado/`  → cat `urgencias-sintomas`  (Emergencias en el paciente traqueostomizado)
+- src/es/audiologia/19-rehabilitacion-de-la-deglucion.md  → ref `audiologia/rehabilitacion-de-la-deglucion/`  → cat `audiologia`  (Rehabilitación de la deglución)
+- src/es/pruebas/18-pruebas-de-alergia-en-rinitis.md  → ref `pruebas/pruebas-de-alergia-en-rinitis/`  → cat `pruebas-tratamientos-farmacos`  (Pruebas de alergia en rinitis)
+- src/es/tratamientos/08-tratamientos-intratimpanicos.md  → ref `tratamientos/tratamientos-intratimpanicos/`  → cat `pruebas-tratamientos-farmacos`  (Tratamientos intratimpánicos)
+- src/es/tratamientos/28-cpap-y-dispositivos-de-avance-mandibular.md  → ref `tratamientos/cpap-y-dispositivos-de-avance-mandibular/`  → cat `pruebas-tratamientos-farmacos`  (CPAP y dispositivos de avance mandibular)
+- src/es/farmacos/10-betahistina-y-diureticos-en-la-enfermedad-de-meniere.md  → ref `farmacos/betahistina-y-diureticos-en-la-enfermedad-de-meniere/`  → cat `pruebas-tratamientos-farmacos`  (Betahistina y diuréticos en la enfermedad de Ménière)
+- src/es/novedades/01-terapia-genica-para-la-sordera.md  → ref `novedades/terapia-genica-para-la-sordera/`  → cat `guias-historia`  (Terapia génica para la sordera (OTOF))
+- src/es/historia/09-historia-de-la-laringectomia-y-la-voz-sin-laringe.md  → ref `historia/historia-de-la-laringectomia-y-la-voz-sin-laringe/`  → cat `guias-historia`  (Historia de la laringectomía y la voz sin laringe)
+- src/es/personajes/17-walter-messerklinger.md  → ref `personajes/walter-messerklinger/`  → cat `guias-historia`  (Walter Messerklinger)
+- src/es/preguntas-frecuentes/13-es-peligroso-roncar.md  → ref `preguntas-frecuentes/es-peligroso-roncar/`  → cat `guias-historia`  (¿Es peligroso roncar?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de audiología y logopedia (nivel `aud`, con la cat indicada para la ficha): audiometría, audífonos e implantes, cribado auditivo, rehabilitación vestibular, voz, deglución y logopedia, detección y criterios de derivación, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/orlpedia && python3 tools/examenes/parse.py tools/exam/out/lote1 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

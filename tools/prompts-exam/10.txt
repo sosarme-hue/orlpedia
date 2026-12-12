@@ -1,0 +1,28 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 3 de Orlpedia (parte 2 de 4). Lee primero /home/user/orlpedia/tools/prompt-exam-orl.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/orlpedia/tools/exam/out/lote3/q2.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/oido-nariz-y-garganta/10-el-cuello-ganglios-glandulas-y-estructuras.md  → ref `oido-nariz-y-garganta/el-cuello-ganglios-glandulas-y-estructuras/`  → cat `urgencias-sintomas`  (El cuello: ganglios, glándulas y estructuras)
+- src/es/sintomas/08-molestia-por-los-ruidos.md  → ref `sintomas/molestia-por-los-ruidos/`  → cat `urgencias-sintomas`  (Molestia por los ruidos)
+- src/es/enfermedades/04-otomicosis.md  → ref `enfermedades/otomicosis/`  → cat `oido`  (Otomicosis)
+- src/es/enfermedades/24-acufenos.md  → ref `enfermedades/acufenos/`  → cat `oido`  (Acúfenos)
+- src/es/enfermedades/44-paralisis-facial-periferica.md  → ref `enfermedades/paralisis-facial-periferica/`  → cat `equilibrio`  (Parálisis facial periférica (de Bell))
+- src/es/enfermedades/64-sinusitis-fungica.md  → ref `enfermedades/sinusitis-fungica/`  → cat `nariz`  (Sinusitis fúngica)
+- src/es/enfermedades/84-amigdalitis-estreptococica.md  → ref `enfermedades/amigdalitis-estreptococica/`  → cat `garganta-voz`  (Amigdalitis estreptocócica)
+- src/es/enfermedades/104-distonia-laringea.md  → ref `enfermedades/distonia-laringea/`  → cat `garganta-voz`  (Distonía laríngea (disfonía espasmódica))
+- src/es/enfermedades/124-malformaciones-vasculares-y-hemangiomas-de-cabeza-y-cuello.md  → ref `enfermedades/malformaciones-vasculares-y-hemangiomas-de-cabeza-y-cuello/`  → cat `cabeza-cuello`  (Malformaciones vasculares y hemangiomas de cabeza y cuello)
+- src/es/urgencias/03-cuerpo-extrano-en-el-oido.md  → ref `urgencias/cuerpo-extrano-en-el-oido/`  → cat `urgencias-sintomas`  (Cuerpo extraño en el oído)
+- src/es/audiologia/08-implante-coclear-en-adultos.md  → ref `audiologia/implante-coclear-en-adultos/`  → cat `audiologia`  (Implante coclear en adultos)
+- src/es/pruebas/07-potenciales-evocados-auditivos-de-tronco.md  → ref `pruebas/potenciales-evocados-auditivos-de-tronco/`  → cat `pruebas-tratamientos-farmacos`  (Potenciales evocados auditivos de tronco)
+- src/es/pruebas/27-somnoendoscopia.md  → ref `pruebas/somnoendoscopia/`  → cat `pruebas-tratamientos-farmacos`  (Somnoendoscopia (DISE))
+- src/es/tratamientos/17-tratamiento-de-la-epistaxis-taponamiento-cauterizacion-y-ligadura.md  → ref `tratamientos/tratamiento-de-la-epistaxis-taponamiento-cauterizacion-y-ligadura/`  → cat `pruebas-tratamientos-farmacos`  (Tratamiento de la epistaxis: taponamiento, cauterización y ligadura)
+- src/es/tratamientos/37-reconstruccion-con-colgajos-en-cabeza-y-cuello.md  → ref `tratamientos/reconstruccion-con-colgajos-en-cabeza-y-cuello/`  → cat `pruebas-tratamientos-farmacos`  (Reconstrucción con colgajos en cabeza y cuello)
+- src/es/guias/03-epos-2020-rinosinusitis-y-polipos-nasales.md  → ref `guias/epos-2020-rinosinusitis-y-polipos-nasales/`  → cat `guias-historia`  (EPOS 2020: rinosinusitis y pólipos nasales)
+- src/es/novedades/10-estimulacion-del-hipogloso-y-nuevos-farmacos-para-la-apnea.md  → ref `novedades/estimulacion-del-hipogloso-y-nuevos-farmacos-para-la-apnea/`  → cat `guias-historia`  (Estimulación del hipogloso y nuevos fármacos para la apnea)
+- src/es/personajes/06-robert-barany.md  → ref `personajes/robert-barany/`  → cat `guias-historia`  (Robert Bárány)
+- src/es/preguntas-frecuentes/02-los-auriculares-danan-el-oido.md  → ref `preguntas-frecuentes/los-auriculares-danan-el-oido/`  → cat `guias-historia`  (¿Los auriculares dañan el oído?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de audiología y logopedia (nivel `aud`, con la cat indicada para la ficha): audiometría, audífonos e implantes, cribado auditivo, rehabilitación vestibular, voz, deglución y logopedia, detección y criterios de derivación, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/orlpedia && python3 tools/examenes/parse.py tools/exam/out/lote3 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

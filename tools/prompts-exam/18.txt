@@ -1,0 +1,28 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 5 de Orlpedia (parte 2 de 4). Lee primero /home/user/orlpedia/tools/prompt-exam-orl.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/orlpedia/tools/exam/out/lote5/q2.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/oido-nariz-y-garganta/18-vacunas-y-enfermedades-orl.md  → ref `oido-nariz-y-garganta/vacunas-y-enfermedades-orl/`  → cat `urgencias-sintomas`  (Vacunas y enfermedades ORL)
+- src/es/sintomas/16-ronquera.md  → ref `sintomas/ronquera/`  → cat `urgencias-sintomas`  (Ronquera)
+- src/es/enfermedades/12-otosclerosis.md  → ref `enfermedades/otosclerosis/`  → cat `oido`  (Otosclerosis)
+- src/es/enfermedades/32-laberintitis.md  → ref `enfermedades/laberintitis/`  → cat `equilibrio`  (Laberintitis)
+- src/es/enfermedades/52-resfriado-comun.md  → ref `enfermedades/resfriado-comun/`  → cat `nariz`  (Resfriado común)
+- src/es/enfermedades/72-fractura-nasal.md  → ref `enfermedades/fractura-nasal/`  → cat `nariz`  (Fractura nasal)
+- src/es/enfermedades/92-globo-faringeo.md  → ref `enfermedades/globo-faringeo/`  → cat `garganta-voz`  (Globo faríngeo)
+- src/es/enfermedades/112-estenosis-subglotica-y-laringotraqueal.md  → ref `enfermedades/estenosis-subglotica-y-laringotraqueal/`  → cat `garganta-voz`  (Estenosis subglótica y laringotraqueal)
+- src/es/enfermedades/132-tumores-de-las-glandulas-salivales.md  → ref `enfermedades/tumores-de-las-glandulas-salivales/`  → cat `cabeza-cuello`  (Tumores de las glándulas salivales)
+- src/es/urgencias/11-infecciones-profundas-del-cuello.md  → ref `urgencias/infecciones-profundas-del-cuello/`  → cat `urgencias-sintomas`  (Infecciones profundas del cuello)
+- src/es/audiologia/16-logopedia-que-hace-y-cuando.md  → ref `audiologia/logopedia-que-hace-y-cuando/`  → cat `audiologia`  (Logopedia: qué hace y cuándo)
+- src/es/pruebas/15-endoscopia-nasal.md  → ref `pruebas/endoscopia-nasal/`  → cat `pruebas-tratamientos-farmacos`  (Endoscopia nasal)
+- src/es/tratamientos/05-estapedectomia-y-estapedotomia.md  → ref `tratamientos/estapedectomia-y-estapedotomia/`  → cat `pruebas-tratamientos-farmacos`  (Estapedectomía y estapedotomía)
+- src/es/tratamientos/25-traqueotomia-y-cuidados-de-la-traqueostomia.md  → ref `tratamientos/traqueotomia-y-cuidados-de-la-traqueostomia/`  → cat `pruebas-tratamientos-farmacos`  (Traqueotomía y cuidados de la traqueostomía)
+- src/es/farmacos/07-corticoides-sistemicos-en-orl.md  → ref `farmacos/corticoides-sistemicos-en-orl/`  → cat `pruebas-tratamientos-farmacos`  (Corticoides sistémicos en ORL)
+- src/es/guias/11-guias-de-cancer-de-cabeza-y-cuello-nccn-esmo-y-nice.md  → ref `guias/guias-de-cancer-de-cabeza-y-cuello-nccn-esmo-y-nice/`  → cat `guias-historia`  (Guías de cáncer de cabeza y cuello: NCCN, ESMO y NICE)
+- src/es/historia/06-historia-de-la-cirugia-del-oido-y-el-microscopio-quirurgico.md  → ref `historia/historia-de-la-cirugia-del-oido-y-el-microscopio-quirurgico/`  → cat `guias-historia`  (Historia de la cirugía del oído y el microscopio quirúrgico)
+- src/es/personajes/14-william-house.md  → ref `personajes/william-house/`  → cat `guias-historia`  (William House)
+- src/es/preguntas-frecuentes/10-los-audifonos-funcionan-para-todos.md  → ref `preguntas-frecuentes/los-audifonos-funcionan-para-todos/`  → cat `guias-historia`  (¿Los audífonos funcionan para todos?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de audiología y logopedia (nivel `aud`, con la cat indicada para la ficha): audiometría, audífonos e implantes, cribado auditivo, rehabilitación vestibular, voz, deglución y logopedia, detección y criterios de derivación, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/orlpedia && python3 tools/examenes/parse.py tools/exam/out/lote5 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

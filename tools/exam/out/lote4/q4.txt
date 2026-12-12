@@ -1,0 +1,699 @@
+@urgencias-sintomas|aud|oido-nariz-y-garganta/cuidado-de-la-voz/|tracto vocal semiocluido
+Q: Una cantante de 29 años pregunta a su logopeda por un ejercicio de calentamiento que consiste en fonar a través de una pajita. ¿Por qué estos ejercicios de tracto vocal semiocluido reducen el esfuerzo vocal?
+= Aumentan la presión por encima de las cuerdas, que vibran con menos impacto
+- Disminuyen la presión subglótica y obligan a hablar con voz susurrada
+- Relajan el músculo cricofaríngeo y mejoran el apoyo respiratorio
+- Secan la mucosa de la cuerda y reducen así su masa vibrante
+X: Al estrechar la salida del aire aumenta la presión por encima de las cuerdas, que vibran con menos impacto y menos esfuerzo. No tienen nada que ver con el cricofaríngeo, y una mucosa seca exige más presión para vibrar, no menos.
+q: A 29-year-old singer asks her speech and language therapist about a warm-up exercise that involves phonating through a straw. Why do these semi-occluded vocal tract exercises reduce vocal effort?
+= They raise the pressure above the vocal folds, which vibrate with less impact
+- They lower subglottic pressure and force the person to speak in a whisper
+- They relax the cricopharyngeus muscle and improve breath support
+- They dry the vocal fold mucosa and so reduce its vibrating mass
+x: Narrowing the air outlet raises the pressure above the vocal folds, which then vibrate with less impact and effort. The exercises have nothing to do with the cricopharyngeus, and a dry mucosa needs more pressure to vibrate, not less.
+
+@urgencias-sintomas|aud|oido-nariz-y-garganta/cuidado-de-la-voz/|efecto Lombard
+Q: ¿Qué medida de higiene vocal se recomienda a un docente para evitar el efecto Lombard en un aula ruidosa?
+= Esperar al silencio, acercarse a quien escucha y usar señales no verbales
+- Hablar en susurro forzado durante las horas de clase más ruidosas
+- Tomar caramelos mentolados o anestésicos antes de cada clase
+- Subir el tono de voz por encima del habitual para hacerse oír
+X: El efecto Lombard consiste en subir la voz sin darse cuenta cuando hay ruido de fondo; se evita controlando el ruido, acercándose y usando señales no verbales. El susurro forzado aprieta la laringe y los caramelos anestésicos ocultan el cansancio.
+q: Which vocal hygiene measure is recommended to a teacher to avoid the Lombard effect in a noisy classroom?
+= Waiting for silence, moving closer to the listener and using non-verbal signals
+- Speaking in a forced whisper during the noisiest lessons
+- Taking menthol or anaesthetic lozenges before each lesson
+- Raising the pitch of the voice above the usual one to be heard
+x: The Lombard effect is raising the voice unawares against background noise; it is avoided by controlling noise, moving closer and using non-verbal signals. A forced whisper squeezes the larynx and anaesthetic lozenges mask fatigue.
+
+@urgencias-sintomas|est|oido-nariz-y-garganta/cuidado-de-la-voz/|Vía rápida de sospecha de cáncer
+Q: Hombre de 58 años, fumador, con ronquera de 4 semanas sin otros síntomas. Según la ficha y NICE NG12, ¿qué actitud corresponde desde atención primaria?
+= Derivación por vía rápida de sospecha de cáncer para ver la laringe
+- Pauta de antibiótico y corticoide oral y reevaluación en un mes
+- Tratamiento empírico antirreflujo durante ocho semanas
+- Reposo vocal absoluto y derivación solo si aparece disfagia
+X: La ronquera de más de 3 semanas en un fumador o mayor de 45 años se deriva por vía rápida de sospecha de cáncer. La guía desaconseja tratar a ciegas con antibióticos, corticoides o antirreflujo sin ver la laringe.
+q: A 58-year-old man who smokes has had hoarseness for 4 weeks with no other symptoms. According to the page and NICE NG12, what is the appropriate action from primary care?
+= Referral on the suspected cancer pathway for examination of the larynx
+- A course of antibiotics and oral corticosteroids, then review in a month
+- Empirical anti-reflux treatment for eight weeks
+- Absolute voice rest, referring only if dysphagia appears
+x: Hoarseness lasting more than 3 weeks in a smoker or someone over 45 is referred on the suspected cancer pathway. The guideline advises against treating blindly with antibiotics, steroids or anti-reflux drugs without seeing the larynx.
+
+@urgencias-sintomas|est|sintomas/goteo-posnasal/|Beta-2 transferrina
+Q: Mujer de 45 años que, semanas después de una cirugía endoscópica nasal, nota un líquido claro y acuoso que gotea por una sola fosa y aumenta al inclinarse. ¿Qué prueba confirma el origen del líquido?
+= Determinación de beta-2 transferrina en el líquido nasal
+- Pruebas cutáneas de alergia (prick) frente a neumoalérgenos
+- Cultivo bacteriano del exudado nasal
+- Índice de síntomas de reflujo (RSI)
+X: La rinorrea clara unilateral tras cirugía o traumatismo sugiere fístula de líquido cefalorraquídeo, y la beta-2 transferrina confirma que es LCR. Las pruebas de alergia orientan a rinitis alérgica, no a una fístula con riesgo de meningitis.
+q: A 45-year-old woman notices, weeks after endoscopic nasal surgery, a clear watery fluid dripping from one nostril only that increases on bending forward. Which test confirms the origin of the fluid?
+= Beta-2 transferrin assay of the nasal fluid
+- Allergy skin prick tests against aeroallergens
+- Bacterial culture of the nasal discharge
+- Reflux Symptom Index (RSI)
+x: Clear unilateral rhinorrhoea after surgery or trauma suggests a cerebrospinal fluid leak, and beta-2 transferrin confirms it is CSF. Allergy tests point to allergic rhinitis, not to a leak with a risk of meningitis.
+
+@urgencias-sintomas|est|sintomas/goteo-posnasal/|síndrome de tos de vías respiratorias altas
+Q: ¿Con qué nombre rebautizó la guía del ACCP (2006) el clásico «síndrome de goteo posnasal» como causa de tos crónica?
+= Síndrome de tos de vías respiratorias altas
+- Rinosinusitis crónica sin pólipos
+- Síndrome de hiperreactividad bronquial
+- Tos posvírica prolongada
+X: El ACCP lo llamó síndrome de tos de vías respiratorias altas porque no siempre hay goteo y el mecanismo incluye irritación e hipersensibilidad de la garganta. EPOS 2020 recuerda que el goteo aislado no basta para diagnosticar una rinosinusitis crónica.
+q: What name did the ACCP guideline (2006) give to the classic "postnasal drip syndrome" as a cause of chronic cough?
+= Upper airway cough syndrome
+- Chronic rhinosinusitis without polyps
+- Bronchial hyperreactivity syndrome
+- Prolonged post-viral cough
+x: The ACCP called it upper airway cough syndrome because drip is not always present and the mechanism includes throat irritation and hypersensitivity. EPOS 2020 points out that isolated drip is not enough to diagnose chronic rhinosinusitis.
+
+@urgencias-sintomas|aud|sintomas/goteo-posnasal/|sustituir el carraspeo
+Q: En una persona con goteo posnasal crónico, nariz sana y carraspeo constante, ¿qué aporta el logopeda?
+= Enseña técnicas para sustituir el carraspeo y controlar la tos
+- Realiza la endoscopia nasal para descartar pólipos
+- Pauta corticoides intranasales durante varias semanas
+- Indica la TC de senos paranasales si no hay mejoría
+X: El logopeda enseña a sustituir el carraspeo (tragar saliva, sorber agua, aclarar suavemente con aire) y la terapia conductual de supresión de la tos, con buena evidencia en la tos crónica refractaria. La endoscopia y la TC corresponden al médico.
+q: In a person with chronic postnasal drip, a normal nose and constant throat clearing, what does the speech and language therapist contribute?
+= Teaches techniques to replace throat clearing and control coughing
+- Performs nasal endoscopy to rule out polyps
+- Prescribes intranasal corticosteroids for several weeks
+- Requests a sinus CT scan if there is no improvement
+x: The therapist teaches how to replace throat clearing (swallowing, sipping water, gently clearing with air) and behavioural cough suppression therapy, with good evidence in refractory chronic cough. Endoscopy and CT are the doctor's role.
+
+@oido|est|enfermedades/perforacion-timpanica/|no estorbar la cicatrización
+Q: Varón de 22 años con dolor brusco e hipoacusia leve tras una bofetada; la otoscopia muestra una pequeña perforación de bordes irregulares, sin supuración ni vértigo. ¿Cuál es el manejo adecuado?
+= Mantener el oído seco, no introducir nada y revisar a las 4-8 semanas
+- Gotas con aminoglucósidos tres veces al día durante una semana
+- Irrigación del conducto para retirar los restos de sangre
+- Miringoplastia programada en el primer mes
+X: La mayoría de las perforaciones traumáticas se cierran solas y lo importante es no estorbar la cicatrización: oído seco, nada dentro y revisión a las 4-8 semanas. Las gotas con aminoglucósidos están contraindicadas y no se irriga un oído perforado.
+q: A 22-year-old man has sudden pain and mild hearing loss after a slap; otoscopy shows a small perforation with ragged edges, with no discharge or vertigo. What is the appropriate management?
+= Keep the ear dry, put nothing in it and review at 4-8 weeks
+- Aminoglycoside drops three times a day for a week
+- Irrigation of the canal to remove the blood clots
+- Myringoplasty scheduled within the first month
+x: Most traumatic perforations close on their own, and the key is not to hinder healing: dry ear, nothing inside and review at 4-8 weeks. Aminoglycoside drops are contraindicated and a perforated ear must not be irrigated.
+
+@oido|est|enfermedades/perforacion-timpanica/|gotas antibióticas de quinolona
+Q: Si una perforación timpánica traumática se contamina con agua sucia o empieza a supurar, ¿qué gotas están indicadas?
+= Gotas antibióticas de quinolona, no ototóxicas
+- Gotas con aminoglucósidos por su mayor espectro
+- Agua oxigenada diluida para limpiar el conducto
+- Gotas de aceite templado para ablandar las secreciones
+X: Se usan gotas de quinolona si hay supuración o contaminación; no deben usarse aminoglucósidos ni otras gotas potencialmente ototóxicas. El agua oxigenada y los remedios caseros están desaconsejados.
+q: If a traumatic tympanic membrane perforation is contaminated with dirty water or starts to discharge, which drops are indicated?
+= Quinolone antibiotic drops, which are not ototoxic
+- Aminoglycoside drops because of their broader spectrum
+- Diluted hydrogen peroxide to clean the canal
+- Warm oil drops to soften the secretions
+x: Quinolone drops are used if there is discharge or contamination; aminoglycosides and other potentially ototoxic drops must not be used. Hydrogen peroxide and home remedies are discouraged.
+
+@oido|est|enfermedades/perforacion-timpanica/|volumen muy aumentado
+Q: Ante una perforación timpánica muy pequeña difícil de ver con el otoscopio, ¿qué hallazgo timpanométrico confirma la comunicación entre conducto y oído medio?
+= Curva plana con volumen muy aumentado
+- Curva con pico desplazado a presiones negativas
+- Curva plana con volumen bajo
+- Curva normal con reflejo estapedial ausente
+X: Una curva plana con volumen muy aumentado indica que el aparato mide el conducto más el oído medio, lo que confirma la perforación. La curva plana con volumen bajo es típica del derrame con tímpano íntegro.
+q: When a very small tympanic membrane perforation is hard to see on otoscopy, which tympanometric finding confirms communication between the ear canal and the middle ear?
+= A flat trace with a greatly increased volume
+- A trace with its peak shifted to negative pressures
+- A flat trace with a low volume
+- A normal trace with an absent stapedial reflex
+x: A flat trace with a greatly increased volume means the device is measuring the canal plus the middle ear, which confirms the perforation. A flat trace with a low volume is typical of an effusion behind an intact drum.
+
+@equilibrio|est|enfermedades/enfermedad-de-meniere/|20 minutos a 12 horas
+Q: Según los criterios de la Bárány Society (2015), ¿cuánto deben durar las crisis espontáneas de vértigo para el diagnóstico de enfermedad de Ménière definida?
+= De 20 minutos a 12 horas
+- De unos segundos a 1 minuto
+- De 5 minutos a 72 horas
+- De varios días a 2 semanas
+X: La enfermedad de Ménière definida exige dos o más crisis espontáneas de vértigo de 20 minutos a 12 horas. Las crisis de segundos con los cambios de postura orientan a VPPB, y el intervalo de 5 minutos a 72 horas corresponde a la migraña vestibular.
+q: According to the Bárány Society criteria (2015), how long must spontaneous vertigo attacks last for a diagnosis of definite Ménière's disease?
+= From 20 minutes to 12 hours
+- From a few seconds to 1 minute
+- From 5 minutes to 72 hours
+- From several days to 2 weeks
+x: Definite Ménière's disease requires two or more spontaneous vertigo attacks lasting 20 minutes to 12 hours. Attacks of seconds on changing position suggest BPPV, and the 5-minute to 72-hour range belongs to vestibular migraine.
+
+@equilibrio|est|enfermedades/enfermedad-de-meniere/|frecuencias graves a medias
+Q: Mujer de 48 años con crisis de vértigo de unas 3 horas, acúfeno grave y sensación de oído taponado en el oído derecho. ¿Qué hallazgo audiométrico exigen los criterios para la enfermedad de Ménière definida?
+= Hipoacusia neurosensorial de frecuencias graves a medias en el oído afectado
+- Hipoacusia de transmisión con diferencia aéreo-ósea en agudos
+- Caída neurosensorial aislada en 4000 Hz en ambos oídos
+- Audiometría normal con timpanometría plana en el oído afectado
+X: El criterio audiométrico es una hipoacusia neurosensorial de frecuencias graves a medias documentada en el oído afectado (al menos 30 dB peor en dos frecuencias contiguas por debajo de 2000 Hz). La muesca en 4000 Hz es propia del trauma acústico.
+q: A 48-year-old woman has vertigo attacks of about 3 hours with low-pitched tinnitus and aural fullness in the right ear. Which audiometric finding do the criteria require for definite Ménière's disease?
+= Low- to mid-frequency sensorineural hearing loss in the affected ear
+- Conductive hearing loss with a high-frequency air-bone gap
+- An isolated sensorineural notch at 4000 Hz in both ears
+- A normal audiogram with a flat tympanogram in the affected ear
+x: The audiometric criterion is documented low- to mid-frequency sensorineural loss in the affected ear (at least 30 dB worse at two contiguous frequencies below 2000 Hz). A 4000 Hz notch is typical of noise damage.
+
+@equilibrio|aud|enfermedades/enfermedad-de-meniere/|no para la crisis aguda
+Q: En un paciente con enfermedad de Ménière, ¿cuándo está indicada la rehabilitación vestibular?
+= Para la inestabilidad crónica entre crisis, sobre todo tras tratamientos ablativos
+- Durante la crisis aguda, para acortar el vértigo y los vómitos
+- Solo antes de la primera audiometría, para preparar el diagnóstico
+- Como sustituto de la adaptación de audífonos cuando hay hipoacusia
+X: La rehabilitación vestibular se indica para la inestabilidad crónica entre crisis, no para la crisis aguda, y sobre todo tras gentamicina o cirugía ablativa. En la crisis se usan sedantes vestibulares y antieméticos durante pocos días.
+q: In a patient with Ménière's disease, when is vestibular rehabilitation indicated?
+= For chronic unsteadiness between attacks, especially after ablative treatments
+- During the acute attack, to shorten the vertigo and vomiting
+- Only before the first audiogram, to prepare for diagnosis
+- As a substitute for hearing aid fitting when there is hearing loss
+x: Vestibular rehabilitation is indicated for chronic unsteadiness between attacks, not for the acute attack, and especially after gentamicin or ablative surgery. During an attack, vestibular sedatives and antiemetics are used for a few days.
+
+@nariz|est|enfermedades/rinitis-no-alergica/|2 semanas siguientes al parto
+Q: Embarazada de 30 semanas con obstrucción nasal y moqueo desde el segundo trimestre, sin alergias conocidas. ¿Qué cabe esperar de esta rinitis del embarazo?
+= Desaparece en las 2 semanas siguientes al parto
+- Suele cronificarse y evolucionar a pólipos nasales
+- Requiere descongestionantes orales hasta el parto
+- Indica una rinitis alérgica local que precisa inmunoterapia
+X: La rinitis del embarazo, sobre todo de la segunda mitad, desaparece en las 2 semanas siguientes al parto; mejora con lavados salinos y elevando el cabecero. Los descongestionantes orales deben evitarse en el embarazo.
+q: A woman 30 weeks pregnant has had nasal obstruction and rhinorrhoea since the second trimester, with no known allergies. What can be expected of this pregnancy rhinitis?
+= It resolves within 2 weeks after delivery
+- It usually becomes chronic and progresses to nasal polyps
+- It requires oral decongestants until delivery
+- It indicates local allergic rhinitis requiring immunotherapy
+x: Pregnancy rhinitis, mainly in the second half, resolves within 2 weeks after delivery; it improves with saline irrigation and raising the head of the bed. Oral decongestants should be avoided in pregnancy.
+
+@nariz|est|enfermedades/rinitis-no-alergica/|Reduce el moqueo, no la obstrucción
+Q: En la rinitis gustativa o del anciano, con moqueo acuoso predominante, ¿qué fármaco intranasal es especialmente útil y cuál es su limitación?
+= Bromuro de ipratropio: reduce el moqueo, pero no la obstrucción
+- Oximetazolina: reduce el moqueo, pero solo en uso continuado
+- Antihistamínico oral: reduce la obstrucción, pero no el moqueo
+- Capsaicina: reduce el picor, pero empeora el moqueo
+X: El ipratropio, anticolinérgico, reduce el moqueo acuoso pero no la obstrucción. Los antihistamínicos orales sirven poco en la rinitis no alérgica y la oximetazolina continuada causa rinitis medicamentosa.
+q: In gustatory rhinitis or rhinitis of the elderly, with predominant watery rhinorrhoea, which intranasal drug is particularly useful and what is its limitation?
+= Ipratropium bromide: it reduces rhinorrhoea but not obstruction
+- Oxymetazoline: it reduces rhinorrhoea, but only with continuous use
+- Oral antihistamine: it reduces obstruction but not rhinorrhoea
+- Capsaicin: it reduces itching but worsens rhinorrhoea
+x: Ipratropium, an anticholinergic, reduces watery rhinorrhoea but not obstruction. Oral antihistamines are of little use in non-allergic rhinitis and continuous oxymetazoline causes rhinitis medicamentosa.
+
+@nariz|est|enfermedades/epistaxis/|parte blanda de la nariz
+Q: ¿Cuál es la técnica correcta de primeros auxilios ante una epistaxis anterior?
+= Sentado e inclinado hacia delante, apretar la parte blanda de la nariz 10-15 minutos
+- Tumbado boca arriba con la cabeza hacia atrás y hielo en la frente
+- De pie, presionar el hueso nasal durante 2 minutos y soltar para comprobar
+- Introducir algodón profundo en la fosa y sonarse al cabo de 5 minutos
+X: Hay que sentarse, inclinarse hacia delante y apretar con firmeza la parte blanda de la nariz sin soltar 10-15 minutos, escupiendo la sangre. Echar la cabeza hacia atrás hace que la sangre se trague y puede provocar vómitos o atragantamiento.
+q: What is the correct first-aid technique for anterior epistaxis?
+= Sitting and leaning forward, pinch the soft part of the nose for 10-15 minutes
+- Lying flat with the head tilted back and ice on the forehead
+- Standing, press on the nasal bone for 2 minutes and release to check
+- Pack cotton wool deep into the nostril and blow the nose after 5 minutes
+x: The person should sit, lean forward and firmly pinch the soft part of the nose without letting go for 10-15 minutes, spitting out the blood. Tilting the head back makes blood be swallowed and may cause vomiting or choking.
+
+@nariz|est|enfermedades/epistaxis/|antes de suspender o revertir
+Q: Hombre de 76 años anticoagulado por fibrilación auricular, con epistaxis anterior estable que no amenaza la vida. Según la guía de la AAO-HNS (2020), ¿qué se hace primero?
+= Medidas locales (compresión, vasoconstrictor, cauterización o taponamiento) antes de tocar el anticoagulante
+- Suspender de inmediato el anticoagulante y revertir su efecto
+- Bajar la tensión arterial de forma brusca con antihipertensivos
+- Embolización urgente de la arteria esfenopalatina
+X: Salvo hemorragia que ponga en peligro la vida, se empieza por las medidas locales antes de suspender o revertir el anticoagulante, porque el riesgo de trombosis puede superar el beneficio. La tensión no se baja de forma brusca durante la epistaxis.
+q: A 76-year-old man on anticoagulation for atrial fibrillation has a stable, non-life-threatening anterior nosebleed. According to the AAO-HNS guideline (2020), what is done first?
+= Local measures (pressure, vasoconstrictor, cautery or packing) before changing the anticoagulant
+- Stop the anticoagulant immediately and reverse its effect
+- Lower the blood pressure abruptly with antihypertensives
+- Urgent embolisation of the sphenopalatine artery
+x: Unless the haemorrhage is life-threatening, local measures come first before stopping or reversing the anticoagulant, as the thrombotic risk may outweigh the benefit. Blood pressure is not lowered abruptly during epistaxis.
+
+@nariz|est|enfermedades/epistaxis/|descartar angiofibroma
+Q: Varón de 15 años con epistaxis repetidas siempre por la misma fosa y obstrucción nasal de ese lado. ¿Qué actitud es la adecuada?
+= Derivación preferente a ORL para descartar un angiofibroma nasofaríngeo juvenil
+- Cauterización con nitrato de plata en ambos lados del tabique
+- Tranquilizar: es la epistaxis idiopática típica de la adolescencia
+- Pomada emoliente y revisión solo si sangra más de seis meses
+X: Un varón adolescente con epistaxis unilateral y obstrucción nasal debe derivarse de forma preferente a ORL para descartar un angiofibroma. Además, nunca se cauterizan ambos lados del tabique en la misma sesión por riesgo de perforación.
+q: A 15-year-old boy has recurrent nosebleeds always from the same nostril, with nasal obstruction on that side. What is the appropriate action?
+= Priority ENT referral to rule out juvenile nasopharyngeal angiofibroma
+- Silver nitrate cautery on both sides of the septum
+- Reassurance: this is the typical idiopathic epistaxis of adolescence
+- Emollient ointment and review only if it bleeds for over six months
+x: An adolescent boy with unilateral epistaxis and nasal obstruction should be referred promptly to ENT to rule out angiofibroma. Moreover, both sides of the septum are never cauterised in the same session because of the risk of perforation.
+
+@garganta-voz|est|enfermedades/calculos-amigdalares/|favorecen resistencias
+Q: Joven de 24 años con mal aliento y «bolitas» blancas malolientes que expulsa al toser, sin fiebre ni dolor. Pide antibiótico. ¿Qué se le explica?
+= Los antibióticos no están recomendados: el alivio es transitorio y favorecen resistencias
+- Debe tomar un ciclo largo de antibiótico para eliminar la biopelícula
+- Necesita una amigdalectomía urgente para evitar que se malignice
+- Debe extraer cada cálculo con un palillo o unas pinzas a diario
+X: En el caseum los antibióticos dan un alivio pasajero, la biopelícula persiste y favorecen resistencias; la base es la higiene bucal y lingual. Los cálculos no se convierten en cáncer y los objetos punzantes lesionan la amígdala.
+q: A 24-year-old has bad breath and foul-smelling white "pellets" he coughs up, with no fever or pain. He asks for antibiotics. What is he told?
+= Antibiotics are not recommended: relief is temporary and they promote resistance
+- He should take a long course of antibiotics to clear the biofilm
+- He needs an urgent tonsillectomy to prevent malignant change
+- He should remove each stone daily with a toothpick or tweezers
+x: In tonsil stones antibiotics give only temporary relief, the biofilm persists and they promote resistance; the mainstay is oral and tongue hygiene. The stones do not become cancerous and sharp objects injure the tonsil.
+
+@garganta-voz|est|enfermedades/calculos-amigdalares/|Vía rápida de sospecha de cáncer
+Q: En un adulto que consulta por «cálculos amigdalares», ¿qué hallazgo obliga a derivar por vía rápida de sospecha de cáncer?
+= Amígdala asimétrica que crece, dura o ulcerada, con otalgia unilateral
+- Puntos blancos en las criptas de ambas amígdalas sin fiebre
+- Expulsión de bolitas malolientes al toser o al comer
+- Tonsilolitos calcificados como hallazgo casual en una TC dental
+X: La asimetría que crece, la induración, la úlcera, el sangrado, la otalgia unilateral persistente o el bulto cervical exigen vía rápida. Los puntos blancos bilaterales y los tonsilolitos casuales son benignos y no se derivan.
+q: In an adult presenting with "tonsil stones", which finding requires referral on the suspected cancer pathway?
+= An asymmetric enlarging tonsil that is hard or ulcerated, with unilateral earache
+- White spots in the crypts of both tonsils without fever
+- Coughing up foul-smelling pellets or bringing them up when eating
+- Calcified tonsilloliths found incidentally on a dental CT scan
+x: An enlarging asymmetric tonsil, induration, ulceration, bleeding, persistent unilateral earache or a neck lump require the suspected cancer pathway. Bilateral white spots and incidental tonsilloliths are benign and are not referred.
+
+@garganta-voz|est|enfermedades/diverticulo-de-zenker/|triángulo de Killian
+Q: ¿Por qué zona anatómica se hernia la mucosa en el divertículo de Zenker?
+= Por el triángulo de Killian, en la pared posterior, justo encima del cricofaríngeo
+- Por la pared lateral del esófago, por debajo del cricofaríngeo
+- Por el esófago distal, justo por encima del cardias
+- Por la membrana tirohioidea, en la cara anterior del cuello
+X: El Zenker es un pseudodivertículo de pulsión que sale por el triángulo de Killian, entre el tirofaríngeo y el cricofaríngeo. El divertículo lateral por debajo del cricofaríngeo es el de Killian-Jamieson.
+q: Through which anatomical area does the mucosa herniate in Zenker's diverticulum?
+= Through Killian's triangle, in the posterior wall just above the cricopharyngeus
+- Through the lateral oesophageal wall, below the cricopharyngeus
+- Through the distal oesophagus, just above the cardia
+- Through the thyrohyoid membrane, in the front of the neck
+x: Zenker's is a pulsion pseudodiverticulum that emerges through Killian's triangle, between the thyropharyngeus and the cricopharyngeus. The lateral diverticulum below the cricopharyngeus is the Killian-Jamieson diverticulum.
+
+@garganta-voz|est|enfermedades/diverticulo-de-zenker/|Esofagograma con bario
+Q: Varón de 78 años con disfagia alta progresiva, regurgitación nocturna de comida sin digerir que deja restos en la almohada y halitosis intensa. ¿Cuál es la prueba de referencia para el diagnóstico?
+= Esofagograma con bario
+- Manometría esofágica de alta resolución
+- pH-metría de 24 horas
+- Ecografía cervical de tiroides
+X: El cuadro sugiere un divertículo de Zenker y el esofagograma con bario es la prueba de referencia: muestra la bolsa, su tamaño y su relación con el esófago. La manometría es opcional y la pH-metría estudia el reflujo ácido.
+q: A 78-year-old man has progressive high dysphagia, nocturnal regurgitation of undigested food that leaves remains on the pillow, and severe halitosis. What is the reference test for diagnosis?
+= Barium swallow
+- High-resolution oesophageal manometry
+- 24-hour pH monitoring
+- Thyroid ultrasound of the neck
+x: The picture suggests Zenker's diverticulum, and the barium swallow is the reference test: it shows the pouch, its size and its relation to the oesophagus. Manometry is optional and pH monitoring studies acid reflux.
+
+@garganta-voz|est|enfermedades/diverticulo-de-zenker/|puede entrar en el divertículo
+Q: ¿Qué precaución debe tomarse al hacer una endoscopia digestiva alta en un paciente con divertículo de Zenker?
+= El endoscopio puede entrar en el divertículo y perforarlo
+- La sedación está contraindicada por riesgo de aspiración
+- Debe hacerse siempre con el paciente en ayunas de 48 horas
+- Hay que evitar biopsiar cualquier lesión dentro de la bolsa
+X: La endoscopia descarta lesiones esofágicas o una neoplasia dentro de la bolsa, pero debe hacerse con precaución porque el endoscopio puede entrar en el divertículo y perforarlo. Biopsiar una lesión sospechosa es precisamente uno de sus objetivos.
+q: What precaution should be taken when performing upper GI endoscopy in a patient with Zenker's diverticulum?
+= The endoscope may enter the diverticulum and perforate it
+- Sedation is contraindicated because of the risk of aspiration
+- It must always be done after a 48-hour fast
+- Biopsy of any lesion inside the pouch must be avoided
+x: Endoscopy rules out oesophageal lesions or a neoplasm inside the pouch, but it must be done with care because the endoscope may enter the diverticulum and perforate it. Biopsy of a suspicious lesion is precisely one of its aims.
+
+@cabeza-cuello|est|enfermedades/cancer-de-hipofaringe/|seno piriforme
+Q: ¿En qué subregión de la hipofaringe empieza la mayoría de los carcinomas epidermoides de hipofaringe en Europa?
+= Seno piriforme
+- Pared posterior
+- Región retrocricoidea
+- Vallécula
+X: Más del 95 % son carcinomas epidermoides y la mayoría empiezan en el seno piriforme (65-75 % en Europa). La región retrocricoidea se asoció históricamente al síndrome de Plummer-Vinson en mujeres.
+q: In which subsite of the hypopharynx do most hypopharyngeal squamous cell carcinomas arise in Europe?
+= Piriform sinus
+- Posterior pharyngeal wall
+- Postcricoid region
+- Vallecula
+x: Over 95% are squamous cell carcinomas and most arise in the piriform sinus (65-75% in Europe). The postcricoid region was historically linked to Plummer-Vinson syndrome in women.
+
+@cabeza-cuello|est|enfermedades/cancer-de-hipofaringe/|rama de Arnold
+Q: Hombre de 63 años, fumador y bebedor, con otalgia derecha de 6 semanas, otoscopia normal y molestia al tragar siempre del mismo lado. ¿Qué explica la otalgia y qué se debe hacer?
+= Otalgia referida por el nervio vago; derivar por vía rápida a ORL
+- Otitis externa incipiente; gotas antibióticas y revisión
+- Disfunción tubárica; descongestionantes y maniobras de Valsalva
+- Reflujo laringofaríngeo; inhibidores de la bomba durante dos meses
+X: En el cáncer de hipofaringe la otalgia es referida a través del nervio vago (rama de Arnold), con un oído normal. Disfagia u otalgia unilateral de más de 3 semanas en fumador o bebedor exige vía rápida; no se deben repetir gotas ni atribuirla al reflujo sin laringoscopia.
+q: A 63-year-old man who smokes and drinks has had right earache for 6 weeks, normal otoscopy and discomfort on swallowing always on the same side. What explains the earache and what should be done?
+= Referred otalgia via the vagus nerve; refer urgently to ENT on the cancer pathway
+- Early otitis externa; antibiotic drops and review
+- Eustachian tube dysfunction; decongestants and Valsalva manoeuvres
+- Laryngopharyngeal reflux; proton pump inhibitors for two months
+x: In hypopharyngeal cancer the earache is referred via the vagus nerve (Arnold's branch), with a normal ear. Unilateral dysphagia or earache for over 3 weeks in a smoker or drinker requires the suspected cancer pathway; drops should not be repeated, nor the symptom blamed on reflux without laryngoscopy.
+
+@cabeza-cuello|aud|enfermedades/cancer-de-hipofaringe/|reducen la dependencia de sonda
+Q: En un paciente con cáncer de hipofaringe que va a recibir radioterapia, ¿qué intervención del logopeda tiene un papel preventivo demostrado según la ficha?
+= Ejercicios de deglución antes y durante la radioterapia, que reducen la dependencia de sonda
+- Reposo absoluto de la deglución hasta terminar la radioterapia
+- Enseñar la voz esofágica antes de cualquier tratamiento
+- Esperar a que aparezca la estenosis para iniciar la terapia
+X: El logopeda trabaja ejercicios preventivos de deglución antes y durante la radioterapia, que reducen la dependencia de sonda. La voz esofágica es una opción de rehabilitación tras la laringectomía, no una medida preventiva previa a la radioterapia.
+q: In a patient with hypopharyngeal cancer about to receive radiotherapy, which speech and language therapy intervention has a preventive role according to the page?
+= Swallowing exercises before and during radiotherapy, which reduce tube dependence
+- Complete swallowing rest until radiotherapy has finished
+- Teaching oesophageal speech before any treatment
+- Waiting for a stricture to develop before starting therapy
+x: The therapist delivers preventive swallowing exercises before and during radiotherapy, which reduce dependence on a feeding tube. Oesophageal speech is a rehabilitation option after laryngectomy, not a preventive measure before radiotherapy.
+
+@urgencias-sintomas|est|urgencias/traumatismo-del-oido-y-del-hueso-temporal/|atraviesan la cápsula ótica
+Q: En la clasificación moderna de las fracturas del hueso temporal, ¿qué caracteriza a las que atraviesan la cápsula ótica frente a las que la respetan?
+= Más parálisis facial, fístula de LCR e hipoacusia neurosensorial profunda
+- Hipoacusia de transmisión reversible por hemotímpano como lesión típica
+- Son la gran mayoría, más del 90 % de las fracturas
+- Menor riesgo de vértigo y mejor pronóstico auditivo
+X: Las fracturas que atraviesan la cápsula ótica (menos del 10 %) se asocian a mucho más riesgo de parálisis facial, fístula de LCR e hipoacusia neurosensorial profunda, casi siempre permanente. Las que la respetan son más del 90 % y dan sobre todo hipoacusia de transmisión.
+q: In the modern classification of temporal bone fractures, what characterises those that breach the otic capsule compared with those that spare it?
+= More facial palsy, CSF leak and profound sensorineural hearing loss
+- Reversible conductive hearing loss from haemotympanum as the typical injury
+- They are the vast majority, over 90% of fractures
+- Lower risk of vertigo and a better hearing prognosis
+x: Fractures breaching the otic capsule (under 10%) carry a much higher risk of facial palsy, CSF leak and profound, usually permanent, sensorineural loss. Those sparing it account for over 90% and cause mainly conductive loss.
+
+@urgencias-sintomas|est|urgencias/traumatismo-del-oido-y-del-hueso-temporal/|Electroneurografía
+Q: Motorista de 25 años con fractura del hueso temporal y parálisis facial completa desde el momento del accidente. ¿Qué prueba ayuda a decidir una posible descompresión quirúrgica del nervio?
+= Electroneurografía del facial entre el tercer y el decimocuarto día
+- Audiometría tonal repetida a las 6-8 semanas
+- Análisis de beta-2 transferrina del líquido ótico
+- Maniobra de Dix-Hallpike en cuanto se estabilice
+X: En la parálisis inmediata y completa se hace electroneurografía entre el tercer y el decimocuarto día; la descompresión se reserva a casos con degeneración grave. La beta-2 transferrina confirma una fístula de LCR, no el estado del nervio.
+q: A 25-year-old motorcyclist has a temporal bone fracture and complete facial palsy from the moment of the accident. Which test helps decide on possible surgical decompression of the nerve?
+= Facial electroneurography between the third and fourteenth day
+- Repeat pure-tone audiometry at 6-8 weeks
+- Beta-2 transferrin analysis of the ear fluid
+- Dix-Hallpike manoeuvre once the patient is stable
+x: In immediate complete palsy, electroneurography is done between the third and fourteenth day; decompression is reserved for cases with severe degeneration. Beta-2 transferrin confirms a CSF leak, not the state of the nerve.
+
+@urgencias-sintomas|est|urgencias/traumatismo-del-oido-y-del-hueso-temporal/|cierran solas en 7-10 días
+Q: ¿Cuál es el manejo inicial de una fístula de líquido cefalorraquídeo por fractura del hueso temporal?
+= Reposo con cabecera elevada y evitar sonarse y esfuerzos; la mayoría cierra sola
+- Antibióticos profilácticos de rutina para prevenir la meningitis
+- Taponamiento firme del conducto auditivo con gasa
+- Reparación quirúrgica inmediata en las primeras 24 horas
+X: La mayoría de las fístulas se cierran solas en 7-10 días con reposo y cabecera elevada. La revisión Cochrane de 2015 no encontró pruebas de que los antibióticos profilácticos prevengan la meningitis, y no se debe taponar la salida de líquido.
+q: What is the initial management of a cerebrospinal fluid leak from a temporal bone fracture?
+= Rest with the head raised, avoiding nose-blowing and straining; most close on their own
+- Routine prophylactic antibiotics to prevent meningitis
+- Firm packing of the ear canal with gauze
+- Immediate surgical repair within the first 24 hours
+x: Most leaks close on their own within 7-10 days with rest and the head of the bed raised. The 2015 Cochrane review found no evidence that prophylactic antibiotics prevent meningitis, and the leaking fluid must not be plugged.
+
+@audiologia|aud|audiologia/lengua-de-signos-comunidad-sorda-y-accesibilidad/|Envía el sonido directamente
+Q: ¿Qué hace el bucle magnético (bucle de inducción) instalado en un mostrador o una sala?
+= Envía el sonido directamente a audífonos e implantes con posición «T»
+- Convierte el habla en texto en tiempo real en una pantalla
+- Avisa con luz o vibración del timbre y de las alarmas
+- Traduce automáticamente la voz a lengua de signos
+X: El bucle magnético envía el sonido directamente a audífonos e implantes en posición «T», útil en mostradores, salas, taxis y teatros. La conversión a texto corresponde al subtitulado en directo y los avisos luminosos son otra ayuda técnica.
+q: What does a hearing loop (induction loop) installed at a counter or in a room do?
+= It sends sound directly to hearing aids and implants set to the "T" position
+- It converts speech into text in real time on a screen
+- It alerts to the doorbell and alarms with light or vibration
+- It automatically translates speech into sign language
+x: The hearing loop sends sound directly to hearing aids and implants in the "T" position, useful at counters, in rooms, taxis and theatres. Conversion to text is live captioning, and visual alerts are a different assistive device.
+
+@audiologia|aud|audiologia/lengua-de-signos-comunidad-sorda-y-accesibilidad/|no usar a hijos menores
+Q: Una paciente sorda signante acude a consulta acompañada de su hija de 10 años. ¿Qué recomendación de comunicación es la correcta?
+= Pedir intérprete profesional y no usar a hijos menores como intérpretes
+- Hablar más alto y exagerar la vocalización para facilitar la lectura labial
+- Dirigirse a la hija, que transmitirá la información a su madre
+- Dar por hecho que la paciente lee bien los labios si mira de frente
+X: Se debe pedir intérprete profesional con antelación y no usar a hijos menores ni familiares en temas médicos, salvo urgencia extrema. Gritar o exagerar la vocalización deforma los labios, y ni los mejores lectores labiales captan todo lo que se dice.
+q: A Deaf patient who signs attends with her 10-year-old daughter. Which communication recommendation is correct?
+= Book a professional interpreter and do not use minor children as interpreters
+- Speak louder and exaggerate mouth movements to aid lip-reading
+- Address the daughter, who will pass the information on to her mother
+- Assume the patient lip-reads well as long as she is facing you
+x: A professional interpreter should be booked in advance and minor children or relatives should not interpret medical matters except in an extreme emergency. Shouting or over-articulating distorts the lips, and even the best lip-readers miss much of what is said.
+
+@audiologia|est|audiologia/lengua-de-signos-comunidad-sorda-y-accesibilidad/|Reconoce la LSE y la LSC
+Q: ¿Qué establece en España la Ley 27/2007?
+= Reconoce la LSE y la LSC y regula los medios de apoyo a la comunicación oral
+- Obliga a implantar a todos los niños sordos antes de los 12 meses
+- Unifica todas las lenguas de signos en un sistema internacional
+- Regula exclusivamente el subtitulado de las televisiones públicas
+X: La Ley 27/2007 reconoce la lengua de signos española y la catalana y regula los medios de apoyo a la comunicación oral (prótesis, subtitulado, bucle magnético, lectura labiofacial). No hay una lengua de signos universal y el subtitulado audiovisual lo regula la Ley 13/2022.
+q: What does Law 27/2007 establish in Spain?
+= It recognises LSE and LSC and regulates aids to oral communication
+- It requires all deaf children to receive an implant before 12 months
+- It unifies all sign languages into one international system
+- It regulates only subtitling on public television channels
+x: Law 27/2007 recognises Spanish and Catalan Sign Language and regulates aids to oral communication (hearing devices, subtitling, hearing loops, lip-reading). There is no universal sign language, and audiovisual subtitling is regulated by Law 13/2022.
+
+@pruebas-tratamientos-farmacos|est|pruebas/potenciales-vestibulares-miogenicos/|Esternocleidomastoideo del mismo lado
+Q: ¿Qué explora principalmente el VEMP cervical (cVEMP) y dónde se registra?
+= El sáculo, registrando en el esternocleidomastoideo del mismo lado
+- El utrículo, registrando bajo el ojo del lado contrario
+- El conducto semicircular lateral, registrando en el músculo temporal
+- La cóclea, registrando con electrodos en el vértex
+X: El cVEMP explora sobre todo el sáculo y la rama inferior del nervio vestibular, con registro inhibitorio en el esternocleidomastoideo homolateral. El oVEMP explora el utrículo y se registra bajo el ojo contralateral.
+q: What does the cervical VEMP (cVEMP) mainly assess and where is it recorded?
+= The saccule, recording from the sternocleidomastoid on the same side
+- The utricle, recording beneath the eye on the opposite side
+- The lateral semicircular canal, recording from the temporalis muscle
+- The cochlea, recording with electrodes at the vertex
+x: The cVEMP mainly assesses the saccule and the inferior vestibular nerve, with an inhibitory response recorded from the ipsilateral sternocleidomastoid. The oVEMP assesses the utricle and is recorded beneath the contralateral eye.
+
+@pruebas-tratamientos-farmacos|est|pruebas/potenciales-vestibulares-miogenicos/|umbrales anormalmente bajos
+Q: Mujer de 42 años que nota mareo con los ruidos fuertes y oye su propia voz amplificada en un oído. Se sospecha dehiscencia del canal semicircular superior. ¿Qué resultado de los VEMP la apoya?
+= Umbrales anormalmente bajos y amplitudes muy altas en el lado afectado
+- Respuesta ausente en ambos lados con latencias prolongadas
+- Respuestas simétricas y normales en los dos oídos
+- Amplitud reducida solo con estímulo por vibración ósea
+X: En la dehiscencia, un síndrome de «tercera ventana», los VEMP muestran umbrales anormalmente bajos y amplitudes muy altas, sobre todo el oVEMP. Una respuesta ausente o reducida orienta a afectación del órgano o de su nervio.
+q: A 42-year-old woman feels dizzy with loud noises and hears her own voice amplified in one ear. Superior semicircular canal dehiscence is suspected. Which VEMP result supports it?
+= Abnormally low thresholds and very high amplitudes on the affected side
+- Absent responses on both sides with prolonged latencies
+- Symmetrical, normal responses in both ears
+- Reduced amplitude only with bone-conducted vibration
+x: In dehiscence, a "third window" syndrome, VEMPs show abnormally low thresholds and very high amplitudes, especially the oVEMP. An absent or reduced response points to involvement of the organ or its nerve.
+
+@pruebas-tratamientos-farmacos|aud|pruebas/potenciales-vestibulares-miogenicos/|habrá que usar vibración
+Q: Antes de realizar unos VEMP, el audiólogo comprueba que el paciente tiene una hipoacusia de transmisión por otosclerosis. ¿Qué implica para la prueba?
+= El estímulo por vía aérea puede no llegar al oído interno y habrá que usar vibración
+- La respuesta estará exagerada y con umbral bajo por efecto de tercera ventana
+- La prueba está contraindicada y debe sustituirse por una audiometría
+- Hay que aumentar la intensidad del tono hasta 140 dB para compensar
+X: Una hipoacusia de transmisión puede anular la respuesta al sonido sin que el oído interno esté dañado, por lo que se usa vibración ósea. Por eso conviene llevar la audiometría previa y hacer otoscopia y timpanometría.
+q: Before VEMP testing, the audiologist finds the patient has a conductive hearing loss due to otosclerosis. What does this mean for the test?
+= The air-conducted stimulus may not reach the inner ear, so vibration must be used
+- The response will be exaggerated with a low threshold due to a third-window effect
+- The test is contraindicated and must be replaced by an audiogram
+- The tone intensity must be raised to 140 dB to compensate
+x: A conductive loss can abolish the response to sound even though the inner ear is undamaged, so bone-conducted vibration is used. That is why the previous audiogram should be brought and otoscopy and tympanometry performed.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/miringoplastia-y-timpanoplastia/|a la presión negativa y la retracción
+Q: En una reintervención por perforación total con mala función tubárica, ¿qué injerto se prefiere para la miringoplastia y por qué?
+= Cartílago, por ser más resistente a la presión negativa y la retracción
+- Grasa del lóbulo, por poder colocarse con anestesia local
+- Fascia temporal, por ser el injerto más fino y fácil de ver en la otoscopia
+- Parche de papel, por servir de guía a la migración de la piel
+X: El cartílago es más resistente a la presión negativa y la retracción, ideal en reintervenciones, perforaciones totales y mala función tubárica. La grasa solo sirve para perforaciones pequeñas y la fascia se retrae o reabsorbe más en oídos difíciles.
+q: In revision surgery for a total perforation with poor Eustachian tube function, which graft is preferred for myringoplasty and why?
+= Cartilage, because it is more resistant to negative pressure and retraction
+- Earlobe fat, because it can be placed under local anaesthesia
+- Temporalis fascia, because it is the thinnest graft and easy to see on otoscopy
+- A paper patch, because it guides the migration of the skin
+x: Cartilage is more resistant to negative pressure and retraction, ideal for revisions, total perforations and poor tube function. Fat is suitable only for small perforations, and fascia retracts or resorbs more in difficult ears.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/miringoplastia-y-timpanoplastia/|manipulación de la cuerda del tímpano
+Q: Mujer de 39 años que, dos semanas después de una miringoplastia, nota un sabor metálico en un lado de la lengua. ¿Cuál es la explicación más probable?
+= Manipulación de la cuerda del tímpano, habitualmente transitoria
+- Lesión del nervio facial que requiere valoración urgente
+- Infección del injerto que precisa antibióticos orales
+- Colesteatoma iatrogénico por perlas epidérmicas
+X: La alteración del gusto es frecuente y transitoria por manipulación de la cuerda del tímpano, y casi siempre mejora en meses. La parálisis facial es muy rara y se manifestaría como debilidad de la cara, no como alteración del gusto aislada.
+q: A 39-year-old woman notices a metallic taste on one side of her tongue two weeks after myringoplasty. What is the most likely explanation?
+= Handling of the chorda tympani, usually temporary
+- Facial nerve injury requiring urgent assessment
+- Graft infection requiring oral antibiotics
+- Iatrogenic cholesteatoma from epidermal pearls
+x: Altered taste is common and temporary, due to handling of the chorda tympani, and almost always improves within months. Facial palsy is very rare and would present as facial weakness, not as isolated taste disturbance.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/fonocirugia-y-microcirugia-laringea/|teoría del cuerpo y la cubierta
+Q: ¿Por qué la microcirugía laríngea moderna intenta conservar al máximo la capa superficial de la lámina propia (espacio de Reinke)?
+= Porque una cicatriz que pegue la mucosa al plano profundo impide la vibración
+- Porque es la capa que contiene el músculo vocal y da la fuerza
+- Porque allí asientan la mayoría de los cánceres glóticos
+- Porque su extirpación produce parálisis del nervio recurrente
+X: Según la teoría del cuerpo y la cubierta de Hirano, la mucosa se desliza como una ola sobre el músculo; si una cicatriz la pega al plano profundo la cuerda vibra mal y la voz puede quedar ronca de forma permanente. El músculo vocal está en el fondo, no en esa capa.
+q: Why does modern laryngeal microsurgery aim to preserve the superficial layer of the lamina propria (Reinke's space) as much as possible?
+= Because a scar tethering the mucosa to the deep layer prevents vibration
+- Because it is the layer containing the vocalis muscle that provides power
+- Because most glottic cancers arise there
+- Because removing it causes recurrent laryngeal nerve palsy
+x: According to Hirano's body-cover theory, the mucosa slides like a wave over the muscle; if a scar tethers it to the deep layer the fold vibrates poorly and the voice may stay permanently hoarse. The vocalis muscle lies deep, not in that layer.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/fonocirugia-y-microcirugia-laringea/|Tiroplastia de medialización
+Q: Hombre de 60 años con parálisis unilateral de cuerda vocal tras cirugía torácica, sin recuperación a los 12 meses y con voz muy débil. ¿Qué técnica definitiva desplaza la cuerda paralizada hacia la línea media?
+= Tiroplastia de medialización (tipo I de Isshiki) con implante
+- Cordotomía posterior con láser de CO₂
+- Aritenoidectomía parcial para ampliar la glotis
+- Inyección de toxina botulínica en la cuerda sana
+X: La tiroplastia de medialización coloca un implante a través de una ventana en el cartílago tiroides que empuja la cuerda paralizada hacia el centro; es definitiva pero ajustable. La cordotomía y la aritenoidectomía amplían la glotis en la parálisis bilateral con disnea.
+q: A 60-year-old man has unilateral vocal fold palsy after thoracic surgery, with no recovery at 12 months and a very weak voice. Which definitive technique moves the paralysed fold towards the midline?
+= Medialisation thyroplasty (Isshiki type I) with an implant
+- Posterior cordotomy with a CO₂ laser
+- Partial arytenoidectomy to widen the glottis
+- Botulinum toxin injection into the healthy fold
+x: Medialisation thyroplasty places an implant through a window in the thyroid cartilage that pushes the paralysed fold to the centre; it is definitive but adjustable. Cordotomy and arytenoidectomy widen the glottis in bilateral palsy with breathlessness.
+
+@pruebas-tratamientos-farmacos|aud|tratamientos/fonocirugia-y-microcirugia-laringea/|casi siempre suficiente
+Q: Maestra de 34 años con nódulos de cuerdas vocales recién diagnosticados por estroboscopia. ¿Cuál es el tratamiento de primera elección?
+= Logopedia, que casi siempre es suficiente
+- Microcirugía con microcolgajo de entrada
+- Inyección de ácido hialurónico en ambas cuerdas
+- Reposo vocal absoluto y susurro durante tres meses
+X: En los nódulos la logopedia es la primera opción y casi siempre basta; la cirugía se reserva a nódulos que persisten pese a una terapia bien hecha, y sin cambiar hábitos tienden a reaparecer. El susurro forzado aprieta la laringe.
+q: A 34-year-old teacher has vocal fold nodules newly diagnosed on stroboscopy. What is the first-line treatment?
+= Speech and language therapy, which is almost always sufficient
+- Upfront microsurgery with a microflap
+- Hyaluronic acid injection into both folds
+- Complete voice rest and whispering for three months
+x: For nodules, voice therapy is first line and is almost always enough; surgery is reserved for nodules persisting despite well-delivered therapy, and without changing habits they tend to recur. Forced whispering squeezes the larynx.
+
+@pruebas-tratamientos-farmacos|est|farmacos/descongestionantes-nasales/|rinitis medicamentosa
+Q: ¿A partir de cuánto tiempo de uso continuado de un descongestionante tópico aumenta el riesgo de congestión de rebote y rinitis medicamentosa, según la ficha?
+= Tras unos 5-7 días de uso seguido
+- Desde la primera aplicación
+- Solo tras más de seis meses de uso
+- Únicamente si se combina con un corticoide intranasal
+X: Los tópicos alivian en minutos, pero tras 5-7 días pueden causar congestión de rebote y rinitis medicamentosa por desensibilización de los receptores alfa. Combinarlos brevemente con un corticoide intranasal no mostró rebote en ensayos cortos.
+q: After how long of continuous use of a topical decongestant does the risk of rebound congestion and rhinitis medicamentosa increase, according to the page?
+= After about 5-7 days of continuous use
+- From the very first application
+- Only after more than six months of use
+- Only if combined with an intranasal corticosteroid
+x: Topical agents relieve congestion within minutes, but after 5-7 days they can cause rebound congestion and rhinitis medicamentosa through alpha-receptor desensitisation. A brief combination with an intranasal steroid showed no rebound in short trials.
+
+@pruebas-tratamientos-farmacos|est|farmacos/descongestionantes-nasales/|biodisponibilidad oral es inferior al 1
+Q: ¿Por qué la fenilefrina oral contenida en muchos antigripales no es eficaz como descongestionante?
+= Su biodisponibilidad oral es inferior al 1 % por el metabolismo intestinal y hepático
+- Produce tolerancia inmediata de los receptores alfa nasales
+- Solo actúa sobre los receptores histamínicos, no sobre los vasos
+- Se elimina por el riñón antes de llegar a la mucosa nasal
+X: El comité asesor de la FDA concluyó en 2023 que la fenilefrina oral no es eficaz porque su biodisponibilidad oral es inferior al 1 %, al metabolizarse en el intestino y el hígado. En cambio, la fenilefrina tópica sí contrae la mucosa.
+q: Why is the oral phenylephrine contained in many cold remedies ineffective as a decongestant?
+= Its oral bioavailability is under 1% because of gut and liver metabolism
+- It causes immediate tolerance of nasal alpha receptors
+- It acts only on histamine receptors, not on blood vessels
+- It is excreted by the kidney before reaching the nasal mucosa
+x: The FDA advisory committee concluded in 2023 that oral phenylephrine is ineffective because its oral bioavailability is under 1%, as it is metabolised in the gut and liver. Topical phenylephrine, by contrast, does constrict the mucosa.
+
+@pruebas-tratamientos-farmacos|est|farmacos/descongestionantes-nasales/|encefalopatía posterior reversible
+Q: Mujer de 52 años que lleva tres días tomando un antigripal con pseudoefedrina y presenta una cefalea brusca e intensa «en trueno» con alteraciones visuales. ¿Qué riesgo grave descrito por el PRAC debe sospecharse y qué se hace?
+= Encefalopatía posterior reversible o vasoconstricción cerebral; suspender y acudir a urgencias
+- Rinitis medicamentosa; cambiar a un spray de oximetazolina
+- Sinusitis bacteriana; añadir un antibiótico al antigripal
+- Efecto adverso leve; continuar y añadir paracetamol
+X: El PRAC de la EMA asoció en 2023 la pseudoefedrina a síndrome de encefalopatía posterior reversible y de vasoconstricción cerebral reversible; ante cefalea en trueno o alteraciones visuales hay que suspenderla y acudir a urgencias. Añadir paracetamol puede además duplicar el que ya contiene el antigripal.
+q: A 52-year-old woman has been taking a cold remedy containing pseudoephedrine for three days and develops a sudden, severe "thunderclap" headache with visual disturbance. Which serious risk described by the PRAC should be suspected and what is done?
+= Posterior reversible encephalopathy or cerebral vasoconstriction; stop it and go to A&E
+- Rhinitis medicamentosa; switch to an oxymetazoline spray
+- Bacterial sinusitis; add an antibiotic to the cold remedy
+- A mild side effect; continue and add paracetamol
+x: In 2023 the EMA's PRAC linked pseudoephedrine to posterior reversible encephalopathy syndrome and reversible cerebral vasoconstriction syndrome; with a thunderclap headache or visual disturbance it must be stopped and emergency care sought. Adding paracetamol may also duplicate what the remedy already contains.
+
+@guias-historia|est|guias/guias-de-faringoamigdalitis-y-amigdalectomia/|ausencia de tos
+Q: ¿Cuáles son los cuatro criterios de la escala de Centor para estimar la probabilidad de faringoamigdalitis estreptocócica?
+= Fiebre > 38 °C, exudado amigdalar, adenopatías cervicales anteriores dolorosas y ausencia de tos
+- Fiebre > 38 °C, tos productiva, rinorrea y edad mayor de 45 años
+- Exudado amigdalar, ronquera, aftas orales y conjuntivitis
+- Odinofagia, adenopatías posteriores, esplenomegalia y cansancio
+X: Centor suma fiebre > 38 °C, exudado amigdalar, adenopatías cervicales anteriores dolorosas y ausencia de tos. La tos, la rinorrea, la ronquera o las aftas sugieren infección vírica, y las adenopatías posteriores con cansancio orientan a mononucleosis.
+q: What are the four criteria of the Centor score for estimating the likelihood of streptococcal pharyngotonsillitis?
+= Fever > 38 °C, tonsillar exudate, tender anterior cervical nodes and absence of cough
+- Fever > 38 °C, productive cough, rhinorrhoea and age over 45
+- Tonsillar exudate, hoarseness, mouth ulcers and conjunctivitis
+- Painful swallowing, posterior nodes, splenomegaly and fatigue
+x: Centor scores fever > 38 °C, tonsillar exudate, tender anterior cervical nodes and absence of cough. Cough, rhinorrhoea, hoarseness or ulcers suggest a viral infection, and posterior nodes with fatigue suggest glandular fever.
+
+@guias-historia|est|guias/guias-de-faringoamigdalitis-y-amigdalectomia/|criterios de Paradise
+Q: Niña de 8 años con 7 episodios de amigdalitis en el último año, todos documentados en la historia con fiebre y exudado. Según la AAO-HNS 2019, ¿qué corresponde?
+= Cumple los criterios de Paradise: la amigdalectomía es una opción a valorar con la familia
+- Vigilancia expectante obligatoria hasta cumplir 12 años
+- Profilaxis antibiótica continua durante un año antes de operar
+- Amigdalectomía urgente por riesgo de fiebre reumática
+X: Con 7 o más episodios documentados en un año se cumplen los criterios de Paradise y la amigdalectomía es una opción a valorar con la familia, con derivación normal a ORL. La vigilancia expectante se reserva a quienes no llegan a esos umbrales.
+q: An 8-year-old girl has had 7 episodes of tonsillitis in the past year, all documented in the records with fever and exudate. According to the AAO-HNS 2019, what is appropriate?
+= She meets the Paradise criteria: tonsillectomy is an option to discuss with the family
+- Mandatory watchful waiting until she is 12
+- Continuous antibiotic prophylaxis for a year before surgery
+- Urgent tonsillectomy because of the risk of rheumatic fever
+x: With 7 or more documented episodes in one year the Paradise criteria are met and tonsillectomy is an option to discuss with the family, with routine ENT referral. Watchful waiting is reserved for those below these thresholds.
+
+@guias-historia|est|historia/historia-de-los-audifonos-de-la-trompetilla-al-audifono-digital/|micrófono de carbón
+Q: ¿En qué componente se basaban los primeros audífonos eléctricos de Miller Reese Hutchison, como el Akouphone y el Acousticon?
+= En el micrófono de carbón
+- En la válvula de vacío o triodo
+- En el transistor de los laboratorios Bell
+- En el procesador digital multicanal
+X: Hutchison construyó hacia 1898 el Akouphone y después el Acousticon con micrófono de carbón, que permitía modular una corriente mayor que la generada por la voz. La válvula llegó en los años veinte y el transistor en 1952-1953.
+q: What component were Miller Reese Hutchison's early electric hearing aids, such as the Akouphone and the Acousticon, based on?
+= The carbon microphone
+- The vacuum valve or triode
+- The Bell Laboratories transistor
+- The multichannel digital processor
+x: Around 1898 Hutchison built the Akouphone and then the Acousticon using a carbon microphone, which allowed a current larger than that generated by the voice to be modulated. The valve arrived in the 1920s and the transistor in 1952-1953.
+
+@guias-historia|aud|historia/historia-de-los-audifonos-de-la-trompetilla-al-audifono-digital/|Compresión multicanal
+Q: ¿Qué aportó la compresión multicanal de los audífonos digitales (desde 1996) a las personas con hipoacusia neurosensorial?
+= Más ganancia para los sonidos débiles que para los fuertes, ajustada a su campo dinámico reducido
+- La misma amplificación para todos los sonidos y frecuencias, como los analógicos
+- La transmisión del sonido por vibración a través de los dientes
+- La eliminación completa de la necesidad de ajuste por un profesional
+X: La compresión multicanal da más ganancia a los sonidos débiles que a los fuertes en varias bandas de frecuencia, para encajar el sonido en el campo dinámico reducido del oído con hipoacusia neurosensorial. Los analógicos amplificaban todo por igual, también el ruido.
+q: What did multichannel compression in digital hearing aids (from 1996) offer people with sensorineural hearing loss?
+= More gain for soft sounds than loud ones, fitted to their reduced dynamic range
+- The same amplification for all sounds and frequencies, like analogue aids
+- Transmission of sound by vibration through the teeth
+- Complete removal of the need for professional fitting
+x: Multichannel compression gives more gain to soft than to loud sounds across several frequency bands, to fit sound into the reduced dynamic range of the ear with sensorineural loss. Analogue aids amplified everything equally, including noise.
+
+@guias-historia|est|personajes/julius-lempert/|fenestración en un solo tiempo
+Q: ¿Cuál fue la gran aportación de Julius Lempert en 1938 para la otosclerosis?
+= La fenestración en un solo tiempo del conducto semicircular lateral
+- La primera estapedectomía con prótesis
+- La movilización del estribo durante una fenestración
+- La técnica de fenestración en varios tiempos
+X: Lempert publicó en 1938 la fenestración en un solo tiempo, abriendo una ventana en el conducto semicircular lateral para saltarse el estribo fijado. La estapedectomía con prótesis fue de John Shea (1956), la movilización de Samuel Rosen (1952) y la técnica en varios tiempos de Sourdille.
+q: What was Julius Lempert's major contribution to otosclerosis in 1938?
+= One-stage fenestration of the lateral semicircular canal
+- The first stapedectomy with a prosthesis
+- Mobilisation of the stapes during a fenestration
+- The multi-stage fenestration technique
+x: In 1938 Lempert published one-stage fenestration, opening a window in the lateral semicircular canal to bypass the fixed stapes. Stapedectomy with a prosthesis was John Shea's (1956), mobilisation Samuel Rosen's (1952) and the multi-stage technique Sourdille's.
+
+@guias-historia|est|personajes/julius-lempert/|abordaje endoaural
+Q: Además de la fenestración, ¿qué otra aportación técnica popularizó Julius Lempert en la cirugía del hueso temporal?
+= El abordaje endoaural y el torno con irrigación y aumento óptico
+- La clasificación de la timpanoplastia por tipos
+- El implante coclear multicanal
+- La miringoplastia con cartílago en empalizada
+X: Lempert popularizó el abordaje endoaural, por dentro del conducto auditivo, y el uso sistemático del torno con irrigación y aumento óptico. La clasificación por tipos de la timpanoplastia la propuso Wullstein en 1956.
+q: Besides fenestration, what other technical contribution did Julius Lempert popularise in temporal bone surgery?
+= The endaural approach and the irrigated drill with optical magnification
+- The classification of tympanoplasty into types
+- The multichannel cochlear implant
+- Myringoplasty with palisade cartilage
+x: Lempert popularised the endaural approach, through the ear canal, and the systematic use of the irrigated drill with optical magnification. The tympanoplasty classification by types was proposed by Wullstein in 1956.
+
+@guias-historia|est|preguntas-frecuentes/el-vertigo-es-lo-mismo-que-el-mareo/|sensación falsa de movimiento
+Q: Según la clasificación de la Bárány Society, ¿qué define al vértigo frente al mareo?
+= La sensación falsa de movimiento de uno mismo o del entorno
+- La sensación de que uno se va a desmayar al levantarse
+- El desequilibrio al estar de pie o caminar
+- La desorientación espacial sin ilusión de movimiento
+X: El vértigo es la sensación falsa de movimiento (giro, balanceo, inclinación); el mareo es una alteración de la orientación espacial sin esa ilusión. La sensación de desmayo es el presíncope y el desequilibrio al caminar, la inestabilidad.
+q: According to the Bárány Society classification, what defines vertigo as opposed to dizziness?
+= A false sensation of movement of oneself or the surroundings
+- The feeling of being about to faint on standing up
+- Imbalance when standing or walking
+- Spatial disorientation without an illusion of movement
+x: Vertigo is a false sensation of movement (spinning, swaying, tilting); dizziness is disturbed spatial orientation without that illusion. The feeling of fainting is presyncope and imbalance on walking is unsteadiness.
+
+@guias-historia|est|preguntas-frecuentes/el-vertigo-es-lo-mismo-que-el-mareo/|patrones de tiempo y desencadenantes
+Q: Hombre de 66 años que describe a veces «vértigo» y otras «mareo»: crisis de segundos al darse la vuelta en la cama. Según GRACE-3, ¿en qué conviene basar el diagnóstico?
+= En el patrón de tiempo y desencadenantes: episódico desencadenado, con Dix-Hallpike
+- En la palabra que use el paciente: si dice mareo, origen cardiovascular
+- En una resonancia magnética urgente antes de cualquier exploración
+- En el tipo de sensación: si gira, siempre es del oído interno
+X: Las personas cambian de palabra al describir el síntoma, por lo que las guías organizan el diagnóstico por patrones de tiempo y desencadenantes. Crisis de segundos al cambiar de postura son un patrón episódico desencadenado, típico de VPPB, que se explora con Dix-Hallpike.
+q: A 66-year-old man sometimes describes "vertigo" and at other times "dizziness": attacks lasting seconds when he turns over in bed. According to GRACE-3, what should the diagnosis be based on?
+= The timing and trigger pattern: triggered episodic, examined with Dix-Hallpike
+- The word the patient uses: if he says dizziness, the cause is cardiovascular
+- An urgent MRI scan before any examination
+- The type of sensation: if it spins, it is always the inner ear
+x: People change their wording when describing the symptom, so guidelines organise diagnosis by timing and trigger patterns. Attacks of seconds on changing position are a triggered episodic pattern, typical of BPPV, examined with the Dix-Hallpike manoeuvre.

@@ -1,0 +1,699 @@
+@urgencias-sintomas|est|oido-nariz-y-garganta/anatomia-de-la-nariz-y-los-senos-paranasales/|se originan alrededor del 90
+Q: Niño de 7 años con sangrados nasales anteriores repetidos, leves, que ceden con presión y suelen aparecer tras hurgarse la nariz. ¿Dónde se originan con mayor probabilidad?
+= En el área de Kiesselbach, en la parte anterior del tabique
+- En la arteria esfenopalatina, en la parte posterior de la fosa
+- En la cabeza del cornete medio, junto al meato medio
+- En el ostium del seno maxilar, en el meato medio
+X: En el área de Kiesselbach confluyen cuatro arterias bajo una mucosa fina y expuesta; allí se originan alrededor del 90 % de las epistaxis. Las hemorragias posteriores, de la esfenopalatina, son menos frecuentes y típicas de personas mayores, hipertensas o anticoaguladas.
+q: A 7-year-old boy has repeated mild anterior nosebleeds that stop with pressure and usually follow nose-picking. Where are they most likely to arise?
+= In Kiesselbach's area, on the anterior part of the septum
+- In the sphenopalatine artery, at the back of the nasal cavity
+- In the head of the middle turbinate, next to the middle meatus
+- In the ostium of the maxillary sinus, in the middle meatus
+x: Four arteries converge in Kiesselbach's area beneath thin, exposed mucosa; about 90% of nosebleeds arise there. Posterior bleeds from the sphenopalatine artery are less common and typical of older, hypertensive or anticoagulated people.
+
+@urgencias-sintomas|est|oido-nariz-y-garganta/anatomia-de-la-nariz-y-los-senos-paranasales/|Conducto lacrimonasal
+Q: ¿Qué estructura desemboca en el meato inferior de la fosa nasal?
+= El conducto lacrimonasal
+- El seno maxilar
+- El seno esfenoidal
+- Las celdas etmoidales posteriores
+X: El meato inferior recibe el conducto lacrimonasal, por eso moquea la nariz al llorar. El seno maxilar, el distractor más tentador, drena en el meato medio a través del complejo osteomeatal.
+q: Which structure opens into the inferior meatus of the nasal cavity?
+= The nasolacrimal duct
+- The maxillary sinus
+- The sphenoid sinus
+- The posterior ethmoid air cells
+x: The inferior meatus receives the nasolacrimal duct, which is why the nose runs when we cry. The maxillary sinus, the most tempting distractor, drains into the middle meatus via the ostiomeatal complex.
+
+@urgencias-sintomas|est|oido-nariz-y-garganta/anatomia-de-la-nariz-y-los-senos-paranasales/|las complicaciones vienen del
+Q: Lactante de 18 meses con un catarro que, a los pocos días, presenta hinchazón y enrojecimiento del párpado. Según el desarrollo de los senos, ¿de cuál procede con más probabilidad la complicación?
+= De las celdas etmoidales
+- Del seno frontal
+- Del seno esfenoidal
+- Del receso frontal
+X: Los senos etmoidales están presentes al nacer y solo los separa de la órbita la finísima lámina papirácea; en el lactante las complicaciones vienen del etmoides. El seno frontal empieza a neumatizarse hacia los 5-7 años, por lo que la sinusitis frontal es propia de adolescentes y adultos.
+q: An 18-month-old infant with a cold develops swelling and redness of the eyelid a few days later. Given sinus development, which sinus is the complication most likely to come from?
+= The ethmoid air cells
+- The frontal sinus
+- The sphenoid sinus
+- The frontal recess
+x: The ethmoid sinuses are present at birth and are separated from the orbit only by the very thin lamina papyracea; in infants complications come from the ethmoid. The frontal sinus begins to pneumatise at around 5-7 years, so frontal sinusitis is a condition of adolescents and adults.
+
+@urgencias-sintomas|est|sintomas/oir-menos/|valoración por ORL en horas
+Q: Mujer de 52 años que al despertar nota el oído izquierdo taponado, con acúfeno y pérdida de audición. La otoscopia es normal y el Weber lateraliza al oído derecho. ¿Cuál es la actitud correcta?
+= Sospechar una hipoacusia neurosensorial súbita y derivar a ORL en horas o pocos días
+- Pautar gotas emolientes por probable tapón y revisar en dos semanas
+- Tranquilizar y esperar, porque la mayoría se recupera sola sin tratamiento
+- Pedir una timpanometría de forma programada y revisar en un mes
+X: Con otoscopia normal, un Weber que lateraliza al oído sano orienta a pérdida neurosensorial; como los corticoides son más útiles cuanto antes, se recomienda valoración por ORL en horas o pocos días. Atribuirlo a un tapón o «esperar a ver» retrasa un tratamiento que depende del tiempo.
+q: A 52-year-old woman wakes up with a blocked left ear, tinnitus and hearing loss. Otoscopy is normal and the Weber test lateralises to the right ear. What is the correct approach?
+= Suspect sudden sensorineural hearing loss and refer to ENT within hours or a few days
+- Prescribe softening drops for a probable wax plug and review in two weeks
+- Reassure and wait, because most cases recover on their own without treatment
+- Request routine tympanometry and review in a month
+x: With normal otoscopy, a Weber test lateralising to the good ear points to sensorineural loss; as steroids work better the earlier they are started, ENT assessment within hours or a few days is recommended. Blaming wax or "wait and see" delays time-dependent treatment.
+
+@urgencias-sintomas|est|sintomas/oir-menos/|Vía rápida de sospecha de cáncer
+Q: Varón de 50 años, de origen chino, consulta por oído taponado derecho. Se observa líquido detrás del tímpano, sin catarro previo. ¿Qué actitud es la adecuada?
+= Derivar a ORL por la vía rápida de sospecha de cáncer para explorar la nasofaringe
+- Tratar como otitis media con derrame y revisar en tres meses
+- Pautar un descongestionante nasal y repetir la otoscopia en un mes
+- Adaptar un audífono, ya que la pérdida es solo de transmisión
+X: El líquido unilateral en un adulto sin catarro, sobre todo de origen chino o del sudeste asiático, puede deberse a un tumor de nasofaringe y se deriva por vía rápida. Tratarlo como una otitis serosa infantil retrasaría un diagnóstico grave.
+q: A 50-year-old man of Chinese origin presents with a blocked right ear. There is fluid behind the eardrum and no preceding cold. What is the appropriate approach?
+= Refer to ENT on the urgent suspected cancer pathway to examine the nasopharynx
+- Treat as otitis media with effusion and review in three months
+- Prescribe a nasal decongestant and repeat otoscopy in a month
+- Fit a hearing aid, as the loss is purely conductive
+x: Unilateral fluid in an adult without a cold, especially of Chinese or South-East Asian origin, may be due to a nasopharyngeal tumour and is referred urgently. Managing it like childhood glue ear would delay a serious diagnosis.
+
+@urgencias-sintomas|aud|sintomas/oir-menos/|Cuánto se entiende la palabra
+Q: En el estudio de una persona que oye menos, ¿qué aporta específicamente la logoaudiometría?
+= Cuánto se entiende la palabra, lo que orienta la adaptación de audífonos
+- El grado de pérdida por vía aérea y ósea en cada frecuencia
+- La movilidad del tímpano y la presencia de líquido en el oído medio
+- La respuesta de las células ciliadas externas en bebés que no colaboran
+X: La logoaudiometría mide la comprensión de la palabra y orienta la adaptación de audífonos. Los umbrales por vía aérea y ósea son el objetivo de la audiometría tonal liminar, no de la logoaudiometría.
+q: When assessing someone with hearing loss, what does speech audiometry specifically provide?
+= How well speech is understood, which guides hearing aid fitting
+- The degree of air- and bone-conduction loss at each frequency
+- Eardrum mobility and the presence of fluid in the middle ear
+- The response of outer hair cells in babies who cannot cooperate
+x: Speech audiometry measures speech understanding and guides hearing aid fitting. Air- and bone-conduction thresholds are the aim of pure-tone audiometry, not speech audiometry.
+
+@urgencias-sintomas|est|sintomas/mal-aliento-de-origen-orl/|La gran mayoría de los casos patológicos
+Q: En una persona con halitosis persistente que notan otras personas, ¿cuál es el origen más frecuente?
+= La boca: dorso de la lengua, encías enfermas, caries o boca seca
+- Las amígdalas, por cálculos amigdalares en las criptas
+- Los senos paranasales, por rinosinusitis crónica
+- El esófago, por reflujo gastroesofágico
+X: El origen oral supone la gran mayoría de los casos patológicos (en torno al 80-90 %); el extraoral es alrededor del 5-10 %, la mitad o más de origen ORL. El reflujo se cita a menudo, pero su relación con el mal aliento es débil y discutida.
+q: In a person with persistent bad breath noticed by others, what is the most common source?
+= The mouth: back of the tongue, gum disease, caries or dry mouth
+- The tonsils, due to tonsil stones in the crypts
+- The paranasal sinuses, due to chronic rhinosinusitis
+- The oesophagus, due to gastro-oesophageal reflux
+x: An oral source accounts for the great majority of pathological cases (around 80-90%); extra-oral causes are about 5-10%, half or more of them ENT. Reflux is often blamed, but its link with bad breath is weak and disputed.
+
+@urgencias-sintomas|est|sintomas/mal-aliento-de-origen-orl/|moco maloliente por una sola fosa
+Q: Niño de 3 años al que los padres traen porque le huele mal el aliento y tiene moco maloliente por una sola fosa nasal desde hace días, a veces con sangre. ¿Qué diagnóstico debe sospecharse primero?
+= Cuerpo extraño nasal
+- Rinosinusitis crónica bilateral
+- Hipertrofia adenoidea
+- Cálculos amigdalares
+X: El moco maloliente por una sola fosa en un niño pequeño, a veces con sangre, es típico de un cuerpo extraño nasal, que hay que extraer (urgente si es una pila de botón). La hipertrofia adenoidea da respiración bucal y ronquido, no secreción unilateral fétida.
+q: A 3-year-old is brought in because of bad breath and foul-smelling discharge from one nostril for several days, sometimes blood-stained. What diagnosis should be suspected first?
+= Nasal foreign body
+- Bilateral chronic rhinosinusitis
+- Adenoid hypertrophy
+- Tonsil stones
+x: Foul discharge from one nostril in a young child, sometimes blood-stained, is typical of a nasal foreign body, which must be removed (urgently if it is a button battery). Adenoid hypertrophy causes mouth breathing and snoring, not unilateral foul discharge.
+
+@urgencias-sintomas|est|sintomas/mal-aliento-de-origen-orl/|regurgitación de comida sin digerir
+Q: Varón de 72 años con aliento fétido, regurgitación de comida sin digerir horas después de comer, ruidos en el cuello al tragar y tos nocturna. ¿Qué causa ORL es la más probable?
+= Divertículo de Zenker
+- Cálculos amigdalares
+- Rinitis atrófica
+- Sinusitis odontógena
+X: La regurgitación de comida sin digerir con ruidos cervicales y aliento fétido en un mayor de 60 años sugiere un divertículo de Zenker, que se estudia con esofagograma o endoscopia. Los cálculos amigdalares dan mal olor, pero no regurgitación.
+q: A 72-year-old man has foul breath, regurgitation of undigested food hours after eating, gurgling in the neck when swallowing and night-time cough. What ENT cause is most likely?
+= Zenker's diverticulum
+- Tonsil stones
+- Atrophic rhinitis
+- Odontogenic sinusitis
+x: Regurgitation of undigested food with neck noises and foul breath in someone over 60 suggests Zenker's diverticulum, investigated with a barium swallow or endoscopy. Tonsil stones cause bad breath but not regurgitation.
+
+@oido|est|enfermedades/hipoacusia-neurosensorial/|RM de conductos auditivos internos con gadolinio
+Q: Varón de 58 años con acúfeno en el oído derecho y una audiometría con 20 dB más de pérdida en ese oído en dos frecuencias contiguas. ¿Qué prueba está indicada?
+= RM de conductos auditivos internos con gadolinio
+- TC de senos paranasales
+- Ninguna, porque es una presbiacusia propia de la edad
+- Analítica general con vitaminas y perfil lipídico
+X: La pérdida asimétrica (según NICE, 15 dB o más entre oídos en dos frecuencias contiguas) o el acúfeno unilateral obligan a descartar un schwannoma vestibular con RM. Considerarla «normal para la edad» es justo lo que la ficha desaconseja.
+q: A 58-year-old man has right-sided tinnitus and an audiogram showing 20 dB more loss in that ear at two adjacent frequencies. Which investigation is indicated?
+= Gadolinium-enhanced MRI of the internal auditory canals
+- CT of the paranasal sinuses
+- None, as this is age-related presbycusis
+- General blood tests with vitamins and a lipid profile
+x: Asymmetric loss (per NICE, 15 dB or more between ears at two adjacent frequencies) or unilateral tinnitus requires MRI to rule out a vestibular schwannoma. Calling it "normal for age" is exactly what the article warns against.
+
+@oido|aud|enfermedades/hipoacusia-neurosensorial/|comprensión de frases inferior al 50
+Q: Según la referencia de NICE (TA566, 2019), ¿qué perfil hace a un adulto candidato a implante coclear?
+= Umbrales de 80 dB o más en al menos dos frecuencias y comprensión de frases inferior al 50 % con audífonos
+- Umbrales de 35 dB o más en el mejor oído, con cualquier resultado en la logoaudiometría
+- Pérdida unilateral leve con acúfeno, aunque entienda bien con audífono
+- Edad menor de 65 años y pérdida moderada estable durante al menos un año
+X: NICE considera candidatos a quienes tienen umbrales de 80 dB o más en al menos dos frecuencias entre 500 y 4.000 Hz y entienden menos del 50 % de las frases con audífonos bien adaptados. Una pérdida discapacitante (más de 35 dB) indica audífonos, no implante, si la discriminación es aceptable.
+q: According to the NICE reference (TA566, 2019), which profile makes an adult a candidate for a cochlear implant?
+= Thresholds of 80 dB or more at two or more frequencies and sentence recognition below 50% with hearing aids
+- Thresholds of 35 dB or more in the better ear, with any speech audiometry result
+- Mild unilateral loss with tinnitus, even if speech is well understood with a hearing aid
+- Age under 65 and moderate loss that has been stable for at least a year
+x: NICE considers candidates those with thresholds of 80 dB or more at two or more frequencies between 500 and 4,000 Hz who understand less than 50% of sentences with well-fitted hearing aids. A disabling loss (over 35 dB) calls for hearing aids, not an implant, when discrimination is acceptable.
+
+@oido|est|enfermedades/hipoacusia-neurosensorial/|pasan de inaudibles a molestos
+Q: ¿Qué describe el fenómeno de reclutamiento en la hipoacusia neurosensorial coclear?
+= Los sonidos pasan de inaudibles a molestos en un margen de intensidad estrecho
+- Las células ciliadas dañadas se regeneran tras un periodo de reposo auditivo
+- La audición mejora en ambientes ruidosos respecto a los silenciosos
+- El nervio auditivo compensa la pérdida aumentando su umbral con la edad
+X: El reclutamiento hace que los sonidos pasen de inaudibles a molestos en un margen estrecho y explica la molestia con ruidos fuertes. En el ser humano las células ciliadas no se regeneran, de ahí que la mayoría de estas pérdidas sean permanentes.
+q: What does the phenomenon of recruitment describe in cochlear sensorineural hearing loss?
+= Sounds go from inaudible to uncomfortable over a narrow range of loudness
+- Damaged hair cells regenerate after a period of auditory rest
+- Hearing improves in noisy settings compared with quiet ones
+- The auditory nerve compensates for the loss by raising its threshold with age
+x: Recruitment means sounds go from inaudible to uncomfortable over a narrow range, explaining discomfort with loud noises. Human hair cells do not regenerate, which is why most of these losses are permanent.
+
+@equilibrio|est|enfermedades/fistula-perilinfatica/|aumento brusco de la presión del líquido cefalorraquídeo
+Q: Mujer de 40 años que, al levantar un mueble pesado, nota un chasquido en el oído y después hipoacusia, acúfeno y mareo que empeora al sonarse. Si se trata de una fístula perilinfática, ¿cuál es su mecanismo?
+= Explosivo: aumento brusco de la presión del líquido cefalorraquídeo que empuja las ventanas hacia fuera
+- Implosivo: aumento brusco de la presión del oído medio que empuja las ventanas hacia dentro
+- Erosión del canal semicircular lateral por un colesteatoma
+- Desprendimiento de otoconias hacia el canal semicircular posterior
+X: Hacer fuerza, levantar peso, toser o estornudar elevan la presión del líquido cefalorraquídeo, que llega al oído interno por el acueducto coclear (mecanismo explosivo). El mecanismo implosivo se debe a la Valsalva forzada, el avión o el buceo.
+q: A 40-year-old woman lifting a heavy piece of furniture feels a pop in her ear, followed by hearing loss, tinnitus and dizziness that worsens when she blows her nose. If this is a perilymph fistula, what is the mechanism?
+= Explosive: a sudden rise in cerebrospinal fluid pressure pushing the windows outwards
+- Implosive: a sudden rise in middle ear pressure pushing the windows inwards
+- Erosion of the lateral semicircular canal by a cholesteatoma
+- Displacement of otoconia into the posterior semicircular canal
+x: Straining, lifting, coughing or sneezing raise cerebrospinal fluid pressure, which reaches the inner ear via the cochlear aqueduct (explosive mechanism). The implosive mechanism is due to forced Valsalva, flying or diving.
+
+@equilibrio|est|enfermedades/fistula-perilinfatica/|un signo negativo no descarta la fístula
+Q: Respecto al signo de la fístula (presión sobre el trago u otoscopio neumático buscando nistagmo o vértigo), ¿qué afirmación es correcta?
+= Es útil si es positivo, pero un resultado negativo no descarta la fístula
+- Un resultado negativo descarta la fístula y evita más estudios
+- Solo es valorable si la otoscopia muestra una perforación timpánica
+- Sustituye a la audiometría en el seguimiento de la fístula
+X: El signo de la fístula ayuda cuando es positivo, pero un signo negativo no descarta la fístula. No hay una prueba sencilla y fiable, por lo que el diagnóstico se apoya en la historia, la audiometría, la imagen y, donde existe, la prueba de la CTP.
+q: Regarding the fistula sign (pressure on the tragus or a pneumatic otoscope looking for nystagmus or vertigo), which statement is correct?
+= It is useful when positive, but a negative result does not rule out a fistula
+- A negative result rules out a fistula and avoids further tests
+- It can only be assessed if otoscopy shows a tympanic perforation
+- It replaces audiometry in the follow-up of a fistula
+x: The fistula sign helps when positive, but a negative sign does not exclude a fistula. There is no simple, reliable test, so diagnosis relies on history, audiometry, imaging and, where available, the CTP test.
+
+@equilibrio|est|enfermedades/fistula-perilinfatica/|sensibilidad es moderada
+Q: ¿Qué características tiene la prueba de la CTP (cochlin-tomoproteína) en el lavado del oído medio para diagnosticar una fístula perilinfática?
+= Especificidad alta y sensibilidad moderada; es rutinaria en Japón
+- Sensibilidad alta y especificidad baja; es rutinaria en Europa
+- Detecta la proteína en sangre, por lo que no requiere acceder al oído
+- Un resultado negativo excluye la fístula aunque la fuga sea intermitente
+X: La CTP es propia de la perilinfa: su especificidad es alta, pero su sensibilidad es moderada porque la fuga puede ser intermitente o haberse cerrado. Es rutinaria en Japón, mientras que en Europa y España se usa sobre todo en investigación.
+q: What are the characteristics of the CTP (cochlin-tomoprotein) test on middle ear lavage for diagnosing a perilymph fistula?
+= High specificity and moderate sensitivity; it is routine in Japan
+- High sensitivity and low specificity; it is routine in Europe
+- It detects the protein in blood, so the ear need not be accessed
+- A negative result excludes a fistula even if the leak is intermittent
+x: CTP is specific to perilymph: specificity is high, but sensitivity is moderate because the leak may be intermittent or may have closed. It is routine in Japan, whereas in Europe and Spain it is used mainly in research.
+
+@nariz|est|enfermedades/rinitis-atrofica-y-sindrome-de-la-nariz-vacia/|se coloca durante unos minutos o una hora un algodón
+Q: Mujer de 45 años con turbinectomía inferior total hace dos años que refiere sensación de asfixia y de no notar el aire pese a tener las fosas muy amplias. ¿Qué prueba sencilla apoya el diagnóstico de síndrome de la nariz vacía y orienta la cirugía?
+= La prueba del algodón humedecido en la zona donde faltaba el cornete
+- La rinomanometría, que mostrará una resistencia nasal muy elevada
+- La prueba de Cottle, tirando de la mejilla hacia fuera
+- La radiografía simple de senos paranasales
+X: Si los síntomas mejoran con un algodón humedecido colocado donde faltaba el cornete, sugiere que rellenar ese espacio puede ayudar. La rinomanometría suele mostrar una resistencia baja o normal, lo que explica la discrepancia entre sensación y medida.
+q: A 45-year-old woman who had a total inferior turbinectomy two years ago reports a feeling of suffocation and of not sensing the airflow despite very wide nasal passages. Which simple test supports a diagnosis of empty nose syndrome and guides surgery?
+= The cotton test, with moistened cotton placed where the turbinate was missing
+- Rhinomanometry, which will show very high nasal resistance
+- The Cottle manoeuvre, pulling the cheek outwards
+- Plain X-ray of the paranasal sinuses
+x: If symptoms clearly improve with moistened cotton placed where the turbinate was missing, filling that space may help. Rhinomanometry usually shows low or normal resistance, explaining the mismatch between sensation and measurement.
+
+@nariz|est|enfermedades/rinitis-atrofica-y-sindrome-de-la-nariz-vacia/|anosmia piadosa
+Q: ¿Por qué la persona con rinitis atrófica (ozena) a menudo no percibe el intenso mal olor que nota su entorno?
+= Porque la atrofia afecta también a la mucosa olfativa
+- Porque las costras bloquean solo la salida del aire espirado
+- Porque el olor procede de los pulmones y no de la nariz
+- Porque se habitúa al olor por el uso de descongestionantes
+X: La atrofia alcanza también la mucosa olfativa, la llamada «anosmia piadosa», de modo que el paciente no nota el olor que sí perciben los demás. El olor procede de las costras nasales colonizadas por bacterias, no de los pulmones.
+q: Why does a person with atrophic rhinitis (ozaena) often not notice the strong bad smell that those around them perceive?
+= Because the atrophy also affects the olfactory mucosa
+- Because the crusts block only the outflow of exhaled air
+- Because the smell comes from the lungs rather than the nose
+- Because they become used to it through decongestant use
+x: The atrophy also reaches the olfactory mucosa, the so-called "merciful anosmia", so the patient does not notice the smell others perceive. The odour comes from bacterially colonised nasal crusts, not from the lungs.
+
+@nariz|est|enfermedades/rinitis-atrofica-y-sindrome-de-la-nariz-vacia/|no recomendar descongestionantes
+Q: En un paciente con síndrome de la nariz vacía atendido en atención primaria, ¿qué medida está desaconsejada?
+= Recomendar descongestionantes nasales para «abrir» la nariz
+- Lavados nasales con suero salino de gran volumen
+- Humidificar el ambiente, sobre todo por la noche
+- Valorar el estado de ánimo y ofrecer apoyo psicológico
+X: Los descongestionantes no ayudan y empeoran la sequedad de una nariz que ya está demasiado abierta. Los lavados, la humidificación y la atención a la ansiedad y la depresión son la base del manejo.
+q: In a patient with empty nose syndrome seen in primary care, which measure is discouraged?
+= Recommending nasal decongestants to "open up" the nose
+- High-volume saline nasal irrigation
+- Humidifying the room, especially at night
+- Assessing mood and offering psychological support
+x: Decongestants do not help and worsen dryness in a nose that is already too open. Irrigation, humidification and attention to anxiety and depression are the mainstay of management.
+
+@nariz|est|enfermedades/discinesia-ciliar-primaria/|sindrome de Kartagener
+Q: Niño de 4 años con rinitis y tos húmeda todos los días desde los primeros días de vida y otitis serosa persistente. Nació a término y necesitó oxígeno varios días; una radiografía previa muestra el corazón a la derecha. ¿Qué diagnóstico es el más probable?
+= Discinesia ciliar primaria con situs inversus (síndrome de Kartagener)
+- Catarros de repetición propios del niño de guardería
+- Hipertrofia adenoidea con otitis media con derrame
+- Rinitis alérgica perenne con asma
+X: Síntomas diarios desde el nacimiento, dificultad respiratoria neonatal en un bebé a término y situs inversus sugieren una discinesia ciliar primaria; la tríada con sinusitis y bronquiectasias es el síndrome de Kartagener. Los catarros de guardería van a temporadas, con intervalos sanos.
+q: A 4-year-old has had rhinitis and a wet cough every day since the first days of life and persistent glue ear. He was born at term and needed oxygen for several days; a previous X-ray shows the heart on the right. What is the most likely diagnosis?
+= Primary ciliary dyskinesia with situs inversus (Kartagener syndrome)
+- Recurrent colds typical of a nursery-age child
+- Adenoid hypertrophy with otitis media with effusion
+- Perennial allergic rhinitis with asthma
+x: Daily symptoms from birth, neonatal respiratory distress in a term baby and situs inversus suggest primary ciliary dyskinesia; the triad with sinusitis and bronchiectasis is Kartagener syndrome. Nursery colds come in seasons, with healthy intervals.
+
+@nariz|est|enfermedades/discinesia-ciliar-primaria/|Prueba de cribado excelente
+Q: ¿Qué prueba se considera un cribado excelente de la discinesia ciliar primaria a partir de los 5-6 años?
+= La medición del óxido nítrico nasal, que está muy bajo
+- El test del sudor, que está alterado
+- La TC de senos paranasales, que muestra pólipos
+- La determinación de inmunoglobulinas, que están bajas
+X: El óxido nítrico nasal está muy bajo en la discinesia ciliar primaria y es una prueba de cribado excelente, aunque también puede bajar en la fibrosis quística o la sinusitis grave. El test del sudor alterado orienta a fibrosis quística.
+q: Which test is considered an excellent screening test for primary ciliary dyskinesia from the age of 5-6 years?
+= Nasal nitric oxide measurement, which is very low
+- The sweat test, which is abnormal
+- Sinus CT, which shows polyps
+- Immunoglobulin levels, which are low
+x: Nasal nitric oxide is very low in primary ciliary dyskinesia and is an excellent screening test, although it can also be low in cystic fibrosis or severe sinusitis. An abnormal sweat test points to cystic fibrosis.
+
+@nariz|aud|enfermedades/discinesia-ciliar-primaria/|preferidos por muchos equipos durante la etapa de lenguaje
+Q: Niña de 5 años con discinesia ciliar primaria, otitis media con derrame bilateral persistente e hipoacusia de transmisión que afecta a su lenguaje. ¿Qué opción prefieren muchos equipos durante la etapa de lenguaje?
+= Audífonos, con revisiones audiológicas periódicas
+- Tubos de ventilación bilaterales lo antes posible
+- Gotas óticas con aminoglucósidos de forma continuada
+- Esperar sin controles hasta la adolescencia
+X: En la discinesia ciliar primaria muchos equipos prefieren audífonos durante la etapa de lenguaje, porque los tubos de ventilación se asocian con mucha frecuencia a otorrea crónica y perforaciones. Los aminoglucósidos ototóxicos se evitan.
+q: A 5-year-old girl with primary ciliary dyskinesia has persistent bilateral otitis media with effusion and conductive hearing loss affecting her language. Which option do many teams prefer during the language-learning years?
+= Hearing aids, with regular audiological reviews
+- Bilateral grommets as soon as possible
+- Continuous aminoglycoside ear drops
+- Waiting without follow-up until adolescence
+x: In primary ciliary dyskinesia many teams prefer hearing aids during the language years, because grommets are very often followed by chronic otorrhoea and perforations. Ototoxic aminoglycosides are avoided.
+
+@garganta-voz|est|enfermedades/nodulos-de-cuerdas-vocales/|unión de los tercios anterior y medio
+Q: ¿Dónde y cómo aparecen típicamente los nódulos de cuerdas vocales?
+= Bilaterales y simétricos, en la unión de los tercios anterior y medio
+- Unilaterales, en la apófisis vocal de la parte posterior
+- Bilaterales, a lo largo de toda la cuerda, en fumadores
+- Unilaterales y pediculados, en la comisura anterior
+X: Los nódulos se forman en el punto de máximo impacto, la unión de los tercios anterior y medio, a ambos lados y enfrentados. En la apófisis vocal, posterior, se sitúa el granuloma laríngeo; las cuerdas hinchadas en toda su longitud en fumadores son el edema de Reinke.
+q: Where and how do vocal cord nodules typically appear?
+= Bilateral and symmetrical, at the junction of the anterior and middle thirds
+- Unilateral, on the vocal process at the back
+- Bilateral, along the whole length of the cord, in smokers
+- Unilateral and pedunculated, at the anterior commissure
+x: Nodules form at the point of maximum impact, the junction of the anterior and middle thirds, on both sides and facing each other. A laryngeal granuloma sits on the posterior vocal process; cords swollen along their whole length in smokers are Reinke's oedema.
+
+@garganta-voz|aud|enfermedades/nodulos-de-cuerdas-vocales/|Terapia de voz con logopeda
+Q: Maestra de 34 años con ronquera y fatiga vocal que empeora al final de la semana. La estroboscopia muestra lesiones pequeñas, bilaterales y simétricas, con onda mucosa conservada. ¿Cuál es el tratamiento de primera elección?
+= Terapia de voz con logopeda, con higiene vocal y ejercicios diarios
+- Microcirugía laríngea en las primeras semanas
+- Reposo vocal absoluto durante al menos un mes
+- Corticoide intralesional en la consulta
+X: La terapia de voz con logopeda, durante unas 8-12 semanas, es la primera elección y resuelve o mejora la mayoría de los nódulos; la cirugía se reserva para nódulos fibrosos que persisten tras al menos 3 meses de terapia bien hecha. El reposo vocal absoluto prolongado no se recomienda.
+q: A 34-year-old teacher has hoarseness and vocal fatigue that worsen towards the end of the week. Stroboscopy shows small, bilateral, symmetrical lesions with a preserved mucosal wave. What is the first-line treatment?
+= Voice therapy with a speech and language therapist, with vocal hygiene and daily exercises
+- Laryngeal microsurgery within the first few weeks
+- Absolute voice rest for at least a month
+- Intralesional steroid injection in clinic
+x: Voice therapy with a speech and language therapist, over about 8-12 weeks, is first line and resolves or improves most nodules; surgery is reserved for fibrous nodules persisting after at least 3 months of well-conducted therapy. Prolonged absolute voice rest is not recommended.
+
+@garganta-voz|est|enfermedades/nodulos-de-cuerdas-vocales/|una asimetría marcada, hace sospechar un
+Q: En una paciente remitida con diagnóstico de «nódulos», la videolaringoestroboscopia muestra una onda mucosa muy reducida en un lado y una asimetría marcada. ¿Qué lesión debe sospecharse?
+= Un quiste o un pólipo de cuerda vocal
+- Nódulos blandos en fase reversible
+- Una disfonía por tensión muscular sin lesión
+- Un edema de Reinke bilateral
+X: En los nódulos la onda mucosa está conservada o poco alterada; una onda muy reducida en un lado o una asimetría marcada hace sospechar un quiste o un pólipo, que responden peor a la logopedia. La disfonía por tensión muscular cursa con cuerdas normales.
+q: In a patient referred with a diagnosis of "nodules", videolaryngostroboscopy shows a markedly reduced mucosal wave on one side and clear asymmetry. Which lesion should be suspected?
+= A vocal cord cyst or polyp
+- Soft nodules in the reversible phase
+- Muscle tension dysphonia without a lesion
+- Bilateral Reinke's oedema
+x: In nodules the mucosal wave is preserved or only slightly altered; a markedly reduced wave on one side or clear asymmetry suggests a cyst or polyp, which respond less well to voice therapy. Muscle tension dysphonia occurs with normal cords.
+
+@cabeza-cuello|est|enfermedades/crup/|en todos los grados de gravedad
+Q: Niño de 2 años con catarro desde hace un día que de madrugada presenta tos perruna, llanto ronco y estridor solo cuando llora, sin tiraje en reposo. ¿Qué tratamiento está indicado?
+= Una dosis única de corticoide oral, habitualmente dexametasona
+- Vahos de agua caliente y jarabe antitusivo
+- Antibiótico oral durante siete días
+- Salbutamol inhalado cada cuatro horas
+X: Es un crup leve, y una dosis única de corticoide oral está indicada en todos los grados de gravedad, también en el leve. Los vahos no aportan beneficio y pueden quemar; el salbutamol no actúa sobre el edema subglótico.
+q: A 2-year-old with a cold for one day develops a barking cough, hoarse cry and stridor only when crying in the early hours, with no recession at rest. Which treatment is indicated?
+= A single dose of oral corticosteroid, usually dexamethasone
+- Hot steam inhalations and cough syrup
+- Oral antibiotics for seven days
+- Inhaled salbutamol every four hours
+x: This is mild croup, and a single dose of oral corticosteroid is indicated at every level of severity, including mild. Steam brings no benefit and can burn; salbutamol does not act on subglottic oedema.
+
+@cabeza-cuello|est|enfermedades/crup/|en observación al menos 2-4 horas
+Q: Tras administrar adrenalina nebulizada a un niño con crup moderado, el estridor mejora a los 20 minutos. ¿Qué se debe hacer?
+= Mantenerlo en observación al menos 2-4 horas antes del alta
+- Darle el alta inmediata, ya que la respuesta confirma un cuadro leve
+- Repetir la adrenalina cada 30 minutos durante 24 horas en casa
+- Pedir una radiografía de cuello para confirmar el signo del campanario
+X: El efecto de la adrenalina nebulizada dura unas 2 horas, por lo que hay que observar al niño al menos 2-4 horas para comprobar que los síntomas no reaparecen. No hacen falta radiografías en el crup típico.
+q: After nebulised adrenaline is given to a child with moderate croup, the stridor improves within 20 minutes. What should be done?
+= Observe the child for at least 2-4 hours before discharge
+- Discharge immediately, as the response confirms a mild illness
+- Repeat the adrenaline every 30 minutes for 24 hours at home
+- Request a neck X-ray to confirm the steeple sign
+x: The effect of nebulised adrenaline lasts about 2 hours, so the child must be observed for at least 2-4 hours to check that symptoms do not return. X-rays are not needed in typical croup.
+
+@cabeza-cuello|est|enfermedades/crup/|no explorar la boca
+Q: Niño de 4 años no vacunado frente a Haemophilus influenzae tipo b, con fiebre alta de comienzo brusco, aspecto tóxico, babeo, voz apagada y sentado inclinado hacia delante, sin tos perruna. ¿Qué actitud es la correcta?
+= Sospechar epiglotitis: no explorar la boca, dar oxígeno y avisar a anestesia y ORL
+- Explorar la garganta con depresor para confirmar el diagnóstico
+- Tratar como crup con dexametasona oral y alta a domicilio
+- Tumbarlo en la camilla para auscultarlo mejor
+X: El comienzo brusco, el babeo, el aspecto tóxico y la ausencia de tos perruna orientan a epiglotitis, una urgencia vital en la que no se debe explorar la boca. Tumbar al niño o separarlo de sus padres puede precipitar la obstrucción.
+q: A 4-year-old not vaccinated against Haemophilus influenzae type b has a sudden high fever, a toxic appearance, drooling, a muffled voice and sits leaning forward, without a barking cough. What is the correct approach?
+= Suspect epiglottitis: do not examine the mouth, give oxygen and call anaesthesia and ENT
+- Examine the throat with a tongue depressor to confirm the diagnosis
+- Treat as croup with oral dexamethasone and discharge home
+- Lay the child flat on the couch to auscultate better
+x: Sudden onset, drooling, a toxic appearance and no barking cough point to epiglottitis, a life-threatening emergency in which the mouth must not be examined. Laying the child down or separating them from their parents may precipitate obstruction.
+
+@cabeza-cuello|est|enfermedades/ronquido-simple/|Vibración sin cierres ni caídas de oxígeno relevantes
+Q: ¿Qué caracteriza al ronquido simple o primario frente a la apnea obstructiva del sueño?
+= Vibración sin cierres ni caídas de oxígeno relevantes y sin somnolencia diurna
+- Cierres parciales repetidos con microdespertares y somnolencia
+- Pausas sin ronquido ni esfuerzo respiratorio
+- Ruido agudo inspiratorio de origen laríngeo
+X: En el ronquido simple hay vibración sin cierres ni caídas de oxígeno relevantes, con un índice de apnea-hipopnea inferior a 5 por hora. Las pausas sin ronquido ni esfuerzo corresponden a la apnea central, y el ruido agudo inspiratorio, al estridor nocturno.
+q: What characterises simple (primary) snoring as opposed to obstructive sleep apnoea?
+= Vibration without significant airway closure or oxygen drops and without daytime sleepiness
+- Repeated partial closures with micro-arousals and sleepiness
+- Pauses without snoring or respiratory effort
+- High-pitched inspiratory noise of laryngeal origin
+x: Simple snoring involves vibration without significant closures or oxygen drops, with an apnoea-hypopnoea index below 5 per hour. Pauses without snoring or effort are central apnoea, and high-pitched inspiratory noise is nocturnal stridor.
+
+@cabeza-cuello|est|enfermedades/ronquido-simple/|a la unidad de sueño
+Q: Varón de 55 años que ronca; su pareja ha observado pausas respiratorias, puntúa 14 en la escala de Epworth y tiene una hipertensión resistente al tratamiento. ¿Qué actitud es la adecuada?
+= Derivación preferente a la unidad de sueño para un estudio del sueño
+- Medidas generales y seguimiento en atención primaria
+- Uvulopalatofaringoplastia sin más estudios
+- Aplicación de móvil para descartar la apnea
+X: Las pausas observadas, un Epworth mayor de 10 y la hipertensión resistente sugieren una apnea y requieren derivación preferente a la unidad de sueño. Las aplicaciones de móvil no diagnostican ni descartan una apnea.
+q: A 55-year-old man snores; his partner has noticed breathing pauses, he scores 14 on the Epworth scale and has treatment-resistant hypertension. What is the appropriate approach?
+= Priority referral to the sleep unit for a sleep study
+- General measures and follow-up in primary care
+- Uvulopalatopharyngoplasty without further tests
+- A mobile phone app to rule out apnoea
+x: Observed pauses, an Epworth score above 10 and resistant hypertension suggest apnoea and warrant priority referral to the sleep unit. Phone apps neither diagnose nor rule out apnoea.
+
+@cabeza-cuello|est|enfermedades/ronquido-simple/|no está indicada en el ronquido simple
+Q: Sobre el tratamiento del ronquido simple, ¿cuál de estas afirmaciones es correcta?
+= La CPAP no está indicada; se reserva para la apnea obstructiva del sueño
+- La cirugía nasal aislada suele eliminar el ronquido por completo
+- Las técnicas sobre el paladar no presentan recaídas con los años
+- El dispositivo de avance mandibular se coloca sin descartar antes una apnea
+X: La CPAP elimina el ronquido, pero no está indicada en el ronquido simple. La cirugía nasal por sí sola rara vez lo elimina, las técnicas palatinas recaen en una parte importante de casos y el dispositivo mandibular se indica tras descartar una apnea.
+q: Regarding the treatment of simple snoring, which statement is correct?
+= CPAP is not indicated; it is reserved for obstructive sleep apnoea
+- Nasal surgery alone usually eliminates snoring completely
+- Palatal techniques do not relapse over the years
+- A mandibular advancement device is fitted without first ruling out apnoea
+x: CPAP abolishes snoring but is not indicated in simple snoring. Nasal surgery alone rarely eliminates it, palatal procedures relapse in a substantial proportion of cases and the mandibular device is used after apnoea has been excluded.
+
+@audiologia|aud|audiologia/cribado-auditivo-neonatal/|cribado antes del primer mes
+Q: ¿Qué significa el objetivo 1-3-6 del cribado auditivo neonatal (CODEPEH, JCIH 2019)?
+= Cribado antes del primer mes, diagnóstico antes de los 3 meses e intervención antes de los 6
+- Cribado al primer día, audífono a los 3 meses e implante coclear a los 6
+- Una prueba al mes, otra a los 3 meses y otra a los 6 meses en todos los bebés
+- Cribado antes del primer año, diagnóstico a los 3 años e intervención a los 6
+X: El objetivo 1-3-6 fija cribado antes del primer mes, diagnóstico antes de los 3 meses e intervención antes de los 6. Los programas que ya lo cumplen pueden aspirar a un calendario 1-2-3.
+q: What does the 1-3-6 goal of newborn hearing screening (CODEPEH, JCIH 2019) mean?
+= Screening before 1 month, diagnosis before 3 months and intervention before 6 months
+- Screening on day one, a hearing aid at 3 months and a cochlear implant at 6 months
+- One test at 1 month, another at 3 months and another at 6 months in every baby
+- Screening before 1 year, diagnosis at 3 years and intervention at 6 years
+x: The 1-3-6 goal sets screening before 1 month, diagnosis before 3 months and intervention before 6 months. Programmes already meeting it may aim for a 1-2-3 timetable.
+
+@audiologia|aud|audiologia/cribado-auditivo-neonatal/|por el mayor riesgo de neuropatía auditiva
+Q: Recién nacido ingresado 10 días en neonatología, con ventilación mecánica. ¿Qué técnica debe usarse para su cribado auditivo?
+= Potenciales evocados auditivos de tronco automatizados (PEATCa)
+- Otoemisiones acústicas como única prueba
+- Palmadas detrás del bebé observando si se sobresalta
+- Timpanometría convencional
+X: En los bebés ingresados más de 5 días o con factores de riesgo se usan siempre PEATCa, por el mayor riesgo de neuropatía auditiva. Las otoemisiones no exploran el nervio auditivo y no detectan la neuropatía.
+q: A newborn spent 10 days in the neonatal unit on mechanical ventilation. Which technique should be used for hearing screening?
+= Automated auditory brainstem response (AABR)
+- Otoacoustic emissions as the only test
+- Clapping behind the baby to see whether it startles
+- Conventional tympanometry
+x: Babies admitted for more than 5 days or with risk factors should always have AABR, because of the higher risk of auditory neuropathy. Otoacoustic emissions do not test the auditory nerve and miss auditory neuropathy.
+
+@audiologia|est|audiologia/cribado-auditivo-neonatal/|en las primeras 2-3 semanas de vida
+Q: Un recién nacido no pasa el cribado auditivo en el segundo intento. Además de derivarlo a diagnóstico audiológico, ¿qué estudio recomienda la CODEPEH y en qué plazo?
+= PCR de citomegalovirus en saliva u orina en las primeras 2-3 semanas de vida
+- Serología de rubéola en la madre a los 6 meses del parto
+- Estudio genético de GJB2 antes del alta, en lugar de los potenciales
+- TC de hueso temporal en las primeras 48 horas
+X: El CMV congénito es la causa no genética más frecuente de sordera infantil; se estudia con PCR en saliva u orina en las primeras 2-3 semanas, porque después no se distingue una infección congénita de una adquirida. El estudio genético se ofrece tras confirmar la hipoacusia, no en lugar del diagnóstico audiológico.
+q: A newborn fails hearing screening at the second attempt. Besides referral for audiological diagnosis, which test does CODEPEH recommend and within what time frame?
+= Cytomegalovirus PCR on saliva or urine within the first 2-3 weeks of life
+- Maternal rubella serology 6 months after delivery
+- GJB2 genetic testing before discharge, instead of brainstem testing
+- Temporal bone CT within the first 48 hours
+x: Congenital CMV is the commonest non-genetic cause of childhood deafness; it is tested by PCR on saliva or urine in the first 2-3 weeks, because after that congenital and acquired infection cannot be told apart. Genetic testing is offered once hearing loss is confirmed, not instead of audiological diagnosis.
+
+@pruebas-tratamientos-farmacos|est|pruebas/otoscopia-y-otomicroscopia/|la mejor técnica clínica para detectar líquido
+Q: ¿Cuál es la mejor técnica clínica para detectar líquido en el oído medio?
+= La otoscopia neumática
+- La otoscopia simple con otoscopio LED
+- La inspección del pabellón y la presión del trago
+- La prueba de Rinne con diapasón
+X: La otoscopia neumática, que comprueba si el tímpano se mueve, es la mejor técnica clínica para detectar líquido en el oído medio (sensibilidad del 94 % y especificidad del 80 % en la revisión de Takata). La otoscopia simple rinde peor.
+q: What is the best clinical technique for detecting fluid in the middle ear?
+= Pneumatic otoscopy
+- Simple otoscopy with an LED otoscope
+- Inspection of the pinna and pressure on the tragus
+- The Rinne tuning fork test
+x: Pneumatic otoscopy, which checks whether the eardrum moves, is the best clinical technique for detecting middle ear fluid (94% sensitivity and 80% specificity in Takata's review). Simple otoscopy performs worse.
+
+@pruebas-tratamientos-farmacos|est|pruebas/otoscopia-y-otomicroscopia/|bolsa de retracción en la pars flaccida
+Q: Varón de 60 años con otorrea fétida de repetición. En la otoscopia se ven escamas blancas y una bolsa de retracción en la pars flaccida. ¿Qué sospecha y qué actitud son correctas?
+= Colesteatoma; derivación preferente a ORL y TC
+- Timpanoesclerosis; no requiere ninguna actuación
+- Exostosis; observación salvo obstrucción
+- Otomicosis; limpieza y antifúngico tópico sin derivar
+X: Las escamas blancas, la bolsa de retracción en la pars flaccida y la otorrea fétida sugieren un colesteatoma, que se deriva de forma preferente a ORL para estudio con TC. La timpanoesclerosis se ve como placas blancas calcáreas, sin otorrea.
+q: A 60-year-old man has recurrent foul-smelling otorrhoea. Otoscopy shows white debris and a retraction pocket in the pars flaccida. What is the suspected diagnosis and correct approach?
+= Cholesteatoma; priority referral to ENT and CT
+- Tympanosclerosis; no action needed
+- Exostoses; observation unless obstructive
+- Otomycosis; cleaning and topical antifungal without referral
+x: White debris, a pars flaccida retraction pocket and foul otorrhoea suggest cholesteatoma, referred with priority to ENT for CT. Tympanosclerosis appears as chalky white plaques, without discharge.
+
+@pruebas-tratamientos-farmacos|aud|pruebas/analisis-acustico-y-perceptivo-de-la-voz/|Cada rasgo de 0 (normal) a 3 (grave)
+Q: En la escala perceptiva GRBAS, ¿qué valora y cómo se puntúa?
+= Grado, rugosidad, soplo, astenia y tensión, cada rasgo de 0 a 3
+- Gravedad, resonancia, tono, intensidad y estabilidad, en una línea de 100 mm
+- Treinta preguntas funcionales, físicas y emocionales, de 0 a 120
+- Seis medidas acústicas combinadas en un índice de 0 a 10
+X: La GRBAS (Hirano, 1981) puntúa grado, rugosidad, soplo, astenia y tensión de 0 (normal) a 3 (grave). La línea analógica de 100 mm corresponde a la CAPE-V, las 30 preguntas al VHI-30 y el índice de 0 a 10 al AVQI.
+q: In the GRBAS perceptual scale, what is assessed and how is it scored?
+= Grade, roughness, breathiness, asthenia and strain, each rated from 0 to 3
+- Severity, resonance, pitch, loudness and stability, on a 100 mm line
+- Thirty functional, physical and emotional questions, scored 0 to 120
+- Six combined acoustic measures in an index from 0 to 10
+x: GRBAS (Hirano, 1981) rates grade, roughness, breathiness, asthenia and strain from 0 (normal) to 3 (severe). The 100 mm analogue line belongs to CAPE-V, the 30 questions to VHI-30 and the 0-10 index to AVQI.
+
+@pruebas-tratamientos-farmacos|aud|pruebas/analisis-acustico-y-perceptivo-de-la-voz/|sugiere un cierre glótico insuficiente
+Q: Varón de 62 años con voz muy soplada desde una cirugía de tiroides. En la valoración logopédica, su mejor tiempo máximo de fonación es de 6 segundos. ¿Qué sugiere este dato?
+= Un cierre glótico insuficiente, como en una parálisis de cuerda vocal
+- Una voz normal, ya que el límite inferior es de 5 segundos
+- Una disfonía por tensión muscular con hipercierre glótico
+- Una distonía laríngea con espasmos en ciertas palabras
+X: Los adultos sanos suelen superar los 15-20 segundos; por debajo de unos 10 segundos sugiere un cierre glótico insuficiente (parálisis, atrofia, surco). La ronquera tras cirugía de tiroides requiere además derivación preferente para ver la laringe.
+q: A 62-year-old man has had a very breathy voice since thyroid surgery. At speech and language therapy assessment, his best maximum phonation time is 6 seconds. What does this suggest?
+= Insufficient glottic closure, as in vocal cord palsy
+- A normal voice, as the lower limit is 5 seconds
+- Muscle tension dysphonia with glottic over-closure
+- Laryngeal dystonia with spasms on certain words
+x: Healthy adults usually exceed 15-20 seconds; below about 10 seconds suggests insufficient glottic closure (palsy, atrophy, sulcus). Hoarseness after thyroid surgery also warrants priority referral to visualise the larynx.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/otoplastia/|primeras semanas de vida
+Q: Recién nacido de 10 días con orejas prominentes; los padres están preocupados. ¿Qué se les debe ofrecer desde atención primaria?
+= Informar del moldeado auricular con férulas y derivar pronto, en las primeras semanas
+- Esperar a los 5-6 años para valorar una otoplastia
+- Cintas adhesivas compradas por internet hasta la edad escolar
+- Tranquilizar, porque las orejas prominentes se corrigen solas
+X: Durante las primeras semanas de vida el cartílago es muy maleable y los moldes precoces pueden corregir muchas orejas prominentes sin cirugía; es una oportunidad que caduca. Pasada la etapa neonatal, las cintas no moldean de forma duradera.
+q: A 10-day-old baby has prominent ears and the parents are worried. What should be offered in primary care?
+= Inform them about ear moulding with splints and refer early, within the first weeks
+- Wait until age 5-6 to consider otoplasty
+- Adhesive tapes bought online until school age
+- Reassure them, because prominent ears correct themselves
+x: In the first weeks of life the cartilage is very malleable and early moulding can correct many prominent ears without surgery; it is a window that closes. After the neonatal period, tapes do not reshape the ear lastingly.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/otoplastia/|requiere drenaje para evitar necrosis del cartílago
+Q: Niño de 8 años operado de otoplastia hace 24 horas que presenta dolor intenso y creciente en una oreja que no cede con analgésicos. ¿Qué complicación hay que descartar y por qué es urgente?
+= Un hematoma, que requiere drenaje para evitar la necrosis del cartílago
+- Una recidiva precoz, que obliga a reoperar en el mismo día
+- Una extrusión de suturas, que se trata con retirada programada
+- Una cicatriz queloide, que se trata con presoterapia
+X: El hematoma aparece en las primeras 24-72 horas con dolor intenso y creciente; necesita drenaje urgente para evitar la necrosis del cartílago y la «oreja en coliflor». La extrusión de suturas y el queloide aparecen meses después.
+q: An 8-year-old boy who had otoplasty 24 hours ago has severe, increasing pain in one ear not relieved by painkillers. Which complication must be ruled out, and why is it urgent?
+= A haematoma, which needs drainage to prevent cartilage necrosis
+- Early recurrence, requiring same-day reoperation
+- Suture extrusion, managed with planned removal
+- A keloid scar, treated with pressure therapy
+x: A haematoma appears in the first 24-72 hours with severe, increasing pain; it needs urgent drainage to prevent cartilage necrosis and a "cauliflower ear". Suture extrusion and keloids appear months later.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/cirugia-transoral-robotica-y-laser/|un pequeño sangrado puede anunciar uno mayor
+Q: Varón de 58 años operado hace 9 días de un cáncer de base de lengua mediante cirugía transoral robótica. Escupe una pequeña cantidad de sangre roja. ¿Qué debe hacer?
+= Acudir a urgencias de inmediato o llamar al 112
+- Hacer gárgaras con agua fría y consultar si se repite
+- Pedir cita con su médico de familia en los próximos días
+- Esperar a la revisión oncológica programada
+X: La hemorragia posoperatoria es la complicación más temida y aparece sobre todo en las primeras 2 semanas; un pequeño sangrado puede anunciar uno mayor, por lo que requiere urgencias inmediatas. Retrasar la consulta por un sangrado «pequeño» es un error frecuente.
+q: A 58-year-old man had transoral robotic surgery for tongue base cancer 9 days ago. He spits out a small amount of bright red blood. What should he do?
+= Go to A&E immediately or call 112
+- Gargle with cold water and seek advice if it recurs
+- Book an appointment with his GP in the next few days
+- Wait for the scheduled oncology review
+x: Postoperative haemorrhage is the most feared complication and occurs mainly in the first 2 weeks; a small bleed may herald a larger one, so immediate emergency care is needed. Delaying because a bleed is "small" is a common mistake.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/cirugia-transoral-robotica-y-laser/|resultados oncológicos parecidos
+Q: En los tumores precoces de orofaringe, ¿qué mostraron ensayos como ORATOR al comparar la cirugía transoral robótica con la radioterapia?
+= Resultados oncológicos parecidos con perfiles de efectos adversos diferentes
+- Supervivencia claramente superior con la cirugía robótica
+- Supervivencia claramente superior con la radioterapia
+- Ausencia de efectos adversos tras la cirugía transoral
+X: En los tumores precoces de orofaringe, la cirugía transoral y la radioterapia logran resultados oncológicos parecidos; la radioterapia da más sequedad de boca y fibrosis tardía, y la cirugía más dolor inicial y riesgo de hemorragia.
+q: In early oropharyngeal tumours, what did trials such as ORATOR show when comparing transoral robotic surgery with radiotherapy?
+= Similar oncological outcomes with different side-effect profiles
+- Clearly better survival with robotic surgery
+- Clearly better survival with radiotherapy
+- No adverse effects after transoral surgery
+x: In early oropharyngeal tumours, transoral surgery and radiotherapy achieve similar oncological outcomes; radiotherapy causes more dry mouth and late fibrosis, surgery more early pain and bleeding risk.
+
+@pruebas-tratamientos-farmacos|est|farmacos/farmacos-ototoxicos/|una sola dosis normal
+Q: ¿Qué importancia tiene la variante mitocondrial m.1555A>G del gen MT-RNR1?
+= En sus portadores, una sola dosis normal de aminoglucósido puede causar sordera profunda irreversible
+- Protege frente a la ototoxicidad del cisplatino en niños
+- Se hereda por vía paterna y solo afecta a varones
+- Hace reversible la hipoacusia por diuréticos de asa
+X: Alrededor de 1 de cada 500 personas de origen europeo porta esta variante; en ellas, una sola dosis normal de aminoglucósido puede dejar una sordera profunda e irreversible. Se hereda por vía materna, por eso importa preguntar por sordera tras antibióticos en la familia materna.
+q: What is the significance of the mitochondrial variant m.1555A>G in the MT-RNR1 gene?
+= In carriers, a single normal dose of an aminoglycoside can cause irreversible profound deafness
+- It protects children against cisplatin ototoxicity
+- It is inherited through the father and affects only males
+- It makes loop-diuretic hearing loss reversible
+x: About 1 in 500 people of European origin carry this variant; in them, a single normal aminoglycoside dose can cause irreversible profound deafness. It is maternally inherited, so asking about deafness after antibiotics on the mother's side matters.
+
+@pruebas-tratamientos-farmacos|est|farmacos/farmacos-ototoxicos/|Cambiar a quinolona tópica
+Q: Niño de 6 años con tubos de ventilación que presenta otorrea. Su padre trae unas gotas óticas con neomicina que tenía en casa. ¿Qué actitud es la correcta?
+= Cambiar a gotas de quinolona tópica y evitar los aminoglucósidos
+- Usar las gotas de neomicina, ya que el tímpano está íntegro
+- Lavar el oído con agua oxigenada antes de las gotas
+- Retirar los tubos en la consulta para poder usar la neomicina
+X: Con perforación o drenajes transtimpánicos, el fármaco tópico alcanza la ventana redonda, y los aminoglucósidos pueden dañar el oído interno; por eso se cambia a quinolona tópica. Con el tímpano íntegro las gotas no llegan al oído interno, pero aquí no lo está.
+q: A 6-year-old boy with grommets has ear discharge. His father brings neomycin ear drops he had at home. What is the correct approach?
+= Switch to topical quinolone drops and avoid aminoglycosides
+- Use the neomycin drops, as the eardrum is intact
+- Wash the ear with hydrogen peroxide before the drops
+- Remove the grommets in clinic so that neomycin can be used
+x: With a perforation or grommets, topical drugs reach the round window and aminoglycosides can damage the inner ear, so topical quinolones are used instead. With an intact eardrum drops do not reach the inner ear, but here it is not intact.
+
+@pruebas-tratamientos-farmacos|aud|farmacos/farmacos-ototoxicos/|frecuencias extendidas
+Q: Antes de iniciar cisplatino, ¿qué vigilancia audiológica basal se recomienda para detectar el daño lo antes posible?
+= Audiometría tonal que incluya frecuencias extendidas (9.000-16.000 Hz) y otoemisiones acústicas
+- Audiometría tonal limitada a 500-4.000 Hz, como en la clasificación de la OMS
+- Timpanometría aislada para valorar la movilidad del tímpano
+- Ninguna prueba hasta que el paciente refiera acúfenos
+X: El daño empieza casi siempre en frecuencias muy altas, por encima de 8.000 Hz, que la audiometría convencional no explora; por eso se incluyen frecuencias extendidas y otoemisiones. Esperar a los síntomas impide cambiar de fármaco o dosis a tiempo.
+q: Before starting cisplatin, which baseline audiological monitoring is recommended to detect damage as early as possible?
+= Pure-tone audiometry including extended high frequencies (9,000-16,000 Hz) and otoacoustic emissions
+- Pure-tone audiometry limited to 500-4,000 Hz, as in the WHO classification
+- Tympanometry alone to assess eardrum mobility
+- No testing until the patient reports tinnitus
+x: Damage almost always begins at very high frequencies, above 8,000 Hz, which conventional audiometry does not test; hence extended frequencies and otoacoustic emissions are included. Waiting for symptoms prevents timely changes of drug or dose.
+
+@guias-historia|aud|novedades/implantes-cocleares-nuevas-indicaciones/|No hay límite superior de edad
+Q: Mujer de 82 años, con buena salud general y motivada, con hipoacusia severa bilateral que entiende mal pese a audífonos bien adaptados. ¿Qué es lo adecuado según los criterios actuales?
+= Derivarla a la unidad de implantes, porque no hay límite superior de edad
+- Descartar el implante coclear por superar los 75 años
+- Aumentar la ganancia de los audífonos y no derivar
+- Ofrecer solo un implante auditivo de tronco cerebral
+X: No hay límite superior de edad: cuentan la salud general y la motivación, y los mayores de 80 años obtienen beneficios comparables a los más jóvenes. La idea de que «a mi edad no merece la pena» es una de las causas de que menos del 10 % de los candidatos tenga un implante.
+q: An 82-year-old woman in good general health and well motivated has severe bilateral hearing loss and understands poorly despite well-fitted hearing aids. What is appropriate under current criteria?
+= Refer her to the implant unit, as there is no upper age limit
+- Rule out a cochlear implant because she is over 75
+- Increase the hearing aid gain and not refer
+- Offer only an auditory brainstem implant
+x: There is no upper age limit: general health and motivation are what count, and people over 80 gain benefits comparable to younger patients. The belief that "it's not worth it at my age" is one reason fewer than 10% of candidates have an implant.
+
+@guias-historia|est|novedades/implantes-cocleares-nuevas-indicaciones/|Hipoacusia profunda tras meningitis
+Q: Niño de 3 años que se recupera de una meningitis bacteriana y presenta una hipoacusia profunda bilateral. ¿Con qué prioridad debe derivarse a la unidad de implantes?
+= Urgente, por el riesgo de osificación de la cóclea
+- Normal, tras un año de prueba con audífonos
+- Preferente, cuando cumpla los 5 años
+- No procede, porque la meningitis contraindica el implante
+X: La hipoacusia profunda tras meningitis se deriva de forma urgente a la unidad de implantes, porque la osificación coclear puede dificultar la inserción del electrodo; incluso se implanta antes de la edad habitual en estos casos. Esperar un año con audífonos haría perder esa ventana.
+q: A 3-year-old recovering from bacterial meningitis has bilateral profound hearing loss. With what priority should he be referred to the implant unit?
+= Urgently, because of the risk of cochlear ossification
+- Routinely, after a one-year hearing aid trial
+- With priority, once he turns 5
+- Not at all, because meningitis contraindicates implantation
+x: Profound hearing loss after meningitis is referred urgently to the implant unit, because cochlear ossification can hinder electrode insertion; such children are even implanted earlier than usual. Waiting a year with hearing aids would lose that window.
+
+@guias-historia|est|historia/beethoven-goya-y-otros-sordos-celebres/|Testamento de Heiligenstadt
+Q: ¿Qué es el llamado Testamento de Heiligenstadt (1802)?
+= Una carta de Beethoven a sus hermanos, nunca enviada, sobre el sufrimiento que le causaba su sordera
+- El informe de la autopsia de Beethoven, que describió nervios auditivos adelgazados
+- El documento de compra de la Quinta del Sordo por parte de Goya
+- Un tratado legal que reconocía derechos a los sordos educados
+X: En octubre de 1802 Beethoven escribió a sus hermanos una carta que nunca envió, en la que confesaba haber pensado en quitarse la vida por su sordera. La autopsia, de 1827, es la que describió unos nervios auditivos adelgazados.
+q: What is the so-called Heiligenstadt Testament (1802)?
+= A letter from Beethoven to his brothers, never sent, about the suffering his deafness caused him
+- Beethoven's post-mortem report, which described thinned auditory nerves
+- Goya's deed of purchase for the Quinta del Sordo
+- A legal treatise granting rights to educated deaf people
+x: In October 1802 Beethoven wrote a letter to his brothers, never sent, admitting he had considered taking his own life because of his deafness. The 1827 post-mortem is what described thinned auditory nerves.
+
+@guias-historia|est|historia/beethoven-goya-y-otros-sordos-celebres/|ya se llamaba así por un propietario anterior
+Q: Sobre la sordera de Goya y la Quinta del Sordo, ¿qué afirmación es correcta?
+= Goya quedó sordo tras una enfermedad grave en 1792-1793 y la finca ya se llamaba así por un propietario anterior
+- Goya nació sordo y por eso bautizó su finca como Quinta del Sordo
+- Goya perdió el oído de forma lenta durante treinta años, como Beethoven
+- La sordera de Goya se ha demostrado causada por sífilis mediante análisis de ADN
+X: Goya enfermó gravemente en el invierno de 1792-1793 y quedó sordo; la Quinta del Sordo no debe su nombre a él, sino a un propietario anterior también sordo. Las causas de su sordera siguen siendo hipótesis, sin pruebas concluyentes.
+q: Regarding Goya's deafness and the Quinta del Sordo, which statement is correct?
+= Goya became deaf after a serious illness in 1792-1793, and the estate already bore that name from a previous owner
+- Goya was born deaf and therefore named his estate the Quinta del Sordo
+- Goya lost his hearing slowly over thirty years, like Beethoven
+- DNA analysis has proved that syphilis caused Goya's deafness
+x: Goya fell seriously ill in the winter of 1792-1793 and became deaf; the Quinta del Sordo ("Deaf Man's Villa") was not named after him but after an earlier owner who was also deaf. The causes of his deafness remain hypotheses without conclusive proof.
+
+@guias-historia|est|personajes/pedro-ponce-de-leon/|primer maestro de personas sordas
+Q: ¿Por qué se recuerda a fray Pedro Ponce de León (siglo XVI)?
+= Se le considera el primer maestro de personas sordas con trabajo documentado, en el monasterio de Oña
+- Inventó la lengua de signos española que se usa hoy
+- Publicó en 1620 el primer libro impreso sobre la enseñanza de los sordos
+- Abrió en París la primera escuela pública para sordos
+X: En el monasterio de San Salvador de Oña educó a niños sordos de familias nobles y es el primer maestro de personas sordas cuyo trabajo está documentado. El libro de 1620 es de Juan Pablo Bonet y la escuela pública de París, del abate de l'Épée (1760); las lenguas de signos nacen en las comunidades sordas.
+q: Why is Friar Pedro Ponce de León (16th century) remembered?
+= He is regarded as the first teacher of deaf people whose work is documented, at the monastery of Oña
+- He invented the Spanish sign language used today
+- He published the first printed book on teaching deaf people in 1620
+- He opened the first public school for the deaf in Paris
+x: At the monastery of San Salvador de Oña he taught deaf children of noble families and is the first teacher of deaf people whose work is documented. The 1620 book is by Juan Pablo Bonet and the Paris public school was founded by the Abbé de l'Épée (1760); sign languages arise within deaf communities.
+
+@guias-historia|est|personajes/pedro-ponce-de-leon/|sin oído no había lenguaje
+Q: ¿Qué idea, heredada de una lectura de Aristóteles y recogida en las leyes castellanas, desmintió Ponce de León con sus alumnos?
+= Que sin oído no había lenguaje y, por tanto, ni razón ni instrucción posibles
+- Que la sordera congénita era contagiosa entre los hermanos
+- Que los sordos debían comunicarse exclusivamente por signos
+- Que la sordera infantil se curaba con aceites en el oído
+X: La tradición sostenía que sin oído no había lenguaje ni razón; sus alumnos llegaron a leer, escribir, hablar y ejercer derechos legales. La idea de que la comunicación debía ser solo por signos no fue la que combatió: lo que se sabe de él apunta a una combinación de recursos.
+q: Which idea, derived from a reading of Aristotle and reflected in Castilian law, did Ponce de León disprove with his pupils?
+= That without hearing there was no language and therefore no reason or education possible
+- That congenital deafness was contagious between siblings
+- That deaf people should communicate exclusively through signs
+- That childhood deafness could be cured with oils in the ear
+x: Tradition held that without hearing there was no language or reason; his pupils learnt to read, write, speak and exercise legal rights. He did not campaign against sign-only communication: what is known of him points to a combination of methods.

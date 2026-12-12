@@ -1,0 +1,700 @@
+@urgencias-sintomas|est|oido-nariz-y-garganta/el-oido-la-nariz-y-la-garganta-en-las-personas-mayores/|no debe atribuirse a la edad
+Q: Hombre de 72 años, exfumador, con ronquera progresiva desde hace 5 semanas, que su familia atribuye a «la edad». ¿Cuál es la actitud correcta?
+= Valoración con nasofibrolaringoscopia por posible cáncer de laringe
+- Tranquilizar y diagnosticar presbifonía sin más exploraciones
+- Indicar logopedia y revisar solo si persiste un año
+- Pautar corticoides inhalados y reevaluar en 6 meses
+X: Una ronquera de más de 3 semanas no debe atribuirse a la edad sin nasofibrolaringoscopia, sobre todo en fumadores o exfumadores, porque el cáncer de laringe es más frecuente a partir de los 60 años. La logopedia es útil en la presbifonía, pero solo tras descartar una lesión.
+q: A 72-year-old man, an ex-smoker, has had progressive hoarseness for 5 weeks, which his family attributes to "old age". What is the correct approach?
+= Assessment with flexible nasolaryngoscopy for possible laryngeal cancer
+- Reassure and diagnose presbyphonia without further examination
+- Refer for speech therapy and review only if it persists for a year
+- Prescribe inhaled corticosteroids and reassess in 6 months
+x: Hoarseness lasting more than 3 weeks should not be put down to age without flexible nasolaryngoscopy, especially in smokers or ex-smokers, because laryngeal cancer is more common from the age of 60. Speech therapy helps presbyphonia, but only once a lesion has been ruled out.
+
+@urgencias-sintomas|aud|oido-nariz-y-garganta/el-oido-la-nariz-y-la-garganta-en-las-personas-mayores/|cribado con el cuestionario EAT-10
+Q: Mujer de 81 años que vive en una residencia; las auxiliares refieren que tose al beber agua y que tiene la voz «mojada» después de tragar. ¿Qué herramientas de cribado propone la ficha?
+= El cuestionario EAT-10 y el método volumen-viscosidad (MECV-V)
+- La maniobra de Dix-Hallpike y el protocolo HINTS
+- El cuestionario ETDQ-7 y la timpanometría
+- La audiometría tonal y los criterios STOPP/START
+X: La tos al beber y la voz mojada son señales de disfagia orofaríngea; el cribado se hace con el EAT-10 y el MECV-V, y el estudio con evaluación endoscópica o videofluoroscopia. Toser al beber no es normal en los mayores.
+q: An 81-year-old woman living in a care home is reported by staff to cough when drinking water and to have a "wet" voice after swallowing. Which screening tools does the article propose?
+= The EAT-10 questionnaire and the volume-viscosity swallow test (V-VST)
+- The Dix-Hallpike manoeuvre and the HINTS protocol
+- The ETDQ-7 questionnaire and tympanometry
+- Pure-tone audiometry and the STOPP/START criteria
+x: Coughing when drinking and a wet voice are signs of oropharyngeal dysphagia; screening uses the EAT-10 and the V-VST, with endoscopic evaluation or videofluoroscopy for further study. Coughing when drinking is not normal in older people.
+
+@urgencias-sintomas|aud|oido-nariz-y-garganta/el-oido-la-nariz-y-la-garganta-en-las-personas-mayores/|reformularla con otras palabras
+Q: Al comunicarse con una persona mayor con hipoacusia, si no entiende una frase, ¿qué es lo más recomendable?
+= Reformularla con otras palabras en lugar de repetirla igual
+- Repetirla exactamente igual pero gritando más fuerte
+- Hablarle desde detrás para no distraerle con gestos
+- Subir el volumen de la televisión para crear contexto
+X: Se recomienda hablar de frente, con buena luz, sin gritar y reducir el ruido de fondo; si no entiende una frase, conviene reformularla con otras palabras. Gritar distorsiona la voz y no mejora la comprensión.
+q: When communicating with an older person with hearing loss, if they do not understand a sentence, what is the most advisable thing to do?
+= Rephrase it in different words rather than repeating it the same way
+- Repeat it exactly the same but shouting louder
+- Speak from behind them so gestures do not distract them
+- Turn up the television to provide context
+x: Speak face to face, in good light, without shouting, and reduce background noise; if a sentence is not understood, rephrase it in other words. Shouting distorts the voice and does not improve understanding.
+
+@urgencias-sintomas|est|sintomas/sensacion-de-nudo-en-la-garganta/|no suelen necesitarse
+Q: Mujer de 45 años con sensación de «bola» en la garganta desde hace 4 meses, que nota entre comidas y que mejora al comer; no tiene disfagia, dolor ni ronquera, y la exploración de boca y cuello es normal. ¿Cuál es la actitud más adecuada en atención primaria?
+= Explicar el diagnóstico de globo faríngeo y tranquilizar, sin pruebas extensas
+- Solicitar TC cervical y endoscopia digestiva alta de forma inmediata
+- Derivar por vía rápida de sospecha de cáncer en menos de 2 semanas
+- Pautar inhibidores de la bomba de protones de forma indefinida
+X: En el globo típico, sin signos de alarma y con exploración normal, las pruebas no suelen necesitarse y la explicación tranquiliza. Los inhibidores de la bomba de protones solo tienen sentido como prueba si hay ardor o regurgitación, y no se mantienen indefinidamente.
+q: A 45-year-old woman has had a sensation of a "lump" in her throat for 4 months, noticed between meals and relieved by eating; she has no dysphagia, pain or hoarseness, and examination of the mouth and neck is normal. What is the most appropriate approach in primary care?
+= Explain the diagnosis of globus pharyngeus and reassure, without extensive tests
+- Request a neck CT and upper GI endoscopy immediately
+- Refer on the urgent suspected cancer pathway within 2 weeks
+- Prescribe proton pump inhibitors indefinitely
+x: In typical globus without red flags and with a normal examination, tests are usually not needed and explanation is reassuring. Proton pump inhibitors only make sense as a trial if there is heartburn or regurgitation, and are not continued indefinitely.
+
+@urgencias-sintomas|est|sintomas/sensacion-de-nudo-en-la-garganta/|otalgia referida
+Q: En un paciente que consulta por sensación de nudo en la garganta, ¿cuál de los siguientes datos es un signo de alarma que obliga a hacer una endoscopia de garganta?
+= Dolor de oído con otoscopia normal, como otalgia referida
+- Que la sensación mejore al comer o beber
+- Que la sensación empeore en épocas de estrés
+- Necesidad de carraspear con frecuencia por la mañana
+X: La otalgia referida con oído normal, el dolor unilateral, la disfagia, la ronquera de más de 3 semanas o un bulto cervical son signos de alarma. La mejoría al comer es, al contrario, típica del globo funcional.
+q: In a patient presenting with a feeling of a lump in the throat, which of the following is a red flag that requires endoscopy of the throat?
+= Earache with normal otoscopy, as referred otalgia
+- The sensation improving when eating or drinking
+- The sensation worsening at times of stress
+- Needing to clear the throat frequently in the morning
+x: Referred otalgia with a normal ear, unilateral pain, dysphagia, hoarseness lasting more than 3 weeks or a neck lump are red flags. Improvement with eating is, by contrast, typical of functional globus.
+
+@urgencias-sintomas|aud|sintomas/sensacion-de-nudo-en-la-garganta/|sustituir el carraspeo
+Q: Una paciente con globo faríngeo y exploración normal es remitida a logopedia por carraspeo crónico. ¿Qué técnica forma parte del tratamiento logopédico descrito?
+= Sustituir el carraspeo por un trago de agua o una deglución suave
+- Carraspear con más fuerza para despegar la supuesta flema
+- Mantener reposo vocal absoluto durante varios meses
+- Palparse el cuello varias veces al día ante el espejo
+X: La logopedia trabaja la relajación laríngea y cervical, la higiene vocal y la sustitución del carraspeo por un sorbo de agua o una deglución suave. Carraspear irrita las cuerdas vocales y mantiene la molestia.
+q: A patient with globus pharyngeus and a normal examination is referred to speech and language therapy for chronic throat clearing. Which technique is part of the therapy described?
+= Replacing throat clearing with a sip of water or a gentle swallow
+- Clearing the throat more forcefully to dislodge the supposed phlegm
+- Keeping absolute voice rest for several months
+- Feeling the neck several times a day in front of the mirror
+x: Therapy addresses laryngeal and neck relaxation, vocal hygiene and replacing throat clearing with a sip of water or a gentle swallow. Throat clearing irritates the vocal folds and keeps the discomfort going.
+
+@oido|est|enfermedades/disfuncion-de-la-trompa-de-eustaquio/|descartar cáncer de nasofaringe
+Q: Hombre de 58 años con otitis serosa en un solo oído sin causa aparente, obstrucción nasal y algún episodio de epistaxis. ¿Qué se debe hacer?
+= Derivación preferente para endoscopia nasofaríngea
+- Maniobras de autoinsuflación y revisión en 6 meses
+- Corticoides intranasales sin más estudio
+- Colocar un tubo de ventilación sin explorar la nasofaringe
+X: En un adulto con otitis serosa unilateral sin causa clara, sobre todo con obstrucción nasal, epistaxis o bulto cervical, hay que descartar un cáncer de nasofaringe con endoscopia. Tratar solo la disfunción tubárica retrasaría el diagnóstico.
+q: A 58-year-old man has otitis media with effusion in one ear with no obvious cause, nasal obstruction and occasional epistaxis. What should be done?
+= Soon (priority) referral for nasopharyngeal endoscopy
+- Autoinflation manoeuvres and review in 6 months
+- Intranasal corticosteroids without further investigation
+- Insertion of a grommet without examining the nasopharynx
+x: In an adult with unilateral otitis media with effusion and no clear cause, especially with nasal obstruction, epistaxis or a neck lump, nasopharyngeal cancer must be ruled out by endoscopy. Treating only the tubal dysfunction would delay the diagnosis.
+
+@oido|est|enfermedades/disfuncion-de-la-trompa-de-eustaquio/|indica presión negativa
+Q: En la valoración de una disfunción obstructiva de la trompa de Eustaquio, ¿qué hallazgo timpanométrico indica presión negativa en el oído medio?
+= Curva tipo C, con el pico desplazado más allá de −100 daPa
+- Curva tipo B, plana y sin pico
+- Curva tipo A con pico centrado en 0 daPa
+- Reflejo estapedial ausente con curva normal
+X: La curva tipo C indica presión negativa en el oído medio; la tipo B (plana) indica líquido o perforación. La timpanometría es la prueba objetiva más útil en esta disfunción.
+q: When assessing obstructive Eustachian tube dysfunction, which tympanometric finding indicates negative middle ear pressure?
+= Type C curve, with the peak shifted beyond −100 daPa
+- Type B curve, flat with no peak
+- Type A curve with a peak centred at 0 daPa
+- Absent stapedial reflex with a normal curve
+x: A type C curve indicates negative middle ear pressure; a type B (flat) curve indicates fluid or perforation. Tympanometry is the most useful objective test in this condition.
+
+@oido|est|enfermedades/disfuncion-de-la-trompa-de-eustaquio/|desaconseja su uso en la trompa abierta
+Q: ¿Qué paciente es mejor candidato a la dilatación con balón de la trompa de Eustaquio según el consenso de la AAO-HNS?
+= Adulto con disfunción obstructiva crónica de más de 3 meses que no mejora con tratamiento médico
+- Adulto con trompa de Eustaquio abierta y autofonía intensa
+- Adulto con taponamiento ótico de una semana tras un resfriado
+- Adulto con hipoacusia brusca neurosensorial y tímpano normal
+X: La dilatación se reserva a adultos bien seleccionados con disfunción obstructiva crónica que no responde al tratamiento médico; el consenso desaconseja su uso en la trompa abierta. La disfunción aguda tras un catarro se resuelve casi siempre sola.
+q: According to the AAO-HNS consensus, which patient is the best candidate for balloon dilation of the Eustachian tube?
+= An adult with chronic obstructive dysfunction lasting over 3 months not improving with medical treatment
+- An adult with a patulous Eustachian tube and marked autophony
+- An adult with a blocked ear for one week after a cold
+- An adult with sudden sensorineural hearing loss and a normal eardrum
+x: Dilation is reserved for carefully selected adults with chronic obstructive dysfunction unresponsive to medical treatment; the consensus advises against its use in a patulous tube. Acute dysfunction after a cold almost always resolves on its own.
+
+@equilibrio|est|enfermedades/vestibulopatia-bilateral/|aunque el oído oiga bien
+Q: Mujer de 67 años que, semanas después de un ingreso con insuficiencia renal en el que recibió gentamicina intravenosa, nota inestabilidad al caminar que empeora a oscuras y que la imagen «salta» al andar; oye bien y no tiene vértigo en reposo. ¿Cuál es el diagnóstico más probable?
+= Vestibulopatía bilateral de origen ototóxico
+- Neuritis vestibular unilateral
+- Vértigo posicional paroxístico benigno
+- Enfermedad de Ménière en fase inicial
+X: La gentamicina es vestibulotóxica aunque el oído oiga bien y es la causa identificable más frecuente de vestibulopatía bilateral; la pérdida simétrica produce inestabilidad y oscilopsia sin vértigo. La neuritis unilateral, en cambio, causa un vértigo intenso por la asimetría entre ambos lados.
+q: A 67-year-old woman, weeks after a hospital admission with renal failure during which she received intravenous gentamicin, notices unsteadiness when walking that is worse in the dark and that her vision "jumps" as she walks; her hearing is normal and she has no vertigo at rest. What is the most likely diagnosis?
+= Bilateral vestibulopathy of ototoxic origin
+- Unilateral vestibular neuritis
+- Benign paroxysmal positional vertigo
+- Early-stage Ménière's disease
+x: Gentamicin is vestibulotoxic even when hearing is preserved and is the most common identifiable cause of bilateral vestibulopathy; symmetrical loss produces unsteadiness and oscillopsia without vertigo. Unilateral neuritis, by contrast, causes intense vertigo because of the asymmetry between the two sides.
+
+@equilibrio|est|enfermedades/vestibulopatia-bilateral/|en ambos lados en el vídeo-HIT
+Q: Según los criterios de la Bárány Society (2017), ¿qué hallazgo documenta la reducción bilateral del reflejo vestíbulo-ocular en la vestibulopatía bilateral?
+= Ganancia horizontal menor de 0,6 en ambos lados en el vídeo-HIT
+- Nistagmo evocado por la mirada con dismetría y disartria
+- Nistagmo posicional en la maniobra de Dix-Hallpike
+- Asimetría calórica mayor del 25 % hacia un solo lado
+X: El criterio C exige una ganancia horizontal menor de 0,6 en ambos lados en el vídeo-HIT, o respuestas calóricas o rotatorias muy reducidas. Una asimetría hacia un solo lado sugiere una vestibulopatía unilateral, no bilateral.
+q: According to the Bárány Society criteria (2017), which finding documents bilateral reduction of the vestibulo-ocular reflex in bilateral vestibulopathy?
+= Horizontal gain below 0.6 on both sides on video head impulse testing
+- Gaze-evoked nystagmus with dysmetria and dysarthria
+- Positional nystagmus on the Dix-Hallpike manoeuvre
+- Caloric asymmetry greater than 25% towards one side
+x: Criterion C requires a horizontal gain below 0.6 on both sides on video head impulse testing, or markedly reduced caloric or rotatory responses. Asymmetry towards one side suggests unilateral, not bilateral, vestibulopathy.
+
+@equilibrio|aud|enfermedades/vestibulopatia-bilateral/|es el pilar del tratamiento
+Q: En un paciente con vestibulopatía bilateral confirmada, ¿qué medida constituye el pilar del tratamiento?
+= Rehabilitación vestibular mantenida con estabilización de la mirada y entrenamiento del equilibrio
+- Sedantes vestibulares diarios como la sulpirida o el dimenhidrinato
+- Betahistina a largo plazo para recuperar la función perdida
+- Reposo y reducción de la actividad física para evitar caídas
+X: La rehabilitación vestibular es el pilar del tratamiento y mejora la marcha y la estabilidad con práctica mantenida. Los sedantes vestibulares empeoran la compensación y la inactividad empeora el equilibrio.
+q: In a patient with confirmed bilateral vestibulopathy, what is the mainstay of treatment?
+= Sustained vestibular rehabilitation with gaze stabilisation and balance training
+- Daily vestibular sedatives such as sulpiride or dimenhydrinate
+- Long-term betahistine to restore the lost function
+- Rest and reduced physical activity to avoid falls
+x: Vestibular rehabilitation is the mainstay of treatment and improves gait and stability with sustained practice. Vestibular sedatives impair compensation and inactivity worsens balance.
+
+@nariz|est|enfermedades/hipertrofia-de-cornetes/|apenas se reduce con vasoconstrictor
+Q: Hombre de 40 años con obstrucción nasal bilateral de años. En la prueba de descongestión, el cornete inferior apenas cambia de tamaño tras aplicar un vasoconstrictor tópico. ¿Qué sugiere este hallazgo?
+= Un componente óseo de la hipertrofia o una causa distinta de obstrucción
+- Un componente puramente mucoso que responderá al corticoide intranasal
+- Una rinitis alérgica estacional en fase aguda
+- Un ciclo nasal normal sin significado patológico
+X: Si el cornete apenas se reduce con vasoconstrictor, predomina el componente óseo o hay otra causa (tabique, válvula, pólipos); una gran reducción indica componente mucoso. El componente óseo responde a lateralización o resección parcial del hueso, no al tratamiento médico.
+q: A 40-year-old man has had bilateral nasal obstruction for years. On decongestion testing, the inferior turbinate barely changes in size after a topical vasoconstrictor. What does this finding suggest?
+= A bony component of the hypertrophy or a different cause of obstruction
+- A purely mucosal component that will respond to intranasal corticosteroids
+- Seasonal allergic rhinitis in an acute phase
+- A normal nasal cycle with no pathological significance
+x: If the turbinate barely shrinks with a vasoconstrictor, the bony component predominates or there is another cause (septum, valve, polyps); a large reduction indicates a mucosal component. The bony component responds to outfracture or partial bone resection, not to medical treatment.
+
+@nariz|est|enfermedades/hipertrofia-de-cornetes/|lo que facilita el destete
+Q: Mujer de 35 años que lleva 4 meses usando oximetazolina nasal a diario y no consigue dormir sin el spray. ¿Cuál es el manejo inicial más adecuado?
+= Retirar el descongestionante con ayuda de un corticoide intranasal
+- Aumentar la frecuencia del descongestionante por la noche
+- Turbinectomía total para resolver la obstrucción definitivamente
+- Antihistamínico oral como único tratamiento de la congestión
+X: Es una rinitis medicamentosa por uso de descongestionantes más de 5-7 días; se retiran con ayuda de un corticoide intranasal, lo que facilita el destete. Los antihistamínicos orales mejoran poco la congestión y la turbinectomía total está abandonada.
+q: A 35-year-old woman has used nasal oxymetazoline daily for 4 months and cannot sleep without the spray. What is the most appropriate initial management?
+= Withdraw the decongestant with the help of an intranasal corticosteroid
+- Increase the frequency of the decongestant at night
+- Total turbinectomy to resolve the obstruction permanently
+- An oral antihistamine as the only treatment for the congestion
+x: This is rhinitis medicamentosa from decongestant use beyond 5-7 days; the spray is withdrawn with the help of an intranasal corticosteroid, which makes weaning easier. Oral antihistamines do little for congestion and total turbinectomy has been abandoned.
+
+@nariz|est|enfermedades/hipertrofia-de-cornetes/|reducir el volumen sin quitar mucosa
+Q: ¿Cuál es el principio que guía hoy la cirugía de reducción de los cornetes inferiores?
+= Reducir el volumen sin quitar mucosa, porque esta calienta y humedece el aire
+- Extirpar el cornete completo para obtener el máximo flujo de aire
+- Destruir la superficie mucosa con cauterio para que no vuelva a crecer
+- Operar siempre antes de iniciar cualquier tratamiento médico
+X: La regla de oro moderna es reducir el volumen conservando la mucosa (radiofrecuencia submucosa, microdesbridador). La turbinectomía total está abandonada por el riesgo de sequedad, costras y síndrome de la nariz vacía.
+q: What principle guides inferior turbinate reduction surgery today?
+= Reduce the volume without removing mucosa, because the mucosa warms and humidifies the air
+- Remove the whole turbinate to obtain maximum airflow
+- Destroy the mucosal surface with cautery so it does not regrow
+- Always operate before starting any medical treatment
+x: The modern golden rule is to reduce volume while preserving mucosa (submucosal radiofrequency, microdebrider). Total turbinectomy has been abandoned because of the risk of dryness, crusting and empty nose syndrome.
+
+@nariz|est|enfermedades/cuerpo-extrano-nasal/|se debe descartar un cuerpo extraño
+Q: Niño de 3 años con moco espeso, verdoso y maloliente solo por la fosa nasal derecha desde hace 2 semanas, sin fiebre. ¿Qué debe descartarse en primer lugar?
+= Un cuerpo extraño nasal
+- Una rinosinusitis aguda bacteriana bilateral
+- Una hipertrofia adenoidea
+- Una rinitis alérgica perenne
+X: Ante un niño con moco persistente y fétido de un solo lado, se debe descartar un cuerpo extraño antes de pensar en una sinusitis. La hipertrofia adenoidea produce obstrucción bilateral con respiración bucal y ronquido.
+q: A 3-year-old boy has had thick, green, foul-smelling discharge from the right nostril only for 2 weeks, without fever. What should be ruled out first?
+= A nasal foreign body
+- Bilateral acute bacterial rhinosinusitis
+- Adenoid hypertrophy
+- Perennial allergic rhinitis
+x: In a child with persistent, foul-smelling unilateral discharge, a foreign body must be ruled out before considering sinusitis. Adenoid hypertrophy causes bilateral obstruction with mouth breathing and snoring.
+
+@nariz|est|enfermedades/cuerpo-extrano-nasal/|sin echar gotas ni lavados
+Q: Ante la sospecha de una pila de botón en la fosa nasal de un niño, ¿cuál es la actitud correcta?
+= Extracción urgente en horas, sin echar gotas ni lavados antes
+- Lavados nasales con suero para facilitar su salida espontánea
+- Observación domiciliaria y radiografía de control a la semana
+- Intentar sacarla en casa con unas pinzas de depilar
+X: La pila de botón produce una quemadura química en pocas horas y puede perforar el tabique, por lo que se extrae de forma urgente sin gotas ni lavados previos. Los intentos a ciegas en casa pueden empujarla más atrás.
+q: If a button battery is suspected in a child's nasal cavity, what is the correct approach?
+= Urgent removal within hours, without instilling drops or performing washouts beforehand
+- Saline nasal irrigation to help it come out spontaneously
+- Observation at home and a follow-up X-ray after a week
+- Trying to remove it at home with tweezers
+x: A button battery causes a chemical burn within hours and can perforate the septum, so it is removed urgently without prior drops or washouts. Blind attempts at home can push it further back.
+
+@nariz|est|enfermedades/cuerpo-extrano-nasal/|Objetos anteriores, redondeados u oclusivos
+Q: Niña de 4 años con una bolita de plástico visible en la parte anterior de la fosa nasal izquierda; está tranquila en brazos de su madre. ¿Qué técnica no invasiva puede intentarse primero?
+= Presión positiva o «beso de la madre», tapando la narina libre
+- Pinzas de cocodrilo para agarrar la bolita
+- Lavado nasal a presión por la fosa afectada
+- Aspiración nasal con la niña tumbada boca arriba
+X: La presión positiva está indicada en objetos anteriores, redondeados u oclusivos y tiene un éxito en torno al 60 % sin complicaciones relevantes. Con objetos redondos y duros, las pinzas pueden empujarlos hacia atrás.
+q: A 4-year-old girl has a plastic bead visible in the anterior part of the left nasal cavity; she is calm in her mother's arms. Which non-invasive technique can be tried first?
+= Positive pressure or the "mother's kiss", occluding the free nostril
+- Crocodile forceps to grasp the bead
+- Pressurised nasal irrigation through the affected side
+- Nasal suction with the child lying on her back
+x: Positive pressure is indicated for anterior, rounded or occlusive objects and succeeds in around 60% of cases without significant complications. With round, hard objects, forceps can push them further back.
+
+@garganta-voz|est|enfermedades/disfonia/|no se resuelve o mejora en 4 semanas
+Q: Hombre de 38 años, no fumador, con ronquera desde hace 5 semanas sin datos de alarma. Según la guía de la AAO-HNS (2018), ¿cuál es el siguiente paso?
+= Derivar para laringoscopia y ver las cuerdas vocales
+- Solicitar una TC cervical antes de explorar la laringe
+- Pautar un ciclo de antibióticos y corticoides orales
+- Iniciar inhibidores de la bomba de protones de forma empírica
+X: La guía recomienda laringoscopia si la ronquera no se resuelve o mejora en 4 semanas, y desaconseja la imagen antes de ver la laringe. Los antibióticos, los corticoides orales y los antiácidos sin signos de reflujo no se recomiendan «a ciegas».
+q: A 38-year-old non-smoker has had hoarseness for 5 weeks with no red flags. According to the AAO-HNS guideline (2018), what is the next step?
+= Refer for laryngoscopy to visualise the vocal folds
+- Request a neck CT before examining the larynx
+- Prescribe a course of antibiotics and oral corticosteroids
+- Start empirical proton pump inhibitors
+x: The guideline recommends laryngoscopy if hoarseness does not resolve or improve within 4 weeks, and advises against imaging before visualising the larynx. Antibiotics, oral corticosteroids and anti-reflux drugs without signs of reflux are not recommended blindly.
+
+@garganta-voz|est|enfermedades/disfonia/|Una cuerda inmóvil
+Q: Mujer de 50 años que, una semana después de una tiroidectomía, presenta voz aireada y débil y tose al beber líquidos. ¿Qué hallazgo laringoscópico es más probable y qué prioridad de derivación corresponde?
+= Una cuerda vocal inmóvil; derivación preferente en días
+- Nódulos simétricos en el tercio medio; derivación normal
+- Cuerdas hinchadas y translúcidas; ninguna derivación
+- Cuerdas rojas y edematosas; reposo vocal sin derivar
+X: La voz aireada tras cirugía de tiroides con tos al beber sugiere una parálisis unilateral, que se ve como una cuerda inmóvil; la disfonía tras cirugía de cuello con atragantamientos se deriva de forma preferente en días. Las cuerdas hinchadas y translúcidas corresponden al edema de Reinke de la fumadora.
+q: A 50-year-old woman, one week after a thyroidectomy, has a breathy, weak voice and coughs when drinking liquids. What laryngoscopic finding is most likely and what referral priority applies?
+= One immobile vocal fold; soon (priority) referral within days
+- Symmetrical nodules in the middle third; routine referral
+- Swollen, translucent vocal folds; no referral
+- Red, oedematous vocal folds; voice rest without referral
+x: A breathy voice after thyroid surgery with coughing on drinking suggests unilateral paralysis, seen as one immobile vocal fold; dysphonia after neck surgery with choking is referred soon, within days. Swollen, translucent folds correspond to Reinke's oedema in a female smoker.
+
+@garganta-voz|aud|enfermedades/disfonia/|Engrosamientos simétricos en el tercio medio
+Q: Maestra de 34 años con ronquera progresiva y fatiga vocal al final del día; la laringoscopia muestra engrosamientos simétricos en el tercio medio de ambas cuerdas. ¿Cuál es el tratamiento de base?
+= Terapia vocal con logopeda e higiene vocal
+- Microcirugía laríngea inmediata de ambas lesiones
+- Inyección de toxina botulínica en los músculos aductores
+- Antibióticos y reposo vocal absoluto durante un mes
+X: Los engrosamientos simétricos en el tercio medio son nódulos, cuyo tratamiento de base es la terapia vocal con el logopeda; suelen mejorar en semanas o meses. La toxina botulínica se ofrece en la distonía laríngea, no en los nódulos.
+q: A 34-year-old teacher has progressive hoarseness and vocal fatigue at the end of the day; laryngoscopy shows symmetrical thickening in the middle third of both vocal folds. What is the mainstay of treatment?
+= Voice therapy with a speech and language therapist and vocal hygiene
+- Immediate laryngeal microsurgery of both lesions
+- Botulinum toxin injection into the adductor muscles
+- Antibiotics and absolute voice rest for a month
+x: Symmetrical thickening in the middle third indicates nodules, whose mainstay of treatment is voice therapy with a speech and language therapist; they usually improve over weeks or months. Botulinum toxin is offered for laryngeal dystonia, not for nodules.
+
+@garganta-voz|est|enfermedades/obstruccion-laringea-inducible/|Patrón de referencia para la EILO
+Q: Chica de 16 años, corredora de fondo, con episodios de dificultad para meter el aire y ruido agudo inspiratorio en el pico de las carreras, que ceden en pocos minutos al parar y no mejoran con el inhalador de rescate. ¿Qué prueba confirma mejor el diagnóstico sospechado?
+= Laringoscopia continua durante el ejercicio
+- Espirometría basal en reposo
+- TC de cuello con contraste
+- Prueba de broncodilatación con salbutamol
+X: El cuadro sugiere una obstrucción laríngea inducida por el ejercicio, y la laringoscopia continua durante el ejercicio es su patrón de referencia. Fuera del episodio, la espirometría y la laringoscopia en reposo suelen ser normales.
+q: A 16-year-old girl, a long-distance runner, has episodes of difficulty breathing in, with a high-pitched inspiratory noise at peak effort during races, which settle within a few minutes of stopping and do not improve with her reliever inhaler. Which test best confirms the suspected diagnosis?
+= Continuous laryngoscopy during exercise
+- Baseline spirometry at rest
+- Contrast-enhanced neck CT
+- Bronchodilator reversibility test with salbutamol
+x: The picture suggests exercise-induced laryngeal obstruction, for which continuous laryngoscopy during exercise is the reference standard. Outside an episode, spirometry and resting laryngoscopy are usually normal.
+
+@garganta-voz|aud|enfermedades/obstruccion-laringea-inducible/|Técnicas de respiración de rescate
+Q: En la terapia respiratoria de la obstrucción laríngea inducible, impartida por logopeda o fisioterapeuta, ¿qué técnica se enseña para un episodio?
+= Inspirar por la nariz o con los labios fruncidos, con respiración diafragmática lenta
+- Inspirar lo más rápido y fuerte posible por la boca abierta
+- Contener la respiración hasta que pase el cierre
+- Aumentar las inhalaciones del broncodilatador de rescate
+X: Las técnicas de respiración de rescate incluyen inspirar por la nariz o con los labios fruncidos, la respiración diafragmática lenta y relajar cuello y mandíbula. La inspiración forzada rápida favorece el colapso supraglótico, como una pajita blanda al sorber con fuerza.
+q: In breathing therapy for inducible laryngeal obstruction, delivered by a speech and language therapist or physiotherapist, which technique is taught for an episode?
+= Breathing in through the nose or through pursed lips, with slow diaphragmatic breathing
+- Breathing in as fast and hard as possible through an open mouth
+- Holding the breath until the closure passes
+- Increasing puffs of the reliever bronchodilator
+x: Rescue breathing techniques include breathing in through the nose or pursed lips, slow diaphragmatic breathing and relaxing the neck and jaw. Fast forced inspiration promotes supraglottic collapse, like a soft straw when sucking hard.
+
+@garganta-voz|est|enfermedades/obstruccion-laringea-inducible/|empeora típicamente después del esfuerzo
+Q: ¿Qué característica orienta más hacia un broncoespasmo inducido por el ejercicio que hacia una obstrucción laríngea inducida por el ejercicio?
+= Dificultad para espirar que empeora después del esfuerzo y responde al broncodilatador
+- Estridor inspiratorio que aparece en el pico del esfuerzo
+- Resolución completa en menos de 5-10 minutos al parar
+- Sensación de cierre o estrangulamiento en la garganta
+X: El broncoespasmo empeora típicamente después del esfuerzo, dura más, causa dificultad para espirar y responde al broncodilatador. La obstrucción laríngea produce dificultad para meter el aire en el pico del esfuerzo y cede en minutos.
+q: Which feature points more towards exercise-induced bronchospasm than exercise-induced laryngeal obstruction?
+= Difficulty breathing out that worsens after exertion and responds to a bronchodilator
+- Inspiratory stridor appearing at peak exertion
+- Complete resolution within 5-10 minutes of stopping
+- A sensation of closing or choking in the throat
+x: Bronchospasm typically worsens after exertion, lasts longer, causes difficulty breathing out and responds to a bronchodilator. Laryngeal obstruction causes difficulty breathing in at peak exertion and settles within minutes.
+
+@cabeza-cuello|est|enfermedades/sialadenitis-y-parotiditis/|parotiditis posoperatoria
+Q: Hombre de 78 años, deshidratado, que a los 4 días de una cirugía de cadera presenta hinchazón muy dolorosa de una parótida, piel roja, fiebre y salida de pus por el conducto al masajear la glándula. ¿Cuál es el diagnóstico y el tratamiento clave?
+= Sialadenitis bacteriana aguda; antibiótico activo frente a S. aureus e hidratación
+- Paperas; aislamiento y tratamiento sintomático sin antibiótico
+- Sialadenosis; retirar el alcohol y controlar la glucemia
+- Parotiditis recurrente juvenil; observación y masaje
+X: La parotiditis posoperatoria en un paciente deshidratado, unilateral y con pus por el conducto es una sialadenitis bacteriana, que requiere antibiótico frente a S. aureus y flora oral e hidratación. En las paperas los antibióticos no sirven.
+q: A dehydrated 78-year-old man, 4 days after hip surgery, develops a very painful swelling of one parotid gland, red skin, fever and pus from the duct when the gland is massaged. What is the diagnosis and key treatment?
+= Acute bacterial sialadenitis; an antibiotic active against S. aureus and hydration
+- Mumps; isolation and symptomatic treatment without antibiotics
+- Sialadenosis; stopping alcohol and controlling blood glucose
+- Juvenile recurrent parotitis; observation and massage
+x: Postoperative parotitis in a dehydrated patient, unilateral and with pus from the duct, is bacterial sialadenitis requiring an antibiotic active against S. aureus and oral flora, plus hydration. Antibiotics are of no use in mumps.
+
+@cabeza-cuello|est|enfermedades/sialadenitis-y-parotiditis/|es la prueba de elección
+Q: Estudiante de 20 años, vacunada con triple vírica, con fiebre e hinchazón dolorosa de ambas parótidas desde hace 2 días durante un brote en su colegio mayor. ¿Qué prueba confirma mejor el diagnóstico?
+= PCR del virus de la parotiditis en exudado bucal tras masajear la parótida
+- IgM sérica frente al virus, que en vacunados es siempre positiva
+- Cultivo del pus del conducto de Stenon
+- Biopsia de glándula salival menor
+X: La PCR en exudado bucal u orina en los primeros días es la prueba de elección en las paperas, sobre todo en vacunados, en quienes la IgM puede ser negativa. El cultivo del pus se reserva para la sialadenitis bacteriana.
+q: A 20-year-old student, vaccinated with MMR, has had fever and painful swelling of both parotid glands for 2 days during an outbreak in her hall of residence. Which test best confirms the diagnosis?
+= PCR for mumps virus in a buccal swab after massaging the parotid
+- Serum IgM against the virus, which is always positive in vaccinated people
+- Culture of pus from Stensen's duct
+- Minor salivary gland biopsy
+x: PCR on a buccal swab or urine in the first days is the test of choice for mumps, particularly in vaccinated people, in whom IgM may be negative. Pus culture is reserved for bacterial sialadenitis.
+
+@cabeza-cuello|est|enfermedades/sialadenitis-y-parotiditis/|no es propia de una infección
+Q: En un paciente con una masa parotídea, ¿qué hallazgo exploratorio debe hacer sospechar un tumor maligno en lugar de una sialadenitis?
+= Parálisis facial del mismo lado
+- Salida de pus por el conducto al masajear
+- Hinchazón bilateral blanda e indolora
+- Dolor al masticar y al tomar ácidos
+X: La parálisis facial con una masa parotídea no es propia de una infección y hace sospechar un tumor maligno. La hinchazón bilateral blanda e indolora orienta a sialadenosis.
+q: In a patient with a parotid mass, which examination finding should raise suspicion of a malignant tumour rather than sialadenitis?
+= Facial palsy on the same side
+- Pus from the duct on massage
+- Soft, painless bilateral swelling
+- Pain on chewing and with acidic foods
+x: Facial palsy with a parotid mass is not typical of infection and suggests a malignant tumour. Soft, painless bilateral swelling points to sialadenosis.
+
+@urgencias-sintomas|est|urgencias/paralisis-facial-aguda/|Frente respetada
+Q: Hombre de 66 años, hipertenso, que de forma súbita no puede mover bien la comisura derecha de la boca; arruga la frente en ambos lados, cierra los dos ojos y su mujer nota que habla «raro». ¿Cuál es la actitud correcta?
+= Llamar al 112 por sospecha de ictus y activar el código ictus
+- Iniciar corticoides orales en las primeras 72 horas en su centro de salud
+- Proteger el ojo y revisar en una semana en atención primaria
+- Derivar de forma normal a la unidad de parálisis facial
+X: Una parálisis con frente respetada y alteración del habla orienta a una lesión central como un ictus, que requiere 112 y código ictus. Los corticoides precoces son el tratamiento de la parálisis de Bell, que afecta a toda la hemicara.
+q: A 66-year-old man with hypertension suddenly cannot move the right corner of his mouth properly; he can wrinkle his forehead on both sides and close both eyes, and his wife notices his speech is "odd". What is the correct approach?
+= Call 112 for suspected stroke and activate the stroke code
+- Start oral corticosteroids within 72 hours at his GP surgery
+- Protect the eye and review in a week in primary care
+- Refer routinely to the facial palsy clinic
+x: Facial palsy with forehead sparing and speech disturbance points to a central lesion such as a stroke, requiring 112 and the stroke code. Early corticosteroids are the treatment for Bell's palsy, which affects the whole half of the face.
+
+@urgencias-sintomas|est|urgencias/paralisis-facial-aguda/|primeras 72 horas
+Q: Mujer de 35 años que en 24 horas desarrolla una parálisis de toda la hemicara izquierda, sin poder arrugar la frente ni cerrar el ojo; la otoscopia, la parótida y la exploración neurológica son normales. ¿Qué tratamiento tiene mejor evidencia?
+= Corticoides orales iniciados en las primeras 72 horas, con protección ocular
+- Aciclovir oral en monoterapia durante una semana
+- Descompresión quirúrgica urgente del nervio facial
+- Electroestimulación facial diaria desde el primer día
+X: En la parálisis de Bell, los corticoides orales iniciados en las primeras 72 horas aumentan la recuperación completa, y el ojo que no cierra debe protegerse siempre. Los antivirales solos no sirven y la descompresión quirúrgica no tiene evidencia en la parálisis de Bell.
+q: A 35-year-old woman develops paralysis of the whole left side of her face over 24 hours, unable to wrinkle her forehead or close her eye; otoscopy, the parotid and neurological examination are normal. Which treatment has the best evidence?
+= Oral corticosteroids started within the first 72 hours, with eye protection
+- Oral aciclovir alone for one week
+- Urgent surgical decompression of the facial nerve
+- Daily facial electrical stimulation from day one
+x: In Bell's palsy, oral corticosteroids started within the first 72 hours increase complete recovery, and an eye that does not close must always be protected. Antivirals alone are ineffective and surgical decompression has no evidence in Bell's palsy.
+
+@urgencias-sintomas|est|urgencias/paralisis-facial-aguda/|Corticoide más antiviral
+Q: Hombre de 70 años con parálisis facial periférica derecha, vesículas en el pabellón auricular, otalgia intensa y pérdida de audición de ese oído. ¿Cuál es el manejo adecuado?
+= Corticoide más antiviral y audiometría, con valoración urgente el mismo día
+- Antibiótico intravenoso y drenaje retroauricular inmediato
+- Solo corticoide oral y revisión en un mes en atención primaria
+- RM con contraste programada a los tres meses sin tratamiento
+X: Las vesículas con otalgia intensa e hipoacusia indican un síndrome de Ramsay Hunt, que se trata con corticoide más antiviral, audiometría y valoración urgente el mismo día si hay sordera o vértigo. El antibiótico intravenoso corresponde a la otitis media complicada o la mastoiditis.
+q: A 70-year-old man has a right peripheral facial palsy, vesicles on the auricle, severe earache and hearing loss in that ear. What is the appropriate management?
+= Corticosteroid plus antiviral and audiometry, with urgent same-day assessment
+- Intravenous antibiotics and immediate retroauricular drainage
+- Oral corticosteroid alone and review in a month in primary care
+- Contrast MRI scheduled at three months without treatment
+x: Vesicles with severe earache and hearing loss indicate Ramsay Hunt syndrome, treated with a corticosteroid plus an antiviral, audiometry and urgent same-day assessment if there is deafness or vertigo. Intravenous antibiotics are for complicated otitis media or mastoiditis.
+
+@audiologia|aud|audiologia/voz-tras-la-laringectomia/|La más natural y fluida
+Q: Tras una laringectomía total, ¿qué método de rehabilitación de la voz consigue la voz más fluida y natural y se considera de elección en la mayoría de los pacientes?
+= La prótesis de voz traqueoesofágica
+- La voz esofágica aprendida con un monitor
+- El laringófono o electrolaringe
+- La traqueotomía con cánula fonatoria
+X: La prótesis traqueoesofágica usa todo el aire de los pulmones, da frases largas y se aprende en días o semanas, por lo que es el método de elección. La voz esofágica no necesita aparatos, pero requiere meses de entrenamiento y da frases cortas.
+q: After a total laryngectomy, which voice rehabilitation method achieves the most fluent and natural voice and is considered the method of choice for most patients?
+= The tracheoesophageal voice prosthesis
+- Oesophageal speech learnt with a trainer
+- The electrolarynx
+- A tracheotomy with a speaking cannula
+x: The tracheoesophageal prosthesis uses all the air from the lungs, gives long phrases and is learnt within days or weeks, so it is the method of choice. Oesophageal speech needs no device but requires months of training and gives short phrases.
+
+@audiologia|aud|audiologia/voz-tras-la-laringectomia/|gotear a través
+Q: Hombre de 64 años, laringectomizado hace un año y portador de prótesis de voz traqueoesofágica, que refiere tos cada vez que bebe líquidos. ¿Cuál es la causa más probable?
+= Goteo a través de la válvula de la prótesis, desgastada
+- Aspiración de alimento por la laringe residual
+- Espasmo del segmento faringoesofágico
+- Estenosis del traqueostoma por granulación
+X: La prótesis se desgasta por la biopelícula de Candida y su problema más frecuente es el goteo a través de la válvula, que se manifiesta como tos al beber y obliga a cambiarla. Tras la laringectomía no queda laringe, y el espasmo faringoesofágico produce voz forzada, no tos al beber.
+q: A 64-year-old man who had a laryngectomy a year ago and has a tracheoesophageal voice prosthesis reports coughing every time he drinks liquids. What is the most likely cause?
+= Leakage through the valve of a worn prosthesis
+- Aspiration of food through the residual larynx
+- Spasm of the pharyngo-oesophageal segment
+- Stenosis of the tracheostoma due to granulation
+x: The prosthesis wears out because of Candida biofilm and its most common problem is leakage through the valve, presenting as coughing on drinking and requiring replacement. After laryngectomy there is no larynx left, and pharyngo-oesophageal spasm causes a strained voice, not coughing on drinking.
+
+@audiologia|est|audiologia/voz-tras-la-laringectomia/|nunca boca a boca
+Q: Un hombre laringectomizado pierde el conocimiento en la calle y deja de respirar. Un testigo inicia la reanimación. ¿Cómo debe ventilarle?
+= A través del estoma del cuello, nunca boca a boca ni con mascarilla en la cara
+- Boca a boca tapándole la nariz, como en cualquier adulto
+- Con mascarilla facial bien sellada sobre nariz y boca
+- No ventilar y limitarse a compresiones sin retirar el filtro
+X: Tras la laringectomía la tráquea está separada de la boca y la nariz, por lo que se ventila por el estoma, retirando filtros o tapones; nunca boca a boca ni con mascarilla facial. Por eso se recomienda llevar una tarjeta o pulsera que indique «respiro por el cuello».
+q: A man who has had a laryngectomy collapses in the street and stops breathing. A bystander starts resuscitation. How should he be ventilated?
+= Through the neck stoma, never mouth-to-mouth or with a face mask
+- Mouth-to-mouth while pinching the nose, as in any adult
+- With a well-sealed face mask over the nose and mouth
+- No ventilation, only compressions without removing the filter
+x: After laryngectomy the trachea is separated from the mouth and nose, so ventilation is through the stoma, removing any filters or plugs; never mouth-to-mouth or with a face mask. This is why carrying a card or bracelet stating "I breathe through my neck" is recommended.
+
+@pruebas-tratamientos-farmacos|est|pruebas/rinomanometria-y-rinometria-acustica/|mejora claramente
+Q: En una rinomanometría, un paciente presenta resistencia nasal alta en ambas fosas que disminuye de forma marcada a los 10-15 minutos de aplicar un spray vasoconstrictor. ¿Cómo se interpreta?
+= Obstrucción mucosa reversible, como en la hipertrofia de cornetes o la rinitis
+- Obstrucción estructural anterior por desviación del tabique
+- Colapso de la válvula nasal en los primeros 1-2 cm
+- Estrechez posterior por pólipos o tumor de la rinofaringe
+X: Una resistencia alta en ambos lados que mejora claramente con el descongestionante indica obstrucción mucosa reversible. Si la resistencia apenas cambia, sobre todo en un lado, se sospecha un componente estructural como el tabique o la válvula.
+q: On rhinomanometry, a patient shows high nasal resistance in both nasal cavities that falls markedly 10-15 minutes after a vasoconstrictor spray. How is this interpreted?
+= Reversible mucosal obstruction, as in turbinate hypertrophy or rhinitis
+- Anterior structural obstruction due to septal deviation
+- Nasal valve collapse in the first 1-2 cm
+- Posterior narrowing due to polyps or a nasopharyngeal tumour
+x: High resistance on both sides that clearly improves with a decongestant indicates reversible mucosal obstruction. If resistance barely changes, especially on one side, a structural component such as the septum or valve is suspected.
+
+@pruebas-tratamientos-farmacos|est|pruebas/rinomanometria-y-rinometria-acustica/|no puede medir una fosa totalmente obstruida
+Q: ¿Cuál de las siguientes es una limitación reconocida de la rinomanometría?
+= No puede medir una fosa totalmente obstruida porque no hay flujo
+- Expone al paciente a una dosis relevante de radiación
+- Es dolorosa y requiere anestesia local en la mayoría de los casos
+- Predice por sí sola quién mejorará con la septoplastia
+X: La rinomanometría necesita flujo de aire, por lo que no mide una fosa totalmente obstruida, y la técnica anterior no es válida con una perforación septal grande. No usa radiación, no duele y ninguna de estas pruebas predice por sí sola el resultado de la cirugía.
+q: Which of the following is a recognised limitation of rhinomanometry?
+= It cannot measure a completely obstructed nasal cavity because there is no airflow
+- It exposes the patient to a significant dose of radiation
+- It is painful and requires local anaesthesia in most cases
+- It alone predicts who will improve after septoplasty
+x: Rhinomanometry requires airflow, so it cannot measure a completely blocked side, and the anterior technique is invalid with a large septal perforation. It uses no radiation, is painless, and neither test alone predicts the outcome of surgery.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/maniobras-de-reposicionamiento-de-particulas/|torsional y hacia arriba
+Q: Mujer de 62 años con crisis de vértigo de segundos al tumbarse y al girarse en la cama hacia la derecha. En la maniobra de Dix-Hallpike derecha aparece, tras pocos segundos de latencia, un nistagmo torsional y hacia arriba que dura menos de un minuto. ¿Qué actitud es la adecuada?
+= Hacer una maniobra de Epley derecha en la misma consulta
+- Pautar betahistina y sulpirida durante un mes
+- Solicitar una RM cerebral antes de cualquier tratamiento
+- Indicar dormir semisentada y llevar collarín una semana
+X: Es un VPPB del conducto posterior derecho, que se trata con la maniobra de Epley (o Semont) en la consulta, sin necesidad de imagen. Los antivertiginosos no curan el VPPB y las restricciones posturales no mejoran el resultado.
+q: A 62-year-old woman has bouts of vertigo lasting seconds when lying down and turning over in bed to the right. On the right Dix-Hallpike manoeuvre, after a latency of a few seconds, there is upbeating torsional nystagmus lasting less than a minute. What is the appropriate approach?
+= Perform a right Epley manoeuvre in the same consultation
+- Prescribe betahistine and sulpiride for a month
+- Request a brain MRI before any treatment
+- Advise sleeping propped up and wearing a collar for a week
+x: This is right posterior canal BPPV, treated with the Epley (or Semont) manoeuvre in the clinic, without imaging. Anti-vertigo drugs do not cure BPPV and postural restrictions do not improve the outcome.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/maniobras-de-reposicionamiento-de-particulas/|vertical hacia abajo puro
+Q: En un paciente con vértigo posicional, ¿qué hallazgo obliga a pensar en una causa central en lugar de un VPPB?
+= Nistagmo vertical hacia abajo puro que no se agota y no tiene latencia
+- Nistagmo torsional hacia arriba que se agota al repetir la maniobra
+- Nistagmo horizontal geotrópico en la prueba de giro en decúbito
+- Vértigo intenso de segundos al mirar hacia arriba
+X: Un nistagmo vertical hacia abajo puro, sin latencia, que no se agota o no corresponde a ningún conducto sugiere una lesión del cerebelo o del tronco. El nistagmo torsional hacia arriba que se agota es típico del VPPB del conducto posterior.
+q: In a patient with positional vertigo, which finding should prompt consideration of a central cause rather than BPPV?
+= Pure downbeating vertical nystagmus that does not fatigue and has no latency
+- Upbeating torsional nystagmus that fatigues on repeating the manoeuvre
+- Geotropic horizontal nystagmus on the supine roll test
+- Intense vertigo lasting seconds when looking up
+x: Pure downbeating vertical nystagmus, without latency, that does not fatigue or matches no canal suggests a cerebellar or brainstem lesion. Upbeating torsional nystagmus that fatigues is typical of posterior canal BPPV.
+
+@pruebas-tratamientos-farmacos|aud|tratamientos/maniobras-de-reposicionamiento-de-particulas/|Inestabilidad residual
+Q: Mujer de 80 años con VPPB del conducto posterior que queda libre de crisis tras una maniobra de Epley, pero refiere sensación de inestabilidad y de «cabeza flotante» durante los días siguientes. ¿Qué opción complementaria es la más útil?
+= Rehabilitación vestibular para la inestabilidad residual y el riesgo de caídas
+- Sedantes vestibulares diarios de forma prolongada
+- Repetir la maniobra de Epley varias veces al día durante semanas
+- Cirugía de oclusión del conducto posterior
+X: La inestabilidad residual tras una maniobra eficaz es frecuente en mayores, aumenta el riesgo de caídas y mejora con el tiempo o con rehabilitación vestibular. Los sedantes vestibulares retrasan la compensación y aumentan las caídas en mayores.
+q: An 80-year-old woman with posterior canal BPPV is free of attacks after an Epley manoeuvre but reports a feeling of unsteadiness and "floating head" over the following days. Which complementary option is most useful?
+= Vestibular rehabilitation for residual unsteadiness and fall risk
+- Long-term daily vestibular sedatives
+- Repeating the Epley manoeuvre several times a day for weeks
+- Posterior canal occlusion surgery
+x: Residual unsteadiness after a successful manoeuvre is common in older people, increases fall risk and improves with time or with vestibular rehabilitation. Vestibular sedatives delay compensation and increase falls in older people.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/laser-en-orl/|desaconseja para tratar la apnea obstructiva del sueño
+Q: Un paciente con ronquido y apnea obstructiva del sueño moderada pregunta por la uvulopalatoplastia asistida con láser (LAUP) que ha visto anunciada. ¿Qué dice la evidencia?
+= La Academia Americana de Medicina del Sueño la desaconseja para la apnea porque no la mejora de forma fiable
+- Es el tratamiento de referencia de la apnea moderada y sustituye a la CPAP
+- Cura definitivamente el ronquido en la mayoría de los pacientes
+- Solo está contraindicada en niños, pero es de elección en adultos
+X: La Academia Americana de Medicina del Sueño desaconseja la LAUP para tratar la apnea obstructiva del sueño, porque no la mejora de forma fiable, puede empeorarla y sus beneficios sobre el ronquido son a menudo transitorios. El tratamiento de la apnea se basa en la CPAP y los dispositivos de avance mandibular, entre otras opciones.
+q: A patient with snoring and moderate obstructive sleep apnoea asks about the laser-assisted uvulopalatoplasty (LAUP) he has seen advertised. What does the evidence say?
+= The American Academy of Sleep Medicine advises against it for apnoea because it does not reliably improve it
+- It is the reference treatment for moderate apnoea and replaces CPAP
+- It permanently cures snoring in most patients
+- It is contraindicated only in children but is the treatment of choice in adults
+x: The American Academy of Sleep Medicine advises against LAUP for obstructive sleep apnoea because it does not reliably improve it, may worsen it, and its benefits on snoring are often transient. Apnoea treatment is based on CPAP and mandibular advancement devices, among other options.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/laser-en-orl/|evitar óxido nitroso
+Q: En la cirugía láser transoral de la laringe, ¿qué medida forma parte de la prevención del fuego en la vía aérea?
+= Usar tubos resistentes al láser con balón relleno de suero y la mínima fracción de oxígeno posible
+- Ventilar con óxido nitroso para reducir la concentración de oxígeno
+- Usar gasas secas alrededor del tubo para absorber el calor
+- Aumentar la fracción de oxígeno para mantener una buena saturación
+X: El fuego aparece cuando coinciden oxígeno, un combustible y el láser; se previene con tubos resistentes al láser con balón relleno de suero, fracción de oxígeno idealmente de 30 % o menos, evitar óxido nitroso y gasas húmedas. El óxido nitroso también favorece la combustión.
+q: In transoral laser surgery of the larynx, which measure is part of airway fire prevention?
+= Using laser-resistant tubes with a saline-filled cuff and the lowest possible oxygen fraction
+- Ventilating with nitrous oxide to reduce the oxygen concentration
+- Placing dry swabs around the tube to absorb the heat
+- Increasing the oxygen fraction to maintain good saturation
+x: Fire occurs when oxygen, a fuel and the laser coincide; it is prevented with laser-resistant tubes with a saline-filled cuff, an oxygen fraction ideally of 30% or less, avoiding nitrous oxide, and wet swabs. Nitrous oxide also supports combustion.
+
+@pruebas-tratamientos-farmacos|est|farmacos/sedantes-vestibulares-y-antiemeticos/|retrasan la compensación vestibular
+Q: Hombre de 55 años diagnosticado de neuritis vestibular hace 10 días que sigue tomando sulpirida y dimenhidrinato a diario y apenas se levanta por miedo al mareo. ¿Qué es lo más adecuado?
+= Retirar los sedantes, animarle a moverse e iniciar rehabilitación vestibular
+- Mantener ambos fármacos hasta que desaparezca por completo la inestabilidad
+- Añadir una benzodiacepina para mejorar el descanso nocturno
+- Sustituirlos por betahistina de forma indefinida
+X: Los sedantes vestibulares usados más de 2-3 días retrasan la compensación vestibular, que depende de moverse, mirar y caminar; lo que cambia el pronóstico es la movilización precoz y la rehabilitación vestibular. Sumar sedantes, sobre todo en mayores, aumenta el riesgo de caídas.
+q: A 55-year-old man diagnosed with vestibular neuritis 10 days ago is still taking sulpiride and dimenhydrinate daily and barely gets up for fear of dizziness. What is most appropriate?
+= Stop the sedatives, encourage him to move and start vestibular rehabilitation
+- Continue both drugs until the unsteadiness has completely gone
+- Add a benzodiazepine to improve night-time rest
+- Replace them with betahistine indefinitely
+x: Vestibular sedatives used for more than 2-3 days delay vestibular compensation, which depends on moving, looking and walking; what changes the prognosis is early mobilisation and vestibular rehabilitation. Combining sedatives, especially in older people, increases the risk of falls.
+
+@pruebas-tratamientos-farmacos|est|farmacos/sedantes-vestibulares-y-antiemeticos/|distonías agudas
+Q: Chica de 17 años que, horas después de recibir metoclopramida por vómitos en una crisis de migraña vestibular, presenta contractura involuntaria del cuello con desviación de la mirada. ¿Qué efecto adverso es más probable?
+= Una distonía aguda por el antidopaminérgico
+- Una reacción anticolinérgica con retención de orina
+- Un alargamiento del QT con arritmia ventricular
+- Un ictus de la circulación posterior
+X: Los antidopaminérgicos como la metoclopramida pueden causar distonías agudas, más en jóvenes y niños; el parkinsonismo y la discinesia tardía aparecen con el uso prolongado, más en mayores. El alargamiento del QT se asocia sobre todo a la domperidona y al ondansetrón.
+q: A 17-year-old girl, hours after receiving metoclopramide for vomiting during a vestibular migraine attack, develops involuntary neck spasm with deviation of gaze. Which adverse effect is most likely?
+= An acute dystonia caused by the dopamine antagonist
+- An anticholinergic reaction with urinary retention
+- QT prolongation with ventricular arrhythmia
+- A posterior circulation stroke
+x: Dopamine antagonists such as metoclopramide can cause acute dystonias, more often in young people and children; parkinsonism and tardive dyskinesia occur with prolonged use, more often in older people. QT prolongation is mainly associated with domperidone and ondansetron.
+
+@guias-historia|est|guias/guias-de-apnea-obstructiva-del-sueno/|es válida como primera prueba
+Q: Hombre de 52 años, sin comorbilidades importantes, con ronquido fuerte, pausas observadas por su pareja y somnolencia diurna. Según las guías, ¿cuál es la primera prueba diagnóstica adecuada?
+= Poligrafía respiratoria domiciliaria
+- Cuestionario STOP-Bang como prueba diagnóstica definitiva
+- Somnoendoscopia bajo sedación
+- Pulsioximetría con aplicación del móvil
+X: En el adulto sin comorbilidades importantes y con sospecha de apnea moderada-grave, la poligrafía domiciliaria es válida como primera prueba; si es negativa o dudosa, se hace polisomnografía. Los cuestionarios orientan pero nunca diagnostican, y la somnoendoscopia sirve para localizar el colapso antes de una cirugía.
+q: A 52-year-old man with no significant comorbidities has loud snoring, apnoeas witnessed by his partner and daytime sleepiness. According to the guidelines, what is the appropriate first diagnostic test?
+= Home respiratory polygraphy
+- The STOP-Bang questionnaire as a definitive diagnostic test
+- Drug-induced sleep endoscopy
+- Pulse oximetry with a mobile phone app
+x: In adults without significant comorbidities and with suspected moderate-to-severe apnoea, home polygraphy is valid as the first test; if negative or inconclusive, polysomnography is performed. Questionnaires guide but never diagnose, and sleep endoscopy is used to locate collapse before surgery.
+
+@guias-historia|est|guias/guias-de-apnea-obstructiva-del-sueno/|es el primer tratamiento
+Q: Niño de 5 años con amígdalas muy grandes, ronquido casi todas las noches con pausas, respiración bucal y problemas de conducta, con apnea obstructiva confirmada. ¿Cuál es el primer escalón terapéutico según las guías?
+= Adenoamigdalectomía
+- CPAP nocturna de entrada
+- Dispositivo de avance mandibular
+- Estimulación del nervio hipogloso
+X: En el niño con hipertrofia amigdalar y apnea, la adenoamigdalectomía es el primer tratamiento; la CPAP queda para la apnea que persiste tras la cirugía o cuando esta no está indicada. En la apnea leve, la espera vigilada o los corticoides intranasales son opciones razonables.
+q: A 5-year-old boy with very large tonsils, snoring almost every night with pauses, mouth breathing and behavioural problems has confirmed obstructive sleep apnoea. What is the first therapeutic step according to the guidelines?
+= Adenotonsillectomy
+- Night-time CPAP from the outset
+- A mandibular advancement device
+- Hypoglossal nerve stimulation
+x: In a child with tonsillar hypertrophy and apnoea, adenotonsillectomy is the first treatment; CPAP is reserved for apnoea persisting after surgery or when surgery is not indicated. In mild apnoea, watchful waiting or intranasal corticosteroids are reasonable options.
+
+@guias-historia|est|historia/historia-de-la-cirugia-endoscopica-nasosinusal/|complejo osteomeatal
+Q: ¿Cuál fue la aportación conceptual de Walter Messerklinger en Graz que dio origen a la cirugía endoscópica funcional de senos?
+= Que la sinusitis crónica nace en los pasillos estrechos del etmoides anterior y que, al restablecer su drenaje, los senos grandes se recuperan
+- Que había que arrancar toda la mucosa enferma del seno maxilar a través de la encía
+- Que el seno frontal debía abrirse por una incisión externa junto al ojo
+- Que la radiografía simple bastaba para planificar cualquier cirugía de senos
+X: Messerklinger demostró que el moco sigue rutas fijas hacia los orificios naturales y que los senos maxilar y frontal drenan por el complejo osteomeatal; de ahí una cirugía limitada que conserva la mucosa. Arrancar la mucosa por la encía era la operación clásica de Caldwell-Luc.
+q: What was the conceptual contribution of Walter Messerklinger in Graz that gave rise to functional endoscopic sinus surgery?
+= That chronic sinusitis originates in the narrow passages of the anterior ethmoid and that, once their drainage is restored, the large sinuses recover
+- That all diseased mucosa of the maxillary sinus had to be stripped through the gum
+- That the frontal sinus should be opened through an external incision next to the eye
+- That plain radiography was sufficient to plan any sinus surgery
+x: Messerklinger showed that mucus follows fixed routes towards the natural ostia and that the maxillary and frontal sinuses drain through the ostiomeatal complex; hence a limited surgery that preserves the mucosa. Stripping the mucosa through the gum was the classic Caldwell-Luc operation.
+
+@guias-historia|est|historia/historia-de-la-cirugia-endoscopica-nasosinusal/|nombre que se impuso en todo el mundo
+Q: ¿Quién acuñó en 1985 el término «cirugía endoscópica funcional de senos» (FESS) y promovió, junto con un radiólogo, la TC coronal de senos?
+= David Kennedy, del Johns Hopkins, con S. James Zinreich
+- Harold Hopkins, de la Universidad de Reading, con Karl Storz
+- Philipp Bozzini, en Fráncfort, con Maximilian Nitze
+- Wolfgang Draf, en Fulda, con Heinz Stammberger
+X: David Kennedy, tras formarse con la escuela austriaca, publicó en 1985 la FESS, nombre que se impuso en todo el mundo, y con Zinreich promovió la TC coronal. Hopkins aportó la óptica de varillas, base de los endoscopios modernos.
+q: Who coined the term "functional endoscopic sinus surgery" (FESS) in 1985 and, together with a radiologist, promoted coronal CT of the sinuses?
+= David Kennedy, of Johns Hopkins, with S. James Zinreich
+- Harold Hopkins, of the University of Reading, with Karl Storz
+- Philipp Bozzini, in Frankfurt, with Maximilian Nitze
+- Wolfgang Draf, in Fulda, with Heinz Stammberger
+x: David Kennedy, after training with the Austrian school, published FESS in 1985, a name adopted worldwide, and with Zinreich promoted coronal CT. Hopkins contributed the rod-lens optics on which modern endoscopes are based.
+
+@guias-historia|est|personajes/ingeborg-y-erwin-hochmair/|pocos meses antes del primer implante multicanal de Clark
+Q: ¿Qué afirmación sobre el implante coclear de Viena diseñado por Ingeborg y Erwin Hochmair es correcta?
+= El cirujano Kurt Burian lo implantó en diciembre de 1977, pocos meses antes del primer implante multicanal de Clark
+- Fue un implante monocanal colocado por William House en Los Ángeles
+- Se implantó por primera vez en Melbourne en agosto de 1978
+- Fue diseñado por un equipo de otorrinolaringólogos sin participación de ingenieros
+X: Los Hochmair, ingenieros de la Universidad Técnica de Viena, diseñaron un implante de ocho canales que Burian colocó el 16 de diciembre de 1977, pocos meses antes del de Clark en Melbourne (agosto de 1978). Melbourne fue el centro de Graeme Clark, no de los Hochmair.
+q: Which statement about the Vienna cochlear implant designed by Ingeborg and Erwin Hochmair is correct?
+= The surgeon Kurt Burian implanted it in December 1977, a few months before Clark's first multichannel implant
+- It was a single-channel implant placed by William House in Los Angeles
+- It was first implanted in Melbourne in August 1978
+- It was designed by a team of ENT surgeons without any engineers
+x: The Hochmairs, engineers at the Vienna University of Technology, designed an eight-channel implant that Burian placed on 16 December 1977, a few months before Clark's in Melbourne (August 1978). Melbourne was Graeme Clark's centre, not the Hochmairs'.
+
+@guias-historia|aud|personajes/ingeborg-y-erwin-hochmair/|estimular también las zonas apicales
+Q: Entre los rasgos técnicos de los implantes cocleares de los Hochmair y su empresa, MED-EL, ¿cuál fue el más distintivo?
+= El electrodo largo y flexible para llegar profundo y estimular también las zonas apicales de los graves
+- El electrodo corto limitado a la base de la cóclea para los agudos
+- La estimulación exclusiva por conducción ósea transcutánea
+- La ausencia total de procesador externo
+X: Su seña de identidad fue el electrodo largo y flexible, con cobertura coclear amplia, para estimular las zonas apicales donde se codifican los graves. Hoy se combina con la inserción suave y la preservación de la audición residual.
+q: Among the technical features of the cochlear implants of the Hochmairs and their company, MED-EL, which was the most distinctive?
+= A long, flexible electrode reaching deep to also stimulate the apical regions that code low frequencies
+- A short electrode limited to the base of the cochlea for high frequencies
+- Exclusive stimulation by transcutaneous bone conduction
+- The complete absence of an external processor
+x: Their hallmark was the long, flexible electrode with broad cochlear coverage, stimulating the apical regions where low pitches are coded. Today this is combined with soft insertion and preservation of residual hearing.
+
+@guias-historia|est|preguntas-frecuentes/recuperare-el-olfato/|dos veces al día durante al menos 12 semanas
+Q: Mujer de 38 años con pérdida de olfato que persiste 3 meses después de una COVID-19, con exploración nasal normal. ¿Qué tratamiento tiene más respaldo?
+= Entrenamiento olfativo con cuatro olores, dos veces al día durante al menos 12 semanas
+- Suplementos de zinc durante varios meses
+- Corticoides orales en pautas repetidas
+- Vahos con aceites esenciales cada noche
+X: En la pérdida posviral, el entrenamiento olfativo es lo que más respaldo tiene; se huelen cuatro olores dos veces al día durante al menos 12 semanas. El zinc no tiene beneficio demostrado y los corticoides orales no se recomiendan de rutina en la pérdida posviral.
+q: A 38-year-old woman has loss of smell persisting 3 months after COVID-19, with a normal nasal examination. Which treatment has the most support?
+= Olfactory training with four odours, twice a day for at least 12 weeks
+- Zinc supplements for several months
+- Repeated courses of oral corticosteroids
+- Steam inhalations with essential oils every night
+x: In post-viral loss, olfactory training has the most support; four odours are sniffed twice a day for at least 12 weeks. Zinc has no proven benefit and oral corticosteroids are not routinely recommended for post-viral loss.
+
+@guias-historia|est|preguntas-frecuentes/recuperare-el-olfato/|tener parosmia
+Q: En una persona con pérdida de olfato, ¿cuál de los siguientes datos se considera de mejor pronóstico de recuperación?
+= Tener parosmia, porque suele indicar regeneración de las neuronas olfativas
+- Tener una anosmia completa de muchos años de evolución
+- Ser de edad avanzada y fumador activo
+- Que la pérdida se deba a la edad (presbiosmia)
+X: Son de mejor pronóstico ser joven, una pérdida parcial, consultar pronto y, curiosamente, tener parosmia, que suele indicar que las neuronas se regeneran. La edad avanzada, el tabaco, la anosmia completa y la larga evolución empeoran el pronóstico.
+q: In a person with loss of smell, which of the following is considered a better prognostic sign for recovery?
+= Having parosmia, as it usually indicates regeneration of olfactory neurons
+- Complete anosmia of many years' duration
+- Being elderly and a current smoker
+- Loss due to ageing (presbyosmia)
+x: Better prognostic factors are being young, partial loss, seeking help early and, curiously, having parosmia, which usually indicates that neurons are regenerating. Older age, smoking, complete anosmia and long duration worsen the prognosis.
+

@@ -1,0 +1,699 @@
+@urgencias-sintomas|est|oido-nariz-y-garganta/el-cuello-ganglios-glandulas-y-estructuras/|sin una infección clara que la explique
+Q: Hombre de 58 años, fumador, con un bulto cervical lateral indoloro de cuatro semanas de evolución sin infección aparente. ¿Cuál es la actitud más adecuada?
+= Derivar por vía rápida para exploración ORL completa, ecografía y punción
+- Pautar una segunda tanda de antibiótico y revisar en un mes
+- Pautar corticoides orales para comprobar si disminuye de tamaño
+- Solicitar la extirpación quirúrgica del ganglio como primer paso
+X: Toda masa cervical del adulto que persiste más de dos semanas sin infección clara es sospechosa y debe estudiarse con exploración ORL, ecografía y PAAF. Repetir antibióticos retrasa el diagnóstico y la biopsia abierta inicial puede contaminar el campo si es un carcinoma epidermoide.
+q: A 58-year-old male smoker has a painless lateral neck lump of four weeks' duration with no apparent infection. What is the most appropriate course of action?
+= Refer urgently via the fast-track pathway for full ENT examination, ultrasound and aspiration
+- Prescribe a second course of antibiotics and review in a month
+- Prescribe oral corticosteroids to see whether it shrinks
+- Request surgical excision of the node as the first step
+x: Any adult neck mass persisting for more than two weeks without a clear infection is suspicious and must be investigated with ENT examination, ultrasound and FNA. Repeating antibiotics delays diagnosis, and an initial open biopsy may seed the field if it is a squamous cell carcinoma.
+
+@urgencias-sintomas|est|oido-nariz-y-garganta/el-cuello-ganglios-glandulas-y-estructuras/|sube al sacar la lengua
+Q: Niño de 6 años con un bulto en la línea media del cuello, a la altura del hioides, que asciende al sacar la lengua. ¿Cuál es el diagnóstico más probable?
+= Quiste del conducto tirogloso
+- Quiste branquial del segundo arco
+- Malformación linfática cervical
+- Adenopatía submentoniana reactiva
+X: El quiste del conducto tirogloso se sitúa en la línea media a la altura del hioides y sube al sacar la lengua; es la masa congénita cervical más frecuente en niños. Los quistes branquiales son laterales, delante del esternocleidomastoideo.
+q: A 6-year-old boy has a midline neck lump at the level of the hyoid that rises when he sticks out his tongue. What is the most likely diagnosis?
+= Thyroglossal duct cyst
+- Second branchial arch cyst
+- Cervical lymphatic malformation
+- Reactive submental lymph node
+x: A thyroglossal duct cyst lies in the midline at the level of the hyoid and rises on tongue protrusion; it is the commonest congenital neck mass in children. Branchial cysts are lateral, anterior to the sternocleidomastoid.
+
+@urgencias-sintomas|est|oido-nariz-y-garganta/el-cuello-ganglios-glandulas-y-estructuras/|ganglio de Virchow
+Q: Un ganglio supraclavicular izquierdo aumentado de tamaño (ganglio de Virchow) debe hacer pensar especialmente en:
+= Un tumor del abdomen o del tórax
+- Una infección de las amígdalas palatinas
+- Una pediculosis del cuero cabelludo
+- Un cálculo de la glándula submandibular
+X: En la fosa supraclavicular izquierda desemboca el conducto torácico, por lo que el ganglio de Virchow (signo de Troisier) puede deberse a un tumor abdominal o torácico. La pediculosis afecta típicamente a los ganglios occipitales y retroauriculares.
+q: An enlarged left supraclavicular lymph node (Virchow's node) should particularly raise suspicion of:
+= An abdominal or thoracic tumour
+- An infection of the palatine tonsils
+- Head lice of the scalp
+- A submandibular gland stone
+x: The thoracic duct drains into the left supraclavicular region, so Virchow's node (Troisier's sign) may be due to an abdominal or thoracic tumour. Head lice typically involve the occipital and retroauricular nodes.
+
+@urgencias-sintomas|est|sintomas/molestia-por-los-ruidos/|falla el músculo del estribo
+Q: Mujer de 35 años con parálisis facial periférica derecha de 24 horas que refiere que los ruidos le resultan molestos en el oído derecho. ¿Cuál es la explicación de este síntoma?
+= La parálisis del músculo del estribo, inervado por el nervio facial
+- La lesión de las células ciliadas internas por el virus
+- La afectación del tensor del tímpano, inervado por el vago
+- Una dehiscencia del canal semicircular superior asociada
+X: El músculo del estribo, inervado por el facial, amortigua los sonidos fuertes; cuando falla en una parálisis facial aparece hiperacusia en ese lado. El tensor del tímpano no depende del vago ni explica este cuadro.
+q: A 35-year-old woman with a 24-hour right peripheral facial palsy reports that noises are uncomfortable in her right ear. What explains this symptom?
+= Paralysis of the stapedius muscle, supplied by the facial nerve
+- Damage to the inner hair cells caused by the virus
+- Involvement of the tensor tympani, supplied by the vagus
+- An associated superior semicircular canal dehiscence
+x: The stapedius, supplied by the facial nerve, dampens loud sounds; when it fails in facial palsy, hyperacusis appears on that side. The tensor tympani is not supplied by the vagus and does not explain this picture.
+
+@urgencias-sintomas|est|sintomas/molestia-por-los-ruidos/|la sobreprotección empeora la hiperacusia
+Q: Un paciente con hiperacusia lleva tapones de espuma todo el día, incluso en casa. ¿Qué consejo es el correcto?
+= Retirarlos fuera de ambientes realmente ruidosos y exponerse gradualmente al sonido
+- Mantenerlos siempre puestos para evitar que el oído siga dañándose
+- Sustituirlos por cascos de cancelación de ruido durante todo el día
+- Buscar el silencio absoluto en casa para que el oído descanse
+X: Usar tapones todo el día aumenta la sensibilidad: la sobreprotección empeora la hiperacusia. La protección se reserva para el ruido realmente fuerte y se recomienda exposición gradual y sonido de fondo agradable.
+q: A patient with hyperacusis wears foam earplugs all day, even at home. What is the correct advice?
+= Remove them outside genuinely noisy settings and gradually re-expose to sound
+- Keep them in at all times to stop the ear being damaged further
+- Replace them with noise-cancelling headphones throughout the day
+- Seek total silence at home so that the ear can rest
+x: Wearing earplugs all day increases sensitivity: overprotection worsens hyperacusis. Protection is reserved for genuinely loud noise, and gradual exposure with pleasant background sound is recommended.
+
+@urgencias-sintomas|aud|sintomas/molestia-por-los-ruidos/|Umbrales de molestia
+Q: En la valoración audiológica de un paciente con sospecha de hiperacusia, ¿qué prueba mide la intensidad a la que cada frecuencia resulta incómoda y sirve para el seguimiento?
+= Los umbrales de molestia (LDL o ULL)
+- La timpanometría con reflejo estapedial
+- Los potenciales vestibulares miogénicos
+- La logoaudiometría en campo libre
+X: Los umbrales de molestia (LDL o ULL) indican a qué intensidad cada frecuencia resulta incómoda y permiten seguir la evolución. El reflejo estapedial se busca con prudencia si la hiperacusia es intensa y no mide la molestia.
+q: In the audiological assessment of a patient with suspected hyperacusis, which test measures the level at which each frequency becomes uncomfortable and is used for follow-up?
+= Loudness discomfort levels (LDL or ULL)
+- Tympanometry with stapedial reflex
+- Vestibular evoked myogenic potentials
+- Free-field speech audiometry
+x: Loudness discomfort levels (LDL or ULL) show the level at which each frequency becomes uncomfortable and allow progress to be monitored. The stapedial reflex is tested cautiously in severe hyperacusis and does not measure discomfort.
+
+@oido|est|enfermedades/otomicosis/|puntos negros
+Q: Mujer de 40 años con picor intenso y oído taponado tras dos semanas de gotas antibióticas por una otitis externa. En la otoscopia se ven restos algodonosos blanco-grisáceos con puntos negros. ¿Cuál es el agente más probable?
+= Aspergillus niger
+- Candida albicans
+- Pseudomonas aeruginosa
+- Staphylococcus aureus
+X: Los restos algodonosos salpicados de puntos negros son típicos de Aspergillus niger; Candida produce restos blancos y cremosos. Las gotas antibióticas prolongadas son el factor de riesgo más reconocido de otomicosis.
+q: A 40-year-old woman has intense itching and a blocked ear after two weeks of antibiotic drops for otitis externa. Otoscopy shows greyish-white cotton-wool debris with black dots. What is the most likely organism?
+= Aspergillus niger
+- Candida albicans
+- Pseudomonas aeruginosa
+- Staphylococcus aureus
+x: Cotton-wool debris speckled with black dots is typical of Aspergillus niger; Candida produces white, creamy debris. Prolonged antibiotic drops are the best-recognised risk factor for otomycosis.
+
+@oido|est|enfermedades/otomicosis/|No se recomienda la irrigación con agua
+Q: En el tratamiento de la otomicosis, ¿qué afirmación sobre la limpieza del conducto es correcta?
+= Es el paso más importante y debe hacerse preferiblemente con aspiración bajo microscopio
+- Debe evitarse para no dañar la piel y basta con antifúngicos tópicos
+- La irrigación con agua templada es el método de elección
+- Solo es necesaria si el cultivo micológico resulta positivo
+X: Sin retirar los restos los antifúngicos no llegan a la piel; la limpieza profesional, preferiblemente con aspiración bajo microscopio, es la base del tratamiento. No se recomienda la irrigación con agua porque la humedad favorece a los hongos y puede haber perforación.
+q: In the treatment of otomycosis, which statement about cleaning the ear canal is correct?
+= It is the most important step and is preferably done by microsuction
+- It should be avoided to protect the skin, as topical antifungals suffice
+- Irrigation with warm water is the method of choice
+- It is only needed if the fungal culture is positive
+x: Without removing the debris, antifungals cannot reach the skin; professional cleaning, preferably by microsuction, is the mainstay of treatment. Water irrigation is not recommended because moisture favours fungi and there may be a perforation.
+
+@oido|est|enfermedades/otomicosis/|bajo riesgo de ototoxicidad
+Q: Varón de 50 años con otomicosis y una perforación timpánica visible tras la limpieza. ¿Qué tratamiento tópico es el más adecuado?
+= Un antifúngico de bajo riesgo ototóxico, como el clotrimazol
+- Ácido bórico en alcohol para secar el oído medio
+- Ácido acético para acidificar el conducto y la caja
+- Gotas de quinolona asociadas a corticoide
+X: Con perforación hay que elegir antifúngicos de bajo riesgo de ototoxicidad (el clotrimazol es el más usado) y evitar los antisépticos irritantes y el alcohol. Las quinolonas no actúan sobre los hongos.
+q: A 50-year-old man has otomycosis and a tympanic membrane perforation seen after cleaning. Which topical treatment is most appropriate?
+= An antifungal with low ototoxic risk, such as clotrimazole
+- Boric acid in alcohol to dry the middle ear
+- Acetic acid to acidify the canal and middle ear
+- Quinolone drops combined with a corticosteroid
+x: With a perforation, antifungals with a low risk of ototoxicity should be chosen (clotrimazole is the most widely used), avoiding irritant antiseptics and alcohol. Quinolones have no activity against fungi.
+
+@oido|est|enfermedades/acufenos/|Acúfeno unilateral con hipoacusia asimétrica
+Q: Hombre de 52 años con acúfeno en el oído izquierdo de cuatro meses y audiometría con hipoacusia asimétrica de ese lado. ¿Qué debe descartarse?
+= Un schwannoma vestibular u otra lesión retrococlear
+- Una mioclonía del paladar
+- Una trompa de Eustaquio abierta
+- Una presbiacusia bilateral simétrica
+X: El acúfeno unilateral con hipoacusia asimétrica obliga a descartar un schwannoma vestibular u otra lesión retrococlear, con derivación preferente a ORL y RM. Las mioclonías dan chasquidos rítmicos.
+q: A 52-year-old man has had left-sided tinnitus for four months, and audiometry shows asymmetric hearing loss on that side. What must be ruled out?
+= A vestibular schwannoma or another retrocochlear lesion
+- Palatal myoclonus
+- A patulous Eustachian tube
+- Symmetrical bilateral presbycusis
+x: Unilateral tinnitus with asymmetric hearing loss requires exclusion of a vestibular schwannoma or another retrocochlear lesion, with routine-priority ENT referral and MRI. Myoclonus causes rhythmic clicking.
+
+@oido|est|enfermedades/acufenos/|La mejor evidencia
+Q: ¿Qué tratamiento cuenta con la mejor evidencia para reducir el impacto del trastorno por acúfenos?
+= La terapia cognitivo-conductual
+- La betahistina oral
+- Los suplementos de ginkgo
+- La estimulación magnética transcraneal
+X: La revisión Cochrane de 2020 mostró que la terapia cognitivo-conductual reduce el impacto del acúfeno y mejora la calidad de vida. Los fármacos, los suplementos y la estimulación magnética no se recomiendan.
+q: Which treatment has the best evidence for reducing the impact of tinnitus disorder?
+= Cognitive behavioural therapy
+- Oral betahistine
+- Ginkgo supplements
+- Transcranial magnetic stimulation
+x: The 2020 Cochrane review showed that cognitive behavioural therapy reduces tinnitus impact and improves quality of life. Drugs, supplements and magnetic stimulation are not recommended.
+
+@oido|aud|enfermedades/acufenos/|Acufenometría
+Q: En la evaluación audiológica de una persona con acúfenos persistentes, ¿qué aporta la acufenometría?
+= Ayuda a planificar la terapia sonora, pero no mide el impacto del acúfeno
+- Mide el impacto emocional del acúfeno y sustituye al THI
+- Sustituye a la audiometría tonal en todas las personas
+- Permite diagnosticar un schwannoma vestibular sin RM
+X: La acufenometría (tono y volumen parecidos al acúfeno) y los umbrales de molestia ayudan a planificar la terapia sonora, pero no miden el impacto, que se valora con cuestionarios como el THI o el TFI. La audiometría tonal se hace en todas las personas con acúfenos persistentes.
+q: In the audiological assessment of a person with persistent tinnitus, what does tinnitus matching (acouphenometry) provide?
+= It helps plan sound therapy but does not measure tinnitus impact
+- It measures the emotional impact of tinnitus and replaces the THI
+- It replaces pure-tone audiometry in everyone
+- It allows a vestibular schwannoma to be diagnosed without MRI
+x: Tinnitus matching (pitch and loudness resembling the tinnitus) and discomfort levels help plan sound therapy but do not measure impact, which is assessed with questionnaires such as the THI or TFI. Pure-tone audiometry is performed in everyone with persistent tinnitus.
+
+@equilibrio|est|enfermedades/paralisis-facial-periferica/|la frente se mueve
+Q: Mujer de 70 años con desviación de la comisura bucal izquierda de dos horas; puede arrugar ambos lados de la frente y nota torpeza en la mano izquierda. ¿Cuál es la actuación correcta?
+= Activar el código ictus llamando al 112
+- Iniciar corticoides orales y revisar en una semana
+- Derivar de forma preferente a ORL
+- Pautar lágrimas artificiales y observar 72 horas
+X: En la parálisis central la frente se mueve porque recibe fibras de ambos hemisferios; con debilidad que respeta la frente u otros déficits neurológicos hay que activar el código ictus. Los corticoides son para la parálisis periférica típica.
+q: A 70-year-old woman has had drooping of the left corner of her mouth for two hours; she can wrinkle both sides of her forehead and notices clumsiness of her left hand. What is the correct action?
+= Activate the stroke pathway by calling 112
+- Start oral corticosteroids and review in a week
+- Make a routine-priority ENT referral
+- Prescribe artificial tears and observe for 72 hours
+x: In central palsy the forehead moves because it receives fibres from both hemispheres; forehead-sparing weakness or other neurological deficits require activation of the stroke pathway. Corticosteroids are for typical peripheral palsy.
+
+@equilibrio|est|enfermedades/paralisis-facial-periferica/|primeras 72 horas
+Q: Hombre de 34 años con parálisis facial periférica completa derecha de 36 horas, sin vesículas, otoscopia normal y exploración neurológica sin otros hallazgos. ¿Qué tratamiento tiene beneficio demostrado?
+= Corticoides orales y cuidado ocular desde el primer día
+- Antivirales orales en monoterapia
+- Electroestimulación facial diaria desde el inicio
+- Descompresión quirúrgica urgente del nervio
+X: Los corticoides orales en las primeras 72 horas son el único tratamiento con beneficio demostrado, y la protección del ojo es imprescindible. Los antivirales solos no son eficaces y la electroestimulación se evita en la fase aguda.
+q: A 34-year-old man has a 36-hour complete right peripheral facial palsy, with no vesicles, normal otoscopy and an otherwise normal neurological examination. Which treatment has proven benefit?
+= Oral corticosteroids plus eye care from day one
+- Oral antivirals as monotherapy
+- Daily facial electrical stimulation from the outset
+- Urgent surgical decompression of the nerve
+x: Oral corticosteroids within the first 72 hours are the only treatment with proven benefit, and eye protection is essential. Antivirals alone are ineffective, and electrical stimulation is avoided in the acute phase.
+
+@equilibrio|est|enfermedades/paralisis-facial-periferica/|recurrente en el mismo lado
+Q: ¿Cuál de los siguientes datos en una parálisis facial periférica obliga a pedir RM y a sospechar un tumor?
+= Instauración lenta de semanas o recurrencia en el mismo lado
+- Dolor retroauricular que precede a la parálisis un día
+- Alteración del gusto en la parte anterior de la lengua
+- Hiperacusia en el lado de la parálisis
+X: Una instauración lenta (más de 2-3 semanas), la recurrencia en el mismo lado, la parálisis de ramas aisladas o un bulto parotídeo sugieren tumor y justifican la imagen. El dolor retroauricular, la disgeusia y la hiperacusia son habituales en la parálisis de Bell.
+q: Which of the following features in a peripheral facial palsy requires MRI and raises suspicion of a tumour?
+= Slow onset over weeks or recurrence on the same side
+- Retroauricular pain preceding the palsy by a day
+- Altered taste over the front of the tongue
+- Hyperacusis on the side of the palsy
+x: Slow onset (over 2-3 weeks), recurrence on the same side, isolated branch palsy or a parotid lump suggest a tumour and justify imaging. Retroauricular pain, dysgeusia and hyperacusis are common in Bell's palsy.
+
+@nariz|est|enfermedades/sinusitis-fungica/|cornete negro
+Q: Hombre de 62 años con diabetes y cetoacidosis que presenta fiebre, dolor facial, adormecimiento de la mejilla y una costra negra en el cornete medio. ¿Cuál es la actitud correcta?
+= Biopsia urgente, desbridamiento quirúrgico, antifúngicos intravenosos y control metabólico
+- Antibiótico oral de amplio espectro y revisión ORL en una semana
+- Corticoide intranasal y lavados nasales con suero salino
+- Cultivo de moco nasal y esperar el resultado antes de tratar
+X: Es una sospecha de sinusitis fúngica invasiva aguda (mucormicosis), una urgencia vital: biopsia urgente, cirugía, antifúngicos intravenosos y corrección de la cetoacidosis. En la RM la mucosa necrótica no capta contraste (signo del cornete negro); esperar cultivos empeora el pronóstico.
+q: A 62-year-old man with diabetic ketoacidosis presents with fever, facial pain, numbness of the cheek and a black crust on the middle turbinate. What is the correct approach?
+= Urgent biopsy, surgical debridement, intravenous antifungals and metabolic control
+- Broad-spectrum oral antibiotic and ENT review in a week
+- Intranasal corticosteroid and saline nasal rinses
+- Nasal mucus culture and waiting for the result before treating
+x: This is suspected acute invasive fungal sinusitis (mucormycosis), a life-threatening emergency: urgent biopsy, surgery, intravenous antifungals and correction of ketoacidosis. On MRI the necrotic mucosa does not enhance (black turbinate sign); waiting for cultures worsens the prognosis.
+
+@nariz|est|enfermedades/sinusitis-fungica/|porque el hongo no invade
+Q: Mujer de 60 años con ocupación del seno maxilar derecho con microcalcificaciones en la TC y diagnóstico de bola fúngica. ¿Cuál es el tratamiento?
+= Cirugía endoscópica para extraer el material, sin antifúngicos
+- Antifúngicos orales prolongados sin cirugía
+- Anfotericina B liposomal intravenosa
+- Corticoides orales en tandas repetidas
+X: La bola fúngica es no invasiva y se cura con cirugía endoscópica que abre el seno y extrae todo el material; los antifúngicos no son necesarios porque el hongo no invade. La anfotericina es para la mucormicosis invasiva.
+q: A 60-year-old woman has opacification of the right maxillary sinus with microcalcifications on CT and a diagnosis of fungal ball. What is the treatment?
+= Endoscopic surgery to remove the material, without antifungals
+- Prolonged oral antifungals without surgery
+- Intravenous liposomal amphotericin B
+- Repeated courses of oral corticosteroids
+x: A fungal ball is non-invasive and is cured by endoscopic surgery that opens the sinus and removes all the material; antifungals are unnecessary because the fungus does not invade. Amphotericin is for invasive mucormycosis.
+
+@nariz|est|enfermedades/sinusitis-fungica/|mucina eosinofílica
+Q: En la sinusitis fúngica alérgica, ¿qué hallazgo anatomopatológico es característico?
+= Mucina eosinofílica con cristales de Charcot-Leyden e hifas aisladas
+- Hifas que invaden la mucosa y los vasos con necrosis
+- Masa compacta de hifas sin reacción inflamatoria
+- Granulomas con células gigantes e invasión ósea
+X: La sinusitis fúngica alérgica es una reacción de hipersensibilidad de tipo 2 sin invasión, con mucina eosinofílica, cristales de Charcot-Leyden e hifas aisladas. La invasión de vasos con necrosis define la forma invasiva aguda.
+q: In allergic fungal sinusitis, which histopathological finding is characteristic?
+= Eosinophilic mucin with Charcot-Leyden crystals and scattered hyphae
+- Hyphae invading the mucosa and vessels with necrosis
+- A compact mass of hyphae with no inflammatory reaction
+- Granulomas with giant cells and bone invasion
+x: Allergic fungal sinusitis is a type 2 hypersensitivity reaction without invasion, showing eosinophilic mucin, Charcot-Leyden crystals and scattered hyphae. Vessel invasion with necrosis defines the acute invasive form.
+
+@garganta-voz|est|enfermedades/amigdalitis-estreptococica/|positivo confirma
+Q: Niña de 8 años con fiebre de 39 °C, odinofagia brusca, amígdalas con exudado, adenopatías cervicales anteriores dolorosas y sin tos ni moqueo. ¿Qué es lo más adecuado?
+= Realizar un test rápido de antígeno estreptocócico y tratar si es positivo
+- Pautar amoxicilina sin más pruebas por la puntuación clínica alta
+- Solicitar ASLO en sangre para confirmar la infección
+- Pautar un macrólido como primera elección
+X: Incluso con puntuación clínica alta la clínica sola no basta; el test rápido positivo confirma y permite tratar con penicilina V o amoxicilina. El ASLO sube semanas después y no sirve para el diagnóstico agudo; los macrólidos se reservan para la alergia.
+q: An 8-year-old girl has a fever of 39 °C, sudden sore throat, exudative tonsils, tender anterior cervical nodes and no cough or runny nose. What is most appropriate?
+= Perform a rapid streptococcal antigen test and treat if positive
+- Prescribe amoxicillin without testing because of the high clinical score
+- Request a blood ASO titre to confirm infection
+- Prescribe a macrolide as first choice
+x: Even with a high clinical score, symptoms alone are not enough; a positive rapid test confirms the diagnosis and allows treatment with penicillin V or amoxicillin. ASO rises weeks later and is useless for acute diagnosis; macrolides are reserved for allergy.
+
+@garganta-voz|est|enfermedades/amigdalitis-estreptococica/|24 horas
+Q: Un niño con amigdalitis estreptocócica confirmada empieza hoy el antibiótico. ¿Cuándo puede volver al colegio?
+= Tras 24 horas de tratamiento si además no tiene fiebre
+- Cuando termine los 10 días de antibiótico
+- Cuando un cultivo de control salga negativo
+- A las 72 horas, aunque persista la fiebre
+X: Con antibiótico deja prácticamente de contagiar a las 24 horas y puede volver si no tiene fiebre. No se recomiendan los cultivos de control tras el tratamiento.
+q: A child with confirmed streptococcal tonsillitis starts antibiotics today. When can he return to school?
+= After 24 hours of treatment, provided he is also afebrile
+- When he finishes the 10 days of antibiotics
+- When a test-of-cure culture is negative
+- After 72 hours, even if the fever persists
+x: With antibiotics he becomes virtually non-infectious after 24 hours and can return if afebrile. Test-of-cure cultures after treatment are not recommended.
+
+@garganta-voz|est|enfermedades/amigdalitis-estreptococica/|Glomerulonefritis posestreptocócica
+Q: Niño de 9 años que, dos semanas después de una amigdalitis estreptocócica, presenta orina oscura, edemas e hipertensión. ¿Cuál es la complicación más probable?
+= Glomerulonefritis posestreptocócica
+- Fiebre reumática aguda
+- Absceso periamigdalino
+- Síndrome de Lemierre
+X: La glomerulonefritis posestreptocócica aparece 1-3 semanas después con orina oscura, edemas e hipertensión, y el antibiótico no la previene con seguridad. La fiebre reumática cursa con artritis migratoria, carditis o corea.
+q: A 9-year-old boy develops dark urine, oedema and hypertension two weeks after streptococcal tonsillitis. What is the most likely complication?
+= Post-streptococcal glomerulonephritis
+- Acute rheumatic fever
+- Peritonsillar abscess
+- Lemierre's syndrome
+x: Post-streptococcal glomerulonephritis appears 1-3 weeks later with dark urine, oedema and hypertension, and antibiotics do not reliably prevent it. Rheumatic fever presents with migratory arthritis, carditis or chorea.
+
+@garganta-voz|est|enfermedades/distonia-laringea/|mejoran al reír, cantar, susurrar o gritar
+Q: Mujer de 42 años con voz entrecortada y estrangulada desde hace un año, peor al teléfono y con el estrés, que mejora al reír o cantar; la laringe es normal en reposo. ¿Cuál es el diagnóstico más probable?
+= Distonía laríngea aductora
+- Parálisis de cuerda vocal unilateral
+- Disfonía por tensión muscular
+- Temblor vocal esencial aislado
+X: La distonía laríngea es una distonía focal específica de la tarea: la voz entrecortada mejora al reír, cantar, susurrar o gritar y empeora con el estrés. La disfonía por tensión muscular da una voz tensa constante que no mejora de forma característica al reír o cantar.
+q: A 42-year-old woman has had a broken, strained voice for a year, worse on the phone and with stress, which improves when laughing or singing; the larynx is normal at rest. What is the most likely diagnosis?
+= Adductor laryngeal dystonia
+- Unilateral vocal cord palsy
+- Muscle tension dysphonia
+- Isolated essential voice tremor
+x: Laryngeal dystonia is a task-specific focal dystonia: the broken voice improves when laughing, singing, whispering or shouting and worsens with stress. Muscle tension dysphonia causes a constantly strained voice that does not characteristically improve with laughing or singing.
+
+@garganta-voz|est|enfermedades/distonia-laringea/|tiroaritenoideos
+Q: ¿Cuál es el tratamiento de referencia de la distonía laríngea aductora?
+= Toxina botulínica en los músculos tiroaritenoideos cada pocos meses
+- Toxina botulínica en el músculo cricoaritenoideo posterior
+- Sección del nervio laríngeo recurrente de un lado
+- Anticolinérgicos orales como primera línea
+X: La toxina botulínica es el tratamiento de primera elección; en la forma aductora se inyectan los tiroaritenoideos y su efecto dura habitualmente 3-4 meses. El cricoaritenoideo posterior se inyecta en la abductora, y la sección del recurrente está abandonada por las recaídas.
+q: What is the treatment of choice for adductor laryngeal dystonia?
+= Botulinum toxin into the thyroarytenoid muscles every few months
+- Botulinum toxin into the posterior cricoarytenoid muscle
+- Division of the recurrent laryngeal nerve on one side
+- Oral anticholinergics as first line
+x: Botulinum toxin is first-line; in the adductor form the thyroarytenoids are injected and the effect usually lasts 3-4 months. The posterior cricoarytenoid is injected in the abductor form, and recurrent nerve section has been abandoned because of relapses.
+
+@garganta-voz|aud|enfermedades/distonia-laringea/|no cura
+Q: Una logopeda atiende a una paciente con distonía laríngea en tratamiento con toxina botulínica. ¿Cuál es el papel de la logopedia?
+= Reducir la tensión compensadora y desarrollar estrategias de comunicación, sin curar los espasmos
+- Sustituir a la toxina botulínica, ya que elimina los espasmos a medio plazo
+- Limitarse a la fase previa al diagnóstico, sin papel tras la toxina
+- Enseñar a forzar la voz para vencer los cierres de las cuerdas
+X: La logopedia no cura la distonía, pero reduce la tensión compensadora, coordina respiración y voz, aprovecha el periodo de efecto de la toxina y aporta estrategias de comunicación. También ayuda a diferenciarla de la disfonía por tensión muscular.
+q: A speech and language therapist is seeing a patient with laryngeal dystonia treated with botulinum toxin. What is the role of speech therapy?
+= To reduce compensatory tension and develop communication strategies, without curing the spasms
+- To replace botulinum toxin, as it eliminates the spasms in the medium term
+- To be limited to the pre-diagnosis phase, with no role after toxin
+- To teach the patient to force the voice to overcome cord closure
+x: Speech therapy does not cure dystonia, but it reduces compensatory tension, coordinates breathing and voice, makes the most of the toxin's effect and provides communication strategies. It also helps distinguish it from muscle tension dysphonia.
+
+@cabeza-cuello|est|enfermedades/malformaciones-vasculares-y-hemangiomas-de-cabeza-y-cuello/|zona de barba
+Q: Lactante de 8 semanas con un hemangioma en el mentón y el labio inferior que desde hace días presenta estridor progresivo, sobre todo al llorar. ¿Qué debe sospecharse?
+= Un hemangioma subglótico asociado
+- Una laringomalacia leve sin relación con la lesión
+- Un crup vírico banal
+- Una malformación venosa de la lengua
+X: Los hemangiomas en zona de barba se asocian a hemangioma subglótico, que se manifiesta hacia las 6-12 semanas con estridor progresivo, sobre todo al llorar, y puede parecer un crup que no se cura. Requiere valoración urgente de la vía aérea.
+q: An 8-week-old infant with a haemangioma on the chin and lower lip has had progressive stridor for several days, especially when crying. What should be suspected?
+= An associated subglottic haemangioma
+- Mild laryngomalacia unrelated to the lesion
+- Simple viral croup
+- A venous malformation of the tongue
+x: Haemangiomas in the beard distribution are associated with subglottic haemangioma, which presents at around 6-12 weeks with progressive stridor, especially on crying, and may mimic croup that does not resolve. Urgent airway assessment is required.
+
+@cabeza-cuello|est|enfermedades/malformaciones-vasculares-y-hemangiomas-de-cabeza-y-cuello/|con las tomas
+Q: Los padres de un lactante que inicia propranolol oral por un hemangioma periocular preguntan cómo administrarlo. ¿Qué indicación es correcta?
+= Darlo con las tomas y suspenderlo temporalmente si el bebé no come o vomita
+- Darlo en ayunas por la noche para mejorar su absorción
+- Mantenerlo aunque el bebé tenga sibilancias o no coma
+- Darlo solo cuando el hemangioma parezca crecer
+X: El propranolol debe tomarse con las tomas para evitar la hipoglucemia y suspenderse temporalmente si el bebé no come, vomita o tiene una infección respiratoria con sibilancias. Las dosis y controles los decide el especialista.
+q: The parents of an infant starting oral propranolol for a periocular haemangioma ask how to give it. Which advice is correct?
+= Give it with feeds and stop it temporarily if the baby is not feeding or vomits
+- Give it on an empty stomach at night to improve absorption
+- Continue it even if the baby is wheezy or not feeding
+- Give it only when the haemangioma seems to be growing
+x: Propranolol should be given with feeds to avoid hypoglycaemia and stopped temporarily if the baby is not feeding, vomits or has a wheezy respiratory infection. Doses and monitoring are decided by the specialist.
+
+@cabeza-cuello|est|enfermedades/malformaciones-vasculares-y-hemangiomas-de-cabeza-y-cuello/|compresible
+Q: Niño de 5 años con un bulto blando, azulado y compresible en la mejilla, presente desde el nacimiento, que aumenta al llorar o con la cabeza hacia abajo. ¿Cuál es el diagnóstico más probable?
+= Malformación venosa
+- Hemangioma infantil en fase proliferativa
+- Malformación arteriovenosa
+- Quiste branquial infectado
+X: La malformación venosa es un bulto blando, azulado y compresible que se vacía al apretar y aumenta al llorar, hacer esfuerzos o con la cabeza hacia abajo; puede tener flebolitos. La malformación arteriovenosa es caliente y late.
+q: A 5-year-old boy has a soft, bluish, compressible lump on the cheek, present since birth, that enlarges when he cries or bends his head down. What is the most likely diagnosis?
+= Venous malformation
+- Infantile haemangioma in the proliferative phase
+- Arteriovenous malformation
+- Infected branchial cyst
+x: A venous malformation is a soft, bluish, compressible lump that empties on pressure and enlarges with crying, straining or head-down positioning; it may contain phleboliths. An arteriovenous malformation is warm and pulsatile.
+
+@urgencias-sintomas|est|urgencias/cuerpo-extrano-en-el-oido/|pila de botón
+Q: Niña de 3 años a la que sus padres traen porque se ha introducido una pila de botón en el oído derecho hace una hora. ¿Cuál es la actuación correcta?
+= Derivar de inmediato a urgencias hospitalarias para extracción por ORL, sin gotas ni agua
+- Irrigar el conducto con agua templada en el centro de salud
+- Instilar aceite de oliva templado y citar en 48 horas
+- Intentar la extracción con pinza de cocodrilo varias veces
+X: La pila de botón es la única situación verdaderamente urgente del cuerpo extraño ótico: puede causar necrosis y perforación en pocas horas y debe extraerse cuanto antes. Las gotas y la irrigación están contraindicadas porque favorecen la corriente y la lesión.
+q: A 3-year-old girl is brought in because she put a button battery in her right ear an hour ago. What is the correct action?
+= Refer immediately to hospital emergency for ENT removal, without drops or water
+- Irrigate the canal with warm water at the GP surgery
+- Instil warm olive oil and arrange review in 48 hours
+- Attempt removal with crocodile forceps several times
+x: A button battery is the only truly urgent aural foreign body: it can cause necrosis and perforation within hours and must be removed as soon as possible. Drops and irrigation are contraindicated because they promote current flow and injury.
+
+@urgencias-sintomas|est|urgencias/cuerpo-extrano-en-el-oido/|Absorben agua y se hinchan
+Q: Niño de 5 años con un garbanzo seco en el conducto auditivo externo. ¿Qué técnica está contraindicada?
+= La irrigación con agua
+- La extracción con gancho bajo visión directa
+- La extracción con microscopio por ORL
+- La aspiración con cánula blanda
+X: Los cuerpos extraños vegetales, como semillas y legumbres, absorben agua y se hinchan, por lo que no deben irrigarse. El gancho o asa es útil para objetos redondos y duros.
+q: A 5-year-old boy has a dried chickpea in his external ear canal. Which technique is contraindicated?
+= Irrigation with water
+- Hook removal under direct vision
+- Microscope-guided removal by ENT
+- Suction with a soft cannula
+x: Vegetable foreign bodies such as seeds and pulses absorb water and swell, so they must not be irrigated. A hook or loop is useful for round, hard objects.
+
+@urgencias-sintomas|est|urgencias/cuerpo-extrano-en-el-oido/|Un intento de extracción fallido
+Q: Tras un intento fallido de extraer una cuenta esférica del oído de un niño poco colaborador en atención primaria, ¿qué debe hacerse?
+= Derivar a ORL sin nuevos intentos
+- Repetir el intento con pinza de cocodrilo
+- Irrigar con agua a presión para desplazarla
+- Esperar a que salga sola con la masticación
+X: Cada intento fallido inflama la piel y empuja el objeto; tras un intento fallido se deriva a ORL sin nuevos intentos. Las complicaciones son más frecuentes con objetos esféricos y tras intentos repetidos; la pinza de cocodrilo resbala con objetos redondos y duros.
+q: After a failed attempt to remove a spherical bead from the ear of an uncooperative child in primary care, what should be done?
+= Refer to ENT without further attempts
+- Repeat the attempt with crocodile forceps
+- Irrigate with pressurised water to dislodge it
+- Wait for it to come out on its own with chewing
+x: Each failed attempt inflames the skin and pushes the object deeper; after one failed attempt the child is referred to ENT without further attempts. Complications are commoner with spherical objects and after repeated attempts; crocodile forceps slip on round, hard objects.
+
+@audiologia|aud|audiologia/implante-coclear-en-adultos/|regla 60/60
+Q: Mujer de 78 años con audífonos bien adaptados que sigue sin entender las conversaciones y depende de la lectura labial. ¿Qué es lo más adecuado?
+= Derivar a ORL para valoración de implante coclear, sin que la edad la excluya
+- Explicar que a su edad el implante coclear está contraindicado
+- Subir la ganancia de los audífonos y revisar en un año
+- Recomendar solo aprendizaje de lectura labial
+X: Todo adulto que no obtiene beneficio suficiente de audífonos bien adaptados debe valorarse para implante coclear, sin límite de edad; la regla 60/60 sirve de orientación. La edad, por sí sola, no es una contraindicación.
+q: A 78-year-old woman with well-fitted hearing aids still cannot follow conversations and relies on lip-reading. What is most appropriate?
+= Refer to ENT for cochlear implant assessment, as age does not exclude her
+- Explain that cochlear implants are contraindicated at her age
+- Increase the hearing aid gain and review in a year
+- Recommend lip-reading training only
+x: Any adult not gaining sufficient benefit from well-fitted hearing aids should be assessed for a cochlear implant, with no age limit; the 60/60 rule is a guide. Age alone is not a contraindication.
+
+@audiologia|aud|audiologia/implante-coclear-en-adultos/|osificarse en semanas
+Q: Hombre de 30 años con hipoacusia profunda bilateral tras una meningitis bacteriana. ¿Por qué debe valorarse de forma muy preferente para implante coclear?
+= Porque la cóclea puede osificarse en semanas y dificultar la inserción del electrodo
+- Porque la meningitis contraindica el implante pasados seis meses
+- Porque el nervio auditivo degenera en días tras la meningitis
+- Porque el implante previene una nueva meningitis a corto plazo
+X: Tras una meningitis la cóclea puede osificarse en semanas, por lo que la valoración debe ser rápida (muy preferente). La osificación coclear es uno de los factores menos favorables para el resultado.
+q: A 30-year-old man has profound bilateral hearing loss after bacterial meningitis. Why should he be assessed very urgently for a cochlear implant?
+= Because the cochlea may ossify within weeks and hinder electrode insertion
+- Because meningitis contraindicates implantation after six months
+- Because the auditory nerve degenerates within days of meningitis
+- Because the implant prevents further meningitis in the short term
+x: After meningitis the cochlea can ossify within weeks, so assessment must be rapid (very urgent). Cochlear ossification is one of the less favourable factors for outcome.
+
+@audiologia|aud|audiologia/implante-coclear-en-adultos/|vacunación antineumocócica
+Q: Dentro de la evaluación previa a un implante coclear en adultos, ¿qué medida preventiva se recomienda?
+= La vacunación frente al neumococo según el calendario recomendado
+- La profilaxis antibiótica continua durante el primer año
+- La retirada de los audífonos seis meses antes de la cirugía
+- La vacunación frente al herpes zóster en todos los casos
+X: Se recomienda vacunar frente al neumococo por el pequeño aumento del riesgo de meningitis en las personas implantadas; la meningitis es rara y se reduce con la vacunación antineumocócica y el tratamiento precoz de las otitis. El uso previo de audífonos es, de hecho, un factor favorable.
+q: As part of the pre-implant assessment for an adult cochlear implant, which preventive measure is recommended?
+= Pneumococcal vaccination according to the recommended schedule
+- Continuous antibiotic prophylaxis during the first year
+- Stopping hearing aid use six months before surgery
+- Herpes zoster vaccination in all cases
+x: Pneumococcal vaccination is recommended because of the slightly increased risk of meningitis in implant recipients; meningitis is rare and is reduced by pneumococcal vaccination and prompt treatment of otitis. Previous hearing aid use is actually a favourable factor.
+
+@pruebas-tratamientos-farmacos|aud|pruebas/potenciales-evocados-auditivos-de-tronco/|neuropatía auditiva
+Q: Recién nacido ingresado 10 días en cuidados intensivos neonatales. ¿Por qué se recomiendan PEATC automatizados en lugar de solo otoemisiones para su cribado auditivo?
+= Porque detectan también la neuropatía auditiva, que las otoemisiones no ven
+- Porque son más rápidos y no requieren que el bebé esté dormido
+- Porque miden la comprensión del habla del recién nacido
+- Porque las otoemisiones están contraindicadas en prematuros
+X: El JCIH y la CODEPEH recomiendan PEATCa en bebés ingresados más de cinco días en UCI neonatal porque detectan también la neuropatía auditiva, que las otoemisiones no ven. Los PEATC requieren que el bebé esté quieto, idealmente dormido.
+q: A newborn has spent 10 days in the neonatal intensive care unit. Why is automated ABR recommended for hearing screening rather than otoacoustic emissions alone?
+= Because it also detects auditory neuropathy, which otoacoustic emissions miss
+- Because it is quicker and does not require the baby to be asleep
+- Because it measures the newborn's speech understanding
+- Because otoacoustic emissions are contraindicated in premature babies
+x: The JCIH and CODEPEH recommend automated ABR in babies admitted to neonatal intensive care for more than five days because it also detects auditory neuropathy, which otoacoustic emissions miss. ABR requires the baby to be still, ideally asleep.
+
+@pruebas-tratamientos-farmacos|aud|pruebas/potenciales-evocados-auditivos-de-tronco/|la última en desaparecer
+Q: Al estimar el umbral auditivo con PEATC en un lactante, ¿qué onda se sigue mientras se baja la intensidad del estímulo?
+= La onda V, por ser la más robusta y la última en desaparecer
+- La onda I, por originarse junto a la cóclea
+- La onda III, por originarse en los núcleos cocleares
+- La onda II, por reflejar el nervio auditivo proximal
+X: La onda V es la más robusta y la última en desaparecer al bajar la intensidad, por eso se sigue para estimar el umbral. La onda I se origina en la porción distal del nervio auditivo.
+q: When estimating the hearing threshold with ABR in an infant, which wave is tracked as stimulus intensity is reduced?
+= Wave V, as it is the most robust and the last to disappear
+- Wave I, as it arises next to the cochlea
+- Wave III, as it arises in the cochlear nuclei
+- Wave II, as it reflects the proximal auditory nerve
+x: Wave V is the most robust and the last to disappear as intensity falls, which is why it is tracked to estimate threshold. Wave I arises from the distal portion of the auditory nerve.
+
+@pruebas-tratamientos-farmacos|est|pruebas/potenciales-evocados-auditivos-de-tronco/|baja en los tumores pequeños
+Q: Mujer de 55 años con hipoacusia asimétrica y acúfeno unilateral, sin contraindicaciones. ¿Cuál es la prueba de elección para descartar un schwannoma vestibular?
+= Resonancia magnética con gadolinio
+- Potenciales evocados auditivos de tronco
+- Tomografía computarizada sin contraste
+- Otoemisiones acústicas
+X: La sensibilidad de los PEATC para el schwannoma vestibular es baja en los tumores pequeños intracanaliculares; la RM con gadolinio es la prueba de referencia. Los PEATC se usan sobre todo cuando la RM no es posible.
+q: A 55-year-old woman has asymmetric hearing loss and unilateral tinnitus, with no contraindications. What is the investigation of choice to exclude a vestibular schwannoma?
+= Gadolinium-enhanced magnetic resonance imaging
+- Auditory brainstem responses
+- Non-contrast computed tomography
+- Otoacoustic emissions
+x: The sensitivity of ABR for vestibular schwannoma is low for small intracanalicular tumours; gadolinium-enhanced MRI is the reference test. ABR is used mainly when MRI is not possible.
+
+@pruebas-tratamientos-farmacos|est|pruebas/somnoendoscopia/|colapso concéntrico completo del velo
+Q: Hombre de 48 años con apnea obstructiva grave que no tolera la CPAP y se valora para estimulación del hipogloso. ¿Qué hallazgo de la somnoendoscopia suele contraindicarla?
+= Colapso concéntrico completo del velo del paladar
+- Colapso anteroposterior del velo del paladar
+- Apertura de la vía aérea con el avance mandibular
+- Mejoría del colapso en decúbito lateral
+X: El colapso concéntrico completo del velo es criterio de exclusión de los ensayos y de la indicación aprobada de la estimulación del hipogloso. El colapso anteroposterior del velo se considera un patrón favorable.
+q: A 48-year-old man with severe obstructive sleep apnoea who cannot tolerate CPAP is being assessed for hypoglossal nerve stimulation. Which sleep endoscopy finding usually contraindicates it?
+= Complete concentric collapse of the soft palate
+- Anteroposterior collapse of the soft palate
+- Airway opening with mandibular advancement
+- Improvement of collapse in the lateral position
+x: Complete concentric collapse at the velum is an exclusion criterion in the trials and in the approved indication for hypoglossal nerve stimulation. Anteroposterior velar collapse is considered a favourable pattern.
+
+@pruebas-tratamientos-farmacos|est|pruebas/somnoendoscopia/|No diagnostica la apnea
+Q: ¿Cuál de las siguientes es una limitación de la somnoendoscopia (DISE)?
+= El sueño inducido carece casi siempre de fase REM y no diagnostica la apnea
+- Requiere que el paciente esté despierto y sentado durante la prueba
+- Solo explora la nariz y no permite ver la epiglotis
+- Exige anestesia general con intubación orotraqueal
+X: El propofol induce un sueño parecido a N1-N2, casi sin REM, la interpretación varía entre observadores y la DISE no diagnostica la apnea, que se diagnostica con polisomnografía o poligrafía. Se hace con sedación y endoscopio flexible, que permite ver desde el velo hasta la epiglotis.
+q: Which of the following is a limitation of drug-induced sleep endoscopy (DISE)?
+= Induced sleep almost always lacks REM sleep and it does not diagnose apnoea
+- It requires the patient to be awake and sitting during the test
+- It only examines the nose and cannot visualise the epiglottis
+- It requires general anaesthesia with orotracheal intubation
+x: Propofol induces sleep resembling N1-N2, almost without REM, interpretation varies between observers, and DISE does not diagnose apnoea, which is diagnosed by polysomnography or polygraphy. It uses sedation and a flexible endoscope, which visualises from the velum to the epiglottis.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/tratamiento-de-la-epistaxis-taponamiento-cauterizacion-y-ligadura/|no eches la cabeza hacia atrás
+Q: Niño de 7 años con epistaxis anterior en el colegio. ¿Cuál es la primera medida correcta?
+= Sentarlo inclinado hacia delante y pellizcar la parte blanda de la nariz 10-15 minutos
+- Tumbarlo boca arriba con la cabeza hacia atrás
+- Introducir un algodón suelto en la fosa y soltar cada minuto
+- Presionar con firmeza sobre el hueso de la nariz
+X: Se pellizca de forma continua la parte blanda de la nariz 10-15 minutos, sentado e inclinado hacia delante. No se debe echar la cabeza hacia atrás ni tumbarse, porque la sangre pasa al estómago o a la vía aérea.
+q: A 7-year-old boy has an anterior nosebleed at school. What is the correct first measure?
+= Sit him leaning forward and pinch the soft part of the nose for 10-15 minutes
+- Lay him on his back with his head tilted back
+- Insert loose cotton wool into the nostril and release every minute
+- Press firmly over the nasal bone
+x: The soft part of the nose is pinched continuously for 10-15 minutes, sitting and leaning forward. The head should not be tilted back nor the child laid down, because blood passes into the stomach or airway.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/tratamiento-de-la-epistaxis-taponamiento-cauterizacion-y-ligadura/|no pueden embolizarse con seguridad
+Q: Hombre de 66 años con epistaxis posterior que persiste pese a taponamiento posterior. ¿Qué afirmación sobre el tratamiento quirúrgico o intervencionista es correcta?
+= La ligadura endoscópica de la esfenopalatina controla la mayoría de los casos y acorta el ingreso
+- La ligadura de la carótida externa en el cuello es hoy la técnica de elección
+- Las arterias etmoidales pueden embolizarse con seguridad como primera opción
+- Debe mantenerse el taponamiento posterior al menos dos semanas antes de operar
+X: La ligadura endoscópica de la esfenopalatina controla el sangrado en torno al 85-98 % y se recomienda operar pronto en lugar de prolongar el taponamiento. Las etmoidales vienen de la carótida interna y no pueden embolizarse con seguridad; la ligadura de la carótida externa está prácticamente abandonada.
+q: A 66-year-old man has a posterior nosebleed that persists despite posterior packing. Which statement about surgical or interventional treatment is correct?
+= Endoscopic sphenopalatine artery ligation controls most cases and shortens admission
+- External carotid ligation in the neck is now the technique of choice
+- The ethmoidal arteries can be safely embolised as a first option
+- Posterior packing should be kept in for at least two weeks before surgery
+x: Endoscopic sphenopalatine ligation controls bleeding in around 85-98% of cases, and early surgery is recommended rather than prolonged packing. The ethmoidal arteries arise from the internal carotid and cannot be safely embolised; external carotid ligation has been virtually abandoned.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/reconstruccion-con-colgajos-en-cabeza-y-cuello/|Peroné
+Q: Paciente de 60 años con un carcinoma de encía que requiere resecar un segmento de mandíbula. ¿Qué colgajo libre se usa típicamente para reconstruirla?
+= El colgajo de peroné
+- El colgajo antebraquial radial
+- El colgajo de yeyuno
+- El colgajo de gracilis
+X: El peroné aporta hasta unos 25 cm de hueso recto y es el colgajo típico para la mandíbula y el maxilar. El antebraquial radial aporta piel fina para lengua o suelo de boca, el yeyuno reconstruye la faringe y el gracilis se usa en la reanimación facial.
+q: A 60-year-old patient with gingival carcinoma requires resection of a segment of mandible. Which free flap is typically used to reconstruct it?
+= The fibula flap
+- The radial forearm flap
+- The jejunal flap
+- The gracilis flap
+x: The fibula provides up to about 25 cm of straight bone and is the typical flap for the mandible and maxilla. The radial forearm provides thin skin for the tongue or floor of mouth, the jejunum reconstructs the pharynx, and the gracilis is used in facial reanimation.
+
+@pruebas-tratamientos-farmacos|aud|tratamientos/reconstruccion-con-colgajos-en-cabeza-y-cuello/|valoración por logopedia
+Q: En un paciente que va a someterse a glosectomía con reconstrucción mediante colgajo libre, ¿cuál es el papel del logopeda?
+= Valorar la deglución y la voz antes de operar e iniciar la rehabilitación tras la cicatrización
+- Intervenir solo si el paciente sigue sin comer por boca al año
+- Limitarse a enseñar los cuidados de la cánula de traqueostomía
+- Decidir las texturas sin necesidad de FEES ni videofluoroscopia
+X: Se recomienda valoración por logopedia de la deglución y la voz de partida antes de la cirugía, y el logopeda empieza la rehabilitación en cuanto cicatriza, con FEES o videofluoroscopia para decidir texturas. La rehabilitación pesa tanto como la técnica en la vuelta a la alimentación oral.
+q: In a patient due to undergo glossectomy with free flap reconstruction, what is the role of the speech and language therapist?
+= To assess swallowing and voice before surgery and start rehabilitation once healed
+- To intervene only if the patient is still not eating orally after a year
+- To restrict themselves to teaching tracheostomy tube care
+- To decide food textures without FEES or videofluoroscopy
+x: A baseline speech and language therapy assessment of swallowing and voice is recommended before surgery, and rehabilitation starts as soon as healing allows, using FEES or videofluoroscopy to decide textures. Rehabilitation matters as much as the surgical technique for returning to oral intake.
+
+@guias-historia|est|guias/epos-2020-rinosinusitis-y-polipos-nasales/|doble empeoramiento
+Q: Según EPOS 2020, ¿cuál de los siguientes es uno de los criterios de rinosinusitis aguda bacteriana?
+= El doble empeoramiento tras una mejoría inicial
+- La persistencia de la tos más de dos semanas
+- La presencia de pólipos nasales bilaterales
+- Una duración de los síntomas mayor de 12 semanas
+X: EPOS 2020 exige al menos 3 de 5 criterios: secreción coloreada, dolor local intenso, fiebre mayor de 38 °C, VSG o PCR elevadas y doble empeoramiento. Más de 12 semanas define la rinosinusitis crónica.
+q: According to EPOS 2020, which of the following is one of the criteria for acute bacterial rhinosinusitis?
+= Double sickening after initial improvement
+- A cough persisting for more than two weeks
+- The presence of bilateral nasal polyps
+- Symptoms lasting longer than 12 weeks
+x: EPOS 2020 requires at least 3 of 5 criteria: discoloured discharge, severe local pain, fever above 38 °C, raised ESR or CRP, and double sickening. More than 12 weeks defines chronic rhinosinusitis.
+
+@guias-historia|est|guias/epos-2020-rinosinusitis-y-polipos-nasales/|exige endoscopia o TC
+Q: Mujer de 45 años con cefalea frontal y congestión nasal de cinco meses diagnosticada de «sinusitis crónica» solo por los síntomas. Según EPOS 2020, ¿qué se necesita para el diagnóstico definitivo?
+= Confirmar los hallazgos con endoscopia nasal o TC de senos
+- Una radiografía simple de senos paranasales
+- Un cultivo de exudado nasal
+- Una respuesta favorable a un antibiótico
+X: La rinosinusitis crónica se puede sospechar por los síntomas, pero el diagnóstico definitivo exige endoscopia o TC; muchos pacientes tienen rinitis, migraña o dolor de otro origen. La radiografía simple de senos no está indicada.
+q: A 45-year-old woman with five months of frontal headache and nasal congestion has been diagnosed with "chronic sinusitis" on symptoms alone. According to EPOS 2020, what is needed for a definitive diagnosis?
+= Confirmation of findings on nasal endoscopy or sinus CT
+- A plain sinus X-ray
+- A nasal swab culture
+- A favourable response to an antibiotic
+x: Chronic rhinosinusitis can be suspected from symptoms, but a definitive diagnosis requires endoscopy or CT; many patients actually have rhinitis, migraine or pain from another source. Plain sinus X-rays are not indicated.
+
+@guias-historia|est|novedades/estimulacion-del-hipogloso-y-nuevos-farmacos-para-la-apnea/|SURMOUNT-OSA
+Q: Hombre de 50 años con obesidad y apnea obstructiva moderada que pregunta por tratamientos farmacológicos. ¿Qué fármaco ha demostrado reducir el IAH en el ensayo SURMOUNT-OSA?
+= La tirzepatida
+- El solriamfetol
+- El pitolisant
+- La betahistina
+X: En SURMOUNT-OSA la tirzepatida redujo el IAH entre un 51 % y un 59 % en personas con obesidad, y la FDA la aprobó para esta indicación en 2024. El solriamfetol y el pitolisant solo tratan la somnolencia residual, no la apnea.
+q: A 50-year-old man with obesity and moderate obstructive sleep apnoea asks about drug treatments. Which drug reduced the AHI in the SURMOUNT-OSA trial?
+= Tirzepatide
+- Solriamfetol
+- Pitolisant
+- Betahistine
+x: In SURMOUNT-OSA, tirzepatide reduced the AHI by 51% to 59% in people with obesity, and the FDA approved it for this indication in 2024. Solriamfetol and pitolisant treat only residual sleepiness, not apnoea.
+
+@guias-historia|est|novedades/estimulacion-del-hipogloso-y-nuevos-farmacos-para-la-apnea/|Fracaso o intolerancia a la CPAP
+Q: ¿Cuál de los siguientes es un criterio habitual para indicar la estimulación del nervio hipogloso?
+= Apnea moderada o grave con fracaso o intolerancia a la CPAP documentados
+- Apnea leve como alternativa de primera línea a la CPAP
+- Predominio de apneas centrales en la polisomnografía
+- Amígdalas muy grandes como causa principal de la obstrucción
+X: Se indica en apnea moderada o grave con fracaso o intolerancia a la CPAP bien documentados, IMC limitado y sin colapso concéntrico completo del velo. No es una alternativa de primera línea y solo actúa sobre la obstrucción; las amígdalas grandes tienen otros tratamientos.
+q: Which of the following is a usual criterion for hypoglossal nerve stimulation?
+= Moderate or severe apnoea with documented CPAP failure or intolerance
+- Mild apnoea as a first-line alternative to CPAP
+- Predominantly central apnoeas on polysomnography
+- Very large tonsils as the main cause of obstruction
+x: It is indicated in moderate or severe apnoea with well-documented CPAP failure or intolerance, limited BMI and no complete concentric velar collapse. It is not a first-line alternative and acts only on obstruction; large tonsils have other treatments.
+
+@guias-historia|est|personajes/robert-barany/|prueba calórica
+Q: ¿Por qué recibió Robert Bárány el Nobel de Fisiología o Medicina de 1914?
+= Por explicar el nistagmo inducido por agua fría o caliente y explorar el aparato vestibular
+- Por desarrollar el primer implante coclear multicanal
+- Por describir la maniobra de reposicionamiento que cura el VPPB
+- Por inventar el otoscopio neumático
+X: Bárány explicó que el agua cambia la temperatura de la endolinfa y crea una corriente de convección que provoca nistagmo (la prueba calórica), lo que permitió explorar cada laberinto por separado. La maniobra que cura el VPPB la propuso Epley en 1980.
+q: Why was Robert Bárány awarded the 1914 Nobel Prize in Physiology or Medicine?
+= For explaining nystagmus induced by cold or warm water and examining the vestibular apparatus
+- For developing the first multichannel cochlear implant
+- For describing the repositioning manoeuvre that cures BPPV
+- For inventing the pneumatic otoscope
+x: Bárány explained that water changes the temperature of the endolymph and creates a convection current that triggers nystagmus (the caloric test), allowing each labyrinth to be tested separately. The manoeuvre that cures BPPV was proposed by Epley in 1980.
+
+@guias-historia|est|personajes/robert-barany/|prisionero
+Q: ¿En qué circunstancia se encontraba Robert Bárány cuando supo que había ganado el premio Nobel?
+= Era prisionero de guerra de los rusos en un campo de Turkestán
+- Era profesor de otología en la Universidad de Uppsala
+- Trabajaba como ayudante de Politzer en Viena
+- Ejercía como cirujano en un hospital de Estocolmo
+X: Tras la caída de Przemyśl en 1915 fue hecho prisionero por los rusos y enviado a Turkestán, donde supo que había ganado el Nobel; fue liberado en 1916. Se trasladó a Uppsala en 1917.
+q: What were Robert Bárány's circumstances when he learnt he had won the Nobel Prize?
+= He was a Russian prisoner of war in a camp in Turkestan
+- He was professor of otology at Uppsala University
+- He was working as Politzer's assistant in Vienna
+- He was practising as a surgeon in a Stockholm hospital
+x: After the fall of Przemyśl in 1915 he was taken prisoner by the Russians and sent to Turkestan, where he learnt he had won the Nobel; he was released in 1916. He moved to Uppsala in 1917.
+
+@guias-historia|aud|preguntas-frecuentes/los-auriculares-danan-el-oido/|Regla del 60/60
+Q: Un audioprotesista aconseja a un adolescente que escucha música con auriculares varias horas al día. ¿Qué recomendación práctica es la adecuada?
+= No superar el 60 % del volumen máximo, en sesiones de 60 minutos con descansos
+- Usar auriculares de conducción ósea, que no dañan la cóclea
+- Elegir auriculares de botón, que aíslan mejor del ruido externo
+- Subir el volumen para tapar el ruido de fondo en el metro
+X: La regla del 60/60 limita el volumen al 60 % y las sesiones a 60 minutos con descansos; la cancelación de ruido ayuda a escuchar a menor volumen. Con conducción ósea el sonido llega igualmente a la cóclea, y los de botón aíslan poco.
+q: A hearing aid audiologist is advising a teenager who listens to music on headphones for several hours a day. Which practical recommendation is appropriate?
+= Do not exceed 60% of maximum volume, in 60-minute sessions with breaks
+- Use bone-conduction headphones, which do not damage the cochlea
+- Choose in-ear buds, which isolate better from outside noise
+- Turn the volume up to drown out background noise on the underground
+x: The 60/60 rule limits volume to 60% and sessions to 60 minutes with breaks; noise cancellation helps people listen at lower volume. With bone conduction, sound still reaches the cochlea, and in-ear buds provide little isolation.
+
+@guias-historia|est|preguntas-frecuentes/los-auriculares-danan-el-oido/|Urgente, en horas
+Q: Joven de 19 años que, tras un concierto, nota desde esta mañana que no oye por el oído derecho, con pitido intenso. ¿Cuál es la actuación correcta?
+= Valoración urgente en horas por posible sordera súbita o trauma acústico agudo
+- Reposo auditivo y consulta solo si persiste más de una semana
+- Gotas óticas reblandecedoras por sospecha de tapón
+- Cita normal con audiología para adaptar un generador de sonido
+X: Una pérdida brusca de audición en un oído tras una exposición fuerte es urgente, en horas, porque puede ser una sordera súbita o un trauma acústico agudo. El reposo auditivo es adecuado solo si el pitido y el embotamiento desaparecen en 24-48 horas.
+q: A 19-year-old notices this morning, after a concert, that he cannot hear in his right ear and has loud ringing. What is the correct action?
+= Urgent assessment within hours for possible sudden hearing loss or acute acoustic trauma
+- Auditory rest and only seek advice if it lasts over a week
+- Wax-softening ear drops for a suspected wax plug
+- A routine audiology appointment to fit a sound generator
+x: Sudden hearing loss in one ear after loud exposure is urgent, within hours, because it may be sudden sensorineural hearing loss or acute acoustic trauma. Auditory rest is appropriate only if the ringing and dullness resolve within 24-48 hours.

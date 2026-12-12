@@ -1,0 +1,699 @@
+@urgencias-sintomas|est|oido-nariz-y-garganta/el-nervio-facial/|tramo más estrecho
+Q: ¿En qué segmento del nervio facial se considera que la inflamación «estrangula» el nervio en la parálisis de Bell, por ser el tramo más estrecho de su canal óseo?
+= Segmento laberíntico
+- Segmento mastoideo
+- Segmento timpánico
+- Segmento extratemporal
+X: El segmento laberíntico, hasta el ganglio geniculado, mide menos de 1 mm de diámetro y es donde la inflamación comprime el nervio en la parálisis de Bell. El segmento timpánico es vulnerable en la otitis y el colesteatoma por su posible dehiscencia, pero no es el más estrecho.
+q: In which segment of the facial nerve is inflammation thought to "strangle" the nerve in Bell's palsy, because it is the narrowest part of its bony canal?
+= Labyrinthine segment
+- Mastoid segment
+- Tympanic segment
+- Extratemporal segment
+x: The labyrinthine segment, up to the geniculate ganglion, is less than 1 mm in diameter, and this is where inflammation compresses the nerve in Bell's palsy. The tympanic segment is vulnerable in otitis and cholesteatoma because it may be dehiscent, but it is not the narrowest.
+
+@urgencias-sintomas|est|oido-nariz-y-garganta/el-nervio-facial/|Código ictus: 112
+Q: Hombre de 70 años con desviación de la comisura bucal derecha de inicio brusco; arruga ambas mitades de la frente con normalidad y tiene torpeza en el brazo derecho. ¿Cuál es la actuación correcta?
+= Activar el código ictus llamando al 112
+- Iniciar corticoides orales y revisar en 72 horas
+- Derivar a ORL de forma preferente
+- Solicitar electroneurografía entre el día 3 y el 14
+X: Una debilidad facial que respeta la frente y se acompaña de debilidad de una extremidad orienta a una parálisis central y es una emergencia: código ictus (112). Los corticoides en las primeras 72 horas se reservan para la parálisis de Bell, que es periférica y afecta a toda la hemicara.
+q: A 70-year-old man has sudden drooping of the right corner of his mouth; he can wrinkle both sides of his forehead normally and has clumsiness of the right arm. What is the correct action?
+= Activate the stroke pathway by calling 112
+- Start oral corticosteroids and review in 72 hours
+- Refer to ENT as a soon (non-urgent priority) referral
+- Request electroneuronography between days 3 and 14
+x: Facial weakness that spares the forehead and comes with limb weakness points to a central palsy and is an emergency: stroke pathway (112 in Spain). Corticosteroids within 72 hours are for Bell's palsy, which is peripheral and affects the whole half of the face.
+
+@urgencias-sintomas|est|oido-nariz-y-garganta/el-nervio-facial/|bulto parotídeo
+Q: ¿Cuál de estos rasgos de una parálisis facial periférica obliga a sospechar un tumor y no una parálisis de Bell?
+= Instauración lenta durante más de 3 semanas con bulto parotídeo
+- Instauración en menos de 72 horas con dolor retroauricular previo
+- Aparición durante el tercer trimestre del embarazo
+- Inicio de la mejoría a las 2-3 semanas
+X: Los tumores (alrededor del 5 %) se sospechan ante una instauración lenta de más de 3 semanas, espasmos previos, recurrencia en el mismo lado, bulto parotídeo o afectación de una sola rama. La instauración en menos de 72 horas con dolor retroauricular es típica de la parálisis de Bell.
+q: Which of these features of a peripheral facial palsy should raise suspicion of a tumour rather than Bell's palsy?
+= Slow onset over more than 3 weeks with a parotid lump
+- Onset in under 72 hours with preceding pain behind the ear
+- Onset during the third trimester of pregnancy
+- Improvement beginning at 2-3 weeks
+x: Tumours (about 5%) are suspected with slow onset over more than 3 weeks, preceding spasms, recurrence on the same side, a parotid lump or involvement of a single branch. Onset in under 72 hours with pain behind the ear is typical of Bell's palsy.
+
+@urgencias-sintomas|est|sintomas/nariz-tapada/|moco unilateral fétido
+Q: Niño de 3 años con secreción nasal maloliente por la fosa izquierda desde hace dos semanas, sin fiebre. ¿Qué diagnóstico hay que considerar en primer lugar?
+= Cuerpo extraño nasal
+- Rinitis alérgica persistente
+- Hipertrofia adenoidea
+- Resfriado común complicado
+X: Ante moco unilateral fétido en un niño pequeño hay que pensar en un cuerpo extraño hasta que se demuestre lo contrario. La hipertrofia adenoidea produce obstrucción bilateral con respiración bucal y ronquido, no secreción maloliente de un solo lado.
+q: A 3-year-old boy has had foul-smelling discharge from the left nostril for two weeks, with no fever. Which diagnosis should be considered first?
+= Nasal foreign body
+- Persistent allergic rhinitis
+- Adenoid hypertrophy
+- Complicated common cold
+x: Unilateral foul-smelling mucus in a young child should be considered a foreign body until proven otherwise. Adenoid hypertrophy causes bilateral obstruction with mouth breathing and snoring, not one-sided foul discharge.
+
+@urgencias-sintomas|est|sintomas/nariz-tapada/|vía rápida de sospecha de cáncer
+Q: Carpintero de 58 años con obstrucción nasal derecha progresiva desde hace dos meses, sangrados por ese lado y entumecimiento de la mejilla derecha. ¿Qué actitud es la adecuada?
+= Derivar a ORL de forma preferente o por vía rápida de sospecha de cáncer
+- Pautar corticoide intranasal y reevaluar a los 3 meses
+- Solicitar radiografía simple de senos paranasales
+- Recomendar descongestionante en spray durante dos semanas
+X: La obstrucción unilateral nueva y progresiva con sangrado y entumecimiento facial, en un adulto con exposición a maderas, obliga a descartar un tumor nasosinusal con endoscopia por vía rápida. La radiografía simple de senos no está indicada y retrasar con tratamiento empírico favorece el diagnóstico tardío.
+q: A 58-year-old carpenter has had progressive right-sided nasal obstruction for two months, with bleeding on that side and numbness of the right cheek. What is the appropriate course of action?
+= Refer to ENT as a priority or via the suspected cancer fast-track pathway
+- Prescribe an intranasal corticosteroid and reassess at 3 months
+- Request plain sinus radiographs
+- Advise a decongestant spray for two weeks
+x: New, progressive unilateral obstruction with bleeding and facial numbness in an adult exposed to wood dust requires exclusion of a sinonasal tumour by endoscopy via the fast-track pathway. Plain sinus radiographs are not indicated, and delaying with empirical treatment encourages late diagnosis.
+
+@urgencias-sintomas|est|sintomas/nariz-tapada/|maniobra de Cottle
+Q: Al explorar a una paciente con nariz tapada, las alas nasales se colapsan al inspirar y el paso del aire mejora al traccionar suavemente la mejilla hacia fuera. ¿Qué orienta este hallazgo?
+= Colapso de la válvula nasal
+- Hipertrofia de cornetes
+- Rinitis medicamentosa
+- Poliposis nasal
+X: La mejoría al tirar de la mejilla hacia fuera (maniobra de Cottle) orienta a un problema de la válvula nasal, el punto más estrecho de la vía nasal. La hipertrofia de cornetes, en cambio, mejora con la prueba del descongestionante.
+q: On examining a patient with a blocked nose, the nasal alae collapse on inspiration and airflow improves when the cheek is gently pulled outwards. What does this finding suggest?
+= Nasal valve collapse
+- Turbinate hypertrophy
+- Rhinitis medicamentosa
+- Nasal polyposis
+x: Improvement when pulling the cheek outwards (Cottle manoeuvre) points to a nasal valve problem, the narrowest point of the nasal airway. Turbinate hypertrophy, by contrast, improves with the decongestant test.
+
+@oido|est|enfermedades/exostosis-y-osteomas-del-conducto-auditivo/|oído del surfista
+Q: ¿Cuál es el principal factor causal de las exostosis del conducto auditivo externo?
+= La exposición repetida al agua y al viento fríos
+- La limpieza habitual con bastoncillos
+- La otitis externa de repetición en la infancia
+- El síndrome de Gardner
+X: Las exostosis («oído del surfista») son una reacción ósea al enfriamiento repetido, con relación dosis-respuesta con los años y la temperatura del agua. El síndrome de Gardner se asocia a osteomas múltiples del cráneo, pero en el conducto auditivo es excepcional.
+q: What is the main causal factor of external auditory canal exostoses?
+= Repeated exposure to cold water and wind
+- Routine cleaning with cotton buds
+- Recurrent otitis externa in childhood
+- Gardner syndrome
+x: Exostoses ("surfer's ear") are a bony reaction to repeated cooling, with a dose-response relationship with years of exposure and water temperature. Gardner syndrome is associated with multiple osteomas of the skull, but involvement of the ear canal is exceptional.
+
+@oido|est|enfermedades/exostosis-y-osteomas-del-conducto-auditivo/|cuelgan de un tallo
+Q: Mujer de 45 años, que no practica deportes acuáticos, con una única masa ósea lisa, pediculada, en la unión osteocartilaginosa del conducto auditivo derecho. ¿Cuál es el diagnóstico más probable?
+= Osteoma del conducto auditivo
+- Exostosis del conducto auditivo
+- Forúnculo del conducto
+- Otitis externa maligna
+X: Los osteomas son tumores benignos verdaderos, únicos, pediculados, más laterales y unilaterales, sin relación clara con el agua. Las exostosis son múltiples, de base ancha, mediales, bilaterales y asociadas al agua fría.
+q: A 45-year-old woman who does not do water sports has a single smooth, pedunculated bony mass at the bone-cartilage junction of the right ear canal. What is the most likely diagnosis?
+= Osteoma of the ear canal
+- Exostosis of the ear canal
+- Furuncle of the ear canal
+- Malignant otitis externa
+x: Osteomas are true benign tumours: single, pedunculated, more lateral and unilateral, with no clear link to water. Exostoses are multiple, broad-based, medial, bilateral and associated with cold water.
+
+@oido|est|enfermedades/exostosis-y-osteomas-del-conducto-auditivo/|Evitar irrigar un conducto muy estrecho
+Q: Surfista de 38 años con tapón de cera y exostosis grandes bilaterales que impiden ver el tímpano. ¿Qué se debe evitar en atención primaria?
+= Irrigar el conducto para extraer el tapón
+- Explicar que no se trata de un cáncer
+- Recomendar tapones para el agua fría
+- Derivar a ORL para limpieza con microscopio
+X: En un conducto muy estrecho con tímpano no visible se evita irrigar, porque puede ser poco eficaz y atrapar más agua detrás del hueso; lo indicado es la aspiración bajo microscopio por ORL. Explicar que no son un cáncer cuando el aspecto es típico es correcto.
+q: A 38-year-old surfer has earwax impaction and large bilateral exostoses that prevent the eardrum from being seen. What should be avoided in primary care?
+= Irrigating the canal to remove the wax
+- Explaining that this is not cancer
+- Recommending earplugs for cold water
+- Referring to ENT for microscope-guided cleaning
+x: In a very narrow canal where the eardrum cannot be seen, irrigation is avoided because it may be ineffective and trap more water behind the bone; microsuction by ENT is indicated. Explaining that they are not cancer when the appearance is typical is correct.
+
+@oido|aud|enfermedades/hiperacusia-y-misofonia/|Umbrales de molestia
+Q: En la valoración audiológica de un paciente con sospecha de hiperacusia, ¿qué hallazgo apoya el diagnóstico?
+= Umbrales de molestia (UCL) claramente bajos con audiometría normal o casi normal
+- Umbrales de audición mejores que los de la población general
+- Reflejo estapedial abolido de forma bilateral
+- Pérdida auditiva de transmisión moderada
+X: En la hiperacusia la audiometría suele ser normal o mostrar una caída leve, y unos UCL claramente por debajo de 90-100 dB HL apoyan el diagnóstico. Oír «mejor que los demás» es un mito: lo alterado es la tolerancia, no el umbral.
+q: In the audiological assessment of a patient with suspected hyperacusis, which finding supports the diagnosis?
+= Clearly reduced uncomfortable loudness levels (UCL) with a normal or near-normal audiogram
+- Hearing thresholds better than those of the general population
+- Bilaterally absent stapedial reflex
+- Moderate conductive hearing loss
+x: In hyperacusis the audiogram is usually normal or shows a mild drop, and UCLs clearly below 90-100 dB HL support the diagnosis. Hearing "better than others" is a myth: what is altered is tolerance, not threshold.
+
+@oido|aud|enfermedades/hiperacusia-y-misofonia/|uso continuo de tapones
+Q: Mujer de 30 años con hiperacusia tras un concierto que lleva tapones todo el día, incluso en casa. ¿Qué consejo es el adecuado?
+= Dejar los tapones de uso continuo y usarlos solo ante ruidos realmente fuertes
+- Aumentar el tiempo de uso de tapones hasta que ceda la molestia
+- Evitar cualquier fuente de sonido y buscar el silencio
+- Iniciar el fármaco aprobado para la hiperacusia
+X: La protección continua reduce la entrada de sonido y hace que el cerebro aumente aún más su ganancia, empeorando la hiperacusia; se recomienda enriquecimiento sonoro y exposición gradual. No existe ningún fármaco aprobado para la hiperacusia.
+q: A 30-year-old woman with hyperacusis after a concert wears earplugs all day, even at home. What is the appropriate advice?
+= Stop continuous earplug use and use them only for genuinely loud noise
+- Increase the time spent wearing earplugs until the discomfort settles
+- Avoid all sound sources and seek silence
+- Start the approved drug for hyperacusis
+x: Continuous protection reduces sound input and makes the brain turn up its gain even further, worsening hyperacusis; sound enrichment and gradual exposure are recommended. There is no approved drug for hyperacusis.
+
+@oido|est|enfermedades/hiperacusia-y-misofonia/|el volumen da igual
+Q: Adolescente de 13 años que siente rabia intensa cuando su padre mastica o sorbe en la mesa, aunque el sonido sea suave, y no le molestan sus propios ruidos. ¿Qué cuadro sugiere?
+= Misofonía
+- Hiperacusia de intensidad
+- Reclutamiento por hipoacusia neurosensorial
+- Dehiscencia del canal semicircular superior
+X: En la misofonía sonidos concretos, sobre todo humanos y repetitivos, desencadenan rabia o asco y el volumen da igual; suele empezar en la infancia tardía o la adolescencia. La hiperacusia sí depende de la intensidad del sonido.
+q: A 13-year-old girl feels intense rage when her father chews or slurps at the table, even when the sound is quiet, and is not bothered by her own noises. What condition does this suggest?
+= Misophonia
+- Loudness hyperacusis
+- Recruitment due to sensorineural hearing loss
+- Superior semicircular canal dehiscence
+x: In misophonia, specific sounds, mainly repetitive human ones, trigger rage or disgust regardless of volume; it usually begins in late childhood or adolescence. Hyperacusis, in contrast, depends on sound intensity.
+
+@equilibrio|est|enfermedades/sindrome-de-ramsay-hunt/|ganglio geniculado
+Q: ¿Dónde se reactiva el virus varicela-zóster en el síndrome de Ramsay Hunt?
+= En el ganglio geniculado del nervio facial
+- En el ganglio de Scarpa del nervio vestibular
+- En el ganglio de Gasser del trigémino
+- En el núcleo del facial en la protuberancia
+X: El síndrome de Ramsay Hunt es un zóster ótico por reactivación del VVZ latente en el ganglio geniculado, en el trayecto del facial dentro del hueso temporal. La afectación cocleovestibular se debe a la extensión de la inflamación al VIII par en el conducto auditivo interno.
+q: Where does varicella-zoster virus reactivate in Ramsay Hunt syndrome?
+= In the geniculate ganglion of the facial nerve
+- In Scarpa's ganglion of the vestibular nerve
+- In the Gasserian ganglion of the trigeminal nerve
+- In the facial nucleus in the pons
+x: Ramsay Hunt syndrome is herpes zoster oticus caused by reactivation of latent VZV in the geniculate ganglion, along the course of the facial nerve within the temporal bone. Cochleovestibular involvement results from spread of inflammation to the eighth nerve in the internal auditory canal.
+
+@equilibrio|est|enfermedades/sindrome-de-ramsay-hunt/|primeras 72 horas
+Q: Hombre de 66 años con dolor quemante en el oído izquierdo, vesículas en la concha y parálisis facial periférica izquierda de 24 horas de evolución, sin signos neurológicos. ¿Cuál es el tratamiento recomendado?
+= Antiviral más corticoide oral, iniciados sin demora
+- Corticoide oral solo, como en la parálisis de Bell
+- Gotas óticas antibióticas y analgesia
+- Esperar a la valoración del especialista antes de tratar
+X: En el Ramsay Hunt se recomienda la combinación de antiviral y corticoide oral, idealmente en las primeras 72 horas; en atención primaria se inicia sin demora porque esperar hace perder la ventana. Tratarlo como una parálisis de Bell con corticoide solo es un error frecuente, y no se deben usar gotas óticas sobre las vesículas.
+q: A 66-year-old man has burning pain in the left ear, vesicles in the concha and a left peripheral facial palsy of 24 hours' duration, with no neurological signs. What is the recommended treatment?
+= An antiviral plus an oral corticosteroid, started without delay
+- An oral corticosteroid alone, as for Bell's palsy
+- Antibiotic ear drops and analgesia
+- Wait for specialist assessment before treating
+x: In Ramsay Hunt syndrome an antiviral combined with an oral corticosteroid is recommended, ideally within the first 72 hours; in primary care it is started without delay because waiting loses the window. Treating it like Bell's palsy with a corticosteroid alone is a common error, and ear drops should not be used on the vesicles.
+
+@equilibrio|est|enfermedades/sindrome-de-ramsay-hunt/|zóster sin herpes
+Q: ¿Cómo se denomina la reactivación del virus varicela-zóster con parálisis facial y dolor intenso pero sin vesículas visibles?
+= Zóster sin herpes (zoster sine herpete)
+- Parálisis de Bell
+- Polineuropatía craneal por zóster
+- Neuralgia postherpética
+X: El zóster sin herpes produce parálisis facial y dolor sin vesículas, se confunde con la parálisis de Bell y solo se identifica con serología o PCR. La neuralgia postherpética es el dolor que persiste más de 3 meses tras el zóster.
+q: What is the term for varicella-zoster virus reactivation causing facial palsy and severe pain but no visible vesicles?
+= Zoster sine herpete
+- Bell's palsy
+- Zoster cranial polyneuropathy
+- Postherpetic neuralgia
+x: Zoster sine herpete causes facial palsy and pain without vesicles, is mistaken for Bell's palsy and can only be identified by serology or PCR. Postherpetic neuralgia is pain persisting for more than 3 months after zoster.
+
+@nariz|est|enfermedades/mucocele-de-los-senos-paranasales/|frontales o frontoetmoidales
+Q: ¿En qué localización asientan con más frecuencia los mucoceles de los senos paranasales?
+= Seno frontal o celdas frontoetmoidales
+- Seno maxilar
+- Seno esfenoidal
+- Celdas etmoidales posteriores aisladas
+X: En las series clásicas, en torno al 60-65 % de los mucoceles son frontales o frontoetmoidales, un 20-30 % etmoidales, menos del 10 % maxilares y solo un 1-2 % esfenoidales. El esfenoidal es raro pero delicado por su proximidad al nervio óptico.
+q: Where do paranasal sinus mucoceles most commonly arise?
+= Frontal sinus or fronto-ethmoidal cells
+- Maxillary sinus
+- Sphenoid sinus
+- Isolated posterior ethmoidal cells
+x: In classic series, around 60-65% of mucoceles are frontal or fronto-ethmoidal, 20-30% ethmoidal, under 10% maxillary and only 1-2% sphenoidal. The sphenoid mucocele is rare but delicate because of its proximity to the optic nerve.
+
+@nariz|est|enfermedades/mucocele-de-los-senos-paranasales/|un mucocele puede aparecer muy tarde
+Q: Mujer de 55 años operada de senos paranasales hace 18 años que consulta por hinchazón indolora junto al ángulo interno del ojo izquierdo y visión doble al mirar de lado. ¿Qué actitud es la más adecuada?
+= Sospechar un mucocele y derivar a ORL de forma preferente con estudio de imagen
+- Pautar ciclos repetidos de antibiótico por sinusitis
+- Tranquilizar, porque la cirugía es demasiado antigua para guardar relación
+- Indicar lavados nasales y revisar en un año
+X: Los mucoceles tras cirugía o traumatismo aparecen con frecuencia una o dos décadas después; un bulto orbitario nuevo con diplopía exige TC/RM y valoración ORL preferente. No se deben pautar antibióticos repetidos a una «sinusitis» que deforma la cara o desplaza un ojo.
+q: A 55-year-old woman who had sinus surgery 18 years ago presents with painless swelling near the inner corner of her left eye and double vision on lateral gaze. What is the most appropriate course of action?
+= Suspect a mucocele and refer to ENT as a priority with imaging
+- Prescribe repeated courses of antibiotics for sinusitis
+- Reassure her, as the surgery is too long ago to be relevant
+- Advise nasal douching and review in a year
+x: Mucoceles after surgery or trauma often appear one or two decades later; a new orbital swelling with diplopia requires CT/MRI and priority ENT assessment. Repeated antibiotics should not be prescribed for a "sinusitis" that deforms the face or displaces an eye.
+
+@nariz|est|enfermedades/mucocele-de-los-senos-paranasales/|técnica de elección
+Q: ¿Cuál es hoy el tratamiento de elección de un mucocele sintomático de los senos paranasales?
+= Marsupialización endoscópica con drenaje permanente a la fosa nasal
+- Antibioterapia prolongada hasta la resolución del quiste
+- Obliteración del seno frontal con grasa
+- Punción y aspiración periódica en consulta
+X: La marsupialización endoscópica abre ampliamente el mucocele hacia la nariz, conserva la mucosa y tiene recidivas bajas. La obliteración frontal se evita en lo posible porque pueden reaparecer mucoceles ocultos años después, y los antibióticos no hacen desaparecer el quiste.
+q: What is currently the treatment of choice for a symptomatic paranasal sinus mucocele?
+= Endoscopic marsupialisation with permanent drainage into the nasal cavity
+- Prolonged antibiotic therapy until the cyst resolves
+- Frontal sinus obliteration with fat
+- Periodic needle aspiration in clinic
+x: Endoscopic marsupialisation opens the mucocele widely into the nose, preserves the mucosa and has low recurrence rates. Frontal obliteration is avoided where possible because hidden mucoceles can recur years later, and antibiotics do not make the cyst disappear.
+
+@garganta-voz|est|enfermedades/amigdalitis-recurrente/|7 o más
+Q: Según los criterios de Paradise, ¿qué frecuencia de episodios documentados justifica valorar una amigdalectomía por amigdalitis recurrente?
+= 7 o más en el último año, 5 o más al año durante dos años o 3 o más al año durante tres años
+- 3 o más en el último año, sea cual sea su gravedad
+- 4 o más al año durante dos años con ASLO elevada
+- 2 o más al año durante cinco años
+X: Los criterios de Paradise exigen 7 o más episodios en un año, 5 o más al año en dos años o 3 o más al año en tres años, cada uno con fiebre ≥ 38,3 °C, adenopatía, exudado o estreptococo positivo. La ASLO elevada solo indica contacto previo y no sirve para indicar la cirugía.
+q: According to the Paradise criteria, what frequency of documented episodes justifies considering tonsillectomy for recurrent tonsillitis?
+= 7 or more in the last year, 5 or more per year for two years, or 3 or more per year for three years
+- 3 or more in the last year, regardless of severity
+- 4 or more per year for two years with a raised ASO titre
+- 2 or more per year for five years
+x: The Paradise criteria require 7 or more episodes in one year, 5 or more per year over two years or 3 or more per year over three years, each with fever ≥ 38.3 °C, lymphadenopathy, exudate or a positive streptococcal test. A raised ASO titre only indicates previous exposure and cannot be used to indicate surgery.
+
+@garganta-voz|est|enfermedades/amigdalitis-recurrente/|como un reloj
+Q: Niño de 4 años con episodios de fiebre alta cada 4 semanas con aftas orales, faringitis y adenitis cervical, cultivos negativos y completamente sano entre las crisis. ¿Qué diagnóstico sugiere?
+= Síndrome PFAPA
+- Amigdalitis estreptocócica recurrente
+- Mononucleosis infecciosa
+- Portador crónico de estreptococo
+X: El PFAPA cursa con fiebre cada 3-8 semanas «como un reloj», aftas, faringitis y adenitis, con niño sano entre crisis y cultivos negativos. El portador crónico tiene cultivos positivos también fuera de los episodios.
+q: A 4-year-old boy has episodes of high fever every 4 weeks with mouth ulcers, pharyngitis and cervical adenitis, negative cultures and is completely well between attacks. What diagnosis does this suggest?
+= PFAPA syndrome
+- Recurrent streptococcal tonsillitis
+- Infectious mononucleosis
+- Chronic streptococcal carrier state
+x: PFAPA presents with fever every 3-8 weeks "like clockwork", mouth ulcers, pharyngitis and adenitis, with a well child between attacks and negative cultures. A chronic carrier has positive cultures outside episodes as well.
+
+@garganta-voz|est|enfermedades/amigdalitis-recurrente/|Vía rápida de sospecha de cáncer
+Q: Hombre de 52 años con antecedentes de anginas de repetición que consulta por una amígdala derecha claramente más grande y dura que la izquierda desde hace 6 semanas. ¿Cuál es la actitud correcta?
+= Derivar por vía rápida de sospecha de cáncer
+- Pautar antibiótico y revisar en un mes
+- Incluirlo en vigilancia activa con diario de episodios
+- Derivar de forma normal al ORL para valorar amigdalectomía por recurrencia
+X: Una amígdala unilateralmente grande, dura o ulcerada en un adulto obliga a descartar linfoma o cáncer de orofaringe por vía rápida. La vigilancia con diario de episodios corresponde a las anginas de repetición sin datos de alarma.
+q: A 52-year-old man with a history of recurrent sore throats presents with a right tonsil that has been clearly larger and harder than the left for 6 weeks. What is the correct course of action?
+= Refer via the suspected cancer fast-track pathway
+- Prescribe an antibiotic and review in a month
+- Place him on watchful waiting with an episode diary
+- Make a routine ENT referral to consider tonsillectomy for recurrence
+x: A unilaterally enlarged, hard or ulcerated tonsil in an adult requires lymphoma or oropharyngeal cancer to be excluded via the fast-track pathway. Watchful waiting with an episode diary is for recurrent sore throats without red flags.
+
+@garganta-voz|aud|enfermedades/presbifonia/|el primer escalón
+Q: Mujer de 78 años con voz débil, aireada y fatigable desde hace años; la laringoscopia muestra cuerdas arqueadas simétricas con movilidad normal y sin lesiones. ¿Cuál es el tratamiento inicial de elección?
+= Terapia vocal con logopedia, con ejercicios de fuerza y resistencia
+- Tiroplastia de medialización bilateral
+- Inyección de factores de crecimiento en las cuerdas
+- Suplementos orales para rejuvenecer la voz
+X: En la presbifonía la logopedia es el primer escalón y mejora a la mayoría; la inyección de relleno o la tiroplastia se reservan si la terapia no basta. Los factores de crecimiento son experimentales y ningún suplemento revierte la presbifonía.
+q: A 78-year-old woman has had a weak, breathy, easily tired voice for years; laryngoscopy shows symmetrically bowed vocal folds with normal mobility and no lesions. What is the initial treatment of choice?
+= Voice therapy with a speech and language therapist, using strength and endurance exercises
+- Bilateral medialisation thyroplasty
+- Growth factor injection into the vocal folds
+- Oral supplements to rejuvenate the voice
+x: In presbyphonia speech and language therapy is the first step and helps most patients; filler injection or thyroplasty are reserved for when therapy is not enough. Growth factors are experimental and no supplement reverses presbyphonia.
+
+@garganta-voz|aud|enfermedades/presbifonia/|sin ver la laringe
+Q: Una logopeda recibe a un hombre de 72 años, exfumador, con ronquera progresiva de 6 semanas que su familia atribuye «a la edad». ¿Qué debe hacerse antes de iniciar terapia vocal por presbifonía?
+= Asegurar que se ha visto la laringe para descartar otras causas, derivando si no se ha hecho
+- Comenzar directamente ejercicios PhoRTE, porque la presbifonía es la causa más probable
+- Recomendar solo higiene vocal y reevaluar en seis meses
+- Solicitar una electromiografía laríngea como primera prueba
+X: La presbifonía es un diagnóstico de exclusión y no puede diagnosticarse sin ver la laringe; toda ronquera de más de 3-4 semanas requiere laringoscopia, y en un exfumador con ronquera progresiva se valora la vía rápida. La electromiografía se reserva para dudas con una paresia.
+q: A speech and language therapist sees a 72-year-old ex-smoker with 6 weeks of progressive hoarseness that his family attributes "to age". What must be done before starting voice therapy for presbyphonia?
+= Ensure the larynx has been examined to exclude other causes, referring if it has not
+- Start PhoRTE exercises straight away, as presbyphonia is the most likely cause
+- Recommend vocal hygiene only and reassess in six months
+- Request laryngeal electromyography as the first test
+x: Presbyphonia is a diagnosis of exclusion and cannot be made without seeing the larynx; any hoarseness lasting more than 3-4 weeks requires laryngoscopy, and in an ex-smoker with progressive hoarseness the fast-track pathway is considered. Electromyography is reserved for suspected paresis.
+
+@garganta-voz|est|enfermedades/presbifonia/|más aguda y fina en el hombre
+Q: ¿Qué cambio del tono de la voz es típico de la presbifonía?
+= Voz más grave en la mujer y más aguda en el hombre
+- Voz más aguda en ambos sexos
+- Voz más grave en ambos sexos
+- Voz más aguda en la mujer y más grave en el hombre
+X: Por los cambios hormonales, en la mujer la voz suele hacerse más grave tras la menopausia y en el hombre más aguda y fina por el descenso de andrógenos y la atrofia muscular. Una voz grave y ronca en un fumador orienta más bien a edema de Reinke.
+q: Which change in vocal pitch is typical of presbyphonia?
+= A lower-pitched voice in women and a higher-pitched voice in men
+- A higher-pitched voice in both sexes
+- A lower-pitched voice in both sexes
+- A higher-pitched voice in women and a lower-pitched voice in men
+x: Owing to hormonal changes, the voice usually becomes lower in women after the menopause and higher and thinner in men because of falling androgens and muscle atrophy. A low, hoarse voice in a smoker points rather to Reinke's oedema.
+
+@cabeza-cuello|est|enfermedades/masa-cervical-en-el-adulto/|maligna hasta que se demuestre lo contrario
+Q: Hombre de 56 años, fumador, con un bulto laterocervical indoloro, duro, de 2,5 cm y 5 semanas de evolución, sin signos de infección. ¿Cuál es la actitud más adecuada?
+= Derivar por vía rápida de sospecha de cáncer para exploración ORL con endoscopia y ecografía con PAAF
+- Pautar un antibiótico empírico y revisar en 6 semanas
+- Tranquilizar porque el bulto no duele
+- Pautar corticoides orales para reducir la inflamación
+X: En el adulto, una masa cervical persistente sin causa clara debe considerarse maligna hasta que se demuestre lo contrario; los rasgos (dura, > 1,5 cm, más de 2-3 semanas, fumador) obligan a la vía rápida. La ausencia de dolor no tranquiliza, y los corticoides pueden enmascarar un linfoma.
+q: A 56-year-old male smoker has a painless, hard, 2.5 cm lateral neck lump of 5 weeks' duration, with no signs of infection. What is the most appropriate course of action?
+= Refer via the suspected cancer fast-track pathway for ENT examination with endoscopy and ultrasound-guided FNA
+- Prescribe an empirical antibiotic and review in 6 weeks
+- Reassure him because the lump is painless
+- Prescribe oral corticosteroids to reduce the inflammation
+x: In adults, a persistent neck mass without a clear cause should be considered malignant until proven otherwise; its features (hard, > 1.5 cm, more than 2-3 weeks, smoker) require fast-track referral. Absence of pain is not reassuring, and corticosteroids may mask a lymphoma.
+
+@cabeza-cuello|est|enfermedades/masa-cervical-en-el-adulto/|en lugar de la biopsia abierta
+Q: Según la guía de la AAO-HNS, ¿cuál debe ser la primera prueba para obtener diagnóstico citológico de una masa cervical sospechosa en el adulto?
+= Punción-aspiración con aguja fina guiada por ecografía
+- Biopsia abierta con bisturí del ganglio
+- Extirpación completa del ganglio en atención primaria
+- Determinación de antiestreptolisina O
+X: La AAO-HNS recomienda la PAAF en lugar de la biopsia abierta como primera prueba. La biopsia abierta de una posible metástasis de carcinoma epidermoide puede diseminar el tumor y se reserva para cuando la PAAF y la aguja gruesa no aclaran el diagnóstico.
+q: According to the AAO-HNS guideline, what should be the first test to obtain a cytological diagnosis of a suspicious neck mass in an adult?
+= Ultrasound-guided fine-needle aspiration
+- Open surgical biopsy of the node
+- Complete excision of the node in primary care
+- Antistreptolysin O titre
+x: The AAO-HNS recommends FNA instead of open biopsy as the first test. Open biopsy of a possible squamous cell carcinoma metastasis can seed the tumour and is reserved for when FNA and core biopsy fail to establish the diagnosis.
+
+@cabeza-cuello|est|enfermedades/masa-cervical-en-el-adulto/|metástasis quística de cáncer de orofaringe
+Q: Mujer de 47 años, no fumadora, con una masa quística laterocervical que ha aparecido por primera vez hace un mes. ¿Qué diagnóstico debe descartarse antes de etiquetarla de quiste branquial?
+= Metástasis quística de un cáncer de orofaringe asociado al VPH
+- Quiste del conducto tirogloso
+- Lipoma cervical
+- Paraganglioma carotídeo
+X: Un «quiste branquial» que aparece por primera vez después de los 40 años es una metástasis quística de cáncer de orofaringe hasta que se demuestre lo contrario, a menudo por VPH y en no fumadores. El quiste tirogloso es de línea media.
+q: A 47-year-old non-smoking woman has a cystic lateral neck mass that first appeared a month ago. Which diagnosis must be excluded before labelling it a branchial cyst?
+= Cystic metastasis from an HPV-associated oropharyngeal cancer
+- Thyroglossal duct cyst
+- Cervical lipoma
+- Carotid body paraganglioma
+x: A "branchial cyst" appearing for the first time after the age of 40 is a cystic metastasis from oropharyngeal cancer until proven otherwise, often HPV-related and in non-smokers. A thyroglossal cyst lies in the midline.
+
+@urgencias-sintomas|est|urgencias/cuerpo-extrano-en-la-nariz/|necrosis por licuefacción
+Q: Niña de 3 años a la que su madre ha visto introducirse una pila de botón en la fosa nasal derecha hace 30 minutos; respira bien. ¿Cuál es la actuación correcta?
+= Acudir de inmediato a urgencias hospitalarias para su extracción, sin instilar gotas ni lavados
+- Lavar la fosa con suero fisiológico y vigilar en casa
+- Esperar a que la expulse sola en las próximas 24 horas
+- Intentar extraerla repetidamente con pinzas en casa
+X: La pila de botón en contacto con la mucosa húmeda produce álcali y necrosis por licuefacción en pocas horas, con riesgo de perforación septal; debe extraerse cuanto antes y no se instilan gotas ni lavados. No se deben repetir intentos de extracción.
+q: A 3-year-old girl was seen by her mother pushing a button battery into her right nostril 30 minutes ago; she is breathing normally. What is the correct action?
+= Go immediately to hospital emergency department for removal, without instilling drops or douches
+- Rinse the nostril with saline and observe at home
+- Wait for it to come out on its own over the next 24 hours
+- Try repeatedly to remove it with tweezers at home
+x: A button battery in contact with moist mucosa generates alkali and liquefactive necrosis within hours, with a risk of septal perforation; it must be removed as soon as possible and no drops or douches are instilled. Repeated removal attempts should not be made.
+
+@urgencias-sintomas|est|urgencias/cuerpo-extrano-en-la-nariz/|beso de la madre
+Q: Niño de 2 años con una cuenta de plástico visible en la fosa nasal izquierda que no sabe sonarse. ¿Qué técnica de presión positiva puede intentar primero un adulto de confianza?
+= El «beso de la madre»: tapar la fosa libre y dar un soplo breve en la boca del niño
+- Hacerle inspirar con fuerza por la nariz
+- Introducir un bastoncillo para empujar la cuenta
+- Instilar agua en la fosa para que resbale
+X: En niños pequeños, el «beso de la madre» (tapar el orificio libre y soplar brevemente en la boca) logró éxito en torno al 60 % sin efectos adversos relevantes. Inspirar con fuerza o introducir objetos puede desplazar el cuerpo extraño hacia atrás.
+q: A 2-year-old boy who cannot blow his nose has a visible plastic bead in his left nostril. Which positive-pressure technique can a trusted adult try first?
+= The "mother's kiss": occluding the free nostril and giving a short puff into the child's mouth
+- Making him sniff hard through the nose
+- Inserting a cotton bud to push the bead
+- Pouring water into the nostril so it slides out
+x: In young children, the "mother's kiss" (occluding the free nostril and blowing briefly into the mouth) succeeded in about 60% of cases without relevant adverse effects. Sniffing hard or inserting objects can push the foreign body further back.
+
+@audiologia|aud|audiologia/implante-coclear-en-ninos/|estrategia 1-3-6
+Q: ¿Qué establece la estrategia 1-3-6 del JCIH y la CODEPEH para la hipoacusia infantil?
+= Cribado en el primer mes, diagnóstico antes de los 3 meses e intervención antes de los 6
+- Cribado al año, diagnóstico a los 3 años e implante a los 6 años
+- Audífono el primer mes, implante a los 3 meses y logopedia a los 6
+- Revisiones auditivas a los 1, 3 y 6 años de edad
+X: La estrategia 1-3-6 consiste en detectar la sordera con el cribado neonatal, confirmarla antes de los 3 meses e intervenir antes de los 6. En sordera profunda bilateral se implanta en torno al primer año de vida, no a los 3 meses.
+q: What does the JCIH and CODEPEH 1-3-6 strategy set out for childhood hearing loss?
+= Screening in the first month, diagnosis before 3 months and intervention before 6 months
+- Screening at one year, diagnosis at 3 years and implantation at 6 years
+- Hearing aid in the first month, implant at 3 months and speech therapy at 6
+- Hearing checks at 1, 3 and 6 years of age
+x: The 1-3-6 strategy means detecting deafness through newborn screening, confirming it before 3 months and intervening before 6 months. In bilateral profound deafness implantation is around the first year of life, not at 3 months.
+
+@audiologia|aud|audiologia/implante-coclear-en-ninos/|osificarse en semanas
+Q: Niño de 2 años que tras una meningitis bacteriana presenta hipoacusia profunda bilateral. ¿Por qué debe valorarse con urgencia por un equipo de implantes cocleares?
+= Porque la cóclea puede osificarse en semanas y dificultar la inserción del electrodo
+- Porque la meningitis contraindica de forma definitiva el implante
+- Porque primero hay que esperar un año de prueba con audífonos
+- Porque la audición suele recuperarse sola en pocos días
+X: Tras una meningitis la cóclea puede osificarse en semanas, lo que dificulta introducir el electrodo; por eso estos niños se valoran con urgencia. Al tratarse de una sordera adquirida, el niño ya tuvo estimulación y puede beneficiarse del implante.
+q: A 2-year-old boy develops bilateral profound hearing loss after bacterial meningitis. Why should he be assessed urgently by a cochlear implant team?
+= Because the cochlea can ossify within weeks, making electrode insertion difficult
+- Because meningitis is a permanent contraindication to implantation
+- Because a one-year hearing aid trial must come first
+- Because hearing usually recovers on its own within a few days
+x: After meningitis the cochlea can ossify within weeks, making electrode insertion difficult, so these children are assessed urgently. Because the deafness is acquired, the child has already had auditory stimulation and can benefit from an implant.
+
+@audiologia|aud|audiologia/implante-coclear-en-ninos/|todo el día, todos los días
+Q: Una logopeda revisa a una niña de 3 años implantada a los 14 meses cuyo registro de datos muestra que usa el procesador solo 3 horas al día. ¿Qué mensaje es prioritario para la familia?
+= Usar el procesador todas las horas de vigilia, porque el uso escaso se asocia a peor lenguaje
+- Retirar el procesador en casa para que descanse la vía auditiva
+- Abandonar la lengua de signos, porque impide el lenguaje oral
+- Limitar el uso al colegio, donde hay más estímulos sonoros
+X: El uso del procesador todas las horas de vigilia («todo el día, todos los días») es uno de los factores que más pesan; un uso de pocas horas se asocia a peor lenguaje. La lengua de signos no está reñida con el implante y la evidencia sobre su efecto en el lenguaje oral es contradictoria.
+q: A speech and language therapist reviews a 3-year-old girl implanted at 14 months whose datalogging shows she uses the processor for only 3 hours a day. What is the priority message for the family?
+= Use the processor during all waking hours, as low use is associated with poorer language
+- Remove the processor at home to rest the auditory pathway
+- Give up sign language, because it prevents spoken language
+- Limit use to school, where there is more sound stimulation
+x: Using the processor during all waking hours ("all day, every day") is one of the most important factors; only a few hours of use is associated with poorer language. Sign language is not incompatible with an implant, and the evidence on its effect on spoken language is conflicting.
+
+@pruebas-tratamientos-farmacos|aud|pruebas/audiometria-infantil/|refuerzo visual
+Q: ¿Qué técnica de audiometría es la adecuada para un niño de 14 meses con desarrollo normal?
+= Audiometría con refuerzo visual
+- Audiometría por juego condicionada
+- Audiometría tonal convencional con pulsador
+- Observación conductual aislada
+X: Entre los 6 meses y los 2-2,5 años se usa la audiometría con refuerzo visual: el niño gira la cabeza hacia el sonido y se le premia con una luz o un muñeco. La audiometría por juego se emplea de los 2,5 a los 5 años.
+q: Which audiometry technique is appropriate for a 14-month-old child with normal development?
+= Visual reinforcement audiometry
+- Conditioned play audiometry
+- Conventional pure-tone audiometry with a response button
+- Behavioural observation alone
+x: From 6 months to 2-2.5 years visual reinforcement audiometry is used: the child turns their head towards the sound and is rewarded with a light or an animated toy. Play audiometry is used from 2.5 to 5 years.
+
+@pruebas-tratamientos-farmacos|aud|pruebas/audiometria-infantil/|puede pasar desapercibida
+Q: En una audiometría con refuerzo visual realizada solo en campo libre (altavoces), un niño de 18 meses obtiene niveles mínimos de respuesta normales. ¿Cuál es la principal limitación de este resultado?
+= Informa del mejor oído y puede pasar por alto una pérdida unilateral
+- Sobrestima siempre la pérdida auditiva de ambos oídos
+- Solo explora la vía ósea
+- No es válido porque esta técnica no sirve antes de los 5 años
+X: Las respuestas en campo libre informan del mejor oído, de modo que una pérdida unilateral puede pasar desapercibida si no se consiguen respuestas por oído (por ejemplo, con auriculares de inserción). La técnica sí es fiable a esa edad en manos expertas.
+q: In visual reinforcement audiometry performed only in the sound field (loudspeakers), an 18-month-old child obtains normal minimum response levels. What is the main limitation of this result?
+= It reflects the better ear and may miss a unilateral hearing loss
+- It always overestimates hearing loss in both ears
+- It assesses bone conduction only
+- It is invalid because this technique cannot be used before age 5
+x: Sound-field responses reflect the better ear, so a unilateral loss can go unnoticed unless ear-specific responses are obtained (for example, with insert earphones). The technique is reliable at that age in experienced hands.
+
+@pruebas-tratamientos-farmacos|aud|pruebas/audiometria-infantil/|aunque el cribado neonatal fuera normal
+Q: Los padres de una niña de 2 años y medio, con cribado auditivo neonatal superado, están preocupados porque «no parece oír bien» y su habla se entiende poco. ¿Qué actitud es la correcta?
+= Derivar para audiometría adaptada a la edad aunque el cribado neonatal fuera normal
+- Tranquilizar, porque el cribado neonatal normal descarta la hipoacusia
+- Esperar a los 5-6 años para hacer una audiometría convencional
+- Usar una aplicación móvil de audición como prueba definitiva
+X: La preocupación familiar debe tomarse siempre en serio y obliga a derivar para audiometría, aunque el cribado neonatal fuera normal, porque existen hipoacusias de aparición tardía. Los test con aplicaciones móviles no sustituyen una evaluación audiológica.
+q: The parents of a girl aged two and a half, who passed newborn hearing screening, are worried because she "doesn't seem to hear well" and her speech is hard to understand. What is the correct action?
+= Refer for age-appropriate audiometry even though newborn screening was normal
+- Reassure them, as a normal newborn screen rules out hearing loss
+- Wait until age 5-6 to perform conventional audiometry
+- Use a hearing app on a mobile phone as the definitive test
+x: Parental concern must always be taken seriously and warrants referral for audiometry even if newborn screening was normal, because late-onset hearing losses exist. Mobile app tests do not replace an audiological assessment.
+
+@pruebas-tratamientos-farmacos|est|pruebas/tc-de-senos-paranasales/|Lund-Mackay
+Q: ¿Cuál es el rango de puntuación total de la escala de Lund-Mackay en la TC de senos paranasales?
+= De 0 a 24
+- De 0 a 12
+- De 0 a 10
+- De 0 a 100
+X: La escala de Lund-Mackay puntúa cada seno de cada lado de 0 a 2 y el complejo osteomeatal como 0 o 2, con un total de 0 a 24 para los dos lados. La escala de 0 a 100 corresponde al cuestionario NOSE de obstrucción nasal, no a la TC.
+q: What is the total score range of the Lund-Mackay scale on paranasal sinus CT?
+= 0 to 24
+- 0 to 12
+- 0 to 10
+- 0 to 100
+x: The Lund-Mackay scale scores each sinus on each side from 0 to 2 and the ostiomeatal complex as 0 or 2, giving a total of 0 to 24 for both sides. A 0-100 scale belongs to the NOSE nasal obstruction questionnaire, not to CT.
+
+@pruebas-tratamientos-farmacos|est|pruebas/tc-de-senos-paranasales/|No debe pedir una TC
+Q: Mujer de 34 años con rinosinusitis aguda de 8 días tras un catarro, con dolor facial leve y sin hinchazón periorbitaria ni otros signos de alarma. ¿Qué papel tiene la TC de senos?
+= Ninguno: el diagnóstico es clínico y no debe pedirse imagen
+- Debe pedirse para distinguir infección vírica de bacteriana
+- Debe hacerse con contraste para descartar complicaciones
+- Es preferible a una radiografía simple como prueba inicial
+X: En la rinosinusitis aguda sin complicaciones el diagnóstico es clínico y no debe pedirse TC ni radiografía; la TC no distingue la infección vírica de la bacteriana. La TC urgente con contraste se reserva para la sospecha de complicación orbitaria o intracraneal.
+q: A 34-year-old woman has had acute rhinosinusitis for 8 days after a cold, with mild facial pain and no periorbital swelling or other red flags. What role does sinus CT have?
+= None: the diagnosis is clinical and imaging should not be requested
+- It should be requested to distinguish viral from bacterial infection
+- It should be performed with contrast to rule out complications
+- It is preferable to a plain radiograph as the initial test
+x: In uncomplicated acute rhinosinusitis the diagnosis is clinical and neither CT nor radiography should be requested; CT cannot distinguish viral from bacterial infection. Urgent contrast-enhanced CT is reserved for suspected orbital or intracranial complications.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/entrenamiento-olfativo/|rosa, eucalipto, limón y clavo
+Q: ¿En qué consiste el protocolo clásico de entrenamiento olfativo descrito por Hummel?
+= Oler cuatro aromas intensos (rosa, eucalipto, limón y clavo) dos veces al día durante al menos 12 semanas
+- Aplicar aceites esenciales dentro de la nariz una vez a la semana durante un mes
+- Oler perfumes mezclados de forma ocasional cuando se recuerde
+- Inhalar vapor de eucalipto tres veces al día durante una semana
+X: El método de Hummel usa cuatro olores de categorías distintas (floral, resinoso, afrutado y especiado) dos veces al día durante al menos 12 semanas, oliendo de forma consciente. Los aceites esenciales no deben aplicarse dentro de la nariz y los perfumes mezclados son un error frecuente.
+q: What does the classic olfactory training protocol described by Hummel involve?
+= Smelling four strong odours (rose, eucalyptus, lemon and clove) twice a day for at least 12 weeks
+- Applying essential oils inside the nose once a week for a month
+- Occasionally smelling mixed perfumes whenever remembered
+- Inhaling eucalyptus steam three times a day for a week
+x: Hummel's method uses four odours from different categories (floral, resinous, fruity and spicy) twice a day for at least 12 weeks, smelling them mindfully. Essential oils must not be applied inside the nose, and using mixed perfumes is a common mistake.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/entrenamiento-olfativo/|iniciar entrenamiento en atención primaria
+Q: Hombre de 41 años con pérdida de olfato bilateral desde una infección por COVID-19 hace 2 meses, sin obstrucción nasal ni otros síntomas. ¿Cuál es la actitud más adecuada en atención primaria?
+= Explicar la evolución, iniciar entrenamiento olfativo y revisar a los 3 meses
+- Pautar corticoides orales prolongados
+- Derivar por vía rápida de sospecha de cáncer
+- Solicitar una TC de senos paranasales antes de cualquier medida
+X: En la pérdida posvírica bilateral típica, el médico de familia puede iniciar el entrenamiento sin esperar a ORL y revisar a los 3 meses; es más eficaz si se empieza en el primer año. Los corticoides orales prolongados se desaconsejan salvo casos seleccionados, y la imagen se reserva para pérdidas unilaterales o de causa no clara.
+q: A 41-year-old man has had bilateral loss of smell since a COVID-19 infection 2 months ago, with no nasal obstruction or other symptoms. What is the most appropriate action in primary care?
+= Explain the natural course, start olfactory training and review at 3 months
+- Prescribe prolonged oral corticosteroids
+- Refer via the suspected cancer fast-track pathway
+- Request a sinus CT before any other measure
+x: In typical bilateral post-viral loss, the GP can start training without waiting for ENT and review at 3 months; it is more effective if started within the first year. Prolonged oral corticosteroids are discouraged except in selected cases, and imaging is reserved for unilateral loss or unclear causes.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/sialendoscopia/|infección aguda
+Q: Mujer de 50 años con cálculo submandibular conocido que acude con la glándula muy hinchada, dolorosa y con salida de pus por el conducto de Wharton. ¿Por qué no debe realizarse la sialendoscopia en este momento?
+= Porque la infección aguda es su principal contraindicación, al perforarse con facilidad el conducto inflamado
+- Porque la sialendoscopia solo se emplea en la glándula parótida
+- Porque los cálculos submandibulares siempre requieren submaxilectomía
+- Porque está indicada solo en los tumores de las glándulas salivales
+X: La principal contraindicación de la sialendoscopia es la sialadenitis aguda con pus, porque el conducto inflamado se perfora con facilidad; se trata primero la infección y se programa después. La submandibular concentra la mayoría de los cálculos y la técnica no trata tumores.
+q: A 50-year-old woman with a known submandibular stone presents with a very swollen, painful gland and pus draining from Wharton's duct. Why should sialendoscopy not be performed at this point?
+= Because acute infection is its main contraindication, as the inflamed duct perforates easily
+- Because sialendoscopy is only used in the parotid gland
+- Because submandibular stones always require gland excision
+- Because it is only indicated for salivary gland tumours
+x: The main contraindication to sialendoscopy is acute suppurative sialadenitis, because the inflamed duct perforates easily; the infection is treated first and the procedure scheduled later. The submandibular gland harbours most stones and the technique does not treat tumours.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/sialendoscopia/|prueba de primera elección
+Q: Ante un paciente con «cólico salival» (hinchazón dolorosa de la glándula al empezar a comer), ¿cuál es la prueba de imagen de primera elección?
+= Ecografía
+- Sialografía convencional con contraste
+- Resonancia magnética con gadolinio
+- Radiografía simple de cráneo
+X: La ecografía es la prueba de primera elección: sin radiación, barata y muy sensible para cálculos de más de 2-3 mm y conductos dilatados. La sialografía convencional con contraste se usa cada vez menos, sustituida por la sialografía por RM.
+q: In a patient with "salivary colic" (painful gland swelling at the start of meals), what is the first-line imaging test?
+= Ultrasound
+- Conventional contrast sialography
+- Gadolinium-enhanced MRI
+- Plain skull radiograph
+x: Ultrasound is the first-line test: radiation-free, cheap and highly sensitive for stones larger than 2-3 mm and for dilated ducts. Conventional contrast sialography is used less and less, having been replaced by MR sialography.
+
+@guias-historia|est|guias/aria-rinitis-alergica/|4 días a la semana o más
+Q: Según la clasificación ARIA, ¿cuándo se considera persistente una rinitis alérgica?
+= Síntomas 4 días a la semana o más y durante 4 semanas seguidas o más
+- Síntomas durante toda la primavera, sea cual sea su frecuencia
+- Síntomas que alteran el sueño o el trabajo
+- Síntomas durante más de 12 semanas con pérdida de olfato
+X: ARIA define la rinitis persistente por síntomas 4 o más días a la semana y durante 4 o más semanas seguidas; sustituyó a la antigua división estacional/perenne. La alteración del sueño o del trabajo define la intensidad moderada-grave, no la duración.
+q: According to the ARIA classification, when is allergic rhinitis considered persistent?
+= Symptoms on 4 or more days a week and for 4 or more consecutive weeks
+- Symptoms throughout spring, whatever their frequency
+- Symptoms that disturb sleep or work
+- Symptoms for more than 12 weeks with loss of smell
+x: ARIA defines persistent rhinitis as symptoms on 4 or more days a week for 4 or more consecutive weeks; this replaced the old seasonal/perennial division. Disturbance of sleep or work defines moderate-severe intensity, not duration.
+
+@guias-historia|est|guias/aria-rinitis-alergica/|Combinación nasal fija
+Q: Hombre de 29 años con rinitis alérgica persistente moderada-grave que, pese a usar bien un corticoide intranasal, puntúa 7 en la escala visual analógica de control. ¿Cuál es el siguiente escalón recomendado por ARIA?
+= Combinación nasal fija de corticoide y antihistamínico
+- Añadir montelukast al tratamiento
+- Corticoide inyectable de depósito
+- Descongestionante nasal de forma continuada
+X: Una EVA de 5 o más indica rinitis no controlada; tras comprobar adherencia y técnica, ARIA recomienda la combinación nasal fija de corticoide y antihistamínico. Los antileucotrienos son menos eficaces y los corticoides de depósito no se recomiendan.
+q: A 29-year-old man with moderate-severe persistent allergic rhinitis scores 7 on the visual analogue control scale despite correct use of an intranasal corticosteroid. What is the next step recommended by ARIA?
+= A fixed nasal combination of corticosteroid and antihistamine
+- Add montelukast to treatment
+- A depot corticosteroid injection
+- Continuous use of a nasal decongestant
+x: A VAS of 5 or more indicates uncontrolled rhinitis; after checking adherence and technique, ARIA recommends a fixed nasal combination of corticosteroid and antihistamine. Leukotriene antagonists are less effective and depot corticosteroids are not recommended.
+
+@guias-historia|est|guias/aria-rinitis-alergica/|único tratamiento que modifica la evolución
+Q: ¿Qué tratamiento de la rinitis alérgica es, según ARIA, el único que modifica la evolución de la alergia?
+= La inmunoterapia con alérgenos
+- El corticoide intranasal
+- El antihistamínico oral de segunda generación
+- Los lavados nasales con suero salino
+X: La inmunoterapia subcutánea o sublingual es el único tratamiento que modifica la evolución de la alergia; requiere al menos 3 años y puede reducir el riesgo de asma en niños. El corticoide intranasal es el fármaco más eficaz sobre los síntomas, pero no cambia la historia natural.
+q: According to ARIA, which allergic rhinitis treatment is the only one that modifies the course of the allergy?
+= Allergen immunotherapy
+- Intranasal corticosteroid
+- Second-generation oral antihistamine
+- Saline nasal douching
+x: Subcutaneous or sublingual immunotherapy is the only treatment that modifies the course of the allergy; it requires at least 3 years and may reduce the risk of asthma in children. The intranasal corticosteroid is the most effective drug for symptoms but does not change the natural history.
+
+@guias-historia|est|novedades/implante-vestibular/|Nervio vestibular conservado
+Q: ¿Cuál es la situación actual y el principal requisito anatómico del implante vestibular en la vestibulopatía bilateral?
+= Es experimental y requiere un nervio vestibular conservado
+- Está aprobado con marcado CE y no requiere nervio funcionante
+- Es el tratamiento de primera línea por delante de la rehabilitación vestibular
+- Está indicado sobre todo tras extirpar un schwannoma vestibular
+X: El implante vestibular sigue siendo experimental, sin aprobación de la FDA ni marcado CE, y como estimula directamente el nervio exige que este esté conservado (no sirve tras extirpar un schwannoma vestibular). La rehabilitación vestibular sigue siendo la primera línea.
+q: What is the current status and main anatomical requirement of the vestibular implant in bilateral vestibulopathy?
+= It is experimental and requires a preserved vestibular nerve
+- It is CE-marked and does not require a functioning nerve
+- It is first-line treatment ahead of vestibular rehabilitation
+- It is indicated mainly after removal of a vestibular schwannoma
+x: The vestibular implant remains experimental, with no FDA approval or CE marking, and because it stimulates the nerve directly it requires the nerve to be preserved (it is no use after removal of a vestibular schwannoma). Vestibular rehabilitation remains first-line.
+
+@guias-historia|est|novedades/implante-vestibular/|gentamicina
+Q: Mujer de 64 años que, tras un tratamiento prolongado con gentamicina, refiere inestabilidad que empeora en la oscuridad y que la imagen «salta» al caminar, sin vértigo y estando bien en reposo. ¿Qué diagnóstico debe sospecharse?
+= Vestibulopatía bilateral
+- Vértigo posicional paroxístico benigno
+- Neuritis vestibular unilateral
+- Enfermedad de Ménière unilateral
+X: La inestabilidad sin vértigo, peor en la oscuridad, con oscilopsia y sin síntomas en reposo, tras gentamicina, sugiere una vestibulopatía bilateral; la ototoxicidad por aminoglucósidos es su causa identificada más frecuente. La neuritis vestibular produce un vértigo agudo intenso de un solo lado.
+q: A 64-year-old woman reports, after prolonged gentamicin treatment, unsteadiness that is worse in the dark and a sense that her vision "jumps" when walking, with no vertigo and no symptoms at rest. Which diagnosis should be suspected?
+= Bilateral vestibulopathy
+- Benign paroxysmal positional vertigo
+- Unilateral vestibular neuritis
+- Unilateral Ménière's disease
+x: Unsteadiness without vertigo, worse in the dark, with oscillopsia and no symptoms at rest after gentamicin suggests bilateral vestibulopathy; aminoglycoside ototoxicity is its most common identified cause. Vestibular neuritis causes acute severe vertigo on one side.
+
+@guias-historia|est|personajes/alfonso-corti/|membrana basilar
+Q: ¿Qué estructura describió Alfonso Corti en 1851, en un trabajo realizado en el laboratorio de Kölliker en Wurzburgo?
+= El epitelio sensorial de la cóclea situado sobre la membrana basilar, hoy llamado órgano espiral
+- El mecanismo por el que la cóclea separa los distintos tonos
+- Los tres canales semicirculares del laberinto posterior
+- La cadena de huesecillos del oído medio
+X: Corti describió la anatomía microscópica del receptor auditivo (células ciliadas, pilares, membrana tectoria) sobre la membrana basilar; Kölliker propuso llamarlo «órgano de Corti». La explicación de cómo se separan los tonos vino después, con Helmholtz y Békésy.
+q: Which structure did Alfonso Corti describe in 1851, in work carried out in Kölliker's laboratory in Würzburg?
+= The sensory epithelium of the cochlea lying on the basilar membrane, now called the spiral organ
+- The mechanism by which the cochlea separates different pitches
+- The three semicircular canals of the posterior labyrinth
+- The ossicular chain of the middle ear
+x: Corti described the microscopic anatomy of the auditory receptor (hair cells, pillars, tectorial membrane) on the basilar membrane; Kölliker proposed calling it the "organ of Corti". The explanation of how pitches are separated came later, with Helmholtz and Békésy.
+
+@guias-historia|est|personajes/alfonso-corti/|no se regeneran
+Q: ¿Por qué la lesión de las células ciliadas descritas por Corti produce, en el ser humano, una hipoacusia neurosensorial permanente?
+= Porque las células ciliadas de los mamíferos no se regeneran
+- Porque las células ciliadas se sustituyen por hueso esponjoso
+- Porque su lesión destruye siempre el nervio coclear
+- Porque la membrana tectoria se calcifica tras cualquier daño
+X: Las células ciliadas de los mamíferos no se regeneran, de modo que su destrucción por ruido, edad o fármacos es permanente; por eso son claves la prevención y la investigación en regeneración y terapia génica. El implante coclear funciona precisamente porque el nervio suele conservarse.
+q: Why does damage to the hair cells described by Corti cause permanent sensorineural hearing loss in humans?
+= Because mammalian hair cells do not regenerate
+- Because hair cells are replaced by cancellous bone
+- Because their damage always destroys the cochlear nerve
+- Because the tectorial membrane calcifies after any damage
+x: Mammalian hair cells do not regenerate, so their destruction by noise, age or drugs is permanent; this is why prevention and research into regeneration and gene therapy are key. The cochlear implant works precisely because the nerve is usually preserved.
+
+@guias-historia|est|preguntas-frecuentes/tienen-cura-los-acufenos/|no reduce el volumen
+Q: Hombre de 60 años con acúfeno bilateral crónico y presbiacusia que le genera angustia e insomnio. ¿Qué intervención tiene la mejor evidencia para mejorar su calidad de vida?
+= Terapia cognitivo-conductual
+- Suplementos de ginkgo y zinc
+- Estimulación magnética transcraneal
+- Antiepilépticos dirigidos al acúfeno
+X: La terapia cognitivo-conductual es la mejor documentada: mejora la calidad de vida y la angustia, aunque no reduce el volumen del acúfeno. Los fármacos y suplementos no han demostrado eficacia y la estimulación magnética es experimental.
+q: A 60-year-old man with chronic bilateral tinnitus and presbycusis is distressed and cannot sleep. Which intervention has the best evidence for improving his quality of life?
+= Cognitive behavioural therapy
+- Ginkgo and zinc supplements
+- Transcranial magnetic stimulation
+- Antiepileptic drugs targeted at the tinnitus
+x: Cognitive behavioural therapy is the best documented: it improves quality of life and distress, although it does not reduce tinnitus loudness. Drugs and supplements have not shown efficacy and magnetic stimulation is experimental.
+
+@guias-historia|est|preguntas-frecuentes/tienen-cura-los-acufenos/|Acúfeno pulsátil
+Q: ¿Cuál de estos acúfenos justifica derivar a ORL de forma preferente, a menudo con pruebas de imagen?
+= Acúfeno pulsátil, rítmico como el latido
+- Acúfeno bilateral, simétrico y leve con presbiacusia
+- Acúfeno transitorio de minutos tras un concierto ya resuelto
+- Acúfeno bilateral no pulsátil sin otros hallazgos
+X: El acúfeno pulsátil (y el unilateral o con pérdida asimétrica) se deriva a ORL de forma preferente, a menudo con TC o RM, por posibles causas vasculares. En el acúfeno bilateral, simétrico y no pulsátil sin otros hallazgos las guías aconsejan no pedir imagen.
+q: Which of these types of tinnitus warrants a soon (priority) ENT referral, often with imaging?
+= Pulsatile tinnitus, rhythmic like the heartbeat
+- Mild bilateral symmetrical tinnitus with presbycusis
+- Transient tinnitus lasting minutes after a concert that has resolved
+- Bilateral non-pulsatile tinnitus with no other findings
+x: Pulsatile tinnitus (and unilateral tinnitus or tinnitus with asymmetric hearing loss) is referred to ENT as a priority, often with CT or MRI, because of possible vascular causes. For bilateral, symmetrical, non-pulsatile tinnitus with no other findings, guidelines advise against imaging.

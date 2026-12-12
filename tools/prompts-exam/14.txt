@@ -1,0 +1,28 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 4 de Orlpedia (parte 2 de 4). Lee primero /home/user/orlpedia/tools/prompt-exam-orl.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/orlpedia/tools/exam/out/lote4/q2.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/oido-nariz-y-garganta/14-ruido-y-salud-auditiva.md  → ref `oido-nariz-y-garganta/ruido-y-salud-auditiva/`  → cat `urgencias-sintomas`  (Ruido y salud auditiva)
+- src/es/sintomas/12-perdida-de-olfato.md  → ref `sintomas/perdida-de-olfato/`  → cat `urgencias-sintomas`  (Pérdida de olfato)
+- src/es/enfermedades/08-otitis-media-con-derrame.md  → ref `enfermedades/otitis-media-con-derrame/`  → cat `oido`  (Otitis media con derrame)
+- src/es/enfermedades/28-trastorno-del-procesamiento-auditivo.md  → ref `enfermedades/trastorno-del-procesamiento-auditivo/`  → cat `oido`  (Trastorno del procesamiento auditivo)
+- src/es/enfermedades/48-otohematoma.md  → ref `enfermedades/otohematoma/`  → cat `oido`  (Otohematoma)
+- src/es/enfermedades/68-parosmia-y-fantosmia.md  → ref `enfermedades/parosmia-y-fantosmia/`  → cat `nariz`  (Parosmia y fantosmia)
+- src/es/enfermedades/88-absceso-retrofaringeo-y-parafaringeo.md  → ref `enfermedades/absceso-retrofaringeo-y-parafaringeo/`  → cat `garganta-voz`  (Absceso retrofaríngeo y parafaríngeo)
+- src/es/enfermedades/108-granuloma-laringeo.md  → ref `enfermedades/granuloma-laringeo/`  → cat `garganta-voz`  (Granuloma laríngeo)
+- src/es/enfermedades/128-cancer-de-cavidad-oral.md  → ref `enfermedades/cancer-de-cavidad-oral/`  → cat `cabeza-cuello`  (Cáncer de cavidad oral)
+- src/es/urgencias/07-hemorragia-tras-amigdalectomia.md  → ref `urgencias/hemorragia-tras-amigdalectomia/`  → cat `urgencias-sintomas`  (Hemorragia tras amigdalectomía)
+- src/es/audiologia/12-audicion-y-deterioro-cognitivo.md  → ref `audiologia/audicion-y-deterioro-cognitivo/`  → cat `audiologia`  (Audición y deterioro cognitivo)
+- src/es/pruebas/11-videonistagmografia-y-pruebas-caloricas.md  → ref `pruebas/videonistagmografia-y-pruebas-caloricas/`  → cat `pruebas-tratamientos-farmacos`  (Videonistagmografía y pruebas calóricas)
+- src/es/tratamientos/01-extraccion-de-cerumen-e-irrigacion-otica.md  → ref `tratamientos/extraccion-de-cerumen-e-irrigacion-otica/`  → cat `pruebas-tratamientos-farmacos`  (Extracción de cerumen e irrigación ótica)
+- src/es/tratamientos/21-adenoidectomia.md  → ref `tratamientos/adenoidectomia/`  → cat `pruebas-tratamientos-farmacos`  (Adenoidectomía)
+- src/es/farmacos/03-corticoides-intranasales.md  → ref `farmacos/corticoides-intranasales/`  → cat `pruebas-tratamientos-farmacos`  (Corticoides intranasales)
+- src/es/guias/07-guias-de-acufenos.md  → ref `guias/guias-de-acufenos/`  → cat `guias-historia`  (Guías de acúfenos)
+- src/es/historia/02-el-laringoscopio-y-manuel-garcia.md  → ref `historia/el-laringoscopio-y-manuel-garcia/`  → cat `guias-historia`  (El laringoscopio y Manuel García)
+- src/es/personajes/10-gustav-killian.md  → ref `personajes/gustav-killian/`  → cat `guias-historia`  (Gustav Killian)
+- src/es/preguntas-frecuentes/06-es-malo-usar-mucho-tiempo-spray-descongestionante.md  → ref `preguntas-frecuentes/es-malo-usar-mucho-tiempo-spray-descongestionante/`  → cat `guias-historia`  (¿Es malo usar mucho tiempo spray descongestionante?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de audiología y logopedia (nivel `aud`, con la cat indicada para la ficha): audiometría, audífonos e implantes, cribado auditivo, rehabilitación vestibular, voz, deglución y logopedia, detección y criterios de derivación, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/orlpedia && python3 tools/examenes/parse.py tools/exam/out/lote4 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

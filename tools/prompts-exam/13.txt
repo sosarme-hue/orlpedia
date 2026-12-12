@@ -1,0 +1,28 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 4 de Orlpedia (parte 1 de 4). Lee primero /home/user/orlpedia/tools/prompt-exam-orl.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/orlpedia/tools/exam/out/lote4/q1.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/oido-nariz-y-garganta/13-higiene-del-oido-lo-que-conviene-y-lo-que-no.md  → ref `oido-nariz-y-garganta/higiene-del-oido-lo-que-conviene-y-lo-que-no/`  → cat `urgencias-sintomas`  (Higiene del oído: lo que conviene y lo que no)
+- src/es/sintomas/11-sangrado-por-la-nariz.md  → ref `sintomas/sangrado-por-la-nariz/`  → cat `urgencias-sintomas`  (Sangrado por la nariz)
+- src/es/enfermedades/07-otitis-media-aguda.md  → ref `enfermedades/otitis-media-aguda/`  → cat `oido`  (Otitis media aguda)
+- src/es/enfermedades/27-hipoacusia-autoinmune-del-oido-interno.md  → ref `enfermedades/hipoacusia-autoinmune-del-oido-interno/`  → cat `oido`  (Hipoacusia autoinmune del oído interno)
+- src/es/enfermedades/47-cancer-de-oido-y-del-hueso-temporal.md  → ref `enfermedades/cancer-de-oido-y-del-hueso-temporal/`  → cat `oido`  (Cáncer de oído y del hueso temporal)
+- src/es/enfermedades/67-anosmia-e-hiposmia.md  → ref `enfermedades/anosmia-e-hiposmia/`  → cat `nariz`  (Anosmia e hiposmia)
+- src/es/enfermedades/87-absceso-periamigdalino.md  → ref `enfermedades/absceso-periamigdalino/`  → cat `garganta-voz`  (Absceso periamigdalino)
+- src/es/enfermedades/107-leucoplasia-y-displasia-laringea.md  → ref `enfermedades/leucoplasia-y-displasia-laringea/`  → cat `garganta-voz`  (Leucoplasia y displasia laríngea)
+- src/es/enfermedades/127-cancer-de-orofaringe-y-virus-del-papiloma-humano.md  → ref `enfermedades/cancer-de-orofaringe-y-virus-del-papiloma-humano/`  → cat `cabeza-cuello`  (Cáncer de orofaringe y virus del papiloma humano)
+- src/es/urgencias/06-pila-de-boton-y-imanes-en-ninos.md  → ref `urgencias/pila-de-boton-y-imanes-en-ninos/`  → cat `urgencias-sintomas`  (Pila de botón y imanes en niños)
+- src/es/audiologia/11-perdida-auditiva-unilateral.md  → ref `audiologia/perdida-auditiva-unilateral/`  → cat `audiologia`  (Pérdida auditiva unilateral)
+- src/es/pruebas/10-protocolo-hints.md  → ref `pruebas/protocolo-hints/`  → cat `pruebas-tratamientos-farmacos`  (Protocolo HINTS)
+- src/es/pruebas/30-imagen-en-el-cancer-de-cabeza-y-cuello-tc-rm-y-pet-tc.md  → ref `pruebas/imagen-en-el-cancer-de-cabeza-y-cuello-tc-rm-y-pet-tc/`  → cat `pruebas-tratamientos-farmacos`  (Imagen en el cáncer de cabeza y cuello: TC, RM y PET-TC)
+- src/es/tratamientos/20-amigdalectomia.md  → ref `tratamientos/amigdalectomia/`  → cat `pruebas-tratamientos-farmacos`  (Amigdalectomía)
+- src/es/farmacos/02-antibioticos-en-las-infecciones-orl.md  → ref `farmacos/antibioticos-en-las-infecciones-orl/`  → cat `pruebas-tratamientos-farmacos`  (Antibióticos en las infecciones ORL)
+- src/es/guias/06-guias-de-vertigo-posicional-y-criterios-de-la-barany-society.md  → ref `guias/guias-de-vertigo-posicional-y-criterios-de-la-barany-society/`  → cat `guias-historia`  (Guías de vértigo posicional y criterios de la Bárány Society)
+- src/es/historia/01-historia-de-la-otorrinolaringologia.md  → ref `historia/historia-de-la-otorrinolaringologia/`  → cat `guias-historia`  (Historia de la otorrinolaringología)
+- src/es/personajes/09-georg-von-bekesy.md  → ref `personajes/georg-von-bekesy/`  → cat `guias-historia`  (Georg von Békésy)
+- src/es/preguntas-frecuentes/05-hacen-falta-antibioticos-para-la-otitis.md  → ref `preguntas-frecuentes/hacen-falta-antibioticos-para-la-otitis/`  → cat `guias-historia`  (¿Hacen falta antibióticos para la otitis?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de audiología y logopedia (nivel `aud`, con la cat indicada para la ficha): audiometría, audífonos e implantes, cribado auditivo, rehabilitación vestibular, voz, deglución y logopedia, detección y criterios de derivación, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/orlpedia && python3 tools/examenes/parse.py tools/exam/out/lote4 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

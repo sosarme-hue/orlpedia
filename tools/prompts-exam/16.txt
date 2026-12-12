@@ -1,0 +1,28 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 4 de Orlpedia (parte 4 de 4). Lee primero /home/user/orlpedia/tools/prompt-exam-orl.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/orlpedia/tools/exam/out/lote4/q4.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/oido-nariz-y-garganta/16-cuidado-de-la-voz.md  → ref `oido-nariz-y-garganta/cuidado-de-la-voz/`  → cat `urgencias-sintomas`  (Cuidado de la voz)
+- src/es/sintomas/14-goteo-posnasal.md  → ref `sintomas/goteo-posnasal/`  → cat `urgencias-sintomas`  (Goteo posnasal)
+- src/es/enfermedades/10-perforacion-timpanica.md  → ref `enfermedades/perforacion-timpanica/`  → cat `oido`  (Perforación timpánica)
+- src/es/enfermedades/30-enfermedad-de-meniere.md  → ref `enfermedades/enfermedad-de-meniere/`  → cat `equilibrio`  (Enfermedad de Ménière)
+- src/es/enfermedades/50-rinitis-no-alergica.md  → ref `enfermedades/rinitis-no-alergica/`  → cat `nariz`  (Rinitis no alérgica)
+- src/es/enfermedades/70-epistaxis.md  → ref `enfermedades/epistaxis/`  → cat `nariz`  (Epistaxis)
+- src/es/enfermedades/90-calculos-amigdalares.md  → ref `enfermedades/calculos-amigdalares/`  → cat `garganta-voz`  (Cálculos amigdalares (caseum))
+- src/es/enfermedades/110-diverticulo-de-zenker.md  → ref `enfermedades/diverticulo-de-zenker/`  → cat `garganta-voz`  (Divertículo de Zenker)
+- src/es/enfermedades/130-cancer-de-hipofaringe.md  → ref `enfermedades/cancer-de-hipofaringe/`  → cat `cabeza-cuello`  (Cáncer de hipofaringe)
+- src/es/urgencias/09-traumatismo-del-oido-y-del-hueso-temporal.md  → ref `urgencias/traumatismo-del-oido-y-del-hueso-temporal/`  → cat `urgencias-sintomas`  (Traumatismo del oído y del hueso temporal)
+- src/es/audiologia/14-lengua-de-signos-comunidad-sorda-y-accesibilidad.md  → ref `audiologia/lengua-de-signos-comunidad-sorda-y-accesibilidad/`  → cat `audiologia`  (Lengua de signos, comunidad sorda y accesibilidad)
+- src/es/pruebas/13-potenciales-vestibulares-miogenicos.md  → ref `pruebas/potenciales-vestibulares-miogenicos/`  → cat `pruebas-tratamientos-farmacos`  (Potenciales vestibulares miogénicos (VEMP))
+- src/es/tratamientos/03-miringoplastia-y-timpanoplastia.md  → ref `tratamientos/miringoplastia-y-timpanoplastia/`  → cat `pruebas-tratamientos-farmacos`  (Miringoplastia y timpanoplastia)
+- src/es/tratamientos/23-fonocirugia-y-microcirugia-laringea.md  → ref `tratamientos/fonocirugia-y-microcirugia-laringea/`  → cat `pruebas-tratamientos-farmacos`  (Fonocirugía y microcirugía laríngea)
+- src/es/farmacos/05-descongestionantes-nasales.md  → ref `farmacos/descongestionantes-nasales/`  → cat `pruebas-tratamientos-farmacos`  (Descongestionantes nasales)
+- src/es/guias/09-guias-de-faringoamigdalitis-y-amigdalectomia.md  → ref `guias/guias-de-faringoamigdalitis-y-amigdalectomia/`  → cat `guias-historia`  (Guías de faringoamigdalitis y amigdalectomía)
+- src/es/historia/04-historia-de-los-audifonos-de-la-trompetilla-al-audifono-digital.md  → ref `historia/historia-de-los-audifonos-de-la-trompetilla-al-audifono-digital/`  → cat `guias-historia`  (Historia de los audífonos: de la trompetilla al audífono digital)
+- src/es/personajes/12-julius-lempert.md  → ref `personajes/julius-lempert/`  → cat `guias-historia`  (Julius Lempert)
+- src/es/preguntas-frecuentes/08-el-vertigo-es-lo-mismo-que-el-mareo.md  → ref `preguntas-frecuentes/el-vertigo-es-lo-mismo-que-el-mareo/`  → cat `guias-historia`  (¿El vértigo es lo mismo que el mareo?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de audiología y logopedia (nivel `aud`, con la cat indicada para la ficha): audiometría, audífonos e implantes, cribado auditivo, rehabilitación vestibular, voz, deglución y logopedia, detección y criterios de derivación, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/orlpedia && python3 tools/examenes/parse.py tools/exam/out/lote4 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

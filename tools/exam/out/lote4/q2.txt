@@ -1,0 +1,699 @@
+@urgencias-sintomas|est|oido-nariz-y-garganta/ruido-y-salud-auditiva/|el tiempo seguro se reduce a la mitad
+Q: Según la regla de intercambio de 3 dB que usan la OMS, la Unión Europea y el NIOSH, ¿qué ocurre si el nivel de ruido sube 3 dB?
+= El tiempo de exposición seguro se reduce a la mitad
+- El tiempo de exposición seguro se reduce a la décima parte
+- El tiempo de exposición seguro no cambia de forma relevante
+- El tiempo de exposición seguro se reduce a un tercio
+X: La escala de decibelios es logarítmica y 3 dB más suponen el doble de energía, por lo que el tiempo seguro se reduce a la mitad. Reducirlo a la décima parte correspondería a un aumento de 10 dB de energía, no de 3 dB.
+q: According to the 3 dB exchange rule used by the WHO, the European Union and NIOSH, what happens if the noise level rises by 3 dB?
+= The safe exposure time is halved
+- The safe exposure time is cut to one tenth
+- The safe exposure time does not change meaningfully
+- The safe exposure time is cut to one third
+x: The decibel scale is logarithmic and 3 dB more means twice the energy, so the safe time is halved. Cutting it to one tenth would correspond to a tenfold increase in energy (10 dB), not 3 dB.
+
+@urgencias-sintomas|est|oido-nariz-y-garganta/ruido-y-salud-auditiva/|caída típica en torno a
+Q: Varón de 52 años, trabajador del metal durante 30 años, que nota que oye peor y tiene pitidos. ¿Qué hallazgo audiométrico es más característico de la hipoacusia inducida por ruido?
+= Caída neurosensorial en agudos en torno a 4.000 Hz
+- Caída conductiva en graves en torno a 250 Hz
+- Curva plana tipo B en la timpanometría
+- Pérdida neurosensorial aislada en torno a 500 Hz
+X: El daño por ruido afecta primero a los agudos, con la típica muesca o escotoma acústico hacia 4.000 Hz en la audiometría tonal. Una pérdida en graves o conductiva no es el patrón del ruido, que es neurosensorial.
+q: A 52-year-old man who has worked in metalworking for 30 years notices that his hearing has worsened and he has ringing. Which audiometric finding is most characteristic of noise-induced hearing loss?
+= A sensorineural high-frequency dip around 4,000 Hz
+- A conductive low-frequency drop around 250 Hz
+- A flat type B curve on tympanometry
+- An isolated sensorineural loss around 500 Hz
+x: Noise damage affects the high frequencies first, with the typical acoustic notch around 4,000 Hz on pure-tone audiometry. A low-frequency or conductive loss is not the noise pattern, which is sensorineural.
+
+@urgencias-sintomas|aud|oido-nariz-y-garganta/ruido-y-salud-auditiva/|la audiometría puede ser normal
+Q: Mujer de 24 años que acude con frecuencia a conciertos y refiere que le cuesta mucho entender en ambientes ruidosos, aunque su audiometría tonal es normal. ¿Qué mecanismo se ha propuesto para este cuadro?
+= Sinaptopatía coclear o «hipoacusia oculta»
+- Otosclerosis incipiente con audiometría normal
+- Perforación timpánica oculta por el ruido
+- Trauma acústico agudo con rotura del tímpano
+X: Exposiciones repetidas, incluso con recuperación aparente del umbral, pueden destruir sinapsis entre las células ciliadas internas y el nervio auditivo: la audiometría puede ser normal, pero cuesta entender en ruido. La otosclerosis produce una pérdida conductiva visible en la audiometría.
+q: A 24-year-old woman who often goes to concerts reports great difficulty understanding speech in noisy places, although her pure-tone audiogram is normal. Which mechanism has been proposed for this picture?
+= Cochlear synaptopathy or "hidden hearing loss"
+- Early otosclerosis with a normal audiogram
+- A tympanic perforation hidden by the noise
+- Acute acoustic trauma with a ruptured eardrum
+x: Repeated exposure, even with apparent threshold recovery, can destroy synapses between inner hair cells and the auditory nerve: the audiogram may be normal but understanding in noise is difficult. Otosclerosis causes a conductive loss that shows on the audiogram.
+
+@urgencias-sintomas|est|sintomas/perdida-de-olfato/|vía rápida de sospecha de cáncer
+Q: Varón de 62 años con pérdida de olfato de un solo lado, progresiva, con obstrucción nasal del mismo lado y episodios de sangrado. ¿Cuál es la actitud más adecuada desde atención primaria?
+= Derivar a ORL de forma preferente o por vía rápida de sospecha de cáncer
+- Iniciar entrenamiento olfativo y revisar en seis meses
+- Pautar corticoide intranasal y no derivar salvo empeoramiento
+- Tranquilizar porque es la evolución habitual de la edad
+X: La pérdida unilateral progresiva con obstrucción o sangrado sugiere un tumor nasosinusal y requiere endoscopia e imagen pronto. El entrenamiento olfativo está indicado en la pérdida posvírica, no en un cuadro unilateral con signos de alarma.
+q: A 62-year-old man has progressive loss of smell on one side, with nasal obstruction on the same side and episodes of bleeding. What is the most appropriate action in primary care?
+= Refer to ENT urgently or via the suspected cancer pathway
+- Start smell training and review in six months
+- Prescribe an intranasal corticosteroid and refer only if it worsens
+- Reassure him because it is the usual course with age
+x: Progressive unilateral loss with obstruction or bleeding suggests a sinonasal tumour and needs prompt endoscopy and imaging. Smell training is indicated for post-viral loss, not for a unilateral picture with red flags.
+
+@urgencias-sintomas|est|sintomas/perdida-de-olfato/|eucalipto y clavo
+Q: ¿En qué consiste el entrenamiento olfativo recomendado en la pérdida de olfato posvírica, postraumática o idiopática?
+= Oler varios aromas, como rosa, limón, eucalipto y clavo, dos veces al día durante al menos 12 semanas
+- Aplicar vitamina A intranasal a diario durante al menos 12 semanas
+- Oler irritantes fuertes como vinagre o lejía una vez a la semana durante un año
+- Hacer lavados nasales con suero salino antes de cada comida durante dos semanas
+X: El entrenamiento olfativo clásico usa rosa, limón, eucalipto y clavo dos veces al día durante al menos 12 semanas; es seguro, barato y lo recomienda el documento europeo de 2023. La vitamina A intranasal sigue en investigación con evidencia insuficiente.
+q: What does the smell training recommended for post-viral, post-traumatic or idiopathic smell loss consist of?
+= Smelling several scents, such as rose, lemon, eucalyptus and clove, twice a day for at least 12 weeks
+- Applying intranasal vitamin A daily for at least 12 weeks
+- Smelling strong irritants such as vinegar or bleach once a week for a year
+- Performing saline nasal rinses before every meal for two weeks
+x: Classic smell training uses rose, lemon, eucalyptus and clove twice a day for at least 12 weeks; it is safe, cheap and recommended by the 2023 European position paper. Intranasal vitamin A is still under investigation with insufficient evidence.
+
+@urgencias-sintomas|est|sintomas/perdida-de-olfato/|olfato retronasal
+Q: ¿Por qué las personas con anosmia suelen decir que «la comida no les sabe» aunque su gusto sea normal?
+= Porque los matices de los alimentos dependen del olfato retronasal
+- Porque la anosmia destruye siempre las papilas gustativas de la lengua
+- Porque el nervio olfativo transmite también los sabores dulce y salado
+- Porque la lengua necesita el olfato para percibir el sabor salado
+X: La lengua solo distingue dulce, salado, ácido, amargo y umami; el resto de matices (fresa, café, vino) es olfato retronasal. Una pérdida auténtica del gusto es mucho más rara, así que la anosmia no destruye las papilas.
+q: Why do people with anosmia often say that "food has no taste" even though their sense of taste is normal?
+= Because the nuances of food depend on retronasal smell
+- Because anosmia always destroys the taste buds of the tongue
+- Because the olfactory nerve also carries sweet and salty tastes
+- Because the tongue needs smell to perceive salty taste
+x: The tongue only distinguishes sweet, salty, sour, bitter and umami; all other nuances (strawberry, coffee, wine) are retronasal smell. True loss of taste is much rarer, so anosmia does not destroy the taste buds.
+
+@oido|est|enfermedades/otitis-media-con-derrame/|vigilar durante 3 meses
+Q: Niño de 3 años, sin factores de riesgo, con otitis media con derrame bilateral recién diagnosticada tras una otitis aguda; no tiene dolor ni fiebre. ¿Cuál es el manejo recomendado?
+= Vigilancia activa durante 3 meses con consejos de comunicación
+- Antibiótico oral durante 10 días y control otoscópico
+- Corticoide oral en ciclo corto para acelerar la resolución
+- Colocación inmediata de tubos de ventilación
+X: En niños sin riesgo todas las guías recomiendan vigilar 3 meses, porque la mayoría de los derrames se resuelven solos. Los antibióticos tienen un efecto pequeño y transitorio, y los tubos no se ponen en derrames de menos de 3 meses en niños sin riesgo.
+q: A 3-year-old boy with no risk factors has newly diagnosed bilateral otitis media with effusion after an acute otitis; he has no pain or fever. What is the recommended management?
+= Active monitoring for 3 months with communication advice
+- Oral antibiotics for 10 days and otoscopic review
+- A short course of oral corticosteroids to speed resolution
+- Immediate insertion of grommets
+x: In children without risk factors all guidelines recommend monitoring for 3 months, as most effusions resolve spontaneously. Antibiotics have a small, transient effect, and grommets are not inserted for effusions lasting under 3 months in children without risk factors.
+
+@oido|est|enfermedades/otitis-media-con-derrame/|obliga a explorar la nasofaringe
+Q: Mujer de 58 años con oído taponado derecho desde hace dos meses; la otoscopia y la timpanometría confirman un derrame unilateral sin causa clara. ¿Qué exploración es obligada?
+= Explorar la nasofaringe para descartar un tumor
+- Repetir la timpanometría a los 6 meses sin más estudios
+- Pautar un descongestionante oral y revisar en un año
+- Solicitar unos potenciales evocados auditivos de tronco
+X: Un derrame en un solo oído en un adulto obliga a explorar la nasofaringe para descartar un cáncer de nasofaringe, con derivación preferente a ORL. Esperar sin explorar puede retrasar ese diagnóstico.
+q: A 58-year-old woman has had a blocked right ear for two months; otoscopy and tympanometry confirm a unilateral effusion with no clear cause. Which examination is mandatory?
+= Examine the nasopharynx to rule out a tumour
+- Repeat tympanometry at 6 months without further tests
+- Prescribe an oral decongestant and review in a year
+- Request auditory brainstem evoked potentials
+x: A unilateral effusion in an adult requires examination of the nasopharynx to rule out nasopharyngeal cancer, with urgent referral to ENT. Waiting without examining it may delay that diagnosis.
+
+@oido|aud|enfermedades/otitis-media-con-derrame/|alternativa válida a los tubos
+Q: Niña de 5 años con síndrome de Down, conductos auditivos estrechos y otitis media con derrame bilateral persistente con hipoacusia; la familia prefiere evitar la cirugía. ¿Qué opción es adecuada?
+= Adaptar audífonos, alternativa válida a los tubos de ventilación
+- Esperar sin intervenir hasta que la trompa madure en la adolescencia
+- Prescribir antihistamínicos y descongestionantes de forma prolongada
+- Indicar una amigdalectomía para resolver el derrame
+X: Los audífonos son una alternativa válida a los tubos, especialmente en el síndrome de Down (conductos estrechos, alta recurrencia), y se usan mientras dura la pérdida. Los antihistamínicos y descongestionantes no aportan beneficio y la amigdalectomía no se recomienda para el derrame.
+q: A 5-year-old girl with Down syndrome, narrow ear canals and persistent bilateral otitis media with effusion with hearing loss; the family prefers to avoid surgery. Which option is appropriate?
+= Fitting hearing aids, a valid alternative to grommets
+- Waiting without intervention until the Eustachian tube matures in adolescence
+- Prescribing long-term antihistamines and decongestants
+- Recommending tonsillectomy to resolve the effusion
+x: Hearing aids are a valid alternative to grommets, especially in Down syndrome (narrow canals, high recurrence), and are used while the hearing loss lasts. Antihistamines and decongestants offer no benefit and tonsillectomy is not recommended for effusion.
+
+@oido|est|enfermedades/trastorno-del-procesamiento-auditivo/|Otoemisiones presentes con PEATC ausentes
+Q: En el diagnóstico diferencial del trastorno del procesamiento auditivo, ¿qué combinación de pruebas orienta a una neuropatía auditiva?
+= Otoemisiones acústicas presentes con PEATC ausentes
+- Otoemisiones ausentes con PEATC normales
+- Timpanometría plana con audiometría conductiva
+- Audiometría normal con escucha dicótica alterada
+X: En la neuropatía auditiva las células ciliadas externas funcionan (otoemisiones presentes) pero la respuesta neural está ausente en los PEATC. La escucha dicótica alterada con audiometría normal es, en cambio, lo que se busca en el propio trastorno del procesamiento.
+q: In the differential diagnosis of auditory processing disorder, which combination of tests points to auditory neuropathy?
+= Otoacoustic emissions present with absent ABR
+- Absent otoacoustic emissions with a normal ABR
+- A flat tympanogram with a conductive audiogram
+- A normal audiogram with abnormal dichotic listening
+x: In auditory neuropathy the outer hair cells work (emissions present) but the neural response is absent on ABR. Abnormal dichotic listening with a normal audiogram is, by contrast, what is sought in auditory processing disorder itself.
+
+@oido|aud|enfermedades/trastorno-del-procesamiento-auditivo/|sistemas de micrófono remoto
+Q: Para un escolar con trastorno del procesamiento auditivo confirmado, ¿qué medida tiene la mejor evidencia para mejorar la comprensión en clase?
+= Sistemas de micrófono remoto (FM o digitales) que lleva el profesor
+- Entrenamiento auditivo por ordenador como única intervención
+- Audífonos de alta ganancia en ambos oídos
+- Cuestionarios de cribado repetidos cada trimestre
+X: Los sistemas de micrófono remoto mejoran la relación señal-ruido, la comprensión y la atención, y son la medida con mejor evidencia. El entrenamiento por ordenador mejora las tareas entrenadas, pero generaliza poco al rendimiento escolar.
+q: In a schoolchild with confirmed auditory processing disorder, which measure has the best evidence for improving understanding in class?
+= Remote microphone systems (FM or digital) worn by the teacher
+- Computer-based auditory training as the only intervention
+- High-gain hearing aids in both ears
+- Screening questionnaires repeated every term
+x: Remote microphone systems improve the signal-to-noise ratio, comprehension and attention, and are the measure with the best evidence. Computer-based training improves the trained tasks but generalises poorly to school performance.
+
+@oido|aud|enfermedades/trastorno-del-procesamiento-auditivo/|cuando las pruebas son fiables
+Q: Los padres de una niña de 5 años con audiometría normal, que se distrae en clase y pide que le repitan, solicitan una batería de procesamiento auditivo. ¿A partir de qué edad se recomienda hacer esta evaluación?
+= A partir de los 7 años, cuando las pruebas son fiables
+- Desde el nacimiento, junto con el cribado auditivo neonatal
+- A partir de los 3 años, cuando empieza el lenguaje complejo
+- Solo en la edad adulta, cuando la vía auditiva ha madurado
+X: La batería de procesamiento auditivo se recomienda a partir de los 7 años, cuando las pruebas son fiables, aunque las señales de riesgo pueden detectarse antes. Hacerla a los 3 años daría resultados poco valorables frente a las normas por edad.
+q: The parents of a 5-year-old girl with a normal audiogram, who is distracted in class and asks for things to be repeated, request an auditory processing test battery. From what age is this assessment recommended?
+= From about 7 years of age, when the tests are reliable
+- From birth, together with newborn hearing screening
+- From 3 years of age, when complex language begins
+- Only in adulthood, once the auditory pathway has matured
+x: The auditory processing battery is recommended from about 7 years, when the tests are reliable, although risk signs may be detected earlier. Testing at 3 years would give results that cannot be properly compared with age norms.
+
+@oido|est|enfermedades/otohematoma/|drenaje y compresión en el mismo día
+Q: Judoka de 19 años con hinchazón blanda, violácea y fluctuante en la cara anterior de la oreja que borra los relieves, aparecida tras un entrenamiento ayer. ¿Qué actitud es la correcta?
+= Drenaje y compresión de la oreja en el mismo día o al siguiente
+- Aplicar calor local y esperar a que se reabsorba sola
+- Vigilar dos semanas y operar si persiste la deformidad
+- Pinchar con aguja sin compresión y volver a competir
+X: El otohematoma reciente debe drenarse cuanto antes y comprimirse para que no se rellene; si no, el cartílago se daña y se forma la oreja en coliflor. Pinchar sin comprimir aumenta la recidiva y no debe aplicarse calor.
+q: A 19-year-old judoka has a soft, purplish, fluctuant swelling on the front of the ear, obliterating its contours, which appeared after training yesterday. What is the correct management?
+= Drainage and compression of the ear on the same or the next day
+- Apply local heat and wait for it to reabsorb on its own
+- Observe for two weeks and operate if deformity persists
+- Needle it without compression and return to competition
+x: A recent auricular haematoma should be drained as soon as possible and compressed to stop it refilling; otherwise the cartilage is damaged and a cauliflower ear forms. Needling without compression increases recurrence, and heat should not be applied.
+
+@oido|est|enfermedades/otohematoma/|no tiene vasos propios
+Q: ¿Por qué un otohematoma no drenado puede acabar en una «oreja en coliflor»?
+= Porque el cartílago no tiene vasos propios y depende del pericondrio para nutrirse
+- Porque la sangre acumulada se calcifica y forma hueso en el pabellón
+- Porque el lóbulo de la oreja carece de cartílago y se retrae
+- Porque la piel posterior de la oreja está firmemente adherida al cartílago
+X: El cartílago no tiene vasos propios y se nutre por difusión desde el pericondrio; al separarse de él puede necrosarse y el coágulo se organiza en tejido fibroso y cartílago desordenado. Es la piel anterior, no la posterior, la que está firmemente adherida.
+q: Why can an undrained auricular haematoma end up as a "cauliflower ear"?
+= Because the cartilage has no blood vessels of its own and depends on the perichondrium for nutrition
+- Because the collected blood calcifies and forms bone in the pinna
+- Because the earlobe lacks cartilage and retracts
+- Because the skin on the back of the ear is firmly attached to the cartilage
+x: The cartilage has no vessels of its own and is nourished by diffusion from the perichondrium; once separated it can necrose, and the clot organises into fibrous tissue and disordered cartilage. It is the anterior skin, not the posterior, that is firmly attached.
+
+@oido|est|enfermedades/otohematoma/|protocolo de maltrato infantil
+Q: Niño de 2 años llevado a urgencias con un hematoma en la oreja; los padres no refieren ningún traumatismo accidental claro. Además de tratar la oreja, ¿qué hay que hacer?
+= Hacer valoración pediátrica y activar el protocolo de maltrato infantil
+- Solicitar una TC de peñascos antes de cualquier otra actuación
+- Darle el alta con antibiótico oral y revisión en un mes
+- Atribuirlo a un hematoma espontáneo y no investigar más
+X: Un hematoma de la oreja en un niño pequeño sin traumatismo accidental claro debe hacer pensar en maltrato y obliga a valorar la protección del menor. El hematoma espontáneo es muy raro y no debe asumirse sin descartar esa posibilidad.
+q: A 2-year-old boy is brought to the emergency department with a haematoma of the ear; the parents report no clear accidental injury. Besides treating the ear, what must be done?
+= Arrange a paediatric assessment and follow the child abuse protocol
+- Request a CT of the temporal bones before anything else
+- Discharge him with oral antibiotics and review in a month
+- Attribute it to a spontaneous haematoma and investigate no further
+x: An ear haematoma in a young child without a clear accidental injury should raise suspicion of abuse and requires safeguarding assessment. Spontaneous haematoma is very rare and must not be assumed without excluding that possibility.
+
+@nariz|est|enfermedades/parosmia-y-fantosmia/|signo de que el sistema se está regenerando
+Q: Mujer de 34 años que, tres meses después de pasar la COVID-19, nota que el café y la cebolla huelen a quemado y a podrido. ¿Cómo se interpreta en general este síntoma?
+= Es una parosmia que suele indicar que el epitelio olfativo se está regenerando
+- Es una fantosmia que obliga a descartar epilepsia del lóbulo temporal
+- Es una cacosmia objetiva por una sinusitis por anaerobios
+- Es una hiperosmia que anuncia una pérdida definitiva del olfato
+X: La distorsión de olores reales es parosmia; en la fase de recuperación posvírica se considera, en general, un signo de regeneración del sistema. La fantosmia, en cambio, es oler algo que no existe, y la cacosmia objetiva es un mal olor real que otros también perciben.
+q: A 34-year-old woman notices, three months after having COVID-19, that coffee and onions smell burnt and rotten. How is this symptom generally interpreted?
+= It is parosmia, which usually indicates that the olfactory epithelium is regenerating
+- It is phantosmia, which requires temporal lobe epilepsy to be ruled out
+- It is objective cacosmia due to anaerobic sinusitis
+- It is hyperosmia heralding permanent loss of smell
+x: Distortion of real odours is parosmia; during post-viral recovery it is generally considered a sign that the system is regenerating. Phantosmia, by contrast, is smelling something that is not there, and objective cacosmia is a real bad smell that others can also detect.
+
+@nariz|est|enfermedades/parosmia-y-fantosmia/|Neurología preferente
+Q: Varón de 50 años con episodios breves y repetidos de olor a quemado sin fuente, que duran segundos, acompañados de sensación de déjà vu y desconexión del entorno. ¿Qué derivación es la más adecuada?
+= Neurología preferente para electroencefalograma y resonancia
+- ORL normal para pruebas de olfato sin más estudio
+- Iniciar entrenamiento olfativo y revisar en seis meses
+- Salud mental por sospecha de síndrome de referencia olfativa
+X: La fantosmia en episodios estereotipados con desconexión o déjà vu sugiere crisis uncinadas del lóbulo temporal, que requieren EEG y RM en neurología. El entrenamiento olfativo está pensado para la pérdida posvírica, no para un posible origen epiléptico.
+q: A 50-year-old man has brief, repeated episodes of smelling burning with no source, lasting seconds, accompanied by déjà vu and loss of awareness of his surroundings. Which referral is most appropriate?
+= Urgent neurology referral for electroencephalogram and MRI
+- Routine ENT referral for smell testing without further work-up
+- Start smell training and review in six months
+- Mental health referral for suspected olfactory reference syndrome
+x: Phantosmia in stereotyped episodes with loss of awareness or déjà vu suggests temporal lobe uncinate seizures, which need EEG and MRI in neurology. Smell training is designed for post-viral loss, not for a possible epileptic cause.
+
+@garganta-voz|est|enfermedades/absceso-retrofaringeo-y-parafaringeo/|Prueba de elección
+Q: Niña de 3 años con fiebre tras un catarro, babeo, rechazo del alimento y dolor al extender el cuello; no tiene dificultad respiratoria. Ante la sospecha de absceso retrofaríngeo, ¿cuál es la prueba de imagen de elección?
+= TC de cuello con contraste
+- Radiografía lateral de cuello como única prueba
+- Ecografía cervical como prueba definitiva
+- Resonancia magnética urgente sin contraste
+X: La TC con contraste localiza la colección, mide su tamaño y muestra la extensión al mediastino y la relación con los vasos. La ecografía ve mal el espacio retrofaríngeo profundo y la radiografía lateral es poco sensible y específica.
+q: A 3-year-old girl has fever after a cold, drooling, refusal to feed and pain on extending her neck; she has no respiratory distress. If a retropharyngeal abscess is suspected, which imaging test is the investigation of choice?
+= Contrast-enhanced CT of the neck
+- A lateral neck X-ray as the only test
+- Neck ultrasound as the definitive test
+- Urgent MRI without contrast
+x: Contrast CT locates the collection, measures its size and shows mediastinal extension and the relationship to the vessels. Ultrasound shows the deep retropharyngeal space poorly, and the lateral X-ray has low sensitivity and specificity.
+
+@garganta-voz|est|enfermedades/absceso-retrofaringeo-y-parafaringeo/|estos ganglios involucionan
+Q: ¿Por qué el absceso retrofaríngeo es típico de la primera infancia y raro en el adulto?
+= Porque los ganglios retrofaríngeos de Rouvière involucionan hacia los 4-6 años
+- Porque el espacio retrofaríngeo solo existe hasta la pubertad
+- Porque los niños tienen más infecciones dentales de los molares inferiores
+- Porque la fascia alar no se forma hasta la edad adulta
+X: En los niños pequeños el espacio retrofaríngeo contiene ganglios que drenan nariz, rinofaringe, senos, oído medio y faringe; se infectan y supuran, pero involucionan hacia los 4-6 años. El origen dental es típico del adulto, no del niño.
+q: Why is retropharyngeal abscess typical of early childhood and rare in adults?
+= Because the retropharyngeal nodes of Rouvière involute at around 4-6 years of age
+- Because the retropharyngeal space only exists until puberty
+- Because children have more dental infections of the lower molars
+- Because the alar fascia does not form until adulthood
+x: In young children the retropharyngeal space contains lymph nodes draining the nose, nasopharynx, sinuses, middle ear and pharynx; they become infected and suppurate, but involute at around 4-6 years. A dental origin is typical of adults, not children.
+
+@garganta-voz|est|enfermedades/absceso-retrofaringeo-y-parafaringeo/|trombosis séptica de la vena yugular interna
+Q: Una complicación de la infección del espacio parafaríngeo retroestiloideo es el síndrome de Lemierre. ¿En qué consiste?
+= Trombosis séptica de la vena yugular interna con émbolos pulmonares, típicamente por Fusobacterium necrophorum
+- Subluxación atloaxoidea con tortícolis dolorosa tras una infección faríngea
+- Celulitis bilateral del suelo de la boca con elevación de la lengua
+- Erosión de la arteria carótida con sangrado centinela por el oído
+X: El síndrome de Lemierre es la trombosis séptica de la yugular interna con émbolos pulmonares, típicamente por Fusobacterium necrophorum. La subluxación atloaxoidea con tortícolis es el síndrome de Grisel y la celulitis del suelo de la boca es la angina de Ludwig.
+q: One complication of infection of the post-styloid parapharyngeal space is Lemierre syndrome. What is it?
+= Septic thrombosis of the internal jugular vein with pulmonary emboli, typically due to Fusobacterium necrophorum
+- Atlantoaxial subluxation with painful torticollis after a pharyngeal infection
+- Bilateral cellulitis of the floor of the mouth with elevation of the tongue
+- Erosion of the carotid artery with sentinel bleeding from the ear
+x: Lemierre syndrome is septic thrombosis of the internal jugular vein with pulmonary emboli, typically due to Fusobacterium necrophorum. Atlantoaxial subluxation with torticollis is Grisel syndrome, and floor-of-mouth cellulitis is Ludwig's angina.
+
+@garganta-voz|est|enfermedades/granuloma-laringeo/|apófisis vocal del cartílago aritenoides
+Q: ¿Dónde asienta típicamente el granuloma laríngeo?
+= Sobre la apófisis vocal del cartílago aritenoides, en la parte posterior de la cuerda
+- En el tercio medio de la parte membranosa de la cuerda vocal
+- En la cara laríngea de la epiglotis
+- En la región subglótica anterior
+X: El granuloma crece sobre la apófisis vocal del aritenoides, donde la mucosa es fina y está pegada al pericondrio y las apófisis chocan al cerrarse la glotis. El tercio medio de la parte membranosa es la localización típica de nódulos y pólipos.
+q: Where does a laryngeal granuloma typically arise?
+= Over the vocal process of the arytenoid cartilage, in the posterior part of the vocal fold
+- In the middle third of the membranous vocal fold
+- On the laryngeal surface of the epiglottis
+- In the anterior subglottic region
+x: The granuloma grows over the vocal process of the arytenoid, where the mucosa is thin and attached to the perichondrium and the processes collide when the glottis closes. The middle third of the membranous fold is the typical site of nodules and polyps.
+
+@garganta-voz|est|enfermedades/granuloma-laringeo/|recidiva con frecuencia
+Q: Varón de 48 años, comercial, que carraspea constantemente y tiene un granuloma de contacto de aspecto típico en la endoscopia; pide que se lo quiten cuanto antes. ¿Qué se le debe explicar?
+= Que se empieza sin cirugía, porque operado sin corregir la causa recidiva con frecuencia
+- Que la cirugía es la primera opción porque puede malignizarse
+- Que basta con extirparlo y no necesita logopedia posterior
+- Que la radioterapia es el tratamiento de elección
+X: El granuloma de contacto se trata primero con logopedia, control del reflujo y, si no basta, toxina botulínica; la cirugía se reserva para obstrucción de la vía aérea o duda diagnóstica porque recidiva con frecuencia. Es una lesión benigna que no se convierte en cáncer.
+q: A 48-year-old salesman who clears his throat constantly has a typical-looking contact granuloma on endoscopy; he asks for it to be removed as soon as possible. What should he be told?
+= That treatment starts without surgery, because if removed without correcting the cause it often recurs
+- That surgery is the first option because it may become malignant
+- That removal alone is enough and no speech therapy is needed afterwards
+- That radiotherapy is the treatment of choice
+x: Contact granuloma is first treated with speech therapy, reflux control and, if needed, botulinum toxin; surgery is reserved for airway obstruction or diagnostic doubt because it often recurs. It is a benign lesion that does not become cancer.
+
+@garganta-voz|aud|enfermedades/granuloma-laringeo/|sustituir el carraspeo
+Q: En la terapia logopédica del granuloma laríngeo de contacto, ¿cuál es una de las pautas principales?
+= Sustituir el carraspeo por tragar saliva o beber un sorbo de agua
+- Carraspear con fuerza para despegar el moco de las cuerdas
+- Hablar con un tono más grave y apretado para proteger la laringe
+- Iniciar las palabras con golpes de glotis bruscos
+X: La logopedia enseña a sustituir el carraspeo, a usar una voz más relajada con un tono algo más alto y a evitar los golpes de glotis. El carraspeo golpea las apófisis vocales y es una de las principales causas del granuloma.
+q: In speech and language therapy for contact laryngeal granuloma, which is one of the main instructions?
+= Replace throat clearing with swallowing saliva or taking a sip of water
+- Clear the throat forcefully to loosen mucus from the vocal folds
+- Speak with a lower, more pressed pitch to protect the larynx
+- Start words with abrupt glottal attacks
+x: Speech therapy teaches the patient to replace throat clearing, use a more relaxed voice with a slightly higher pitch and avoid glottal attacks. Throat clearing strikes the vocal processes and is one of the main causes of granuloma.
+
+@cabeza-cuello|est|enfermedades/cancer-de-cavidad-oral/|Úlcera oral sin explicación de más de 3 semanas
+Q: Varón de 63 años, fumador y bebedor, con una úlcera indolora en el borde lateral de la lengua desde hace 4 semanas, sin causa dental evidente. ¿Cuál es la conducta adecuada?
+= Derivar por vía rápida de sospecha de cáncer para biopsia
+- Pautar colutorios y corticoide tópico y revisar en dos meses
+- Cauterizar la lesión en la consulta y vigilar
+- Tratar con antifúngico y derivar solo si duele
+X: Una úlcera oral sin explicación de más de 3 semanas es criterio de vía rápida y debe biopsiarse, única prueba que confirma el diagnóstico. Mantener colutorios o cauterizar una lesión sin diagnóstico retrasa el tratamiento.
+q: A 63-year-old man who smokes and drinks has had a painless ulcer on the lateral border of the tongue for 4 weeks, with no obvious dental cause. What is the appropriate course of action?
+= Refer via the suspected cancer pathway for biopsy
+- Prescribe mouthwashes and a topical corticosteroid and review in two months
+- Cauterise the lesion in clinic and monitor
+- Treat with an antifungal and refer only if it hurts
+x: An unexplained oral ulcer lasting more than 3 weeks meets the suspected cancer pathway criteria and must be biopsied, the only test that confirms the diagnosis. Continuing mouthwashes or cauterising an undiagnosed lesion delays treatment.
+
+@cabeza-cuello|est|enfermedades/cancer-de-cavidad-oral/|profundidad de invasión
+Q: ¿Qué parámetro introdujo la 8.ª edición de la clasificación AJCC/UICC en la categoría T del cáncer de cavidad oral por predecir mejor el riesgo de metástasis ganglionares?
+= La profundidad de invasión (DOI)
+- El estado del virus del papiloma humano
+- La extensión extranodal del tumor primario
+- El grado de queratinización del carcinoma
+X: La 8.ª edición incorporó la profundidad de invasión, que predice mejor las metástasis ganglionares que el tamaño. La extensión extranodal se tiene en cuenta en la categoría N, no en la T, y el VPH tiene un papel pequeño en la cavidad oral.
+q: Which parameter did the 8th edition of the AJCC/UICC classification add to the T category of oral cavity cancer because it better predicts the risk of nodal metastases?
+= Depth of invasion (DOI)
+- Human papillomavirus status
+- Extranodal extension of the primary tumour
+- The degree of keratinisation of the carcinoma
+x: The 8th edition added depth of invasion, which predicts nodal metastases better than size. Extranodal extension is considered in the N category, not T, and HPV plays a small role in the oral cavity.
+
+@cabeza-cuello|aud|enfermedades/cancer-de-cavidad-oral/|desde los primeros días
+Q: Tras la cirugía de un cáncer de lengua y suelo de boca con reconstrucción, ¿cuándo debe iniciar el logopeda la rehabilitación de la articulación y de la deglución?
+= Desde los primeros días tras la cirugía
+- Solo cuando haya terminado toda la radioterapia
+- A partir del primer año, cuando el colgajo esté estable
+- Únicamente si el paciente lo solicita por mala calidad de vida
+X: La cirugía de lengua y suelo de boca afecta al habla y a la deglución, y el logopeda trabaja la articulación y la rehabilitación de la deglución desde los primeros días. Retrasarla hasta el final de la radioterapia o al año no es lo recomendado.
+q: After surgery with reconstruction for cancer of the tongue and floor of the mouth, when should the speech and language therapist start rehabilitation of articulation and swallowing?
+= From the first days after surgery
+- Only once all radiotherapy has finished
+- From the first year, when the flap is stable
+- Only if the patient requests it because of poor quality of life
+x: Surgery to the tongue and floor of the mouth affects speech and swallowing, and the speech and language therapist works on articulation and swallowing rehabilitation from the first days. Delaying it until after radiotherapy or a year later is not recommended.
+
+@urgencias-sintomas|est|urgencias/hemorragia-tras-amigdalectomia/|se desprende la capa blanquecina
+Q: ¿Por qué el riesgo de hemorragia secundaria tras una amigdalectomía es máximo entre el 5.º y el 10.º día?
+= Porque se desprende la capa blanquecina de fibrina que cubre la celda y quedan vasos expuestos
+- Porque en esos días se reabsorben los puntos de sutura de los pilares
+- Porque la capa blanquecina es pus que erosiona la arteria carótida interna
+- Porque el efecto de la anestesia general desaparece a partir del 5.º día
+X: La celda cicatriza por segunda intención cubierta de fibrina; al caer esa capa, quedan expuestos vasos pequeños y aparece la hemorragia secundaria. La capa blanquecina es cicatrización normal, no pus.
+q: Why is the risk of secondary haemorrhage after tonsillectomy highest between the 5th and 10th day?
+= Because the whitish fibrin layer covering the tonsil bed comes away, exposing vessels
+- Because the sutures in the pillars are absorbed during those days
+- Because the whitish layer is pus that erodes the internal carotid artery
+- Because the effect of the general anaesthetic wears off from day 5
+x: The tonsil bed heals by secondary intention under a fibrin layer; when it sloughs off, small vessels are exposed and secondary haemorrhage occurs. The whitish layer is normal healing, not pus.
+
+@urgencias-sintomas|est|urgencias/hemorragia-tras-amigdalectomia/|sangrado centinela
+Q: Niño de 6 años operado de amígdalas hace 7 días que ha escupido sangre roja en casa; al llegar al centro de salud el sangrado ha parado y las constantes son normales. ¿Qué se debe hacer?
+= Enviarlo a urgencias hospitalarias el mismo día para observación, porque puede ser un sangrado centinela
+- Tranquilizar a la familia y revisar en su pediatra en una semana
+- Pautar antibiótico oral, que reduce el riesgo de nuevas hemorragias
+- Indicar dieta exclusiva de helados y purés y reposo en casa
+X: Toda sangre roja tras una amigdalectomía se valora en el hospital, aunque haya parado, porque un pequeño sangrado puede anunciar una hemorragia grave; las guías piden observación. Los antibióticos no reducen la hemorragia.
+q: A 6-year-old boy who had a tonsillectomy 7 days ago spat red blood at home; on arrival at the GP surgery the bleeding has stopped and his vital signs are normal. What should be done?
+= Send him to hospital emergency care the same day for observation, as it may be a sentinel bleed
+- Reassure the family and review with his GP in a week
+- Prescribe oral antibiotics, which reduce the risk of further bleeding
+- Advise a diet of ice cream and purées only and rest at home
+x: Any red blood after tonsillectomy is assessed in hospital even if it has stopped, because a small bleed may herald a major haemorrhage; guidelines call for observation. Antibiotics do not reduce haemorrhage.
+
+@urgencias-sintomas|est|urgencias/hemorragia-tras-amigdalectomia/|ibuprofeno, el paracetamol o ambos
+Q: ¿Qué recomienda la guía de amigdalectomía infantil de la AAO-HNS (2019) para el dolor tras la intervención?
+= Ibuprofeno, paracetamol o ambos, evitando la codeína en menores de 12 años
+- Codeína como primera opción y evitar el ibuprofeno por riesgo de sangrado
+- Aspirina, por su efecto antiinflamatorio sobre la celda
+- Solo hielo local, sin ningún analgésico por vía oral
+X: La guía recomienda ibuprofeno, paracetamol o ambos y desaconseja la codeína en menores de 12 años; los metaanálisis no han encontrado un aumento claro de hemorragias con ibuprofeno. La aspirina sí debe evitarse.
+q: What does the AAO-HNS paediatric tonsillectomy guideline (2019) recommend for pain after surgery?
+= Ibuprofen, paracetamol or both, avoiding codeine in children under 12
+- Codeine as first choice, avoiding ibuprofen because of bleeding risk
+- Aspirin, for its anti-inflammatory effect on the tonsil bed
+- Local ice only, with no oral analgesia at all
+x: The guideline recommends ibuprofen, paracetamol or both and advises against codeine in children under 12; meta-analyses have not found a clear increase in haemorrhage with ibuprofen. Aspirin, however, should be avoided.
+
+@audiologia|est|audiologia/audicion-y-deterioro-cognitivo/|colesterol LDL elevado
+Q: Según la Comisión Lancet sobre demencia de 2024, ¿qué lugar ocupa la pérdida auditiva entre los factores de riesgo modificables?
+= Es, junto con el colesterol LDL elevado, el que más pesa (en torno al 7 % de los casos)
+- Es un factor menor, responsable de menos del 1 % de los casos
+- Es el único factor modificable reconocido por la Comisión
+- No figura entre los factores modificables por falta de evidencia
+X: La Comisión estima que la pérdida auditiva y el colesterol LDL elevado son los factores modificables de más peso, con alrededor del 7 % de los casos cada uno. Hay 14 factores modificables, así que no es el único.
+q: According to the 2024 Lancet Commission on dementia, where does hearing loss rank among the modifiable risk factors?
+= Together with raised LDL cholesterol, it carries the most weight (around 7% of cases)
+- It is a minor factor, responsible for under 1% of cases
+- It is the only modifiable factor recognised by the Commission
+- It is not listed among modifiable factors owing to lack of evidence
+x: The Commission estimates that hearing loss and raised LDL cholesterol are the modifiable factors with the most weight, at around 7% of cases each. There are 14 modifiable factors, so it is not the only one.
+
+@audiologia|aud|audiologia/audicion-y-deterioro-cognitivo/|no demostró que los audífonos frenen
+Q: ¿Qué mostró el ensayo aleatorizado ACHIEVE (Lancet, 2023) sobre la intervención auditiva con audífonos en mayores de 70 a 84 años?
+= No frenó el deterioro cognitivo en la población total, pero sugirió beneficio en el subgrupo de más riesgo
+- Redujo a la mitad la incidencia de demencia en todos los participantes
+- Empeoró la comunicación y la calidad de vida frente al grupo control
+- Demostró que los audífonos curan el deterioro cognitivo leve
+X: En la población total no hubo diferencia en el cambio cognitivo global, pero en el subgrupo ARIC, con más factores de riesgo, el declive fue más lento; la comunicación y la calidad de vida mejoraron. No demostró una reducción de la demencia en todos los participantes.
+q: What did the randomised ACHIEVE trial (Lancet, 2023) show about a hearing intervention with hearing aids in adults aged 70 to 84?
+= It did not slow cognitive decline in the whole population, but suggested benefit in the higher-risk subgroup
+- It halved the incidence of dementia in all participants
+- It worsened communication and quality of life compared with the control group
+- It showed that hearing aids cure mild cognitive impairment
+x: In the whole population there was no difference in global cognitive change, but in the ARIC subgroup, with more risk factors, decline was slower; communication and quality of life improved. It did not show reduced dementia in all participants.
+
+@audiologia|aud|audiologia/audicion-y-deterioro-cognitivo/|puntuar bajo por no oír
+Q: Mujer de 78 años en estudio por quejas de memoria, con presbiacusia sin tratar, que obtiene una puntuación baja en un MoCA administrado oralmente. ¿Qué es lo primero que conviene hacer?
+= Comprobar la audición y repetir la prueba en condiciones adecuadas antes de interpretarla
+- Diagnosticar demencia y derivar directamente a neurología
+- Atribuir el resultado a la edad y no hacer más estudios
+- Descartar los audífonos porque no aportan nada con deterioro cognitivo
+X: Muchos test cognitivos se dan oralmente y una persona con hipoacusia puede puntuar bajo por no oír, no por tener demencia; hay que asegurar que oye bien (con audífonos, sala silenciosa) o usar versiones escritas. Los audífonos también pueden ser útiles en la demencia.
+q: A 78-year-old woman being assessed for memory complaints, with untreated presbycusis, scores low on an orally administered MoCA. What should be done first?
+= Check her hearing and repeat the test in suitable conditions before interpreting it
+- Diagnose dementia and refer straight to neurology
+- Put the result down to age and do no further tests
+- Rule out hearing aids because they add nothing in cognitive impairment
+x: Many cognitive tests are given orally, and a person with hearing loss may score low because they cannot hear, not because of dementia; hearing must be ensured (hearing aids, quiet room) or written versions used. Hearing aids can also be useful in dementia.
+
+@pruebas-tratamientos-farmacos|est|pruebas/videonistagmografia-y-pruebas-caloricas/|hipofunción unilateral
+Q: Varón de 52 años con inestabilidad persistente tras una neuritis vestibular; la prueba calórica bitérmica muestra una diferencia de respuesta del 45 % entre ambos oídos. ¿Cómo se interpreta?
+= Paresia canalicular, es decir, hipofunción vestibular unilateral
+- Vestibulopatía bilateral por ototoxicidad
+- Alteración oculomotora de origen cerebeloso
+- Resultado normal dentro de la variabilidad técnica
+X: Una diferencia mayor del 20-25 % entre ambos oídos indica una hipofunción unilateral o paresia canalicular, como ocurre tras una neuritis vestibular. La vestibulopatía bilateral se caracteriza por respuestas muy bajas en los dos oídos.
+q: A 52-year-old man has persistent unsteadiness after vestibular neuritis; bithermal caloric testing shows a 45% difference in response between the two ears. How is this interpreted?
+= Canal paresis, that is, unilateral vestibular hypofunction
+- Bilateral vestibulopathy due to ototoxicity
+- A cerebellar oculomotor abnormality
+- A normal result within technical variability
+x: A difference greater than 20-25% between the ears indicates unilateral hypofunction or canal paresis, as occurs after vestibular neuritis. Bilateral vestibulopathy is characterised by very low responses in both ears.
+
+@pruebas-tratamientos-farmacos|est|pruebas/videonistagmografia-y-pruebas-caloricas/|cold opposite, warm same
+Q: En la prueba calórica, ¿hacia dónde bate el nistagmo tras irrigar un oído con agua fría?
+= Hacia el lado contrario al oído irrigado
+- Hacia el mismo lado del oído irrigado
+- Siempre en dirección vertical hacia abajo
+- No se produce nistagmo con agua fría, solo con caliente
+X: La irrigación fría produce un nistagmo que bate hacia el lado contrario y la caliente hacia el mismo lado (regla COWS: cold opposite, warm same). Ambas temperaturas generan nistagmo en un oído que funciona.
+q: In caloric testing, in which direction does the nystagmus beat after irrigating an ear with cold water?
+= Towards the side opposite the irrigated ear
+- Towards the same side as the irrigated ear
+- Always vertically downwards
+- Cold water produces no nystagmus, only warm water does
+x: Cold irrigation produces nystagmus beating to the opposite side and warm irrigation to the same side (COWS rule: cold opposite, warm same). Both temperatures produce nystagmus in a functioning ear.
+
+@pruebas-tratamientos-farmacos|aud|pruebas/videonistagmografia-y-pruebas-caloricas/|Patrón frecuente en la enfermedad de Ménière
+Q: Mujer de 49 años con crisis recurrentes de vértigo, hipoacusia fluctuante y acúfeno en el oído izquierdo. La prueba calórica muestra menor respuesta izquierda y el video head impulse test es normal. ¿Cómo se interpreta esta disociación?
+= Es un patrón frecuente en la enfermedad de Ménière
+- Indica un error técnico y obliga a repetir ambas pruebas
+- Es diagnóstica de vestibulopatía bilateral
+- Descarta cualquier afectación del oído interno izquierdo
+X: En Ménière es típica la calórica anormal con impulso cefálico normal, probablemente porque el hidrops altera más la respuesta a baja frecuencia. No indica un error ni una vestibulopatía bilateral, que exige respuestas bajas en ambos oídos.
+q: A 49-year-old woman has recurrent attacks of vertigo, fluctuating hearing loss and tinnitus in the left ear. Caloric testing shows a reduced left response and the video head impulse test is normal. How is this dissociation interpreted?
+= It is a common pattern in Ménière's disease
+- It indicates a technical error and both tests must be repeated
+- It is diagnostic of bilateral vestibulopathy
+- It rules out any involvement of the left inner ear
+x: In Ménière's disease an abnormal caloric test with a normal head impulse test is typical, probably because hydrops affects the low-frequency response more. It does not indicate an error or bilateral vestibulopathy, which requires low responses in both ears.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/extraccion-de-cerumen-e-irrigacion-otica/|derivar para microaspiración
+Q: Varón de 70 años operado hace años de mastoidectomía en el oído derecho, con un tapón de cerumen que le produce hipoacusia en ese lado. ¿Cuál es la actitud correcta en atención primaria?
+= No irrigar y derivar para microaspiración
+- Irrigar con jeringa metálica manual a presión alta
+- Irrigar con agua fría para reblandecer mejor la cera
+- Indicar bastoncillos y gotas a diario en casa
+X: La cirugía previa del oído y la cavidad de mastoidectomía contraindican la irrigación; la microaspiración es seca y preferible en oídos operados. La jeringa metálica manual se desaconseja y el agua fría provoca vértigo.
+q: A 70-year-old man who had a mastoidectomy on his right ear years ago has wax impaction causing hearing loss on that side. What is the correct action in primary care?
+= Do not irrigate; refer for microsuction
+- Irrigate with a manual metal syringe at high pressure
+- Irrigate with cold water to soften the wax better
+- Advise cotton buds and daily drops at home
+x: Previous ear surgery and a mastoidectomy cavity contraindicate irrigation; microsuction is dry and preferred in operated ears. The manual metal syringe is discouraged and cold water causes vertigo.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/extraccion-de-cerumen-e-irrigacion-otica/|la cera que no molesta
+Q: En una revisión rutinaria se observa cerumen en el conducto de un adulto sin síntomas y con el tímpano visible. ¿Qué recomienda la guía de la AAO-HNS?
+= No retirarlo, porque el cerumen asintomático no debe tratarse
+- Irrigar siempre para prevenir futuros tapones
+- Pautar gotas cerumenolíticas de forma indefinida
+- Programar limpiezas periódicas cada seis meses
+X: La cera que no molesta no hay que quitarla: es protectora y el conducto se limpia solo. Retirarla sin necesidad irrita el conducto, y las limpiezas periódicas sin síntomas no están indicadas.
+q: At a routine check, wax is seen in the ear canal of an adult with no symptoms and a visible eardrum. What does the AAO-HNS guideline recommend?
+= Leave it, because asymptomatic cerumen should not be treated
+- Always irrigate to prevent future impaction
+- Prescribe cerumenolytic drops indefinitely
+- Schedule routine ear cleaning every six months
+x: Wax that causes no symptoms should not be removed: it is protective and the canal is self-cleaning. Removing it unnecessarily irritates the canal, and routine cleaning without symptoms is not indicated.
+
+@pruebas-tratamientos-farmacos|aud|tratamientos/extraccion-de-cerumen-e-irrigacion-otica/|usuario de audífonos con acoples
+Q: Un audioprotesista revisa a un usuario de audífonos de 80 años que se queja de pitidos (acoples) y de que el audífono rinde peor; la otoscopia muestra un tapón de cerumen. ¿Qué debe hacer?
+= Remitirlo para retirar la cera y plantear revisiones periódicas del conducto
+- Subir la ganancia del audífono para compensar la pérdida
+- Recomendarle que se limpie el conducto con bastoncillos a diario
+- Cambiar el audífono por un modelo más potente sin revisar el oído
+X: La cera produce acoples, falsea las pruebas y estropea el audífono; el audioprotesista que detecta un tapón debe remitir para su retirada, con revisión periódica en usuarios de audífonos. Los bastoncillos empujan la cera y la compactan.
+q: A hearing aid audiologist sees an 80-year-old hearing aid user who complains of whistling (feedback) and poorer performance; otoscopy shows wax impaction. What should be done?
+= Refer for wax removal and arrange periodic ear canal checks
+- Increase the hearing aid gain to compensate for the loss
+- Advise daily cleaning of the canal with cotton buds
+- Replace the hearing aid with a more powerful model without checking the ear
+x: Wax causes feedback, distorts test results and damages the hearing aid; a hearing aid audiologist who finds impaction should refer for removal, with periodic checks in hearing aid users. Cotton buds push the wax in and compact it.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/adenoidectomia/|reduce la necesidad de nuevas cirugías
+Q: Niño de 5 años al que se van a colocar por primera vez tubos de ventilación por otitis media con derrame persistente. ¿Qué aporta añadir la adenoidectomía en el mismo acto?
+= Reduce la necesidad de nuevas cirugías en niños de 4 años o más
+- Elimina por completo el riesgo de nuevos derrames
+- Mejora claramente la audición a largo plazo en todos los casos
+- Está indicada sobre todo en menores de 2 años
+X: Añadir la adenoidectomía a la primera colocación de tubos reduce la necesidad de nuevas cirugías en niños de 4 años o más, pero no en los más pequeños. Su efecto sobre la audición es pequeño o incierto, por lo que no es una cura.
+q: A 5-year-old boy is about to have grommets inserted for the first time for persistent otitis media with effusion. What does adding adenoidectomy in the same procedure offer?
+= It reduces the need for further surgery in children aged 4 or over
+- It completely removes the risk of further effusions
+- It clearly improves long-term hearing in every case
+- It is indicated mainly in children under 2
+x: Adding adenoidectomy to the first grommet insertion reduces the need for further surgery in children aged 4 or over, but not in younger ones. Its effect on hearing is small or uncertain, so it is not a cure.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/adenoidectomia/|fisura submucosa
+Q: Antes de una adenoidectomía, en la exploración de la boca de un niño de 4 años se observa una úvula bífida. ¿Por qué es relevante este hallazgo?
+= Puede indicar una fisura submucosa con riesgo de insuficiencia velofaríngea
+- Indica que las adenoides son pequeñas y no hace falta operar
+- Obliga a extirpar también las amígdalas en el mismo acto
+- Contraindica la anestesia general en cualquier circunstancia
+X: La úvula bífida puede indicar una fisura submucosa, que aumenta el riesgo de insuficiencia velofaríngea (voz nasal abierta, paso de líquidos a la nariz) y puede cambiar la técnica, por ejemplo a una adenoidectomía parcial. No contraindica en sí la anestesia general.
+q: Before an adenoidectomy, examination of a 4-year-old boy's mouth reveals a bifid uvula. Why is this finding relevant?
+= It may indicate a submucous cleft with a risk of velopharyngeal insufficiency
+- It indicates that the adenoids are small and surgery is unnecessary
+- It means the tonsils must also be removed in the same procedure
+- It contraindicates general anaesthesia in all circumstances
+x: A bifid uvula may indicate a submucous cleft, which increases the risk of velopharyngeal insufficiency (hypernasal speech, nasal regurgitation of fluids) and may change the technique, for example to a partial adenoidectomy. It does not in itself contraindicate general anaesthesia.
+
+@pruebas-tratamientos-farmacos|est|farmacos/corticoides-intranasales/|efecto máximo llega en 1-2 semanas
+Q: Mujer de 30 años con rinitis alérgica persistente que dejó el corticoide intranasal a los tres días «porque no le hacía nada». ¿Qué se le debe explicar?
+= Que el efecto máximo llega en 1-2 semanas de uso diario regular
+- Que debe usarlo solo los días con más síntomas, como un descongestionante
+- Que el efecto es inmediato y, si no lo nota, el fármaco no sirve
+- Que conviene cambiarlo por un descongestionante tópico durante meses
+X: El corticoide intranasal actúa sobre la inflamación y su efecto máximo llega en 1-2 semanas de uso diario; usarlo a demanda le hace perder eficacia. Los descongestionantes tópicos producen rebote si se usan más de 5-7 días.
+q: A 30-year-old woman with persistent allergic rhinitis stopped her intranasal corticosteroid after three days "because it did nothing". What should she be told?
+= That the maximum effect is reached after 1-2 weeks of regular daily use
+- That she should use it only on days with more symptoms, like a decongestant
+- That the effect is immediate and if she does not notice it the drug is useless
+- That she should switch to a topical decongestant for several months
+x: Intranasal corticosteroids act on inflammation and their maximum effect is reached after 1-2 weeks of daily use; using them on demand reduces their efficacy. Topical decongestants cause rebound if used for more than 5-7 days.
+
+@pruebas-tratamientos-farmacos|est|farmacos/corticoides-intranasales/|ritonavir o cobicistat
+Q: ¿En qué situación existe un riesgo real de supresión suprarrenal o síndrome de Cushing con un corticoide intranasal como la fluticasona?
+= Cuando se asocia a antirretrovirales potenciados con ritonavir o cobicistat
+- Cuando se usa a la dosis habitual durante más de un mes
+- Cuando se combina con lavados nasales con suero salino
+- Cuando se aplica en niños mayores de 6 años
+X: A dosis habituales la supresión suprarrenal es excepcional, pero el riesgo es real si se asocian ritonavir o cobicistat, que elevan mucho los niveles de fluticasona o budesonida. El uso prolongado a dosis habituales es seguro.
+q: In which situation is there a real risk of adrenal suppression or Cushing's syndrome with an intranasal corticosteroid such as fluticasone?
+= When combined with antiretrovirals boosted with ritonavir or cobicistat
+- When used at the usual dose for more than a month
+- When combined with saline nasal rinses
+- When used in children over 6 years of age
+x: At usual doses adrenal suppression is exceptional, but the risk is real when ritonavir or cobicistat are added, as they greatly raise fluticasone or budesonide levels. Long-term use at usual doses is safe.
+
+@guias-historia|est|guias/guias-de-acufenos/|terapia cognitivo-conductual
+Q: Según las guías de la AAO-HNS, NICE y la guía europea, ¿qué intervención tiene la mejor evidencia para reducir la molestia de un acúfeno persistente?
+= La terapia cognitivo-conductual
+- La betahistina por vía oral
+- Los suplementos de ginkgo biloba
+- La estimulación magnética transcraneal repetitiva
+X: La terapia cognitivo-conductual reduce el impacto del acúfeno en la calidad de vida, aunque no cambia la intensidad del sonido. Las guías recomiendan en contra de fármacos como la betahistina, de los suplementos y de la estimulación magnética transcraneal.
+q: According to the AAO-HNS, NICE and European guidelines, which intervention has the best evidence for reducing the distress of persistent tinnitus?
+= Cognitive behavioural therapy
+- Oral betahistine
+- Ginkgo biloba supplements
+- Repetitive transcranial magnetic stimulation
+x: Cognitive behavioural therapy reduces the impact of tinnitus on quality of life, although it does not change the loudness of the sound. The guidelines recommend against drugs such as betahistine, supplements and transcranial magnetic stimulation.
+
+@guias-historia|est|guias/guias-de-acufenos/|acúfeno pulsátil
+Q: Mujer de 45 años que oye desde hace dos meses un latido en el oído derecho sincrónico con el pulso, sin pérdida brusca de audición ni síntomas neurológicos. ¿Cuál es la actitud más adecuada?
+= Derivación preferente a ORL para estudio con imagen
+- Tranquilizar y no hacer estudios porque casi nunca es grave
+- Pautar betahistina y revisar en tres meses
+- Derivar al 112 de forma inmediata
+X: El acúfeno pulsátil requiere estudio preferente con imagen para buscar causas vasculares o tumorales tratables, como un paraganglioma o una fístula arteriovenosa dural. Los fármacos como la betahistina no están recomendados para el acúfeno.
+q: A 45-year-old woman has heard a beating sound in her right ear, in time with her pulse, for two months, with no sudden hearing loss or neurological symptoms. What is the most appropriate action?
+= Urgent referral to ENT for imaging
+- Reassure her and do no tests because it is almost never serious
+- Prescribe betahistine and review in three months
+- Call 112 immediately
+x: Pulsatile tinnitus needs urgent investigation with imaging to look for treatable vascular or tumour causes, such as a paraganglioma or a dural arteriovenous fistula. Drugs such as betahistine are not recommended for tinnitus.
+
+@guias-historia|est|historia/el-laringoscopio-y-manuel-garcia/|espejo de dentista
+Q: ¿Qué hizo Manuel García en París en 1854 que dio origen a la laringología?
+= Vio su propia laringe en funcionamiento con un espejo de dentista y la luz del sol
+- Realizó la primera laringectomía por un cáncer de laringe
+- Inventó el endoscopio flexible de fibra óptica
+- Introdujo la laringoscopia directa con una espátula
+X: García, barítono y profesor de canto, colocó un espejo de dentista en su garganta, reflejó en él la luz solar y vio por primera vez una laringe viva funcionando. La laringoscopia directa fue obra de Kirstein en 1895.
+q: What did Manuel García do in Paris in 1854 that gave rise to laryngology?
+= He saw his own larynx working using a dental mirror and sunlight
+- He performed the first laryngectomy for laryngeal cancer
+- He invented the flexible fibre-optic endoscope
+- He introduced direct laryngoscopy with a spatula
+x: García, a baritone and singing teacher, placed a dental mirror in his throat, reflected sunlight onto it and saw a living, working larynx for the first time. Direct laryngoscopy was Kirstein's work in 1895.
+
+@guias-historia|est|historia/el-laringoscopio-y-manuel-garcia/|espejo cóncavo perforado
+Q: A finales de la década de 1850, ¿qué mejora introdujo Johann Czermak en la laringoscopia con espejo?
+= La luz artificial concentrada con un espejo cóncavo perforado sujeto a la frente
+- La primera broncoscopia rígida para extraer cuerpos extraños
+- La estroboscopia para estudiar la vibración de las cuerdas
+- El microscopio quirúrgico para la microlaringoscopia
+X: Czermak sustituyó la luz solar por luz artificial concentrada con un espejo cóncavo perforado frontal, antecesor del espejo frontal de los otorrinos, y difundió el método clínico. La estroboscopia fue de Oertel y la microlaringoscopia de Kleinsasser.
+q: What improvement did Johann Czermak introduce to mirror laryngoscopy in the late 1850s?
+= Concentrated artificial light using a perforated concave mirror worn on the forehead
+- The first rigid bronchoscopy to remove foreign bodies
+- Stroboscopy to study vocal fold vibration
+- The operating microscope for microlaryngoscopy
+x: Czermak replaced sunlight with concentrated artificial light using a perforated concave head mirror, forerunner of the ENT head mirror, and spread the clinical method. Stroboscopy was Oertel's and microlaryngoscopy Kleinsasser's.
+
+@guias-historia|est|personajes/gustav-killian/|primera broncoscopia directa
+Q: ¿Por qué se considera a Gustav Killian el padre de la broncoscopia?
+= Porque en 1897 extrajo un hueso aspirado de un bronquio con un tubo rígido: la primera broncoscopia directa
+- Porque en 1854 vio su propia laringe con un espejo de dentista
+- Porque en 1895 logró ver la laringe enderezando la vía con una espátula
+- Porque inventó el fibrobroncoscopio flexible en la década de 1960
+X: En 1897, en Friburgo, Killian introdujo un tubo rígido a través de la glotis hasta el bronquio principal derecho y extrajo un hueso de cerdo aspirado. La autolaringoscopia con espejo fue de García y la laringoscopia directa con espátula, de Kirstein.
+q: Why is Gustav Killian considered the father of bronchoscopy?
+= Because in 1897 he removed an aspirated bone from a bronchus with a rigid tube: the first direct bronchoscopy
+- Because in 1854 he saw his own larynx with a dental mirror
+- Because in 1895 he managed to see the larynx by straightening the airway with a spatula
+- Because he invented the flexible fibre-optic bronchoscope in the 1960s
+x: In 1897, in Freiburg, Killian passed a rigid tube through the glottis into the right main bronchus and removed an aspirated pork bone. Mirror self-laryngoscopy was García's and direct laryngoscopy with a spatula was Kirstein's.
+
+@guias-historia|est|personajes/gustav-killian/|divertículo de Zenker
+Q: La dehiscencia de Killian, descrita en la pared posterior de la faringe entre las fibras del tirofaríngeo y del cricofaríngeo, es el origen de:
+= El divertículo de Zenker
+- El pólipo antrocoanal
+- El absceso retrofaríngeo
+- La estenosis subglótica
+X: Por esa zona débil se hernia la mucosa y se forma el divertículo de Zenker. El pólipo antrocoanal también lleva el nombre de Killian, pero nace en el seno maxilar, no en la faringe.
+q: Killian's dehiscence, described in the posterior pharyngeal wall between the thyropharyngeus and cricopharyngeus fibres, is the origin of:
+= Zenker's diverticulum
+- The antrochoanal polyp
+- Retropharyngeal abscess
+- Subglottic stenosis
+x: The mucosa herniates through this weak area to form Zenker's diverticulum. The antrochoanal polyp also bears Killian's name, but it arises in the maxillary sinus, not the pharynx.
+
+@guias-historia|est|preguntas-frecuentes/es-malo-usar-mucho-tiempo-spray-descongestionante/|facilita la retirada
+Q: Varón de 40 años que usa un spray de oximetazolina varias veces al día desde hace dos meses y no puede respirar sin él; la mucosa está enrojecida e hinchada. ¿Qué estrategia es la adecuada?
+= Suspender el descongestionante con ayuda de un corticoide intranasal, que facilita la retirada
+- Mantener el spray de forma indefinida porque ya hay dependencia
+- Cambiarlo por pseudoefedrina oral de forma prolongada
+- Aumentar la frecuencia del spray hasta que la mucosa se adapte
+X: Es una rinitis medicamentosa: lo esencial es suspender el descongestionante, y el corticoide intranasal facilita la retirada (puede retirarse primero de una fosa). La pseudoefedrina oral tiene riesgos propios y no es tratamiento de fondo.
+q: A 40-year-old man has used an oxymetazoline spray several times a day for two months and cannot breathe without it; the mucosa is red and swollen. What is the appropriate strategy?
+= Stop the decongestant with the help of an intranasal corticosteroid, which eases withdrawal
+- Continue the spray indefinitely because dependence is already established
+- Switch to long-term oral pseudoephedrine
+- Increase the frequency of the spray until the mucosa adapts
+x: This is rhinitis medicamentosa: the key is to stop the decongestant, and an intranasal corticosteroid eases withdrawal (it can be stopped in one nostril first). Oral pseudoephedrine has its own risks and is not a long-term treatment.
+
+@guias-historia|est|preguntas-frecuentes/es-malo-usar-mucho-tiempo-spray-descongestionante/|cada dosis alivia menos
+Q: Con el uso repetido de un descongestionante nasal tópico, ¿cómo se llama el fenómeno por el que cada dosis alivia menos y durante menos tiempo?
+= Taquifilaxia
+- Rinitis atrófica
+- Hiperreactividad colinérgica
+- Rinitis gestacional
+X: La taquifilaxia hace que cada dosis alivie menos y durante menos tiempo, y se suma a la congestión de rebote para producir la rinitis medicamentosa. La atrofia de la mucosa puede aparecer tras años de uso, pero es otro fenómeno.
+q: With repeated use of a topical nasal decongestant, what is the phenomenon whereby each dose relieves less and for a shorter time called?
+= Tachyphylaxis
+- Atrophic rhinitis
+- Cholinergic hyperreactivity
+- Gestational rhinitis
+x: Tachyphylaxis means each dose gives less relief for a shorter time, and together with rebound congestion it produces rhinitis medicamentosa. Mucosal atrophy may appear after years of use, but it is a different phenomenon.

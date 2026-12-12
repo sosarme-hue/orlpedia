@@ -1,0 +1,699 @@
+@urgencias-sintomas|est|oido-nariz-y-garganta/higiene-del-oido-lo-que-conviene-y-lo-que-no/|no generan presión negativa
+Q: ¿Qué demostraron las mediciones sobre las velas de oído («conos hopi»)?
+= No generan presión negativa y el residuo es cera de la propia vela
+- Generan un vacío suficiente para extraer tapones blandos
+- Solo son eficaces si el tímpano está íntegro
+- Extraen la cera pero aumentan el riesgo de otitis externa
+X: El estudio de Seely (1996) mostró que las velas no crean succión y que el residuo procede de la vela; además causan quemaduras y perforaciones, y no tienen ninguna indicación médica.
+q: What did measurements show about ear candles ("Hopi candles")?
+= They generate no negative pressure and the residue is wax from the candle itself
+- They create enough vacuum to remove soft wax plugs
+- They are only effective if the eardrum is intact
+- They remove wax but increase the risk of otitis externa
+x: Seely's study (1996) showed that candles produce no suction and that the residue comes from the candle; they also cause burns and perforations and have no medical indication.
+
+@urgencias-sintomas|aud|oido-nariz-y-garganta/higiene-del-oido-lo-que-conviene-y-lo-que-no/|audífono que no funciona
+Q: Un usuario de audífono acude al audioprotesista porque «el aparato ya no le funciona» y oye peor. ¿Qué causa frecuente conviene descartar primero?
+= Un tapón de cerumen favorecido por el molde del audífono
+- Una presbiacusia que ha progresado de forma brusca
+- Una otosclerosis de aparición tardía
+- Una alergia al material de la batería
+X: Los usuarios de audífonos tienen más tapones porque el molde impide que salga la cera, que es causa frecuente del «audífono que no funciona»; por eso el audioprotesista revisa el conducto antes de adaptar o tomar impresiones.
+q: A hearing aid user visits the hearing aid audiologist because "the device no longer works" and his hearing is worse. Which common cause should be ruled out first?
+= Earwax impaction favoured by the hearing aid mould
+- Presbycusis that has progressed suddenly
+- Late-onset otosclerosis
+- An allergy to the battery material
+x: Hearing aid users have more wax impactions because the mould stops wax from coming out, a frequent cause of the "hearing aid that does not work"; this is why the audiologist checks the ear canal before fitting or taking impressions.
+
+@urgencias-sintomas|est|oido-nariz-y-garganta/higiene-del-oido-lo-que-conviene-y-lo-que-no/|Urgente (ORL en horas)
+Q: Hombre de 45 años que, al limpiarse el oído con un bastoncillo, nota un dolor intenso seguido de vértigo e hipoacusia en ese lado. ¿Cuál es la actitud correcta?
+= Valoración urgente por ORL en horas
+- Gotas ablandadoras y revisión en una semana
+- Irrigación del conducto en atención primaria
+- Observación y audiometría programada en un mes
+X: Una lesión por bastoncillo con vértigo, hipoacusia o dolor intenso puede afectar a la cadena de huesecillos o al oído interno y se valora en horas; irrigar estaría contraindicado ante una posible perforación.
+q: A 45-year-old man cleaning his ear with a cotton bud feels severe pain followed by vertigo and hearing loss on that side. What is the correct approach?
+= Urgent ENT assessment within hours
+- Softening drops and review in a week
+- Ear irrigation in primary care
+- Watchful waiting and a scheduled audiogram in a month
+x: A cotton-bud injury with vertigo, hearing loss or severe pain may involve the ossicular chain or inner ear and must be assessed within hours; irrigation would be contraindicated given a possible perforation.
+
+@urgencias-sintomas|est|sintomas/sangrado-por-la-nariz/|inclina la cabeza hacia delante
+Q: ¿Cuál es la primera medida recomendada ante un sangrado nasal anterior en casa?
+= Sentarse, inclinar la cabeza hacia delante y apretar la parte blanda de la nariz 10-15 minutos
+- Tumbarse, echar la cabeza hacia atrás y aplicar frío en la nuca
+- Introducir un algodón en la fosa y soltarlo cada minuto para comprobar
+- Sonarse con fuerza para expulsar los coágulos y luego apretar el hueso nasal
+X: La cabeza hacia delante evita tragar sangre y la presión continua sobre las alas, sin soltar, permite que se forme el coágulo; echar la cabeza hacia atrás es un mito que provoca náuseas y vómitos.
+q: What is the first recommended measure for an anterior nosebleed at home?
+= Sit down, lean the head forward and pinch the soft part of the nose for 10-15 minutes
+- Lie down, tilt the head back and apply cold to the nape of the neck
+- Insert cotton wool into the nostril and release it every minute to check
+- Blow the nose hard to expel clots and then press on the nasal bone
+x: Leaning forward avoids swallowing blood, and continuous pressure on the alae without letting go allows a clot to form; tilting the head back is a myth that causes nausea and vomiting.
+
+@urgencias-sintomas|est|sintomas/sangrado-por-la-nariz/|no biopsiar fuera del hospital
+Q: Chico de 15 años con epistaxis intensas de repetición y obstrucción nasal de un solo lado. ¿Qué diagnóstico debe sospecharse y qué no debe hacerse?
+= Angiofibroma nasofaríngeo juvenil; no biopsiar fuera del hospital
+- Traumatismo digital; cauterizar ambos lados del tabique en la misma sesión
+- Telangiectasia hemorrágica hereditaria; suspender cualquier lavado nasal
+- Rinitis alérgica; iniciar corticoide nasal sin explorar
+X: Un adolescente varón con sangrados intensos y nariz tapada de un lado orienta a angiofibroma, que se estudia con imagen y por vía rápida o preferente en ORL; biopsiarlo en consulta puede causar una hemorragia grave.
+q: A 15-year-old boy has recurrent heavy nosebleeds and unilateral nasal obstruction. Which diagnosis should be suspected and what must not be done?
+= Juvenile nasopharyngeal angiofibroma; do not biopsy outside hospital
+- Digital trauma; cauterise both sides of the septum in the same session
+- Hereditary haemorrhagic telangiectasia; stop all nasal irrigation
+- Allergic rhinitis; start a nasal steroid without examination
+x: An adolescent boy with heavy bleeding and one-sided nasal blockage suggests angiofibroma, which is investigated with imaging and urgent or fast-track ENT referral; biopsy in clinic can cause severe haemorrhage.
+
+@urgencias-sintomas|est|sintomas/sangrado-por-la-nariz/|empiece por las medidas locales
+Q: Mujer de 78 años anticoagulada con apixabán consulta por una epistaxis anterior que no compromete su vida. Según la guía AAO-HNS de 2020, ¿qué se recomienda?
+= Empezar por medidas locales (presión, vasoconstrictor, cauterización o taponamiento)
+- Suspender el anticoagulante de inmediato antes de cualquier medida
+- Revertir la anticoagulación de forma sistemática en urgencias
+- Bajar la tensión arterial de forma brusca como primera medida
+X: Ante una epistaxis que no pone en riesgo la vida en un paciente anticoagulado, la guía aconseja medidas locales antes de transfundir, revertir o retirar el fármaco, porque su retirada tiene riesgo trombótico.
+q: A 78-year-old woman on apixaban presents with a non-life-threatening anterior nosebleed. According to the 2020 AAO-HNS guideline, what is recommended?
+= Start with local measures (pressure, vasoconstrictor, cautery or packing)
+- Stop the anticoagulant immediately before any other measure
+- Routinely reverse anticoagulation in the emergency department
+- Lower blood pressure abruptly as the first measure
+x: For a non-life-threatening nosebleed in an anticoagulated patient, the guideline advises local measures before transfusing, reversing or withdrawing the drug, because stopping it carries thrombotic risk.
+
+@oido|est|enfermedades/otitis-media-aguda/|Observación o antibiótico diferido
+Q: Niña de 3 años, previamente sana, con otalgia leve unilateral de 24 horas, fiebre de 38 °C y tímpano abombado. Según NICE y el consenso español de 2023, ¿qué manejo es adecuado además de la analgesia?
+= Observación vigilada o antibiótico diferido
+- Amoxicilina-clavulánico inmediato durante 10 días
+- Corticoide oral y descongestionante nasal
+- Derivación urgente a ORL para miringotomía
+X: En mayores de 2 años con cuadro leve (dolor leve, menos de 48 h, fiebre inferior a 39 °C) se puede observar o diferir el antibiótico; el antibiótico inmediato se reserva para menores de 6 meses, casos graves, bilaterales en menores de 2 años u otorrea.
+q: A previously healthy 3-year-old girl has mild unilateral earache for 24 hours, a temperature of 38 °C and a bulging eardrum. According to NICE and the 2023 Spanish consensus, what management is appropriate in addition to analgesia?
+= Watchful waiting or a delayed antibiotic prescription
+- Immediate co-amoxiclav for 10 days
+- Oral steroids and a nasal decongestant
+- Urgent ENT referral for myringotomy
+x: In children over 2 with mild illness (mild pain, under 48 h, temperature below 39 °C) observation or delayed antibiotics are acceptable; immediate antibiotics are reserved for under-6-month-olds, severe cases, bilateral disease under 2 years or otorrhoea.
+
+@oido|est|enfermedades/otitis-media-aguda/|Abombamiento moderado o intenso
+Q: ¿Qué hallazgo otoscópico permite un diagnóstico seguro de otitis media aguda?
+= Abombamiento moderado o intenso del tímpano
+- Enrojecimiento aislado del tímpano en un niño que llora
+- Nivel hidroaéreo sin dolor ni fiebre
+- Tímpano retraído con disminución del reflejo luminoso
+X: El diagnóstico seguro exige abombamiento moderado o intenso u otorrea reciente; el tímpano solo enrojecido no basta (el llanto y la fiebre lo enrojecen) y el líquido sin síntomas agudos corresponde a otitis media con derrame.
+q: Which otoscopic finding allows a definite diagnosis of acute otitis media?
+= Moderate or severe bulging of the eardrum
+- Isolated redness of the eardrum in a crying child
+- An air-fluid level without pain or fever
+- A retracted eardrum with a reduced light reflex
+x: A definite diagnosis requires moderate or severe bulging or new otorrhoea; a merely red eardrum is not enough (crying and fever redden it), and fluid without acute symptoms is otitis media with effusion.
+
+@oido|aud|enfermedades/otitis-media-aguda/|Normal a ORL y audiometría
+Q: Niño de 4 años que, tras una otitis media aguda, mantiene derrame en el oído medio durante más de 3 meses y presenta retraso del lenguaje. ¿Qué se recomienda?
+= Derivación normal a ORL y estudio audiométrico
+- Nueva tanda de antibiótico y alta si mejora el dolor
+- Profilaxis antibiótica continua durante el invierno
+- Esperar sin pruebas hasta los 6 años
+X: El derrame persistente más de 3 meses, sobre todo con retraso del lenguaje, requiere derivación a ORL y audiometría; la profilaxis antibiótica continua ya no se recomienda por las resistencias.
+q: A 4-year-old boy has had middle ear effusion for more than 3 months after acute otitis media and shows delayed speech. What is recommended?
+= Routine ENT referral and audiometric assessment
+- Another course of antibiotics and discharge if the pain improves
+- Continuous antibiotic prophylaxis through the winter
+- Wait without testing until age 6
+x: Effusion persisting more than 3 months, especially with speech delay, warrants ENT referral and audiometry; continuous antibiotic prophylaxis is no longer recommended because of resistance.
+
+@oido|est|enfermedades/hipoacusia-autoinmune-del-oido-interno/|tratamiento de primera línea
+Q: ¿Cuál es el tratamiento de primera línea de la enfermedad autoinmune del oído interno?
+= Corticoides sistémicos a dosis altas, cuanto antes
+- Metotrexato en monoterapia desde el diagnóstico
+- Etanercept por vía subcutánea
+- Audífonos sin tratamiento farmacológico
+X: Los corticoides sistémicos a dosis altas con descenso progresivo son la primera línea; el metotrexato no fue mejor que placebo para mantener la audición en el ensayo de Harris (2003) y el etanercept no mostró beneficio.
+q: What is the first-line treatment for autoimmune inner ear disease?
+= High-dose systemic corticosteroids, as early as possible
+- Methotrexate monotherapy from diagnosis
+- Subcutaneous etanercept
+- Hearing aids without drug treatment
+x: High-dose systemic steroids with a gradual taper are first line; methotrexate was no better than placebo at maintaining hearing in Harris's trial (2003) and etanercept showed no benefit.
+
+@oido|est|enfermedades/hipoacusia-autoinmune-del-oido-interno/|sospecha de síndrome de Cogan
+Q: Mujer de 32 años con hipoacusia neurosensorial que empeora en semanas, vértigo y un ojo rojo muy doloroso. ¿Qué sospecha y qué actitud son correctas?
+= Síndrome de Cogan; derivación urgente a ORL y oftalmología
+- Enfermedad de Ménière; dieta pobre en sal y revisión en meses
+- Presbiacusia precoz; adaptación de audífonos
+- Conjuntivitis vírica con otitis serosa; tratamiento sintomático
+X: La pérdida auditiva con ojo rojo doloroso (queratitis intersticial) sugiere un síndrome de Cogan, forma secundaria de enfermedad autoinmune del oído interno que requiere valoración urgente por ORL y oftalmología.
+q: A 32-year-old woman has sensorineural hearing loss worsening over weeks, vertigo and a very painful red eye. What is the suspected diagnosis and correct action?
+= Cogan syndrome; urgent referral to ENT and ophthalmology
+- Ménière's disease; low-salt diet and review in months
+- Early presbycusis; hearing aid fitting
+- Viral conjunctivitis with serous otitis; symptomatic treatment
+x: Hearing loss with a painful red eye (interstitial keratitis) suggests Cogan syndrome, a secondary form of autoimmune inner ear disease that needs urgent ENT and ophthalmology assessment.
+
+@oido|aud|enfermedades/hipoacusia-autoinmune-del-oido-interno/|15 dB o más
+Q: En el seguimiento con audiometrías tonales seriadas de una sospecha de enfermedad autoinmune del oído interno, ¿qué cambio se considera un empeoramiento significativo?
+= 15 dB o más en una frecuencia, o 10 dB en dos frecuencias consecutivas
+- 5 dB en una sola frecuencia aguda
+- Cualquier descenso de la discriminación inferior al 5 %
+- 30 dB en tres frecuencias consecutivas exclusivamente
+X: Lo característico es documentar el empeoramiento entre controles (15 dB o más en una frecuencia o 10 dB en dos consecutivas); la logoaudiometría complementa como indicador sensible de la evolución.
+q: When following suspected autoimmune inner ear disease with serial pure-tone audiometry, which change counts as significant worsening?
+= 15 dB or more at one frequency, or 10 dB at two consecutive frequencies
+- 5 dB at a single high frequency
+- Any drop in speech discrimination under 5 %
+- 30 dB at three consecutive frequencies only
+x: The hallmark is documenting deterioration between tests (15 dB or more at one frequency or 10 dB at two consecutive ones); speech audiometry adds a sensitive marker of progression.
+
+@oido|est|enfermedades/cancer-de-oido-y-del-hueso-temporal/|vía rápida de sospecha
+Q: Hombre de 68 años con otorrea sanguinolenta unilateral desde hace 6 semanas pese a varias tandas de gotas, dolor nocturno intenso y un pólipo friable en el conducto. ¿Qué debe hacer el médico de familia?
+= Derivar a ORL por vía rápida de sospecha de cáncer para biopsia
+- Prolongar las gotas antibióticas otro mes
+- Extirpar el pólipo en consulta y no enviarlo a analizar
+- Pautar corticoides orales y revisar en tres meses
+X: Una otorrea u otalgia unilateral de más de 3-4 semanas sin respuesta, con sangre o pólipo, obliga a descartar un carcinoma (o una otitis externa maligna); encadenar gotas durante meses sin biopsiar es el error típico.
+q: A 68-year-old man has had blood-stained unilateral otorrhoea for 6 weeks despite several courses of drops, severe night pain and a friable polyp in the ear canal. What should the GP do?
+= Refer to ENT via the suspected cancer fast-track pathway for biopsy
+- Extend the antibiotic drops for another month
+- Remove the polyp in clinic without sending it for analysis
+- Prescribe oral steroids and review in three months
+x: Unilateral otorrhoea or otalgia lasting over 3-4 weeks without response, with blood or a polyp, requires exclusion of carcinoma (or malignant otitis externa); chaining drops for months without biopsy is the classic mistake.
+
+@oido|est|enfermedades/cancer-de-oido-y-del-hueso-temporal/|sistema de Pittsburgh
+Q: En el sistema de Pittsburgh modificado para el carcinoma epidermoide del conducto auditivo, ¿qué estadio T corresponde a un tumor con parálisis facial?
+= T4
+- T1
+- T2
+- T3
+X: La parálisis facial clasifica el tumor como T4, igual que la erosión de cóclea, canal carotídeo o duramadre; T3 implica erosión de todo el espesor del conducto óseo o afectación del oído medio o la mastoides.
+q: In the modified Pittsburgh staging system for squamous cell carcinoma of the ear canal, which T stage applies to a tumour causing facial palsy?
+= T4
+- T1
+- T2
+- T3
+x: Facial palsy classifies the tumour as T4, as does erosion of the cochlea, carotid canal or dura; T3 means full-thickness erosion of the bony canal or involvement of the middle ear or mastoid.
+
+@nariz|est|enfermedades/anosmia-e-hiposmia/|rosa, limón, eucalipto y clavo
+Q: Mujer de 45 años que perdió el olfato tras un catarro hace 6 semanas; la endoscopia nasal es normal y no hay obstrucción. ¿Qué tratamiento es de primera línea?
+= Entrenamiento olfativo con varios olores intensos dos veces al día durante al menos 12 semanas
+- Ciclos repetidos de corticoides orales cada mes
+- Vitamina A intranasal de forma rutinaria
+- Inhalar vinagre o lejía para estimular el olfato
+X: En la pérdida posvírica el documento de posición europeo de 2023 recomienda el entrenamiento olfativo (clásicamente rosa, limón, eucalipto y clavo); los irritantes estimulan el trigémino, no el olfato, y los tratamientos en estudio no tienen evidencia suficiente.
+q: A 45-year-old woman lost her sense of smell after a cold 6 weeks ago; nasal endoscopy is normal and there is no obstruction. What is first-line treatment?
+= Olfactory training with several strong odours twice daily for at least 12 weeks
+- Repeated monthly courses of oral steroids
+- Routine intranasal vitamin A
+- Sniffing vinegar or bleach to stimulate smell
+x: For post-viral loss the 2023 European position paper recommends olfactory training (classically rose, lemon, eucalyptus and clove); irritants stimulate the trigeminal nerve, not smell, and treatments under study lack sufficient evidence.
+
+@nariz|est|enfermedades/anosmia-e-hiposmia/|suma TDI
+Q: ¿Qué miden los Sniffin' Sticks, una de las pruebas psicofísicas de olfato?
+= Umbral, discriminación e identificación de olores, que se suman en la puntuación TDI
+- Solo la identificación de 40 olores para rascar y oler
+- La respuesta cerebral al olor mediante potenciales evocados
+- El flujo aéreo nasal y la resistencia de cada fosa
+X: Los Sniffin' Sticks miden umbral (T), discriminación (D) e identificación (I) y se resumen en la suma TDI; el UPSIT mide solo identificación con 40 olores y los potenciales evocados se usan en investigación y casos médico-legales.
+q: What do Sniffin' Sticks, one of the psychophysical smell tests, measure?
+= Odour threshold, discrimination and identification, added together as the TDI score
+- Only identification of 40 scratch-and-sniff odours
+- The brain response to odour using evoked potentials
+- Nasal airflow and the resistance of each nasal cavity
+x: Sniffin' Sticks measure threshold (T), discrimination (D) and identification (I), summarised as the TDI score; the UPSIT measures only identification with 40 odours, and evoked potentials are used in research and medico-legal cases.
+
+@nariz|est|enfermedades/anosmia-e-hiposmia/|Vía rápida de sospecha
+Q: Hombre de 62 años con pérdida de olfato de un solo lado, obstrucción nasal y sangrados ocasionales por esa fosa. ¿Qué actitud es la adecuada?
+= Derivación por vía rápida de sospecha de cáncer
+- Entrenamiento olfativo y revisión en 6 meses
+- Corticoide intranasal y derivación normal si no mejora en un año
+- Tranquilizar: es una presbiosmia propia de la edad
+X: La pérdida olfativa unilateral con obstrucción, sangrado o masa es una señal de alarma (posible tumor nasosinusal) y requiere vía rápida; la presbiosmia es lenta, progresiva y bilateral.
+q: A 62-year-old man has one-sided loss of smell, nasal obstruction and occasional bleeding from that side. What is the appropriate action?
+= Referral via the suspected cancer fast-track pathway
+- Olfactory training and review in 6 months
+- Intranasal steroid and routine referral if no improvement in a year
+- Reassure: it is age-related presbyosmia
+x: Unilateral smell loss with obstruction, bleeding or a mass is a red flag (possible sinonasal tumour) and needs fast-track referral; presbyosmia is slow, progressive and bilateral.
+
+@garganta-voz|est|enfermedades/absceso-periamigdalino/|Urgente, el mismo día
+Q: Varón de 22 años con odinofagia intensa izquierda desde hace 4 días, fiebre, voz «de patata caliente», trismo y úvula desviada a la derecha. ¿Qué debe hacer su médico de atención primaria?
+= Derivarlo de forma urgente, el mismo día, a ORL de guardia
+- Pautar antibiótico oral y revisar en una semana
+- Puncionar el abombamiento en el centro de salud
+- Pedir un test rápido de estreptococo y esperar al resultado del cultivo
+X: Dolor unilateral, trismo, voz apagada y úvula desviada sugieren un absceso periamigdalino; NICE NG84 recomienda derivar de inmediato y no se aconseja puncionarlo fuera de un entorno con ORL ni tratar solo con antibiótico en casa si hay pus.
+q: A 22-year-old man has had severe left-sided odynophagia for 4 days, fever, a "hot potato" voice, trismus and a uvula deviated to the right. What should his GP do?
+= Refer him urgently, the same day, to the on-call ENT team
+- Prescribe oral antibiotics and review in a week
+- Aspirate the swelling at the health centre
+- Request a rapid strep test and wait for the culture result
+x: Unilateral pain, trismus, a muffled voice and a deviated uvula suggest peritonsillar abscess; NICE NG84 recommends immediate referral, and aspiration outside an ENT setting or home treatment with antibiotics alone when pus is present is not advised.
+
+@garganta-voz|est|enfermedades/absceso-periamigdalino/|la mayoría no recidiva
+Q: Tras un primer absceso periamigdalino en un adulto sin antecedentes de anginas de repetición, ¿cuál es la recomendación habitual?
+= Vigilancia, porque la mayoría no recidiva
+- Amigdalectomía «en frío» sistemática a las 4-12 semanas
+- Amigdalectomía «en caliente» inmediata en todos los casos
+- Profilaxis antibiótica mensual durante un año
+X: Tras un primer absceso sin amigdalitis recurrente se recomienda vigilancia; la amigdalectomía diferida se considera ante abscesos recurrentes o cuando se asocian anginas de repetición.
+q: After a first peritonsillar abscess in an adult with no history of recurrent tonsillitis, what is the usual recommendation?
+= Observation, because most do not recur
+- Routine interval tonsillectomy at 4-12 weeks
+- Immediate "hot" tonsillectomy in every case
+- Monthly antibiotic prophylaxis for a year
+x: After a first abscess without recurrent tonsillitis, observation is advised; interval tonsillectomy is considered for recurrent abscesses or when there is a history of recurrent tonsillitis.
+
+@garganta-voz|est|enfermedades/absceso-periamigdalino/|síndrome de Lemierre
+Q: ¿Qué complicación rara se asocia especialmente a Fusobacterium necrophorum en adolescentes y adultos jóvenes con infección faringoamigdalar?
+= Síndrome de Lemierre, con tromboflebitis séptica de la vena yugular interna
+- Síndrome de Ramsay Hunt con parálisis facial
+- Síndrome PFAPA con fiebre periódica
+- Angina de Ludwig de origen dentario
+X: F. necrophorum causa anginas y abscesos y, rara vez, el síndrome de Lemierre: tromboflebitis séptica de la yugular interna con émbolos sépticos pulmonares; la angina de Ludwig tiene origen dentario.
+q: Which rare complication is particularly associated with Fusobacterium necrophorum in adolescents and young adults with pharyngotonsillar infection?
+= Lemierre syndrome, with septic thrombophlebitis of the internal jugular vein
+- Ramsay Hunt syndrome with facial palsy
+- PFAPA syndrome with periodic fever
+- Ludwig's angina of dental origin
+x: F. necrophorum causes sore throats and abscesses and, rarely, Lemierre syndrome: septic thrombophlebitis of the internal jugular vein with septic pulmonary emboli; Ludwig's angina is of dental origin.
+
+@garganta-voz|est|enfermedades/leucoplasia-y-displasia-laringea/|únicamente la biopsia dice
+Q: En la laringoscopia de un fumador se observa una placa blanca adherida en una cuerda vocal. ¿Qué afirmación es correcta?
+= Leucoplasia es solo una descripción clínica; únicamente la biopsia indica qué lesión es
+- Una leucoplasia equivale siempre a un carcinoma in situ
+- La luz de banda estrecha permite evitar la biopsia
+- Si no duele, puede vigilarse sin biopsia de forma indefinida
+X: La leucoplasia describe un aspecto: puede ser queratosis sin displasia, displasia de bajo o alto grado o carcinoma invasivo; la endoscopia de imagen realzada mejora la detección pero no sustituye a la biopsia.
+q: Laryngoscopy in a smoker shows an adherent white plaque on one vocal fold. Which statement is correct?
+= Leukoplakia is only a clinical description; only biopsy shows what the lesion is
+- Leukoplakia always equals carcinoma in situ
+- Narrow-band imaging makes biopsy unnecessary
+- If painless, it can be watched indefinitely without biopsy
+x: Leukoplakia describes an appearance: it may be keratosis without dysplasia, low- or high-grade dysplasia or invasive carcinoma; enhanced endoscopic imaging improves detection but does not replace biopsy.
+
+@garganta-voz|est|enfermedades/leucoplasia-y-displasia-laringea/|Vía rápida de sospecha
+Q: Hombre de 58 años, fumador de 30 paquetes-año, con ronquera de 5 semanas sin otros síntomas. ¿Cuál es la prioridad de derivación adecuada?
+= Vía rápida de sospecha de cáncer para ver la laringe
+- Derivación normal si persiste a los 6 meses
+- Tratamiento empírico con inhibidores de la bomba de protones y no derivar
+- Reposo vocal y antibiótico durante 10 días
+X: La ronquera de más de 3-4 semanas en fumador, exfumador o mayor de 45 años requiere vía rápida; no debe atribuirse al tabaco o al catarro sin ver la laringe.
+q: A 58-year-old man with a 30 pack-year smoking history has had hoarseness for 5 weeks without other symptoms. What is the appropriate referral priority?
+= Suspected cancer fast-track referral to examine the larynx
+- Routine referral if it persists at 6 months
+- Empirical proton pump inhibitors without referral
+- Voice rest and antibiotics for 10 days
+x: Hoarseness lasting more than 3-4 weeks in a smoker, ex-smoker or anyone over 45 requires fast-track referral; it must not be put down to smoking or a cold without examining the larynx.
+
+@garganta-voz|aud|enfermedades/leucoplasia-y-displasia-laringea/|zona rígida, sin onda
+Q: Durante una videolaringoestroboscopia de una leucoplasia de cuerda vocal, ¿qué hallazgo hace sospechar una invasión profunda?
+= Una zona rígida, sin onda mucosa, sobre la lesión
+- Una onda mucosa conservada sobre la placa
+- Vasos longitudinales finos en la superficie
+- Un cierre glótico completo con buena simetría
+X: Si la mucosa sigue vibrando sobre la lesión, la alteración suele ser superficial; una zona rígida sin onda sugiere invasión. Los vasos longitudinales son propios de lesiones benignas.
+q: During videolaryngostroboscopy of vocal fold leukoplakia, which finding suggests deep invasion?
+= A stiff area with no mucosal wave over the lesion
+- A preserved mucosal wave over the plaque
+- Fine longitudinal vessels on the surface
+- Complete glottic closure with good symmetry
+x: If the mucosa still vibrates over the lesion, the change is usually superficial; a stiff area without a wave suggests invasion. Longitudinal vessels are typical of benign lesions.
+
+@cabeza-cuello|est|enfermedades/cancer-de-orofaringe-y-virus-del-papiloma-humano/|sospechar metástasis quística
+Q: Hombre de 52 años, no fumador, con un bulto cervical lateral indoloro y quístico bajo el ángulo de la mandíbula desde hace 4 semanas. ¿Qué debe sospecharse?
+= Metástasis quística de un cáncer de orofaringe asociado al VPH
+- Quiste branquial benigno que solo requiere vigilancia
+- Adenitis reactiva que debe tratarse con antibióticos sucesivos
+- Lipoma cervical sin necesidad de estudio
+X: En mayores de 40 años, un «quiste» cervical lateral nuevo debe hacer sospechar una metástasis quística, típica del cáncer orofaríngeo por VPH, y derivarse por vía rápida; no deben encadenarse antibióticos.
+q: A 52-year-old non-smoking man has had a painless cystic lateral neck lump below the angle of the jaw for 4 weeks. What should be suspected?
+= A cystic metastasis from HPV-associated oropharyngeal cancer
+- A benign branchial cyst requiring only observation
+- Reactive lymphadenitis to be treated with successive antibiotics
+- A cervical lipoma needing no investigation
+x: Over the age of 40, a new lateral neck "cyst" should raise suspicion of a cystic metastasis, typical of HPV-related oropharyngeal cancer, and be referred via the fast-track pathway; antibiotic courses should not be chained.
+
+@cabeza-cuello|est|enfermedades/cancer-de-orofaringe-y-virus-del-papiloma-humano/|cisplatino sigue siendo el estándar
+Q: ¿Qué demostraron los ensayos RTOG 1016 y De-ESCALaTE en el cáncer de orofaringe VPH positivo?
+= Sustituir el cisplatino por cetuximab empeoró la supervivencia sin reducir la toxicidad global
+- El cetuximab fue tan eficaz como el cisplatino y menos tóxico
+- La radioterapia exclusiva superó a la quimiorradioterapia
+- La cirugía transoral eliminó la necesidad de vaciamiento cervical
+X: Ambos ensayos mostraron peor supervivencia con cetuximab; el cisplatino sigue siendo el estándar en quien lo tolera, y fuera de ensayos la desintensificación no es todavía el estándar.
+q: What did the RTOG 1016 and De-ESCALaTE trials show in HPV-positive oropharyngeal cancer?
+= Replacing cisplatin with cetuximab worsened survival without reducing overall toxicity
+- Cetuximab was as effective as cisplatin and less toxic
+- Radiotherapy alone outperformed chemoradiotherapy
+- Transoral surgery removed the need for neck dissection
+x: Both trials showed worse survival with cetuximab; cisplatin remains the standard for those who tolerate it, and outside trials de-intensification is not yet standard practice.
+
+@cabeza-cuello|aud|enfermedades/cancer-de-orofaringe-y-virus-del-papiloma-humano/|antes, durante y después
+Q: En un paciente que va a recibir quimiorradioterapia por un cáncer de orofaringe, ¿cuándo se recomiendan los ejercicios de deglución con el logopeda?
+= Antes, durante y después del tratamiento, manteniendo la alimentación oral si es segura
+- Solo cuando aparezca disfagia grave tras terminar la radioterapia
+- Únicamente si se ha colocado una gastrostomía
+- Solo tras cirugía transoral, nunca con radioterapia
+X: Los ejercicios de deglución con el logopeda antes, durante y después del tratamiento, junto con seguir comiendo por boca cuando es seguro, ayudan a reducir la disfagia a largo plazo.
+q: In a patient about to receive chemoradiotherapy for oropharyngeal cancer, when are swallowing exercises with the speech and language therapist recommended?
+= Before, during and after treatment, continuing oral intake when safe
+- Only once severe dysphagia appears after radiotherapy ends
+- Only if a gastrostomy has been placed
+- Only after transoral surgery, never with radiotherapy
+x: Swallowing exercises with the speech and language therapist before, during and after treatment, together with continuing to eat by mouth when safe, help reduce long-term dysphagia.
+
+@urgencias-sintomas|est|urgencias/pila-de-boton-y-imanes-en-ninos/|mayor de 12 meses
+Q: Niña de 2 años que hace una hora pudo tragar una pila de botón de un mando; está asintomática y traga bien. ¿Qué deben hacer los padres?
+= Ir de inmediato al hospital y darle miel por el camino, sin retrasar el traslado
+- Provocarle el vómito para expulsar la pila
+- Esperar en casa y acudir solo si aparecen síntomas
+- Darle de comer pan para que la pila baje al estómago
+X: La miel puede darse si el niño es mayor de 12 meses, la ingestión ocurrió en las últimas 12 horas y traga bien; recubre la pila y frena la lesión, pero no sustituye la extracción urgente. No hay que provocar el vómito ni esperar a los síntomas.
+q: A 2-year-old girl may have swallowed a button battery from a remote control an hour ago; she is asymptomatic and swallowing normally. What should her parents do?
+= Go to hospital immediately and give honey on the way, without delaying transfer
+- Make her vomit to expel the battery
+- Wait at home and attend only if symptoms appear
+- Give her bread to push the battery into the stomach
+x: Honey may be given if the child is over 12 months old, ingestion was within 12 hours and she swallows well; it coats the battery and slows injury but does not replace urgent removal. Vomiting must not be induced nor symptoms awaited.
+
+@urgencias-sintomas|est|urgencias/pila-de-boton-y-imanes-en-ninos/|doble contorno
+Q: ¿Qué signo radiológico permite distinguir una pila de botón de una moneda en la proyección frontal?
+= El doble contorno o «halo»
+- Una densidad homogénea sin bordes
+- La ausencia de sombra metálica
+- Un nivel hidroaéreo en el esófago
+X: La pila de botón muestra un doble contorno o halo en la proyección frontal y un escalón en la lateral; la radiografía también localiza la pila y cuenta los imanes.
+q: Which radiological sign distinguishes a button battery from a coin on the frontal view?
+= The double contour or "halo"
+- A homogeneous density without edges
+- The absence of a metallic shadow
+- An air-fluid level in the oesophagus
+x: A button battery shows a double contour or halo on the frontal view and a step-off on the lateral view; the X-ray also locates the battery and counts magnets.
+
+@urgencias-sintomas|est|urgencias/pila-de-boton-y-imanes-en-ninos/|aunque no tenga síntomas
+Q: Niño de 6 años que ha tragado dos pequeños imanes de neodimio en momentos distintos de la tarde y está asintomático. ¿Cuál es la actitud correcta?
+= Acudir a urgencias hospitalarias de inmediato aunque no tenga síntomas
+- Vigilar las heces en casa durante una semana
+- Pedir una radiografía programada en su centro de salud
+- Darle un laxante y acudir solo si hay dolor abdominal
+X: Dos o más imanes, o un imán y un objeto metálico, pueden atraerse a través de asas intestinales y causar necrosis o perforación con pocos síntomas iniciales; requieren urgencias inmediatas.
+q: A 6-year-old boy swallowed two small neodymium magnets at different times during the afternoon and is asymptomatic. What is the correct approach?
+= Attend hospital emergency services immediately even without symptoms
+- Monitor his stools at home for a week
+- Arrange a scheduled X-ray at his health centre
+- Give a laxative and attend only if abdominal pain develops
+x: Two or more magnets, or a magnet plus a metal object, can attract across bowel loops and cause necrosis or perforation with few early symptoms; they require immediate emergency care.
+
+@audiologia|aud|audiologia/perdida-auditiva-unilateral/|no restaura la audición binaural
+Q: ¿Qué limitación tiene un sistema CROS en una persona con sordera unilateral?
+= Lleva el sonido al oído sano pero no restaura la audición binaural ni la localización
+- Requiere siempre cirugía para colocar un vibrador en el hueso
+- Solo funciona si el nervio coclear del oído sordo está intacto
+- Devuelve la audición al oído sordo, pero empeora el acúfeno
+X: El CROS capta con un micrófono en el oído sordo y envía el sonido al oído sano; no requiere cirugía, pero no restaura la audición binaural. La única opción que devuelve audición al oído sordo es el implante coclear.
+q: What is a limitation of a CROS system in a person with single-sided deafness?
+= It routes sound to the good ear but does not restore binaural hearing or localisation
+- It always requires surgery to place a bone vibrator
+- It only works if the cochlear nerve of the deaf ear is intact
+- It restores hearing to the deaf ear but worsens tinnitus
+x: A CROS picks up sound with a microphone on the deaf side and sends it to the good ear; it needs no surgery but does not restore binaural hearing. The only option that restores hearing to the deaf ear is a cochlear implant.
+
+@audiologia|aud|audiologia/perdida-auditiva-unilateral/|Weber se lateraliza al oído
+Q: Mujer de 50 años que nota desde hace 2 días el oído derecho tapado y oye peor por él; la otoscopia es normal. ¿Qué resultado del Weber orienta a una sordera neurosensorial derecha?
+= Lateralización al oído izquierdo (sano)
+- Lateralización al oído derecho (afectado)
+- Weber centrado sin lateralización
+- Rinne negativo en el oído derecho
+X: En una pérdida neurosensorial unilateral el Weber se lateraliza al oído sano, y en una de transmisión, al enfermo; esta exploración evita confundir una sordera súbita con un «oído taponado» y obliga a derivar en horas o uno o dos días.
+q: A 50-year-old woman has felt her right ear blocked with reduced hearing for 2 days; otoscopy is normal. Which Weber result suggests right sensorineural hearing loss?
+= Lateralisation to the left (healthy) ear
+- Lateralisation to the right (affected) ear
+- A central Weber without lateralisation
+- A negative Rinne in the right ear
+x: In unilateral sensorineural loss the Weber lateralises to the healthy ear, and in conductive loss to the affected ear; this test avoids mistaking sudden deafness for a "blocked ear" and prompts referral within hours or one to two days.
+
+@audiologia|aud|audiologia/perdida-auditiva-unilateral/|valora además el nervio coclear
+Q: Niño de 3 años con sordera unilateral profunda congénita cuya familia pregunta por un implante coclear. ¿Qué prueba es clave antes de plantearlo?
+= Resonancia magnética para valorar el nervio coclear
+- Timpanometría para descartar otitis media con derrame
+- Otoemisiones acústicas del oído sano
+- TC de senos paranasales
+X: En la sordera unilateral profunda congénita es frecuente la hipoplasia o ausencia del nervio coclear, y sin nervio funcional el implante no es una opción; la RM valora el nervio antes de indicarlo.
+q: A 3-year-old boy has congenital profound single-sided deafness and his family asks about a cochlear implant. Which test is key before considering it?
+= MRI to assess the cochlear nerve
+- Tympanometry to exclude otitis media with effusion
+- Otoacoustic emissions of the healthy ear
+- CT of the paranasal sinuses
+x: Hypoplasia or absence of the cochlear nerve is common in congenital profound single-sided deafness, and without a functioning nerve an implant is not an option; MRI assesses the nerve before it is offered.
+
+@pruebas-tratamientos-farmacos|est|pruebas/protocolo-hints/|sospechoso de origen central
+Q: Hombre de 66 años, hipertenso, con vértigo continuo de 10 horas, vómitos y nistagmo. En el HINTS, el impulso cefálico es normal hacia ambos lados. ¿Cómo debe interpretarse?
+= Sospechoso de origen central: posible ictus, urgencias hospitalarias con RM con difusión
+- Tranquilizador: confirma una neuritis vestibular
+- Indica un VPPB y debe hacerse una maniobra de Epley
+- Carece de valor y basta con una TC craneal sin contraste
+X: En el síndrome vestibular agudo, un impulso anormal es lo esperable en la neuritis; un impulso normal en ambos lados con vértigo intenso y nistagmo sugiere origen central. La TC sin contraste apenas detecta el infarto de fosa posterior en las primeras horas.
+q: A 66-year-old hypertensive man has had continuous vertigo for 10 hours, vomiting and nystagmus. On HINTS, the head impulse test is normal to both sides. How should this be interpreted?
+= Suspicious of a central cause: possible stroke, hospital emergency care with diffusion MRI
+- Reassuring: it confirms vestibular neuritis
+- It indicates BPPV and an Epley manoeuvre should be performed
+- It has no value and a non-contrast head CT is sufficient
+x: In acute vestibular syndrome an abnormal head impulse is expected in neuritis; a normal impulse on both sides with severe vertigo and nystagmus suggests a central cause. Non-contrast CT barely detects posterior fossa infarction in the first hours.
+
+@pruebas-tratamientos-farmacos|est|pruebas/protocolo-hints/|arteria cerebelosa anteroinferior
+Q: ¿Por qué el HINTS plus añade una prueba de audición a pie de camilla?
+= Porque una hipoacusia nueva puede deberse a un infarto de la arteria cerebelosa anteroinferior
+- Porque la hipoacusia confirma siempre un origen periférico
+- Porque sustituye a la valoración de la marcha
+- Porque permite diferenciar el VPPB del canal horizontal
+X: La AICA irriga también el oído interno; su infarto puede dar hipoacusia nueva e incluso un impulso cefálico anormal que engaña, por lo que una hipoacusia nueva no garantiza un origen periférico.
+q: Why does HINTS plus add a bedside hearing test?
+= Because new hearing loss may be due to an anterior inferior cerebellar artery infarct
+- Because hearing loss always confirms a peripheral cause
+- Because it replaces assessment of gait
+- Because it distinguishes horizontal canal BPPV
+x: The AICA also supplies the inner ear; its infarction can cause new hearing loss and even a misleading abnormal head impulse, so new hearing loss does not guarantee a peripheral cause.
+
+@pruebas-tratamientos-farmacos|aud|pruebas/protocolo-hints/|Persistencia de inestabilidad semanas después
+Q: Mujer de 45 años diagnosticada de neuritis vestibular con HINTS periférico que, semanas después, sigue con inestabilidad al caminar y al girar la cabeza. ¿Qué se recomienda?
+= Rehabilitación vestibular y valoración por ORL u otoneurología
+- Prolongar los sedantes vestibulares de forma indefinida
+- Reposo absoluto en cama hasta que desaparezca la inestabilidad
+- Repetir la maniobra de Dix-Hallpike cada semana
+X: La inestabilidad persistente semanas después de una neuritis se trata con rehabilitación vestibular; los sedantes vestibulares no deben prolongarse más de unos días porque retrasan la compensación.
+q: A 45-year-old woman diagnosed with vestibular neuritis with a peripheral HINTS remains unsteady when walking and turning her head weeks later. What is recommended?
+= Vestibular rehabilitation and assessment by ENT or otoneurology
+- Continue vestibular sedatives indefinitely
+- Strict bed rest until the unsteadiness resolves
+- Repeat the Dix-Hallpike manoeuvre every week
+x: Persistent unsteadiness weeks after neuritis is treated with vestibular rehabilitation; vestibular sedatives should not be continued beyond a few days because they delay compensation.
+
+@pruebas-tratamientos-farmacos|est|pruebas/imagen-en-el-cancer-de-cabeza-y-cuello-tc-rm-y-pet-tc/|a las 12 semanas
+Q: Según el ensayo PET-NECK, ¿cuándo se recomienda la PET-TC de control tras la quimiorradioterapia de un cáncer de cabeza y cuello con ganglios N2-N3?
+= A las 12 semanas, operando el cuello solo si la respuesta es incompleta o dudosa
+- A la semana de terminar, para detectar precozmente restos tumorales
+- No se recomienda; debe hacerse siempre vaciamiento cervical programado
+- A los 2 años, solo si aparecen síntomas
+X: PET-NECK mostró supervivencia similar con muchos menos vaciamientos; se hace hacia las 12 semanas porque antes la inflamación por radioterapia da falsos positivos.
+q: According to the PET-NECK trial, when is follow-up PET-CT recommended after chemoradiotherapy for head and neck cancer with N2-N3 nodes?
+= At 12 weeks, operating on the neck only if the response is incomplete or equivocal
+- One week after finishing, to detect residual tumour early
+- It is not recommended; planned neck dissection should always be done
+- At 2 years, only if symptoms appear
+x: PET-NECK showed similar survival with far fewer neck dissections; it is done at about 12 weeks because radiotherapy-related inflammation causes false positives earlier.
+
+@pruebas-tratamientos-farmacos|est|pruebas/imagen-en-el-cancer-de-cabeza-y-cuello-tc-rm-y-pet-tc/|antes de las biopsias dirigidas
+Q: Mujer de 59 años con una adenopatía cervical cuya punción muestra metástasis de carcinoma epidermoide, sin tumor primario visible en la exploración. ¿En qué momento debe hacerse la PET-TC?
+= Antes de las biopsias dirigidas, la panendoscopia o la amigdalectomía diagnóstica
+- Después de la amigdalectomía diagnóstica, para confirmar el resultado
+- Solo si la biopsia abierta del ganglio no es concluyente
+- Tras completar la radioterapia empírica del cuello
+X: En el cáncer de origen desconocido la PET-TC debe preceder a las biopsias y a la amigdalectomía porque la inflamación que causan da falsos positivos; tampoco debe hacerse una biopsia abierta del ganglio antes de la valoración por ORL.
+q: A 59-year-old woman has a neck node whose aspirate shows metastatic squamous cell carcinoma, with no primary tumour visible on examination. When should PET-CT be performed?
+= Before targeted biopsies, panendoscopy or diagnostic tonsillectomy
+- After diagnostic tonsillectomy, to confirm the result
+- Only if open biopsy of the node is inconclusive
+- After completing empirical neck radiotherapy
+x: In cancer of unknown primary, PET-CT should precede biopsies and tonsillectomy because the inflammation they cause produces false positives; open biopsy of the node before ENT assessment should also be avoided.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/amigdalectomia/|Vigilancia activa
+Q: Niño de 8 años con 4 episodios de faringoamigdalitis documentados en el último año y ninguno de los factores modificadores de la AAO-HNS. ¿Qué se recomienda según los criterios de Paradise?
+= Vigilancia activa y registro de los episodios
+- Amigdalectomía programada de forma preferente
+- Amigdalectomía parcial para reducir el dolor
+- Profilaxis antibiótica continua durante un año
+X: Puede proponerse la amigdalectomía con 7 o más episodios en un año, 5 o más al año en 2 años o 3 o más al año en 3 años; por debajo de esas cifras se recomienda vigilancia activa.
+q: An 8-year-old boy has had 4 documented episodes of tonsillopharyngitis in the past year and none of the AAO-HNS modifying factors. What do the Paradise criteria recommend?
+= Watchful waiting and recording of episodes
+- Planned tonsillectomy as a priority
+- Partial tonsillectomy to reduce pain
+- Continuous antibiotic prophylaxis for a year
+x: Tonsillectomy may be offered with 7 or more episodes in one year, 5 or more per year for 2 years, or 3 or more per year for 3 years; below these thresholds watchful waiting is recommended.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/amigdalectomia/|contraindican la codeína
+Q: ¿Qué analgesia está contraindicada en un niño de 7 años tras una amigdalectomía por apnea obstructiva del sueño?
+= Codeína
+- Paracetamol pautado
+- Ibuprofeno pautado
+- Combinación de paracetamol e ibuprofeno
+X: La EMA y la AEMPS contraindican la codeína en menores de 12 años y en menores de 18 operados de amígdalas o vegetaciones por apnea, por riesgo de depresión respiratoria; el ibuprofeno no ha demostrado aumentar las hemorragias que requieren reintervención.
+q: Which analgesic is contraindicated in a 7-year-old after tonsillectomy for obstructive sleep apnoea?
+= Codeine
+- Regular paracetamol
+- Regular ibuprofen
+- Combined paracetamol and ibuprofen
+x: The EMA and the Spanish medicines agency contraindicate codeine in children under 12 and in under-18s operated on for apnoea, because of the risk of respiratory depression; ibuprofen has not been shown to increase bleeding requiring return to theatre.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/amigdalectomia/|Urgencias el mismo día
+Q: Niña de 6 años en el séptimo día tras una amigdalectomía escupe varias veces saliva con sangre, aunque parece encontrarse bien. ¿Qué deben hacer los padres?
+= Acudir a urgencias el mismo día, porque puede anunciar una hemorragia secundaria mayor
+- Esperar en casa a ver si para y consultar si sigue al día siguiente
+- Darle helado y líquidos fríos como único tratamiento
+- Considerarlo normal, ya que las placas blancas del lecho sangran siempre
+X: La hemorragia secundaria es típica entre los días 5 y 10; cualquier sangrado, aunque sean escupitajos con sangre, obliga a acudir a urgencias. Las placas de fibrina son normales, pero el sangrado no.
+q: A 6-year-old girl on the seventh day after tonsillectomy spits blood-stained saliva several times, although she seems well. What should her parents do?
+= Attend the emergency department the same day, as it may herald a major secondary haemorrhage
+- Wait at home to see if it stops and seek advice if it continues tomorrow
+- Give ice cream and cold drinks as the only treatment
+- Consider it normal, as the white patches in the tonsil bed always bleed
+x: Secondary haemorrhage typically occurs between days 5 and 10; any bleeding, even blood-stained spit, requires emergency attendance. Fibrin patches are normal, but bleeding is not.
+
+@pruebas-tratamientos-farmacos|est|farmacos/antibioticos-en-las-infecciones-orl/|sin confirmación microbiológica
+Q: ¿Qué recomiendan el consenso español de pediatría y las recomendaciones para adultos en la faringoamigdalitis aguda?
+= No tratar sin confirmación microbiológica y usar penicilina V como primera elección
+- Tratar con azitromicina tres días a todo paciente con exudado
+- Tratar con amoxicilina-clavulánico a todos los pacientes con fiebre
+- No usar nunca antibiótico, ni siquiera con test rápido positivo
+X: En España se aconseja confirmar el estreptococo con test rápido o cultivo y tratar con penicilina V (amoxicilina como alternativa); la azitromicina en una faringitis estreptocócica sin alergia es menos eficaz y favorece resistencias.
+q: What do the Spanish paediatric consensus and adult recommendations advise for acute tonsillopharyngitis?
+= Do not treat without microbiological confirmation, and use penicillin V as first choice
+- Treat every patient with exudate with three days of azithromycin
+- Treat all febrile patients with co-amoxiclav
+- Never use antibiotics, even with a positive rapid test
+x: In Spain, streptococcal confirmation by rapid test or culture is advised, with penicillin V as treatment (amoxicillin as an alternative); azithromycin for strep throat without allergy is less effective and promotes resistance.
+
+@pruebas-tratamientos-farmacos|est|farmacos/antibioticos-en-las-infecciones-orl/|Evitar betalactámicos
+Q: Hombre de 25 años con amigdalitis estreptocócica confirmada que refiere urticaria y angioedema en la primera hora tras tomar amoxicilina hace años. ¿Qué actitud es correcta?
+= Evitar betalactámicos, usar un macrólido o clindamicina y derivar a Alergología
+- Prescribir cefadroxilo, porque la alergia cruzada es baja
+- Prescribir amoxicilina, ya que más del 90 % tolera la penicilina
+- Prescribir ciprofloxacino por boca como primera opción
+X: Una reacción inmediata (urticaria en la primera hora, angioedema, broncoespasmo o anafilaxia) obliga a evitar betalactámicos; la cefalosporina con cadena lateral distinta se reserva para erupciones tardías no graves.
+q: A 25-year-old man with confirmed streptococcal tonsillitis reports urticaria and angioedema within an hour of taking amoxicillin years ago. What is the correct approach?
+= Avoid beta-lactams, use a macrolide or clindamycin and refer to Allergy
+- Prescribe cefadroxil, because cross-allergy is low
+- Prescribe amoxicillin, since over 90 % tolerate penicillin
+- Prescribe oral ciprofloxacin as first choice
+x: An immediate reaction (urticaria within an hour, angioedema, bronchospasm or anaphylaxis) means beta-lactams must be avoided; a cephalosporin with a different side chain is reserved for non-severe delayed rashes.
+
+@guias-historia|est|guias/guias-de-vertigo-posicional-y-criterios-de-la-barany-society/|trata en la misma visita
+Q: Mujer de 62 años con crisis de vértigo de segundos al girarse en la cama. En el Dix-Hallpike derecho aparece, tras una breve latencia, un nistagmo torsional y vertical hacia arriba de menos de un minuto. ¿Qué indica la guía AAO-HNS?
+= VPPB del canal posterior derecho; maniobra de reposicionamiento en la misma visita
+- Neuritis vestibular; corticoides y sedantes durante semanas
+- VPPB del canal horizontal; RM cerebral antes de tratar
+- Vértigo central; derivación urgente sin maniobras
+X: El nistagmo torsional y vertical hacia arriba, breve y con latencia, es típico del canal posterior; se diagnostica en la camilla y se trata con Epley o Semont en la misma visita, sin imagen ni sedantes.
+q: A 62-year-old woman has seconds-long vertigo when turning in bed. On right Dix-Hallpike, after a short latency, there is torsional and upbeating nystagmus lasting under a minute. What does the AAO-HNS guideline indicate?
+= Right posterior canal BPPV; repositioning manoeuvre at the same visit
+- Vestibular neuritis; steroids and sedatives for weeks
+- Horizontal canal BPPV; brain MRI before treatment
+- Central vertigo; urgent referral without manoeuvres
+x: Brief torsional upbeating nystagmus with latency is typical of the posterior canal; it is diagnosed on the couch and treated with an Epley or Semont manoeuvre at the same visit, without imaging or sedatives.
+
+@guias-historia|est|guias/guias-de-vertigo-posicional-y-criterios-de-la-barany-society/|No imponer restricciones posturales
+Q: Tras una maniobra de Epley eficaz, ¿qué recomienda la guía de la AAO-HNS de 2017?
+= No imponer restricciones posturales tras la maniobra
+- Dormir semisentado y con collarín durante una semana
+- Tomar sedantes vestibulares durante un mes
+- Pedir una TC craneal para confirmar la curación
+X: La AAO-HNS desaconseja expresamente las restricciones posturales, que no aportan beneficio, y también los sedantes vestibulares y las pruebas de imagen en el VPPB típico; recomienda revalorar en un mes.
+q: After a successful Epley manoeuvre, what does the 2017 AAO-HNS guideline recommend?
+= Do not impose postural restrictions after the manoeuvre
+- Sleep propped up with a cervical collar for a week
+- Take vestibular sedatives for a month
+- Request a head CT to confirm the cure
+x: The AAO-HNS expressly advises against postural restrictions, which bring no benefit, as well as vestibular sedatives and imaging in typical BPPV; it recommends reassessment at one month.
+
+@guias-historia|est|personajes/georg-von-bekesy/|onda viajera
+Q: ¿Por qué descubrimiento recibió Georg von Békésy el Premio Nobel de Fisiología o Medicina de 1961?
+= La onda viajera de la membrana basilar, con un máximo distinto según la frecuencia
+- La contracción de las células ciliadas externas
+- Las otoemisiones acústicas
+- La prueba calórica y el nistagmo vestibular
+X: Békésy observó en cócleas humanas una onda que viaja de la base al vértice, con máximo cerca de la base para los agudos; la electromotilidad de las células ciliadas externas la demostró Brownell (1985) y las otoemisiones las registró Kemp (1978).
+q: For which discovery did Georg von Békésy receive the 1961 Nobel Prize in Physiology or Medicine?
+= The travelling wave on the basilar membrane, peaking at a different place for each frequency
+- The contraction of outer hair cells
+- Otoacoustic emissions
+- Caloric testing and vestibular nystagmus
+x: Békésy observed in human cochleae a wave travelling from base to apex, peaking near the base for high frequencies; outer hair cell electromotility was shown by Brownell (1985) and otoacoustic emissions recorded by Kemp (1978).
+
+@guias-historia|aud|personajes/georg-von-bekesy/|tipos I a V
+Q: En la audiometría de Békésy (1947), ¿cómo se obtiene el umbral y para qué sirvió la clasificación de Jerger?
+= El paciente pulsa un botón mientras oye el tono; Jerger clasificó los trazados en tipos I a V para orientar lesiones cocleares o retrococleares
+- El audiólogo presenta cada tono y anota la respuesta; Jerger clasificó las curvas timpanométricas
+- Se registran potenciales del tronco cerebral; Jerger graduó la hipoacusia en leve a profunda
+- Se miden otoemisiones automáticas; Jerger estableció el cribado neonatal
+X: Fue la primera audiometría automática: un motor sube y baja la intensidad mientras el paciente pulsa o suelta el botón. Los tipos I a V de Jerger (1960) ayudaron a sospechar lesiones cocleares, retrococleares o simulación.
+q: In Békésy audiometry (1947), how is the threshold obtained, and what was Jerger's classification used for?
+= The patient presses a button while hearing the tone; Jerger classified tracings into types I to V to suggest cochlear or retrocochlear lesions
+- The audiologist presents each tone and records the response; Jerger classified tympanometric curves
+- Brainstem potentials are recorded; Jerger graded hearing loss from mild to profound
+- Automated otoacoustic emissions are measured; Jerger established newborn screening
+x: It was the first automated audiometry: a motor raises and lowers intensity as the patient presses or releases the button. Jerger's types I to V (1960) helped suggest cochlear or retrocochlear lesions or malingering.
+
+@guias-historia|est|historia/historia-de-la-otorrinolaringologia/|Nace la laringoscopia indirecta
+Q: ¿Qué hito se atribuye a Manuel García en 1854?
+= Ver su propia glotis con un espejo, origen de la laringoscopia indirecta
+- Realizar la primera laringectomía total por cáncer
+- Extraer un hueso de un bronquio con un tubo rígido
+- Describir el vértigo de origen en el oído interno
+X: El cantante y profesor de canto Manuel García vio sus cuerdas vocales con un espejo de dentista y luz solar; la primera laringectomía fue de Billroth (1873) y la primera broncoscopia, de Killian (1897).
+q: Which milestone is attributed to Manuel García in 1854?
+= Seeing his own glottis with a mirror, the origin of indirect laryngoscopy
+- Performing the first total laryngectomy for cancer
+- Removing a bone from a bronchus with a rigid tube
+- Describing vertigo arising in the inner ear
+x: The singer and singing teacher Manuel García saw his vocal folds using a dental mirror and sunlight; the first laryngectomy was Billroth's (1873) and the first bronchoscopy Killian's (1897).
+
+@guias-historia|est|historia/historia-de-la-otorrinolaringologia/|Primer Nobel para un otólogo
+Q: Robert Bárány recibió en 1914 el primer Nobel concedido a un otólogo. ¿Qué había estudiado?
+= El vestíbulo y el nistagmo provocado por agua caliente o fría en el oído
+- La mecánica de la cóclea y la onda viajera
+- La fenestración como tratamiento de la otosclerosis
+- El implante coclear multicanal
+X: Bárány explicó la prueba calórica y la fisiología vestibular; la onda viajera valió el Nobel a Békésy en 1961 y la fenestración la popularizó Lempert en 1938.
+q: Robert Bárány received the first Nobel Prize awarded to an otologist in 1914. What had he studied?
+= The vestibular system and nystagmus induced by warm or cold water in the ear
+- Cochlear mechanics and the travelling wave
+- Fenestration as a treatment for otosclerosis
+- The multichannel cochlear implant
+x: Bárány explained caloric testing and vestibular physiology; the travelling wave earned Békésy the Nobel in 1961, and fenestration was popularised by Lempert in 1938.
+
+@guias-historia|est|preguntas-frecuentes/hacen-falta-antibioticos-para-la-otitis/|Líquido sin infección
+Q: ¿En cuál de estos tipos de otitis no está indicado el antibiótico?
+= Otitis media con derrame sin dolor ni fiebre
+- Mastoiditis aguda
+- Otitis media aguda en un lactante de 4 meses
+- Otitis media aguda con fiebre de 39,5 °C y dolor intenso
+X: La otitis media con derrame es líquido sin infección detrás del tímpano y no se trata con antibiótico; se vigila y, si persiste con hipoacusia, se valoran tubos. La mastoiditis requiere antibiótico urgente.
+q: In which of these types of otitis are antibiotics not indicated?
+= Otitis media with effusion without pain or fever
+- Acute mastoiditis
+- Acute otitis media in a 4-month-old infant
+- Acute otitis media with a temperature of 39.5 °C and severe pain
+x: Otitis media with effusion is fluid without infection behind the eardrum and is not treated with antibiotics; it is monitored and, if it persists with hearing loss, grommets are considered. Mastoiditis needs urgent antibiotics.
+
+@guias-historia|est|preguntas-frecuentes/hacen-falta-antibioticos-para-la-otitis/|6-23 meses con otitis bilateral
+Q: Lactante de 18 meses con otitis media aguda bilateral, fiebre de 38,2 °C y buen estado general. ¿Cuál es la recomendación habitual de las guías?
+= Antibiótico inmediato, además de la analgesia
+- Observación 48-72 horas con analgésicos
+- Gotas óticas antibióticas sin tratamiento oral
+- Descongestionante y antihistamínico
+X: Entre los 6 y los 23 meses, la otitis bilateral o con supuración se trata con antibiótico inmediato (amoxicilina de primera elección); la observación se reserva para la unilateral leve a esa edad o los cuadros leves desde los 2 años.
+q: An 18-month-old infant has bilateral acute otitis media, a temperature of 38.2 °C and is otherwise well. What do guidelines usually recommend?
+= Immediate antibiotics, in addition to analgesia
+- Observation for 48-72 hours with analgesics
+- Antibiotic ear drops without oral treatment
+- A decongestant and an antihistamine
+x: Between 6 and 23 months, bilateral otitis or otitis with discharge is treated with immediate antibiotics (amoxicillin first choice); observation is reserved for mild unilateral disease at that age or mild cases from age 2.

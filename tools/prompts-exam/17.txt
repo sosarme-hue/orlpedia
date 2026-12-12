@@ -1,0 +1,28 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 5 de Orlpedia (parte 1 de 4). Lee primero /home/user/orlpedia/tools/prompt-exam-orl.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/orlpedia/tools/exam/out/lote5/q1.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/oido-nariz-y-garganta/17-tabaco-alcohol-y-cancer-de-cabeza-y-cuello.md  → ref `oido-nariz-y-garganta/tabaco-alcohol-y-cancer-de-cabeza-y-cuello/`  → cat `urgencias-sintomas`  (Tabaco, alcohol y cáncer de cabeza y cuello)
+- src/es/sintomas/15-dolor-de-garganta.md  → ref `sintomas/dolor-de-garganta/`  → cat `urgencias-sintomas`  (Dolor de garganta)
+- src/es/enfermedades/11-colesteatoma.md  → ref `enfermedades/colesteatoma/`  → cat `oido`  (Colesteatoma)
+- src/es/enfermedades/31-neuritis-vestibular.md  → ref `enfermedades/neuritis-vestibular/`  → cat `equilibrio`  (Neuritis vestibular)
+- src/es/enfermedades/51-rinitis-medicamentosa.md  → ref `enfermedades/rinitis-medicamentosa/`  → cat `nariz`  (Rinitis medicamentosa)
+- src/es/enfermedades/71-telangiectasia-hemorragica-hereditaria.md  → ref `enfermedades/telangiectasia-hemorragica-hereditaria/`  → cat `nariz`  (Telangiectasia hemorrágica hereditaria)
+- src/es/enfermedades/91-sindrome-pfapa.md  → ref `enfermedades/sindrome-pfapa/`  → cat `garganta-voz`  (Síndrome PFAPA)
+- src/es/enfermedades/111-disfuncion-cricofaringea.md  → ref `enfermedades/disfuncion-cricofaringea/`  → cat `garganta-voz`  (Disfunción cricofaríngea)
+- src/es/enfermedades/131-cancer-de-cabeza-y-cuello-de-origen-desconocido.md  → ref `enfermedades/cancer-de-cabeza-y-cuello-de-origen-desconocido/`  → cat `cabeza-cuello`  (Cáncer de cabeza y cuello de origen desconocido)
+- src/es/urgencias/10-hematoma-septal.md  → ref `urgencias/hematoma-septal/`  → cat `urgencias-sintomas`  (Hematoma septal)
+- src/es/audiologia/15-terapia-sonora-y-tratamiento-de-los-acufenos.md  → ref `audiologia/terapia-sonora-y-tratamiento-de-los-acufenos/`  → cat `audiologia`  (Terapia sonora y tratamiento de los acúfenos)
+- src/es/pruebas/14-posturografia.md  → ref `pruebas/posturografia/`  → cat `pruebas-tratamientos-farmacos`  (Posturografía)
+- src/es/tratamientos/04-mastoidectomia.md  → ref `tratamientos/mastoidectomia/`  → cat `pruebas-tratamientos-farmacos`  (Mastoidectomía)
+- src/es/tratamientos/24-inyeccion-de-toxina-botulinica-en-orl.md  → ref `tratamientos/inyeccion-de-toxina-botulinica-en-orl/`  → cat `pruebas-tratamientos-farmacos`  (Inyección de toxina botulínica en ORL)
+- src/es/farmacos/06-antileucotrienos.md  → ref `farmacos/antileucotrienos/`  → cat `pruebas-tratamientos-farmacos`  (Antileucotrienos)
+- src/es/guias/10-guias-de-disfonia-y-ronquera.md  → ref `guias/guias-de-disfonia-y-ronquera/`  → cat `guias-historia`  (Guías de disfonía y ronquera)
+- src/es/historia/05-historia-del-implante-coclear.md  → ref `historia/historia-del-implante-coclear/`  → cat `guias-historia`  (Historia del implante coclear)
+- src/es/personajes/13-john-shea.md  → ref `personajes/john-shea/`  → cat `guias-historia`  (John Shea)
+- src/es/preguntas-frecuentes/09-cuando-preocuparse-por-una-ronquera.md  → ref `preguntas-frecuentes/cuando-preocuparse-por-una-ronquera/`  → cat `guias-historia`  (¿Cuándo preocuparse por una ronquera?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de audiología y logopedia (nivel `aud`, con la cat indicada para la ficha): audiometría, audífonos e implantes, cribado auditivo, rehabilitación vestibular, voz, deglución y logopedia, detección y criterios de derivación, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/orlpedia && python3 tools/examenes/parse.py tools/exam/out/lote5 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

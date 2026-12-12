@@ -1,0 +1,28 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 3 de Orlpedia (parte 3 de 4). Lee primero /home/user/orlpedia/tools/prompt-exam-orl.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/orlpedia/tools/exam/out/lote3/q3.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/oido-nariz-y-garganta/11-el-nervio-facial.md  → ref `oido-nariz-y-garganta/el-nervio-facial/`  → cat `urgencias-sintomas`  (El nervio facial)
+- src/es/sintomas/09-nariz-tapada.md  → ref `sintomas/nariz-tapada/`  → cat `urgencias-sintomas`  (Nariz tapada)
+- src/es/enfermedades/05-exostosis-y-osteomas-del-conducto-auditivo.md  → ref `enfermedades/exostosis-y-osteomas-del-conducto-auditivo/`  → cat `oido`  (Exostosis y osteomas del conducto auditivo)
+- src/es/enfermedades/25-hiperacusia-y-misofonia.md  → ref `enfermedades/hiperacusia-y-misofonia/`  → cat `oido`  (Hiperacusia y misofonía)
+- src/es/enfermedades/45-sindrome-de-ramsay-hunt.md  → ref `enfermedades/sindrome-de-ramsay-hunt/`  → cat `equilibrio`  (Síndrome de Ramsay Hunt)
+- src/es/enfermedades/65-mucocele-de-los-senos-paranasales.md  → ref `enfermedades/mucocele-de-los-senos-paranasales/`  → cat `nariz`  (Mucocele de los senos paranasales)
+- src/es/enfermedades/85-amigdalitis-recurrente.md  → ref `enfermedades/amigdalitis-recurrente/`  → cat `garganta-voz`  (Amigdalitis recurrente)
+- src/es/enfermedades/105-presbifonia.md  → ref `enfermedades/presbifonia/`  → cat `garganta-voz`  (Presbifonía)
+- src/es/enfermedades/125-masa-cervical-en-el-adulto.md  → ref `enfermedades/masa-cervical-en-el-adulto/`  → cat `cabeza-cuello`  (Masa cervical en el adulto)
+- src/es/urgencias/04-cuerpo-extrano-en-la-nariz.md  → ref `urgencias/cuerpo-extrano-en-la-nariz/`  → cat `urgencias-sintomas`  (Cuerpo extraño en la nariz)
+- src/es/audiologia/09-implante-coclear-en-ninos.md  → ref `audiologia/implante-coclear-en-ninos/`  → cat `audiologia`  (Implante coclear en niños)
+- src/es/pruebas/08-audiometria-infantil.md  → ref `pruebas/audiometria-infantil/`  → cat `pruebas-tratamientos-farmacos`  (Audiometría infantil)
+- src/es/pruebas/28-tc-de-senos-paranasales.md  → ref `pruebas/tc-de-senos-paranasales/`  → cat `pruebas-tratamientos-farmacos`  (TC de senos paranasales)
+- src/es/tratamientos/18-entrenamiento-olfativo.md  → ref `tratamientos/entrenamiento-olfativo/`  → cat `pruebas-tratamientos-farmacos`  (Entrenamiento olfativo)
+- src/es/tratamientos/38-sialendoscopia.md  → ref `tratamientos/sialendoscopia/`  → cat `pruebas-tratamientos-farmacos`  (Sialendoscopia)
+- src/es/guias/04-aria-rinitis-alergica.md  → ref `guias/aria-rinitis-alergica/`  → cat `guias-historia`  (ARIA: rinitis alérgica)
+- src/es/novedades/11-implante-vestibular.md  → ref `novedades/implante-vestibular/`  → cat `guias-historia`  (Implante vestibular)
+- src/es/personajes/07-alfonso-corti.md  → ref `personajes/alfonso-corti/`  → cat `guias-historia`  (Alfonso Corti)
+- src/es/preguntas-frecuentes/03-tienen-cura-los-acufenos.md  → ref `preguntas-frecuentes/tienen-cura-los-acufenos/`  → cat `guias-historia`  (¿Tienen cura los acúfenos?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de audiología y logopedia (nivel `aud`, con la cat indicada para la ficha): audiometría, audífonos e implantes, cribado auditivo, rehabilitación vestibular, voz, deglución y logopedia, detección y criterios de derivación, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/orlpedia && python3 tools/examenes/parse.py tools/exam/out/lote3 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.
