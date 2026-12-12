@@ -2,7 +2,7 @@
 title: Septoplastia
 desc: Cirugía que endereza el tabique nasal para mejorar la respiración por la nariz. Indicaciones, cómo se hace, qué dicen los ensayos NAIROS y de Van Egmond, riesgos, recuperación, alternativas y cuándo conviene operar y cuándo no.
 img: tratam-septoplastia
-img_alt: Esquema de un corte de la nariz con el tabique nasal desviado y corregido
+img_alt: Férulas nasales flexibles de septoplastia junto a una escala de medida
 img_pie: La septoplastia recoloca o retira las partes torcidas del tabique para abrir el paso del aire.
 health: si
 grupo: Nariz y senos

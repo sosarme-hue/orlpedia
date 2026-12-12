@@ -2,7 +2,7 @@
 title: Guías de vértigo posicional y criterios de la Bárány Society
 desc: Criterios diagnósticos del VPPB de la Bárány Society (2015), guía de la AAO-HNS (2017), consenso de la SEORL-CCC (2018) y GRACE-3 (2023): Dix-Hallpike, prueba de giro en decúbito, maniobras de Epley y Lempert, qué no hacer y cuándo derivar.
 img: guias-guias-de-vertigo-posicional-
-img_alt: Profesional sanitario sujetando la cabeza de una persona tumbada en una camilla
+img_alt: Lámina histórica del Gray: laberinto membranoso derecho extraído de su envoltura ósea
 img_pie: La maniobra de Dix-Hallpike confirma el vértigo posicional del canal posterior y guía el tratamiento.
 health: si
 grupo: Guías y sociedades

@@ -2,7 +2,7 @@
 title: Cirugía de la apnea del sueño y estimulación del hipogloso
 desc: Cuando la CPAP no se tolera o hay una obstrucción corregible, la cirugía de nariz, paladar, lengua o mandíbula y el estimulador del nervio hipogloso son alternativas. Quién es candidato, somnoendoscopia, eficacia real según los ensayos, riesgos y alternativas.
 img: tratam-cirugia-de-la-apnea-del-sue
-img_alt: Esquema de la vía aérea superior durante el sueño con los puntos de colapso de paladar y lengua
+img_alt: Lámina histórica del Gray: nervio hipogloso, plexo cervical y sus ramas
 img_pie: La cirugía de la apnea busca ensanchar o estabilizar la vía aérea en el punto donde se colapsa durante el sueño.
 health: si
 grupo: Garganta, voz y vía aérea

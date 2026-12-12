@@ -2,7 +2,7 @@
 title: Cerebrospinal fluid rhinorrhoea
 desc: Clear fluid dripping from the nose that comes from around the brain through a defect in the skull base. Causes (head injury, surgery, spontaneous leaks linked to raised intracranial pressure), diagnosis with beta-2 transferrin, CT and MRI, meningitis risk and endoscopic repair.
 img: enferm-fistula-de-liquido-cefalorr
-img_alt: Illustration of the skull base and nasal cavity with a small bony defect in the roof of the nose
+img_alt: Historical Gray's Anatomy plate: base of the skull, inner surface
 img_pie: In a cerebrospinal fluid leak, a defect in the roof of the nose connects the space around the brain with the nasal cavity.
 health: si
 grupo: Advanced rhinology and skull base

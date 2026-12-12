@@ -2,7 +2,7 @@
 title: Perichondritis of the pinna
 desc: Infection of the layer that nourishes the ear cartilage, usually after a high ear piercing, injury or surgery. Pseudomonas is the main culprit. It spares the earlobe. Prompt, appropriate antibiotics are needed to prevent a deformed ear.
 img: enferm-pericondritis-del-pabellon-
-img_alt: Illustration of a red, swollen ear with the earlobe spared
+img_alt: Large, rounded male ear with clearly defined anatomy
 img_pie: In perichondritis the ear becomes red and swollen, but the earlobe, which has no cartilage, is usually spared.
 health: si
 grupo: Outer and middle ear

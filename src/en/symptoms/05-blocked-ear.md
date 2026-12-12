@@ -2,7 +2,7 @@
 title: Blocked ear
 desc: A blocked or full feeling in the ear is usually due to wax, trapped water, a cold or a Eustachian tube problem, but it can also be the first sign of sudden hearing loss, which needs treatment within hours. Causes, warning signs, tests and what to do.
 img: sintom-oido-taponado
-img_alt: Illustration of a person touching their ear with a look of discomfort
+img_alt: Flakes of dry earwax removed from the ear
 img_pie: A blocked feeling in the ear has very different causes, almost always harmless.
 health: si
 grupo: Ear and balance
@@ -12,7 +12,7 @@ rel: enfermedades/tapon-de-cerumen, enfermedades/disfuncion-de-la-trompa-de-eust
 
 - **What it may mean:** A blocked, full or "pressurised" feeling in the ear (in medical texts, **aural fullness**) appears when something stops sound or air moving normally through the outer or middle ear, but also when the inner ear is affected. It is a symptom, not a diagnosis.
 - **Most common causes:** [Earwax impaction](../../enfermedades/tapon-de-cerumen/), water trapped after bathing, [Eustachian tube dysfunction](../../enfermedades/disfuncion-de-la-trompa-de-eustaquio/) with colds and allergies, [otitis media with effusion](../../enfermedades/otitis-media-con-derrame/) ("glue ear") and [barotrauma](../../enfermedades/barotrauma-otico/) after flying or diving.
-- **Warning signs:** An ear that blocks **suddenly and hears much less**, with no visible wax, may be [sudden sensorineural hearing loss](../../enfermedades/hipoacusia-subita/), which should be assessed **within hours or a day or two**. The same applies to a blocked ear with severe vertigo, facial weakness, pain and discharge, or one that persists on one side in an adult.
+- **Warning signs:** An ear that blocks **suddenly and hears much less**, with no visible wax, may be [sudden sensorineural hearing loss](../../enfermedades/hipoacusia-subita/), which should be assessed **today**. The same applies to a blocked ear with severe vertigo, facial weakness, pain and discharge, or one that persists on one side in an adult.
 - **Who assesses it:** The GP or practice nurse (otoscopy and tuning forks), the ENT surgeon (endoscopy, tympanometry, audiometry and treatment) and, if a permanent hearing loss remains, the audiologist or hearing aid dispenser.
 
 ## What it is and how to describe it
@@ -55,7 +55,7 @@ There is also the opposite situation, the **patulous (abnormally open) Eustachia
 | **Acute otitis media** | Severe pain, fever, after a cold | Moderate; usually gets better on its own |
 | **Otitis externa** | Pain when the ear is touched, itching, swollen canal | Moderate; ear drops |
 | **Ear barotrauma** | After flying, diving or an explosion; pain; sometimes blood behind the eardrum | Mild to moderate; urgent if vertigo or deafness |
-| **Sudden sensorineural hearing loss** | One ear, onset over hours, no wax or infection; tinnitus; Weber lateralises to the good ear | **Urgent: within hours or a day or two** |
+| **Sudden sensorineural hearing loss** | One ear, onset over hours, no wax or infection; tinnitus; Weber lateralises to the good ear | **Urgent: today** |
 | **Ménière's disease** | Vertigo attacks of 20 min to 12 h with fullness, low-pitched tinnitus and fluctuating hearing | Chronic; soon referral |
 | **[Patulous Eustachian tube](../../enfermedades/trompa-de-eustaquio-abierta/)** | Autophony, hears own breathing; better lying down; weight loss | Harmless but troublesome |
 | **Superior semicircular canal dehiscence** | Hears own footsteps, heartbeat or eye movements; vertigo with loud sounds | Rare; ENT assessment |

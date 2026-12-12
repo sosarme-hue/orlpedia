@@ -2,7 +2,7 @@
 title: Nariz tapada
 desc: La nariz tapada (obstrucción o congestión nasal) suele deberse a un resfriado o a una rinitis, pero también al tabique, a los cornetes, a los pólipos o al abuso de descongestionantes. Causas, signos de alarma, qué explora el médico y cuándo derivar.
 img: sintom-nariz-tapada
-img_alt: Persona con sensación de nariz tapada que respira por la boca
+img_alt: Hombre sonándose la nariz con un pañuelo de papel
 img_pie: La obstrucción nasal es muy frecuente y casi siempre benigna, pero la que afecta a un solo lado y persiste merece una exploración.
 health: si
 grupo: Nariz

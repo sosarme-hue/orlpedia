@@ -2,7 +2,7 @@
 title: Hearing loss worldwide
 desc: More than 1.5 billion people live with some degree of hearing loss and about 430 million have disabling hearing loss, according to the WHO World Report on Hearing. Causes across the life course, inequalities, costs, what can be prevented and what WHO proposes.
 img: oido-n-la-perdida-auditiva-en-el-m
-img_alt: Stylised world map with an ear symbol and sound waves
+img_alt: Small, discreet hearing aid held between the fingers
 img_pie: Hearing loss affects one in five people worldwide, with wide inequalities in access to care.
 health: si
 grupo: Health and prevention

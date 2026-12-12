@@ -2,7 +2,7 @@
 title: Vocal fold polyps
 desc: Benign lesions, almost always on one vocal fold, that usually appear after vocal strain or a small bleed and are promoted by smoking and blood thinners. They cause persistent hoarseness and often need microsurgery, always combined with speech and language therapy.
 img: enferm-polipos-de-cuerdas-vocales
-img_alt: Illustration of the larynx with a rounded lesion on the edge of one vocal fold
+img_alt: Telangiectatic polyp on the left vocal cord seen during microlaryngoscopy
 img_pie: A polyp usually appears on one vocal fold and stops both folds from closing and vibrating normally.
 health: si
 grupo: Larynx and voice

@@ -2,7 +2,7 @@
 title: Disfonía
 desc: La disfonía es cualquier alteración de la voz (ronquera, voz débil, áspera o que se cansa). Casi un tercio de las personas la sufre alguna vez. Causas, cuándo hace falta mirar la laringe, logopedia, cirugía y por qué una ronquera de más de 3-4 semanas no debe esperar.
 img: enferm-disfonia
-img_alt: Ilustración de la laringe con las cuerdas vocales vistas desde arriba
+img_alt: Lámina histórica del Gray: vista laringoscópica del interior de la laringe
 img_pie: La voz nace de la vibración de las cuerdas vocales; cualquier alteración de su borde o de su movimiento cambia la voz.
 health: si
 grupo: Laringe y voz

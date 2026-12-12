@@ -2,7 +2,7 @@
 title: Preauricular sinuses and tags
 desc: A preauricular sinus is a tiny congenital opening in front of the ear, and a preauricular tag is a small lump of skin in the same area. Both are common and almost always harmless, but a sinus can become infected. When to watch, when to operate, and hearing and kidney checks.
 img: enferm-fistulas-y-apendices-preaur
-img_alt: Illustration of an ear with a small opening in front of the helix and a skin tag next to the tragus
+img_alt: Preauricular sinus in front of a right ear
 img_pie: Preauricular sinuses and tags are remnants of how the ear develops in the embryo.
 health: si
 grupo: Paediatric ear, facial nerve and tumours

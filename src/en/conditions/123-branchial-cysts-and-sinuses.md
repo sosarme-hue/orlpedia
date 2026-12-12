@@ -2,7 +2,7 @@
 title: Branchial cysts and sinuses
 desc: Branchial anomalies are remnants of the embryo's pharyngeal arches that form cysts, sinuses or fistulae on the side of the neck or near the ear. They are the second most common congenital neck mass. Types, diagnosis, surgery and why cancer must be ruled out in adults.
 img: enferm-quistes-y-fistulas-branquia
-img_alt: Side view illustration of the neck with a cyst in front of the sternocleidomastoid muscle
+img_alt: Diagram of the embryonic pharyngeal arches, redrawn from Gray's Anatomy
 img_pie: The most common branchial cyst appears on the side of the neck, in front of the sternocleidomastoid muscle.
 health: si
 grupo: Paediatric ENT

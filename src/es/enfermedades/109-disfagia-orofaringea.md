@@ -2,7 +2,7 @@
 title: Disfagia orofaríngea
 desc: La disfagia orofaríngea es la dificultad para formar el bolo y pasarlo de la boca al esófago sin que se vaya a la vía aérea. Es muy frecuente en personas mayores, tras un ictus y en enfermedades neurológicas, y causa desnutrición y neumonía. Síntomas, cribado, FEES, videofluoroscopia, texturas y rehabilitación.
 img: enferm-disfagia-orofaringea
-img_alt: Ilustración de perfil de la boca, la faringe y la laringe durante la deglución
+img_alt: Esquema del tubo digestivo con el esófago resaltado
 img_pie: En la fase orofaríngea, la laringe se eleva y se cierra para que el bolo pase al esófago y no a la vía aérea.
 health: si
 grupo: Deglución y vía aérea

@@ -2,7 +2,7 @@
 title: ENT, audiology, speech therapy and primary care: who does what
 desc: GP, paediatrician, nurse, ENT surgeon, audiologist and hearing aid dispenser, speech and language therapist, vestibular physiotherapist and others: what each does for ear, nose, throat, voice, balance and swallowing problems, how they work together and whom to see first.
 img: oido-n-otorrinolaringologia-audiol
-img_alt: Illustration of a team of health professionals around a diagram of the ear, nose and throat
+img_alt: Doctor with a stethoscope around the neck
 img_pie: Ear, nose and throat problems are best managed when each professional knows their role and when to refer.
 health: si
 grupo: Health and prevention
@@ -13,7 +13,7 @@ rel: audiologia/logopedia-que-hace-y-cuando, audiologia/audifonos-tipos-y-adapta
 - **What it is:** A guide to the professionals who look after the ear, nose, throat, voice, balance and swallowing. The **GP, paediatrician and nurse** are the front door and resolve most problems; the **ENT surgeon** (otolaryngologist) is the specialist doctor who diagnoses and treats medically and surgically; **audiologists** and **hearing aid dispensers** assess hearing and fit hearing aids; the **speech and language therapist** rehabilitates voice, speech, language and swallowing; and the **vestibular physiotherapist** rehabilitates balance.
 - **Why it matters:** ENT problems are among the most frequent reasons for consulting in primary care, and hearing loss affects more than 1.5 billion people worldwide (WHO, *World report on hearing*, 2021). Seeing the right professional saves time and avoids mistakes: a hearing aid should not be fitted without first ruling out a treatable cause, and persistent hoarseness needs the larynx examined, not just voice rest.
 - **What guidelines recommend:** WHO proposes **integrated, people-centred ear and hearing care**, built on primary care with task sharing between professionals. AAO-HNS, NICE and Spanish SEORL-CCC guidelines define what can be managed in primary care and what is referred, and how urgently.
-- **When to get help:** Start with your GP practice unless it is an emergency. Go to **A&E or call 112 in Europe, 999 in the UK, or your local emergency number** for difficulty breathing, stridor, drooling, a nosebleed that does not stop after 20 minutes of pressure, or vertigo with neurological symptoms. Seek care **within hours or a day or two** for sudden hearing loss in one ear or facial palsy.
+- **When to get help:** Start with your GP practice unless it is an emergency. Go to **A&E or call 112 in Europe, 999 in the UK, or your local emergency number** for difficulty breathing, stridor, drooling, a nosebleed that does not stop after 20 minutes of pressure, or vertigo with neurological symptoms. Seek care **today** for sudden hearing loss in one ear or facial palsy.
 
 ## The team at a glance
 

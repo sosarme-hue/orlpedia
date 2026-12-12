@@ -2,7 +2,7 @@
 title: Smell and taste
 desc: Smell detects thousands of molecules through about 400 types of receptor in the roof of the nose; taste only distinguishes five basic qualities. Together they create the flavour of food. How they work, how they are tested, why they fail and when to seek help.
 img: oido-n-el-olfato-y-el-gusto
-img_alt: Illustration of the olfactory mucosa in the roof of the nose and the taste papillae of the tongue
+img_alt: Anatomical illustration of the head showing the olfactory nerve
 img_pie: Odours reach the olfactory mucosa from the front when we breathe and from behind, via the mouth, when we eat.
 health: si
 grupo: How they work

@@ -2,7 +2,7 @@
 title: Parosmia y fantosmia
 desc: En la parosmia los olores conocidos huelen distinto, a menudo a podrido o a quemado; en la fantosmia se huele algo que no existe. Son frecuentes tras infecciones víricas como la COVID-19. Causas, pruebas, entrenamiento olfativo, consejos para comer y cuándo pensar en otra causa.
 img: enferm-parosmia-y-fantosmia
-img_alt: Ilustración de una persona que huele una taza de café con gesto de desagrado
+img_alt: Montón de granos de café tostado
 img_pie: En la parosmia alimentos cotidianos como el café o la cebolla pueden oler de forma desagradable.
 health: si
 grupo: Olfato, sangrado y traumatismos

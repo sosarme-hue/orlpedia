@@ -7,6 +7,7 @@ campo: Cirugía general, cirugía de cabeza y cuello, cirugía oncológica
 aporte: Realizó la primera laringectomía total por cáncer documentada (Viena, 1873)
 premio: —
 img: person-theodor-billroth-y-la-prime
+img_alt: Monumento a Theodor Billroth en Viena
 grupo: Personajes
 rel: tratamientos/laringectomia, historia/historia-de-la-laringectomia-y-la-voz-sin-laringe, enfermedades/cancer-de-laringe, audiologia/voz-tras-la-laringectomia, personajes/justo-alonso
 ---

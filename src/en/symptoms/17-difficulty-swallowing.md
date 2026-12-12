@@ -2,7 +2,7 @@
 title: Difficulty swallowing
 desc: Difficulty swallowing (dysphagia) can start in the mouth and throat or in the oesophagus. It is common in older people and after a stroke, and occasionally signals cancer. Types, causes, warning signs, tests, who assesses it and what to do in the meantime.
 img: sintom-dificultad-para-tragar
-img_alt: Diagram of the mouth, pharynx and oesophagus during swallowing
+img_alt: Glass tumbler filled with fresh water
 img_pie: Swallowing requires the mouth, pharynx, larynx and oesophagus to work together in under a second.
 health: si
 grupo: Throat, voice and neck

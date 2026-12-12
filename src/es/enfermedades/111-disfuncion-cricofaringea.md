@@ -2,7 +2,7 @@
 title: Disfunción cricofaríngea
 desc: La disfunción cricofaríngea es un fallo de apertura o de relajación del esfínter esofágico superior que dificulta el paso del bolo de la faringe al esófago. Causa disfagia alta, residuos y aspiración; una variante, la disfunción retrógrada, impide eructar. Diagnóstico, dilatación, toxina botulínica y miotomía.
 img: enferm-disfuncion-cricofaringea
-img_alt: Ilustración del cuello de perfil con el músculo cricofaríngeo resaltado en la unión entre la faringe y el esófago
+img_alt: Lámina histórica del Gray: músculos de la faringe vistos desde atrás, con vasos y nervios
 img_pie: El músculo cricofaríngeo forma el esfínter esofágico superior, que debe abrirse en cada deglución.
 health: si
 grupo: Deglución y vía aérea

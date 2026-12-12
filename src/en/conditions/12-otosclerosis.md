@@ -2,7 +2,7 @@
 title: Otosclerosis
 desc: A disease of the bone of the ear that fixes the stapes and causes progressive hearing loss, often in young adults and more in women. It runs in families. Audiometry, CT, hearing aids and stapes surgery (stapedotomy), with very good results in experienced hands.
 img: enferm-otosclerosis
-img_alt: Diagram of the middle ear with the stapes fixed to the oval window by abnormal bone
+img_alt: The stapes, the smallest bone of the human middle ear
 img_pie: In otosclerosis a focus of abnormal bone fixes the footplate of the stapes and stops it passing sound to the inner ear.
 health: si
 grupo: Outer and middle ear
@@ -137,7 +137,7 @@ A GP can **suspect it** from a good history (progressive loss, family history, y
 
 | Situation | Referral |
 |---|---|
-| **Sudden hearing loss** (with or without known otosclerosis) | **Urgent, within hours or a day or two**: it may be sudden sensorineural hearing loss |
+| **Sudden hearing loss** (with or without known otosclerosis) | **Urgent, today**: it may be sudden sensorineural hearing loss |
 | **Severe vertigo, sudden hearing loss or fever** in the days or weeks after stapes surgery | **Emergency (same day)** to the operating team or A&E |
 | Progressive conductive hearing loss with a normal eardrum | **Routine** to ENT (audiometry, tympanometry and discussion of options) |
 | Progressive mixed or sensorineural loss in someone with otosclerosis | Soon to ENT and audiology |
@@ -160,7 +160,7 @@ There is no known way to prevent otosclerosis. It does help to:
 
 Otosclerosis is **slowly progressive**. With hearing aids or surgery, the great majority of people keep **functional hearing** for decades. After stapedotomy, the improvement is usually stable in the long term, although bone conduction may gradually fall with age and cochlear disease. **Periodic audiograms** are advisable (for example every 1-2 years, or sooner if something changes). After surgery, flying is usually possible after a few weeks if the surgeon agrees; **scuba diving** is generally discouraged (see [flying, diving and your ears](../../oido-nariz-y-garganta/viajar-en-avion-bucear-y-oidos/)).
 
-**Warning signs**: after stapes surgery, go to **A&E straight away** if you develop **severe vertigo, vomiting or sudden hearing loss**. In anyone, **sudden hearing loss in one ear** should be assessed within hours or a day or two.
+**Warning signs**: after stapes surgery, go to **A&E straight away** if you develop **severe vertigo, vomiting or sudden hearing loss**. In anyone, **sudden hearing loss in one ear** should be assessed today.
 
 ## Myths and facts
 

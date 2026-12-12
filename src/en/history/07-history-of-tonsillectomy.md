@@ -2,7 +2,7 @@
 title: History of tonsillectomy
 desc: From Celsus and Albucasis to the guillotine, dissection and coblation: how tonsillectomy went from an operation done on almost every child to one reserved for strict indications based on clinical trials.
 img: histor-historia-de-la-amigdalectom
-img_alt: Historical illustration of surgical instruments for the tonsils
+img_alt: Antique tonsil guillotine in its velvet-lined case
 img_pie: The instruments used to remove the tonsils have changed greatly over two thousand years.
 grupo: History of ENT
 rel: tratamientos/amigdalectomia, enfermedades/amigdalitis-recurrente, guias/guias-de-faringoamigdalitis-y-amigdalectomia, urgencias/hemorragia-tras-amigdalectomia, enfermedades/apnea-obstructiva-del-sueno-infantil, preguntas-frecuentes/cuando-hay-que-operar-las-amigdalas

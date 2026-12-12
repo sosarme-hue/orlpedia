@@ -2,7 +2,7 @@
 title: Video head impulse test (vHIT)
 desc: The video head impulse test uses lightweight goggles with a high-speed camera to measure how each semicircular canal of the inner ear responds to sudden head turns. What it is for, how it is done, what gain and saccades mean, and how it differs from caloric testing.
 img: prueba-video-head-impulse-test
-img_alt: Person wearing lightweight camera goggles while a clinician turns their head by hand
+img_alt: Diagram of the vestibulo-ocular reflex during head rotation
 img_pie: In the video head impulse test, a high-speed camera records the eyes during small, quick head turns.
 health: si
 grupo: Balance

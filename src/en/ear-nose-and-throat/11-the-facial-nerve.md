@@ -2,7 +2,7 @@
 title: The facial nerve
 desc: The facial nerve moves the muscles of facial expression and also carries taste, tears and some of the saliva. Its long course through the bone of the ear explains why an ear infection, a blow or a virus can paralyse half the face. Anatomy, functions, causes of palsy, grading scales and treatment.
 img: oido-n-el-nervio-facial
-img_alt: Illustration of the course of the facial nerve from the brainstem, through the temporal bone, to its branches in the face
+img_alt: Historical Gray's Anatomy plate: diagram of the facial nerve and its connections
 img_pie: The facial nerve crosses the temporal bone in a narrow canal and leaves below the ear to divide into five branches across the face.
 health: si
 grupo: How they work

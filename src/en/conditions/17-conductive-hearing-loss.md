@@ -2,7 +2,7 @@
 title: Conductive hearing loss
 desc: Conductive hearing loss happens when sound cannot reach the inner ear properly because of a problem in the ear canal, eardrum or ossicles. It is the type of hearing loss most often put right: causes, tuning forks, audiometry, tympanometry, surgery and hearing aids.
 img: enferm-hipoacusia-conductiva
-img_alt: Diagram of the outer and middle ear showing the path of sound to the cochlea
+img_alt: Medical illustration of middle ear anatomy
 img_pie: In conductive hearing loss the inner ear works, but sound is held back before it reaches it.
 health: si
 grupo: Hearing and tinnitus
@@ -14,7 +14,7 @@ rel: pruebas/audiometria-tonal-liminar, pruebas/pruebas-con-diapason-rinne-y-web
 - **How common it is:** Very common in childhood because of otitis media with effusion (glue ear), which up to 80% of children have at some point before the age of 10 (NICE, 2008), and in adults because of earwax, chronic otitis media and otosclerosis. The WHO estimates that more than 1.5 billion people have some degree of hearing loss (2021-2026).
 - **Symptoms or how it is found:** Muffled hearing, a blocked feeling, sometimes pain, discharge or low-pitched tinnitus. It is confirmed with otoscopy, tuning fork tests, pure-tone audiometry with air and bone conduction, and tympanometry.
 - **Treatment and follow-up:** It depends on the cause: removing wax, waiting for glue ear to settle, grommets, tympanoplasty, stapedotomy, hearing aids or bone conduction implants. Hearing often recovers completely.
-- **When to get help:** See your GP if the loss lasts more than a few weeks, keeps coming back or comes with smelly discharge. Get seen within hours or a day or two if the loss is sudden (it may be sudden sensorineural hearing loss even if it feels like wax) or follows a head injury, or comes with swelling behind the ear, facial weakness or severe vertigo.
+- **When to get help:** See your GP if the loss lasts more than a few weeks, keeps coming back or comes with smelly discharge. Get seen today if the loss is sudden (it may be sudden sensorineural hearing loss even if it feels like wax) or follows a head injury, or comes with swelling behind the ear, facial weakness or severe vertigo.
 
 ## What it is
 
@@ -149,7 +149,7 @@ The outlook is generally **good**. Wax and most effusions resolve completely. Af
 
 ## Myths and facts
 
-- **"If you can't hear, it must be wax."** Not always: sudden loss with a clean ear may be sudden hearing loss that needs treatment within days.
+- **"If you can't hear, it must be wax."** Not always: sudden loss with a clean ear may be sudden hearing loss that needs a medical assessment today.
 - **"Cotton buds clean the ear."** They push wax deeper, irritate the skin and can perforate the eardrum.
 - **"Ear candles draw out wax."** They remove nothing and cause burns and plugs of candle wax.
 - **"A child with fluid in the ear needs antibiotics."** Glue ear is not treated with antibiotics; it almost always settles by itself.

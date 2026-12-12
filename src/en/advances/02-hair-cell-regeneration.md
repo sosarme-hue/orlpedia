@@ -2,7 +2,7 @@
 title: Hair cell regeneration
 desc: Birds regenerate their hair cells; humans do not. What we know about the Atoh1, Notch and Wnt pathways, why FX-322 and LY3056480 failed, what is being studied in synaptopathy, cell therapy and otoprotection, and why there is still no drug that "cures" deafness.
 img: noveda-regeneracion-de-celulas-cil
-img_alt: Illustration of the hair cells of the inner ear
+img_alt: Historical Gray's Anatomy plate: magnified section through the organ of Corti
 img_pie: Hair cells turn the vibration of sound into nerve signals; in mammals, once they die, they do not recover.
 health: si
 grupo: Recent advances
@@ -65,7 +65,7 @@ Intravenous **sodium thiosulfate**, given a few hours after cisplatin, roughly h
 |---|---|
 | Protect your ears from noise | Lost cells do not come back ([safe listening](../../oido-nariz-y-garganta/escucha-segura-auriculares-conciertos-y-ocio/)) |
 | Monitor ototoxic drugs | Monitoring audiograms with cisplatin or aminoglycosides |
-| Seek help within hours or a few days for sudden loss | [Sudden hearing loss](../../enfermedades/hipoacusia-subita/) has a treatment window |
+| Seek help today for sudden loss | [Sudden hearing loss](../../enfermedades/hipoacusia-subita/) has a treatment window |
 | Use hearing aids or an implant if indicated | Today they are the effective treatment |
 | Look up trials in official registries | ClinicalTrials.gov, the Spanish Clinical Studies Registry (REec), the UK's Be Part of Research |
 

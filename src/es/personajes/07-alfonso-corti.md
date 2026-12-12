@@ -7,6 +7,7 @@ campo: Anatomía microscópica, histología del oído
 aporte: Describió el órgano espiral de la cóclea, que lleva su nombre
 premio: —
 img: person-alfonso-corti
+img_alt: Retrato del anatomista italiano Alfonso Corti
 grupo: Personajes
 rel: oido-nariz-y-garganta/anatomia-del-oido, oido-nariz-y-garganta/como-oimos-del-sonido-al-cerebro, personajes/hermann-von-helmholtz-y-la-audicion, personajes/georg-von-bekesy, enfermedades/hipoacusia-neurosensorial
 ---

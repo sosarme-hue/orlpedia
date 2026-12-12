@@ -2,7 +2,7 @@
 title: How we hear: from sound to the brain
 desc: Hearing is a chain of steps: the outer ear collects the sound wave, the middle ear amplifies it, the cochlea breaks it down by frequency and the brain gives it meaning. What sound is, how it is measured, what fails in each type of hearing loss and why noise and age damage the ear.
 img: oido-n-como-oimos-del-sonido-al-ce
-img_alt: Diagram of the path of sound from the outer ear to the auditory cortex
+img_alt: Historical Gray's Anatomy plate: diagrammatic longitudinal section of the cochlea
 img_pie: Sound passes through the outer, middle and inner ear before becoming a signal for the brain.
 health: si
 grupo: How they work
@@ -13,7 +13,7 @@ rel: oido-nariz-y-garganta/anatomia-del-oido, audiologia/grados-de-perdida-audit
 - **What it is:** Hearing turns vibrations in the air into meaning. The outer ear captures and channels the wave, the middle ear boosts its pressure some 20-30 times, the **cochlea** breaks it down by frequency and turns it into electrical impulses, and a chain of brainstem nuclei and the **auditory cortex** interpret it as speech, music or danger.
 - **Why it matters:** According to the WHO (World Report on Hearing, 2021), around 1.5 billion people have hearing loss and 430 million need rehabilitation; the figure could reach 2.5 billion by 2050. The 2024 Lancet Commission on dementia places untreated hearing loss among the most important modifiable risk factors for cognitive decline.
 - **What the guidelines recommend:** Limit noise exposure (WHO-ITU: no more than 80 dB for 40 hours a week for adults), universal newborn hearing screening (CODEPEH in Spain; JCIH 2019; NHS Newborn Hearing Screening Programme), investigate any hearing loss with audiometry and treat it early with hearing aids or implants when indicated.
-- **When to get help:** If you hear less, keep asking people to repeat themselves, turn the volume up or have persistent ringing; **within hours or a day or two** if you suddenly lose hearing in one ear.
+- **When to get help:** If you hear less, keep asking people to repeat themselves, turn the volume up or have persistent ringing; **today** if you suddenly lose hearing in one ear.
 
 ## What sound is
 
@@ -128,7 +128,7 @@ Hearing aids amplify sound for a cochlea that still works; a cochlear implant by
 
 **[Tinnitus](../../enfermedades/acufenos/)** (ringing, buzzing) usually appears when cochlear damage reduces the incoming signal and neurons in the central pathway increase their spontaneous activity, as if "turning up the volume" to compensate. That is why it often accompanies noise-induced or age-related hearing loss, and why sound therapy and hearing aids help many people. Tinnitus that is **one-sided**, **pulsatile** or comes with asymmetric hearing loss needs investigation.
 
-**Important**: **sudden hearing loss in one ear**, with or without ringing or a blocked feeling, should be seen by a doctor within hours or a day or two: [sudden sensorineural hearing loss](../../enfermedades/hipoacusia-subita/) responds better to early treatment. Go to A&E (112 in Europe, 999 in the UK, or your local emergency number) if it comes with vertigo and difficulty speaking, double vision, weakness or clumsiness.
+**Important**: **sudden hearing loss in one ear**, with or without ringing or a blocked feeling, should be seen by a doctor today: [sudden sensorineural hearing loss](../../enfermedades/hipoacusia-subita/) responds better to early treatment. Go to A&E (112 in Europe, 999 in the UK, or your local emergency number) if it comes with vertigo and difficulty speaking, double vision, weakness or clumsiness.
 
 ## Myths and facts
 

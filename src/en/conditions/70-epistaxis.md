@@ -2,7 +2,7 @@
 title: Epistaxis (nosebleeds)
 desc: Nosebleeds are very common and almost always harmless and coming from the front of the nose. Why the nose bleeds, how to stop it with pressure, when cautery or packing is needed, the role of anticoagulants, high blood pressure and hereditary telangiectasia, and when to go to A&E.
 img: enferm-epistaxis
-img_alt: Illustration of the nasal septum showing Kiesselbach's area, where most nosebleeds start
+img_alt: Drawing of the arteries supplying Little's area on the nasal septum
 img_pie: Most nosebleeds start at the front of the septum, an area rich in blood vessels.
 health: si
 grupo: Smell, bleeding and trauma
@@ -195,6 +195,6 @@ The great majority of nosebleeds are **benign and self-limiting**. Recurrences a
 9. Al-Samkari H, Kasthuri RS, Iyer VN, et al. Pomalidomide for epistaxis in hereditary hemorrhagic telangiectasia. *N Engl J Med*. 2024;391:1015-27.
 10. National Institute for Health and Care Excellence. [Clinical Knowledge Summaries: Epistaxis (nosebleeds)](https://cks.nice.org.uk/topics/epistaxis-nosebleeds/).
 11. [NHS: Nosebleed](https://www.nhs.uk/conditions/nosebleed/).
-12. [ENT UK: patient information](https://www.entuk.org/).
+12. ENT UK: patient information (website: [entuk.org](https://www.entuk.org/)).
 
 *Sources reviewed in December 2026.*

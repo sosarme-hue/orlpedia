@@ -2,7 +2,7 @@
 title: Peritonsillar abscess
 desc: A collection of pus beside the tonsil causing very severe one-sided sore throat, a "hot potato" voice and difficulty opening the mouth and swallowing. The commonest deep head and neck infection: diagnosis, drainage, antibiotics and when to operate.
 img: enferm-absceso-periamigdalino
-img_alt: Illustration of a throat with one side of the soft palate bulging and the uvula pushed aside
+img_alt: Right-sided peritonsillar abscess in the throat
 img_pie: In a peritonsillar abscess the palate bulges above one tonsil and pushes the uvula towards the other side.
 health: si
 grupo: Pharynx, tonsils and mouth

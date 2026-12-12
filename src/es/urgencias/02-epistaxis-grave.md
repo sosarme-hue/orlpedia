@@ -2,7 +2,7 @@
 title: Epistaxis grave
 desc: La mayoría de los sangrados por la nariz ceden con 10-15 minutos de presión, pero algunos son abundantes, posteriores o no paran. Qué hacer ya, qué no hacer, cuándo ir a urgencias, cómo se tapona, cauteriza o liga, y qué pasa si tomas anticoagulantes.
 img: urgenc-epistaxis-grave
-img_alt: Persona sentada inclinada hacia delante presionándose la nariz
+img_alt: Pinza nasal para mantener la nariz cerrada
 img_pie: Sentarse inclinado hacia delante y apretar la parte blanda de la nariz es el primer paso ante una hemorragia nasal.
 health: si
 grupo: Urgencias ORL

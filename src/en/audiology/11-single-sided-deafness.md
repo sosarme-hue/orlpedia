@@ -2,7 +2,7 @@
 title: Single-sided deafness
 desc: Hearing with only one ear is not "half hearing": it makes it hard to locate sounds and follow speech in noise, it is tiring and, in children, it can affect language and school. Causes, warning signs, investigations and options (CROS, bone conduction and cochlear implants) with their effectiveness.
 img: audiol-perdida-auditiva-unilateral
-img_alt: Illustration of a head with sound waves reaching only one of the two ears
+img_alt: Man talking on a mobile phone by the water
 img_pie: With only one working ear, the head acts as a screen for sounds arriving on the deaf side.
 health: si
 grupo: Hearing and hearing rehabilitation

@@ -2,7 +2,7 @@
 title: Benign paroxysmal positional vertigo
 desc: BPPV is the commonest cause of vertigo: spells lasting seconds when lying down, turning over in bed or looking up, caused by displaced otoconia in a semicircular canal. It is diagnosed with the Dix-Hallpike test and almost always cured with a repositioning manoeuvre.
 img: enferm-vertigo-posicional-paroxist
-img_alt: Illustration of the inner ear showing the semicircular canals and the utricle
+img_alt: Illustration of the head positions in the Dix-Hallpike manoeuvre
 img_pie: In BPPV, tiny crystals from the utricle move into a semicircular canal and trigger vertigo with changes in head position.
 health: si
 grupo: Balance and neurotology
@@ -144,7 +144,7 @@ There is no reliable way to prevent the first episode. To reduce recurrences and
 
 The outlook is **excellent**: most patients are free of vertigo after one to three sessions of manoeuvres. Some report **residual unsteadiness** for days or weeks, the frequency of which varies widely between studies; it usually improves on its own or with vestibular rehabilitation. **Recurrences** are common but respond just as well. BPPV does not damage hearing or the brain, although in older people the falls it causes can have serious consequences. If dizziness becomes chronic after the BPPV has been cured, persistent postural-perceptual dizziness should be considered.
 
-**Warning signs**: seek urgent help (999/112 or A&E) if the vertigo is **continuous** rather than only with changes of position, or if it comes with a **sudden severe headache**, **double vision**, **difficulty speaking or swallowing**, **weakness or numbness** of the face, an arm or a leg, **clumsiness** or **inability to stand or walk**. Seek help within hours or a few days if you notice **sudden hearing loss** in one ear.
+**Warning signs**: seek urgent help (999/112 or A&E) if the vertigo is **continuous** rather than only with changes of position, or if it comes with a **sudden severe headache**, **double vision**, **difficulty speaking or swallowing**, **weakness or numbness** of the face, an arm or a leg, **clumsiness** or **inability to stand or walk**. Seek help today if you notice **sudden hearing loss** in one ear.
 
 ## Myths and facts
 

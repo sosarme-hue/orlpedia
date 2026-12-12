@@ -1,5 +1,5 @@
 ---
-title: Sudden hearing loss: why it is hours, not weeks
+title: Sudden hearing loss: why you should be seen today
 desc: Waking up with less hearing in one ear feels like wax or a cold, and many people wait days for it to clear. But sudden inner-ear hearing loss is an emergency: treatment works best the sooner it starts. How to recognise it, what to do and what not to do.
 health: si
 es: perdida-subita-de-audicion-por-que-son-horas-no-semanas
@@ -37,7 +37,7 @@ The treatment, dose and route are decided by your clinician for each case: we gi
 
 ## What not to do
 
-- **Do not wait "to see if it clears"** for more than 24 to 48 hours if the ear is still blocked with no obvious cause.
+- **Do not wait "to see if it clears"** if your ear has suddenly blocked with no obvious cause: ask for a medical assessment today.
 - **Do not put in drops or syringe the ear** on your own initiative thinking it is wax: if the eardrum is perforated or the cause is something else, they do not help and they delay assessment.
 - **Do not take antibiotics** "in case it is an ear infection" without anyone having looked in the ear.
 - Do not simply accept treatments without evidence behind them: the AAO-HNS guideline advises against routine use of antivirals, vasodilators or antioxidants.
@@ -54,7 +54,7 @@ Not everyone recovers their hearing. People left with [hearing loss in one ear](
 
 ## In brief
 
-If you wake up one day hearing less in one ear and there is no obvious cause (no cold, no pain or discharge, no sense of wax), **ask to have your ear examined that day or the next**, at your GP surgery or in A&E. Explain that the loss was sudden and whether you have ringing or dizziness. Otoscopy and a tuning fork are enough to point the way, and if sensorineural loss is suspected, an ENT specialist should assess you with a hearing test as soon as possible. It is hours, not weeks. The article on [sudden hearing loss guidelines](../../guias/guias-de-hipoacusia-subita/) sets out what each society recommends.
+If you wake up one day hearing less in one ear and there is no obvious cause (no cold, no pain or discharge, no sense of wax), **ask for a medical assessment today**, at your GP surgery or in A&E. Explain that the loss was sudden and whether you have ringing or dizziness. Otoscopy and a tuning fork are enough to point the way, and if sensorineural loss is suspected, an ENT specialist should assess you with a hearing test as soon as possible. If you lose hearing suddenly, get seen today: suspected sudden sensorineural hearing loss needs urgent care. The article on [sudden hearing loss guidelines](../../guias/guias-de-hipoacusia-subita/) sets out what each society recommends.
 
 ## Sources
 

@@ -2,7 +2,7 @@
 title: Beethoven, Goya y otros sordos célebres
 desc: Qué sabemos y qué no de la sordera de Beethoven y de Goya, con los estudios de ADN y de plomo de 2023-2024, y otras personas sordas que marcaron la historia, de Teresa de Cartagena y el Mudo de Navarrete a Helen Keller y Evelyn Glennie.
 img: histor-beethoven-goya-y-otros-sord
-img_alt: Ilustración histórica de un compositor con una trompetilla acústica
+img_alt: Retrato de Beethoven sosteniendo el manuscrito de la Missa solemnis
 img_pie: La sordera de grandes artistas ayuda a entender cómo se vive la pérdida auditiva y cuánto ha cambiado su tratamiento.
 grupo: Historia de la ORL
 rel: enfermedades/otosclerosis, enfermedades/acufenos, historia/historia-de-los-audifonos-de-la-trompetilla-al-audifono-digital, personajes/helen-keller, enfermedades/hipoacusia-autoinmune-del-oido-interno, historia/historia-de-la-educacion-de-las-personas-sordas

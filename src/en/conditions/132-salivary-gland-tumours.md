@@ -2,7 +2,7 @@
 title: Salivary gland tumours
 desc: Benign or malignant lumps of the parotid, submandibular, sublingual or minor salivary glands. Most are benign, such as pleomorphic adenoma and Warthin's tumour. Symptoms, signs of malignancy, ultrasound and needle sampling (Milan system), parotidectomy, radiotherapy, targeted therapies and outlook.
 img: enferm-tumores-de-las-glandulas-sa
-img_alt: Illustration of the face with the parotid gland in front of the ear and the submandibular gland under the jaw
+img_alt: Micrograph of a pleomorphic adenoma, H&E stain
 img_pie: The parotid gland, in front of the ear, is where most salivary gland tumours arise.
 health: si
 grupo: Head and neck

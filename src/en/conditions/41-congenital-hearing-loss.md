@@ -2,7 +2,7 @@
 title: Congenital hearing loss
 desc: Congenital hearing loss is hearing loss present at birth. It affects 1-3 in every 1,000 newborns and, when found by newborn screening and managed before 6 months, allows near-normal language development. Genetic causes and CMV, tests, hearing aids, cochlear implants and gene therapy.
 img: enferm-hipoacusia-congenita
-img_alt: Sleeping baby having a hearing test with a small earpiece
+img_alt: Baby sleeping peacefully on white fabric
 img_pie: Newborn hearing screening allows hearing loss to be detected in the first weeks of life.
 health: si
 grupo: Paediatric ear, facial nerve and tumours
@@ -140,7 +140,7 @@ The **paediatrician, GP and health visitor or practice nurse** check at the firs
 | Family concern about hearing, language delay or regression | Priority referral for paediatric audiometry and ENT assessment |
 | Risk factors for late-onset loss with a normal screen | Scheduled audiology follow-up according to the local protocol |
 | Bacterial meningitis | **Urgent** audiological assessment after discharge: the cochlea may ossify and make implantation difficult |
-| Sudden loss of hearing at any age | Assessment within hours or a few days |
+| Sudden loss of hearing at any age | Assessment today |
 
 **What not to do**: do not reassure with "they'll talk eventually" when language is delayed without a hearing test; do not assume hearing is fine because the child "turns when called" (they may be responding to visual cues or vibration); do not wait for genetic results before starting hearing aid fitting; do not stop using hearing aids over the summer or during holidays.
 

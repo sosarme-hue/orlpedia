@@ -2,7 +2,7 @@
 title: SEORL-CCC: la sociedad española
 desc: La Sociedad Española de Otorrinolaringología y Cirugía de Cabeza y Cuello (SEORL-CCC): historia, comisiones, la revista Acta Otorrinolaringológica Española, sus documentos de consenso (sordera súbita, implantes, parálisis facial, poliposis, apnea, cribado auditivo) y cómo encaja con otras sociedades.
 img: guias-seorl-ccc-la-sociedad-espano
-img_alt: Sala de congreso médico con asistentes atendiendo a una ponencia
+img_alt: Asistentes sentados en el auditorio de un congreso
 img_pie: Las sociedades científicas elaboran documentos de consenso y forman a los especialistas.
 health: si
 grupo: Guías y sociedades

@@ -2,7 +2,7 @@
 title: Auditory brainstem implant
 desc: What an auditory brainstem implant (ABI) is, who it is for (NF2-related schwannomatosis, absent cochlear nerve, inner ear malformations and cochlear ossification), how it is placed and programmed, what realistic results it offers and how it differs from a cochlear implant.
 img: audiol-implante-auditivo-de-tronco
-img_alt: Diagram of the brainstem with a paddle-shaped electrode over the cochlear nucleus
+img_alt: Historical Gray's Anatomy plate: cochlear nerve nuclei in the brainstem and their connections
 img_pie: An auditory brainstem implant stimulates the cochlear nucleus directly when the auditory nerve cannot be used.
 health: si
 grupo: Hearing and hearing rehabilitation

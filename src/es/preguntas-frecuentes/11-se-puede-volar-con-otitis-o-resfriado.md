@@ -2,7 +2,7 @@
 title: ¿Se puede volar con otitis o resfriado?
 desc: Con un resfriado leve o una otitis externa se suele poder volar con precauciones; con una otitis media aguda, una sinusitis intensa o tras una cirugía del oído conviene consultar antes. Por qué duelen los oídos en el avión, cómo prevenirlo y cuándo aplazar el viaje.
 img: pregun-se-puede-volar-con-otitis-o
-img_alt: Pasajera en un avión tapándose la nariz para equilibrar la presión de los oídos
+img_alt: Avión comercial en la pista de un aeropuerto
 img_pie: Tragar, bostezar o la maniobra de Valsalva suave ayudan a abrir la trompa de Eustaquio durante el descenso.
 health: si
 grupo: Preguntas frecuentes
@@ -61,7 +61,7 @@ En un estudio danés en pasajeros al aterrizar (Stangerup y colaboradores, *Avia
 
 Es normal notar el oído taponado unas horas tras aterrizar. Consulta si el dolor intenso o la sensación de [oído taponado](../../sintomas/oido-taponado/) duran más de uno o dos días, si sale sangre o supuración, si oyes claramente menos o si aparecen vértigo o acúfenos. En atención primaria se hace una [otoscopia](../../pruebas/otoscopia-y-otomicroscopia/) y, si hace falta, [pruebas con diapasón](../../pruebas/pruebas-con-diapason-rinne-y-weber/); la mayoría de los barotraumas se curan solos en días o semanas.
 
-**Señales de alarma**: una **pérdida brusca de audición** en un oído, **vértigo con náuseas** o acúfeno intenso tras el vuelo pueden indicar una lesión del oído interno (fístula perilinfática) y deben valorarse **en horas o en uno o dos días**. Ver [sordera súbita](../../urgencias/sordera-subita-urgencia-auditiva/).
+**Señales de alarma**: una **pérdida brusca de audición** en un oído, **vértigo con náuseas** o acúfeno intenso tras el vuelo pueden indicar una lesión del oído interno (fístula perilinfática) y deben valorarse **hoy mismo**. Ver [sordera súbita](../../urgencias/sordera-subita-urgencia-auditiva/).
 
 Más detalles en [viajar en avión, bucear y oídos](../../oido-nariz-y-garganta/viajar-en-avion-bucear-y-oidos/).
 

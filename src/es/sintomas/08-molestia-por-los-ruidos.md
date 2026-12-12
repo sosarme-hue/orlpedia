@@ -2,7 +2,7 @@
 title: Molestia por los ruidos
 desc: Que los ruidos cotidianos resulten demasiado fuertes, dolorosos o insoportables puede ser hiperacusia, misofonía o el reflejo de otro problema del oído o del sistema nervioso. Es frecuente junto a los acúfenos y tiene tratamiento. Tipos, causas, alarma y qué ayuda.
 img: sintom-molestia-por-los-ruidos
-img_alt: Ilustración de una persona que se tapa los oídos ante el ruido
+img_alt: Auriculares de diadema con cancelación de ruido junto a su funda
 img_pie: La intolerancia a los sonidos cotidianos es frecuente y mejora con tratamiento.
 health: si
 grupo: Oído y equilibrio

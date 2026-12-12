@@ -2,7 +2,7 @@
 title: Betahistine and diuretics in Ménière’s disease
 desc: Betahistine and diuretics are the most widely prescribed maintenance treatments for Ménière's disease, but their benefit is uncertain. What the BEMED trial, the 2023 Cochrane reviews and the guidelines say, side effects and what to do if they do not work.
 img: farmac-betahistina-y-diureticos-en
-img_alt: Schematic illustration of the inner ear
+img_alt: Ball-and-stick model of the betahistine molecule
 img_pie: Ménière's disease is associated with excess endolymph in the inner ear, known as endolymphatic hydrops.
 health: si
 grupo: Medicines in ENT
@@ -101,7 +101,7 @@ The GP suspects the disease from the triad of vertigo attacks, fluctuating heari
 | Situation | Referral |
 |---|---|
 | Vertigo with neurological signs or sudden severe headache | **A&E / 999 or 112** |
-| Sudden hearing loss in one ear | ENT **within hours or 1-2 days** |
+| Sudden hearing loss in one ear | ENT **today** |
 | Suspected Ménière's (attacks with fluctuating hearing loss and tinnitus) | ENT, **soon** |
 | Progressive one-sided hearing loss or tinnitus | ENT with imaging (**routine or soon**) |
 | Known Ménière's with disabling attacks despite treatment | ENT or neuro-otology, **soon**, to consider intratympanic treatment |

@@ -2,7 +2,7 @@
 title: Audiometría tonal liminar
 desc: La prueba de referencia para medir cuánto oye cada oído: busca el sonido más débil que se percibe en cada frecuencia por vía aérea y ósea. Cómo se prepara y se hace, cómo leer un audiograma, grados de pérdida de la OMS, patrones típicos y límites.
 img: prueba-audiometria-tonal-liminar
-img_alt: Persona con auriculares dentro de una cabina insonorizada durante una audiometría
+img_alt: Audióloga realizando una prueba de audición a un hombre con hipoacusia
 img_pie: En la audiometría tonal se pulsa un botón o se levanta la mano cada vez que se oye un pitido.
 health: si
 grupo: Exploración y audiología

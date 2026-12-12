@@ -2,7 +2,7 @@
 title: Primary ciliary dyskinesia
 desc: A rare genetic condition in which the cilia lining the airways fail to sweep mucus. It causes rhinitis from birth, chronic sinusitis and glue ear, wet cough and bronchiectasis. Diagnosis (nasal nitric oxide, video microscopy, genetics) and ENT management.
 img: enferm-discinesia-ciliar-primaria
-img_alt: Illustration of respiratory lining with cilia moving a layer of mucus
+img_alt: Scanning electron micrograph of airway epithelium with ciliated and non-ciliated cells
 img_pie: The cilia of the nose, sinuses, middle ear and airways sweep mucus in a coordinated way; in primary ciliary dyskinesia that sweeping fails.
 health: si
 grupo: Advanced rhinology and skull base

@@ -2,7 +2,7 @@
 title: Dificultad para tragar
 desc: La dificultad para tragar (disfagia) puede nacer en la boca y la garganta o en el esófago. Es frecuente en mayores y tras un ictus, y a veces avisa de un cáncer. Tipos, causas, signos de alarma, pruebas, quién la valora y qué hacer mientras.
 img: sintom-dificultad-para-tragar
-img_alt: Esquema de la boca, la faringe y el esófago durante la deglución
+img_alt: Vaso de cristal lleno de agua fresca
 img_pie: Tragar exige coordinar la boca, la faringe, la laringe y el esófago en menos de un segundo.
 health: si
 grupo: Garganta, voz y cuello

@@ -2,7 +2,7 @@
 title: Saline nasal irrigation
 desc: Rinsing the nose with salt water clears mucus, allergens and crusts and improves symptoms of chronic rhinosinusitis and rhinitis. What the evidence shows, isotonic or hypertonic, how to do it properly in adults and children, which water to use and common mistakes.
 img: tratam-lavados-nasales-con-suero-s
-img_alt: Illustration of a person leaning over a basin rinsing the nose with a squeeze bottle
+img_alt: Neti pot used for rinsing the nose
 img_pie: In high-volume irrigation the salt water enters one nostril and leaves through the other, washing out mucus and allergens.
 health: si
 grupo: Nose and sinuses

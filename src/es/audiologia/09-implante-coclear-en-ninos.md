@@ -2,7 +2,7 @@
 title: Implante coclear en niños
 desc: Qué es el implante coclear infantil, qué niños son candidatos, por qué la edad de implantación es decisiva, cómo son la evaluación, la cirugía y la rehabilitación con logopedia, qué resultados cabe esperar, sus riesgos y el papel de la familia, la escuela y atención primaria.
 img: audiol-implante-coclear-en-ninos
-img_alt: Niño pequeño con el procesador externo de un implante coclear detrás de la oreja
+img_alt: Niño que lleva el procesador de sonido de un implante coclear
 img_pie: El implante coclear da acceso al sonido a niños con sordera profunda; la edad y la rehabilitación marcan el resultado.
 health: si
 grupo: Audición y rehabilitación auditiva

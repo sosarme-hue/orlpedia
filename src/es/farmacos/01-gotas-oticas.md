@@ -2,7 +2,7 @@
 title: Gotas óticas
 desc: Las gotas para el oído curan la mayoría de las otitis externas sin antibióticos por boca. Tipos (antibióticas, con corticoide, antisépticas, antifúngicas, para el cerumen), cuándo se usan, cómo ponerlas bien y qué hacer si el tímpano está perforado.
 img: farmac-gotas-oticas
-img_alt: Frasco cuentagotas junto a una oreja, ilustración genérica
+img_alt: Profesional sanitario aplicando gotas en el oído de un paciente
 img_pie: Las gotas óticas llevan el medicamento justo donde está el problema, con concentraciones muy superiores a las que se alcanzan por boca.
 health: si
 grupo: Fármacos en ORL

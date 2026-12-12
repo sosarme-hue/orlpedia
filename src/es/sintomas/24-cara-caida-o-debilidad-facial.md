@@ -2,7 +2,7 @@
 title: Cara caída o debilidad facial
 desc: Que se caiga media cara de repente puede ser un ictus, que exige llamar al 112, o una parálisis del nervio facial, casi siempre de Bell, que se trata mejor en las primeras 72 horas. Cómo diferenciarlos, otras causas (oído, parótida, herpes), cuidado del ojo y quién lo valora.
 img: sintom-cara-caida-o-debilidad-faci
-img_alt: Ilustración de un rostro con asimetría por debilidad de un lado de la cara
+img_alt: Esquema de la parálisis de Bell con debilidad de un lado de la cara
 img_pie: Ante una cara caída de repente, lo primero es descartar un ictus; después, buscar la causa de la parálisis del nervio facial.
 health: si
 grupo: Garganta, voz y cuello

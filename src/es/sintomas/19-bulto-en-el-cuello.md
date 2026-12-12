@@ -2,7 +2,7 @@
 title: Bulto en el cuello
 desc: La mayoría de los bultos en el cuello son ganglios inflamados por una infección y desaparecen en dos o tres semanas. En el adulto, un bulto que persiste, crece, es duro o se acompaña de ronquera, disfagia o pérdida de peso debe estudiarse por sospecha de cáncer. Causas, alarmas, pruebas y quién lo valora.
 img: sintom-bulto-en-el-cuello
-img_alt: Médica que palpa los ganglios del cuello de un paciente sentado
+img_alt: Esquema de los músculos del cuello, lado izquierdo
 img_pie: La palpación ordenada del cuello es el primer paso para orientar un bulto cervical.
 health: si
 grupo: Garganta, voz y cuello

@@ -13,7 +13,7 @@ rel: oido-nariz-y-garganta/como-oimos-del-sonido-al-cerebro, oido-nariz-y-gargan
 - **What it is:** The ear is an organ housed in the temporal bone. The **outer ear** (pinna and ear canal) collects sound; the **middle ear** (eardrum, three tiny bones and an air-filled cavity) transmits and amplifies it; the **inner ear** (cochlea and vestibule) turns it into nerve impulses and tells the brain how the head is moving.
 - **Why it matters:** Each part explains a group of problems: earwax impaction and otitis externa sit in the canal; otitis media and otosclerosis in the middle ear; age-related hearing loss, sudden hearing loss and much vertigo in the inner ear. The WHO estimates that more than 1.5 billion people live with some degree of hearing loss (World Report on Hearing, 2021).
 - **What the guidelines recommend:** Do not put objects in the ear canal (AAO-HNS earwax guideline, 2017), protect hearing from noise (WHO Make Listening Safe), screen every newborn's hearing (CODEPEH in Spain; JCIH 2019; the NHS Newborn Hearing Screening Programme in the UK) and check hearing in older adults.
-- **When to get help:** For pain, discharge, hearing loss, persistent ringing or vertigo. **Sudden hearing loss in one ear** should be assessed within hours or a day or two: do not wait and see.
+- **When to get help:** For pain, discharge, hearing loss, persistent ringing or vertigo. **Sudden hearing loss in one ear** should be assessed today: do not wait and see.
 
 ## The ear at a glance
 

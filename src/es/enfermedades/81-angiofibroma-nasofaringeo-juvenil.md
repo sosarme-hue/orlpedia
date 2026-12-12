@@ -2,7 +2,7 @@
 title: Angiofibroma nasofaríngeo juvenil
 desc: El angiofibroma nasofaríngeo juvenil es un tumor benigno, muy vascularizado y localmente agresivo, que aparece casi solo en chicos adolescentes. Da obstrucción nasal unilateral y sangrados repetidos. Diagnóstico por imagen (sin biopsia), estadios, embolización y cirugía endoscópica.
 img: enferm-angiofibroma-nasofaringeo-j
-img_alt: Ilustración esquemática de las fosas nasales y la nasofaringe vistas de perfil
+img_alt: Microfotografía histológica de un angiofibroma nasofaríngeo con vasos sanguíneos, tinción H&E
 img_pie: El angiofibroma nace en la parte posterior de la fosa nasal, junto al agujero esfenopalatino.
 health: si
 grupo: Rinología avanzada y base del cráneo

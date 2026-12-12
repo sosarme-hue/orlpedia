@@ -2,7 +2,7 @@
 title: Analgesia tras la cirugía ORL
 desc: Cómo se controla el dolor tras una amigdalectomía, una cirugía nasal, de oído o de tiroides: paracetamol, ibuprofeno y otros antiinflamatorios, metamizol, corticoides, opioides (y por qué la codeína y el tramadol no se usan en niños), riesgo de sangrado, analgesia pautada y consejos prácticos.
 img: farmac-analgesia-tras-la-cirugia-o
-img_alt: Persona descansando en casa tras una intervención de garganta
+img_alt: Fórmula estructural de la molécula de paracetamol
 img_pie: El dolor tras la cirugía ORL se controla mejor con analgésicos pautados a horas fijas, buena hidratación y una alimentación progresiva.
 health: si
 grupo: Fármacos en ORL

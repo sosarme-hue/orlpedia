@@ -2,7 +2,7 @@
 title: Rinitis alérgica
 desc: La rinitis alérgica es la inflamación de la mucosa nasal por alérgenos como pólenes, ácaros, hongos o epitelios de animales. Causa estornudos, moqueo, picor y nariz tapada. Afecta a una de cada cuatro o cinco personas; se controla con corticoides nasales, antihistamínicos e inmunoterapia.
 img: enferm-rinitis-alergica
-img_alt: Ilustración de una nariz con la mucosa inflamada junto a granos de polen
+img_alt: Ilustración médica de la rinitis alérgica
 img_pie: En la rinitis alérgica la mucosa nasal reacciona a sustancias inofensivas como el polen o los ácaros.
 health: si
 grupo: Rinitis y obstrucción nasal

@@ -2,7 +2,7 @@
 title: Amigdalitis recurrente
 desc: Anginas que vuelven una y otra vez. Cómo se cuentan los episodios (criterios de Paradise), qué es una amigdalitis «de verdad», qué aportan la vigilancia y la amigdalectomía según los ensayos (NATTINA, NESSTAC) y cuándo derivar al otorrinolaringólogo.
 img: enferm-amigdalitis-recurrente
-img_alt: Ilustración de una garganta con las amígdalas palatinas inflamadas
+img_alt: Ilustración médica de la anatomía de la garganta con amígdalas inflamadas
 img_pie: Las amígdalas palatinas están a ambos lados del fondo de la garganta y pueden inflamarse de forma repetida.
 health: si
 grupo: Faringe, amígdalas y boca

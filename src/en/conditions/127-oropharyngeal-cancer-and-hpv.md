@@ -2,7 +2,7 @@
 title: Oropharyngeal cancer and HPV
 desc: Oropharyngeal cancer (tonsil, tongue base, soft palate) has two faces: the type linked to tobacco and alcohol and the rising type caused by HPV 16, which often presents as a neck lump and has a better outlook. Diagnosis, staging, treatment and vaccination.
 img: enferm-cancer-de-orofaringe-y-viru
-img_alt: Illustration of the oropharynx showing the palatine tonsils and the base of the tongue
+img_alt: Electron micrograph of human papillomavirus particles
 img_pie: The tonsil and the tongue base are where HPV-associated oropharyngeal cancer most often arises.
 health: si
 grupo: Head and neck

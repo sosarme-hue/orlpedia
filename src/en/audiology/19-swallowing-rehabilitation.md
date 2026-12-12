@@ -2,7 +2,7 @@
 title: Swallowing rehabilitation
 desc: What rehabilitation for oropharyngeal dysphagia involves, who it is for (stroke, Parkinson's, older people, head and neck cancer), how swallowing is assessed, the techniques speech and language therapists use (postures, manoeuvres, exercises, IDDSI textures, stimulation), the evidence and when to refer.
 img: audiol-rehabilitacion-de-la-degluc
-img_alt: Illustration of a person drinking a glass of water with the help of a healthcare professional
+img_alt: Soft and semi-solid foods of graded textures
 img_pie: Swallowing rehabilitation aims to make eating and drinking safe, efficient and enjoyable again.
 health: si
 grupo: Voice, speech and speech therapy

@@ -2,7 +2,7 @@
 title: Otoacoustic emissions
 desc: Very faint sounds produced by the healthy inner ear itself, which a microphone can record in seconds. The basis of newborn hearing screening: how the test is done, what "pass" or "refer" means, types, use in ototoxicity monitoring and limits such as auditory neuropathy.
 img: prueba-otoemisiones-acusticas
-img_alt: Sleeping newborn with a small probe in the ear during a hearing test
+img_alt: Recording transient evoked otoacoustic emissions in an adult
 img_pie: Otoacoustic emissions are recorded in a few seconds with a probe in the ear canal, ideally while the baby sleeps.
 health: si
 grupo: Examination and audiology

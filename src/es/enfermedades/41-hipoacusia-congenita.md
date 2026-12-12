@@ -2,7 +2,7 @@
 title: Hipoacusia congénita
 desc: La hipoacusia congénita es la pérdida de audición presente al nacer. Afecta a 1-3 de cada 1.000 recién nacidos y, detectada con el cribado neonatal y tratada antes de los 6 meses, permite un desarrollo del lenguaje cercano al normal. Causas genéticas y CMV, pruebas, audífonos, implante coclear y terapia génica.
 img: enferm-hipoacusia-congenita
-img_alt: Bebé dormido mientras se le realiza una prueba de audición con un pequeño auricular
+img_alt: Bebé dormido sobre una tela blanca
 img_pie: El cribado auditivo neonatal permite detectar la hipoacusia en las primeras semanas de vida.
 health: si
 grupo: Oído en la infancia, nervio facial y tumores
@@ -140,7 +140,7 @@ El **pediatra y la enfermera de pediatría** comprueban en la primera visita que
 | Preocupación familiar por la audición, retraso del lenguaje o regresión | Derivación preferente para audiometría infantil y valoración ORL |
 | Factores de riesgo de hipoacusia tardía con cribado normal | Seguimiento audiológico programado según el protocolo de la comunidad |
 | Meningitis bacteriana | Evaluación audiológica **urgente** tras el alta: la cóclea puede osificarse y dificultar un implante |
-| Pérdida brusca de audición a cualquier edad | Valoración en horas o pocos días |
+| Pérdida brusca de audición a cualquier edad | Valoración hoy mismo |
 
 **Qué no hacer**: no tranquilizar con un «ya hablará» ante un retraso del lenguaje sin una prueba de audición; no dar por buena la audición porque el niño «se gira cuando le llaman» (puede estar respondiendo a pistas visuales o a vibraciones); no esperar a tener el estudio genético para empezar la adaptación auditiva; no retirar los audífonos en verano o en vacaciones.
 

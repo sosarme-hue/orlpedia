@@ -2,7 +2,7 @@
 title: Lavados nasales con suero salino
 desc: Los lavados nasales con agua salada limpian el moco, los alérgenos y las costras y mejoran los síntomas de la rinosinusitis crónica y la rinitis. Qué dice la evidencia, isotónico o hipertónico, cómo hacerlos bien en adultos y niños, qué agua usar y errores frecuentes.
 img: tratam-lavados-nasales-con-suero-s
-img_alt: Ilustración de una persona inclinada sobre un lavabo haciendo un lavado nasal con un frasco
+img_alt: Lota o recipiente para lavados nasales
 img_pie: En el lavado de gran volumen el agua salada entra por una fosa nasal y sale por la otra, arrastrando moco y alérgenos.
 health: si
 grupo: Nariz y senos

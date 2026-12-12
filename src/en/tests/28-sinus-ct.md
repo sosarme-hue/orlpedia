@@ -2,7 +2,7 @@
 title: Sinus CT
 desc: A CT scan of the paranasal sinuses shows the bone and any filling of the sinuses in fine detail. When it is needed and when it is not (almost never for uncomplicated acute sinusitis), how it is done, how much radiation it involves, what the Lund-Mackay score is and which anatomical variants the surgeon checks.
 img: prueba-tc-de-senos-paranasales
-img_alt: Coronal CT image of the face showing the nasal cavities and paranasal sinuses
+img_alt: CT scan showing air-fluid levels in both maxillary sinuses
 img_pie: A coronal sinus CT slice shows the nasal cavities, maxillary and ethmoid sinuses, orbits and skull base at the same time.
 health: si
 grupo: Imaging

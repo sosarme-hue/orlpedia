@@ -2,7 +2,7 @@
 title: Hypopharyngeal cancer
 desc: Cancer of the lowest part of the throat, between the larynx and the oesophagus, almost always squamous cell carcinoma linked to tobacco and alcohol. It is usually diagnosed late. Symptoms (difficulty swallowing, referred earache, neck lump), diagnosis, TNM, larynx preservation, surgery, chemoradiotherapy and outlook.
 img: enferm-cancer-de-hipofaringe
-img_alt: Illustration of the pharynx and larynx with the piriform sinuses on either side
+img_alt: Endoscopic view of an exophytic tumour in the left piriform sinus of the hypopharynx
 img_pie: The hypopharynx wraps around the back and sides of the larynx and channels food into the oesophagus.
 health: si
 grupo: Head and neck

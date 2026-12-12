@@ -2,7 +2,7 @@
 title: Noise and hearing health
 desc: Noise is the leading preventable cause of hearing loss. How it is measured, how it damages the ear, how long is safe at each level, what the law says about noise at work, effects beyond the ear, hearing protection and when to seek help.
 img: oido-n-ruido-y-salud-auditiva
-img_alt: Illustration of sound waves reaching the ear from different sources of noise
+img_alt: Pneumatic drill fitted with a black silencer
 img_pie: Noise damage depends on sound level and exposure time, and it adds up over a lifetime.
 health: si
 grupo: Health and prevention

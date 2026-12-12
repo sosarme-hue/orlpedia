@@ -2,7 +2,7 @@
 title: Resfriado común
 desc: El resfriado común es una infección vírica leve de la nariz y la garganta, sobre todo por rinovirus. Los adultos tienen 2-4 al año y los niños 6-8. Se cura solo en 7-10 días; los antibióticos no sirven. Qué alivia de verdad, qué no y cuándo consultar.
 img: enferm-resfriado-comun
-img_alt: Ilustración de una persona con pañuelo y síntomas de resfriado
+img_alt: Modelo de la cápside de un rinovirus humano, causante del resfriado común
 img_pie: El resfriado común es una infección vírica leve que se cura sola en una o dos semanas.
 health: si
 grupo: Rinitis y obstrucción nasal

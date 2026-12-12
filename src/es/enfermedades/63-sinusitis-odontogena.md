@@ -2,7 +2,7 @@
 title: Sinusitis odontógena
 desc: Sinusitis del seno maxilar causada por un problema dental: una infección de la raíz de una muela, una extracción, un implante o una elevación de seno. Suele ser de un solo lado y con mal olor. Por qué ocurre, cómo se diagnostica y por qué hay que tratar a la vez el diente y el seno.
 img: enferm-sinusitis-odontogena
-img_alt: Ilustración del seno maxilar sobre las raíces de las muelas superiores
+img_alt: Lámina histórica del Gray: techo, suelo y pared lateral de la fosa nasal izquierda
 img_pie: Las raíces de las muelas superiores están muy cerca del suelo del seno maxilar.
 health: si
 grupo: Senos paranasales

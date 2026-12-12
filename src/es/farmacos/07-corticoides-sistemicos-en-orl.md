@@ -2,7 +2,7 @@
 title: Corticoides sistémicos en ORL
 desc: La prednisona, la metilprednisolona y la dexametasona se usan en ORL en tandas cortas: sordera súbita, parálisis de Bell, pólipos nasales, edema de la vía aérea o crup. Cuándo ayudan según los estudios, cuándo no, riesgos acumulados y alternativas.
 img: farmac-corticoides-sistemicos-en-o
-img_alt: Blíster de comprimidos junto a un vaso de agua
+img_alt: Modelo molecular de bolas y varillas de la prednisona
 img_pie: Los corticoides orales se usan en ORL en tandas cortas y con indicaciones concretas.
 health: si
 grupo: Fármacos en ORL
@@ -35,7 +35,7 @@ Las equivalencias son aproximadas. La dosis, la vía y la duración las decide e
 
 ### Hipoacusia neurosensorial súbita
 
-La hipoacusia súbita es una **urgencia auditiva**: debe valorarse en horas o pocos días, con [audiometría](../../pruebas/audiometria-tonal-liminar/) que confirme el componente neurosensorial. Lo explica la ficha [sordera súbita: urgencia auditiva](../../urgencias/sordera-subita-urgencia-auditiva/).
+La hipoacusia súbita es una **urgencia auditiva**: debe valorarse hoy mismo, con [audiometría](../../pruebas/audiometria-tonal-liminar/) que confirme el componente neurosensorial. Lo explica la ficha [sordera súbita: urgencia auditiva](../../urgencias/sordera-subita-urgencia-auditiva/).
 
 - La guía de la **AAO-HNS (2019)** considera los corticoides una **opción** (no una recomendación firme) en las dos primeras semanas, y una opción de **rescate intratimpánico** si no hay recuperación en 2-6 semanas. Las [guías de hipoacusia súbita](../../guias/guias-de-hipoacusia-subita/) europeas y la SEORL-CCC los recomiendan de forma más decidida, sin un consenso sobre dosis ni vía.
 - La evidencia es **débil**: la recuperación espontánea ocurre en un 30-65 % de los casos, y los pocos ensayos controlados con placebo (como el sueco de Nosrati-Zarenoe y Hultcrantz, 2012) no mostraron diferencias claras. La revisión **Cochrane** sobre corticoides en la sordera súbita (Wei y colaboradores, 2013) concluyó que la evidencia es insuficiente para afirmar o descartar un beneficio relevante; la revisión Cochrane de 2022 sobre la vía intratimpánica (Plontke y colaboradores) llegó a conclusiones igual de prudentes como tratamiento inicial, con algo más de apoyo como rescate.
@@ -132,7 +132,7 @@ El médico de familia inicia a menudo el tratamiento en la parálisis de Bell y,
 
 | Situación | Derivación |
 |---|---|
-| Pérdida brusca de audición en un oído | **ORL en 24-72 horas**; iniciar tratamiento si así se acuerda |
+| Pérdida brusca de audición en un oído | **ORL en menos de 24 horas**; iniciar tratamiento si así se acuerda |
 | Parálisis facial periférica | Corticoide en las primeras 72 h; ORL o neurología si atípica, completa o sin mejoría en 3 semanas |
 | Vértigo agudo con signos neurológicos | **Urgencias** (descartar ictus) |
 | Dificultad para respirar, estridor, babeo | **Urgencias o 112** |

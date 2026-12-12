@@ -2,7 +2,7 @@
 title: Betahistina y diuréticos en la enfermedad de Ménière
 desc: La betahistina y los diuréticos son los tratamientos de fondo más recetados en la enfermedad de Ménière, pero su eficacia es dudosa. Qué dicen el ensayo BEMED, las revisiones Cochrane de 2023 y las guías, efectos adversos y qué hacer si no funcionan.
 img: farmac-betahistina-y-diureticos-en
-img_alt: Ilustración esquemática del oído interno
+img_alt: Modelo molecular de bolas y varillas de la betahistina
 img_pie: La enfermedad de Ménière se asocia a un exceso de endolinfa en el oído interno, el hidrops endolinfático.
 health: si
 grupo: Fármacos en ORL
@@ -101,7 +101,7 @@ El médico de familia sospecha la enfermedad por la triada de crisis de vértigo
 | Situación | Derivación |
 |---|---|
 | Vértigo con signos neurológicos o cefalea brusca e intensa | **Urgencias / 112** |
-| Pérdida brusca de audición en un oído | ORL **en horas o 1-2 días** |
+| Pérdida brusca de audición en un oído | ORL **hoy mismo** |
 | Sospecha de Ménière (crisis con hipoacusia fluctuante y acúfenos) | ORL, **preferente** |
 | Hipoacusia o acúfeno unilateral progresivo | ORL con estudio de imagen (**normal o preferente**) |
 | Ménière conocida con crisis incapacitantes pese al tratamiento | ORL u otoneurología, **preferente**, para valorar tratamiento intratimpánico |

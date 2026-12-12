@@ -2,7 +2,7 @@
 title: Viajar en avión, bucear y oídos
 desc: Los cambios de presión del avión y del buceo ponen a prueba la trompa de Eustaquio. Por qué duelen los oídos al aterrizar o al bajar, cómo igualar bien, quién no debería volar o bucear, qué es el barotrauma y cuándo un oído tras un vuelo o una inmersión es una urgencia.
 img: oido-n-viajar-en-avion-bucear-y-oi
-img_alt: Ilustración de un avión y un buceador junto a un esquema del oído medio y la trompa de Eustaquio
+img_alt: Dos buceadores haciendo la señal de OK bajo el agua
 img_pie: Al volar y al bucear, el oído medio tiene que igualar su presión con la del exterior a través de la trompa de Eustaquio.
 health: si
 grupo: Salud y prevención

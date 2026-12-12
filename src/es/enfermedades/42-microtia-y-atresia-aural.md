@@ -2,7 +2,7 @@
 title: Microtia y atresia aural
 desc: La microtia es un pabellón auricular pequeño o malformado de nacimiento y la atresia aural, la falta del conducto auditivo. Suelen ir juntas, afectan a unos 2 de cada 10.000 recién nacidos y causan hipoacusia de transmisión. Clasificación, audición, implantes de conducción ósea y reconstrucción.
 img: enferm-microtia-y-atresia-aural
-img_alt: Ilustración esquemática de un pabellón auricular pequeño junto a uno de tamaño normal
+img_alt: Oreja con microtia unilateral de grado III
 img_pie: En la microtia el pabellón no se desarrolla del todo y a menudo falta también el conducto auditivo.
 health: si
 grupo: Oído en la infancia, nervio facial y tumores

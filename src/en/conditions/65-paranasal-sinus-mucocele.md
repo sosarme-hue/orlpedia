@@ -2,7 +2,7 @@
 title: Paranasal sinus mucocele
 desc: A mucocele is a mucus-filled cyst that fills a paranasal sinus whose drainage has closed off, growing slowly until it thins the bone and pushes on the eye or brain. It is usually frontal or ethmoidal, is diagnosed with CT and MRI and is treated with endoscopic surgery.
 img: enferm-mucocele-de-los-senos-paran
-img_alt: Schematic illustration of a frontal sinus filled with a cystic lesion displacing the eye
+img_alt: Historical Gray's Anatomy plate: coronal section of the nasal cavities and sinuses
 img_pie: A mucocele grows slowly inside the sinus and can remodel its bony walls.
 health: si
 grupo: Paranasal sinuses

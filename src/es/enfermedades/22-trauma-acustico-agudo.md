@@ -2,7 +2,7 @@
 title: Trauma acústico agudo
 desc: Un único ruido muy intenso, como un disparo, un petardo o una explosión, puede lesionar el oído interno en un instante y causar sordera, pitidos y oído taponado. Es una urgencia auditiva: cuanto antes se valora, más opciones hay. Causas, diagnóstico, tratamiento y prevención.
 img: enferm-trauma-acustico-agudo
-img_alt: Representación de una onda sonora intensa que alcanza el oído
+img_alt: Fuegos artificiales de Nochevieja sobre la bahía de Sídney
 img_pie: Un solo impulso sonoro de gran intensidad puede dañar el oído interno de forma inmediata.
 health: si
 grupo: Audición y acúfenos

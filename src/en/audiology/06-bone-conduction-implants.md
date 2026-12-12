@@ -2,7 +2,7 @@
 title: Bone conduction implants
 desc: How bone conduction implants work, sending sound through the skull bone to the inner ear; types (percutaneous, passive and active transcutaneous, non-surgical), indications in conductive, mixed and single-sided hearing loss, results, complications and aftercare.
 img: audiol-implantes-de-conduccion-ose
-img_alt: Diagram of a bone conduction sound processor worn behind the ear
+img_alt: Bone conduction implant shown actual size in an adult's hand
 img_pie: Bone conduction implants send sound vibration through the bone, bypassing the ear canal and middle ear.
 health: si
 grupo: Hearing and hearing rehabilitation

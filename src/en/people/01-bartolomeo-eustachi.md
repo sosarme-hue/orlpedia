@@ -7,6 +7,7 @@ campo: Anatomy, otology, dentistry
 aporte: Gave the first accurate description of the auditory (Eustachian) tube and the fine anatomy of the middle ear
 premio: —
 img: person-bartolomeo-eustachi
+img_alt: Portrait of the anatomist Bartolomeo Eustachi
 grupo: People
 rel: oido-nariz-y-garganta/la-trompa-de-eustaquio, enfermedades/disfuncion-de-la-trompa-de-eustaquio, personajes/antonio-maria-valsalva, historia/historia-de-la-otorrinolaringologia, tratamientos/dilatacion-con-balon-de-la-trompa-de-eustaquio
 ---

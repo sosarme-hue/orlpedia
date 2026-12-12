@@ -2,7 +2,7 @@
 title: Laryngeal cancer
 desc: Laryngeal cancer is almost always a squamous cell carcinoma linked to smoking and alcohol. Hoarseness lasting more than 3 weeks in a smoker should be investigated with laryngoscopy: at an early stage most cases are cured and the voice is often preserved.
 img: enferm-cancer-de-laringe
-img_alt: Illustration of the larynx seen from above with a lesion on one vocal cord
+img_alt: Endoscopic view of a cancer of the larynx
 img_pie: Vocal cord cancer causes hoarseness very early, which allows it to be diagnosed at a curable stage.
 health: si
 grupo: Head and neck

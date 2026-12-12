@@ -2,7 +2,7 @@
 title: Estapedectomía y estapedotomía
 desc: Cirugía del estribo para la otosclerosis: se sustituye el estribo fijado por una pequeña prótesis que devuelve la vibración al oído interno. Indicaciones, cómo se hace, resultados, riesgos (incluida la rara pérdida total de audición), cuidados y la alternativa del audífono.
 img: tratam-estapedectomia-y-estapedoto
-img_alt: Microscopio quirúrgico preparado para una cirugía de oído
+img_alt: Vista endoscópica intraoperatoria de una estapedotomía en la platina del estribo
 img_pie: La cirugía del estribo se hace a través del conducto auditivo con microscopio o endoscopio.
 health: si
 grupo: Oído

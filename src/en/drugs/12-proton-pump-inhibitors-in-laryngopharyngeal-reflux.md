@@ -2,7 +2,7 @@
 title: Proton pump inhibitors in laryngopharyngeal reflux
 desc: Omeprazole and other PPIs are widely prescribed for hoarseness, throat clearing or a lump in the throat blamed on reflux, but trials show little benefit over placebo. When a trial makes sense, how long, risks of long-term use and alternatives.
 img: farmac-inhibidores-de-la-bomba-de-
-img_alt: Schematic illustration of the larynx and oesophagus
+img_alt: Molecular models of the two enantiomers of omeprazole
 img_pie: In laryngopharyngeal reflux, stomach contents may reach the larynx and pharynx.
 health: si
 grupo: Medicines in ENT

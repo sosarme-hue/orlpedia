@@ -2,7 +2,7 @@
 title: Guías de faringoamigdalitis y amigdalectomía
 desc: Qué dicen NICE NG84, IDSA, ESCMID, los consensos españoles (semFYC-SEIMC y AEP) y la guía AAO-HNS 2019 sobre el dolor de garganta: escalas Centor y FeverPAIN, test rápido, cuándo dar antibiótico y cuándo operar las amígdalas.
 img: guias-guias-de-faringoamigdalitis-
-img_alt: Exploración de la garganta con depresor lingual y luz
+img_alt: Lámina histórica del Gray: cavidad oral con la lengua traccionada hacia delante
 img_pie: La mayoría de los dolores de garganta son víricos y se curan solos; las guías ayudan a decidir quién necesita antibiótico y quién cirugía.
 health: si
 grupo: Guías y sociedades

@@ -2,7 +2,7 @@
 title: Ronquido
 desc: Roncar es muy frecuente y a menudo inofensivo, pero puede ser la señal de una apnea obstructiva del sueño, sobre todo si hay pausas respiratorias, somnolencia de día o tensión alta. Por qué se ronca, cuándo preocuparse, qué pruebas se hacen y qué tratamientos funcionan en adultos y niños.
 img: sintom-ronquido
-img_alt: Persona dormida boca arriba junto a su pareja despierta que se tapa los oídos
+img_alt: Hombre dormido tumbado en su cama
 img_pie: El ronquido se produce por la vibración de los tejidos blandos de la garganta durante el sueño.
 health: si
 grupo: Garganta, voz y cuello

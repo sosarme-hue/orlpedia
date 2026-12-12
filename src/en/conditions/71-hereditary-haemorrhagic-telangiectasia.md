@@ -2,7 +2,7 @@
 title: Hereditary haemorrhagic telangiectasia
 desc: Hereditary haemorrhagic telangiectasia (Osler-Weber-Rendu disease) is a genetic blood vessel disorder causing recurrent nosebleeds, red spots on the skin and lining of the mouth, and malformations in the lungs, liver and brain. Diagnosis, genes, screening, treatment and follow-up.
 img: enferm-telangiectasia-hemorragica-
-img_alt: Illustration of small red vascular dilatations on the lips, tongue and nasal lining
+img_alt: Lips with multiple telangiectasias, small red vascular spots
 img_pie: Telangiectasias are small dilated blood vessels that bleed easily, especially in the nose.
 health: si
 grupo: Smell, bleeding and trauma

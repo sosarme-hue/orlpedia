@@ -2,7 +2,7 @@
 title: Logoaudiometría
 desc: La prueba que mide cuánto se entiende la palabra, y no solo cuánto se oye. Umbral de recepción verbal, porcentaje de palabras reconocidas, pruebas de habla en ruido en español, cómo se hace, cómo se interpreta y para qué sirve en audífonos e implantes cocleares.
 img: prueba-logoaudiometria
-img_alt: Persona en una cabina de audiometría repitiendo palabras que escucha por los auriculares
+img_alt: Audiómetro, aparato para realizar pruebas de audición
 img_pie: En la logoaudiometría se repiten palabras o frases que se oyen a distintas intensidades.
 health: si
 grupo: Exploración y audiología

@@ -2,7 +2,7 @@
 title: Atragantamiento y cuerpo extraño en la vía aérea
 desc: Un trozo de comida o un objeto que tapa la laringe o la tráquea puede matar en minutos. Qué hacer ya (golpes en la espalda y compresiones abdominales o torácicas), qué no hacer, por qué un niño con tos persistente tras atragantarse necesita broncoscopia y cómo prevenirlo.
 img: urgenc-atragantamiento-y-cuerpo-ex
-img_alt: Ilustración de un adulto que da golpes en la espalda a otro que se atraganta
+img_alt: Ilustración de la maniobra de Heimlich con el punto donde se aplica la presión
 img_pie: Ante un atragantamiento grave, la secuencia es golpes en la espalda y compresiones, alternados, y llamar al 112.
 health: si
 grupo: Urgencias ORL

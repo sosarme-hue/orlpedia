@@ -2,7 +2,7 @@
 title: Escucha segura: auriculares, conciertos y ocio
 desc: Cómo disfrutar de la música, los conciertos y el ocio sin dañar el oído. El presupuesto sonoro semanal de la OMS, qué auriculares conviene usar, funciones de los móviles, tapones con filtro, el estándar de la OMS para locales y festivales y qué hacer si tras salir te pitan los oídos.
 img: oido-n-escucha-segura-auriculares-
-img_alt: Ilustración de una persona joven con auriculares y un indicador de volumen en el móvil
+img_alt: Público de un concierto frente a las luces del escenario
 img_pie: El riesgo depende del volumen y del tiempo: bajar unos decibelios permite escuchar mucho más tiempo con seguridad.
 health: si
 grupo: Salud y prevención

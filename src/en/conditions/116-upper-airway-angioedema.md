@@ -2,7 +2,7 @@
 title: Upper airway angioedema
 desc: Angioedema is deep swelling of the skin and mucous membranes that, when it affects the tongue, pharynx or larynx, can close the airway. Types (allergic, ACE inhibitor, hereditary), what to do, specific treatments and prevention.
 img: enferm-angioedema-de-las-vias-alta
-img_alt: Illustration of the head and neck with swelling of the lips, tongue and larynx
+img_alt: Markedly swollen tongue due to angioedema
 img_pie: Angioedema can swell the lips, tongue, uvula and larynx within a few hours.
 health: si
 grupo: Swallowing and airway

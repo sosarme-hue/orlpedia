@@ -7,6 +7,7 @@ campo: Disability rights activism, writing
 aporte: First deafblind person to earn a university degree and a worldwide advocate for deafblind people
 premio: Presidential Medal of Freedom (1964)
 img: person-helen-keller
+img_alt: Helen Keller seated holding a magnolia flower, around 1920
 grupo: People
 rel: personajes/alexander-graham-bell, enfermedades/hipoacusia-congenita, audiologia/lengua-de-signos-comunidad-sorda-y-accesibilidad, historia/historia-de-la-educacion-de-las-personas-sordas, oido-nariz-y-garganta/vacunas-y-enfermedades-orl
 ---

@@ -2,7 +2,7 @@
 title: Oropharyngeal dysphagia
 desc: Oropharyngeal dysphagia is difficulty forming a bolus and moving it from the mouth to the oesophagus without it entering the airway. It is very common in older people, after stroke and in neurological disease, and causes malnutrition and pneumonia. Symptoms, screening, FEES, videofluoroscopy, textures and rehabilitation.
 img: enferm-disfagia-orofaringea
-img_alt: Side-view illustration of the mouth, pharynx and larynx during swallowing
+img_alt: Diagram of the digestive tract with the oesophagus highlighted
 img_pie: In the oropharyngeal phase the larynx rises and closes so that the bolus enters the oesophagus and not the airway.
 health: si
 grupo: Swallowing and airway

@@ -2,7 +2,7 @@
 title: Sleep apnoea surgery and hypoglossal nerve stimulation
 desc: When CPAP is not tolerated or there is a correctable obstruction, surgery to the nose, palate, tongue or jaws and the hypoglossal nerve stimulator are alternatives. Who is a candidate, sleep endoscopy, real-world efficacy from the trials, risks and alternatives.
 img: tratam-cirugia-de-la-apnea-del-sue
-img_alt: Diagram of the upper airway during sleep showing the collapse points at the palate and tongue
+img_alt: Historical Gray's Anatomy plate: hypoglossal nerve, cervical plexus and their branches
 img_pie: Sleep apnoea surgery aims to widen or stabilise the airway at the point where it collapses during sleep.
 health: si
 grupo: Throat, voice and airway

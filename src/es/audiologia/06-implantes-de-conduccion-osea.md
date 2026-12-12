@@ -2,7 +2,7 @@
 title: Implantes de conducción ósea
 desc: Cómo funcionan los implantes de conducción ósea, que transmiten el sonido por el hueso del cráneo hasta el oído interno; tipos (percutáneos, transcutáneos pasivos y activos, sin cirugía), indicaciones en la hipoacusia de transmisión, mixta y unilateral, resultados, complicaciones y cuidados.
 img: audiol-implantes-de-conduccion-ose
-img_alt: Esquema de un procesador de conducción ósea colocado detrás de la oreja
+img_alt: Implante de conducción ósea a tamaño real sobre la mano de un adulto
 img_pie: Los implantes de conducción ósea envían la vibración del sonido a través del hueso, sin pasar por el conducto ni el oído medio.
 health: si
 grupo: Audición y rehabilitación auditiva

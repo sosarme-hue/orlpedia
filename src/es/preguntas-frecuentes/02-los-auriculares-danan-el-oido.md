@@ -2,7 +2,7 @@
 title: ¿Los auriculares dañan el oído?
 desc: Los auriculares no dañan el oído por sí mismos; lo que daña es el volumen alto durante mucho tiempo. La OMS fija un límite semanal de exposición y estima que más de mil millones de jóvenes escuchan de forma insegura. Cómo usarlos sin riesgo.
 img: pregun-los-auriculares-danan-el-oi
-img_alt: Ilustración de una persona joven escuchando música con auriculares
+img_alt: Chica escuchando música con unos auriculares puestos
 img_pie: El riesgo depende de la dosis de sonido: volumen por tiempo de escucha.
 health: si
 grupo: Preguntas frecuentes

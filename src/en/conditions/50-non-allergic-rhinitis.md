@@ -2,7 +2,7 @@
 title: Non-allergic rhinitis
 desc: Non-allergic rhinitis causes a runny nose, postnasal drip and nasal blockage without any demonstrable allergy. It includes idiopathic (vasomotor) rhinitis, eosinophilic rhinitis (NARES), rhinitis of pregnancy, of older people, gustatory rhinitis and drug-induced rhinitis. Diagnosis, treatment and when to refer.
 img: enferm-rinitis-no-alergica
-img_alt: Illustration of a nose with congested lining and drops of mucus
+img_alt: White tissues in a blue box
 img_pie: In non-allergic rhinitis the nose reacts to temperature changes, smells or food without any allergy.
 health: si
 grupo: Rhinitis and nasal obstruction

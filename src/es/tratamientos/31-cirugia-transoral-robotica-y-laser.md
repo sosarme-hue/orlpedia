@@ -2,7 +2,7 @@
 title: Cirugía transoral robótica y láser
 desc: Operar tumores de la garganta y la laringe a través de la boca, sin cortar el cuello ni la mandíbula, con láser y microscopio o con un robot. Indicaciones, resultados frente a la radioterapia, ensayos ORATOR y E3311, riesgos, recuperación y límites.
 img: tratam-cirugia-transoral-robotica-
-img_alt: Esquema de un abordaje quirúrgico a través de la boca hacia la orofaringe y la laringe
+img_alt: Brazos de un sistema de cirugía robótica junto a la mesa del paciente
 img_pie: La cirugía transoral llega al tumor por la boca, sin incisiones externas en la cara ni en el cuello.
 health: si
 grupo: Cabeza y cuello

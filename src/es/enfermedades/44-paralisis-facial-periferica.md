@@ -2,7 +2,7 @@
 title: Parálisis facial periférica (de Bell)
 desc: La parálisis de Bell es una debilidad brusca de toda una mitad de la cara, sin causa identificable, por inflamación del nervio facial. Afecta a unas 20-30 personas por 100.000 cada año. Los corticoides en las primeras 72 horas mejoran la recuperación; el cuidado del ojo es esencial.
 img: enferm-paralisis-facial-periferica
-img_alt: Ilustración de un rostro con la mitad derecha caída e imposibilidad de cerrar el ojo
+img_alt: Lámina histórica del Gray: nervios del cuero cabelludo, la cara y el cuello
 img_pie: En la parálisis facial periférica se afecta toda la hemicara, incluida la frente.
 health: si
 grupo: Oído en la infancia, nervio facial y tumores

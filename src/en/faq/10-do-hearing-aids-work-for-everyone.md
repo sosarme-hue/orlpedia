@@ -2,7 +2,7 @@
 title: Do hearing aids work for everyone?
 desc: They help the great majority of people with mild to severe hearing loss, but they do not restore normal hearing and do not work equally well for everyone: profound deafness may call for a cochlear implant and other losses for bone conduction implants. What to expect and what success depends on.
 img: pregun-los-audifonos-funcionan-par
-img_alt: Behind-the-ear hearing aid resting on a hand
+img_alt: Fitting a receiver-in-canal hearing aid on an ear
 img_pie: A well-chosen, well-fitted and regularly reviewed hearing aid improves communication and quality of life.
 health: si
 grupo: Frequently asked questions
@@ -13,7 +13,7 @@ rel: audiologia/audifonos-tipos-y-adaptacion, audiologia/implante-coclear-en-adu
 - **Short answer:** hearing aids help **the great majority** of people with **mild, moderate or severe** hearing loss, especially age-related sensorineural loss ([presbycusis](../../enfermedades/presbiacusia/)). But they **do not restore normal hearing**, the benefit varies from person to person and in some cases **they are not the best solution**: in profound deafness with poor speech understanding a **cochlear implant** may be indicated, and in certain conductive losses or discharging ears, a **bone conduction implant**.
 - **Why it matters:** the WHO (World Report on Hearing, 2021) estimates that more than 1.5 billion people have some degree of hearing loss, 430 million of them disabling, and that **around 83%** of those who could benefit from a hearing aid do not use one. Untreated hearing loss is linked to isolation, depression, falls and cognitive decline.
 - **What the guidelines recommend:** diagnosis with examination and [audiometry](../../pruebas/audiometria-tonal-liminar/), individual fitting with verification, follow-up and, if benefit is insufficient, consideration of implants (NICE NG98; WHO 2021).
-- **When to get help:** if your hearing is getting worse, you turn the TV up or struggle to follow group conversations. **Urgently (within hours or a few days)** if you suddenly lose hearing in one ear.
+- **When to get help:** if your hearing is getting worse, you turn the TV up or struggle to follow group conversations. **Urgently (today)** if you suddenly lose hearing in one ear.
 
 ## Who they work well for, and who less so
 

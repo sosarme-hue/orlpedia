@@ -2,7 +2,7 @@
 title: Simple snoring
 desc: Simple snoring is the noise made by the throat vibrating during sleep, without breathing pauses or daytime sleepiness. It affects about 4 in 10 men and 3 in 10 women in middle age. How to tell it apart from sleep apnoea, which measures work and which products do not.
 img: enferm-ronquido-simple
-img_alt: Illustration of a sleeping person with a narrowed upper airway
+img_alt: Couple in bed on a winter morning
 img_pie: Snoring happens when air makes the soft palate and other soft tissues of the throat vibrate during sleep.
 health: si
 grupo: Sleep and breathing

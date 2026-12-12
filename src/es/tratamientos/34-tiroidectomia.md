@@ -2,7 +2,7 @@
 title: Tiroidectomía
 desc: Cirugía que extirpa la mitad o todo el tiroides por cáncer, nódulos sospechosos, bocio que comprime o hipertiroidismo. Indicaciones según las guías vigentes, técnica, riesgos para la voz y las paratiroides, vida tras la cirugía y alternativas.
 img: tratam-tiroidectomia
-img_alt: Esquema del tiroides en la parte anterior del cuello con la tráquea y los nervios laríngeos
+img_alt: Ilustración anatómica de la glándula tiroides en vista anterior
 img_pie: El tiroides abraza la tráquea; detrás de él discurren los nervios de la voz y se esconden las glándulas paratiroides.
 health: si
 grupo: Cabeza y cuello

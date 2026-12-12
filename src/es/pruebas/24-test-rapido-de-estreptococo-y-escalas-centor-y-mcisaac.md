@@ -2,7 +2,7 @@
 title: Test rápido de estreptococo y escalas Centor y McIsaac
 desc: Cómo se decide si un dolor de garganta es por estreptococo y necesita antibiótico: las escalas Centor, McIsaac y FeverPAIN, el test rápido de antígeno en la consulta, las pruebas moleculares y el cultivo. Cómo se hace, qué fiabilidad tiene y qué recomiendan las guías.
 img: prueba-test-rapido-de-estreptococo
-img_alt: Profesional sanitario tomando una muestra de la garganta con un hisopo a una persona con la boca abierta
+img_alt: Microfotografía de bacterias Streptococcus pyogenes en una muestra de pus
 img_pie: El test rápido de estreptococo analiza en pocos minutos una muestra de las amígdalas tomada con un hisopo.
 health: si
 grupo: Nariz, garganta y cuello

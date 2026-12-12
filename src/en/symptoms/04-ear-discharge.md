@@ -2,7 +2,7 @@
 title: Ear discharge
 desc: Ear discharge (otorrhoea) is fluid, mucus or pus coming out of the ear canal. It is usually due to otitis externa or to otitis media that perforates the eardrum, but if it recurs, smells bad or is clear fluid after a head injury it needs investigation. Causes and when to seek help.
 img: sintom-supuracion-del-oido
-img_alt: Illustration of the ear canal with discharge
+img_alt: Otoscopic view of an eardrum with acute otitis media
 img_pie: Otorrhoea is a symptom: its appearance and context point to the cause.
 health: si
 grupo: Ear and balance

@@ -127,7 +127,7 @@ GPs can **diagnose and treat** most posterior canal BPPV in their own surgery. T
 |---|---|
 | Acute vertigo with neurological signs, inability to walk, sudden severe headache | **A&E or 112 in Europe, 999 in the UK, or your local emergency number**, without delay |
 | Acute continuous vertigo with nystagmus in someone with vascular risk factors, with no reliable HINTS available | Hospital emergency department the same day |
-| Vertigo with sudden hearing loss | ENT within hours or a few days (see [sudden deafness](../../urgencias/sordera-subita-urgencia-auditiva/)) |
+| Vertigo with sudden hearing loss | ENT within 24 hours (see [sudden deafness](../../urgencias/sordera-subita-urgencia-auditiva/)) |
 | Atypical Dix–Hallpike (downbeating, persistent, non-fatiguing nystagmus) | Urgent neurology or neuro-otology, with MRI |
 | BPPV not improving after 2–3 well-performed manoeuvres, or very frequent recurrence | ENT or neuro-otology, soon |
 | Chronic dizziness for more than three months with visual or postural triggers | Consider persistent postural-perceptual dizziness and vestibular rehabilitation |

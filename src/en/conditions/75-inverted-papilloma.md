@@ -2,7 +2,7 @@
 title: Inverted papilloma
 desc: A benign tumour of the lining of the nose and sinuses that grows inwards, is usually one-sided, tends to come back and in a minority is associated with carcinoma. Symptoms, endoscopy, CT and MRI, Krouse staging, endoscopic surgery and long-term follow-up.
 img: enferm-papiloma-invertido
-img_alt: Illustration of a polyp-like mass in a nasal passage seen through an endoscope
+img_alt: High-magnification micrograph of an inverted papilloma, H&E stain
 img_pie: Inverted papilloma usually appears on one side of the nose, on the lateral nasal wall or in the maxillary sinus.
 health: si
 grupo: Advanced rhinology and skull base

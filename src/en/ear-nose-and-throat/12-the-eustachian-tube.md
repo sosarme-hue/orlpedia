@@ -2,7 +2,7 @@
 title: The Eustachian tube
 desc: The Eustachian tube is the passage linking the middle ear with the upper part of the throat. It opens when we swallow or yawn to equalise pressure, drain the ear and protect it. Anatomy, functions, why it fails more in children, types of dysfunction, tests and treatments.
 img: oido-n-la-trompa-de-eustaquio
-img_alt: Illustration of the middle ear and the Eustachian tube connecting it with the nasopharynx
+img_alt: Historical Gray's Anatomy plate: section through the structures of the ear
 img_pie: The Eustachian tube connects the middle ear with the nasopharynx and opens for an instant when we swallow or yawn.
 health: si
 grupo: How they work
@@ -108,7 +108,7 @@ The GP or paediatrician performs otoscopy, examines the nose and, where availabl
 
 | Situation | Priority |
 |---|---|
-| Sudden loss of hearing in one ear, with or without a blocked feeling | **Urgent, within hours or 1-2 days** ([sudden deafness](../../urgencias/sordera-subita-urgencia-auditiva/)) |
+| Sudden loss of hearing in one ear, with or without a blocked feeling | **Urgent, today** ([sudden deafness](../../urgencias/sordera-subita-urgencia-auditiva/)) |
 | Adult with one-sided glue ear without an obvious cold, especially with nasal blockage, nosebleeds or a neck lump | **Soon or suspected cancer pathway** (rule out nasopharyngeal tumour) |
 | Symptoms for over 3 months, eardrum retraction, discharge or suspected cholesteatoma | **Soon (ENT)** |
 | Child with glue ear for over 3 months with hearing loss or speech delay | **Routine to soon (ENT and audiology)** |

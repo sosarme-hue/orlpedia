@@ -2,7 +2,7 @@
 title: Hipertrofia adenoidea
 desc: Las adenoides («vegetaciones») crecen en la infancia y, si son muy grandes, tapan la nariz, hacen roncar y favorecen otitis. Edad, síntomas, grados endoscópicos, relación con la apnea del sueño y la otitis serosa, corticoides nasales y cuándo está indicada la adenoidectomía.
 img: enferm-hipertrofia-adenoidea
-img_alt: Ilustración de la rinofaringe de un niño con adenoides agrandadas detrás de la nariz
+img_alt: Ilustración médica de unas adenoides agrandadas que bloquean el paso del aire por la nariz
 img_pie: Las adenoides están detrás de la nariz, en la parte alta de la faringe, y pueden agrandarse en la infancia.
 health: si
 grupo: Rinitis y obstrucción nasal

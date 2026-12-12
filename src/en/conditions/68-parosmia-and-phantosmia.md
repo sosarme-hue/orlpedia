@@ -2,7 +2,7 @@
 title: Parosmia and phantosmia
 desc: In parosmia familiar smells become distorted, often rotten or burnt; in phantosmia you smell something that is not there. Both are common after viral infections such as COVID-19. Causes, tests, smell training, eating tips and when to think of another cause.
 img: enferm-parosmia-y-fantosmia
-img_alt: Illustration of a person smelling a cup of coffee with a look of disgust
+img_alt: A pile of roasted coffee beans
 img_pie: In parosmia, everyday foods such as coffee or onion can smell unpleasant.
 health: si
 grupo: Smell, bleeding and trauma

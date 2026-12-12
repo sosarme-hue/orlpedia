@@ -2,7 +2,7 @@
 title: Hoarseness
 desc: Hoarseness (dysphonia) is a change in the quality, pitch or effort of the voice. It is nearly always due to laryngitis or voice misuse and clears up within days, but if it lasts more than 3-4 weeks, especially in smokers, the vocal folds must be examined. Causes, warning signs and who assesses it.
 img: sintom-ronquera
-img_alt: Person raising a hand to their throat while trying to speak
+img_alt: Historical Gray's Anatomy plate: the larynx and vocal cords
 img_pie: Short-lived hoarseness after a cold is common; hoarseness that lasts more than a few weeks needs someone to look at the vocal folds.
 health: si
 grupo: Throat, voice and neck

@@ -2,7 +2,7 @@
 title: Vestibular migraine
 desc: Vestibular migraine is the commonest cause of spontaneous episodic vertigo: attacks of vertigo lasting minutes to days in people with migraine, with or without headache. Bárány Society criteria, how to tell it from Ménière’s disease and stroke, triggers, treatment and prevention.
 img: enferm-migrana-vestibular
-img_alt: Illustration of the head showing the inner ear and the brain’s balance pathways
+img_alt: Man with his eyes closed holding his temples
 img_pie: In vestibular migraine the ear is usually healthy; the problem lies in how the brain processes balance signals.
 health: si
 grupo: Balance and neurotology
@@ -157,7 +157,7 @@ The predisposition cannot be avoided, but attacks can be reduced: an **attack di
 
 The course **fluctuates**: there are periods with many attacks and others almost free of them. In a follow-up of almost 9 years (Radtke and colleagues, *Neurology*, 2012), attack frequency fell in just over half of patients, but the proportion with mild examination abnormalities and hearing symptoms increased over time, so the diagnosis should be reviewed if symptoms change. Vestibular migraine **does not cause severe deafness** or progressive damage to the ear. Some people go on to develop chronic dizziness (persistent postural-perceptual dizziness), which has its own treatment.
 
-**Warning signs**: call **112 in Europe, 999 in the UK, or your local emergency number**, or go to A&E, if vertigo comes with **difficulty speaking, double vision, weakness or numbness on one side of the body, clumsiness, inability to walk, a sudden and very severe headache ("the worst of my life") or loss of consciousness**, especially if it is the first time or different from your usual attacks. Seek help within hours or a day or two if you suddenly lose hearing in one ear.
+**Warning signs**: call **112 in Europe, 999 in the UK, or your local emergency number**, or go to A&E, if vertigo comes with **difficulty speaking, double vision, weakness or numbness on one side of the body, clumsiness, inability to walk, a sudden and very severe headache ("the worst of my life") or loss of consciousness**, especially if it is the first time or different from your usual attacks. Seek help today if you suddenly lose hearing in one ear.
 
 ## Myths and facts
 

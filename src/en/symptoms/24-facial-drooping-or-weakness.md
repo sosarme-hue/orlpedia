@@ -2,7 +2,7 @@
 title: Facial drooping or weakness
 desc: Half the face suddenly drooping may be a stroke, which needs an emergency call, or a facial nerve palsy, usually Bell's palsy, which is best treated within 72 hours. How to tell them apart, other causes (ear, parotid, shingles), eye care and who assesses it.
 img: sintom-cara-caida-o-debilidad-faci
-img_alt: Illustration of a face with asymmetry from weakness of one side
+img_alt: Diagram of Bell's palsy with weakness on one side of the face
 img_pie: With sudden facial drooping, stroke must be ruled out first; then the cause of the facial nerve palsy is sought.
 health: si
 grupo: Throat, voice and neck

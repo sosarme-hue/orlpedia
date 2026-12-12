@@ -2,7 +2,7 @@
 title: Acute pharyngitis
 desc: Acute pharyngitis, a sore throat lasting a few days, is in most cases viral and clears up on its own within a week. Only 5-15% of adults and 15-30% of children have strep. Centor and FeverPAIN scores, rapid testing, what helps and when to worry.
 img: enferm-faringitis-aguda
-img_alt: Illustration of a red, inflamed throat seen through an open mouth
+img_alt: A girl's tonsils seen through her open mouth
 img_pie: In acute pharyngitis the throat becomes red and inflamed, nearly always because of a virus.
 health: si
 grupo: Pharynx, tonsils and mouth

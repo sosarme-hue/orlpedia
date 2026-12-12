@@ -103,7 +103,7 @@ In general practice or urgent care the clinician takes a history (onset, duratio
 | Situation | Action |
 |---|---|
 | Vertigo with neurological symptoms or signs, sudden headache, central HINTS or inability to walk | **A&E / 999 or 112** |
-| Vertigo with sudden hearing loss | ENT assessment **within hours or 1-2 days** (possible sudden sensorineural hearing loss) |
+| Vertigo with sudden hearing loss | ENT assessment **today** (possible sudden sensorineural hearing loss) |
 | Vestibular neuritis not improving after a week, or persistent unsteadiness | **Soon** referral to ENT or vestibular rehabilitation |
 | Recurrent attacks with fluctuating hearing loss and tinnitus | **Routine or soon** ENT referral (suspected Ménière's) |
 | Positional vertigo not responding to 2-3 correctly performed manoeuvres | **Routine** referral to ENT or neuro-otology |

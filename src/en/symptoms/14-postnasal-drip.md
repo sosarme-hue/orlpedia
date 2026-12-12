@@ -2,7 +2,7 @@
 title: Postnasal drip
 desc: Postnasal drip is the feeling of mucus running from the back of the nose into the throat, causing throat clearing or cough. It is usually due to rhinitis, colds or sinusitis, but sometimes the nose is healthy and the problem is an oversensitive throat. Causes, warning signs and what to do.
 img: sintom-goteo-posnasal
-img_alt: Diagram of the nose and throat with mucus running down behind the palate
+img_alt: Medical illustration of the upper respiratory system
 img_pie: Mucus running down behind the nose is normal; it becomes bothersome when it increases, thickens or the throat becomes more sensitive.
 health: si
 grupo: Nose

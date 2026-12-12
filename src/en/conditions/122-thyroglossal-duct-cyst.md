@@ -2,7 +2,7 @@
 title: Thyroglossal duct cyst
 desc: A thyroglossal cyst is a remnant of the path the thyroid took in the embryo; it is the most common congenital neck mass in children. A midline lump that rises on swallowing or poking out the tongue. Diagnosis with ultrasound and treatment with the Sistrunk operation.
 img: enferm-quiste-del-conducto-tiroglo
-img_alt: Illustration of the neck with a midline cyst above the thyroid gland
+img_alt: Ultrasound images of a thyroglossal duct cyst
 img_pie: A thyroglossal cyst appears in the midline of the neck, close to the hyoid bone.
 health: si
 grupo: Paediatric ENT

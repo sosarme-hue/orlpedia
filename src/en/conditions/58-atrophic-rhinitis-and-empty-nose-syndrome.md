@@ -2,7 +2,7 @@
 title: Atrophic rhinitis and empty nose syndrome
 desc: Atrophic rhinitis thins the nasal lining and fills the nose with foul-smelling crusts; empty nose syndrome causes a feeling of suffocation with a nose that is "too open", almost always after turbinate surgery. Causes, the ENS6Q questionnaire, rinses, psychological support and surgery.
 img: enferm-rinitis-atrofica-y-sindrome
-img_alt: Illustration of a wide nasal cavity with reduced turbinates and crusts
+img_alt: Historical Gray's Anatomy plate: lateral wall of the nasal cavity with the ethmoid bone
 img_pie: In atrophic rhinitis and empty nose syndrome the nasal cavity is wide, yet the person feels dryness and a lack of air.
 health: si
 grupo: Rhinitis and nasal obstruction

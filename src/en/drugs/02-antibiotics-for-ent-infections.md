@@ -2,7 +2,7 @@
 title: Antibiotics for ENT infections
 desc: Most ear infections, sore throats and sinusitis get better without antibiotics. When they are needed, why amoxicillin and penicillin remain first choice, what to do about penicillin allergy, side effects and resistance.
 img: farmac-antibioticos-en-las-infecci
-img_alt: Blister pack of capsules and a bottle of children's suspension, generic illustration
+img_alt: Ball-and-stick model of the amoxicillin molecule
 img_pie: In ear, nose and throat infections, antibiotics help a minority of carefully selected cases.
 health: si
 grupo: Medicines in ENT

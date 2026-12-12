@@ -2,7 +2,7 @@
 title: Absceso retrofaríngeo y parafaríngeo
 desc: Infecciones con pus en los espacios profundos del cuello, detrás o a los lados de la faringe. Dan fiebre, dolor al tragar, cuello rígido o hinchado y pueden obstruir la vía aérea o bajar al tórax. Niños pequeños y adultos, TC, antibióticos, drenaje y signos de alarma.
 img: enferm-absceso-retrofaringeo-y-par
-img_alt: Ilustración de un corte del cuello con los espacios retrofaríngeo y parafaríngeo señalados
+img_alt: Radiografía lateral del cuello con engrosamiento de partes blandas prevertebrales por absceso retrofaríngeo
 img_pie: Los espacios retrofaríngeo y parafaríngeo son compartimentos profundos del cuello por los que una infección puede extenderse.
 health: si
 grupo: Faringe, amígdalas y boca

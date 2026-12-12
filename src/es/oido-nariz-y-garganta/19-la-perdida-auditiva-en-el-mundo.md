@@ -2,7 +2,7 @@
 title: La pérdida auditiva en el mundo
 desc: Más de 1.500 millones de personas viven con algún grado de pérdida auditiva y unos 430 millones la tienen discapacitante, según el Informe mundial sobre la audición de la OMS. Causas a lo largo de la vida, desigualdades, costes, qué se puede prevenir y qué propone la OMS.
 img: oido-n-la-perdida-auditiva-en-el-m
-img_alt: Mapa del mundo estilizado con un símbolo de oído y ondas sonoras
+img_alt: Audífono pequeño y discreto sostenido entre los dedos
 img_pie: La pérdida auditiva afecta a una de cada cinco personas en el mundo, con grandes desigualdades en el acceso a la atención.
 health: si
 grupo: Salud y prevención

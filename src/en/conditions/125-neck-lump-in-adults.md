@@ -2,7 +2,7 @@
 title: Neck lump in adults
 desc: A neck lump in an adult is usually a reactive lymph node, but if it lasts more than 2-3 weeks, is hard or fixed, or appears in a smoker, cancer must be ruled out. Causes, risk features, ultrasound with needle aspiration, CT, urgent referral and what to avoid.
 img: enferm-masa-cervical-en-el-adulto
-img_alt: Illustration of an adult neck showing the lymph node groups and a lateral mass
+img_alt: Historical Gray's Anatomy plate: lymph nodes of the neck
 img_pie: Most neck lumps are benign, but in adults a persistent lump always deserves investigation.
 health: si
 grupo: Head and neck

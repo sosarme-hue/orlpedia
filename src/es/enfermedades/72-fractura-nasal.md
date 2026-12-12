@@ -2,7 +2,7 @@
 title: Fractura nasal
 desc: La fractura de los huesos de la nariz es la fractura facial más frecuente. Cómo reconocerla, por qué hay que descartar un hematoma del tabique, cuándo hacen falta pruebas de imagen, el plazo para recolocar la nariz, la rinoseptoplastia tardía y cuándo ir a urgencias.
 img: enferm-fractura-nasal
-img_alt: Ilustración de los huesos propios de la nariz y el tabique tras un golpe lateral
+img_alt: Radiografía de una fractura de los huesos propios de la nariz
 img_pie: Los huesos de la nariz son finos y sobresalen de la cara, por lo que se fracturan con facilidad.
 health: si
 grupo: Olfato, sangrado y traumatismos
@@ -194,7 +194,7 @@ El médico de familia, el pediatra o el médico de urgencias evalúan el traumat
 7. Tunkel DE, Anne S, Payne SC, et al. Clinical practice guideline: nosebleed (epistaxis). *Otolaryngol Head Neck Surg*. 2020;162(1 Suppl):S1-S38.
 8. Flint PW, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7.ª ed. Filadelfia: Elsevier; 2021 (capítulos de traumatismo nasal).
 9. Watkinson JC, Clarke RW, eds. *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8.ª ed. CRC Press; 2018 (capítulo de fracturas nasales).
-10. [ENT UK: información para pacientes sobre la nariz rota](https://www.entuk.org/).
+10. ENT UK: información para pacientes sobre la nariz rota (web: [entuk.org](https://www.entuk.org/)).
 11. [Sociedad Española de Otorrinolaringología y Cirugía de Cabeza y Cuello (SEORL-CCC)](https://seorl.net/).
 
 *Fuentes revisadas en diciembre de 2026.*

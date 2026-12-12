@@ -2,7 +2,7 @@
 title: Head and neck cancer imaging: CT, MRI and PET-CT
 desc: How CT, MRI, PET-CT and ultrasound are used to diagnose, stage (TNM) and monitor cancer of the mouth, pharynx and larynx. What each test adds, how to prepare, what the results mean and why a PET-CT at 12 weeks can spare people neck surgery.
 img: prueba-imagen-en-el-cancer-de-cabe
-img_alt: CT scanner in a radiology room
+img_alt: PET-CT scan showing a metastasis in a cervical lymph node
 img_pie: Imaging shows how far a head and neck tumour extends and helps plan its treatment.
 health: si
 grupo: Imaging

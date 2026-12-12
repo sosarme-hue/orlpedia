@@ -2,7 +2,7 @@
 title: Occupational hearing loss and regulations
 desc: Hearing loss from noise at work is preventable, yet it remains a common occupational disease. What the noise-at-work regulations require, how hearing is monitored with audiometry, which hearing protectors work, how it is recognised as an occupational disease and what primary care can do.
 img: audiol-hipoacusia-laboral-y-legisl
-img_alt: Worker wearing hearing protection earmuffs in an industrial setting
+img_alt: Hearing protection earmuffs with the dimensions of their cups
 img_pie: Hearing protection is the last line of defence; noise should first be reduced at source.
 health: si
 grupo: Hearing and hearing rehabilitation

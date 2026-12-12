@@ -2,7 +2,7 @@
 title: Implante vestibular
 desc: Un «implante coclear del equilibrio» que estimula eléctricamente los nervios de los canales semicirculares para devolver parte de la función vestibular a personas con vestibulopatía bilateral. Cómo funciona, qué han demostrado los primeros ensayos y por qué aún es experimental.
 img: noveda-implante-vestibular
-img_alt: Ilustración del oído interno con los canales semicirculares
+img_alt: Prototipo de implante vestibular otolítico con sus componentes
 img_pie: Los canales semicirculares detectan los giros de la cabeza; el implante vestibular intenta sustituir esa señal cuando se ha perdido.
 health: si
 grupo: Avances recientes

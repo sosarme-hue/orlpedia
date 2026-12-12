@@ -2,7 +2,7 @@
 title: Pérdida de olfato
 desc: La pérdida de olfato (hiposmia o anosmia) es frecuente y a menudo pasa inadvertida. Sus causas principales son la rinosinusitis, las infecciones víricas, los traumatismos y la edad; a veces anuncia una enfermedad neurológica. Causas, pruebas, entrenamiento olfativo y cuándo consultar.
 img: sintom-perdida-de-olfato
-img_alt: Persona que intenta oler una flor sin percibir su aroma
+img_alt: Persona oliendo flores de lavanda frescas
 img_pie: El olfato influye en el sabor de la comida, en la seguridad y en el ánimo; su pérdida merece una valoración.
 health: si
 grupo: Nariz

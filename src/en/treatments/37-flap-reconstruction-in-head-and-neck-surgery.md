@@ -2,7 +2,7 @@
 title: Flap reconstruction in head and neck surgery
 desc: After removing a tumour of the mouth, pharynx, larynx or face, flaps (local, pedicled or free microvascular) restore form and function: swallowing, speech, breathing and appearance. Types, indications, results, risks, aftercare and rehabilitation.
 img: tratam-reconstruccion-con-colgajos
-img_alt: Diagram of a free flap with its artery and vein joined to vessels in the neck
+img_alt: Diagram of a free flap transferred from one part of the body to another
 img_pie: In a free flap, the transferred tissue is kept alive by microscopic suturing of its artery and vein to vessels in the neck.
 health: si
 grupo: Head and neck

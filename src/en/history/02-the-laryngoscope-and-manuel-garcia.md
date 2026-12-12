@@ -2,7 +2,7 @@
 title: The laryngoscope and Manuel García
 desc: In 1854 a Spanish singing teacher, Manuel García, became the first person to see his own vocal cords, using a dentist's mirror and sunlight. How that experiment gave rise to laryngology and to the laryngoscopy now performed with fibreoptics and video.
 img: histor-el-laringoscopio-y-manuel-g
-img_alt: Old illustration of a laryngeal mirror and a head mirror
+img_alt: Classic ENT head mirror with its headband
 img_pie: A laryngeal mirror and a light source were all it took to see the larynx in a living person.
 grupo: History of ENT
 rel: personajes/manuel-garcia, pruebas/nasofibrolaringoscopia, pruebas/videolaringoestroboscopia, oido-nariz-y-garganta/como-se-produce-la-voz, historia/historia-de-la-otorrinolaringologia, enfermedades/disfonia

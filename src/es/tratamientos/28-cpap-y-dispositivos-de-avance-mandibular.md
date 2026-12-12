@@ -2,7 +2,7 @@
 title: CPAP y dispositivos de avance mandibular
 desc: La CPAP mantiene abierta la vía aérea con aire a presión durante el sueño y es el tratamiento de referencia de la apnea obstructiva moderada y grave; los dispositivos de avance mandibular son la principal alternativa. Cómo funcionan, eficacia, adherencia, efectos adversos y quién los indica.
 img: tratam-cpap-y-dispositivos-de-avan
-img_alt: Ilustración de una persona durmiendo con una mascarilla nasal de CPAP
+img_alt: Equipo de CPAP con tubo, mascarilla facial y fuente de alimentación
 img_pie: La CPAP envía aire a una presión constante que impide que la faringe se colapse durante el sueño.
 health: si
 grupo: Garganta, voz y vía aérea

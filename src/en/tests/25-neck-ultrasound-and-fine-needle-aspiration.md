@@ -2,7 +2,7 @@
 title: Neck ultrasound and fine-needle aspiration (FNA)
 desc: Neck ultrasound and fine-needle aspiration are the core tests for a neck lump, a thyroid nodule or a salivary gland swelling. What they are for, how they are done, what they feel like, how the Bethesda and Milan systems are read, and their limitations.
 img: prueba-ecografia-cervical-y-puncio
-img_alt: Ultrasound probe resting on the side of the neck of a person lying down
+img_alt: A doctor's hands performing a needle biopsy
 img_pie: Neck ultrasound uses sound waves rather than radiation and can guide a fine-needle aspiration in real time.
 health: si
 grupo: Nose, throat and neck

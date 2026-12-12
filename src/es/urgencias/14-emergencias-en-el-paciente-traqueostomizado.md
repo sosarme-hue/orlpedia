@@ -2,7 +2,7 @@
 title: Emergencias en el paciente traqueostomizado
 desc: Una cánula que se tapona o se sale puede matar en minutos. Cómo reconocer la obstrucción y la decanulación, qué hacer paso a paso, por qué un laringectomizado solo respira por el cuello y qué significa una hemorragia por la traqueostomía.
 img: urgenc-emergencias-en-el-paciente-
-img_alt: Ilustración de una cánula de traqueostomía colocada en la tráquea a través del cuello
+img_alt: Varias cánulas de traqueotomía de distintos modelos
 img_pie: La cánula de traqueostomía comunica la tráquea con el exterior; si se obstruye o se desplaza, la vía aérea se pierde.
 health: si
 grupo: Urgencias ORL

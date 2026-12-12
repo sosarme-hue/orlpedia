@@ -2,7 +2,7 @@
 title: Over-the-counter hearing aids
 desc: What the over-the-counter (OTC) hearing aids authorised by the FDA in 2022 are, who they are meant for and who they are not, how they differ from a sound amplifier and from a professionally fitted hearing aid, what the trials show, and the position in the UK, Spain and Europe.
 img: audiol-audifonos-sin-receta
-img_alt: Small hearing aid next to a mobile phone running an adjustment app
+img_alt: Charger for behind-the-ear hearing aids with one hearing aid in place
 img_pie: Over-the-counter hearing aids are adjusted on the device itself or through an app, without a professional fitting.
 health: si
 grupo: Hearing and hearing rehabilitation

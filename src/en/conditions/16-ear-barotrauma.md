@@ -2,7 +2,7 @@
 title: Ear barotrauma
 desc: Injury to the ear from a sudden change in pressure that the Eustachian tube cannot equalise, typically when a plane lands, when diving or in a hyperbaric chamber. It usually affects the middle ear and heals on its own, but inner ear barotrauma is an emergency. Prevention, treatment and returning to diving.
 img: enferm-barotrauma-otico
-img_alt: Diagram of the ear with the eardrum retracted by a pressure difference between the middle ear and the outside
+img_alt: Military flight surgeon performing a Valsalva manoeuvre on a colleague
 img_pie: When outside pressure rises and the tube does not open, the eardrum is pulled into the middle ear and may bleed or tear.
 health: si
 grupo: Outer and middle ear
@@ -78,7 +78,7 @@ In diving, vertigo and hearing loss after a dive may be due to **inner ear barot
 - Loud **tinnitus** of sudden onset.
 - **Vertigo**, nausea, vomiting, unsteadiness, sometimes triggered by coughing, straining or loud sounds; see [dizziness and vertigo](../../sintomas/mareo-y-vertigo/).
 
-**Warning signs**: **sudden hearing loss**, **vertigo** or **loud tinnitus** after a flight or a dive are not just a "blocked ear" and should be assessed **within hours or a day** (see [sudden deafness](../../urgencias/sordera-subita-urgencia-auditiva/)). If after diving you develop **weakness, tingling, joint pain, difficulty breathing, confusion or chest pain**, call **112 in Europe, 999 in the UK, or your local emergency number**.
+**Warning signs**: **sudden hearing loss**, **vertigo** or **loud tinnitus** after a flight or a dive are not just a "blocked ear" and should be assessed **today** (see [sudden deafness](../../urgencias/sordera-subita-urgencia-auditiva/)). If after diving you develop **weakness, tingling, joint pain, difficulty breathing, confusion or chest pain**, call **112 in Europe, 999 in the UK, or your local emergency number**.
 
 ## Diagnosis
 

@@ -2,7 +2,7 @@
 title: Láser en ORL
 desc: El láser permite cortar, vaporizar y coagular con gran precisión en la laringe, la faringe, la nariz y el oído. Tipos (CO2, KTP, azul, diodo, Nd:YAG, tulio), para qué se usa, qué ha demostrado frente a otras técnicas, riesgos como el fuego en la vía aérea y alternativas.
 img: tratam-laser-en-orl
-img_alt: Ilustración de un haz láser dirigido a través de un microscopio quirúrgico hacia la laringe
+img_alt: Equipo de láser de CO2 para uso quirúrgico
 img_pie: El láser en otorrinolaringología se usa sobre todo en la cirugía de la laringe a través de la boca.
 health: si
 grupo: Garganta, voz y vía aérea

@@ -2,7 +2,7 @@
 title: Noise-induced hearing loss
 desc: Prolonged exposure to loud noise, at work or during leisure, destroys cells in the inner ear and causes permanent hearing loss, often with tinnitus. It is the most common preventable hearing loss. How it develops, how it is detected, the law on noise at work and how to prevent it.
 img: enferm-hipoacusia-inducida-por-rui
-img_alt: Worker wearing ear defenders in a noisy industrial setting
+img_alt: Medical illustration of the anatomy of the outer, middle and inner ear
 img_pie: Noise damages the ear cumulatively; protecting your hearing in time is the only measure that prevents the loss.
 health: si
 grupo: Hearing and tinnitus
@@ -14,7 +14,7 @@ rel: audiologia/hipoacusia-laboral-y-legislacion, oido-nariz-y-garganta/ruido-y-
 - **How common it is:** The WHO estimates that more than 1 billion teenagers and young adults are at risk from unsafe listening practices (headphones, clubs, concerts), and noise-induced hearing loss is one of the most common occupational diseases worldwide, in Spain and in the UK.
 - **Symptoms or how it is found:** At first, ringing and a "muffled" ear after exposure that settle within hours; later, difficulty following speech in noisy places and persistent tinnitus. It is detected with pure-tone audiometry, which shows the notch at 3,000-6,000 Hz.
 - **Treatment and follow-up:** No medicine restores lost hearing. The essentials are avoiding further damage (reducing noise and wearing hearing protection), fitting hearing aids when the loss makes communication difficult, and managing tinnitus. People exposed at work are entitled to regular hearing checks (health surveillance).
-- **When to get help:** See a doctor if you notice you hear less well, struggle to follow conversations or the ringing does not go away. A sudden loss in one ear, after a blast or for no reason, should be assessed within hours or a day or two.
+- **When to get help:** See a doctor if you notice you hear less well, struggle to follow conversations or the ringing does not go away. A sudden loss in one ear, after a blast or for no reason, should be assessed today.
 
 ## What it is
 
@@ -142,7 +142,7 @@ After an intense exposure with sudden loss (for example a gunshot), the approach
 
 | Situation | Referral |
 |---|---|
-| Sudden loss in one or both ears, after noise or for no reason | **Urgent**: ENT assessment within hours or a day or two |
+| Sudden loss in one or both ears, after noise or for no reason | **Urgent**: ENT assessment today |
 | Hearing loss with vertigo, discharge, pain or neurological symptoms | Soon (urgent if there are acute neurological symptoms) |
 | Unexplained **asymmetrical** loss or tinnitus | Soon, to rule out a retrocochlear lesion |
 | Hearing loss that makes communication difficult | Routine: ENT or NHS audiology for assessment and hearing aid fitting |
@@ -175,7 +175,7 @@ For **leisure**, the WHO runs the *Make Listening Safe* initiative: the WHO-ITU 
 - Anyone still exposed should have **regular audiometry**: an average worsening of 10 dB or more at 2,000-4,000 Hz compared with baseline is a signal to review protection.
 - NIHL in youth **brings forward and worsens** age-related hearing loss and increases the risk of isolation; untreated hearing loss is one of the modifiable risk factors for dementia according to the 2024 *Lancet* Commission (see [hearing and cognitive decline](../../audiologia/audicion-y-deterioro-cognitivo/)).
 
-**Warning signs**: seek help within hours or a day or two if you lose hearing suddenly, especially in one ear, or if after a blast your ear feels blocked with loud ringing that does not improve within a few hours. Go to A&E immediately (112 in Europe, 999 in the UK, or your local emergency number) if hearing loss comes with vertigo and difficulty speaking, double vision, weakness or clumsiness.
+**Warning signs**: seek help today if you lose hearing suddenly, especially in one ear, or if after a blast your ear feels blocked with loud ringing that does not improve within a few hours. Go to A&E immediately (112 in Europe, 999 in the UK, or your local emergency number) if hearing loss comes with vertigo and difficulty speaking, double vision, weakness or clumsiness.
 
 ## Myths and facts
 

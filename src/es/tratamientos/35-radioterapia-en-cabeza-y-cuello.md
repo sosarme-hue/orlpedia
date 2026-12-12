@@ -2,7 +2,7 @@
 title: Radioterapia en cabeza y cuello
 desc: La radioterapia cura o controla muchos cánceres de boca, faringe, laringe, nasofaringe y glándulas salivales, sola, tras la cirugía o con quimioterapia. Cómo funciona la IMRT, qué se siente, efectos secundarios (boca seca, mucositis, disfagia), cuidados y seguimiento.
 img: tratam-radioterapia-en-cabeza-y-cu
-img_alt: Acelerador lineal de radioterapia con una máscara de inmovilización de cabeza y cuello
+img_alt: Paciente colocado en el acelerador antes de una sesión de radioterapia
 img_pie: La radioterapia moderna concentra la dosis en el tumor y reduce la que reciben las glándulas salivales y los músculos de la deglución.
 health: si
 grupo: Cabeza y cuello

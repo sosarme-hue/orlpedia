@@ -2,7 +2,7 @@
 title: Video head impulse test (vHIT)
 desc: El video head impulse test mide con unas gafas ligeras con cámara de alta velocidad cómo responde cada conducto semicircular del oído interno a giros bruscos de la cabeza. Para qué sirve, cómo se hace, qué significan la ganancia y las sacadas, y en qué se diferencia de las pruebas calóricas.
 img: prueba-video-head-impulse-test
-img_alt: Persona con unas gafas ligeras con cámara mientras un profesional le gira la cabeza con las manos
+img_alt: Esquema del reflejo vestíbulo-ocular durante un giro de la cabeza
 img_pie: En el video head impulse test, una cámara de alta velocidad registra los ojos durante pequeños giros rápidos de la cabeza.
 health: si
 grupo: Equilibrio

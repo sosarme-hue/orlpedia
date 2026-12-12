@@ -2,7 +2,7 @@
 title: Turbinate hypertrophy
 desc: The inferior turbinates warm and humidify the air we breathe, but when they stay enlarged they block the nose. Causes (rhinitis, septal deviation, medicines), telling the mucosal from the bony component, medical treatment and reduction techniques that preserve the lining.
 img: enferm-hipertrofia-de-cornetes
-img_alt: Illustration of a cross-section of the nasal cavity with an enlarged inferior turbinate
+img_alt: Historical Gray's Anatomy plate: lateral wall of the nasal cavity with the turbinates
 img_pie: The inferior turbinates can swell and narrow the airway through the nose.
 health: si
 grupo: Rhinitis and nasal obstruction

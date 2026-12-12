@@ -2,7 +2,7 @@
 title: Desviación del tabique nasal
 desc: El tabique que separa las dos fosas nasales casi nunca es recto, pero cuando se tuerce mucho puede tapar la nariz de forma crónica. Causas, exploración, escala NOSE, diagnóstico diferencial, tratamiento médico, septoplastia y qué dicen los ensayos NAIROS y de Van Egmond.
 img: enferm-desviacion-del-tabique-nasa
-img_alt: Ilustración esquemática de un tabique nasal desviado visto desde abajo
+img_alt: Lámina histórica del Gray: huesos y cartílagos del tabique nasal
 img_pie: Un tabique desviado estrecha una de las fosas nasales y puede dificultar el paso del aire.
 health: si
 grupo: Rinitis y obstrucción nasal

@@ -2,7 +2,7 @@
 title: Historia de la amigdalectomía
 desc: De Celso y Albucasis a la guillotina, la disección y la coblación: cómo la amigdalectomía pasó de operarse a casi todos los niños a indicarse con criterios estrictos basados en ensayos clínicos.
 img: histor-historia-de-la-amigdalectom
-img_alt: Ilustración histórica de instrumental quirúrgico para las amígdalas
+img_alt: Guillotina antigua para amigdalectomía en su estuche forrado de terciopelo
 img_pie: El instrumental para extirpar las amígdalas ha cambiado mucho en dos mil años.
 grupo: Historia de la ORL
 rel: tratamientos/amigdalectomia, enfermedades/amigdalitis-recurrente, guias/guias-de-faringoamigdalitis-y-amigdalectomia, urgencias/hemorragia-tras-amigdalectomia, enfermedades/apnea-obstructiva-del-sueno-infantil, preguntas-frecuentes/cuando-hay-que-operar-las-amigdalas

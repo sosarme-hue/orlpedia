@@ -2,7 +2,7 @@
 title: Earwax impaction
 desc: Earwax protects the ear, but when it builds up and blocks the canal it can cause muffled hearing, a blocked feeling, itching or tinnitus. Why it forms, who is at risk, drops, irrigation and microsuction, what to avoid and when to seek help.
 img: enferm-tapon-de-cerumen
-img_alt: Illustration of the external ear canal with a build-up of wax
+img_alt: Earwax plug in the ear canal
 img_pie: Earwax is made in the outer part of the canal and usually works its way out with jaw movement.
 health: si
 grupo: Outer and middle ear
@@ -14,7 +14,7 @@ rel: tratamientos/extraccion-de-cerumen-e-irrigacion-otica, pruebas/otoscopia-y-
 - **How common it is:** According to the AAO-HNS guideline (2017), about 10% of children, 5% of healthy adults and more than 30% of older people or people with learning disabilities have it at some point; in the UK an estimated 2.3 million people a year need wax removal (Munro and colleagues, 2023).
 - **Symptoms or how it is found:** A blocked ear, muffled hearing, itching, a feeling of fullness, tinnitus, sometimes dizziness or a reflex cough; it is confirmed by otoscopy.
 - **Treatment and follow-up:** Softening drops, irrigation with warm water, or microsuction and instrument removal by trained staff; if it causes no symptoms, it does not need removing.
-- **When to get help:** See a professional if your ear stays blocked for several days despite drops; seek help within hours or a day or two if hearing drops suddenly in one ear, or if there is severe pain, discharge, fever or marked dizziness.
+- **When to get help:** See a professional if your ear stays blocked for several days despite drops; seek help today if hearing drops suddenly in one ear, or if there is severe pain, discharge, fever or marked dizziness.
 
 ## What it is
 
@@ -79,7 +79,7 @@ Diagnosis is **clinical**, by [otoscopy](../../pruebas/otoscopia-y-otomicroscopi
 | **[Otomycosis](../otomicosis/)** | Intense itch, white or black cotton-wool-like debris | Cleaning by trained staff and topical antifungal |
 | **[Foreign body](../../urgencias/cuerpo-extrano-en-el-oido/)** | Visible object, children, insects | Removal under direct vision; never blind |
 | **Otitis media with effusion or Eustachian tube dysfunction** | Clear canal, dull or retracted drum, after a cold | Watchful waiting; tympanometry |
-| **[Sudden hearing loss](../hipoacusia-subita/)** | Abrupt loss in one ear with a clear canal or little wax | Assessment within hours or a few days |
+| **[Sudden hearing loss](../hipoacusia-subita/)** | Abrupt loss in one ear with a clear canal or little wax | Assessment today |
 | **Cholesteatoma** | White flakes, foul smell, chronic discharge | Refer to ENT |
 | **Exostoses** | Hard bony lumps in the canal, swimmers and surfers | ENT assessment if wax retention or infections |
 
@@ -130,7 +130,7 @@ In primary care the diagnosis is made by otoscopy, the clinician explains that w
 
 | Situation | Referral |
 |---|---|
-| Sudden hearing loss in one ear, especially with a clear canal | **Urgent** (same day or within 24-48 hours) to rule out sudden hearing loss |
+| Sudden hearing loss in one ear, especially with a clear canal | **Urgent** (today) to rule out sudden hearing loss |
 | Severe pain, fever, discharge or swelling after irrigation | **Urgent or soon**, depending on severity |
 | Perforation, grommets, mastoid cavity or irrigation contraindicated without access to microsuction | **Routine or soon** to ENT or a microsuction service |
 | Failure after drops and one or two attempts at irrigation | **Routine** |
@@ -149,7 +149,7 @@ In primary care the diagnosis is made by otoscopy, the clinician explains that w
 
 The outlook is **excellent**: removing the plug restores previous hearing in the vast majority of cases and relieves the blocked feeling and associated tinnitus. Impaction **tends to recur** in the same people, so a preventive plan is worthwhile. If muffled hearing or tinnitus persists after removal, another cause should be investigated with audiometry.
 
-**Warning signs**: seek help within hours or a day or two if you notice a **sudden loss of hearing in one ear** (do not simply blame the wax), if after irrigation you develop **severe pain, bleeding, discharge, fever or vertigo** that does not settle, or if the canal **swells** and hurts. Go to A&E or call 112 in Europe, 999 in the UK, or your local emergency number straight away if vertigo comes with difficulty speaking, double vision, weakness or inability to walk.
+**Warning signs**: seek help today if you notice a **sudden loss of hearing in one ear** (do not simply blame the wax), if after irrigation you develop **severe pain, bleeding, discharge, fever or vertigo** that does not settle, or if the canal **swells** and hurts. Go to A&E or call 112 in Europe, 999 in the UK, or your local emergency number straight away if vertigo comes with difficulty speaking, double vision, weakness or inability to walk.
 
 ## Myths and facts
 

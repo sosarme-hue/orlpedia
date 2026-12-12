@@ -2,7 +2,7 @@
 title: Cochlear implants in adults
 desc: How a cochlear implant works, who is a candidate (NICE criteria, the 60/60 rule and single-sided deafness), what assessment, surgery and rehabilitation involve, the results to expect, the risks, the link with cognitive decline, and the position in the UK and Spain.
 img: audiol-implante-coclear-en-adultos
-img_alt: Diagram of a cochlear implant with the external processor and the electrode inside the cochlea
+img_alt: Medical illustration of a cochlear implant in place in the ear
 img_pie: A cochlear implant turns sound into electrical impulses that stimulate the hearing nerve directly.
 health: si
 grupo: Hearing and hearing rehabilitation
@@ -122,7 +122,7 @@ GPs and practice nurses are key to making sure candidates **reach** the implant 
 | Adult with hearing aids who cannot follow conversations, relies on lip-reading or avoids the phone | Refer to ENT or audiology requesting cochlear implant assessment (the 60/60 rule is a useful guide) |
 | Older person "too old for surgery" | Age does not exclude: refer if in reasonable general health |
 | Profound single-sided deafness with tinnitus or difficulty in noise | Routine ENT referral |
-| Sudden hearing loss | **Urgent**: ENT within 24-72 hours (see [sudden sensorineural hearing loss](../../enfermedades/hipoacusia-subita/)) |
+| Sudden hearing loss | **Urgent**: ENT within 24 hours (see [sudden sensorineural hearing loss](../../enfermedades/hipoacusia-subita/)) |
 | Deafness after meningitis | **Very urgent**: risk of cochlear ossification |
 | Implant recipient with acute otitis media | Prompt antibiotic treatment and contact with their implant team |
 | Swelling, pain or discharge over the receiver, or sudden loss of sound | Soon to the implant service |

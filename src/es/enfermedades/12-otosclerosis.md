@@ -2,7 +2,7 @@
 title: Otosclerosis
 desc: Enfermedad del hueso del oído que fija el estribo y causa una pérdida de audición progresiva, a menudo en adultos jóvenes y más en mujeres. Tiene un componente hereditario. Audiometría, TC, audífonos y cirugía del estribo (estapedotomía), con muy buenos resultados en manos expertas.
 img: enferm-otosclerosis
-img_alt: Esquema del oído medio con el estribo fijado a la ventana oval por hueso anómalo
+img_alt: Estribo, el hueso más pequeño del oído medio humano
 img_pie: En la otosclerosis un foco de hueso anómalo fija la base del estribo e impide que transmita el sonido al oído interno.
 health: si
 grupo: Oído externo y medio
@@ -137,7 +137,7 @@ El médico de familia puede **sospecharla** con una buena anamnesis (pérdida pr
 
 | Situación | Derivación |
 |---|---|
-| **Pérdida brusca de audición** (con o sin otosclerosis conocida) | **Urgente, en horas o en uno o dos días**: puede ser una hipoacusia súbita |
+| **Pérdida brusca de audición** (con o sin otosclerosis conocida) | **Urgente, hoy mismo**: puede ser una hipoacusia súbita |
 | **Vértigo intenso, pérdida brusca de audición o fiebre** en los días o semanas siguientes a una cirugía de estribo | **Urgente (el mismo día)** al equipo que operó o a urgencias |
 | Hipoacusia conductiva progresiva con tímpano normal | **Normal** a ORL (audiometría, timpanometría y valoración de opciones) |
 | Hipoacusia mixta o neurosensorial progresiva en persona con otosclerosis | Preferente a ORL y audiología |
@@ -160,7 +160,7 @@ No hay forma conocida de prevenir la otosclerosis. Sí ayuda:
 
 La otosclerosis es **lentamente progresiva**. Con audífono o cirugía, la gran mayoría de las personas mantienen una **audición funcional** durante décadas. Tras la estapedotomía, la mejoría suele ser estable a largo plazo, aunque la vía ósea puede ir descendiendo con la edad y la enfermedad coclear. Conviene hacer **audiometrías periódicas** (por ejemplo, cada 1-2 años o si se nota un cambio). Tras la cirugía, se puede volar pasadas unas semanas si el especialista lo autoriza; el **buceo** suele desaconsejarse (ver [viajar en avión, bucear y oídos](../../oido-nariz-y-garganta/viajar-en-avion-bucear-y-oidos/)).
 
-**Señales de alarma**: tras una cirugía de estribo, ve a **urgencias de inmediato** si aparecen **vértigo intenso, vómitos o una pérdida brusca de audición**. En cualquier persona, una **pérdida brusca de audición en un oído** debe valorarse en horas o en uno o dos días.
+**Señales de alarma**: tras una cirugía de estribo, ve a **urgencias de inmediato** si aparecen **vértigo intenso, vómitos o una pérdida brusca de audición**. En cualquier persona, una **pérdida brusca de audición en un oído** debe valorarse hoy mismo.
 
 ## Mitos y realidades
 

@@ -2,7 +2,7 @@
 title: Do headphones damage hearing?
 desc: Headphones do not damage hearing in themselves; loud volume for long periods does. The WHO sets a weekly exposure limit and estimates that over a billion young people listen unsafely. How to use them without risk.
 img: pregun-los-auriculares-danan-el-oi
-img_alt: Illustration of a young person listening to music with headphones
+img_alt: Girl listening to music on headphones
 img_pie: The risk depends on the sound dose: volume multiplied by listening time.
 health: si
 grupo: Frequently asked questions

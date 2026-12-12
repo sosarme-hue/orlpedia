@@ -2,7 +2,7 @@
 title: Malformaciones vasculares y hemangiomas de cabeza y cuello
 desc: Las anomalías vasculares se dividen en tumores, como el hemangioma infantil, que crece y luego involuciona, y malformaciones venosas, linfáticas, capilares o arteriovenosas, que están desde el nacimiento y no desaparecen. Clasificación ISSVA, riesgos en la vía aérea y tratamientos actuales.
 img: enferm-malformaciones-vasculares-y
-img_alt: Ilustración de la cara y el cuello de un lactante con una mancha vascular rojiza
+img_alt: Microfotografía a gran aumento de un hemangioma capilar, tinción H&E
 img_pie: Hemangiomas y malformaciones vasculares son entidades distintas que se tratan de forma diferente.
 health: si
 grupo: ORL infantil

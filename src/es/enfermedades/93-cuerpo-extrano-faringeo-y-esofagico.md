@@ -2,7 +2,7 @@
 title: Cuerpo extraño faríngeo y esofágico
 desc: Espinas, huesos, bolos de carne, monedas, pilas de botón o imanes que se quedan en la garganta o en el esófago. Cuándo basta con observar, qué pruebas se hacen, cuándo es una urgencia y por qué una pila de botón nunca puede esperar.
 img: enferm-cuerpo-extrano-faringeo-y-e
-img_alt: Esquema de la faringe y el esófago con sus estrechamientos naturales
+img_alt: Lámina histórica del Gray: posición y relaciones del esófago en el cuello y el mediastino
 img_pie: Los cuerpos extraños tienden a quedarse en la amígdala, la base de la lengua y los estrechamientos del esófago.
 health: si
 grupo: Faringe, amígdalas y boca

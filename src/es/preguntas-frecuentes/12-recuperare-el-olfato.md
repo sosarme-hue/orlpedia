@@ -2,7 +2,7 @@
 title: ¿Recuperaré el olfato?
 desc: Depende de la causa. Tras un resfriado o la COVID-19 la mayoría lo recupera en semanas o meses, aunque una parte tarda años; con pólipos nasales suele mejorar con tratamiento; tras un golpe en la cabeza o con la edad es más difícil. Qué ayuda: entrenamiento olfativo y tratar la causa.
 img: pregun-recuperare-el-olfato
-img_alt: Persona oliendo un frasco de aceite esencial durante un entrenamiento olfativo
+img_alt: Campos de lavanda en flor en Inglaterra
 img_pie: El entrenamiento olfativo con varios olores, dos veces al día durante meses, es el tratamiento con más respaldo en la pérdida de olfato posviral.
 health: si
 grupo: Preguntas frecuentes

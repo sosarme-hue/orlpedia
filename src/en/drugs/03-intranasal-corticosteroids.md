@@ -2,7 +2,7 @@
 title: Intranasal corticosteroids
 desc: Steroid nasal sprays are the most effective treatment for allergic rhinitis and the mainstay of treatment for chronic rhinosinusitis and nasal polyps. How they work, what to expect, how to use them properly, side effects and common questions about children and pregnancy.
 img: farmac-corticoides-intranasales
-img_alt: Metered-dose nasal spray, generic illustration
+img_alt: Hand pressing a nasal spray releasing a mist of droplets on a black background
 img_pie: Intranasal corticosteroids act on inflammation of the nasal lining with minimal absorption into the rest of the body.
 health: si
 grupo: Medicines in ENT

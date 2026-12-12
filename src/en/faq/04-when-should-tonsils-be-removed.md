@@ -2,7 +2,7 @@
 title: When should tonsils be removed?
 desc: Far fewer tonsils are removed today than decades ago. The two main reasons are sleep apnoea or sleep-disordered breathing from large tonsils and very frequent, well-documented recurrent tonsillitis (Paradise criteria). Risks, alternatives and when to wait.
 img: pregun-cuando-hay-que-operar-las-a
-img_alt: Illustration of the throat with the palatine tonsils on each side
+img_alt: Medical illustration of the anatomy of the throat and tonsils
 img_pie: The tonsils are part of the throat's defence system; removing them is worthwhile only in selected cases.
 health: si
 grupo: Frequently asked questions

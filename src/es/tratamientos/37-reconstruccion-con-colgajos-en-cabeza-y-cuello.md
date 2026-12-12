@@ -2,7 +2,7 @@
 title: Reconstrucción con colgajos en cabeza y cuello
 desc: Tras extirpar un tumor de la boca, la faringe, la laringe o la cara, los colgajos (locales, pediculados o libres microvasculares) devuelven forma y función: tragar, hablar, respirar y verse. Tipos, indicaciones, resultados, riesgos, cuidados y rehabilitación.
 img: tratam-reconstruccion-con-colgajos
-img_alt: Esquema de un colgajo libre con su arteria y su vena unidas a vasos del cuello
+img_alt: Esquema de un colgajo libre trasladado de una zona del cuerpo a otra
 img_pie: En un colgajo libre, el tejido trasladado se mantiene vivo gracias a la sutura microscópica de su arteria y su vena a vasos del cuello.
 health: si
 grupo: Cabeza y cuello

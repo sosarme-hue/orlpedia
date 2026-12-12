@@ -2,7 +2,7 @@
 title: Angioedema de las vías altas
 desc: El angioedema es una hinchazón profunda de la piel y las mucosas que, cuando afecta a la lengua, la faringe o la laringe, puede cerrar la vía aérea. Tipos (alérgico, por IECA, hereditario), qué hacer, tratamientos específicos y prevención.
 img: enferm-angioedema-de-las-vias-alta
-img_alt: Ilustración de la cabeza y el cuello con hinchazón de labios, lengua y laringe
+img_alt: Lengua muy hinchada a causa de un angioedema
 img_pie: El angioedema puede hinchar los labios, la lengua, la úvula y la laringe en pocas horas.
 health: si
 grupo: Deglución y vía aérea

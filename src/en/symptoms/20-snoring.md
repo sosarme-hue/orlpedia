@@ -2,7 +2,7 @@
 title: Snoring
 desc: Snoring is very common and often harmless, but it can signal obstructive sleep apnoea, especially when there are breathing pauses, daytime sleepiness or high blood pressure. Why we snore, when to worry, which tests are done and which treatments work in adults and children.
 img: sintom-ronquido
-img_alt: Person asleep on their back next to their partner, who is awake and covering their ears
+img_alt: Man lying asleep in his bed
 img_pie: Snoring is caused by the soft tissues of the throat vibrating during sleep.
 health: si
 grupo: Throat, voice and neck

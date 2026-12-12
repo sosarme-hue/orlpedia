@@ -2,7 +2,7 @@
 title: Bleeding from the nose
 desc: Nosebleeds (epistaxis) are very common; most come from the front of the septum and stop by pinching the nose for 10-15 minutes while leaning forward. Causes, first aid, warning signs, what the doctor does and when to refer.
 img: sintom-sangrado-por-la-nariz
-img_alt: Person sitting and leaning forward while pinching the soft part of the nose
+img_alt: Drawing of the arteries supplying Kiesselbach's plexus
 img_pie: For a nosebleed, sit down, lean forward and pinch the soft part of your nose without letting go.
 health: si
 grupo: Nose

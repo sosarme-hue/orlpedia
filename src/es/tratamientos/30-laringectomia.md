@@ -2,7 +2,7 @@
 title: Laringectomía
 desc: Extirpación total o parcial de la laringe, sobre todo por cáncer avanzado de laringe o hipofaringe. Tipos, cuándo se indica frente a la conservación del órgano, cómo se respira por el estoma, cómo se recupera la voz, complicaciones, cuidados y vida tras la operación.
 img: tratam-laringectomia
-img_alt: Esquema del cuello tras una laringectomía total con el estoma traqueal en la base
+img_alt: Esquema de la posición del estoma tras una laringectomía
 img_pie: Tras la laringectomía total se respira por un orificio permanente en el cuello y la voz se recupera con otros métodos.
 health: si
 grupo: Cabeza y cuello

@@ -112,7 +112,7 @@ El médico de familia no realiza la VNG, pero sí decide **a quién conviene env
 | Situación | Actuación |
 |---|---|
 | Vértigo agudo con signos neurológicos o imposibilidad de caminar | **Urgencias o 112**, no estudio programado |
-| Vértigo con hipoacusia súbita | ORL en horas o pocos días |
+| Vértigo con hipoacusia súbita | ORL en menos de 24 horas |
 | Crisis recurrentes de vértigo con síntomas auditivos | ORL preferente (estudio de Ménière, audiometría, pruebas vestibulares) |
 | Inestabilidad persistente tras una neuritis o mareo crónico sin causa clara | ORL u otoneurología normal; valorar [rehabilitación vestibular](../../audiologia/rehabilitacion-vestibular/) |
 | Inestabilidad que empeora en la oscuridad tras tratamientos ototóxicos | ORL preferente (sospecha de vestibulopatía bilateral) |

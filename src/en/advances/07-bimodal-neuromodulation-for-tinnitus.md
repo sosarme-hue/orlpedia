@@ -2,7 +2,7 @@
 title: Bimodal neuromodulation for tinnitus
 desc: Pairing sounds with gentle electrical stimulation of the tongue or face aims to "retrain" the circuits that generate tinnitus. The TENT-A trials, FDA authorisation in 2023, what benefit it offers, its limits and where it fits alongside cognitive behavioural therapy and hearing aids.
 img: noveda-neuromodulacion-bimodal-par
-img_alt: Illustration of headphones and a small stimulation device
+img_alt: Historical Gray's Anatomy plate: extrinsic muscles of the tongue, left side
 img_pie: Bimodal neuromodulation combines sound with somatosensory stimulation to change activity in the auditory pathways.
 health: si
 grupo: Recent advances
@@ -70,7 +70,7 @@ Based on the trials, candidates would be adults with **chronic** (more than 3-6 
 | Both ears, with symmetrical age- or noise-related hearing loss | Tinnitus linked to hearing loss | Audiometry; hearing aids, education, sound therapy |
 | **One ear** or with asymmetrical hearing loss | May be due to a [vestibular schwannoma](../../enfermedades/schwannoma-vestibular/) | ENT referral and MRI |
 | **Pulsatile** (beats with the pulse) | Vascular cause (stenosis, malformation, paraganglioma) | Soon referral; imaging |
-| With **sudden** hearing loss | [Sudden hearing loss](../../urgencias/sordera-subita-urgencia-auditiva/) | Assessment within hours or a few days |
+| With **sudden** hearing loss | [Sudden hearing loss](../../urgencias/sordera-subita-urgencia-auditiva/) | Assessment today |
 | With episodic vertigo and aural fullness | [Ménière's disease](../../enfermedades/enfermedad-de-meniere/) | ENT referral |
 | With suicidal thoughts, severe anxiety or depression | Mental health emergency | Immediate help: 112 in Europe, 999 in the UK, or your local emergency number; in the UK, Samaritans on 116 123 |
 | Somatic (changes with jaw or neck) | Somatosensory component | Consider temporomandibular or neck disorder; possible candidate for bimodal studies |

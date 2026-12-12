@@ -2,7 +2,7 @@
 title: Ronquera
 desc: La ronquera (disfonía) es un cambio en la calidad, el tono o el esfuerzo de la voz. Casi siempre se debe a una laringitis o al mal uso de la voz y se cura en días, pero si dura más de 3-4 semanas, sobre todo en fumadores, hay que ver las cuerdas vocales. Causas, alarmas y quién la valora.
 img: sintom-ronquera
-img_alt: Persona que se lleva la mano a la garganta mientras intenta hablar
+img_alt: Lámina histórica del Gray: laringe con las cuerdas vocales
 img_pie: Una ronquera pasajera tras un catarro es frecuente; la que persiste más de unas semanas necesita que alguien vea las cuerdas vocales.
 health: si
 grupo: Garganta, voz y cuello

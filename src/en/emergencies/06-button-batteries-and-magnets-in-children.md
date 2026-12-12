@@ -2,7 +2,7 @@
 title: Button batteries and magnets in children
 desc: A button battery stuck in the oesophagus can burn through it in two hours, and two swallowed magnets can perforate the bowel. What to do now (A&E immediately, honey for over-ones if advised), what not to do, how it is treated and how to protect children at home.
 img: urgenc-pila-de-boton-y-imanes-en-n
-img_alt: Illustration of button batteries and small magnets next to a toy
+img_alt: Button cell batteries of various sizes
 img_pie: Lithium button batteries and neodymium magnets look harmless, but swallowed they can cause serious injury within hours.
 health: si
 grupo: ENT emergencies

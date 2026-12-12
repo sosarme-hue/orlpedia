@@ -2,7 +2,7 @@
 title: Vaccines and ENT diseases
 desc: Vaccines have all but eliminated childhood epiglottitis, congenital rubella deafness and many meningitis cases that left children deaf, and they reduce ear infections, laryngeal papillomas and oropharyngeal cancer. What each vaccine protects against, how much, and what it does not.
 img: oido-n-vacunas-y-enfermedades-orl
-img_alt: Illustration of a vaccine next to a diagram of the ear, nose and throat
+img_alt: Vaccination kit components: vaccine vial, diluent and bifurcated needle
 img_pie: Several routine vaccines protect the ear, the throat and the upper airway.
 health: si
 grupo: Health and prevention
@@ -88,7 +88,7 @@ The varicella-zoster virus can reactivate in the geniculate ganglion and cause *
 
 ## Vaccines and hearing: what is not true
 
-- **"Vaccines cause sudden deafness."** After COVID-19 vaccination, an analysis of the US vaccine safety reporting system found no more [sudden hearing loss](../../enfermedades/hipoacusia-subita/) than expected (Formeister and colleagues, 2022), and a large Israeli cohort found at most a very small excess in absolute terms (Yanir and colleagues, 2022); the benefit of vaccination far outweighs that possible risk. Any sudden hearing loss, vaccinated or not, should be assessed within hours or a few days.
+- **"Vaccines cause sudden deafness."** After COVID-19 vaccination, an analysis of the US vaccine safety reporting system found no more [sudden hearing loss](../../enfermedades/hipoacusia-subita/) than expected (Formeister and colleagues, 2022), and a large Israeli cohort found at most a very small excess in absolute terms (Yanir and colleagues, 2022); the benefit of vaccination far outweighs that possible risk. Any sudden hearing loss, vaccinated or not, should be assessed today.
 - **"The HPV vaccine is only for girls."** False: it also protects males against cancers of the oropharynx, anus and penis, and it reduces circulation of the virus.
 - **"If my child has had the pneumococcal vaccine, they won't get ear infections."** False: the vaccine reduces severe disease and some ear infections, but colds and other bacteria still cause them.
 - **"Catching measles or mumps strengthens the immune system."** False: their complications (deafness, encephalitis, pneumonia) are far more serious than the side effects of the vaccine.
@@ -101,7 +101,7 @@ The **practice nurse and health visitor** are at the centre of vaccination: they
 |---|---|
 | Child with recurrent ear infections | Check pneumococcal and flu vaccination; assess risk factors (nursery, smoking at home); refer to ENT according to criteria |
 | Adult or child being considered for a cochlear implant | Complete the pneumococcal course before surgery, in coordination with the implant team |
-| One-sided sudden hearing loss in a teenager or young adult with mumps | ENT assessment within hours or a few days; notify public health |
+| One-sided sudden hearing loss in a teenager or young adult with mumps | ENT assessment today; notify public health |
 | Recent bacterial meningitis | Urgent hearing test and prompt implant assessment if there is profound deafness |
 | Unvaccinated child with fever, drooling and stridor | Do not examine the throat with a tongue depressor; call the emergency number and transfer accompanied |
 | Pregnancy | Offer whooping cough, flu and the other vaccines recommended in the current schedule |

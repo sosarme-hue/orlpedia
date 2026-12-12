@@ -2,7 +2,7 @@
 title: Pharyngeal and oesophageal foreign body
 desc: Fish bones, meat boluses, coins, button batteries or magnets that get stuck in the throat or gullet. When watching is enough, which tests are done, when it is an emergency and why a button battery can never wait.
 img: enferm-cuerpo-extrano-faringeo-y-e
-img_alt: Diagram of the pharynx and oesophagus with their natural narrowings
+img_alt: Historical Gray's Anatomy plate: position and relations of the oesophagus in the neck and mediastinum
 img_pie: Foreign bodies tend to lodge in the tonsil, the base of the tongue and the narrowings of the oesophagus.
 health: si
 grupo: Pharynx, tonsils and mouth

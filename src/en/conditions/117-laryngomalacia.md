@@ -2,7 +2,7 @@
 title: Laryngomalacia
 desc: The most common cause of stridor in babies: the part of the larynx above the vocal cords is floppy and collapses on breathing in. It nearly always settles by 18-24 months; a minority need supraglottoplasty. Warning signs, diagnosis and treatment.
 img: enferm-laringomalacia
-img_alt: Schematic illustration of an infant's larynx seen from above
+img_alt: Illustration of laryngomalacia with Spanish labels
 img_pie: In laryngomalacia the tissues above the vocal cords fold inwards when the baby breathes in.
 health: si
 grupo: Paediatric ENT

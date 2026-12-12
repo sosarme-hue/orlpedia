@@ -7,6 +7,7 @@ campo: Enseñanza de las personas sordas, acústica, telecomunicaciones
 aporte: Patentó el teléfono (1876) a partir de sus estudios sobre el habla y la audición
 premio: Premio Volta (1880)
 img: person-alexander-graham-bell
+img_alt: Alexander Graham Bell hablando por teléfono en Nueva York en 1892
 grupo: Personajes
 rel: historia/historia-de-los-audifonos-de-la-trompetilla-al-audifono-digital, oido-nariz-y-garganta/ruido-y-salud-auditiva, personajes/helen-keller, historia/historia-de-la-educacion-de-las-personas-sordas, audiologia/lengua-de-signos-comunidad-sorda-y-accesibilidad, audiologia/grados-de-perdida-auditiva
 ---

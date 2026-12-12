@@ -2,7 +2,7 @@
 title: Voice after laryngectomy
 desc: How people speak again after the larynx is removed: tracheo-oesophageal voice prosthesis, oesophageal speech and the electrolarynx; the pros and cons of each, stoma and prosthesis care, heat and moisture exchangers, smell, swallowing and daily life after laryngectomy.
 img: audiol-voz-tras-la-laringectomia
-img_alt: Schematic illustration of the neck of a person who has had a laryngectomy, with the stoma and a voice prosthesis
+img_alt: Tracheo-oesophageal voice prosthesis used for speech after laryngectomy
 img_pie: After total laryngectomy people breathe through a stoma in the neck, and voice is restored using methods based on the oesophagus or an external device.
 health: si
 grupo: Voice, speech and speech therapy

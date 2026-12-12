@@ -2,7 +2,7 @@
 title: Speech audiometry
 desc: The test that measures how well speech is understood, not just how much is heard. Speech reception threshold, word recognition score, speech-in-noise tests, how it is done and interpreted, and its role in hearing aids and cochlear implants.
 img: prueba-logoaudiometria
-img_alt: Person in an audiometry booth repeating words heard through headphones
+img_alt: Audiometer, a device used for hearing tests
 img_pie: In speech audiometry you repeat words or sentences heard at different levels.
 health: si
 grupo: Examination and audiology

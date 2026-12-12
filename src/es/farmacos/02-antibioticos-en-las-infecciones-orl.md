@@ -2,7 +2,7 @@
 title: Antibióticos en las infecciones ORL
 desc: La mayoría de las otitis, faringitis y sinusitis se curan sin antibióticos. Cuándo sí están indicados, por qué la amoxicilina y la penicilina siguen siendo de elección, qué hacer si hay alergia, efectos adversos y resistencias.
 img: farmac-antibioticos-en-las-infecci
-img_alt: Blíster de cápsulas y frasco de suspensión infantil, ilustración genérica
+img_alt: Modelo molecular de bolas y varillas de la amoxicilina
 img_pie: En las infecciones de oído, nariz y garganta el antibiótico ayuda en una minoría de casos bien seleccionados.
 health: si
 grupo: Fármacos en ORL

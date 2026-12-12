@@ -2,7 +2,7 @@
 title: Cáncer de orofaringe y virus del papiloma humano
 desc: El cáncer de orofaringe (amígdala, base de la lengua, paladar blando) tiene dos caras: el ligado al tabaco y al alcohol y el causado por el VPH 16, en aumento, que a menudo debuta como un bulto en el cuello y tiene mejor pronóstico. Diagnóstico, estadios, tratamiento y vacuna.
 img: enferm-cancer-de-orofaringe-y-viru
-img_alt: Ilustración de la orofaringe con las amígdalas palatinas y la base de la lengua
+img_alt: Micrografía electrónica de partículas del virus del papiloma humano
 img_pie: La amígdala y la base de la lengua son las zonas donde con más frecuencia aparece el cáncer de orofaringe asociado al VPH.
 health: si
 grupo: Cabeza y cuello

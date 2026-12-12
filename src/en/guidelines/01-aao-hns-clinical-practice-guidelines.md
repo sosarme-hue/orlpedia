@@ -2,7 +2,7 @@
 title: AAO-HNS clinical practice guidelines
 desc: What the American Academy of Otolaryngology–Head and Neck Surgery (AAO-HNS) clinical practice guidelines are, how they are developed and graded, which are current (sudden hearing loss, BPPV, earwax, otitis, tonsillectomy, hoarseness, sinusitis, nosebleeds…) and how to use them in Europe.
 img: guias-guias-de-la-aao-hns
-img_alt: Healthcare professional reading a clinical guideline on a tablet
+img_alt: Reading room of a hospital library with bookshelves
 img_pie: Clinical practice guidelines turn the best available evidence into graded recommendations.
 health: si
 grupo: Guidelines and societies

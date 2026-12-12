@@ -2,7 +2,7 @@
 title: La ORL en España
 desc: Cinco siglos de otorrinolaringología española: de Ponce de León y Bonet al laringoscopio de Manuel García, el síndrome de Tapia, las neurociencias de la escuela de Cajal, el vaciamiento cervical funcional, el sistema MIR, el cribado auditivo universal y la SEORL-CCC.
 img: histor-la-orl-en-espana
-img_alt: Ilustración histórica de instrumental de otorrinolaringología
+img_alt: Fachada del Hospital Clínic de Barcelona
 img_pie: La otorrinolaringología española pasó de figuras aisladas a una especialidad hospitalaria con formación reglada.
 grupo: Historia de la ORL
 rel: historia/historia-de-la-otorrinolaringologia, historia/el-laringoscopio-y-manuel-garcia, guias/seorl-ccc-la-sociedad-espanola, personajes/manuel-garcia, personajes/justo-alonso, audiologia/cribado-auditivo-neonatal

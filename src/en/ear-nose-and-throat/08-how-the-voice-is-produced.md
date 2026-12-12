@@ -2,7 +2,7 @@
 title: How the voice is produced
 desc: The voice is born when air from the lungs makes the vocal folds vibrate hundreds of times a second and the throat, mouth and nose shape that sound. Power source, vibrator and filter; pitch, loudness and timbre; changes with age; how the voice is assessed and when to seek help for hoarseness.
 img: oido-n-como-se-produce-la-voz
-img_alt: Illustration of the voice-producing system with lungs, larynx and resonating cavities
+img_alt: Larynx viewed from above with the epiglottis and vocal cords labelled
 img_pie: The voice needs bellows (the lungs), a vibrator (the vocal folds) and resonators (pharynx, mouth and nose).
 health: si
 grupo: How they work

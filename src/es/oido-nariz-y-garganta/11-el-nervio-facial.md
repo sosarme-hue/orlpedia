@@ -2,7 +2,7 @@
 title: El nervio facial
 desc: El nervio facial mueve los músculos de la expresión de la cara y además lleva el gusto, las lágrimas y parte de la saliva. Su largo recorrido por el hueso del oído explica por qué una otitis, un golpe o un virus pueden paralizar media cara. Anatomía, funciones, causas de parálisis, escalas y tratamiento.
 img: oido-n-el-nervio-facial
-img_alt: Ilustración del recorrido del nervio facial desde el tronco cerebral, a través del hueso temporal, hasta sus ramas en la cara
+img_alt: Lámina histórica del Gray: esquema del nervio facial y sus conexiones
 img_pie: El nervio facial atraviesa el hueso temporal por un canal estrecho y sale por debajo de la oreja para repartirse en cinco ramas por la cara.
 health: si
 grupo: Cómo funcionan

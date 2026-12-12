@@ -2,7 +2,7 @@
 title: Obstrucción nasal y sueño
 desc: Respirar mal por la nariz fragmenta el sueño, favorece el ronquido y la respiración por la boca y dificulta tolerar la CPAP, aunque rara vez causa por sí sola una apnea grave. Causas, exploración, tratamiento médico y quirúrgico, y cuándo derivar.
 img: enferm-obstruccion-nasal-y-sueno
-img_alt: Ilustración de una persona durmiendo con el flujo de aire por la nariz y la boca
+img_alt: Mujer durmiendo tapada bajo las mantas
 img_pie: La nariz es la vía natural de la respiración durante el sueño; cuando se tapa, el sueño se resiente.
 health: si
 grupo: Sueño y respiración

@@ -2,7 +2,7 @@
 title: CPAP and mandibular advancement devices
 desc: CPAP keeps the airway open with pressurised air during sleep and is the reference treatment for moderate and severe obstructive sleep apnoea; mandibular advancement devices are the main alternative. How they work, effectiveness, adherence, side effects and who prescribes them.
 img: tratam-cpap-y-dispositivos-de-avan
-img_alt: Illustration of a person sleeping with a nasal CPAP mask
+img_alt: CPAP machine with tubing, face mask and power supply
 img_pie: CPAP delivers air at a constant pressure that stops the pharynx from collapsing during sleep.
 health: si
 grupo: Throat, voice and airway

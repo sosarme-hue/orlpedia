@@ -2,7 +2,7 @@
 title: Is it harmful to use decongestant sprays for long?
 desc: Yes. Oxymetazoline or xylometazoline sprays work within minutes, but used for more than 5-7 days in a row they cause rebound congestion and rhinitis medicamentosa. Why it happens, how to stop and which alternatives work better.
 img: pregun-es-malo-usar-mucho-tiempo-s
-img_alt: Bottle of nasal spray on a table
+img_alt: 3D ball-and-stick model of the xylometazoline molecule
 img_pie: Topical nasal decongestants are useful for a few days, not as a long-term treatment.
 health: si
 grupo: Frequently asked questions

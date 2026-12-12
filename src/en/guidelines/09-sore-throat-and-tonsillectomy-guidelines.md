@@ -2,7 +2,7 @@
 title: Sore throat and tonsillectomy guidelines
 desc: What NICE NG84, IDSA, ESCMID, the Spanish consensus documents and the 2019 AAO-HNS guideline say about sore throat: Centor and FeverPAIN scores, rapid strep testing, when to give antibiotics and when to remove the tonsils.
 img: guias-guias-de-faringoamigdalitis-
-img_alt: Throat examination with a tongue depressor and a light
+img_alt: Historical Gray's Anatomy plate: the mouth cavity with the tongue pulled forward
 img_pie: Most sore throats are viral and get better on their own; guidelines help decide who needs antibiotics and who needs surgery.
 health: si
 grupo: Guidelines and societies

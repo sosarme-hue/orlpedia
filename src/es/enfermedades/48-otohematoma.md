@@ -2,7 +2,7 @@
 title: Otohematoma
 desc: Acumulación de sangre entre el cartílago de la oreja y su envoltura tras un golpe o un roce fuerte, típica de luchadores, judokas y jugadores de rugby. Si no se drena pronto, la oreja se deforma («oreja en coliflor»). Drenaje, vendaje compresivo y prevención.
 img: enferm-otohematoma
-img_alt: Ilustración de una oreja con una hinchazón violácea en su parte superior
+img_alt: Púgil del Quirinal, escultura griega helenística en bronce de un boxeador sentado
 img_pie: En el otohematoma la sangre se acumula bajo la piel de la cara anterior de la oreja y borra sus relieves.
 health: si
 grupo: Oído en la infancia, nervio facial y tumores

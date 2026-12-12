@@ -2,7 +2,7 @@
 title: Acute laryngitis
 desc: Inflammation of the larynx lasting less than three weeks, almost always caused by a virus or by straining the voice. Hoarseness or loss of voice that settles on its own within days. What helps, why antibiotics are not needed and which symptoms mean going to A&E.
 img: enferm-laringitis-aguda
-img_alt: Illustration of reddened, swollen vocal folds
+img_alt: Medical illustration of a larynx inflamed by laryngitis
 img_pie: In acute laryngitis the vocal folds become inflamed and vibrate less well, making the voice hoarse.
 health: si
 grupo: Larynx and voice

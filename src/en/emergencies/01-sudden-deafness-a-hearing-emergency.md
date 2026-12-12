@@ -1,9 +1,9 @@
 ---
 title: Sudden deafness: a hearing emergency
-desc: Losing hearing suddenly in one ear, over hours or a few days, is an emergency that should be assessed the same day or the next. What to do now, how to tell it from wax, which tests are done, what guidelines say about steroids and when to go to A&E.
+desc: If you suddenly lose hearing in one ear, get a medical assessment today: suspected sudden deafness is an emergency. What to do now, how to tell it from wax, which tests are done, what guidelines say about steroids and when to go to A&E.
 img: urgenc-sordera-subita-urgencia-aud
-img_alt: Person covering one ear with a worried expression
-img_pie: Sudden hearing loss in one ear deserves medical assessment within hours or a day or two.
+img_alt: Entrance to a US hospital emergency department
+img_pie: Sudden hearing loss in one ear deserves medical assessment today.
 health: si
 grupo: ENT emergencies
 rel: enfermedades/hipoacusia-subita, pruebas/audiometria-tonal-liminar, pruebas/pruebas-con-diapason-rinne-y-weber, tratamientos/tratamientos-intratimpanicos, guias/guias-de-hipoacusia-subita, farmacos/corticoides-sistemicos-en-orl
@@ -11,7 +11,7 @@ rel: enfermedades/hipoacusia-subita, pruebas/audiometria-tonal-liminar, pruebas/
 **In brief**
 
 - **What it is:** Sensorineural hearing loss (from the inner ear or the nerve) that develops in less than 72 hours, almost always in one ear, often with ringing, a blocked feeling or dizziness. In nine out of ten cases no cause is found (idiopathic sudden sensorineural hearing loss).
-- **What to do now:** See your GP **the same day**, or go to an urgent care centre or A&E if you cannot be seen within 24 hours. They will check that it is not wax or an ear infection and refer you to ENT for a hearing test as soon as possible.
+- **What to do now:** Ask for a medical assessment **today**: with your GP or, if they cannot see you today, at an urgent care centre or A&E. They will check that it is not wax or an ear infection and refer you to ENT for a hearing test as soon as possible.
 - **What not to do:** Do not "wait and see", do not put cotton buds or drops in the ear on your own, do not take leftover steroids from home and do not put a blocked ear down to a cold without having it examined.
 - **When to go to A&E or call 112/999:** Go to A&E if you cannot get a medical assessment that day. Call **112 in Europe, 999 in the UK, or your local emergency number** if the hearing loss comes with **severe vertigo and difficulty speaking, double vision, weakness, clumsiness, inability to walk or a sudden, very severe headache**: it may be a stroke.
 
@@ -90,7 +90,7 @@ The first step, explicitly recommended by the AAO-HNS guideline, is to **disting
 | **[Earwax](../../enfermedades/tapon-de-cerumen/)** | Seen on otoscopy; Weber to the blocked ear | Remove and check hearing returns |
 | **Otitis media with effusion or a cold with a blocked Eustachian tube** | Retracted eardrum or fluid; Weber to the affected ear; flat tympanogram | Watch; reassess if not improving |
 | **Otitis externa** | Pain on touching the ear, inflamed canal | Topical treatment |
-| **Sudden sensorineural hearing loss** | Normal otoscopy; Weber to the good ear | ENT referral within 24-72 hours |
+| **Sudden sensorineural hearing loss** | Normal otoscopy; Weber to the good ear | ENT referral today |
 | **Posterior circulation stroke** | Vertigo with neurological signs, central HINTS, headache, vascular risk factors | Emergency call and stroke pathway |
 | **Ménière's disease** | Vertigo attacks lasting 20 minutes to 12 hours with low-frequency loss and fullness | ENT assessment |
 | **Barotrauma or perilymph fistula** | History of flying, diving or heavy straining | Urgent referral; avoid straining |
@@ -130,7 +130,7 @@ The GP or practice nurse takes a history and performs otoscopy, tuning fork test
 |---|---|
 | Neurological symptoms, sudden severe headache, vertigo with central HINTS | **Emergency department immediately (112/999)** |
 | Sudden loss in both ears, after head injury or barotrauma, or with facial palsy | **Urgent, same day** (ENT on-call) |
-| Sudden unilateral sensorineural loss of less than 30 days | **Urgent, within 24-72 hours** to ENT with audiometry; NICE NG98 asks for assessment within 24 hours when onset was within the past 30 days |
+| Sudden unilateral sensorineural loss of less than 30 days | **Urgent, today** to ENT with audiometry; NICE NG98 asks for assessment within 24 hours when onset was within the past 30 days |
 | Sudden loss more than 30 days ago, or worsening over weeks | **Soon** (NICE: within two weeks) |
 | Wax or infection explaining the picture, with hearing recovering | No referral; follow-up in primary care |
 

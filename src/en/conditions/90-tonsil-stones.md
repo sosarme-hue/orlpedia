@@ -2,7 +2,7 @@
 title: Tonsil stones
 desc: Tonsil stones (tonsilloliths or caseum) are whitish clumps of debris and bacteria in the crypts of the tonsils. They are harmless and very common but can cause bad breath and a feeling of something stuck. Causes, how they differ from tonsillitis and cancer, what to do at home and when laser or surgery is considered.
 img: enferm-calculos-amigdalares
-img_alt: Illustration of a tonsil with small white-yellow spots in its crypts
+img_alt: Close-up of a tonsil stone next to a ruler
 img_pie: Caseum collects in the crypts, the natural folds on the surface of the tonsils.
 health: si
 grupo: Pharynx, tonsils and mouth

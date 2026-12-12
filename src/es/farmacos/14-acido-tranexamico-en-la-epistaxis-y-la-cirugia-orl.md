@@ -2,7 +2,7 @@
 title: Ácido tranexámico en la epistaxis y la cirugía ORL
 desc: El ácido tranexámico frena la disolución del coágulo. Qué dicen los ensayos sobre su uso en la hemorragia nasal (tópico, oral, intravenoso), en la telangiectasia hemorrágica hereditaria y en la amigdalectomía y la cirugía nasosinusal, y cuáles son sus riesgos y contraindicaciones.
 img: farmac-acido-tranexamico-en-la-epi
-img_alt: Ampolla y comprimidos de un medicamento antifibrinolítico
+img_alt: Modelo molecular de bolas y varillas del ácido tranexámico
 img_pie: El ácido tranexámico ayuda a estabilizar el coágulo, pero no sustituye a la compresión ni al tratamiento local del punto sangrante.
 health: si
 grupo: Fármacos en ORL

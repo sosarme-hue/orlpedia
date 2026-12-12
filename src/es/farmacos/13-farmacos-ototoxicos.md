@@ -2,7 +2,7 @@
 title: Fármacos ototóxicos
 desc: Qué medicamentos pueden dañar el oído interno (cisplatino, aminoglucósidos, diuréticos de asa, salicilatos, quinina, gotas óticas con perforación y otros), quién tiene más riesgo, cómo se vigila la audición y qué alternativas y protecciones existen.
 img: farmac-farmacos-ototoxicos
-img_alt: Envases de medicamentos junto a un esquema del oído interno
+img_alt: Modelo molecular de bolas y varillas de la gentamicina
 img_pie: Conocer qué fármacos pueden afectar al oído permite vigilar la audición y prevenir daños evitables.
 health: si
 grupo: Fármacos en ORL
@@ -94,7 +94,7 @@ La vigilancia busca detectar el daño **antes** de que afecte a la comunicación
 
 ## Qué hacer si el daño ya se ha producido
 
-No existe un fármaco que recupere las células ciliadas perdidas. Lo que sí funciona es la **rehabilitación**: [audífonos](../../audiologia/audifonos-tipos-y-adaptacion/) adaptados por el audioprotesista, [implante coclear](../../audiologia/implante-coclear-en-ninos/) si la pérdida es grave o profunda, sistemas FM en el aula para los niños, terapia sonora para los acúfenos y [rehabilitación vestibular](../../audiologia/rehabilitacion-vestibular/) con fisioterapeuta para la inestabilidad. Una pérdida auditiva brusca durante un tratamiento debe valorarse como una [hipoacusia súbita](../../enfermedades/hipoacusia-subita/): en horas o en uno o dos días.
+No existe un fármaco que recupere las células ciliadas perdidas. Lo que sí funciona es la **rehabilitación**: [audífonos](../../audiologia/audifonos-tipos-y-adaptacion/) adaptados por el audioprotesista, [implante coclear](../../audiologia/implante-coclear-en-ninos/) si la pérdida es grave o profunda, sistemas FM en el aula para los niños, terapia sonora para los acúfenos y [rehabilitación vestibular](../../audiologia/rehabilitacion-vestibular/) con fisioterapeuta para la inestabilidad. Una pérdida auditiva brusca durante un tratamiento debe valorarse como una [hipoacusia súbita](../../enfermedades/hipoacusia-subita/): hoy mismo.
 
 ## Qué se hace en atención primaria
 
@@ -103,7 +103,7 @@ El médico y la enfermera de familia son a menudo quienes **revisan la lista de 
 | Situación | Actitud |
 |---|---|
 | Acúfenos con dosis altas de ácido acetilsalicílico | Revisar dosis y alternativa; suelen ceder |
-| Hipoacusia brusca durante un tratamiento | ORL en horas o pocos días (como una sordera súbita) |
+| Hipoacusia brusca durante un tratamiento | ORL en menos de 24 horas (como una sordera súbita) |
 | Inestabilidad y oscilopsia tras aminoglucósidos | Derivación preferente a ORL u otoneurología; rehabilitación vestibular |
 | Superviviente de cáncer infantil tratado con platinos | Controles audiológicos periódicos según el plan del hospital |
 | Gotas óticas con perforación o drenajes | Cambiar a quinolona tópica; evitar aminoglucósidos |

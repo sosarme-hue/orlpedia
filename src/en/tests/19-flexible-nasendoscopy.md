@@ -135,6 +135,6 @@ Nurses and speech and language therapists are involved in preparation and follow
 8. National Institute for Health and Care Excellence. [Cancer of the upper aerodigestive tract: assessment and management in people aged 16 and over (NG36)](https://www.nice.org.uk/guidance/ng36).
 9. Arens C, Piazza C, Andrea M, et al. Proposal for a descriptive guideline of vascular changes in lesions of the vocal folds by the committee on endoscopic laryngeal imaging of the European Laryngological Society. *Eur Arch Otorhinolaryngol*. 2016;273(5):1207-1214.
 10. Flint PW, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Philadelphia: Elsevier; 2021.
-11. ENT UK. [Patient information](https://www.entuk.org/).
+11. ENT UK. Patient information (website: [entuk.org](https://www.entuk.org/)).
 
 *Sources reviewed in December 2026.*

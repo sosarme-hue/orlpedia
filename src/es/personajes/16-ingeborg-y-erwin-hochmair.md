@@ -7,6 +7,7 @@ campo: Ingeniería eléctrica, implantes auditivos
 aporte: Crearon el primer implante coclear multicanal microelectrónico (Viena, 1977) y fundaron MED-EL
 premio: Premio Lasker-DeBakey (Ingeborg Hochmair, 2013); Russ Prize (ambos, 2015)
 img: person-ingeborg-y-erwin-hochmair
+img_alt: Retrato de la ingeniera Ingeborg Hochmair-Desoyer
 grupo: Personajes
 rel: historia/historia-del-implante-coclear, audiologia/implante-coclear-en-adultos, audiologia/implantes-de-oido-medio, audiologia/implantes-de-conduccion-osea, personajes/graeme-clark, personajes/william-house
 ---

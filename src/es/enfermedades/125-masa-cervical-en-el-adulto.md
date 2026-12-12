@@ -2,7 +2,7 @@
 title: Masa cervical en el adulto
 desc: Un bulto en el cuello del adulto suele ser un ganglio reactivo, pero si persiste más de 2-3 semanas, es duro o fijo o aparece en un fumador, hay que descartar un cáncer. Causas, señales de riesgo, ecografía con punción, TC, vía rápida y qué no hacer.
 img: enferm-masa-cervical-en-el-adulto
-img_alt: Ilustración de un cuello adulto con los grupos de ganglios linfáticos y una masa lateral
+img_alt: Lámina histórica del Gray: ganglios linfáticos del cuello
 img_pie: La mayoría de los bultos del cuello son benignos, pero en el adulto un bulto persistente siempre merece estudio.
 health: si
 grupo: Cabeza y cuello

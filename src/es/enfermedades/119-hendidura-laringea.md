@@ -2,7 +2,7 @@
 title: Hendidura laríngea
 desc: Malformación congénita rara en la que la pared posterior de la laringe no se cierra y comunica con el esófago. Da tos y atragantamiento al comer, neumonías por aspiración y, en las formas profundas, dificultad respiratoria grave. Tipos, diagnóstico y reparación endoscópica o abierta.
 img: enferm-hendidura-laringea
-img_alt: Esquema de la laringe y el esófago de un lactante vistos desde atrás
+img_alt: Lámina histórica del Gray: entrada de la laringe vista desde atrás
 img_pie: En la hendidura laríngea falta parte del tabique entre la laringe y el esófago, y los alimentos pueden pasar a la vía aérea.
 health: si
 grupo: ORL infantil

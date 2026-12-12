@@ -2,7 +2,7 @@
 title: Higiene del oído: lo que conviene y lo que no
 desc: El oído se limpia solo: la cera sale hacia fuera sin ayuda. Por qué no conviene usar bastoncillos ni velas, cuándo sirven las gotas, cómo secar el oído tras el baño, cuidados con audífonos, niños y personas mayores, y cuándo consultar.
 img: oido-n-higiene-del-oido-lo-que-con
-img_alt: Ilustración del conducto auditivo externo con cerumen que migra hacia el exterior
+img_alt: Tarros de cristal con bastoncillos y bolas de algodón
 img_pie: La piel del conducto auditivo arrastra la cera hacia fuera de forma natural; basta con limpiar la oreja por fuera.
 health: si
 grupo: Salud y prevención

@@ -2,7 +2,7 @@
 title: Rinitis atrófica y síndrome de la nariz vacía
 desc: La rinitis atrófica adelgaza la mucosa nasal y llena la nariz de costras malolientes; el síndrome de la nariz vacía causa sensación de ahogo con la nariz «demasiado abierta», casi siempre tras cirugía de cornetes. Causas, cuestionario ENS6Q, lavados, apoyo psicológico y cirugía.
 img: enferm-rinitis-atrofica-y-sindrome
-img_alt: Ilustración de una fosa nasal amplia con cornetes reducidos y costras
+img_alt: Lámina histórica del Gray: pared lateral de la fosa nasal con el etmoides
 img_pie: En la rinitis atrófica y en el síndrome de la nariz vacía la fosa nasal es amplia, pero la persona nota sequedad y falta de aire.
 health: si
 grupo: Rinitis y obstrucción nasal

@@ -2,7 +2,7 @@
 title: Balloon dilation of the Eustachian tube
 desc: A small balloon passed through the nose widens the Eustachian tube in adults with persistent obstructive tube dysfunction. Indications, how it is done, what the trials show, risks, why it must not be used for a patulous tube, and the alternatives.
 img: tratam-dilatacion-con-balon-de-la-
-img_alt: Illustration of a balloon catheter in the Eustachian tube passed through the nose
+img_alt: Balloon catheter with the balloon inflated at its tip
 img_pie: The balloon is inflated for a few minutes in the cartilaginous part of the tube, close to where it opens into the nasopharynx.
 health: si
 grupo: Ear
@@ -114,7 +114,7 @@ Most episodes of a blocked ear are due to colds, rhinitis or barotrauma and **se
 | Blocked ear after a cold or a flight, normal or slightly retracted eardrum | Wait 4-6 weeks, gentle autoinflation, treat rhinitis; see [blocked ear](../../sintomas/oido-taponado/) |
 | Symptoms lasting **more than 3 months** or recurring and limiting daily life | **Routine** ENT referral |
 | Persistent **one-sided** fluid or blockage in an **adult**, especially with nosebleeds, one-sided nasal obstruction or neck lumps | **Urgent** or **suspected-cancer pathway** referral to exclude a nasopharyngeal tumour |
-| **Sudden hearing loss** in one ear with no visible cause on otoscopy | Assessment **within hours or 1-2 days** (possible sudden sensorineural hearing loss) |
+| **Sudden hearing loss** in one ear with no visible cause on otoscopy | Assessment **today** (possible sudden sensorineural hearing loss) |
 | Autophony that improves on lying down | Think of a patulous tube: routine referral; **do not** prescribe decongestants or manoeuvres |
 | Deep retraction pocket, persistent discharge or suspected cholesteatoma | Urgent referral |
 

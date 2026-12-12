@@ -2,7 +2,7 @@
 title: Implantes cocleares: nuevas indicaciones
 desc: El implante coclear ya no es solo para la sordera profunda bilateral. Se amplía a la hipoacusia severa con mala comprensión, la sordera unilateral, la audición residual en graves, los bebés de pocos meses y las personas mayores. Criterios actuales, estudios y por qué sigue infrautilizado.
 img: noveda-implantes-cocleares-nuevas-
-img_alt: Ilustración de un implante coclear con su procesador externo
+img_alt: Persona que lleva un procesador retroauricular de implante coclear
 img_pie: El implante coclear estimula directamente el nervio auditivo a través de un electrodo colocado en la cóclea.
 health: si
 grupo: Avances recientes

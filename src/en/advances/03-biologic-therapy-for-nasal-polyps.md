@@ -2,7 +2,7 @@
 title: Biologic therapy for nasal polyps
 desc: Dupilumab, omalizumab, mepolizumab and tezepelumab shrink polyps, restore the sense of smell in many patients and prevent operations. The SINUS, POLYP, SYNAPSE, WAYPOINT and ANCHOR trials, the EPOS/EUFOREA 2023 criteria, who they are for and what we still need to know.
 img: noveda-farmacos-biologicos-en-la-p
-img_alt: Illustration of monoclonal antibodies and a nasal passage with polyps
+img_alt: 3D structure of a monoclonal antibody fragment bound to the IL-4 receptor
 img_pie: Biologics are antibodies that block a specific molecule of the type 2 inflammation that drives polyps.
 health: si
 grupo: Recent advances

@@ -2,7 +2,7 @@
 title: ¿Es peligroso roncar?
 desc: El ronquido aislado es una molestia, no una enfermedad. Se vuelve importante cuando se acompaña de pausas respiratorias, ahogos o somnolencia de día, porque puede ser una apnea obstructiva del sueño, que aumenta el riesgo cardiovascular y de accidentes. Cuándo consultar y qué se puede hacer.
 img: pregun-es-peligroso-roncar
-img_alt: Hombre dormido boca arriba roncando junto a su pareja despierta
+img_alt: Dispositivo intraoral de avance mandibular para el ronquido
 img_pie: Las pausas respiratorias que observa la pareja son una de las pistas más útiles para sospechar una apnea del sueño.
 health: si
 grupo: Preguntas frecuentes

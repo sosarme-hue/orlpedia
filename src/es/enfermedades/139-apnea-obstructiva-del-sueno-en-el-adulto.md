@@ -2,7 +2,7 @@
 title: Apnea obstructiva del sueño en el adulto
 desc: En la apnea obstructiva del sueño la garganta se cierra una y otra vez durante la noche, baja el oxígeno y el sueño se fragmenta. Se calcula que afecta a casi mil millones de personas en el mundo y la mayoría no lo sabe. Síntomas, poligrafía, CPAP, férula, cirugía, estimulación del hipogloso y nuevos fármacos.
 img: enferm-apnea-obstructiva-del-sueno
-img_alt: Ilustración de la vía respiratoria superior cerrándose durante el sueño
+img_alt: Esquema de la obstrucción de la vía respiratoria superior durante el sueño
 img_pie: En la apnea obstructiva del sueño la faringe se colapsa repetidamente mientras la persona duerme.
 health: si
 grupo: Sueño y respiración

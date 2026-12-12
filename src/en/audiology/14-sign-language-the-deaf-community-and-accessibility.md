@@ -2,7 +2,7 @@
 title: Sign language, the Deaf community and accessibility
 desc: Sign languages are complete natural languages, recognised in Spain by Law 27/2007 and in the UK by the British Sign Language Act 2022. What the Deaf community is, why early access to language matters, how sign language fits with hearing aids and implants, and which aids and rights make healthcare accessible.
 img: audiol-lengua-de-signos-comunidad-
-img_alt: Two people having a conversation in sign language
+img_alt: Black and white photograph of a hand making a gesture
 img_pie: Sign languages have their own grammar and can express any idea.
 health: si
 grupo: Hearing and hearing rehabilitation
@@ -98,7 +98,7 @@ GPs, health visitors, paediatricians and practice nurses can identify communicat
 |---|---|---|
 | Baby who does not pass the hearing screen | Paediatric audiology and screening programme | Soon: diagnosis before 3 months and intervention before 6 months |
 | Child with confirmed hearing loss | ENT, audiology, speech and language therapy, Teacher of the Deaf; family organisations | Soon |
-| Sudden loss of hearing | ENT | **Urgent, within hours or a day or two** |
+| Sudden loss of hearing | ENT | **Urgent, today** |
 | Deaf adult needing an interpreter or assistive technology | Practice manager, patient services, social care, Deaf organisations | As per appointment |
 | Progressive loss in an adult | NHS audiology and ENT; consider hearing aids or an implant | Routine |
 | Hearing loss with progressive loss of vision | ENT and ophthalmology (exclude syndromes such as Usher) | Soon |

@@ -2,7 +2,7 @@
 title: Foreign body in the nose
 desc: Young children push beads, toy parts, food, paper or batteries up their noses. What to do now, the "mother's kiss" technique, why a button battery or two magnets are an emergency, what not to do and when to see ENT.
 img: urgenc-cuerpo-extrano-en-la-nariz
-img_alt: Mother blocking one of her young child's nostrils with a finger
+img_alt: Box of small beads in assorted colours
 img_pie: Positive pressure through the mouth, with the other nostril blocked, expels many nasal foreign bodies without instruments.
 health: si
 grupo: ENT emergencies

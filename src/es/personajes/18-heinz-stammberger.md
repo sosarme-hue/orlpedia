@@ -7,6 +7,7 @@ campo: Rinología, cirugía endoscópica nasosinusal y de base de cráneo
 aporte: Difundió en todo el mundo la cirugía endoscópica funcional de los senos (técnica de Messerklinger)
 premio: —
 img: person-heinz-stammberger
+img_alt: El profesor Heinz Stammberger impartiendo una clase
 grupo: Personajes
 rel: personajes/walter-messerklinger, tratamientos/cirugia-endoscopica-nasosinusal, historia/historia-de-la-cirugia-endoscopica-nasosinusal, enfermedades/rinosinusitis-cronica-con-polipos-nasales, guias/epos-2020-rinosinusitis-y-polipos-nasales
 ---

@@ -2,7 +2,7 @@
 title: Vestibular rehabilitation
 desc: What vestibular rehabilitation is, how it helps the brain compensate for a damaged inner ear, who benefits (vestibular neuritis, bilateral vestibulopathy, chronic dizziness, PPPD, falls), which exercises it includes, what the 2022 guideline and the evidence say, and when to refer.
 img: audiol-rehabilitacion-vestibular
-img_alt: Person doing balance exercises while keeping their gaze on a fixed point, guided by a physiotherapist
+img_alt: Person balancing on a rocker-roller balance board
 img_pie: Vestibular rehabilitation exercises train the brain to regain stable vision and balance.
 health: si
 grupo: Voice, speech and speech therapy
@@ -85,7 +85,7 @@ Most BPPV is diagnosed and treated in general practice, where GPs also recognise
 | Situation | Referral |
 |---|---|
 | Vertigo with neurological signs, central-type HINTS, sudden headache or inability to walk | **Emergency services immediately (112/999)**: possible stroke ([acute vertigo: when it is a stroke](../../urgencias/vertigo-agudo-cuando-es-un-ictus/)) |
-| Vertigo with sudden hearing loss | **ENT within hours or a few days** |
+| Vertigo with sudden hearing loss | **ENT within 24 hours** |
 | Persistent unsteadiness more than 4-6 weeks after neuritis, or chronic dizziness affecting daily life | Vestibular physiotherapy and ENT or neuro-otology |
 | Suspected bilateral vestibulopathy (oscillopsia when walking, unsteadiness in the dark) | ENT or neuro-otology for testing and rehabilitation |
 | BPPV not responding to manoeuvres or recurring often | ENT or neuro-otology |

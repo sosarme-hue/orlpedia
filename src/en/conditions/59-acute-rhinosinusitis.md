@@ -2,7 +2,7 @@
 title: Acute rhinosinusitis
 desc: Acute rhinosinusitis is inflammation of the nose and paranasal sinuses lasting less than 12 weeks. It is almost always viral and clears on its own in 7-10 days; antibiotics help only a few people. EPOS and AAO-HNS 2025 criteria, treatment, complications and when to get help.
 img: enferm-rinosinusitis-aguda
-img_alt: Illustration of a face with inflamed maxillary and frontal sinuses
+img_alt: Illustration of the paranasal sinuses affected by sinusitis
 img_pie: In acute rhinosinusitis the lining of the nose and of the paranasal sinuses becomes inflamed, almost always after a cold.
 health: si
 grupo: Paranasal sinuses

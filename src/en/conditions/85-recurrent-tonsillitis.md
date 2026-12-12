@@ -2,7 +2,7 @@
 title: Recurrent tonsillitis
 desc: Tonsillitis that keeps coming back. How episodes are counted (Paradise criteria), what counts as a "true" tonsillitis, what watchful waiting and tonsillectomy offer according to the trials (NATTINA, NESSTAC) and when to refer to ENT.
 img: enferm-amigdalitis-recurrente
-img_alt: Illustration of a throat with inflamed palatine tonsils
+img_alt: Medical illustration of throat anatomy with inflamed tonsils
 img_pie: The palatine tonsils sit on either side of the back of the throat and can become inflamed again and again.
 health: si
 grupo: Pharynx, tonsils and mouth
@@ -198,6 +198,6 @@ The natural course is **favourable**: the frequency of episodes tends to fall wi
 9. Scottish Intercollegiate Guidelines Network. Management of sore throat and indications for tonsillectomy (SIGN 117). 2010 (now marked on the SIGN website as out of date, being over 10 years old).
 10. Cervera J, et al. Indicaciones de amigdalectomía y adenoidectomía: documento de consenso entre la Sociedad Española de Otorrinolaringología y Patología Cérvicofacial y la Asociación Española de Pediatría. *Acta Otorrinolaringol Esp*. 2006;57:59-65.
 11. Piñeiro Pérez R, et al. Actualización del documento de consenso sobre el diagnóstico y tratamiento de la faringoamigdalitis aguda (SEIP, SEUP, AEPap, SEPEAP). *An Pediatr (Barc)*. 2020;93(3):206.e1-206.e8. doi:10.1016/j.anpedi.2020.05.004
-12. ENT UK. [Patient information and position statements](https://www.entuk.org/).
+12. ENT UK. Patient information and position statements (website: [entuk.org](https://www.entuk.org/)).
 
 *Sources reviewed in December 2026.*

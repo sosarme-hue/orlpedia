@@ -2,7 +2,7 @@
 title: Historia de la otorrinolaringología
 desc: De los remedios para el oído del papiro Ebers a la cirugía robótica y la terapia génica: cómo la otología, la laringología y la rinología nacieron por separado en el siglo XIX, se unieron en una sola especialidad y se convirtieron en la cirugía de cabeza y cuello actual.
 img: histor-historia-de-la-otorrinolari
-img_alt: Grabado antiguo de instrumentos de exploración del oído, la nariz y la garganta
+img_alt: Dibujo histórico de un médico examinando a un paciente con espejo frontal
 img_pie: Espejos, espéculos y fuentes de luz fueron la base sobre la que se construyó la especialidad.
 grupo: Historia de la ORL
 rel: historia/el-laringoscopio-y-manuel-garcia, historia/historia-de-la-traqueotomia, historia/historia-de-la-cirugia-del-oido-y-el-microscopio-quirurgico, personajes/adam-politzer, historia/la-orl-en-espana, personajes/robert-barany

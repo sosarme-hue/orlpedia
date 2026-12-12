@@ -2,7 +2,7 @@
 title: Bell’s palsy
 desc: Bell's palsy is sudden weakness of one whole side of the face, with no identifiable cause, due to inflammation of the facial nerve. It affects around 20-30 people per 100,000 each year. Steroids within 72 hours improve recovery, and eye care is essential.
 img: enferm-paralisis-facial-periferica
-img_alt: Illustration of a face with the right side drooping and the eye unable to close
+img_alt: Historical Gray's Anatomy plate: nerves of the scalp, face and side of the neck
 img_pie: In peripheral facial palsy the whole side of the face is affected, including the forehead.
 health: si
 grupo: Paediatric ear, facial nerve and tumours

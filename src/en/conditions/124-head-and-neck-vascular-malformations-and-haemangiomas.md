@@ -2,7 +2,7 @@
 title: Head and neck vascular malformations and haemangiomas
 desc: Vascular anomalies are divided into tumours, such as infantile haemangioma, which grows and then regresses, and venous, lymphatic, capillary or arteriovenous malformations, which are present from birth and do not go away. ISSVA classification, airway risks and current treatments.
 img: enferm-malformaciones-vasculares-y
-img_alt: Illustration of a baby's face and neck with a reddish vascular mark
+img_alt: High-magnification micrograph of a capillary haemangioma, H&E stain
 img_pie: Haemangiomas and vascular malformations are different conditions that are treated differently.
 health: si
 grupo: Paediatric ENT

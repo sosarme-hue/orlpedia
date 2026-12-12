@@ -2,7 +2,7 @@
 title: Obstructive sleep apnoea guidelines
 desc: What current guidelines say about obstructive sleep apnoea in adults and children: the 2022 Spanish consensus, AASM, NICE NG202, ERS, AAP and AAO-HNS. Diagnosis, severity, CPAP, mandibular advancement, surgery, medicines, driving and referral.
 img: guias-guias-de-apnea-obstructiva-d
-img_alt: Person sleeping with a positive airway pressure mask
+img_alt: Face of a black wind-up alarm clock
 img_pie: Guidelines agree that sleep apnoea treatment should be tailored to severity, symptoms and each person's preferences.
 health: si
 grupo: Guidelines and societies

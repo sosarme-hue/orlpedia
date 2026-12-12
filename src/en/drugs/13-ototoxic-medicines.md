@@ -2,7 +2,7 @@
 title: Ototoxic medicines
 desc: Which medicines can damage the inner ear (cisplatin, aminoglycosides, loop diuretics, salicylates, quinine, ear drops through a perforation and others), who is most at risk, how hearing is monitored, and which alternatives and protective measures exist.
 img: farmac-farmacos-ototoxicos
-img_alt: Medicine packs next to a diagram of the inner ear
+img_alt: Ball-and-stick model of the gentamicin molecule
 img_pie: Knowing which medicines can affect the ear makes it possible to monitor hearing and prevent avoidable damage.
 health: si
 grupo: Medicines in ENT
@@ -94,7 +94,7 @@ Monitoring aims to detect damage **before** it affects communication, while the 
 
 ## What to do if damage has already occurred
 
-No medicine can restore lost hair cells. What does work is **rehabilitation**: [hearing aids](../../audiologia/audifonos-tipos-y-adaptacion/) fitted by NHS audiology or an audiologist, a [cochlear implant](../../audiologia/implante-coclear-en-ninos/) if loss is severe or profound, radio aids in the classroom for children, sound therapy for tinnitus and [vestibular rehabilitation](../../audiologia/rehabilitacion-vestibular/) with a physiotherapist for unsteadiness. A sudden drop in hearing during treatment should be assessed like [sudden hearing loss](../../enfermedades/hipoacusia-subita/): within hours or a day or two.
+No medicine can restore lost hair cells. What does work is **rehabilitation**: [hearing aids](../../audiologia/audifonos-tipos-y-adaptacion/) fitted by NHS audiology or an audiologist, a [cochlear implant](../../audiologia/implante-coclear-en-ninos/) if loss is severe or profound, radio aids in the classroom for children, sound therapy for tinnitus and [vestibular rehabilitation](../../audiologia/rehabilitacion-vestibular/) with a physiotherapist for unsteadiness. A sudden drop in hearing during treatment should be assessed like [sudden hearing loss](../../enfermedades/hipoacusia-subita/): today.
 
 ## What happens in primary care
 
@@ -103,7 +103,7 @@ The GP and practice nurse are often the ones who **review the medication list** 
 | Situation | Action |
 |---|---|
 | Tinnitus on high-dose aspirin | Review dose and alternatives; it usually settles |
-| Sudden hearing loss during treatment | ENT within hours or a few days (as for sudden deafness) |
+| Sudden hearing loss during treatment | ENT within 24 hours (as for sudden deafness) |
 | Unsteadiness and oscillopsia after aminoglycosides | Soon referral to ENT or audiovestibular medicine; vestibular rehabilitation |
 | Survivor of childhood cancer treated with platinum agents | Regular audiological checks according to the hospital plan |
 | Ear drops with a perforation or grommets | Switch to a topical quinolone; avoid aminoglycosides where possible |

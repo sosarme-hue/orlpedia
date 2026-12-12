@@ -2,7 +2,7 @@
 title: Descongestionantes nasales
 desc: Los descongestionantes destapan la nariz en minutos al contraer los vasos de la mucosa, pero usados más de 5-7 días provocan rinitis medicamentosa. Tipos (tópicos y orales), eficacia real, riesgos de la pseudoefedrina, la fenilefrina oral y alternativas.
 img: farmac-descongestionantes-nasales
-img_alt: Frasco pulverizador nasal sobre una mesa
+img_alt: Estructura química de la oximetazolina, un vasoconstrictor tópico
 img_pie: Los descongestionantes nasales alivian la congestión de forma rápida, pero solo deben usarse unos pocos días.
 health: si
 grupo: Fármacos en ORL

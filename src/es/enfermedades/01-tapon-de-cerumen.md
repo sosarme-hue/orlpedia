@@ -2,7 +2,7 @@
 title: Tapón de cerumen
 desc: El cerumen protege el oído, pero cuando se acumula y tapa el conducto puede causar sordera, taponamiento, picor o acúfenos. Por qué se forma, quién tiene más riesgo, gotas, irrigación y microaspiración, qué no hacer y cuándo consultar.
 img: enferm-tapon-de-cerumen
-img_alt: Ilustración del conducto auditivo externo con acumulación de cera
+img_alt: Tapón de cerumen en el conducto auditivo
 img_pie: El cerumen se fabrica en la parte externa del conducto y suele salir solo con los movimientos de la mandíbula.
 health: si
 grupo: Oído externo y medio
@@ -14,7 +14,7 @@ rel: tratamientos/extraccion-de-cerumen-e-irrigacion-otica, pruebas/otoscopia-y-
 - **Cuánto afecta:** Según la guía de la AAO-HNS (2017), lo presenta en algún momento alrededor del 10 % de los niños, el 5 % de los adultos sanos y más del 30 % de las personas mayores o con discapacidad intelectual; en el Reino Unido se calcula que unos 2,3 millones de personas al año necesitan que se les retire (Munro y colaboradores, 2023).
 - **Síntomas o cómo se detecta:** Oído taponado, oír menos, picor, sensación de plenitud, acúfenos, a veces mareo o tos refleja; se confirma con la otoscopia.
 - **Tratamiento y seguimiento:** Gotas para ablandar, irrigación con agua templada o microaspiración y extracción instrumental por personal entrenado; si no da síntomas, no hace falta quitarlo.
-- **Cuándo consultar o ir a urgencias:** Consulta si notas el oído tapado varios días pese a las gotas; ve en horas o uno o dos días si la pérdida de audición es brusca en un solo oído, o si hay dolor intenso, supuración, fiebre o mareo fuerte.
+- **Cuándo consultar o ir a urgencias:** Consulta si notas el oído tapado varios días pese a las gotas; ve hoy mismo si la pérdida de audición es brusca en un solo oído, o si hay dolor intenso, supuración, fiebre o mareo fuerte.
 
 ## Qué es
 
@@ -79,7 +79,7 @@ Las [pruebas con diapasón (Rinne y Weber)](../../pruebas/pruebas-con-diapason-r
 | **[Otomicosis](../otomicosis/)** | Picor intenso, restos algodonosos blancos o negros | Limpieza por personal entrenado y antifúngico tópico |
 | **[Cuerpo extraño](../../urgencias/cuerpo-extrano-en-el-oido/)** | Objeto visible, niños, insectos | Extracción con visión directa; no a ciegas |
 | **Otitis media con derrame o disfunción tubárica** | Conducto limpio, tímpano opaco o retraído, tras resfriado | Vigilar; timpanometría |
-| **[Hipoacusia súbita](../hipoacusia-subita/)** | Pérdida brusca en un oído con conducto limpio o con poca cera | Valoración en horas o pocos días |
+| **[Hipoacusia súbita](../hipoacusia-subita/)** | Pérdida brusca en un oído con conducto limpio o con poca cera | Valoración hoy mismo |
 | **Colesteatoma** | Escamas blanquecinas, olor fétido, otorrea crónica | Derivar al otorrinolaringólogo |
 | **Exostosis** | Nódulos óseos duros en el conducto, nadadores y surfistas | Valoración ORL si hay retención o infecciones |
 
@@ -130,7 +130,7 @@ En atención primaria se diagnostica con la otoscopia, se explica que la cera no
 
 | Situación | Derivación |
 |---|---|
-| Pérdida de audición brusca en un oído, sobre todo con conducto limpio | **Urgente** (mismo día o en 24-48 horas), para descartar hipoacusia súbita |
+| Pérdida de audición brusca en un oído, sobre todo con conducto limpio | **Urgente** (hoy mismo), para descartar hipoacusia súbita |
 | Dolor intenso, fiebre, supuración o hinchazón tras un lavado | **Urgente o preferente**, según la gravedad |
 | Perforación, tubos, cavidad de mastoidectomía o irrigación contraindicada sin acceso a microaspiración | **Normal o preferente** a ORL o a un servicio de microaspiración |
 | Fracaso tras gotas y uno o dos intentos de irrigación | **Normal** |
@@ -149,7 +149,7 @@ En atención primaria se diagnostica con la otoscopia, se explica que la cera no
 
 El pronóstico es **excelente**: retirar el tapón devuelve la audición previa en la gran mayoría de los casos y alivia el taponamiento y los acúfenos asociados. Los tapones **tienden a repetirse** en las mismas personas, por lo que conviene un plan preventivo. Si tras la extracción persisten la sensación de oír menos o los acúfenos, hay que estudiar otra causa con audiometría.
 
-**Señales de alarma**: consulta en horas o en uno o dos días si notas una **pérdida brusca de audición en un solo oído** (no lo atribuyas sin más a la cera), si tras un lavado aparecen **dolor intenso, sangrado, supuración, fiebre o vértigo** que no ceden, o si el conducto se **hincha** y duele. Acude a urgencias de inmediato si el vértigo se acompaña de dificultad para hablar, visión doble, debilidad o imposibilidad de caminar.
+**Señales de alarma**: consulta hoy mismo si notas una **pérdida brusca de audición en un solo oído** (no lo atribuyas sin más a la cera), si tras un lavado aparecen **dolor intenso, sangrado, supuración, fiebre o vértigo** que no ceden, o si el conducto se **hincha** y duele. Acude a urgencias de inmediato si el vértigo se acompaña de dificultad para hablar, visión doble, debilidad o imposibilidad de caminar.
 
 ## Mitos y realidades
 

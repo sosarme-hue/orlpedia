@@ -2,7 +2,7 @@
 title: Inyección de toxina botulínica en ORL
 desc: La toxina botulínica relaja músculos y frena glándulas durante unos meses. En ORL es el tratamiento de elección de la distonía laríngea y se usa en el babeo, el síndrome de Frey, la disfunción cricofaríngea y las secuelas de la parálisis facial. Eficacia, riesgos y alternativas.
 img: tratam-inyeccion-de-toxina-botulin
-img_alt: Ilustración de una inyección en la laringe a través del cuello guiada por electromiografía
+img_alt: Modelo 3D de cintas de la toxina botulínica tipo A
 img_pie: En la distonía laríngea la toxina se inyecta en los músculos de las cuerdas vocales, a través del cuello o por vía endoscópica.
 health: si
 grupo: Garganta, voz y vía aérea

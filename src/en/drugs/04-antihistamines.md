@@ -2,7 +2,7 @@
 title: Antihistamines
 desc: Antihistamines ease the sneezing, itching and runny nose of allergic rhinitis and urticaria, and some first-generation ones are used for motion sickness. Differences between generations, effectiveness, drowsiness, driving, children, older people and pregnancy.
 img: farmac-antihistaminicos
-img_alt: Tablets and a nasal spray, generic illustration
+img_alt: Chemical structure of the antihistamine chlorphenamine
 img_pie: Second-generation antihistamines relieve nasal allergy with far less drowsiness than the older ones.
 health: si
 grupo: Medicines in ENT

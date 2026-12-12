@@ -7,6 +7,7 @@ campo: Rhinology, endoscopic sinus and skull base surgery
 aporte: Spread functional endoscopic sinus surgery (the Messerklinger technique) worldwide
 premio: —
 img: person-heinz-stammberger
+img_alt: Professor Heinz Stammberger teaching a class
 grupo: People
 rel: personajes/walter-messerklinger, tratamientos/cirugia-endoscopica-nasosinusal, historia/historia-de-la-cirugia-endoscopica-nasosinusal, enfermedades/rinosinusitis-cronica-con-polipos-nasales, guias/epos-2020-rinosinusitis-y-polipos-nasales
 ---

@@ -2,7 +2,7 @@
 title: Tranexamic acid for nosebleeds and ENT surgery
 desc: Tranexamic acid stops a clot from breaking down too early. What the trials show for nosebleeds (topical, oral, intravenous), hereditary haemorrhagic telangiectasia, tonsillectomy and sinus surgery, and what its risks and contraindications are.
 img: farmac-acido-tranexamico-en-la-epi
-img_alt: Ampoule and tablets of an antifibrinolytic medicine
+img_alt: Ball-and-stick model of the tranexamic acid molecule
 img_pie: Tranexamic acid helps stabilise the clot, but it does not replace pressure or local treatment of the bleeding point.
 health: si
 grupo: Medicines in ENT

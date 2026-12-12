@@ -147,6 +147,6 @@ In general practice the GP asks how the loss started (after a cold or COVID-19, 
 9. Schriever VA, Agosin E, Altundag A, et al. Development of an international odor identification test for children: the Universal Sniff Test. *J Pediatr*. 2018;198:265-272.
 10. Fokkens WJ, Lund VJ, Hopkins C, et al. European Position Paper on Rhinosinusitis and Nasal Polyps 2020. *Rhinology*. 2020;58(Suppl S29):1-464.
 11. Tan BKJ, Han R, Zhao JJ, et al. Prognosis and persistence of smell and taste dysfunction in patients with covid-19: meta-analysis with parametric cure modelling of recovery curves. *BMJ*. 2022;378:e069503.
-12. [ENT UK](https://www.entuk.org/).
+12. ENT UK (website: [entuk.org](https://www.entuk.org/)).
 
 *Sources reviewed in December 2026.*

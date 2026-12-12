@@ -2,7 +2,7 @@
 title: Canalith repositioning manoeuvres (Epley and others)
 desc: The Epley, Semont and Gufoni manoeuvres, the "barbecue roll" and others return loose ear crystals to their place and cure most positional vertigo within minutes. How they are done, which canal each treats, effectiveness, aftercare, self-treatment at home and when to think of something else.
 img: tratam-maniobras-de-reposicionamie
-img_alt: Clinician performing a repositioning manoeuvre on a patient lying on an examination couch
+img_alt: Illustration of the steps of the Epley manoeuvre
 img_pie: Repositioning manoeuvres use gravity to move the ear crystals back into the utricle.
 health: si
 grupo: Ear
@@ -141,7 +141,7 @@ BPPV is a **primary care** problem: a trained GP, practice nurse or physiotherap
 | Suspected lateral or anterior canal BPPV, or uncertain diagnosis | **Soon** referral to ENT or neuro-otology |
 | Failure after 2-3 correctly performed manoeuvres, very frequent recurrences | Soon referral; review the diagnosis |
 | Atypical nystagmus, neurological signs, sudden headache, continuous vertigo | **A&E / 999 or 112** |
-| Vertigo with sudden hearing loss | **ENT within 24-48 hours** |
+| Vertigo with sudden hearing loss | **ENT within 24 hours** |
 
 The **vestibular physiotherapist** treats complex BPPV and residual unsteadiness; **nurses** advise on falls, recurrence and self-treatment. The recommendations are summarised in [positional vertigo guidelines and the Bárány Society criteria](../../guias/guias-de-vertigo-posicional-y-criterios-de-la-barany-society/), and the difference between dizziness and vertigo in [is vertigo the same as dizziness?](../../preguntas-frecuentes/el-vertigo-es-lo-mismo-que-el-mareo/).
 

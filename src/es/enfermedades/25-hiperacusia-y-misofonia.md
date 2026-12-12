@@ -2,7 +2,7 @@
 title: Hiperacusia y misofonía
 desc: La hiperacusia es una intolerancia a sonidos cotidianos que a la mayoría no molestan; en la misofonía, sonidos concretos (masticar, respirar, teclear) desatan rabia o asco. Causas, cómo se valoran, terapia sonora, terapia cognitivo-conductual y qué evitar.
 img: enferm-hiperacusia-y-misofonia
-img_alt: Persona que se tapa los oídos en un entorno con ruido cotidiano
+img_alt: Tapones para los oídos de espuma, moldeables y preformados
 img_pie: En la hiperacusia y la misofonía el problema no es el oído que oye más, sino cómo el sistema auditivo y el cerebro procesan y valoran el sonido.
 health: si
 grupo: Audición y acúfenos
@@ -176,7 +176,7 @@ El médico de familia o el pediatra escucha, explora el oído, revisa fármacos 
 
 La hiperacusia suele **mejorar con tratamiento** en meses; el ritmo es lento y con altibajos, y las recaídas tras exposiciones intensas son frecuentes pero transitorias. La misofonía tiende a ser más persistente, pero la TCC y las estrategias de afrontamiento reducen mucho su impacto. Los cuestionarios repetidos y los UCL permiten medir el progreso.
 
-**Señales de alarma**: acude **de inmediato** si la intolerancia al ruido aparece con **debilidad de la cara**, dificultad para hablar, visión doble o dolor de cabeza intenso y brusco. Consulta **en horas o uno o dos días** si se acompaña de **pérdida brusca de audición** en un oído, vértigo intenso o un golpe en la cabeza.
+**Señales de alarma**: acude **de inmediato** si la intolerancia al ruido aparece con **debilidad de la cara**, dificultad para hablar, visión doble o dolor de cabeza intenso y brusco. Consulta **hoy mismo** si se acompaña de **pérdida brusca de audición** en un oído, vértigo intenso o un golpe en la cabeza.
 
 ## Mitos y realidades
 

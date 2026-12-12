@@ -2,7 +2,7 @@
 title: Nasal fracture
 desc: A broken nose is the commonest facial fracture. How to recognise it, why a septal haematoma must be ruled out, when imaging is needed, the time window for straightening the nose, delayed septorhinoplasty and when to go to A&E.
 img: enferm-fractura-nasal
-img_alt: Illustration of the nasal bones and septum after a blow from the side
+img_alt: X-ray of a nasal bone fracture
 img_pie: The nasal bones are thin and project from the face, so they break easily.
 health: si
 grupo: Smell, bleeding and trauma
@@ -194,7 +194,7 @@ The GP, paediatrician or emergency doctor assesses the overall injury, controls 
 7. Tunkel DE, Anne S, Payne SC, et al. Clinical practice guideline: nosebleed (epistaxis). *Otolaryngol Head Neck Surg*. 2020;162(1 Suppl):S1-S38.
 8. Flint PW, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Philadelphia: Elsevier; 2021 (nasal trauma chapters).
 9. Watkinson JC, Clarke RW, eds. *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8th ed. CRC Press; 2018 (nasal fracture chapter).
-10. [ENT UK: patient information on a broken nose](https://www.entuk.org/).
+10. ENT UK: patient information on a broken nose (website: [entuk.org](https://www.entuk.org/)).
 11. [NHS: Broken nose](https://www.nhs.uk/conditions/broken-nose/).
 
 *Sources reviewed in December 2026.*

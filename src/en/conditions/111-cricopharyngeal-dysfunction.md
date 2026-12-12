@@ -2,7 +2,7 @@
 title: Cricopharyngeal dysfunction
 desc: Cricopharyngeal dysfunction is a failure of the upper oesophageal sphincter to open or relax properly, so the bolus struggles to pass from the pharynx into the oesophagus. It causes high dysphagia, residue and aspiration; one variant, retrograde dysfunction, makes burping impossible. Diagnosis, dilatation, botulinum toxin and myotomy.
 img: enferm-disfuncion-cricofaringea
-img_alt: Side-view illustration of the neck with the cricopharyngeus muscle highlighted at the junction of the pharynx and oesophagus
+img_alt: Historical Gray's Anatomy plate: pharyngeal muscles seen from behind, with vessels and nerves
 img_pie: The cricopharyngeus muscle forms the upper oesophageal sphincter, which must open with every swallow.
 health: si
 grupo: Swallowing and airway

@@ -2,7 +2,7 @@
 title: Pruebas de alergia en rinitis
 desc: Prick test, IgE específica en sangre, diagnóstico molecular y provocación nasal: para qué sirve cada prueba, cuándo pedirlas, cómo prepararse, cómo se interpretan y por qué estar sensibilizado no es lo mismo que ser alérgico.
 img: prueba-pruebas-de-alergia-en-rinit
-img_alt: Antebrazo con pequeñas gotas de extractos alergénicos dispuestas en fila durante una prueba cutánea
+img_alt: Pruebas cutáneas de alergia en el brazo
 img_pie: En el prick test se aplican gotas de extractos de alérgenos sobre la piel del antebrazo y se lee la reacción a los 15-20 minutos.
 health: si
 grupo: Nariz, garganta y cuello

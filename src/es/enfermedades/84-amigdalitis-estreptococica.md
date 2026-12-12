@@ -2,7 +2,7 @@
 title: Amigdalitis estreptocócica
 desc: La amigdalitis estreptocócica es la infección de las amígdalas por el estreptococo del grupo A, típica de los 5 a los 15 años. Es la única faringoamigdalitis frecuente que se beneficia de antibiótico. Cómo se reconoce, test rápido, penicilina, contagio, complicaciones y cuándo operar.
 img: enferm-amigdalitis-estreptococica
-img_alt: Ilustración de unas amígdalas inflamadas con placas blanquecinas
+img_alt: Garganta enrojecida e inflamada con petequias en el paladar blando por faringitis estreptocócica
 img_pie: En la amigdalitis estreptocócica las amígdalas se inflaman y a menudo se cubren de exudado.
 health: si
 grupo: Faringe, amígdalas y boca

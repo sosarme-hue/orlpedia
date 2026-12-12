@@ -2,7 +2,7 @@
 title: Oral cavity cancer
 desc: Mouth cancer (tongue, floor of mouth, gums, cheeks, hard palate) is linked to tobacco, alcohol and areca nut. An ulcer or a red or white patch that has not healed within 3 weeks should be biopsied. Precancerous lesions, staging, surgery, reconstruction and follow-up.
 img: enferm-cancer-de-cavidad-oral
-img_alt: Illustration of the oral cavity showing the tongue, the floor of the mouth and the gums
+img_alt: Micrograph of a well-differentiated squamous cell carcinoma, haematoxylin and eosin stain
 img_pie: The lateral border of the tongue and the floor of the mouth are the commonest sites of oral cavity cancer.
 health: si
 grupo: Head and neck

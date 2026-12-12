@@ -111,7 +111,7 @@ El pediatra o el médico de familia no realizan PEATC, pero sí deciden cuándo 
 | Recién nacido que no pasa el cribado (otoemisiones y PEATCa) | Derivación a la unidad de hipoacusia infantil para PEATC diagnósticos **antes de los 3 meses** |
 | Lactante o niño pequeño con sospecha de hipoacusia que no puede colaborar en la audiometría | Derivación a ORL o audiología infantil, que valorará la [audiometría infantil](../audiometria-infantil/) y, si no basta, PEATC |
 | Adulto con pérdida asimétrica o acúfeno unilateral | Derivación preferente a ORL; la prueba habitual será una RM (PEATC si está contraindicada) |
-| Sordera brusca en un oído | **Derivación urgente**, en horas o 1-2 días (ver [hipoacusia súbita](../../enfermedades/hipoacusia-subita/)) |
+| Sordera brusca en un oído | **Derivación urgente**, hoy mismo (ver [hipoacusia súbita](../../enfermedades/hipoacusia-subita/)) |
 
 ## Preguntas para la consulta
 

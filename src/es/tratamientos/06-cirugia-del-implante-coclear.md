@@ -2,7 +2,7 @@
 title: Cirugía del implante coclear
 desc: Cómo se coloca un implante coclear: estudio previo, vacunas, la operación paso a paso (mastoidectomía, timpanotomía posterior e inserción del electrodo), complicaciones, preservación de la audición residual, resonancia magnética, activación y resultados en niños y adultos.
 img: tratam-cirugia-del-implante-coclea
-img_alt: Esquema de un implante coclear con su procesador externo y el electrodo en la cóclea
+img_alt: Componente interno de un implante coclear
 img_pie: El implante coclear transforma el sonido en impulsos eléctricos que estimulan directamente el nervio auditivo.
 health: si
 grupo: Oído

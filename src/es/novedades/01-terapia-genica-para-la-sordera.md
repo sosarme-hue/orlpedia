@@ -2,7 +2,7 @@
 title: Terapia génica para la sordera (OTOF)
 desc: Por primera vez, niños nacidos sordos por mutaciones del gen OTOF han empezado a oír tras una sola inyección en el oído interno. Qué es la sordera DFNB9, qué han demostrado los ensayos de 2024-2025, sus límites y qué falta para que llegue a la consulta.
 img: noveda-terapia-genica-para-la-sord
-img_alt: Ilustración de la cóclea con una hebra de ADN
+img_alt: Modelo de la superficie de un virus adenoasociado serotipo 2
 img_pie: La terapia génica intenta devolver al oído interno la copia sana de un gen que no funciona.
 health: si
 grupo: Avances recientes

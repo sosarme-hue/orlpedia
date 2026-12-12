@@ -2,7 +2,7 @@
 title: Audífonos: tipos y adaptación
 desc: Qué son los audífonos y cómo funcionan, tipos (retroauricular, RIC, intracanal, CROS), quién los necesita, cómo es una adaptación bien hecha con verificación en oído real, el periodo de acostumbramiento, el cuidado diario, la evidencia sobre su beneficio y la financiación en España.
 img: audiol-audifonos-tipos-y-adaptacio
-img_alt: Varios modelos de audífonos de distintos tamaños sobre una superficie clara
+img_alt: Pareja de audífonos retroauriculares azul claro junto a una regla para mostrar su tamaño
 img_pie: Hay audífonos de muchos tamaños y formas; el mejor es el que se adapta a la pérdida y a las necesidades de cada persona.
 health: si
 grupo: Audición y rehabilitación auditiva

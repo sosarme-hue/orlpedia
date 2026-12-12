@@ -2,7 +2,7 @@
 title: Labyrinthitis
 desc: Labyrinthitis is inflammation of the inner ear: it combines intense, continuous vertigo with hearing loss and tinnitus in the same ear. It may be viral or bacterial (from otitis, cholesteatoma or meningitis). Why the hearing loss is an emergency, tests, treatment and prevention.
 img: enferm-laberintitis
-img_alt: Illustration of the inner ear showing the cochlea and the semicircular canals
+img_alt: Historical Gray's Anatomy plate: the membranous labyrinth, enlarged
 img_pie: In labyrinthitis the hearing part of the inner ear (cochlea) and the balance part (vestibule) become inflamed together.
 health: si
 grupo: Balance and neurotology
@@ -130,14 +130,14 @@ If permanent hearing loss remains: hearing aids, CROS systems or a bone conducti
 
 ## What happens in primary care and when to refer
 
-The GP or paediatrician asks about hearing symptoms, fever and headache; performs otoscopy and tuning fork tests; examines nystagmus, gait and cranial nerves and, if confident, performs HINTS. Faced with vertigo plus hearing loss, the picture **should not simply be labelled "labyrinthitis"**: sudden hearing loss needs audiometry and ENT assessment within hours or a few days, and stroke must be excluded. **Nurses** help with hydration, falls safety and checking vaccination status.
+The GP or paediatrician asks about hearing symptoms, fever and headache; performs otoscopy and tuning fork tests; examines nystagmus, gait and cranial nerves and, if confident, performs HINTS. Faced with vertigo plus hearing loss, the picture **should not simply be labelled "labyrinthitis"**: sudden hearing loss needs audiometry and ENT assessment today, and stroke must be excluded. **Nurses** help with hydration, falls safety and checking vaccination status.
 
 | Situation | Action |
 |---|---|
 | Fever with neck stiffness, confusion, drowsiness or a rash | **Emergency (999/112)**: suspected meningitis |
 | Vertigo with hearing loss and neurological signs, severe headache, severe ataxia or vascular risk factors | **Emergency (999/112, A&E)**: exclude stroke |
 | Vertigo with otitis, discharge, pain or swelling behind the ear | **Urgent, same day**, to ENT / A&E |
-| Vertigo with sudden hearing loss and no warning signs | **Urgent, within hours or 1-2 days**, to ENT for audiometry and treatment; see [sudden deafness](../../urgencias/sordera-subita-urgencia-auditiva/) |
+| Vertigo with sudden hearing loss and no warning signs | **Urgent, today**, to ENT for audiometry and treatment; see [sudden deafness](../../urgencias/sordera-subita-urgencia-auditiva/) |
 | Child or adult who has had bacterial meningitis | **Early audiological assessment** (within the first few weeks) |
 | Unsteadiness persisting beyond 4-6 weeks | **Soon** to vestibular rehabilitation and neuro-otology |
 
@@ -155,7 +155,7 @@ The GP or paediatrician asks about hearing symptoms, fever and headache; perform
 - **Bilateral** vestibular loss (from meningitis) causes chronic unsteadiness and oscillopsia: see [bilateral vestibulopathy](../vestibulopatia-bilateral/).
 - **Follow-up audiograms** are advised until hearing stabilises and, in children, monitoring of language development.
 
-**Warning signs**: call 112 in Europe, 999 in the UK, or your local emergency number, or go to A&E, if you have **high fever with severe headache, neck stiffness, confusion or drowsiness**, if vertigo comes with **difficulty speaking, double vision, weakness, numbness or inability to walk**, or if **swelling and pain behind the ear** appear with fever. **Sudden hearing loss** should be assessed within hours or a day or two, not left to "wait and see".
+**Warning signs**: call 112 in Europe, 999 in the UK, or your local emergency number, or go to A&E, if you have **high fever with severe headache, neck stiffness, confusion or drowsiness**, if vertigo comes with **difficulty speaking, double vision, weakness, numbness or inability to walk**, or if **swelling and pain behind the ear** appear with fever. **Sudden hearing loss** should be assessed today, not left to "wait and see".
 
 ## Myths and facts
 

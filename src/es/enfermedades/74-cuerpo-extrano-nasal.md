@@ -2,7 +2,7 @@
 title: Cuerpo extraño nasal
 desc: Objetos introducidos en la nariz, sobre todo por niños pequeños: cuentas, piezas de juguetes, comida o papel. Suelen dar moco maloliente por un solo lado. Pilas de botón e imanes son una urgencia. Cómo se reconoce, cómo se extrae, qué no hacer y cuándo ir a urgencias.
 img: enferm-cuerpo-extrano-nasal
-img_alt: Ilustración de la fosa nasal de un niño con un pequeño objeto alojado en su interior
+img_alt: Montón de piezas de construcción de colores y tamaños variados
 img_pie: Los cuerpos extraños nasales son frecuentes en niños pequeños y suelen quedar en la parte anterior de la fosa.
 health: si
 grupo: Olfato, sangrado y traumatismos

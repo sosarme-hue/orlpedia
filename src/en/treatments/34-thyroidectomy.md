@@ -2,7 +2,7 @@
 title: Thyroidectomy
 desc: Surgery to remove half or all of the thyroid for cancer, suspicious nodules, a goitre causing compression or an overactive thyroid. Indications under current guidelines, technique, risks to the voice and parathyroids, life after surgery and alternatives.
 img: tratam-tiroidectomia
-img_alt: Diagram of the thyroid at the front of the neck with the trachea and laryngeal nerves
+img_alt: Anatomical illustration of the thyroid gland, front view
 img_pie: The thyroid wraps around the trachea; behind it run the nerves of the voice and lie the parathyroid glands.
 health: si
 grupo: Head and neck

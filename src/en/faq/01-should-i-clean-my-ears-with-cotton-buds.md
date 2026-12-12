@@ -2,7 +2,7 @@
 title: Should I clean my ears with cotton buds?
 desc: No. Ears clean themselves and earwax protects the ear canal. Cotton buds push wax deeper and can cause blockages, otitis externa and, occasionally, perforated eardrums. What to do instead and when to see someone.
 img: pregun-es-bueno-limpiarse-los-oido
-img_alt: Illustration of the outer ear showing the ear canal and eardrum
+img_alt: Old Indian painting of an ear cleaner attending to a man
 img_pie: The ear canal has its own cleaning system: wax moves outwards by itself.
 health: si
 grupo: Frequently asked questions
@@ -91,6 +91,6 @@ More advice in [ear care: what to do and what to avoid](../../oido-nariz-y-garga
 4. Aaron K, Cooper TE, Warner L, Burton MJ. Ear drops for the removal of ear wax. *Cochrane Database Syst Rev*. 2018;7:CD012171.
 5. National Institute for Health and Care Excellence (NICE). [Hearing loss in adults: assessment and management (NG98)](https://www.nice.org.uk/guidance/ng98). 2018.
 6. Seely DR, Quigley SM, Langman AW. Ear candles: efficacy and safety. *Laryngoscope*. 1996;106:1226-9.
-7. ENT UK. [Patient information](https://www.entuk.org/).
+7. ENT UK. Patient information (website: [entuk.org](https://www.entuk.org/)).
 
 *Sources reviewed in December 2026.*

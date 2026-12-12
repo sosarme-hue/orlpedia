@@ -2,7 +2,7 @@
 title: Nasal foreign body
 desc: Objects pushed into the nose, mostly by young children: beads, toy parts, food or paper. They usually cause foul-smelling discharge from one side. Button batteries and magnets are an emergency. How it is recognised and removed, what not to do and when to go to A&E.
 img: enferm-cuerpo-extrano-nasal
-img_alt: Illustration of a child's nasal passage with a small object lodged inside
+img_alt: Pile of toy building bricks in assorted colours and sizes
 img_pie: Nasal foreign bodies are common in young children and usually lodge in the front of the nasal passage.
 health: si
 grupo: Smell, bleeding and trauma

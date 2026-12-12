@@ -2,7 +2,7 @@
 title: Cómo oímos: del sonido al cerebro
 desc: Oír es una cadena de pasos: el oído externo recoge la onda, el oído medio la amplifica, la cóclea la descompone por frecuencias y el cerebro le da significado. Qué es el sonido, cómo se mide, qué falla en cada tipo de hipoacusia y por qué el ruido y la edad dañan el oído.
 img: oido-n-como-oimos-del-sonido-al-ce
-img_alt: Esquema del recorrido del sonido desde el oído externo hasta la corteza auditiva
+img_alt: Lámina histórica del Gray: corte longitudinal esquemático de la cóclea
 img_pie: El sonido recorre el oído externo, medio e interno antes de convertirse en señal para el cerebro.
 health: si
 grupo: Cómo funcionan
@@ -13,7 +13,7 @@ rel: oido-nariz-y-garganta/anatomia-del-oido, audiologia/grados-de-perdida-audit
 - **Qué es:** La audición transforma vibraciones del aire en significado. El oído externo capta y canaliza la onda, el oído medio la amplifica unas 20-30 veces en presión, la **cóclea** la descompone por frecuencias y la convierte en impulsos eléctricos, y una cadena de núcleos del tronco cerebral y la **corteza auditiva** la interpretan como voz, música o peligro.
 - **Por qué importa:** Según la OMS (World Report on Hearing, 2021), unos 1.500 millones de personas tienen pérdida auditiva y 430 millones necesitan rehabilitación; podrían ser 2.500 millones en 2050. La Comisión Lancet sobre demencia (2024) sitúa la hipoacusia no tratada entre los factores de riesgo modificables más importantes de deterioro cognitivo.
 - **Qué recomiendan las guías:** Limitar la exposición al ruido (OMS-UIT: no más de 80 dB durante 40 horas semanales en adultos), cribado auditivo neonatal universal (CODEPEH; JCIH 2019), estudiar cualquier pérdida auditiva con audiometría y tratarla pronto con audífonos o implantes cuando estén indicados.
-- **Cuándo consultar:** Si oyes menos, pides que te repitan, subes el volumen o tienes pitidos persistentes; **en horas o uno o dos días** si pierdes audición bruscamente en un oído.
+- **Cuándo consultar:** Si oyes menos, pides que te repitan, subes el volumen o tienes pitidos persistentes; **hoy mismo** si pierdes audición bruscamente en un oído.
 
 ## Qué es el sonido
 
@@ -128,7 +128,7 @@ Los audífonos amplifican el sonido para una cóclea que aún funciona; el impla
 
 Los **[acúfenos](../../enfermedades/acufenos/)** (pitidos, zumbidos) suelen aparecer cuando una lesión de la cóclea reduce la entrada de señal y las neuronas de la vía central aumentan su actividad espontánea, como si «subieran el volumen» para compensar. Por eso acompañan a menudo a la hipoacusia por ruido o por edad, y la terapia sonora y los audífonos ayudan a muchas personas. Un acúfeno **de un solo lado**, **pulsátil** o con pérdida de audición asimétrica necesita estudio.
 
-**Importante**: la **pérdida brusca de audición en un oído**, con o sin pitido o sensación de taponamiento, debe valorarla un médico en horas o uno o dos días: la [hipoacusia súbita](../../enfermedades/hipoacusia-subita/) responde mejor al tratamiento precoz. Acude a urgencias (112) si se acompaña de vértigo con dificultad para hablar, visión doble, debilidad o torpeza.
+**Importante**: la **pérdida brusca de audición en un oído**, con o sin pitido o sensación de taponamiento, debe valorarla un médico hoy mismo: la [hipoacusia súbita](../../enfermedades/hipoacusia-subita/) responde mejor al tratamiento precoz. Acude a urgencias (112) si se acompaña de vértigo con dificultad para hablar, visión doble, debilidad o torpeza.
 
 ## Mitos y realidades
 

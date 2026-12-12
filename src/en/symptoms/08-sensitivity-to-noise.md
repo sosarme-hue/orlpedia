@@ -2,7 +2,7 @@
 title: Sensitivity to noise
 desc: When everyday sounds feel too loud, painful or unbearable, it may be hyperacusis, misophonia or a sign of another ear or nervous system problem. It often goes with tinnitus and can be treated. Types, causes, warning signs and what helps.
 img: sintom-molestia-por-los-ruidos
-img_alt: Illustration of a person covering their ears against noise
+img_alt: Over-ear noise-cancelling headphones with their carry case
 img_pie: Intolerance of everyday sounds is common and improves with treatment.
 health: si
 grupo: Ear and balance

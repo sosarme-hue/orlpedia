@@ -2,7 +2,7 @@
 title: Mastoidectomy
 desc: Surgery that opens and clears the air cells of the mastoid bone behind the ear. Used mainly for cholesteatoma, chronic otitis media and complicated mastoiditis. Canal wall up, canal wall down and obliteration techniques, results, risks, cavity care and alternatives.
 img: tratam-mastoidectomia
-img_alt: Diagram of the temporal bone showing the mastoid behind the ear canal
+img_alt: Old engraving of a barber surgeon performing a mastoidectomy
 img_pie: Mastoidectomy removes disease from the mastoid air cells while protecting the facial nerve and inner ear.
 health: si
 grupo: Ear

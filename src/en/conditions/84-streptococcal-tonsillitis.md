@@ -2,7 +2,7 @@
 title: Streptococcal tonsillitis
 desc: Streptococcal tonsillitis is infection of the tonsils by group A streptococcus, typical between ages 5 and 15. It is the only common sore throat that benefits from antibiotics. How it is recognised, rapid testing, penicillin, contagion, complications and when to operate.
 img: enferm-amigdalitis-estreptococica
-img_alt: Illustration of inflamed tonsils with whitish patches
+img_alt: Red, swollen throat with petechiae on the soft palate from strep throat
 img_pie: In streptococcal tonsillitis the tonsils become inflamed and are often covered with exudate.
 health: si
 grupo: Pharynx, tonsils and mouth

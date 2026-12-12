@@ -2,7 +2,7 @@
 title: Dolor de oído
 desc: El dolor de oído (otalgia) puede nacer en el propio oído, como en la otitis media o la otitis externa, o llegar «reflejado» desde la mandíbula, los dientes o la garganta. Causas por frecuencia, signos de alarma, qué explora el médico y cuándo derivar.
 img: sintom-dolor-de-oido
-img_alt: Persona que se lleva la mano a la oreja por dolor de oído
+img_alt: Primer plano de una oreja derecha humana
 img_pie: El dolor de oído tiene causas muy distintas: no siempre está en el oído.
 health: si
 grupo: Oído y equilibrio

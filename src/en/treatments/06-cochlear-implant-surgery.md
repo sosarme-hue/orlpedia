@@ -2,7 +2,7 @@
 title: Cochlear implant surgery
 desc: How a cochlear implant is placed: assessment, vaccines, the operation step by step (mastoidectomy, posterior tympanotomy and electrode insertion), complications, preserving residual hearing, MRI, switch-on and results in children and adults.
 img: tratam-cirugia-del-implante-coclea
-img_alt: Diagram of a cochlear implant with its external processor and the electrode in the cochlea
+img_alt: Internal component of a cochlear implant
 img_pie: A cochlear implant turns sound into electrical impulses that stimulate the hearing nerve directly.
 health: si
 grupo: Ear

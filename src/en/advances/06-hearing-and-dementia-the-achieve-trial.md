@@ -2,7 +2,7 @@
 title: Hearing and dementia: the ACHIEVE trial
 desc: Hearing loss is among the weightiest modifiable risk factors for dementia according to the Lancet Commission. The ACHIEVE trial (Lancet, 2023) tested whether hearing aids slow cognitive decline: what it found, who seems to benefit and what it means for you.
 img: noveda-audicion-y-demencia-el-ensa
-img_alt: Illustration of an older person wearing a hearing aid talking with family
+img_alt: Portrait of an older woman wearing glasses
 img_pie: Hearing well helps to keep up conversation, social life and mental stimulation.
 health: si
 grupo: Recent advances
@@ -86,7 +86,7 @@ In primary care, ACHIEVE reinforces three messages:
 | Older person with gradually worse hearing in both ears | Otoscopy, audiometry and hearing aid assessment by an audiologist or hearing aid dispenser |
 | Hearing aid owner who does not wear them | Review fitting, discomfort and expectations; audiological follow-up improves use |
 | Severe or profound loss with poor understanding despite hearing aids | Consider a [cochlear implant](../../audiologia/implante-coclear-en-adultos/) via ENT; older people can benefit too |
-| Sudden loss in one ear | Assessment within hours or a few days: see [sudden hearing loss](../../urgencias/sordera-subita-urgencia-auditiva/) |
+| Sudden loss in one ear | Assessment today: see [sudden hearing loss](../../urgencias/sordera-subita-urgencia-auditiva/) |
 | Memory complaints with hearing loss | Assess both; treating hearing does not replace investigation of cognitive decline |
 
 The **audiologist or hearing aid dispenser** fits and verifies hearing aids and trains the user; the **speech and language therapist** can help with communication strategies and lip-reading; and **nurses** and families are key to making sure the hearing aid is worn every day (see [hearing aids: types and fitting](../../audiologia/audifonos-tipos-y-adaptacion/) and [ear, nose and throat in older people](../../oido-nariz-y-garganta/el-oido-la-nariz-y-la-garganta-en-las-personas-mayores/)).

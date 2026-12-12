@@ -127,6 +127,6 @@ In general practice the GP performs **anterior rhinoscopy** (with a speculum or 
 8. Whitcroft KL, Altundag A, Balungwe P, et al. Position paper on olfactory dysfunction: 2023. *Rhinology*. 2023;61(Suppl 33):1-108.
 9. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12).
 10. Stammberger H. *Functional Endoscopic Sinus Surgery: The Messerklinger Technique*. Philadelphia: BC Decker; 1991.
-11. [ENT UK](https://www.entuk.org/).
+11. ENT UK (website: [entuk.org](https://www.entuk.org/)).
 
 *Sources reviewed in December 2026.*

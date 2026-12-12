@@ -2,8 +2,8 @@
 title: Guías de hipoacusia súbita
 desc: Qué dicen la guía de la AAO-HNS (2019), el consenso de la SEORL-CCC (2019) y NICE sobre la sordera súbita: definición, audiometría urgente, corticoides, tratamiento intratimpánico, oxígeno hiperbárico, resonancia, qué no hacer y cuándo derivar.
 img: guias-guias-de-hipoacusia-subita
-img_alt: Persona que se lleva la mano a un oído con gesto de preocupación
-img_pie: La pérdida brusca de audición en un oído se valora en horas o pocos días, no semanas.
+img_alt: Fonendoscopio médico aislado sobre fondo blanco
+img_pie: La pérdida brusca de audición en un oído se valora hoy mismo.
 health: si
 grupo: Guías y sociedades
 rel: enfermedades/hipoacusia-subita, urgencias/sordera-subita-urgencia-auditiva, tratamientos/tratamientos-intratimpanicos, farmacos/corticoides-sistemicos-en-orl, pruebas/audiometria-tonal-liminar, guias/guias-de-la-aao-hns
@@ -13,7 +13,7 @@ rel: enfermedades/hipoacusia-subita, urgencias/sordera-subita-urgencia-auditiva,
 - **Guías de referencia:** La **guía de práctica clínica de la AAO-HNS** (actualización de 2019), el **documento de consenso de la Comisión de Audiología de la SEORL-CCC** (2019) y, en el Reino Unido, la guía **NICE NG98** de hipoacusia del adulto (2018), que fija los plazos de derivación.
 - **Primer paso:** Distinguir en la consulta una hipoacusia **neurosensorial** de una **de transmisión** (tapón, otitis) con otoscopia y diapasón, y confirmar con **audiometría** lo antes posible.
 - **Tratamiento:** Los **corticoides** (orales o intratimpánicos) son una **opción** que conviene empezar en las **dos primeras semanas**; el tratamiento **intratimpánico de rescate** se recomienda si la recuperación es incompleta; el oxígeno hiperbárico es una opción en centros que lo ofrecen.
-- **Cuándo derivar:** Toda pérdida brusca de audición en un oído sin causa visible se deriva **el mismo día o en 24 horas** a otorrinolaringología o urgencias. **Acude a urgencias o llama al 112** si se acompaña de debilidad, habla torpe, visión doble o inestabilidad grave.
+- **Cuándo derivar:** Toda pérdida brusca de audición en un oído sin causa visible requiere valoración médica **hoy**; NICE NG98 pide valoración por ORL en **menos de 24 horas** si se instauró en 3 días o menos, empezó en los últimos 30 días y no se explica por el oído externo o medio. **Acude a urgencias o llama al 112** si se acompaña de debilidad, habla torpe, visión doble o inestabilidad grave.
 
 *Este texto es un resumen divulgativo de las guías vigentes. No sustituye la valoración individual: la decisión de tratamiento corresponde a tu equipo médico.*
 

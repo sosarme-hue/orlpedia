@@ -7,6 +7,7 @@ campo: Deaf education, acoustics, telecommunications
 aporte: Patented the telephone (1876) building on his studies of speech and hearing
 premio: Volta Prize (1880)
 img: person-alexander-graham-bell
+img_alt: Alexander Graham Bell speaking on the telephone in New York in 1892
 grupo: People
 rel: historia/historia-de-los-audifonos-de-la-trompetilla-al-audifono-digital, oido-nariz-y-garganta/ruido-y-salud-auditiva, personajes/helen-keller, historia/historia-de-la-educacion-de-las-personas-sordas, audiologia/lengua-de-signos-comunidad-sorda-y-accesibilidad, audiologia/grados-de-perdida-auditiva
 ---

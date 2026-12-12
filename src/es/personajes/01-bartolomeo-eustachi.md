@@ -7,6 +7,7 @@ campo: Anatomía, otología, odontología
 aporte: Describió con precisión la trompa auditiva (trompa de Eustaquio) y la anatomía fina del oído medio
 premio: —
 img: person-bartolomeo-eustachi
+img_alt: Retrato antiguo del anatomista Bartolomeo Eustachi
 grupo: Personajes
 rel: oido-nariz-y-garganta/la-trompa-de-eustaquio, enfermedades/disfuncion-de-la-trompa-de-eustaquio, personajes/antonio-maria-valsalva, historia/historia-de-la-otorrinolaringologia, tratamientos/dilatacion-con-balon-de-la-trompa-de-eustaquio
 ---

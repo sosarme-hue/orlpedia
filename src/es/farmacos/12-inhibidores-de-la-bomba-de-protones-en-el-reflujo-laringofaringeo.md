@@ -2,7 +2,7 @@
 title: Inhibidores de la bomba de protones en el reflujo laringofaríngeo
 desc: Omeprazol y otros IBP se recetan mucho para la ronquera, el carraspeo o el nudo en la garganta atribuidos al reflujo, pero los ensayos muestran poco beneficio frente a placebo. Cuándo tiene sentido probarlos, cuánto tiempo, riesgos del uso prolongado y alternativas.
 img: farmac-inhibidores-de-la-bomba-de-
-img_alt: Ilustración esquemática de la laringe y el esófago
+img_alt: Modelos moleculares de los dos enantiómeros del omeprazol
 img_pie: En el reflujo laringofaríngeo, el contenido del estómago puede llegar hasta la laringe y la faringe.
 health: si
 grupo: Fármacos en ORL

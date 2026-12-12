@@ -2,7 +2,7 @@
 title: Beethoven, Goya and other famous deaf people
 desc: What we know and do not know about the deafness of Beethoven and Goya, including the 2023-2024 DNA and lead studies, and other deaf people who made history, from Teresa de Cartagena and El Mudo to Helen Keller and Evelyn Glennie.
 img: histor-beethoven-goya-y-otros-sord
-img_alt: Historical illustration of a composer with an ear trumpet
+img_alt: Portrait of Beethoven holding the manuscript of the Missa solemnis
 img_pie: The deafness of great artists helps us understand how hearing loss is lived and how much its treatment has changed.
 grupo: History of ENT
 rel: enfermedades/otosclerosis, enfermedades/acufenos, historia/historia-de-los-audifonos-de-la-trompetilla-al-audifono-digital, personajes/helen-keller, enfermedades/hipoacusia-autoinmune-del-oido-interno, historia/historia-de-la-educacion-de-las-personas-sordas

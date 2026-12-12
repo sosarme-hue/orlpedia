@@ -2,7 +2,7 @@
 title: Laberintitis
 desc: La laberintitis es la inflamación del oído interno: une vértigo intenso y continuo con pérdida de audición y acúfenos en el mismo oído. Puede ser vírica o bacteriana (por otitis, colesteatoma o meningitis). Por qué la pérdida de audición es una urgencia, pruebas, tratamiento y prevención.
 img: enferm-laberintitis
-img_alt: Ilustración del oído interno con la cóclea y los canales semicirculares
+img_alt: Lámina histórica del Gray: el laberinto membranoso ampliado
 img_pie: En la laberintitis se inflaman a la vez la parte del oído interno que oye (cóclea) y la del equilibrio (vestíbulo).
 health: si
 grupo: Equilibrio y otoneurología
@@ -130,14 +130,14 @@ Si queda una pérdida auditiva permanente: audífonos, sistemas CROS o implante 
 
 ## Qué se hace en atención primaria y cuándo derivar
 
-El médico de familia o el pediatra pregunta por los síntomas auditivos, la fiebre y la cefalea; hace otoscopia, pruebas con diapasón, explora el nistagmo, la marcha y los pares craneales, y, si lo domina, el HINTS. Ante un vértigo con hipoacusia **no debe etiquetar el cuadro como «laberintitis» sin más**: la pérdida de audición brusca necesita audiometría y valoración por ORL en horas o pocos días, y hay que descartar un ictus. **Enfermería** colabora en la hidratación, la seguridad frente a caídas y la revisión del calendario vacunal.
+El médico de familia o el pediatra pregunta por los síntomas auditivos, la fiebre y la cefalea; hace otoscopia, pruebas con diapasón, explora el nistagmo, la marcha y los pares craneales, y, si lo domina, el HINTS. Ante un vértigo con hipoacusia **no debe etiquetar el cuadro como «laberintitis» sin más**: la pérdida de audición brusca necesita audiometría y valoración por ORL en menos de 24 horas, y hay que descartar un ictus. **Enfermería** colabora en la hidratación, la seguridad frente a caídas y la revisión del calendario vacunal.
 
 | Situación | Actitud |
 |---|---|
 | Fiebre con rigidez de nuca, confusión, somnolencia o manchas en la piel | **Urgente (112)**: sospecha de meningitis |
 | Vértigo con hipoacusia y signos neurológicos, cefalea intensa, ataxia grave o factores de riesgo vascular | **Urgente (112 / urgencias hospitalarias)**: descartar ictus |
 | Vértigo con otitis, supuración, dolor o hinchazón detrás de la oreja | **Urgente el mismo día** a ORL / urgencias hospitalarias |
-| Vértigo con pérdida brusca de audición sin signos de alarma | **Urgente en horas o 1-2 días** a ORL para audiometría y tratamiento; ver [sordera súbita](../../urgencias/sordera-subita-urgencia-auditiva/) |
+| Vértigo con pérdida brusca de audición sin signos de alarma | **Urgente hoy mismo** a ORL para audiometría y tratamiento; ver [sordera súbita](../../urgencias/sordera-subita-urgencia-auditiva/) |
 | Niño o adulto que ha superado una meningitis bacteriana | **Evaluación audiológica precoz** (en las primeras semanas) |
 | Inestabilidad persistente más de 4-6 semanas | **Preferente** a rehabilitación vestibular y otoneurología |
 
@@ -155,7 +155,7 @@ El médico de familia o el pediatra pregunta por los síntomas auditivos, la fie
 - La pérdida vestibular **bilateral** (por meningitis) produce inestabilidad crónica y oscilopsia: ver [vestibulopatía bilateral](../vestibulopatia-bilateral/).
 - Se recomiendan **audiometrías de control** hasta la estabilización y, en niños, seguimiento del desarrollo del lenguaje.
 
-**Señales de alarma**: llama al **112** o acude a urgencias si tienes **fiebre alta con dolor de cabeza intenso, rigidez de nuca, confusión o somnolencia**, si el vértigo se acompaña de **dificultad para hablar, visión doble, debilidad, entumecimiento o imposibilidad de caminar**, o si aparece **hinchazón y dolor detrás de la oreja** con fiebre. Una **pérdida brusca de audición** debe valorarse en horas o en uno o dos días, no «esperar a ver».
+**Señales de alarma**: llama al **112** o acude a urgencias si tienes **fiebre alta con dolor de cabeza intenso, rigidez de nuca, confusión o somnolencia**, si el vértigo se acompaña de **dificultad para hablar, visión doble, debilidad, entumecimiento o imposibilidad de caminar**, o si aparece **hinchazón y dolor detrás de la oreja** con fiebre. Una **pérdida brusca de audición** debe valorarse hoy mismo, no «esperar a ver».
 
 ## Mitos y realidades
 

@@ -2,7 +2,7 @@
 title: Hematoma septal
 desc: Tras un golpe en la nariz puede acumularse sangre entre el cartílago del tabique y su mucosa. Si no se drena en horas o pocos días, el cartílago se necrosa, puede infectarse (absceso septal) y la nariz se hunde. Cómo reconocerlo, qué hacer y por qué es una urgencia.
 img: urgenc-hematoma-septal
-img_alt: Esquema de un corte de la nariz con el tabique nasal y su cartílago
+img_alt: Ilustración de un hematoma del tabique nasal
 img_pie: El cartílago del tabique se nutre de la mucosa que lo cubre; si la sangre los separa, el cartílago puede morir.
 health: si
 grupo: Urgencias ORL
@@ -177,7 +177,7 @@ El papel del médico y la enfermera de familia, y del pediatra, es decisivo: **p
 6. National Institute for Health and Care Excellence. [Child maltreatment: when to suspect maltreatment in under 18s (CG89)](https://www.nice.org.uk/guidance/cg89). 2009, actualizada en 2017.
 7. Flint PW, Francis HW, Haughey BH, et al., eds. *Cummings Otolaryngology–Head and Neck Surgery*. 7.ª ed. Filadelfia: Elsevier; 2021.
 8. Watkinson JC, Clarke RW, eds. *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8.ª ed. Boca Ratón: CRC Press; 2018.
-9. ENT UK. [Información para pacientes: lesiones nasales y fractura nasal](https://www.entuk.org/).
+9. ENT UK. Información para pacientes: lesiones nasales y fractura nasal (web: [entuk.org](https://www.entuk.org/)).
 10. Nanu DP, Adelsberg D, Nguyen SA, Radulovich NP, Carr MM. Unmasking nasal septal hematoma/abscess: a systematic review and meta-analysis. *OTO Open*. 2024;8(4):e174. doi:10.1002/oto2.174
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

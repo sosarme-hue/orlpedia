@@ -2,7 +2,7 @@
 title: Mastoidectomía
 desc: Cirugía que abre y limpia las celdas aéreas de la mastoides, detrás del oído. Se usa sobre todo para el colesteatoma, la otitis crónica y las complicaciones de la mastoiditis. Técnica cerrada, abierta y con obliteración, resultados, riesgos, cuidados de la cavidad y alternativas.
 img: tratam-mastoidectomia
-img_alt: Esquema del hueso temporal con la mastoides detrás del conducto auditivo
+img_alt: Grabado antiguo de un cirujano barbero realizando una mastoidectomía
 img_pie: La mastoidectomía elimina la enfermedad de las celdas mastoideas protegiendo el nervio facial y el oído interno.
 health: si
 grupo: Oído

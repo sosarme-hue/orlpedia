@@ -2,7 +2,7 @@
 title: Obstrucción laríngea inducible
 desc: La obstrucción laríngea inducible es un cierre inadecuado de la laringe al respirar, provocado por el ejercicio, olores o irritantes, que se confunde a menudo con asma. Cómo se reconoce, la laringoscopia durante el ejercicio y el papel clave de la logopedia.
 img: enferm-obstruccion-laringea-induci
-img_alt: Ilustración de la laringe vista desde arriba con las cuerdas vocales parcialmente cerradas durante la inspiración
+img_alt: Grabado antiguo de las cuerdas vocales durante la inspiración
 img_pie: En la obstrucción laríngea inducible la laringe se estrecha al inspirar cuando debería abrirse.
 health: si
 grupo: Deglución y vía aérea

@@ -2,7 +2,7 @@
 title: Age-related hearing loss
 desc: Age-related hearing loss (presbycusis) is the hearing loss that comes with age: bilateral, gradual and mainly affecting high pitches. It affects more than a quarter of people over 60 and is rarely treated in time. Causes, detection, hearing aids, cochlear implants and the link with cognitive decline.
 img: enferm-presbiacusia
-img_alt: Older person talking with family while wearing a discreet hearing aid
+img_alt: Older man wearing a hearing aid
 img_pie: Treating age-related hearing loss helps people keep up conversation, social life and independence.
 health: si
 grupo: Hearing and tinnitus
@@ -14,7 +14,7 @@ rel: audiologia/audifonos-tipos-y-adaptacion, audiologia/audicion-y-deterioro-co
 - **How common it is:** According to the WHO, more than 25% of people over 60 have disabling hearing loss (2021-2026). The WHO also estimates that over 80% of people who would benefit from a hearing aid do not use one.
 - **Symptoms or how it is found:** Hearing but not understanding, especially in groups or in noise; turning up the television; asking people to repeat; tinnitus. It is confirmed with otoscopy and pure-tone and speech audiometry.
 - **Treatment and follow-up:** Well-fitted hearing aids (worn every day), communication tactics, assistive listening devices and a cochlear implant if loss is severe or profound. Regular hearing reviews.
-- **When to get help:** See your GP if you or your family notice your hearing getting worse. Loss that is sudden, in one ear only or comes with vertigo is not presbycusis and needs assessment within hours or a day or two; go to A&E or call 999 in the UK, 112 in Europe, or your local emergency number at once if there is also slurred speech, weakness or double vision.
+- **When to get help:** See your GP if you or your family notice your hearing getting worse. Loss that is sudden, in one ear only or comes with vertigo is not presbycusis and needs assessment today; go to A&E or call 999 in the UK, 112 in Europe, or your local emergency number at once if there is also slurred speech, weakness or double vision.
 
 ## What it is
 

@@ -7,6 +7,7 @@ campo: General surgery, head and neck surgery, cancer surgery
 aporte: Performed the first documented total laryngectomy for cancer (Vienna, 1873)
 premio: —
 img: person-theodor-billroth-y-la-prime
+img_alt: Monument to Theodor Billroth in Vienna
 grupo: People
 rel: tratamientos/laringectomia, historia/historia-de-la-laringectomia-y-la-voz-sin-laringe, enfermedades/cancer-de-laringe, audiologia/voz-tras-la-laringectomia, personajes/justo-alonso
 ---

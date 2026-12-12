@@ -2,7 +2,7 @@
 title: Over-the-counter hearing aids and artificial intelligence
 desc: Since 2022 adults in the United States with mild to moderate hearing loss can buy hearing aids without a prescription, and artificial intelligence now separates speech from noise. What the trials show, what differs in Europe, Spain and the UK, and why an ear check still matters.
 img: noveda-audifonos-sin-receta-e-inte
-img_alt: Illustration of a small hearing aid next to a mobile phone
+img_alt: In-the-ear hearing aid, worn inside the ear
 img_pie: Modern hearing aids are increasingly adjusted from a phone, but they do not replace an ear assessment.
 health: si
 grupo: Recent advances
@@ -81,7 +81,7 @@ A hearing aid, with or without a prescription, amplifies sound; **it does not di
 | Situation | What to do |
 |---|---|
 | Adult who notices gradually worse hearing in both ears, with no other symptoms | Ear check in primary care; audiometry; consider a hearing aid (NHS referral in the UK) |
-| Sudden loss in one ear (hours to a few days) | Same-day assessment or within 24-48 hours: early treatment matters |
+| Sudden loss in one ear (hours to a few days) | Same-day assessment or today: early treatment matters |
 | Progressive one-sided loss or tinnitus | Soon referral to ENT to rule out, among other things, a [vestibular schwannoma](../../enfermedades/schwannoma-vestibular/) |
 | Severe or profound loss, or poor understanding despite hearing aids | ENT and audiology assessment; a [cochlear implant](../../audiologia/implante-coclear-en-adultos/) may be indicated |
 | Children | Always professional assessment and paediatric fitting |

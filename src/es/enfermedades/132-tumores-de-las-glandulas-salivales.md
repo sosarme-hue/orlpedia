@@ -2,7 +2,7 @@
 title: Tumores de las glándulas salivales
 desc: Bultos benignos o malignos de la parótida, la submandibular, la sublingual o las glándulas salivales menores. La mayoría son benignos, como el adenoma pleomorfo y el tumor de Warthin. Síntomas, signos de malignidad, ecografía y punción (sistema de Milán), parotidectomía, radioterapia, terapias dirigidas y pronóstico.
 img: enferm-tumores-de-las-glandulas-sa
-img_alt: Ilustración de la cara con la glándula parótida delante de la oreja y la submandibular bajo la mandíbula
+img_alt: Microfotografía de un adenoma pleomorfo, tinción H&E
 img_pie: La parótida, situada delante de la oreja, es la glándula salival donde aparecen la mayoría de los tumores.
 health: si
 grupo: Cabeza y cuello

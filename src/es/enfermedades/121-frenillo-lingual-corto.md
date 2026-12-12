@@ -2,7 +2,7 @@
 title: Frenillo lingual corto (anquiloglosia)
 desc: La anquiloglosia es un frenillo de la lengua corto o grueso que limita su movimiento. Lo tienen entre el 4 y el 10 % de los recién nacidos y la mayoría no da problemas. Cuándo influye en la lactancia o el habla, cómo se valora y cuándo está indicada la frenotomía.
 img: enferm-frenillo-lingual-corto
-img_alt: Ilustración de la boca de un lactante con la lengua elevada y el frenillo lingual visible
+img_alt: Anquiloglosia por frenillo lingual corto en un niño de cuatro años
 img_pie: El frenillo lingual une la cara inferior de la lengua con el suelo de la boca; solo a veces limita su movimiento.
 health: si
 grupo: ORL infantil

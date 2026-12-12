@@ -2,7 +2,7 @@
 title: Adenoid hypertrophy
 desc: The adenoids grow during childhood and, if very large, block the nose, cause snoring and encourage ear infections. Age, symptoms, endoscopic grades, links with sleep apnoea and glue ear, nasal steroids and when adenoidectomy is indicated.
 img: enferm-hipertrofia-adenoidea
-img_alt: Illustration of a child's nasopharynx with enlarged adenoids behind the nose
+img_alt: Medical illustration of enlarged adenoids blocking airflow through the nose
 img_pie: The adenoids sit behind the nose, at the top of the throat, and can enlarge during childhood.
 health: si
 grupo: Rhinitis and nasal obstruction

@@ -2,7 +2,7 @@
 title: Edema de Reinke
 desc: El edema de Reinke es una hinchazón gelatinosa de las dos cuerdas vocales que agrava la voz, casi siempre en fumadores de larga evolución. Qué es, cómo se diagnostica, por qué dejar de fumar es el tratamiento clave y cuándo se opera.
 img: enferm-edema-de-reinke
-img_alt: Ilustración de unas cuerdas vocales hinchadas vistas desde arriba
+img_alt: Imagen videoendoscópica de una laringe con edema de Reinke
 img_pie: En el edema de Reinke la capa superficial de las cuerdas vocales se llena de líquido y la voz se vuelve más grave.
 health: si
 grupo: Laringe y voz

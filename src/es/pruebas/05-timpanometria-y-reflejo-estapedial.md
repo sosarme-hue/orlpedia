@@ -2,7 +2,7 @@
 title: Timpanometría y reflejo estapedial
 desc: La prueba objetiva que mide cómo se mueve el tímpano con cambios de presión y si se contrae el músculo del estribo ante sonidos intensos. Para qué sirve, cómo se hace, tipos de timpanograma de Jerger, valores normales, reflejos y límites.
 img: prueba-timpanometria-y-reflejo-est
-img_alt: Sonda colocada a la entrada del conducto auditivo conectada a un timpanómetro
+img_alt: Paciente realizándose una timpanometría en un hospital
 img_pie: En la timpanometría una sonda blanda cierra el conducto y cambia la presión del aire durante unos segundos.
 health: si
 grupo: Exploración y audiología
@@ -120,7 +120,7 @@ En muchos centros de salud y consultas de pediatría la timpanometría no está 
 | Niño con timpanograma B bilateral y sospecha de pérdida de audición o retraso del lenguaje | Vigilancia activa unos 3 meses (es lo habitual, porque muchos derrames se resuelven solos) y derivación a ORL o audiología para audiometría; antes si hay retraso del habla, dificultades escolares o riesgo añadido (síndrome de Down, fisura palatina) |
 | Timpanograma B unilateral persistente en adulto | Derivación preferente a ORL: hay que ver la rinofaringe y descartar una causa obstructiva, como un [cáncer de nasofaringe](../../enfermedades/cancer-de-nasofaringe/) |
 | Pérdida de transmisión con tímpano y timpanograma normales | Derivación normal a ORL (sospecha de otosclerosis u otra causa de la cadena) |
-| Pérdida de audición brusca con timpanograma normal | **Derivación urgente** (en horas o 1-2 días): puede ser una [hipoacusia súbita](../../enfermedades/hipoacusia-subita/) |
+| Pérdida de audición brusca con timpanograma normal | **Derivación urgente** (hoy mismo): puede ser una [hipoacusia súbita](../../enfermedades/hipoacusia-subita/) |
 | Timpanograma C aislado sin síntomas | Ninguna; repetir solo si hay síntomas persistentes |
 
 **Importante**: un timpanograma normal **no** excluye una sordera de oído interno. Ante cualquier pérdida brusca de audición en un oído, consulta en horas o, como máximo, en uno o dos días, aunque «el oído se vea bien».

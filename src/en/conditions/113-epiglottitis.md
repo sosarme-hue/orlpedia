@@ -2,7 +2,7 @@
 title: Epiglottitis
 desc: Epiglottitis is an infection of the epiglottis and surrounding tissues that can close the airway within hours. Thanks to the Hib vaccine it is now more common in adults than in children. Warning signs, what to do, diagnosis, treatment and prevention.
 img: enferm-epiglotitis
-img_alt: Schematic illustration of the larynx with a swollen epiglottis
+img_alt: Endoscopic image of a swollen epiglottis in acute epiglottitis
 img_pie: In epiglottitis the epiglottis and the tissues around it swell and can narrow the entrance to the larynx.
 health: si
 grupo: Swallowing and airway

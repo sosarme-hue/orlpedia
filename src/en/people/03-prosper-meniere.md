@@ -7,6 +7,7 @@ campo: Otology, neuro-otology
 aporte: Showed that the inner ear can cause attacks of vertigo with hearing loss and tinnitus
 premio: Knight of the Legion of Honour
 img: person-prosper-meniere
+img_alt: Painted portrait of Prosper Ménière by G. Bodinier
 grupo: People
 rel: enfermedades/enfermedad-de-meniere, oido-nariz-y-garganta/el-sistema-vestibular-y-el-equilibrio, sintomas/mareo-y-vertigo, farmacos/betahistina-y-diureticos-en-la-enfermedad-de-meniere, personajes/robert-barany
 ---

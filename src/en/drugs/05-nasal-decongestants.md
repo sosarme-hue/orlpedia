@@ -2,7 +2,7 @@
 title: Nasal decongestants
 desc: Decongestants unblock the nose within minutes by narrowing the blood vessels in its lining, but used for more than 5-7 days they cause rhinitis medicamentosa. Types (sprays and tablets), real-world benefit, the risks of pseudoephedrine, oral phenylephrine and alternatives.
 img: farmac-descongestionantes-nasales
-img_alt: Nasal spray bottle on a table
+img_alt: Chemical structure of oxymetazoline, a topical vasoconstrictor
 img_pie: Nasal decongestants relieve congestion quickly, but should only be used for a few days.
 health: si
 grupo: Medicines in ENT

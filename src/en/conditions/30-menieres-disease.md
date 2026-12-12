@@ -14,7 +14,7 @@ rel: farmacos/betahistina-y-diureticos-en-la-enfermedad-de-meniere, tratamientos
 - **How common it is:** It is uncommon: studies give widely differing prevalence figures, from 3.5 to 513 per 100,000 people; in the USA it is estimated at around 190 per 100,000 (Harris and Alexander, 2010). It usually starts between the ages of 40 and 60.
 - **Symptoms or how it is found:** From a history of typical attacks and an audiogram showing low- to mid-frequency sensorineural hearing loss in the affected ear, according to the Bárány Society criteria (2015). MRI rules out other causes and, with special techniques, can show the hydrops.
 - **Treatment and follow-up:** Stepwise treatment: medicines for attacks, education and lifestyle measures, betahistine or diuretics (with limited evidence), intratympanic steroids or gentamicin and, in a few cases, surgery. Vestibular rehabilitation, hearing aids and psychological support when needed.
-- **When to get help:** See your GP if you have attacks of vertigo with ringing or a blocked ear. Go to A&E if it is your first severe vertigo with any neurological symptom, and seek help within hours or a day if you lose hearing suddenly.
+- **When to get help:** See your GP if you have attacks of vertigo with ringing or a blocked ear. Go to A&E if it is your first severe vertigo with any neurological symptom, and seek help today if you lose hearing suddenly.
 
 ## What it is
 
@@ -124,7 +124,7 @@ The GP suspects the disease from the history (spontaneous attacks lasting hours 
 | Situation | Action |
 |---|---|
 | Vertigo with neurological symptoms (speech, double vision, weakness, ataxia), sudden severe headache, or first severe vertigo in a person with vascular risk | **Emergency (999/112, A&E)**: exclude stroke |
-| Sudden loss of hearing in one or both ears | **Urgent, within hours or 1-2 days**, to ENT; see [sudden deafness](../../urgencias/sordera-subita-urgencia-auditiva/) |
+| Sudden loss of hearing in one or both ears | **Urgent, today**, to ENT; see [sudden deafness](../../urgencias/sordera-subita-urgencia-auditiva/) |
 | Drop attacks (Tumarkin) | **Soon** to ENT; immediate advice on driving and hazardous work |
 | Suspected Ménière’s (vertigo attacks with fluctuating hearing symptoms) | **Routine-to-soon** to ENT for audiometry and MRI |
 | Asymmetric hearing loss or persistent unilateral tinnitus | Referral to ENT for investigation (MRI) |
@@ -140,7 +140,7 @@ The course is **unpredictable**. Many people have years of clustered attacks and
 
 **Driving and work**: if attacks are unpredictable or there are drop attacks, people should not drive or work at heights or with dangerous machinery until they are controlled. In Spain, the General Drivers' Regulations (Annex IV) require that there be no "permanent, progressive or severe" balance disorders, assessed at a driver medical assessment centre; in the UK, sudden disabling vertigo must be reported to the DVLA.
 
-**Warning signs**: call 112 in Europe, 999 in the UK, or your local emergency number, or go to A&E, if vertigo comes with **difficulty speaking**, **double vision**, **weakness or numbness**, **clumsiness**, a **sudden severe headache** or **inability to walk**, or if vomiting prevents you drinking for hours. Seek help within hours or a day or two if you lose hearing suddenly or start having **sudden falls**.
+**Warning signs**: call 112 in Europe, 999 in the UK, or your local emergency number, or go to A&E, if vertigo comes with **difficulty speaking**, **double vision**, **weakness or numbness**, **clumsiness**, a **sudden severe headache** or **inability to walk**, or if vomiting prevents you drinking for hours. Seek help today if you lose hearing suddenly or start having **sudden falls**.
 
 ## Myths and facts
 

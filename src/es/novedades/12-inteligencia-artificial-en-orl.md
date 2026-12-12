@@ -2,7 +2,7 @@
 title: Inteligencia artificial en ORL
 desc: La inteligencia artificial ya analiza imágenes del tímpano y de la laringe, ayuda a planificar la radioterapia, ajusta audífonos y puntúa estudios de sueño. Qué ha demostrado, qué está aprobado, sus riesgos y por qué no sustituye a la exploración.
 img: noveda-inteligencia-artificial-en-
-img_alt: Ilustración abstracta de una red neuronal superpuesta a un perfil de cabeza
+img_alt: Placa de circuito impreso de un aparato electrónico
 img_pie: La inteligencia artificial aprende patrones a partir de miles de ejemplos, pero sus resultados deben validarse en pacientes reales.
 health: si
 grupo: Avances recientes

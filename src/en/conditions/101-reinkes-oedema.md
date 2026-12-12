@@ -2,7 +2,7 @@
 title: Reinke’s oedema
 desc: Reinke’s oedema is a jelly-like swelling of both vocal folds that deepens the voice, almost always in long-term smokers. What it is, how it is diagnosed, why stopping smoking is the key treatment and when surgery is needed.
 img: enferm-edema-de-reinke
-img_alt: Illustration of swollen vocal folds seen from above
+img_alt: Videoendoscopic image of a larynx with Reinke's oedema
 img_pie: In Reinke’s oedema the surface layer of the vocal folds fills with fluid and the voice becomes deeper.
 health: si
 grupo: Larynx and voice

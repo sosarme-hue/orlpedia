@@ -2,7 +2,7 @@
 title: Retropharyngeal and parapharyngeal abscess
 desc: Pus-filled infections in the deep spaces of the neck, behind or beside the pharynx. They cause fever, painful swallowing and a stiff or swollen neck, and can block the airway or spread into the chest. Young children and adults, CT, antibiotics, drainage and warning signs.
 img: enferm-absceso-retrofaringeo-y-par
-img_alt: Illustration of a cross-section of the neck with the retropharyngeal and parapharyngeal spaces marked
+img_alt: Lateral neck X-ray showing prevertebral soft tissue swelling from a retropharyngeal abscess
 img_pie: The retropharyngeal and parapharyngeal spaces are deep compartments of the neck through which infection can spread.
 health: si
 grupo: Pharynx, tonsils and mouth

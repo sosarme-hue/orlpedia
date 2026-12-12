@@ -2,7 +2,7 @@
 title: Earache
 desc: Earache (otalgia) may start in the ear itself, as in otitis media or otitis externa, or be "referred" from the jaw, teeth or throat. Causes by frequency, warning signs, what the clinician examines and when to refer.
 img: sintom-dolor-de-oido
-img_alt: Person holding a hand to the ear because of earache
+img_alt: Close-up of a human right ear
 img_pie: Earache has very different causes: the problem is not always in the ear.
 health: si
 grupo: Ear and balance

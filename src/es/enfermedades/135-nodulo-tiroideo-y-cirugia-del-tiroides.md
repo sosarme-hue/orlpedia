@@ -2,7 +2,7 @@
 title: Nódulo tiroideo y cirugía del tiroides
 desc: Los nódulos tiroideos aparecen en hasta la mitad de los adultos en una ecografía y más del 90 % son benignos. Cómo se estudian (TSH, ecografía TI-RADS, punción y Bethesda), cuándo se vigilan, cuándo se operan y qué riesgos tiene la tiroidectomía.
 img: enferm-nodulo-tiroideo-y-cirugia-d
-img_alt: Ilustración de la glándula tiroides con un nódulo en uno de sus lóbulos
+img_alt: Gammagrafía de la glándula tiroides realizada con yodo-123
 img_pie: La tiroides, con forma de mariposa, está delante de la tráquea y se mueve al tragar.
 health: si
 grupo: Cabeza y cuello

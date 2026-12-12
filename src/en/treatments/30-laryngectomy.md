@@ -2,7 +2,7 @@
 title: Laryngectomy
 desc: Total or partial removal of the larynx, mainly for advanced cancer of the larynx or hypopharynx. Types, when it is chosen over organ preservation, breathing through the stoma, getting a voice back, complications, care and life after the operation.
 img: tratam-laringectomia
-img_alt: Diagram of the neck after total laryngectomy with the tracheal stoma at its base
+img_alt: Diagram of the position of the stoma after a laryngectomy
 img_pie: After total laryngectomy people breathe through a permanent opening in the neck and regain a voice by other means.
 health: si
 grupo: Head and neck

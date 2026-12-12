@@ -2,7 +2,7 @@
 title: Perilymphatic fistula
 desc: A leak of perilymph from the inner ear into the middle ear, usually after a head injury, barotrauma or straining, causing hearing loss, tinnitus and vertigo. Why it is hard to diagnose, what the CTP test adds, rest, surgery and when it is an emergency.
 img: enferm-fistula-perilinfatica
-img_alt: Illustration of the middle and inner ear showing the oval and round windows
+img_alt: Diagram of the interior of the right bony labyrinth
 img_pie: In a perilymphatic fistula, inner ear fluid leaks through one of its windows into the middle ear.
 health: si
 grupo: Balance and neurotology
@@ -67,7 +67,7 @@ Symptoms may start suddenly or over hours or days after the trigger:
 - A **click** or "pop" in the ear at onset.
 - In some people, poor concentration, headache and fatigue.
 
-**Act immediately**: **sudden hearing loss** in one ear should be assessed within hours or a day or two, whatever the suspected cause (see [sudden deafness: a hearing emergency](../../urgencias/sordera-subita-urgencia-auditiva/)). After a **scuba dive**, vertigo and deafness may be due to inner ear barotrauma or to **inner ear decompression sickness**, which needs oxygen and urgent hyperbaric treatment; telling them apart is the job of an emergency service experienced in hyperbaric medicine.
+**Act immediately**: **sudden hearing loss** in one ear should be assessed today, whatever the suspected cause (see [sudden deafness: a hearing emergency](../../urgencias/sordera-subita-urgencia-auditiva/)). After a **scuba dive**, vertigo and deafness may be due to inner ear barotrauma or to **inner ear decompression sickness**, which needs oxygen and urgent hyperbaric treatment; telling them apart is the job of an emergency service experienced in hyperbaric medicine.
 
 ## Diagnosis
 
@@ -135,7 +135,7 @@ The GP asks about the trigger, examines the ear and balance, performs tuning for
 
 | Situation | Referral |
 |---|---|
-| Sudden hearing loss in one ear | **Urgent: within hours or a day or two** to ENT or A&E |
+| Sudden hearing loss in one ear | **Urgent: today** to ENT or A&E |
 | Vertigo or deafness after a scuba dive | **Emergency services at once** (possible decompression sickness) |
 | Head injury with vertigo, deafness, blood or clear fluid from the ear, or facial palsy | **Hospital A&E at once** |
 | Vertigo with neurological symptoms | **Emergency services (999/112)** |

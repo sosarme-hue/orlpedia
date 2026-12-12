@@ -2,7 +2,7 @@
 title: Análisis acústico y perceptivo de la voz
 desc: Cómo se mide una voz alterada: escucha experta con escalas GRBAS y CAPE-V, análisis acústico con micrófono y programa informático (CPP, AVQI, jitter, shimmer), tiempo máximo de fonación y cuestionarios como el VHI. Para qué sirve, cómo se hace y qué no puede decir.
 img: prueba-analisis-acustico-y-percept
-img_alt: Persona hablando frente a un micrófono mientras en una pantalla se ve el espectrograma de su voz
+img_alt: Espectrograma de la voz de un hombre pronunciando una frase
 img_pie: El análisis de la voz combina la escucha experta, la grabación con micrófono y los cuestionarios que rellena el propio paciente.
 health: si
 grupo: Nariz, garganta y cuello

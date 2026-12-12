@@ -2,7 +2,7 @@
 title: Quiste del conducto tirogloso
 desc: El quiste tirogloso es un resto del camino que siguió el tiroides en el embrión; es la masa congénita del cuello más frecuente en niños. Bulto en la línea media que sube al tragar o sacar la lengua. Diagnóstico con ecografía y tratamiento con la operación de Sistrunk.
 img: enferm-quiste-del-conducto-tiroglo
-img_alt: Ilustración del cuello con un quiste en la línea media por encima del tiroides
+img_alt: Imágenes ecográficas de un quiste del conducto tirogloso
 img_pie: El quiste tirogloso aparece en la línea media del cuello, cerca del hueso hioides.
 health: si
 grupo: ORL infantil

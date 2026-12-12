@@ -2,7 +2,7 @@
 title: Fístula perilinfática
 desc: Una fuga de perilinfa del oído interno hacia el oído medio, casi siempre tras un golpe, un barotrauma o un esfuerzo, que causa pérdida de audición, acúfenos y vértigo. Por qué es difícil de diagnosticar, qué aporta la prueba de la CTP, reposo, cirugía y cuándo es una urgencia.
 img: enferm-fistula-perilinfatica
-img_alt: Ilustración del oído medio e interno con las ventanas oval y redonda
+img_alt: Esquema del interior del laberinto óseo derecho
 img_pie: En la fístula perilinfática el líquido del oído interno se escapa por una de sus ventanas hacia el oído medio.
 health: si
 grupo: Equilibrio y otoneurología
@@ -67,7 +67,7 @@ Los síntomas pueden empezar de forma brusca o en horas o días tras el desencad
 - Un **chasquido** o «pop» en el oído en el momento del inicio.
 - En algunas personas, dificultad de concentración, dolor de cabeza y cansancio.
 
-**Acude a urgencias**: la **pérdida brusca de audición** en un oído debe valorarse en horas o en uno o dos días, sea cual sea la causa sospechada (ver [sordera súbita: una urgencia auditiva](../../urgencias/sordera-subita-urgencia-auditiva/)). Tras una **inmersión con botella**, el vértigo y la sordera pueden deberse a un barotrauma del oído interno o a una **enfermedad descompresiva del oído interno**, que necesita oxígeno y cámara hiperbárica urgente; distinguirlas es tarea de un servicio de urgencias con experiencia en medicina hiperbárica.
+**Acude a urgencias**: la **pérdida brusca de audición** en un oído debe valorarse hoy mismo, sea cual sea la causa sospechada (ver [sordera súbita: una urgencia auditiva](../../urgencias/sordera-subita-urgencia-auditiva/)). Tras una **inmersión con botella**, el vértigo y la sordera pueden deberse a un barotrauma del oído interno o a una **enfermedad descompresiva del oído interno**, que necesita oxígeno y cámara hiperbárica urgente; distinguirlas es tarea de un servicio de urgencias con experiencia en medicina hiperbárica.
 
 ## Diagnóstico
 
@@ -135,7 +135,7 @@ El médico de familia pregunta por el desencadenante, explora el oído y el equi
 
 | Situación | Derivación |
 |---|---|
-| Pérdida brusca de audición en un oído | **Urgente: en horas o uno o dos días** a ORL o urgencias |
+| Pérdida brusca de audición en un oído | **Urgente: hoy mismo** a ORL o urgencias |
 | Vértigo o sordera tras inmersión con botella | **112 / urgencias de inmediato** (posible enfermedad descompresiva) |
 | Traumatismo craneal con vértigo, sordera, sangre o líquido claro por el oído, o parálisis facial | **Urgencias hospitalarias de inmediato** |
 | Vértigo con síntomas neurológicos | **112** |

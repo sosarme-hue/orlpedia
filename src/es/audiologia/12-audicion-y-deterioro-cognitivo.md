@@ -2,7 +2,7 @@
 title: Audición y deterioro cognitivo
 desc: La pérdida auditiva de la edad media y avanzada es el factor de riesgo modificable de demencia con más peso según la Comisión Lancet. Qué se sabe de la relación, posibles mecanismos, qué demostró el ensayo ACHIEVE, qué aportan audífonos e implantes y qué hacer en la consulta.
 img: audiol-audicion-y-deterioro-cognit
-img_alt: Persona mayor con audífono conversando con su familia alrededor de una mesa
+img_alt: Ilustración comparativa de un cerebro sano y un cerebro con enfermedad de Alzheimer
 img_pie: Oír bien ayuda a mantenerse conectado; tratar la pérdida auditiva es una medida de salud a cualquier edad.
 health: si
 grupo: Audición y rehabilitación auditiva

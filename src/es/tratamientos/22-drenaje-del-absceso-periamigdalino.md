@@ -2,7 +2,7 @@
 title: Drenaje del absceso periamigdalino
 desc: El flemón o absceso periamigdalino se trata vaciando el pus por punción o incisión, con antibiótico y analgesia, casi siempre sin ingreso. Cómo se hace, qué eficacia tiene cada técnica, riesgos, cuándo se quitan las amígdalas y señales de alarma.
 img: tratam-drenaje-del-absceso-periami
-img_alt: Ilustración de la orofaringe con abombamiento del paladar a un lado y úvula desplazada
+img_alt: Varios bisturíes de hoja fija y desechable
 img_pie: En el absceso periamigdalino el pus se acumula entre la cápsula de la amígdala y los músculos de la faringe.
 health: si
 grupo: Garganta, voz y vía aérea

@@ -2,7 +2,7 @@
 title: BPPV guidelines and Bárány Society criteria
 desc: Bárány Society diagnostic criteria for BPPV (2015), the AAO-HNS guideline (2017), the Spanish SEORL-CCC consensus (2018) and GRACE-3 (2023): Dix-Hallpike, supine roll test, Epley and Lempert manoeuvres, what to avoid and when to refer.
 img: guias-guias-de-vertigo-posicional-
-img_alt: Clinician supporting the head of a person lying on an examination couch
+img_alt: Historical Gray's Anatomy plate: right membranous labyrinth removed from its bony casing
 img_pie: The Dix-Hallpike manoeuvre confirms posterior canal positional vertigo and guides treatment.
 health: si
 grupo: Guidelines and societies

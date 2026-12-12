@@ -2,7 +2,7 @@
 title: Grados de pérdida auditiva
 desc: Cómo se mide y se clasifica la pérdida de audición (leve, moderada, moderadamente grave, grave, profunda y completa) según la OMS 2021 y otras escalas, qué significa cada grado en la vida diaria y qué ayudas auditivas suelen corresponder.
 img: audiol-grados-de-perdida-auditiva
-img_alt: Audiograma esquemático con franjas de colores para los distintos grados de pérdida auditiva
+img_alt: Audiómetro clínico de dos canales sobre fondo blanco
 img_pie: El grado de pérdida auditiva se establece con la audiometría tonal, promediando los umbrales de varias frecuencias.
 health: si
 grupo: Audición y rehabilitación auditiva
@@ -13,7 +13,7 @@ rel: pruebas/audiometria-tonal-liminar, sintomas/oir-menos, enfermedades/presbia
 - **Qué es:** Una forma de expresar cuánto oye una persona comparada con la audición normal, a partir de los umbrales de la audiometría tonal (en decibelios, dB HL). La OMS distingue desde 2021 seis grados: leve, moderado, moderadamente grave, grave, profundo y completo, además de la pérdida unilateral.
 - **Por qué importa:** El grado orienta sobre las dificultades de comunicación, la necesidad de audífonos, implantes o apoyos, y el seguimiento. Según la OMS (2021), unos 1.500 millones de personas tienen algún grado de pérdida auditiva y unos 430 millones una pérdida discapacitante.
 - **Qué recomiendan las guías:** Medir la audición con audiometría (no con impresiones ni con apps), clasificar con el promedio de 500, 1.000, 2.000 y 4.000 Hz en el mejor oído y valorar siempre también la inteligibilidad de la palabra, el tipo de pérdida y la repercusión en la vida diaria.
-- **Cuándo consultar:** Si notas que oyes peor, subes el volumen de la televisión, te cuesta seguir conversaciones en grupo o con ruido, o alguien de tu entorno te lo dice. Una pérdida brusca en un oído es una urgencia que debe valorarse en horas o en uno o dos días.
+- **Cuándo consultar:** Si notas que oyes peor, subes el volumen de la televisión, te cuesta seguir conversaciones en grupo o con ruido, o alguien de tu entorno te lo dice. Una pérdida brusca en un oído es una urgencia que debe valorarse hoy mismo.
 
 ## Qué es el grado de pérdida auditiva
 

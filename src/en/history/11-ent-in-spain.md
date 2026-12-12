@@ -2,7 +2,7 @@
 title: ENT in Spain
 desc: Five centuries of Spanish otolaryngology: from Ponce de León and Bonet to Manuel García's laryngoscope, Tapia's syndrome, the neuroscience of Cajal's school, functional neck dissection, the MIR training system, universal newborn hearing screening and SEORL-CCC.
 img: histor-la-orl-en-espana
-img_alt: Historical illustration of otolaryngology instruments
+img_alt: Façade of the Hospital Clínic in Barcelona
 img_pie: Spanish otolaryngology grew from isolated figures into a hospital specialty with structured training.
 grupo: History of ENT
 rel: historia/historia-de-la-otorrinolaringologia, historia/el-laringoscopio-y-manuel-garcia, guias/seorl-ccc-la-sociedad-espanola, personajes/manuel-garcia, personajes/justo-alonso, audiologia/cribado-auditivo-neonatal

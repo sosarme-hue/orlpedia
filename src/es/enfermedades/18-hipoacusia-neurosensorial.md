@@ -2,7 +2,7 @@
 title: Hipoacusia neurosensorial
 desc: La hipoacusia neurosensorial se debe a un daño en la cóclea o en el nervio auditivo. Es la forma más frecuente de pérdida auditiva y suele ser permanente, pero se puede rehabilitar muy bien con audífonos o implante coclear. Causas, pruebas, cuándo pedir una RM y tratamiento.
 img: enferm-hipoacusia-neurosensorial
-img_alt: Ilustración de la cóclea con sus células ciliadas y el nervio auditivo
+img_alt: Esquema del órgano de Corti en la cóclea
 img_pie: En la hipoacusia neurosensorial el daño está en las células ciliadas de la cóclea o en la vía nerviosa auditiva.
 health: si
 grupo: Audición y acúfenos
@@ -14,7 +14,7 @@ rel: pruebas/audiometria-tonal-liminar, audiologia/audifonos-tipos-y-adaptacion,
 - **Cuánto afecta:** Es el tipo más frecuente de pérdida auditiva. La OMS calcula que unos 430 millones de personas tienen una pérdida discapacitante (2026), la mayoría neurosensorial, y prevé unos 2.500 millones con algún grado de pérdida en 2050.
 - **Síntomas o cómo se detecta:** Dificultad para seguir conversaciones, necesidad de subir el volumen, acúfenos, molestia con los ruidos fuertes. Se confirma con audiometría tonal y verbal; la pérdida asimétrica o unilateral exige descartar causas retrococleares con RM.
 - **Tratamiento y seguimiento:** La mayoría no se cura, pero se rehabilita: audífonos, implante coclear, sistemas de ayuda a la escucha, lectura labial y estrategias de comunicación. La sordera súbita y algunas causas autoinmunes o infecciosas sí tienen tratamiento médico urgente.
-- **Cuándo consultar o ir a urgencias:** Consulta si notas que oyes peor, de forma progresiva o en un solo oído. Ve en horas o en uno o dos días si la pérdida es brusca; a urgencias de inmediato si se acompaña de vértigo con alteración del habla, visión doble, debilidad o dolor de cabeza intenso.
+- **Cuándo consultar o ir a urgencias:** Consulta si notas que oyes peor, de forma progresiva o en un solo oído. Ve hoy mismo si la pérdida es brusca; a urgencias de inmediato si se acompaña de vértigo con alteración del habla, visión doble, debilidad o dolor de cabeza intenso.
 
 ## Qué es
 
@@ -102,7 +102,7 @@ Ver [grados de pérdida auditiva](../../audiologia/grados-de-perdida-auditiva/).
 | Ruido | Muesca en 3-6 kHz, bilateral | Exposición laboral u ocio |
 | Ménière | Unilateral, graves, fluctuante | Crisis de vértigo de horas, plenitud ótica |
 | Schwannoma vestibular | Unilateral, discriminación pobre | Acúfeno unilateral, inestabilidad |
-| Sordera súbita | Unilateral, en menos de 72 h | **Urgencia**: tratar en días |
+| Sordera súbita | Unilateral, en menos de 72 h | **Urgente**: valoración médica hoy |
 | Autoinmune | Bilateral, progresión en semanas o meses | A veces enfermedad sistémica asociada |
 | Ototoxicidad | Bilateral, agudos | Aminoglucósidos, cisplatino |
 | Hipoacusia conductiva o mixta | Gap aéreo-óseo | Otoscopia o timpanograma alterados |

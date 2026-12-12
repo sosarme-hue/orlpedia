@@ -2,7 +2,7 @@
 title: Colesteatoma
 desc: Un quiste de piel que crece dentro del oído medio y destruye poco a poco el hueso que lo rodea. Da supuración fétida persistente y pérdida de audición, y solo se cura con cirugía. Tipos, clasificación EAONO/JOS, TC y RM con difusión, técnicas quirúrgicas, recidivas y seguimiento.
 img: enferm-colesteatoma
-img_alt: Esquema del oído medio con una masa blanquecina de piel acumulada detrás del tímpano
+img_alt: Tímpano izquierdo con tejido de granulación rojo en la pars flaccida que sugiere colesteatoma
 img_pie: El colesteatoma es una acumulación de piel descamada en el oído medio que erosiona el hueso que la rodea.
 health: si
 grupo: Oído externo y medio

@@ -2,7 +2,7 @@
 title: Cholesteatoma
 desc: A cyst of skin that grows inside the middle ear and slowly destroys the surrounding bone. It causes persistent smelly discharge and hearing loss, and can only be cured with surgery. Types, the EAONO/JOS classification, CT and diffusion-weighted MRI, surgical techniques, recurrence and follow-up.
 img: enferm-colesteatoma
-img_alt: Diagram of the middle ear with a whitish mass of accumulated skin behind the eardrum
+img_alt: Left eardrum with red granulation tissue in the pars flaccida suggesting cholesteatoma
 img_pie: Cholesteatoma is a build-up of shed skin in the middle ear that erodes the bone around it.
 health: si
 grupo: Outer and middle ear

@@ -2,7 +2,7 @@
 title: Acute facial palsy
 desc: A face that suddenly droops means stroke must be ruled out first. If the forehead is also paralysed, the palsy is usually peripheral (Bell's palsy, shingles, ear infection, injury). What to do now, why the first 72 hours matter and how to protect the eye.
 img: urgenc-paralisis-facial-aguda
-img_alt: Illustration of the course of the facial nerve from the brainstem to the muscles of the face
+img_alt: Portrait of Sir Charles Bell, Scottish surgeon and anatomist
 img_pie: The facial nerve runs through a narrow bony canal inside the temporal bone before reaching the muscles of expression.
 health: si
 grupo: ENT emergencies

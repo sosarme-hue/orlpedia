@@ -2,7 +2,7 @@
 title: Odontogenic sinusitis
 desc: Maxillary sinusitis caused by a dental problem: an infected tooth root, an extraction, an implant or a sinus lift. It is usually one-sided and foul-smelling. Why it happens, how it is diagnosed and why the tooth and the sinus must both be treated.
 img: enferm-sinusitis-odontogena
-img_alt: Illustration of the maxillary sinus above the roots of the upper back teeth
+img_alt: Historical Gray's Anatomy plate: roof, floor and lateral wall of the left nasal cavity
 img_pie: The roots of the upper back teeth lie very close to the floor of the maxillary sinus.
 health: si
 grupo: Paranasal sinuses
@@ -179,7 +179,7 @@ Complications are rare, but because of their anaerobic flora, sinusitis of denta
 7. Felisati G, Chiapasco M, Lozza P, et al. Sinonasal complications resulting from dental treatment: outcome-oriented proposal of classification and surgical protocol. *Am J Rhinol Allergy*. 2013;27(4):e101-6.
 8. Saibene AM, Collurà F, Pipolo C, et al. Odontogenic rhinosinusitis and sinonasal complications of dental disease or treatment: prospective validation of a classification and treatment protocol. *Eur Arch Otorhinolaryngol*. 2019;276(2):401-6.
 9. Orlandi RR, Kingdom TT, Smith TL, et al. International consensus statement on allergy and rhinology: rhinosinusitis 2021 (ICAR-RS-2021). *Int Forum Allergy Rhinol*. 2021;11(3):213-739.
-10. ENT UK. [Patient information: sinusitis](https://www.entuk.org/). Accessed December 2026.
+10. ENT UK. Patient information: sinusitis (website: [entuk.org](https://www.entuk.org/)). Accessed December 2026.
 11. Craig JR, Saibene AM, Felisati G. Sinusitis management in odontogenic sinusitis. *Otolaryngol Clin North Am*. 2024.
 
 *Sources reviewed and updated in December 2026.*

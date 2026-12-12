@@ -2,7 +2,7 @@
 title: Epiglotitis
 desc: La epiglotitis es una infección de la epiglotis y de la región que la rodea capaz de cerrar la vía aérea en horas. Hoy es más frecuente en adultos que en niños gracias a la vacuna Hib. Síntomas de alarma, qué hacer, diagnóstico, tratamiento y prevención.
 img: enferm-epiglotitis
-img_alt: Ilustración esquemática de la laringe con la epiglotis inflamada
+img_alt: Imagen endoscópica de una epiglotitis aguda
 img_pie: En la epiglotitis la epiglotis y los tejidos que la rodean se hinchan y pueden estrechar la entrada de la laringe.
 health: si
 grupo: Deglución y vía aérea

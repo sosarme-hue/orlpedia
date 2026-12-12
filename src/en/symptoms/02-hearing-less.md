@@ -2,7 +2,7 @@
 title: Hearing less
 desc: Hearing less (hearing loss) may be due to something as simple as earwax or to inner ear damage that needs action within hours, such as sudden hearing loss. Types, causes by age, warning signs, tests and who looks after you.
 img: sintom-oir-menos
-img_alt: Older person cupping a hand behind the ear to hear better
+img_alt: A person undergoing a hearing examination
 img_pie: Hearing loss is very common and nearly always has a solution or treatment.
 health: si
 grupo: Ear and balance
@@ -68,7 +68,7 @@ The WHO (2021) grades hearing by the average threshold of the better ear at 500,
 
 ### Sudden hearing loss: an auditory emergency
 
-The American Academy of Otolaryngology–Head and Neck Surgery (AAO-HNS, 2019 update) defines **sudden sensorineural hearing loss** as a loss of at least 30 dB at three consecutive frequencies developing within 72 hours. Its incidence is estimated at 5 to 27 cases per 100,000 people per year. It is usually one-sided, with tinnitus and a blocked feeling, and is often mistaken for wax or otitis. With normal otoscopy, a **Weber test** that lateralises to the good ear points to a sensorineural loss (see [tuning fork tests](../../pruebas/pruebas-con-diapason-rinne-y-weber/)). Because steroid treatment is more useful the earlier it starts, ENT assessment within hours or a few days is recommended, not "wait and see" (see [sudden hearing loss: an auditory emergency](../../urgencias/sordera-subita-urgencia-auditiva/) and [sudden hearing loss guidelines](../../guias/guias-de-hipoacusia-subita/)). The UK NICE guideline NG98 (2018, updated in 2023) advises immediate referral, to be seen within 24 hours, for sudden loss in the past 30 days.
+The American Academy of Otolaryngology–Head and Neck Surgery (AAO-HNS, 2019 update) defines **sudden sensorineural hearing loss** as a loss of at least 30 dB at three consecutive frequencies developing within 72 hours. Its incidence is estimated at 5 to 27 cases per 100,000 people per year. It is usually one-sided, with tinnitus and a blocked feeling, and is often mistaken for wax or otitis. With normal otoscopy, a **Weber test** that lateralises to the good ear points to a sensorineural loss (see [tuning fork tests](../../pruebas/pruebas-con-diapason-rinne-y-weber/)). Because steroid treatment is more useful the earlier it starts, ENT assessment today is recommended, not "wait and see" (see [sudden hearing loss: an auditory emergency](../../urgencias/sordera-subita-urgencia-auditiva/) and [sudden hearing loss guidelines](../../guias/guias-de-hipoacusia-subita/)). The UK NICE guideline NG98 (2018, updated in 2023) advises immediate referral, to be seen within 24 hours, for sudden loss in the past 30 days.
 
 ### In children
 

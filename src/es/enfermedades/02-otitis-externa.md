@@ -2,7 +2,7 @@
 title: Otitis externa
 desc: La otitis externa es la inflamación, casi siempre infecciosa, de la piel del conducto auditivo: el «oído del nadador». Causa dolor al tocar la oreja, picor y supuración. Se trata con limpieza y gotas, sin antibióticos orales en la mayoría de los casos.
 img: enferm-otitis-externa
-img_alt: Ilustración de un conducto auditivo externo inflamado
+img_alt: Vista otoscópica de un conducto auditivo con otitis externa
 img_pie: En la otitis externa la piel del conducto se hincha, enrojece y duele al mover la oreja.
 health: si
 grupo: Oído externo y medio

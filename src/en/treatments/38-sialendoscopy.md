@@ -2,7 +2,7 @@
 title: Sialendoscopy
 desc: Endoscopy of the salivary gland ducts using cameras less than 2 mm across. It lets surgeons see inside, remove stones, widen strictures and keep the gland. Indications, how it is done, results, risks, aftercare and alternatives.
 img: tratam-sialendoscopia
-img_alt: Diagram of a very thin endoscope passed into the opening of a salivary gland duct
+img_alt: Medical illustration of the salivary glands
 img_pie: Sialendoscopy enters through the natural opening of the salivary duct inside the mouth, with no skin incisions.
 health: si
 grupo: Head and neck

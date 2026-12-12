@@ -2,7 +2,7 @@
 title: Tongue-tie (ankyloglossia)
 desc: Ankyloglossia is a short or thick tongue frenulum that limits tongue movement. Between 4% and 10% of newborns have one and most never have problems. When it affects breastfeeding or speech, how it is assessed and when frenotomy is appropriate.
 img: enferm-frenillo-lingual-corto
-img_alt: Illustration of a baby's mouth with the tongue lifted and the lingual frenulum visible
+img_alt: Tongue-tie from a short lingual frenulum in a four-year-old child
 img_pie: The lingual frenulum joins the underside of the tongue to the floor of the mouth; only sometimes does it limit movement.
 health: si
 grupo: Paediatric ENT

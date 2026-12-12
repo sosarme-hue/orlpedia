@@ -2,7 +2,7 @@
 title: Is snoring dangerous?
 desc: Snoring on its own is a nuisance, not a disease. It matters when it comes with pauses in breathing, choking or daytime sleepiness, because it may be obstructive sleep apnoea, which raises cardiovascular and accident risk. When to seek help and what can be done.
 img: pregun-es-peligroso-roncar
-img_alt: Man asleep on his back snoring next to his partner, who is awake
+img_alt: Intraoral mandibular advancement device for snoring
 img_pie: Pauses in breathing noticed by a bed partner are one of the most useful clues to sleep apnoea.
 health: si
 grupo: Frequently asked questions

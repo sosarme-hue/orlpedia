@@ -2,7 +2,7 @@
 title: Laringitis crónica
 desc: Inflamación persistente de la laringe, de más de tres semanas, ligada sobre todo al tabaco, el reflujo, el mal uso de la voz y los irritantes. Por qué hay que mirar siempre la laringe, qué lesiones pueden ser precancerosas y cómo se trata.
 img: enferm-laringitis-cronica
-img_alt: Ilustración de una laringe con cuerdas vocales engrosadas y enrojecidas
+img_alt: Imagen endoscópica de la laringe con las cuerdas vocales visibles
 img_pie: En la laringitis crónica la mucosa de las cuerdas vocales se engrosa y pierde flexibilidad.
 health: si
 grupo: Laringe y voz

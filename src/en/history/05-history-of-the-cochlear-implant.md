@@ -2,7 +2,7 @@
 title: History of the cochlear implant
 desc: From the electric shock Volta gave his own ears around 1800 to the multichannel implants used today by hundreds of thousands of people. Who invented it in Paris, Los Angeles, Vienna and Melbourne, the debates it sparked and what changed for deaf people.
 img: histor-historia-del-implante-cocle
-img_alt: Schematic illustration of a cochlear implant with its external processor and the electrode array inside the cochlea
+img_alt: Body-worn cochlear implant processor from 1994
 img_pie: The cochlear implant takes over the role of the hair cells by stimulating the auditory nerve directly.
 grupo: History of ENT
 rel: audiologia/implante-coclear-en-ninos, audiologia/implante-coclear-en-adultos, tratamientos/cirugia-del-implante-coclear, personajes/graeme-clark, personajes/ingeborg-y-erwin-hochmair, personajes/william-house

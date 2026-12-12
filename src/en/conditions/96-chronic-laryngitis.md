@@ -2,7 +2,7 @@
 title: Chronic laryngitis
 desc: Persistent inflammation of the larynx lasting more than three weeks, linked mainly to smoking, reflux, voice misuse and irritants. Why the larynx must always be examined, which lesions can be precancerous and how it is treated.
 img: enferm-laringitis-cronica
-img_alt: Illustration of a larynx with thickened, reddened vocal folds
+img_alt: Endoscopic image of the larynx with the vocal cords visible
 img_pie: In chronic laryngitis the lining of the vocal folds thickens and loses its pliability.
 health: si
 grupo: Larynx and voice

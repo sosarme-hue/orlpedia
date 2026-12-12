@@ -2,7 +2,7 @@
 title: Otoemisiones acústicas
 desc: Sonidos muy débiles que produce el propio oído interno sano y que un micrófono puede registrar en segundos. Base del cribado auditivo neonatal: cómo se hacen, qué significa «pasa» o «no pasa», tipos, usos en ototoxicidad y límites, como la neuropatía auditiva.
 img: prueba-otoemisiones-acusticas
-img_alt: Recién nacido dormido con una pequeña sonda en el oído durante una prueba de audición
+img_alt: Registro de otoemisiones acústicas transitorias en un adulto
 img_pie: Las otoemisiones se registran en pocos segundos con una sonda en el conducto, mejor con el bebé dormido.
 health: si
 grupo: Exploración y audiología

@@ -2,7 +2,7 @@
 title: Potenciales vestibulares miogénicos (VEMP)
 desc: Los VEMP exploran el sáculo y el utrículo, los dos sensores del oído interno que detectan la gravedad y los movimientos en línea recta, registrando una pequeña respuesta muscular en el cuello o bajo los ojos ante un sonido o una vibración. Para qué sirven, cómo se hacen y cómo se interpretan.
 img: prueba-potenciales-vestibulares-mi
-img_alt: Persona sentada con auriculares y pequeños electrodos adhesivos en el cuello y bajo los ojos
+img_alt: Lámina histórica del Gray: músculos del cuello en vista lateral
 img_pie: En los potenciales vestibulares miogénicos se registra con electrodos de superficie la respuesta muscular a un sonido breve o a una vibración.
 health: si
 grupo: Equilibrio

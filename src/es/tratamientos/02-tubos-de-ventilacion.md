@@ -2,7 +2,7 @@
 title: Tubos de ventilación (drenajes transtimpánicos)
 desc: Los drenajes o «tubitos» en el tímpano ventilan el oído medio en la otitis serosa persistente con pérdida de audición y en algunas otitis de repetición. Indicaciones según AAO-HNS 2022 y NICE 2023, cómo se colocan, beneficios reales, riesgos, agua y baño, y alternativas.
 img: tratam-tubos-de-ventilacion
-img_alt: Ilustración de un tubo de ventilación colocado en el tímpano
+img_alt: Tubo de ventilación transtimpánico junto a un grano de café para mostrar su tamaño
 img_pie: El tubo de ventilación comunica el oído medio con el exterior mientras la trompa de Eustaquio madura.
 health: si
 grupo: Oído

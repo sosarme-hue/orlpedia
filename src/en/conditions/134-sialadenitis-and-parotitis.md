@@ -2,7 +2,7 @@
 title: Sialadenitis and parotitis
 desc: Inflammation of the salivary glands may be viral (mumps), bacterial, caused by stones, autoimmune or recurrent in childhood. How to tell them apart, which tests are used, when antibiotics are needed and the role of the MMR vaccine.
 img: enferm-sialadenitis-y-parotiditis
-img_alt: Illustration of a face with swelling over the parotid gland in front of the ear
+img_alt: Historical Gray's Anatomy plate: dissection of the salivary glands, right side
 img_pie: An inflamed parotid gland lifts the earlobe and blurs the angle of the jaw.
 health: si
 grupo: Head and neck

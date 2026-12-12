@@ -2,7 +2,7 @@
 title: Guías de acúfenos
 desc: Qué recomiendan la guía de la AAO-HNS (2014), NICE NG155 (2020) y la guía europea multidisciplinar (2019) sobre los acúfenos: valoración, audiometría, cuándo pedir imagen, terapia cognitivo-conductual, audífonos, terapia sonora, fármacos que no funcionan y criterios de derivación.
 img: guias-guias-de-acufenos
-img_alt: Persona sentada con los ojos cerrados y las manos sobre los oídos
+img_alt: Osciloscopio analógico de laboratorio con su pantalla y mandos
 img_pie: Los acúfenos son frecuentes; las guías se centran en reducir la molestia y tratar la pérdida auditiva asociada.
 health: si
 grupo: Guías y sociedades

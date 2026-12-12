@@ -2,7 +2,7 @@
 title: Safe listening: headphones, concerts and leisure
 desc: How to enjoy music, gigs and leisure without damaging your hearing. The WHO weekly sound allowance, which headphones to choose, phone features, filtered earplugs, the WHO standard for venues and festivals, and what to do if your ears ring after a night out.
 img: oido-n-escucha-segura-auriculares-
-img_alt: Illustration of a young person wearing headphones with a volume indicator on a mobile phone
+img_alt: Concert audience in front of stage lights
 img_pie: Risk depends on volume and time: turning down a few decibels allows much longer safe listening.
 health: si
 grupo: Health and prevention

@@ -2,7 +2,7 @@
 title: Implante auditivo de tronco cerebral
 desc: Qué es el implante auditivo de tronco cerebral (ABI), para quién está indicado (schwannomatosis relacionada con NF2, ausencia del nervio coclear, malformaciones y osificación de la cóclea), cómo se coloca y se programa, qué resultados realistas ofrece y en qué se diferencia del implante coclear.
 img: audiol-implante-auditivo-de-tronco
-img_alt: Esquema del tronco cerebral con un electrodo en forma de lámina sobre el núcleo coclear
+img_alt: Lámina histórica del Gray: núcleos del nervio coclear en el tronco encefálico y sus conexiones
 img_pie: El implante auditivo de tronco cerebral estimula directamente el núcleo coclear cuando el nervio auditivo no puede usarse.
 health: si
 grupo: Audición y rehabilitación auditiva

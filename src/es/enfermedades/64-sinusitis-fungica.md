@@ -2,7 +2,7 @@
 title: Sinusitis fúngica
 desc: Enfermedades de los senos paranasales causadas por hongos: desde la bola fúngica y la sinusitis fúngica alérgica, benignas, hasta la sinusitis fúngica invasiva aguda, una urgencia grave en personas inmunodeprimidas o con diabetes descompensada. Tipos, diagnóstico y tratamiento.
 img: enferm-sinusitis-fungica
-img_alt: Ilustración de un seno paranasal ocupado por material fúngico
+img_alt: Micrografía del conidióforo del hongo Aspergillus fumigatus
 img_pie: Los hongos pueden ocupar un seno paranasal sin invadirlo o, en personas inmunodeprimidas, invadir los tejidos.
 health: si
 grupo: Senos paranasales

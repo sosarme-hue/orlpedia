@@ -2,7 +2,7 @@
 title: Polysomnography and home sleep apnoea testing
 desc: The tests that confirm obstructive sleep apnoea and measure its severity: polysomnography in a sleep laboratory and respiratory polygraphy at home. What each one records, how to prepare, what the AHI and oxygen figures mean, when each is used and where they fall short.
 img: prueba-polisomnografia-y-poligrafi
-img_alt: Person asleep with sensors on the face, chest and finger connected to a recording device
+img_alt: Patient fitted with sensors for a home sleep study
 img_pie: Polysomnography and respiratory polygraphy record breathing and oxygen overnight; polysomnography also records sleep itself.
 health: si
 grupo: Nose, throat and neck

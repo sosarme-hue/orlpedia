@@ -2,7 +2,7 @@
 title: Fármacos para la tos y la garganta: qué funciona
 desc: Jarabes antitusivos, mucolíticos, pastillas para la garganta, sprays, miel, analgésicos, corticoides y antibióticos frente a la tos y el dolor de garganta agudos y la tos crónica: qué dicen las revisiones Cochrane y las guías NICE y ERS, qué no se debe dar a los niños y cuándo consultar.
 img: farmac-farmacos-para-la-tos-y-la-g
-img_alt: Cucharada de miel, pastillas para la garganta y un vaso de agua
+img_alt: Miel espesa cayendo desde una cuchara para miel
 img_pie: La mayoría de las toses y los dolores de garganta se curan solos; algunos remedios sencillos alivian, pero muchos jarabes tienen poca eficacia demostrada.
 health: si
 grupo: Fármacos en ORL

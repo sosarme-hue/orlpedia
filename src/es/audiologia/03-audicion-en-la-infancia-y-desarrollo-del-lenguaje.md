@@ -2,7 +2,7 @@
 title: Audición en la infancia y desarrollo del lenguaje
 desc: Cómo se relacionan la audición y el lenguaje en los niños, hitos por edades, señales de alerta, causas de pérdida auditiva infantil (desde la otitis serosa a la sordera congénita), cómo se mide la audición a cada edad y qué apoyos existen.
 img: audiol-audicion-en-la-infancia-y-d
-img_alt: Niña pequeña escuchando atentamente a su madre que le habla de cerca
+img_alt: Niña concentrada leyendo un libro abierto
 img_pie: Oír bien en los primeros años es la base para aprender a hablar, leer y relacionarse.
 health: si
 grupo: Audición y rehabilitación auditiva

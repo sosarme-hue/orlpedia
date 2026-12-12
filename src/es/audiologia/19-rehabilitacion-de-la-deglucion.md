@@ -2,7 +2,7 @@
 title: Rehabilitación de la deglución
 desc: Qué es la rehabilitación de la disfagia orofaríngea, a quién se ofrece (ictus, Parkinson, mayores, cáncer de cabeza y cuello), cómo se valora, qué técnicas usa el logopeda (posturas, maniobras, ejercicios, texturas IDDSI, estimulación) y qué dice la evidencia, con criterios de derivación.
 img: audiol-rehabilitacion-de-la-degluc
-img_alt: Ilustración de una persona bebiendo un vaso de agua con ayuda de una profesional sanitaria
+img_alt: Alimentos blandos y semisólidos de distintas texturas
 img_pie: La rehabilitación de la deglución busca que comer y beber vuelvan a ser seguros, eficaces y agradables.
 health: si
 grupo: Voz, habla y logopedia

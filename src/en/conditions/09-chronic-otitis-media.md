@@ -2,7 +2,7 @@
 title: Chronic otitis media
 desc: Long-standing inflammation of the middle ear, usually with a hole in the eardrum and discharge that comes and goes. It affects close to 300 million people worldwide. Types, otoscopy and audiometry, ear drops, surgery (tympanoplasty and mastoidectomy), hearing aids and when to refer.
 img: enferm-otitis-media-cronica
-img_alt: Diagram of a middle ear with a perforated eardrum and inflamed lining
+img_alt: Subtotal perforation of the right eardrum after severe acute otitis media
 img_pie: In chronic otitis media inflammation of the middle ear lasts for months, often with a perforation of the eardrum.
 health: si
 grupo: Outer and middle ear

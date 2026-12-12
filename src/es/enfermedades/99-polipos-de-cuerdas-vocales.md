@@ -2,7 +2,7 @@
 title: Pólipos de cuerdas vocales
 desc: Lesiones benignas, casi siempre en una sola cuerda vocal, que suelen aparecer tras un esfuerzo vocal o una pequeña hemorragia y se ven favorecidas por el tabaco y los anticoagulantes. Causan ronquera persistente y a menudo necesitan microcirugía, siempre acompañada de logopedia.
 img: enferm-polipos-de-cuerdas-vocales
-img_alt: Ilustración de la laringe con una lesión redondeada en el borde de una cuerda vocal
+img_alt: Pólipo telangiectásico en la cuerda vocal izquierda visto por microlaringoscopia
 img_pie: El pólipo suele aparecer en una sola cuerda vocal e impide que ambas cierren y vibren con normalidad.
 health: si
 grupo: Laringe y voz

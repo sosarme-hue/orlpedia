@@ -2,7 +2,7 @@
 title: Inducible laryngeal obstruction
 desc: Inducible laryngeal obstruction is an inappropriate closing of the larynx during breathing, triggered by exercise, smells or irritants, and is often mistaken for asthma. How it is recognised, laryngoscopy during exercise and the key role of speech and language therapy.
 img: enferm-obstruccion-laringea-induci
-img_alt: Illustration of the larynx seen from above with the vocal folds partly closed during inspiration
+img_alt: Old engraving of the vocal cords during inspiration
 img_pie: In inducible laryngeal obstruction the larynx narrows on breathing in when it should open.
 health: si
 grupo: Swallowing and airway

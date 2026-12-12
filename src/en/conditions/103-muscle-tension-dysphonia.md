@@ -2,7 +2,7 @@
 title: Muscle tension dysphonia
 desc: Muscle tension dysphonia is a voice disorder caused by excessive, unbalanced use of the muscles of the larynx and neck, with no lesion to explain it or compensating for another problem. It is common, diagnosed by examining the larynx and treated mainly with speech and language therapy.
 img: enferm-disfonia-por-tension-muscul
-img_alt: Illustration of a person speaking with tension in the neck and larynx
+img_alt: Teacher giving a presentation to students in a classroom
 img_pie: In muscle tension dysphonia the muscles around the larynx overwork and the voice comes out strained.
 health: si
 grupo: Larynx and voice

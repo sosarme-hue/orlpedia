@@ -2,7 +2,7 @@
 title: Myringoplasty and tympanoplasty
 desc: Surgery to close a hole in the eardrum (myringoplasty) and, when needed, repair the ossicles and clear disease from the middle ear (tympanoplasty). Indications, fascia or cartilage grafts, microscopic or endoscopic approach, results, risks, aftercare and alternatives.
 img: tratam-miringoplastia-y-timpanopla
-img_alt: ENT surgeon operating with an operating microscope
+img_alt: An eardrum before and after a tympanoplasty
 img_pie: Myringoplasty closes an eardrum perforation with a graft taken from the patient.
 health: si
 grupo: Ear

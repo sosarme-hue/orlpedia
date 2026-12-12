@@ -2,7 +2,7 @@
 title: Neuritis vestibular
 desc: La neuritis vestibular causa un vértigo intenso y continuo de días, con náuseas e inestabilidad, sin pérdida de audición, por la inflamación del nervio vestibular. Cómo distinguirla de un ictus con el protocolo HINTS, tratamiento, rehabilitación vestibular y pronóstico.
 img: enferm-neuritis-vestibular
-img_alt: Ilustración del oído interno y del nervio vestibular
+img_alt: Esquema del laberinto óseo derecho en vista lateral
 img_pie: En la neuritis vestibular se inflama el nervio que lleva la información del equilibrio desde el oído interno al cerebro.
 health: si
 grupo: Equilibrio y otoneurología

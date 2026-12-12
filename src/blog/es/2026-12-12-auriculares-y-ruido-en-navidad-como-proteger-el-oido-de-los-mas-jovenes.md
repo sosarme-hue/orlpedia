@@ -46,7 +46,7 @@ Consulta a tu médico o pediatra de familia si, después de una exposición a ru
 - Los **pitidos** no se van en 24-48 horas.
 - Te **molestan** sonidos cotidianos que antes no te molestaban.
 
-Y si la pérdida de audición es **brusca y de un solo oído**, no esperes: es una urgencia que se valora en horas, como explicamos en [pérdida súbita de audición: por qué son horas, no semanas](../perdida-subita-de-audicion-por-que-son-horas-no-semanas/). Una [audiometría](../../pruebas/audiometria-tonal-liminar/) permite medir si hay daño.
+Y si la pérdida de audición es **brusca y de un solo oído**, no esperes: pide valoración médica hoy, como explicamos en [pérdida súbita de audición: por qué hay que consultar hoy](../perdida-subita-de-audicion-por-que-son-horas-no-semanas/). Una [audiometría](../../pruebas/audiometria-tonal-liminar/) permite medir si hay daño.
 
 ## Y en los más pequeños
 

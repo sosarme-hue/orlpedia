@@ -2,7 +2,7 @@
 title: Antihistamínicos
 desc: Los antihistamínicos alivian los estornudos, el picor y el moqueo de la rinitis alérgica y la urticaria, y algunos de primera generación se usan para el mareo. Diferencias entre generaciones, eficacia, somnolencia, conducción, niños, mayores y embarazo.
 img: farmac-antihistaminicos
-img_alt: Comprimidos y pulverizador nasal, ilustración genérica
+img_alt: Estructura química en 2D del antihistamínico clorfenamina
 img_pie: Los antihistamínicos de segunda generación alivian la alergia nasal con mucha menos somnolencia que los clásicos.
 health: si
 grupo: Fármacos en ORL

@@ -7,6 +7,7 @@ campo: Otology, neurotology, hearing implants
 aporte: Pioneer of the cochlear implant, the auditory brainstem implant and acoustic neuroma surgery
 premio: —
 img: person-william-house
+img_alt: Photographic portrait of William F. House in 1968
 grupo: People
 rel: historia/historia-del-implante-coclear, audiologia/implante-coclear-en-adultos, audiologia/implante-auditivo-de-tronco-cerebral, enfermedades/schwannoma-vestibular, personajes/graeme-clark, personajes/ingeborg-y-erwin-hochmair
 ---

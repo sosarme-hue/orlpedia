@@ -2,7 +2,7 @@
 title: Juvenile nasopharyngeal angiofibroma
 desc: Juvenile nasopharyngeal angiofibroma is a benign but locally aggressive, highly vascular tumour that occurs almost only in adolescent boys. It causes one-sided nasal blockage and repeated nosebleeds. Diagnosis by imaging (no biopsy), staging, embolisation and endoscopic surgery.
 img: enferm-angiofibroma-nasofaringeo-j
-img_alt: Schematic side view of the nasal cavity and nasopharynx
+img_alt: Micrograph of a nasopharyngeal angiofibroma showing blood vessels, H&E stain
 img_pie: Angiofibroma arises at the back of the nasal cavity, next to the sphenopalatine foramen.
 health: si
 grupo: Advanced rhinology and skull base

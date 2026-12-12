@@ -2,7 +2,7 @@
 title: Bad breath from the ear, nose and throat
 desc: Bad breath (halitosis) comes from the mouth in the great majority of cases, but some arises in the nose, sinuses, tonsils or pharynx. How to tell them apart, which ENT causes to look for, which tests help, what to avoid and when to seek help.
 img: sintom-mal-aliento-de-origen-orl
-img_alt: Person covering their mouth with a worried expression
+img_alt: Close-up of the bristles of a toothbrush
 img_pie: Most bad breath starts in the mouth; when it does not, the nose, sinuses and tonsils are worth examining.
 health: si
 grupo: Throat, voice and neck

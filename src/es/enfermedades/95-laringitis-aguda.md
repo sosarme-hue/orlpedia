@@ -2,7 +2,7 @@
 title: Laringitis aguda
 desc: Inflamación de la laringe de menos de tres semanas, casi siempre por un virus o por forzar la voz. Ronquera o afonía que se cura sola en días. Qué ayuda, por qué no hacen falta antibióticos y qué síntomas obligan a ir a urgencias.
 img: enferm-laringitis-aguda
-img_alt: Ilustración de unas cuerdas vocales enrojecidas e hinchadas
+img_alt: Ilustración médica de una laringe inflamada por laringitis
 img_pie: En la laringitis aguda las cuerdas vocales se inflaman y vibran peor, lo que vuelve la voz ronca.
 health: si
 grupo: Laringe y voz

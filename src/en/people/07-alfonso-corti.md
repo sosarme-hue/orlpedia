@@ -7,6 +7,7 @@ campo: Microscopic anatomy, histology of the ear
 aporte: Described the spiral organ of the cochlea, which bears his name
 premio: —
 img: person-alfonso-corti
+img_alt: Portrait of the Italian anatomist Alfonso Corti
 grupo: People
 rel: oido-nariz-y-garganta/anatomia-del-oido, oido-nariz-y-garganta/como-oimos-del-sonido-al-cerebro, personajes/hermann-von-helmholtz-y-la-audicion, personajes/georg-von-bekesy, enfermedades/hipoacusia-neurosensorial
 ---

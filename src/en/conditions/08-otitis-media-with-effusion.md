@@ -2,7 +2,7 @@
 title: Otitis media with effusion
 desc: Fluid in the middle ear without acute infection, the most common cause of hearing loss in childhood. It almost always clears by itself within weeks or months. When to watch and wait, when to offer grommets or hearing aids, and how to protect language development.
 img: enferm-otitis-media-con-derrame
-img_alt: Diagram of the middle ear filled with fluid behind a retracted eardrum
+img_alt: Medical illustration of otitis media with fluid in the middle ear
 img_pie: In otitis media with effusion the middle ear is filled with fluid or thick mucus, without signs of acute infection.
 health: si
 grupo: Outer and middle ear

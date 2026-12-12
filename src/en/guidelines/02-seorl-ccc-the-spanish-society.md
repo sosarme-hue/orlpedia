@@ -2,7 +2,7 @@
 title: SEORL-CCC: the Spanish society
 desc: The Spanish Society of Otorhinolaryngology and Head and Neck Surgery (SEORL-CCC): history, committees, the journal Acta Otorrinolaringológica Española, its consensus documents (sudden hearing loss, implants, facial palsy, nasal polyps, sleep apnoea, newborn hearing screening) and how it fits with other societies.
 img: guias-seorl-ccc-la-sociedad-espano
-img_alt: Medical conference hall with delegates listening to a talk
+img_alt: Attendees seated in a conference auditorium
 img_pie: Scientific societies produce consensus documents and train specialists.
 health: si
 grupo: Guidelines and societies

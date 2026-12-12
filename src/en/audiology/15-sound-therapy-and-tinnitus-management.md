@@ -2,7 +2,7 @@
 title: Sound therapy and tinnitus management
 desc: Tinnitus rarely goes away completely, but its impact can be greatly reduced. What sound therapy is, what hearing aids, tinnitus retraining therapy, cognitive behavioural therapy and neuromodulation offer, what the evidence says and which treatments do not work.
 img: audiol-terapia-sonora-y-tratamient
-img_alt: Person listening to a soft background sound with a small device in the ear
+img_alt: Electronic white noise and fan sound machine
 img_pie: Sound therapy uses pleasant sounds so that tinnitus stands out less and is less bothersome.
 health: si
 grupo: Hearing and hearing rehabilitation
@@ -112,7 +112,7 @@ It can be delivered individually, in groups or as **guided internet-based CBT**,
 
 | Situation | Priority |
 |---|---|
-| Tinnitus with **sudden hearing loss** in one ear | **Urgent, within hours or a day or two** (possible [sudden sensorineural hearing loss](../../enfermedades/hipoacusia-subita/)) |
+| Tinnitus with **sudden hearing loss** in one ear | **Urgent, today** (possible [sudden sensorineural hearing loss](../../enfermedades/hipoacusia-subita/)) |
 | Tinnitus with neurological symptoms (weakness, speech disturbance, double vision) | **A&E or 112 in Europe, 999 in the UK, immediately** |
 | Thoughts of death or self-harm | **Same-day mental health assessment** |
 | Pulsatile, one-sided tinnitus or tinnitus with asymmetrical hearing loss | Soon, to ENT |

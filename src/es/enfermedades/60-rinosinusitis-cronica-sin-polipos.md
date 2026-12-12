@@ -2,7 +2,7 @@
 title: Rinosinusitis crónica sin pólipos
 desc: La rinosinusitis crónica sin pólipos es la inflamación de la nariz y los senos durante 12 semanas o más, con obstrucción, mocos, presión facial y pérdida de olfato, sin pólipos visibles. Diagnóstico con endoscopia y TC, lavados, corticoide nasal, macrólidos y cirugía endoscópica.
 img: enferm-rinosinusitis-cronica-sin-p
-img_alt: Ilustración de los senos paranasales con la mucosa engrosada
+img_alt: Imagen de los senos con sinusitis frontal señalada
 img_pie: En la rinosinusitis crónica sin pólipos la mucosa de los senos está engrosada e inflamada durante meses, sin formar pólipos.
 health: si
 grupo: Senos paranasales

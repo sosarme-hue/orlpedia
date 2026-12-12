@@ -2,7 +2,7 @@
 title: ¿Cuándo preocuparse por una ronquera?
 desc: La mayoría de las ronqueras se deben a catarros o a forzar la voz y se curan en una o dos semanas. Debe verse la laringe si dura más de 3-4 semanas, antes si fumas, o ya si se acompaña de dificultad para respirar o tragar, sangre o bulto en el cuello.
 img: pregun-cuando-preocuparse-por-una-
-img_alt: Ilustración de las cuerdas vocales vistas desde arriba
+img_alt: Vista endoscópica de las cuerdas vocales
 img_pie: La laringoscopia permite ver directamente las cuerdas vocales y aclarar la causa de una ronquera persistente.
 health: si
 grupo: Preguntas frecuentes

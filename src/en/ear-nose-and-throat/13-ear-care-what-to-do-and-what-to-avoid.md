@@ -2,7 +2,7 @@
 title: Ear care: what to do and what to avoid
 desc: Ears clean themselves: wax works its way out without help. Why cotton buds and ear candles are a bad idea, when drops help, how to dry ears after swimming, care with hearing aids, children and older people, and when to seek help.
 img: oido-n-higiene-del-oido-lo-que-con
-img_alt: Illustration of the ear canal with earwax migrating towards the outside
+img_alt: Glass jars of cotton buds and cotton wool balls
 img_pie: The skin of the ear canal carries wax outwards naturally; washing the outer ear is all that is needed.
 health: si
 grupo: Health and prevention

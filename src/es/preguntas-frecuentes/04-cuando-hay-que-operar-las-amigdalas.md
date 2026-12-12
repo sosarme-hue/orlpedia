@@ -2,7 +2,7 @@
 title: ¿Cuándo hay que operar las amígdalas?
 desc: Hoy se operan muchas menos amígdalas que hace décadas. Las dos indicaciones principales son la apnea o los trastornos respiratorios del sueño por amígdalas grandes y las amigdalitis de repetición muy frecuentes y documentadas (criterios de Paradise). Riesgos, alternativas y cuándo esperar.
 img: pregun-cuando-hay-que-operar-las-a
-img_alt: Ilustración de la garganta con las amígdalas palatinas a ambos lados
+img_alt: Ilustración médica de la anatomía de la garganta y las amígdalas
 img_pie: Las amígdalas forman parte del sistema defensivo de la garganta; operarlas solo compensa en casos seleccionados.
 health: si
 grupo: Preguntas frecuentes

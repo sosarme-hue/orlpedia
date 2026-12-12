@@ -2,7 +2,7 @@
 title: Síndrome PFAPA
 desc: El síndrome PFAPA causa en niños pequeños episodios de fiebre alta cada 3-6 semanas, «como un reloj», con dolor de garganta, aftas y ganglios, y salud completa entre crisis. Es la fiebre periódica más frecuente de la infancia, benigna y autolimitada. Criterios, diagnóstico diferencial, corticoide, colchicina y amigdalectomía.
 img: enferm-sindrome-pfapa
-img_alt: Ilustración de un calendario con episodios de fiebre que se repiten a intervalos regulares
+img_alt: Úlcera aftosa en el labio inferior
 img_pie: La regularidad de los episodios de fiebre es la clave para sospechar el síndrome PFAPA.
 health: si
 grupo: Faringe, amígdalas y boca

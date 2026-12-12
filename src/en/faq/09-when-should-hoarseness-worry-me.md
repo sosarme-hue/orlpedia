@@ -2,7 +2,7 @@
 title: When should hoarseness worry me?
 desc: Most hoarseness is due to colds or overusing the voice and clears in one or two weeks. The larynx should be examined if it lasts more than 3-4 weeks, sooner if you smoke, or straight away if there is difficulty breathing or swallowing, blood or a neck lump.
 img: pregun-cuando-preocuparse-por-una-
-img_alt: Illustration of the vocal cords seen from above
+img_alt: Endoscopic view of the vocal folds
 img_pie: Laryngoscopy shows the vocal cords directly and clarifies the cause of persistent hoarseness.
 health: si
 grupo: Frequently asked questions

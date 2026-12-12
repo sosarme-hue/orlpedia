@@ -2,7 +2,7 @@
 title: Cochlear implants: expanding indications
 desc: Cochlear implants are no longer only for profound deafness in both ears. They now extend to severe hearing loss with poor speech understanding, single-sided deafness, preserved low-frequency hearing, babies a few months old and older people. Current criteria, studies and why they remain underused.
 img: noveda-implantes-cocleares-nuevas-
-img_alt: Illustration of a cochlear implant with its external processor
+img_alt: Person wearing a behind-the-ear cochlear implant processor
 img_pie: A cochlear implant stimulates the auditory nerve directly through an electrode placed in the cochlea.
 health: si
 grupo: Recent advances

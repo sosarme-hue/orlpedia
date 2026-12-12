@@ -2,7 +2,7 @@
 title: Historia de la traqueotomía
 desc: Abrir la tráquea para salvar una vida es una de las operaciones más antiguas de la medicina. De las descripciones griegas a la difteria del siglo XIX, la polio de Copenhague en 1952, la traqueostomía percutánea y los cuidados seguros de hoy.
 img: histor-historia-de-la-traqueotomia
-img_alt: Ilustración antigua de una cánula de traqueotomía y su colocación en el cuello
+img_alt: Retrato del anatomista Girolamo Fabrizi d'Acquapendente
 img_pie: La cánula de traqueotomía ha pasado de un tubo recto de metal a dispositivos con balón, cánula interna y válvula de fonación.
 grupo: Historia de la ORL
 rel: tratamientos/traqueotomia-y-cuidados-de-la-traqueostomia, urgencias/emergencias-en-el-paciente-traqueostomizado, personajes/chevalier-jackson, historia/historia-de-la-laringectomia-y-la-voz-sin-laringe, urgencias/estridor-y-obstruccion-aguda-de-la-via-aerea, historia/historia-de-la-otorrinolaringologia

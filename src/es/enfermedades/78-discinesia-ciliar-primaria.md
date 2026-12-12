@@ -2,7 +2,7 @@
 title: Discinesia ciliar primaria
 desc: Enfermedad genética rara en la que los cilios de la vía respiratoria no barren bien el moco. Causa rinitis desde el nacimiento, sinusitis y otitis serosa crónicas, tos húmeda y bronquiectasias. Diagnóstico (óxido nítrico nasal, videomicroscopía, genética) y tratamiento ORL.
 img: enferm-discinesia-ciliar-primaria
-img_alt: Ilustración de la mucosa respiratoria con cilios que mueven una capa de moco
+img_alt: Microscopía electrónica de barrido del epitelio respiratorio con células ciliadas y no ciliadas
 img_pie: Los cilios de la nariz, los senos, el oído medio y los bronquios barren el moco de forma coordinada; en la discinesia ciliar primaria ese barrido falla.
 health: si
 grupo: Rinología avanzada y base del cráneo

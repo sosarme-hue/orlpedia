@@ -2,7 +2,7 @@
 title: ¿Un bulto en el cuello es cáncer?
 desc: La mayoría de los bultos en el cuello son ganglios inflamados por una infección y desaparecen en dos o tres semanas, sobre todo en niños. En un adulto, un bulto que persiste más de 2-3 semanas, duro, fijo o mayor de 1,5 cm debe estudiarse por si fuera un cáncer.
 img: pregun-un-bulto-en-el-cuello-es-ca
-img_alt: Médico palpando los ganglios del cuello de un paciente adulto
+img_alt: Esquema de un ganglio linfático con el flujo de la linfa por sus senos
 img_pie: La palpación del cuello y la exploración de boca y garganta son el primer paso ante un bulto cervical.
 health: si
 grupo: Preguntas frecuentes

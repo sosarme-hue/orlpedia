@@ -2,7 +2,7 @@
 title: Deviated nasal septum
 desc: The wall between the two nostrils is rarely straight, but when it bends a lot it can block the nose for years. Causes, examination, the NOSE score, differential diagnosis, medical treatment, septoplasty and what the NAIROS and Van Egmond trials showed.
 img: enferm-desviacion-del-tabique-nasa
-img_alt: Schematic illustration of a deviated nasal septum seen from below
+img_alt: Historical Gray's Anatomy plate: bones and cartilages of the nasal septum
 img_pie: A deviated septum narrows one side of the nose and can make breathing through it harder.
 health: si
 grupo: Rhinitis and nasal obstruction
@@ -187,6 +187,6 @@ A deviation without symptoms **needs no treatment or follow-up**. After surgery,
 8. NIHR Evidence. [Surgery for a deviated nasal septum improves quality of life more than non-surgical approaches](https://evidence.nihr.ac.uk/alert/surgery-for-a-deviated-nasal-septum-improves-quality-of-life-more-than-non-surgical-approaches). 2024.
 9. Clement PA, Gordts F; Standardisation Committee on Objective Assessment of the Nasal Airway, IRS, ERS. Consensus report on acoustic rhinometry and rhinomanometry. *Rhinology*. 2005;43:169-79.
 10. Flint PW, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Elsevier; 2021.
-11. ENT UK. [Patient information: septoplasty](https://www.entuk.org/).
+11. ENT UK. Patient information: septoplasty (website: [entuk.org](https://www.entuk.org/)).
 
 *Sources reviewed in December 2026.*

@@ -2,7 +2,7 @@
 title: Faringitis aguda
 desc: La faringitis aguda, el dolor de garganta de pocos días, es en la gran mayoría de los casos vírica y se cura sola en una semana. Solo un 5-15 % de los adultos y un 15-30 % de los niños tienen estreptococo. Escalas Centor y FeverPAIN, test rápido, qué alivia y cuándo preocuparse.
 img: enferm-faringitis-aguda
-img_alt: Ilustración de una garganta enrojecida vista con la boca abierta
+img_alt: Amígdalas de una niña vistas con la boca abierta
 img_pie: En la faringitis aguda la faringe se enrojece e inflama, casi siempre por un virus.
 health: si
 grupo: Faringe, amígdalas y boca

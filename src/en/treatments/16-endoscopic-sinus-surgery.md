@@ -2,7 +2,7 @@
 title: Endoscopic sinus surgery
 desc: Surgery on the paranasal sinuses through the nose using an endoscope, with no external scars. For chronic rhinosinusitis with or without polyps that does not respond to medical treatment, mucoceles, fungal sinusitis, tumours and the skull base. Indications, extent, results, risks, aftercare and biologics.
 img: tratam-cirugia-endoscopica-nasosin
-img_alt: Diagram of an endoscope passed through the nose towards the paranasal sinuses
+img_alt: Endoscopic view of a large choanal polyp in the left nasal cavity
 img_pie: Endoscopic surgery opens and clears the paranasal sinuses through the nasal passages.
 health: si
 grupo: Nose and sinuses

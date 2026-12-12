@@ -2,7 +2,7 @@
 title: Cáncer de oído y del hueso temporal
 desc: Tumores malignos de la oreja, el conducto auditivo, el oído medio y el hueso temporal. Los de la oreja son cánceres de piel frecuentes; los del conducto son raros y se confunden con otitis crónicas. Supuración con sangre y dolor que no ceden obligan a biopsiar.
 img: enferm-cancer-de-oido-y-del-hueso-
-img_alt: Ilustración esquemática del oído externo, medio e interno dentro del hueso temporal
+img_alt: Cráneo en vista lateral con el hueso temporal resaltado en verde
 img_pie: El hueso temporal aloja el conducto auditivo, el oído medio, el oído interno y el nervio facial, por lo que un tumor en esta zona afecta a estructuras vecinas muy delicadas.
 health: si
 grupo: Oído en la infancia, nervio facial y tumores

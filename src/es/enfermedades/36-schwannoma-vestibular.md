@@ -2,7 +2,7 @@
 title: Schwannoma vestibular
 desc: El schwannoma vestibular (neurinoma del acústico) es un tumor benigno del nervio del equilibrio que causa pérdida de audición asimétrica, acúfenos e inestabilidad. Cuándo pedir una resonancia, clasificación, observación, radiocirugía o cirugía, ensayo V-REX y rehabilitación auditiva.
 img: enferm-schwannoma-vestibular
-img_alt: Ilustración del conducto auditivo interno con un tumor en el nervio vestibular
+img_alt: Ilustración médica de un neurinoma del acústico junto al oído interno
 img_pie: El schwannoma vestibular crece despacio desde la vaina del nervio del equilibrio, dentro del conducto auditivo interno.
 health: si
 grupo: Equilibrio y otoneurología
@@ -14,7 +14,7 @@ rel: tratamientos/tratamiento-del-schwannoma-vestibular-observacion-radiocirugia
 - **Cuánto afecta:** Su incidencia ha aumentado con la resonancia magnética: los estudios poblacionales recientes la sitúan en unos **3-5 casos por 100 000 habitantes y año**, con más de 20 por 100 000 en mayores de 70 años (revisión sistemática de 2022). Alrededor del **95 % son unilaterales y esporádicos**; los bilaterales se asocian a la **schwannomatosis relacionada con *NF2***.
 - **Síntomas o cómo se detecta:** **Hipoacusia neurosensorial asimétrica** progresiva (síntoma inicial en más del 90 %), **acúfeno de un solo oído**, inestabilidad y, a veces, una **sordera súbita**. Se diagnostica con **resonancia magnética con gadolinio** de los conductos auditivos internos.
 - **Tratamiento y seguimiento:** Tres opciones: **observación con resonancias** (muchos tumores pequeños no crecen), **radiocirugía estereotáctica** o **microcirugía**. En el ensayo **V-REX** (*JAMA*, 2023), la radiocirugía precoz redujo el volumen tumoral a 4 años frente a la observación en tumores menores de 2 cm. La elección se individualiza en comités especializados.
-- **Cuándo consultar o ir a urgencias:** Consulta si oyes menos de un oído o tienes un pitido en un solo lado. Pide valoración en horas o pocos días ante una **pérdida brusca de audición** en un oído. Acude a urgencias si aparecen dolor de cabeza intenso con vómitos, somnolencia, alteración de la marcha o parálisis facial.
+- **Cuándo consultar o ir a urgencias:** Consulta si oyes menos de un oído o tienes un pitido en un solo lado. Pide valoración hoy mismo ante una **pérdida brusca de audición** en un oído. Acude a urgencias si aparecen dolor de cabeza intenso con vómitos, somnolencia, alteración de la marcha o parálisis facial.
 
 ## Qué es
 
@@ -120,7 +120,7 @@ Además de cirugía y radioterapia seleccionadas, el **bevacizumab** (antiangiog
 
 ## Qué se hace en atención primaria y cuándo derivar
 
-El médico de familia hace la **otoscopia** y las **pruebas con diapasón**, pide o revisa la **audiometría** y deriva toda hipoacusia neurosensorial asimétrica o acúfeno unilateral persistente sin explicación. En una **sordera súbita** no se espera: se valora en horas o pocos días.
+El médico de familia hace la **otoscopia** y las **pruebas con diapasón**, pide o revisa la **audiometría** y deriva toda hipoacusia neurosensorial asimétrica o acúfeno unilateral persistente sin explicación. En una **sordera súbita** no se espera: se valora hoy mismo.
 
 | Situación | Derivación |
 |---|---|
@@ -139,7 +139,7 @@ No hay una prevención conocida de las formas esporádicas. Lo importante es el 
 
 El pronóstico vital es **excelente**: es un tumor benigno. Lo que se juega es la **audición**, la **función facial** y la **calidad de vida**. En observación, se repite la resonancia a los 6-12 meses y luego cada año durante unos años, espaciando después si no crece; tras la radiocirugía o la cirugía también se hacen resonancias periódicas, durante años. La audición tiende a deteriorarse con el tiempo con cualquiera de las opciones. Muchas personas mantienen una vida laboral y social plena; las asociaciones de pacientes y los grupos de apoyo ayudan a afrontar la decisión.
 
-**Señales de alarma**: acude a **urgencias** o llama al **112** si tienes un tumor conocido (o sospechado) y aparecen **dolor de cabeza intenso y creciente con vómitos, somnolencia, confusión, alteración de la marcha o visión borrosa**. Consulta en horas o en uno o dos días si pierdes la audición bruscamente o se te tuerce la cara.
+**Señales de alarma**: acude a **urgencias** o llama al **112** si tienes un tumor conocido (o sospechado) y aparecen **dolor de cabeza intenso y creciente con vómitos, somnolencia, confusión, alteración de la marcha o visión borrosa**. Consulta hoy mismo si pierdes la audición bruscamente o se te tuerce la cara.
 
 ## Mitos y realidades
 

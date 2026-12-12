@@ -2,7 +2,7 @@
 title: Estenosis subglótica y laringotraqueal
 desc: La estenosis subglótica y laringotraqueal es un estrechamiento de la vía aérea bajo las cuerdas vocales o en la tráquea, casi siempre por cicatrización tras una intubación o una traqueotomía, aunque también idiopática o por enfermedades autoinmunes. Causa falta de aire y estridor y se confunde con el asma. Diagnóstico y tratamiento.
 img: enferm-estenosis-subglotica-y-lari
-img_alt: Ilustración de la laringe y la tráquea en corte con un estrechamiento por debajo de las cuerdas vocales
+img_alt: Vista endoscópica de una estenosis subglótica de grado IV
 img_pie: La subglotis, rodeada por el anillo completo del cartílago cricoides, es la zona más estrecha y vulnerable de la vía aérea.
 health: si
 grupo: Deglución y vía aérea

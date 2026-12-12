@@ -2,7 +2,7 @@
 title: Informe mundial sobre la audición de la OMS
 desc: El primer Informe mundial sobre la audición de la OMS (2021): cifras clave, nueva clasificación de los grados de pérdida auditiva, paquete H.E.A.R.I.N.G., atención integrada centrada en las personas, metas para 2030 y qué significa para España y para la consulta.
 img: guias-informe-mundial-sobre-la-aud
-img_alt: Persona mayor con audífono conversando con su familia
+img_alt: Gran globo terráqueo expuesto en una sala universitaria
 img_pie: La OMS propone integrar el cuidado del oído y la audición en la atención primaria, a lo largo de toda la vida.
 health: si
 grupo: Guías y sociedades
@@ -13,7 +13,7 @@ rel: oido-nariz-y-garganta/la-perdida-auditiva-en-el-mundo, audiologia/grados-de
 - **Qué es:** El **Informe mundial sobre la audición** (*World Report on Hearing*) de la **Organización Mundial de la Salud**, publicado el **3 de marzo de 2021**, Día Mundial de la Audición. Es el primer documento de la OMS que reúne la epidemiología, las soluciones y una hoja de ruta para la atención del oído y la audición en todo el mundo, en respuesta a la resolución **WHA70.13** de la Asamblea Mundial de la Salud (2017).
 - **Por qué importa:** Más de **1.500 millones** de personas tienen algún grado de pérdida auditiva y unos **430 millones** una pérdida discapacitante; en **2050** podrían ser **2.500 millones** y **700 millones**, respectivamente. La pérdida auditiva no atendida cuesta cerca de **980.000 millones de dólares al año** (OMS, 2021).
 - **Qué recomienda:** Un paquete de intervenciones a lo largo de la vida (**H.E.A.R.I.N.G.**) integrado en la **atención primaria** y en la cobertura sanitaria universal, una **nueva clasificación de los grados de pérdida auditiva** y metas de mejora para 2030.
-- **Cuándo consultar:** Si oyes peor, tienes pitidos persistentes, otorrea o tu hijo no reacciona a los sonidos o no habla como se espera para su edad; ante una **pérdida brusca de audición en un oído**, en horas o uno o dos días.
+- **Cuándo consultar:** Si oyes peor, tienes pitidos persistentes, otorrea o tu hijo no reacciona a los sonidos o no habla como se espera para su edad; ante una **pérdida brusca de audición en un oído**, hoy mismo.
 
 *Este texto resume un documento de salud pública. No sustituye la valoración de un profesional ni una audiometría.*
 

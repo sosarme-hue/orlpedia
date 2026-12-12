@@ -2,7 +2,7 @@
 title: Noisy breathing (stridor)
 desc: Stridor is a high-pitched noise on breathing that means air is passing through a narrowed part of the larynx or trachea. In babies it is usually laryngomalacia and in toddlers croup, but it can also signal a dangerous obstruction. Causes, warning signs and who assesses it.
 img: sintom-ruido-al-respirar
-img_alt: Illustration of the upper airway with a narrowing in the larynx
+img_alt: Medical illustration of the anatomy of the trachea
 img_pie: Stridor arises in the larynx or trachea; when it occurs in the breathing cycle hints at where the narrowing lies.
 health: si
 grupo: Throat, voice and neck

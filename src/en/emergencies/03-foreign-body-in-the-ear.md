@@ -2,7 +2,7 @@
 title: Foreign body in the ear
 desc: Beads, toy parts, seeds, insects, bits of cotton bud or button batteries can get stuck in the ear canal. What to do now, what not to do, when it is urgent (battery, live insect, pain or bleeding), how objects are removed and when ENT is needed.
 img: urgenc-cuerpo-extrano-en-el-oido
-img_alt: Healthcare professional looking into a child's ear with an otoscope
+img_alt: Foreign body in the external ear canal
 img_pie: Removing a foreign body from the ear needs good vision, the right instrument and a calm child.
 health: si
 grupo: ENT emergencies

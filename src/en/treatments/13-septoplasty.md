@@ -2,7 +2,7 @@
 title: Septoplasty
 desc: Surgery to straighten the nasal septum and improve breathing through the nose. Indications, how it is done, what the NAIROS and Van Egmond trials showed, risks, recovery, alternatives, and when surgery is and is not worthwhile.
 img: tratam-septoplastia
-img_alt: Diagram of a cross-section of the nose showing a deviated and a corrected septum
+img_alt: Flexible septoplasty splints next to a measuring scale
 img_pie: Septoplasty repositions or removes the bent parts of the septum to open the airway.
 health: si
 grupo: Nose and sinuses
@@ -166,6 +166,6 @@ In Spain, septoplasty for functional reasons is included in the **National Healt
 9. Gray LP. Deviated nasal septum: incidence and etiology. *Ann Otol Rhinol Laryngol Suppl*. 1978;87(3 Pt 3 Suppl 50):3-20.
 10. Clement PA, Gordts F. Consensus report on acoustic rhinometry and rhinomanometry. *Rhinology*. 2005;43:169-79.
 11. Flint PW, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Elsevier; 2021.
-12. ENT UK. [Patient information: septoplasty](https://www.entuk.org/).
+12. ENT UK. Patient information: septoplasty (website: [entuk.org](https://www.entuk.org/)).
 
 *Sources reviewed in December 2026.*

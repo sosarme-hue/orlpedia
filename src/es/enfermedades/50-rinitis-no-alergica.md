@@ -2,7 +2,7 @@
 title: Rinitis no alérgica
 desc: La rinitis no alérgica causa moqueo, goteo posnasal y nariz tapada sin que haya alergia demostrable. Incluye la rinitis idiopática (vasomotora), la eosinofílica (NARES), la del embarazo, la del anciano, la gustativa y la causada por fármacos. Diagnóstico, tratamiento y cuándo derivar.
 img: enferm-rinitis-no-alergica
-img_alt: Ilustración de una nariz con mucosa congestionada y gotas de moco
+img_alt: Pañuelos de papel blancos en una caja azul
 img_pie: En la rinitis no alérgica la nariz reacciona a cambios de temperatura, olores o comidas sin que exista una alergia.
 health: si
 grupo: Rinitis y obstrucción nasal

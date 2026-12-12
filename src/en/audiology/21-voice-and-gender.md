@@ -2,7 +2,7 @@
 title: Voice and gender
 desc: Why men's and women's voices sound different, how hormones shape the voice throughout life, and what options exist (speech and language therapy, hormones and phonosurgery) for trans and non-binary people who want a voice that matches their identity.
 img: audiol-voz-y-genero
-img_alt: Illustration of the larynx and vocal folds with sound waves of different frequencies
+img_alt: A US high school choir performing at a concert
 img_pie: The voice depends on the larynx, but also on resonance, intonation and the way we speak.
 health: si
 grupo: Voice, speech and speech therapy

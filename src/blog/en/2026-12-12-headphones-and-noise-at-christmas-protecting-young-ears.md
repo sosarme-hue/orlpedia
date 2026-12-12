@@ -47,7 +47,7 @@ See your GP or your child's doctor if, after noise exposure:
 - The **ringing** does not go within 24 to 48 hours.
 - Everyday sounds that never bothered you before now **bother you**.
 
-And if hearing loss is **sudden and in one ear**, do not wait: it is an emergency that needs assessment within hours, as we explain in [sudden hearing loss: why it is hours, not weeks](../perdida-subita-de-audicion-por-que-son-horas-no-semanas/). [Audiometry](../../pruebas/audiometria-tonal-liminar/) can measure whether there is damage.
+And if hearing loss is **sudden and in one ear**, do not wait: get a medical assessment today, as we explain in [sudden hearing loss: why you should be seen today](../perdida-subita-de-audicion-por-que-son-horas-no-semanas/). [Audiometry](../../pruebas/audiometria-tonal-liminar/) can measure whether there is damage.
 
 ## And for the youngest
 

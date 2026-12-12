@@ -2,7 +2,7 @@
 title: El oído, la nariz y la garganta en las personas mayores
 desc: Con la edad cambian la audición, el equilibrio, el olfato, la voz y la deglución. Qué es normal, qué no lo es, cómo influyen en las caídas, la memoria y la nutrición, qué fármacos afectan, qué se hace en atención primaria y cuándo derivar.
 img: oido-n-el-oido-la-nariz-y-la-garga
-img_alt: Ilustración de una persona mayor con iconos del oído, la nariz, la voz y la deglución
+img_alt: Pareja mayor paseando del brazo por una carretera
 img_pie: Oír, mantener el equilibrio, oler, hablar y tragar bien son claves para envejecer con autonomía.
 health: si
 grupo: Salud y prevención

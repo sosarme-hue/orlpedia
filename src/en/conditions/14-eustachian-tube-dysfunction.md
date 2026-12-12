@@ -2,7 +2,7 @@
 title: Eustachian tube dysfunction
 desc: When the Eustachian tube does not open properly, the middle ear is not ventilated: a blocked or full ear, pressure, clicking and sometimes pain with changes in altitude. It is usually temporary after a cold. Types, diagnosis, manoeuvres, medicines, balloon dilation and when to refer.
 img: enferm-disfuncion-de-la-trompa-de-
-img_alt: Diagram of the Eustachian tube connecting the middle ear with the nasopharynx
+img_alt: Three-dimensional reconstruction of the Eustachian tube
 img_pie: The Eustachian tube equalises middle ear pressure with the outside every time we swallow or yawn.
 health: si
 grupo: Outer and middle ear
@@ -152,7 +152,7 @@ GPs and paediatricians see most cases of ETD. The consultation covers recent col
 
 | Situation | Referral |
 |---|---|
-| **Sudden** hearing loss or hearing loss with a normal eardrum, severe vertigo, facial palsy | **Urgent, within hours or a day** |
+| **Sudden** hearing loss or hearing loss with a normal eardrum, severe vertigo, facial palsy | **Urgent, today** |
 | Adult with **unilateral glue ear** and no clear cause, especially with nasal blockage, nosebleeds or a neck lump | **Urgent suspected cancer pathway or expedited ENT for nasopharyngeal endoscopy** |
 | Symptoms lasting more than 3 months despite treatment, eardrum retraction, retraction pocket | Routine or soon ENT referral |
 | Child with effusion persisting more than 3 months, hearing loss or language delay | Paediatric ENT and audiology assessment |

@@ -2,7 +2,7 @@
 title: Central vertigo
 desc: Central vertigo arises in the brainstem, the cerebellum or their connections, not in the ear. It may be due to stroke, vestibular migraine, multiple sclerosis or a tumour. How to tell it from peripheral vertigo with HINTS, when to call an ambulance and how each cause is treated.
 img: enferm-vertigo-de-origen-central
-img_alt: Illustration of the brain with the brainstem and cerebellum highlighted
+img_alt: Lateral diagram of the brain with lobes, cerebellum and brainstem coloured
 img_pie: Central vertigo starts in the parts of the brain that process balance, such as the brainstem and cerebellum.
 health: si
 grupo: Balance and neurotology

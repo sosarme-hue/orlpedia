@@ -2,7 +2,7 @@
 title: ¿Es malo usar mucho tiempo spray descongestionante?
 desc: Sí. Los sprays con oximetazolina o xilometazolina alivian en minutos, pero usados más de 5-7 días seguidos provocan congestión de rebote y rinitis medicamentosa. Por qué ocurre, cómo dejarlos y qué alternativas funcionan mejor.
 img: pregun-es-malo-usar-mucho-tiempo-s
-img_alt: Frasco de spray nasal sobre una mesa
+img_alt: Modelo molecular 3D de la xilometazolina
 img_pie: Los descongestionantes nasales tópicos son útiles unos pocos días, no como tratamiento de fondo.
 health: si
 grupo: Preguntas frecuentes

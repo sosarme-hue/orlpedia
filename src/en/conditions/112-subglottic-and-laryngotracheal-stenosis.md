@@ -2,7 +2,7 @@
 title: Subglottic and laryngotracheal stenosis
 desc: Subglottic and laryngotracheal stenosis is narrowing of the airway below the vocal folds or in the trachea, usually from scarring after intubation or tracheostomy, but also idiopathic or due to autoimmune disease. It causes breathlessness and stridor and is often mistaken for asthma. Diagnosis and treatment.
 img: enferm-estenosis-subglotica-y-lari
-img_alt: Cut-away illustration of the larynx and trachea with a narrowing below the vocal folds
+img_alt: Endoscopic view of grade IV subglottic stenosis
 img_pie: The subglottis, surrounded by the complete ring of the cricoid cartilage, is the narrowest and most vulnerable part of the airway.
 health: si
 grupo: Swallowing and airway

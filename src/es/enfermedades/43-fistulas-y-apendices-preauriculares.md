@@ -2,7 +2,7 @@
 title: Fístulas y apéndices preauriculares
 desc: La fístula preauricular es un pequeño orificio congénito delante de la oreja y el apéndice preauricular, un bultito de piel en la misma zona. Son frecuentes y casi siempre inofensivos, pero la fístula puede infectarse. Cuándo vigilar, cuándo operar, audición y riñón.
 img: enferm-fistulas-y-apendices-preaur
-img_alt: Ilustración de una oreja con un pequeño orificio delante del hélix y un apéndice cutáneo junto al trago
+img_alt: Fístula preauricular delante de una oreja derecha
 img_pie: Las fístulas y los apéndices preauriculares son restos del desarrollo embrionario de la oreja.
 health: si
 grupo: Oído en la infancia, nervio facial y tumores

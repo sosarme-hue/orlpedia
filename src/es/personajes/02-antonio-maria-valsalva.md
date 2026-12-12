@@ -7,6 +7,7 @@ campo: Anatomía, otología, cirugía
 aporte: Escribió el primer gran tratado moderno del oído y describió la maniobra que lleva su nombre
 premio: —
 img: person-antonio-maria-valsalva
+img_alt: Busto escultórico del anatomista Antonio Maria Valsalva
 grupo: Personajes
 rel: personajes/bartolomeo-eustachi, oido-nariz-y-garganta/la-trompa-de-eustaquio, enfermedades/barotrauma-otico, oido-nariz-y-garganta/viajar-en-avion-bucear-y-oidos, enfermedades/otosclerosis, personajes/adam-politzer
 ---

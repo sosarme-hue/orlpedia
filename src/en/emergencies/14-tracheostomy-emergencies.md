@@ -2,7 +2,7 @@
 title: Tracheostomy emergencies
 desc: A tracheostomy tube that blocks or falls out can kill within minutes. How to recognise obstruction and decannulation, what to do step by step, why a person with a laryngectomy breathes only through the neck and what bleeding from a tracheostomy means.
 img: urgenc-emergencias-en-el-paciente-
-img_alt: Illustration of a tracheostomy tube placed in the trachea through the neck
+img_alt: Several tracheostomy tubes of different types
 img_pie: The tracheostomy tube connects the trachea with the outside; if it blocks or moves, the airway is lost.
 health: si
 grupo: ENT emergencies

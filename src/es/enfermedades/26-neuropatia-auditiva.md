@@ -2,7 +2,7 @@
 title: Neuropatía auditiva
 desc: En la neuropatía auditiva el oído interno capta el sonido, pero la señal no llega bien sincronizada al cerebro: se oye, pero se entiende mal, sobre todo con ruido. Causas (prematuridad, ictericia, OTOF), diagnóstico con otoemisiones y potenciales, audífonos, implante coclear y terapia génica.
 img: enferm-neuropatia-auditiva
-img_alt: Esquema de la cóclea y el nervio auditivo con una señal desordenada
+img_alt: Lámina histórica del Gray: esquema de la lámina reticular del órgano de Corti
 img_pie: En la neuropatía auditiva las células ciliadas externas funcionan, pero la transmisión de la señal hacia el nervio y el tronco cerebral es deficiente o desincronizada.
 health: si
 grupo: Audición y acúfenos
@@ -170,7 +170,7 @@ El pediatra y la enfermera de pediatría son clave para que **ningún bebé que 
 
 El pronóstico depende de la causa, del momento del diagnóstico y de la intervención. Los niños con formas presinápticas que reciben un implante a tiempo suelen desarrollar un lenguaje oral comparable al de otros niños implantados. Las formas transitorias neonatales pueden normalizarse. Las formas postsinápticas progresivas requieren seguimiento continuado y una comunicación multimodal. El seguimiento incluye audiometrías, logoaudiometría, valoración del lenguaje y apoyo escolar.
 
-**Señales de alarma**: consulta pronto si un bebé **no se sobresalta con los ruidos fuertes**, no se gira hacia la voz hacia los 6 meses o no dice palabras sencillas hacia los 12-18 meses; si un niño con audífono **no progresa** en el lenguaje; o si la audición **empeora con la fiebre**. Ante una **pérdida brusca de audición** en un oído, consulta en horas o uno o dos días.
+**Señales de alarma**: consulta pronto si un bebé **no se sobresalta con los ruidos fuertes**, no se gira hacia la voz hacia los 6 meses o no dice palabras sencillas hacia los 12-18 meses; si un niño con audífono **no progresa** en el lenguaje; o si la audición **empeora con la fiebre**. Ante una **pérdida brusca de audición** en un oído, consulta hoy mismo.
 
 ## Mitos y realidades
 

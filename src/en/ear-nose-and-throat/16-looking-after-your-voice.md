@@ -2,7 +2,7 @@
 title: Looking after your voice
 desc: How to look after your voice day to day and at work: hydration, voice rest, amplification, breathing, which habits harm it, the effects of smoking, reflux and some medicines, warm-up exercises, voice in children and older people, and when hoarseness needs checking.
 img: oido-n-cuidado-de-la-voz
-img_alt: Illustration of a person speaking with a diagram of the larynx and vocal folds
+img_alt: Close-up of a studio condenser microphone
 img_pie: A healthy voice needs well-hydrated vocal folds, good breath support and breaks to recover.
 health: si
 grupo: Health and prevention

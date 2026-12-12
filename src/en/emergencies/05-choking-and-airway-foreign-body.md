@@ -2,7 +2,7 @@
 title: Choking and airway foreign body
 desc: A piece of food or an object blocking the larynx or trachea can kill within minutes. What to do now (back blows and abdominal or chest thrusts), what not to do, why a child who keeps coughing after choking needs a bronchoscopy, and how to prevent it.
 img: urgenc-atragantamiento-y-cuerpo-ex
-img_alt: Illustration of an adult giving back blows to another person who is choking
+img_alt: Illustration of the Heimlich manoeuvre showing where to apply pressure
 img_pie: In severe choking, the sequence is back blows and thrusts, alternated, and a call to the emergency services.
 health: si
 grupo: ENT emergencies

@@ -2,7 +2,7 @@
 title: Historia del implante coclear
 desc: De la descarga eléctrica que Volta se aplicó en los oídos hacia 1800 a los implantes multicanal que hoy usan cientos de miles de personas. Quiénes lo inventaron en París, Los Ángeles, Viena y Melbourne, qué debates provocó y qué cambió para las personas sordas.
 img: histor-historia-del-implante-cocle
-img_alt: Ilustración esquemática de un implante coclear con su procesador externo y el haz de electrodos dentro de la cóclea
+img_alt: Procesador de implante coclear de petaca de 1994
 img_pie: El implante coclear sustituye la función de las células ciliadas estimulando directamente el nervio auditivo.
 grupo: Historia de la ORL
 rel: audiologia/implante-coclear-en-ninos, audiologia/implante-coclear-en-adultos, tratamientos/cirugia-del-implante-coclear, personajes/graeme-clark, personajes/ingeborg-y-erwin-hochmair, personajes/william-house

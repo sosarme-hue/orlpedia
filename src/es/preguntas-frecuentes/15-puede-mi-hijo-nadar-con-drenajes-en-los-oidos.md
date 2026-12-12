@@ -2,7 +2,7 @@
 title: ¿Puede mi hijo nadar con drenajes en los oídos?
 desc: Sí. Las guías actuales no recomiendan prohibir la natación ni usar tapones de forma rutinaria en niños con drenajes (tubos de ventilación): el beneficio de los tapones es muy pequeño. Precauciones razonables, situaciones en que sí conviene proteger el oído y qué hacer si supura.
 img: pregun-puede-mi-hijo-nadar-con-dre
-img_alt: Niño nadando en una piscina con gorro de baño
+img_alt: Piscina en el jardín de una casa
 img_pie: La mayoría de los niños con drenajes pueden bañarse y nadar en superficie sin protección especial.
 health: si
 grupo: Preguntas frecuentes

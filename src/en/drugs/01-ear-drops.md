@@ -2,7 +2,7 @@
 title: Ear drops
 desc: Ear drops cure most cases of otitis externa without antibiotic tablets. Types (antibiotic, steroid, antiseptic, antifungal, wax softeners), when they are used, how to put them in properly and what to do if the eardrum is perforated.
 img: farmac-gotas-oticas
-img_alt: Dropper bottle next to an ear, generic illustration
+img_alt: Healthcare professional putting drops into a patient's ear
 img_pie: Ear drops deliver the medicine exactly where the problem is, at concentrations far higher than tablets can achieve.
 health: si
 grupo: Medicines in ENT

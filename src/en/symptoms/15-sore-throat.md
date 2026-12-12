@@ -2,7 +2,7 @@
 title: Sore throat
 desc: A sore throat is usually caused by a viral infection that clears up on its own within a week; only a minority is streptococcal tonsillitis that benefits from antibiotics. Causes, the Centor and FeverPAIN scores, warning signs, when to seek help and what really relieves it.
 img: sintom-dolor-de-garganta
-img_alt: Person touching their neck with a pained expression when swallowing
+img_alt: Throat reddened by pharyngitis seen through the open mouth
 img_pie: Most sore throats are viral and get better on their own within a few days; some signs mean you should seek help without delay.
 health: si
 grupo: Throat, voice and neck

@@ -2,7 +2,7 @@
 title: History of otolaryngology
 desc: From ear remedies in the Ebers papyrus to robotic surgery and gene therapy: how otology, laryngology and rhinology were born separately in the 19th century, merged into a single specialty and became today's head and neck surgery.
 img: histor-historia-de-la-otorrinolari
-img_alt: Old engraving of instruments for examining the ear, nose and throat
+img_alt: Historical drawing of a doctor examining a patient with a head mirror
 img_pie: Mirrors, specula and light sources were the foundation on which the specialty was built.
 grupo: History of ENT
 rel: historia/el-laringoscopio-y-manuel-garcia, historia/historia-de-la-traqueotomia, historia/historia-de-la-cirugia-del-oido-y-el-microscopio-quirurgico, personajes/adam-politzer, historia/la-orl-en-espana, personajes/robert-barany

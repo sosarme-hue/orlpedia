@@ -2,7 +2,7 @@
 title: Hipoacusia autoinmune del oído interno
 desc: La enfermedad autoinmune del oído interno causa una pérdida de audición neurosensorial que empeora en semanas o meses, casi siempre en los dos oídos, y responde a corticoides. Es rara, pero tratable si se detecta pronto. Causas, enfermedades asociadas, diagnóstico, tratamiento e implante coclear.
 img: enferm-hipoacusia-autoinmune-del-o
-img_alt: Ilustración del oído interno con células inmunitarias alrededor de la cóclea
+img_alt: Esquema de un corte transversal de la cóclea
 img_pie: En la enfermedad autoinmune del oído interno el sistema inmunitario daña la cóclea y, a veces, el vestíbulo.
 health: si
 grupo: Audición y acúfenos
@@ -14,7 +14,7 @@ rel: enfermedades/hipoacusia-neurosensorial, enfermedades/hipoacusia-subita, far
 - **Cuánto afecta:** Es **rara**: se estima que explica menos del 1 % de todas las hipoacusias neurosensoriales. Es más frecuente en mujeres de 20 a 50 años, aunque en algunas series la proporción por sexos es similar.
 - **Síntomas o cómo se detecta:** Oír cada vez peor en uno y luego en el otro oído, a menudo con acúfenos, sensación de taponamiento y, en alrededor de la mitad de los casos, inestabilidad o vértigo. Se confirma con **audiometrías seriadas** que muestran el empeoramiento y con la **respuesta a corticoides**; no hay un análisis de sangre que la diagnostique.
 - **Tratamiento y seguimiento:** **Corticoides** a dosis altas cuanto antes; si la enfermedad recae o se depende de ellos, fármacos inmunosupresores ahorradores de corticoides, con apoyo de reumatología. Audífonos y, si la pérdida llega a severa o profunda, **implante coclear**, con buenos resultados.
-- **Cuándo consultar o ir a urgencias:** Consulta **en pocos días** si notas que oyes peor de forma progresiva en semanas, y **en horas o uno o dos días** si la pérdida es brusca. Acude de inmediato si hay vértigo con alteraciones neurológicas, o pérdida de audición con ojo rojo doloroso o pérdida de visión.
+- **Cuándo consultar o ir a urgencias:** Consulta **en pocos días** si notas que oyes peor de forma progresiva en semanas, y **hoy mismo** si la pérdida es brusca. Acude de inmediato si hay vértigo con alteraciones neurológicas, o pérdida de audición con ojo rojo doloroso o pérdida de visión.
 
 ## Qué es
 
@@ -147,7 +147,7 @@ No hay forma conocida de prevenir la EAOI. Sí se puede **prevenir el daño irre
 
 La EAOI suele tener un curso **crónico con recaídas**. Con tratamiento precoz, muchos pacientes estabilizan o recuperan parte de la audición, pero una proporción progresa a pérdida severa o profunda en uno o ambos oídos. El seguimiento incluye audiometrías frecuentes al principio (semanales o mensuales durante el tratamiento) y después cada pocos meses, vigilancia de los efectos de la medicación y coordinación con reumatología. El implante coclear ofrece una salida eficaz a quienes llegan a la sordera profunda.
 
-**Señales de alarma**: acude **de inmediato** si la pérdida de audición se acompaña de **vértigo con dificultad para hablar, visión doble o debilidad**, o de **ojo rojo muy doloroso o pérdida de visión**. Consulta **en horas o uno o dos días** si pierdes audición bruscamente o si la pérdida empeora claramente mientras bajas la dosis de corticoides.
+**Señales de alarma**: acude **de inmediato** si la pérdida de audición se acompaña de **vértigo con dificultad para hablar, visión doble o debilidad**, o de **ojo rojo muy doloroso o pérdida de visión**. Consulta **hoy mismo** si pierdes audición bruscamente o si la pérdida empeora claramente mientras bajas la dosis de corticoides.
 
 ## Mitos y realidades
 
@@ -174,7 +174,7 @@ La EAOI suele tener un curso **crónico con recaídas**. Con tratamiento precoz,
 5. Autoimmune inner ear disease: a systematic review of management (Haberman RS, autor sénior). *Laryngoscope Investig Otolaryngol*. 2020.
 6. Diaz-Menindez M, Chindris AM, Mead-Harvey C, Li Y, Butendieck RR, Chirila RM, Britt KL, Berianu F. Autoimmune inner ear disease from a rheumatologic perspective (serie de la Clínica Mayo). *Diagnostics (Basel)*. 2025;15(13):1577. doi:10.3390/diagnostics15131577.
 7. Chandrasekhar SS, et al. Clinical practice guideline: sudden hearing loss (update). *Otolaryngol Head Neck Surg*. 2019;161(1 Suppl):S1-S45.
-8. Plaza G, et al. Actualización del consenso sobre el diagnóstico y tratamiento de la sordera súbita idiopática. *Acta Otorrinolaringol Esp*. 2019;70:290-300.
+8. Herrera M, García Berrocal JR, García Arumí A, Lavilla MJ, Plaza G. Actualización del consenso sobre el diagnóstico y tratamiento de la sordera súbita idiopática. *Acta Otorrinolaringol Esp*. 2019;70:290-300.
 9. Frejo L, Lopez-Escamez JA. Cytokines and inflammation in Meniere disease. *Clin Exp Otorhinolaryngol*. 2022;15(1):49-59. doi:10.21053/ceo.2021.00920.
 10. National Institute for Health and Care Excellence. [Hearing loss in adults: assessment and management (NG98)](https://www.nice.org.uk/guidance/ng98). 2018.
 11. National Institute on Deafness and Other Communication Disorders (NIDCD). [Autoimmune inner ear disease](https://www.nidcd.nih.gov/health/autoimmune-inner-ear-disease).

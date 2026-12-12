@@ -2,7 +2,7 @@
 title: Gene therapy for deafness (OTOF)
 desc: For the first time, children born deaf because of OTOF mutations have begun to hear after a single injection into the inner ear. What DFNB9 deafness is, what the 2024-2025 trials have shown, their limits and what is still needed before it reaches the clinic.
 img: noveda-terapia-genica-para-la-sord
-img_alt: Illustration of the cochlea with a strand of DNA
+img_alt: Surface model of adeno-associated virus serotype 2
 img_pie: Gene therapy aims to give the inner ear a healthy copy of a gene that does not work.
 health: si
 grupo: Recent advances

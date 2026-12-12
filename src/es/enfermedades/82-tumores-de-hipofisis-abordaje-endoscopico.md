@@ -2,7 +2,7 @@
 title: Tumores de hipófisis: abordaje endoscópico
 desc: Los tumores de hipófisis (adenomas o PitNET) son casi siempre benignos y frecuentes: uno de cada mil habitantes. Cuándo se operan, cómo es la cirugía endoscópica transesfenoidal que hacen juntos el otorrino y el neurocirujano, qué resultados tiene y cómo se cuida la nariz después.
 img: enferm-tumores-de-hipofisis-aborda
-img_alt: Ilustración esquemática de la nariz, el seno esfenoidal y la hipófisis vistos de perfil
+img_alt: Lámina histórica del Gray: corte sagital con la hipófisis y el quiasma óptico
 img_pie: La hipófisis se alcanza a través de la nariz y del seno esfenoidal sin incisiones en la cara.
 health: si
 grupo: Rinología avanzada y base del cráneo

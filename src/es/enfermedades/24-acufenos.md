@@ -2,7 +2,7 @@
 title: Acúfenos
 desc: Los acúfenos son pitidos, zumbidos o ruidos que se oyen sin que exista una fuente externa. Afectan a uno de cada siete adultos y, aunque casi nunca indican algo grave, en algunas personas alteran el sueño y el ánimo. Causas, estudio, cuándo preocuparse y tratamientos que funcionan.
 img: enferm-acufenos
-img_alt: Persona con la mano junto al oído, en actitud de escuchar un ruido interior
+img_alt: La noche estrellada, cuadro de Van Gogh con un cielo nocturno en remolinos
 img_pie: Los acúfenos son muy frecuentes; entender qué son y tratar lo que los acompaña reduce mucho su impacto.
 health: si
 grupo: Audición y acúfenos
@@ -14,7 +14,7 @@ rel: sintomas/pitidos-o-zumbidos-en-el-oido, audiologia/terapia-sonora-y-tratami
 - **Cuánto afecta:** El metaanálisis de Jarach y colaboradores (*JAMA Neurology*, 2022) estimó que el **14,4 %** de los adultos del mundo tiene acúfenos (más de 740 millones de personas) y el **2,3 %**, acúfenos graves; la frecuencia aumenta con la edad (casi uno de cada cuatro mayores de 65 años).
 - **Síntomas o cómo se detecta:** El sonido en uno o ambos oídos o «dentro de la cabeza», a menudo con hipoacusia, molestia por los ruidos, insomnio, dificultad de concentración, ansiedad o tristeza. El estudio incluye otoscopia, audiometría y cuestionarios de impacto; imagen solo en casos concretos.
 - **Tratamiento y seguimiento:** No hay un fármaco que los elimine, pero sí tratamientos eficaces para reducir su impacto: información y asesoramiento, audífonos si hay hipoacusia, terapia sonora y, con la mejor evidencia, terapia cognitivo-conductual. La mayoría de las personas se habitúa con el tiempo.
-- **Cuándo consultar o ir a urgencias:** Consulta si el acúfeno dura más de unas semanas, es solo en un oído, **late con el pulso** o te afecta al sueño o al ánimo. Ve a urgencias de inmediato si aparece con debilidad, alteración del habla o visión doble, tras un traumatismo craneal, o si tienes ideas de hacerte daño; consulta en horas o en uno o dos días si llega con una pérdida brusca de audición.
+- **Cuándo consultar o ir a urgencias:** Consulta si el acúfeno dura más de unas semanas, es solo en un oído, **late con el pulso** o te afecta al sueño o al ánimo. Ve a urgencias de inmediato si aparece con debilidad, alteración del habla o visión doble, tras un traumatismo craneal, o si tienes ideas de hacerte daño; consulta hoy mismo si llega con una pérdida brusca de audición.
 
 ## Qué es
 
@@ -132,7 +132,7 @@ El médico de familia puede resolver gran parte del problema:
 |---|---|
 | Ideas de suicidio o autolesión | **Inmediata**: salud mental urgente o 112 |
 | Acúfeno con síntomas neurológicos agudos, o tras traumatismo craneal con signos de alarma | **Urgencias de inmediato** |
-| Acúfeno con pérdida brusca de audición | **Urgente**: ORL en horas o en uno o dos días |
+| Acúfeno con pérdida brusca de audición | **Urgente**: ORL en menos de 24 horas |
 | Acúfeno pulsátil | Preferente: ORL, con estudio de imagen; antes si hay papiledema o signos neurológicos |
 | Acúfeno unilateral persistente o con hipoacusia asimétrica | Preferente: ORL y RM |
 | Acúfeno con vértigo en crisis | Preferente: ORL |

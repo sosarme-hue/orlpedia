@@ -2,7 +2,7 @@
 title: Cómo se produce la voz
 desc: La voz nace cuando el aire de los pulmones hace vibrar las cuerdas vocales cientos de veces por segundo y la garganta, la boca y la nariz moldean ese sonido. Fuente, filtro y fuelle; tono, intensidad y timbre; cambios con la edad; cómo se evalúa y cuándo consultar por una ronquera.
 img: oido-n-como-se-produce-la-voz
-img_alt: Ilustración del aparato fonador con pulmones, laringe y cavidades de resonancia
+img_alt: Laringe vista desde arriba con la epiglotis y las cuerdas vocales rotuladas
 img_pie: La voz necesita un fuelle (los pulmones), un vibrador (las cuerdas vocales) y unos resonadores (faringe, boca y nariz).
 health: si
 grupo: Cómo funcionan

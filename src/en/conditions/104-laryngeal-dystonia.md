@@ -2,7 +2,7 @@
 title: Laryngeal dystonia (spasmodic dysphonia)
 desc: Laryngeal dystonia, formerly called spasmodic dysphonia, is a neurological disorder in which the laryngeal muscles contract involuntarily during speech, so the voice breaks or sounds strangled. Types, diagnosis, botulinum toxin, speech therapy and surgery.
 img: enferm-distonia-laringea
-img_alt: Illustration of the larynx and the brain connections that control the voice
+img_alt: Historical Gray's Anatomy plate: muscles of the larynx, side view
 img_pie: In laryngeal dystonia the brain sends mistimed commands to the laryngeal muscles during speech.
 health: si
 grupo: Larynx and voice

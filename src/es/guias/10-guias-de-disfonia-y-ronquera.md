@@ -2,7 +2,7 @@
 title: Guías de disfonía y ronquera
 desc: Qué dicen la guía de disfonía de la AAO-HNS (2018), NICE NG12, la European Laryngological Society y los consensos sobre reflujo laringofaríngeo: cuándo ver las cuerdas vocales, qué fármacos no dar a ciegas, logopedia, cirugía y sospecha de cáncer.
 img: guias-guias-de-disfonia-y-ronquera
-img_alt: Ilustración de las cuerdas vocales vistas desde arriba
+img_alt: Lámina histórica del Gray: cartílagos de la laringe, la tráquea y los bronquios
 img_pie: Una ronquera que dura más de cuatro semanas, o menos si hay señales de alarma, necesita que alguien vea la laringe.
 health: si
 grupo: Guías y sociedades

@@ -2,7 +2,7 @@
 title: PFAPA syndrome
 desc: PFAPA syndrome causes young children to have bouts of high fever every 3-6 weeks, "like clockwork", with sore throat, mouth ulcers and swollen glands, and full health in between. It is the most common periodic fever of childhood, benign and self-limiting. Criteria, differential diagnosis, steroids, colchicine and tonsillectomy.
 img: enferm-sindrome-pfapa
-img_alt: Illustration of a calendar with fever episodes repeating at regular intervals
+img_alt: Mouth ulcer on the lower lip
 img_pie: The regularity of fever episodes is the key to suspecting PFAPA syndrome.
 health: si
 grupo: Pharynx, tonsils and mouth

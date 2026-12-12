@@ -2,7 +2,7 @@
 title: Posturografía
 desc: La posturografía mide sobre una plataforma con sensores cómo mantienes el equilibrio de pie y cuánto te apoyas en la vista, en los pies y en el oído interno. Para qué sirve y para qué no, cómo se hace la prueba de organización sensorial, cómo se interpreta y qué papel tiene en la rehabilitación y las caídas.
 img: prueba-posturografia
-img_alt: Persona de pie sobre una plataforma con un arnés de seguridad dentro de una cabina con un fondo visual
+img_alt: Esquema de las condiciones de una prueba de posturografía dinámica
 img_pie: En la posturografía dinámica, la persona permanece de pie sobre una plataforma con sensores, sujeta por un arnés para que no pueda caerse.
 health: si
 grupo: Equilibrio

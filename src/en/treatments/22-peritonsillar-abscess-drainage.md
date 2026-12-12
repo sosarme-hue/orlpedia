@@ -2,7 +2,7 @@
 title: Peritonsillar abscess drainage
 desc: A quinsy (peritonsillar abscess) is treated by emptying the pus through needle aspiration or incision, with antibiotics and pain relief, usually without admission. How it is done, how well each technique works, risks, when the tonsils are removed and warning signs.
 img: tratam-drenaje-del-absceso-periami
-img_alt: Illustration of the oropharynx with a bulging soft palate on one side and a displaced uvula
+img_alt: Various scalpels with fixed and replaceable blades
 img_pie: In a peritonsillar abscess, pus collects between the tonsil capsule and the muscles of the pharynx.
 health: si
 grupo: Throat, voice and airway

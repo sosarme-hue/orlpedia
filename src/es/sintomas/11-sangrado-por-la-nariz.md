@@ -2,7 +2,7 @@
 title: Sangrado por la nariz
 desc: El sangrado por la nariz (epistaxis) es muy frecuente y casi siempre sale de la parte delantera del tabique y se controla apretando la nariz 10-15 minutos con la cabeza inclinada hacia delante. Causas, primeros auxilios, signos de alarma, qué hace el médico y cuándo derivar.
 img: sintom-sangrado-por-la-nariz
-img_alt: Persona sentada e inclinada hacia delante que se aprieta la parte blanda de la nariz
+img_alt: Dibujo de las arterias que irrigan el plexo de Kiesselbach
 img_pie: Ante un sangrado nasal, siéntate, inclínate hacia delante y aprieta la parte blanda de la nariz sin soltar.
 health: si
 grupo: Nariz

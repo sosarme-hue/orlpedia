@@ -1,9 +1,9 @@
 ---
 title: Sudden sensorineural hearing loss
-desc: Sudden sensorineural hearing loss is a loss of at least 30 dB that develops within 72 hours, almost always in one ear. It is a hearing emergency: it needs to be confirmed and treated within days. Causes, how to tell it from wax, steroids, MRI and outlook.
+desc: Sudden sensorineural hearing loss is a loss of at least 30 dB that develops within 72 hours, almost always in one ear. If you lose hearing suddenly, get a medical assessment today: it is a hearing emergency. Causes, how to tell it from wax, steroids, MRI and outlook.
 img: enferm-hipoacusia-subita
-img_alt: Person holding a hand to one ear with a worried expression
-img_pie: Sudden hearing loss in one ear with a clear ear canal should be assessed within hours or a few days.
+img_alt: Historical Gray's Anatomy plate: the cochlea and vestibule viewed from above
+img_pie: Sudden hearing loss in one ear with a clear ear canal should be assessed today.
 health: si
 grupo: Hearing and tinnitus
 rel: urgencias/sordera-subita-urgencia-auditiva, guias/guias-de-hipoacusia-subita, tratamientos/tratamientos-intratimpanicos, farmacos/corticoides-sistemicos-en-orl, pruebas/audiometria-tonal-liminar, enfermedades/schwannoma-vestibular
@@ -14,11 +14,11 @@ rel: urgencias/sordera-subita-urgencia-auditiva, guias/guias-de-hipoacusia-subit
 - **How common it is:** An estimated 5 to 27 cases per 100,000 people a year in Western countries (AAO-HNS guideline, 2019), peaking between 40 and 60 years of age; it is probably under-diagnosed.
 - **Symptoms or how it is found:** An ear that suddenly feels "blocked" or deaf, often on waking, with tinnitus and sometimes vertigo. Otoscopy is normal and the tuning fork (Weber) goes to the good ear. It is confirmed with audiometry.
 - **Treatment and follow-up:** Steroids (by mouth or injected through the eardrum) started as soon as possible, ideally within the first few days; an MRI to rule out a vestibular schwannoma; follow-up hearing tests and hearing rehabilitation if loss remains.
-- **When to get help:** With sudden hearing loss, get seen **the same day or within 24-48 hours**; do not wait "for it to unblock". Call 112 in Europe, 999 in the UK, or your local emergency number if it comes with vertigo and difficulty speaking, double vision, weakness, clumsiness or a severe headache.
+- **When to get help:** If you lose hearing suddenly, ask for a medical assessment **today**. Suspected sudden sensorineural hearing loss needs urgent care; do not wait "for it to unblock". Call 112 in Europe, 999 in the UK, or your local emergency number if it comes with vertigo and difficulty speaking, double vision, weakness, clumsiness or a severe headache.
 
 ## What it is
 
-**Sudden sensorineural hearing loss** (sudden deafness) is a rapid loss of hearing due to failure of the **cochlea**, the **auditory nerve** or, rarely, the central auditory pathway. The most widely used definition, from the American Academy of Otolaryngology–Head and Neck Surgery guideline (AAO-HNS, 2019) and the Spanish SEORL-CCC consensus (2019), requires:
+**Sudden sensorineural hearing loss** (sudden deafness) is a rapid loss of hearing due to failure of the **cochlea**, the **auditory nerve** or, rarely, the central auditory pathway. The most widely used definition, from the American Academy of Otolaryngology–Head and Neck Surgery guideline (AAO-HNS, 2019) and the Spanish SEORL-CCC consensus (2019), requires: [2]
 
 - a **sensorineural** (not conductive) loss,
 - of **at least 30 dB** across **three consecutive frequencies** on the audiogram,
@@ -35,11 +35,11 @@ Several mechanisms have been proposed, none conclusively proven:
 
 ## How common it is
 
-- The AAO-HNS guideline (2019) puts the incidence at **5 to 27 cases per 100,000 people a year** in the United States, about 66,000 new cases annually; German studies have reported higher figures. Many people with mild losses that recover on their own never seek care.
+- The AAO-HNS guideline (2019) puts the incidence at **5 to 27 cases per 100,000 people a year** in the United States, about 66,000 new cases annually; German studies have reported higher figures. Many people with mild losses that recover on their own never seek care. [1]
 - It affects men and women equally; it is most common between **40 and 60 years** and rare in children.
 - It is **one-sided** in over 95% of cases. **Simultaneous bilateral** loss is rare and calls for a search for systemic causes (toxic, autoimmune, infectious, neoplastic or vascular).
 - In **Spain** there are no national registers; the SEORL-CCC consensus regards it as a common otological emergency in ENT departments.
-- In the **UK**, ENT UK and the NHS treat it as an emergency to be assessed by ENT within 24 hours.
+- In the **UK**, NICE guideline NG98 asks for specialist assessment within 24 hours when the loss developed over 3 days or less, started within the last 30 days and is not explained by an outer or middle ear cause. [9] [11]
 
 ## Causes and risk factors
 
@@ -115,10 +115,10 @@ Treatment should start **as soon as possible**. Most of the benefit is obtained 
 
 | Treatment | What guidelines say | Evidence and comments |
 |---|---|---|
-| **[Systemic steroids](../../farmacos/corticoides-sistemicos-en-orl/)** (oral or intravenous) | AAO-HNS 2019: option as initial treatment within 2 weeks. SEORL-CCC consensus 2019: first-line treatment | The standard, although placebo-controlled trials are few and old. The German **HODOKORT** trial (*NEJM Evidence*, 2024; 325 adults at 39 centres in Germany) found no advantage of high doses over the standard dose, and more adverse effects |
-| **[Intratympanic steroids](../../tratamientos/tratamientos-intratimpanicos/)** | AAO-HNS: recommended as **salvage** if recovery is incomplete at 2-6 weeks; initial option if systemic steroids are contraindicated | Cochrane review (Plontke, 2022): low-certainty evidence; as salvage it may add some improvement. Avoids systemic effects (useful in diabetes) |
+| **[Systemic steroids](../../farmacos/corticoides-sistemicos-en-orl/)** (oral or intravenous) | AAO-HNS 2019: option as initial treatment within 2 weeks. SEORL-CCC consensus 2019: first-line treatment | The standard, although placebo-controlled trials are few and old. The German **HODOKORT** trial (*NEJM Evidence*, 2024; 325 adults at 39 centres in Germany) found no advantage of high doses over the standard dose, and more adverse effects [1] [2] [3] |
+| **[Intratympanic steroids](../../tratamientos/tratamientos-intratimpanicos/)** | AAO-HNS: recommended as **salvage** if recovery is incomplete at 2-6 weeks; initial option if systemic steroids are contraindicated | Cochrane review (Plontke, 2022): low-certainty evidence; as salvage it may add some improvement. Avoids systemic effects (useful in diabetes) [1] [4] |
 | **Combined systemic + intratympanic** | Option in some centres | Additional benefit uncertain |
-| **Hyperbaric oxygen** | AAO-HNS: option combined with steroids within 2 weeks of onset, or as salvage within a month | Cochrane review (Bennett, 2012): possible improvement in some patients, limited evidence; limited availability and cost |
+| **Hyperbaric oxygen** | AAO-HNS: option combined with steroids within 2 weeks of onset, or as salvage within a month | Cochrane review (Bennett, 2012): possible improvement in some patients, limited evidence; limited availability and cost [1] [5] |
 | **Antivirals, vasodilators, thrombolytics, antioxidants, vitamins** | AAO-HNS: **not** recommended routinely | No proven benefit; possible side effects |
 
 Steroids can raise blood glucose and blood pressure, disturb sleep and mood, and need caution in people with diabetes, ulcers, glaucoma or infections. The regimen is decided by the clinician; do not self-medicate.
@@ -133,7 +133,7 @@ The GP's and emergency clinician's role is crucial: **recognise it** (normal oto
 
 | Situation | Referral |
 |---|---|
-| Sudden one-sided loss with normal otoscopy | **Urgent: ENT the same day or within 24-48 hours** |
+| Sudden one-sided loss with normal otoscopy | **Urgent: medical assessment today and ENT within 24 hours** (NICE NG98: loss developed over 3 days or less, started within the last 30 days and not explained by an outer or middle ear cause) [11] |
 | Sudden loss with vertigo and neurological signs, sudden headache, central HINTS | **999 or 112 / A&E** (stroke pathway) |
 | Simultaneous bilateral or recurrent loss | Urgent, with systemic work-up |
 | Loss after head injury, diving or heavy straining | Urgent (possible fistula or fracture) |
@@ -153,10 +153,10 @@ There is no specific prevention. Helpful measures include controlling cardiovasc
 - **Better outlook**: mild or moderate loss, low- or mid-frequency curves, no vertigo, early treatment, younger age.
 - **Poorer outlook**: profound loss, sloping high-frequency or flat curve, associated vertigo, older age, delayed treatment, diabetes.
 - An **audiogram is repeated at the end of treatment** and again **within the following 6 months**.
-- Some population studies (for example Lin and colleagues, *Stroke*, 2008) have reported a slightly higher risk of stroke in the following years, a further reason to control cardiovascular risk factors.
+- Some population studies (for example Lin and colleagues, *Stroke*, 2008) have reported a slightly higher risk of stroke in the following years, a further reason to control cardiovascular risk factors. [7]
 - A small proportion have recurrences, which should prompt consideration of Ménière's disease or autoimmune causes.
 
-**Act immediately**: if sudden hearing loss comes with **vertigo and difficulty speaking, double vision, weakness or clumsiness on one side, inability to walk or a sudden severe headache**, call **999 in the UK, 112 in Europe, or your local emergency number**. Isolated sudden hearing loss should be assessed by a clinician **within hours or a day or two**.
+**Act immediately**: if sudden hearing loss comes with **vertigo and difficulty speaking, double vision, weakness or clumsiness on one side, inability to walk or a sudden severe headache**, call **999 in the UK, 112 in Europe, or your local emergency number**. Isolated sudden hearing loss should be assessed by a clinician **today**.
 
 ## Myths and facts
 
@@ -177,16 +177,16 @@ There is no specific prevention. Helpful measures include controlling cardiovasc
 
 ## Sources
 
-1. Chandrasekhar SS, et al. Clinical practice guideline: Sudden hearing loss (update). *Otolaryngol Head Neck Surg*. 2019;161(1 Suppl):S1-S45.
-2. Plaza G, et al. Update on consensus on diagnosis and treatment of idiopathic sudden sensorineural hearing loss. *Acta Otorrinolaringol Esp*. 2019;70(5):290-300.
-3. Plontke SK, et al. High-dose glucocorticoids for the treatment of sudden hearing loss (HODOKORT). *NEJM Evid*. 2024;3(1):EVIDoa2300172. doi:10.1056/EVIDoa2300172.
-4. Plontke SK, et al. Intratympanic corticosteroids for sudden sensorineural hearing loss. *Cochrane Database Syst Rev*. 2022;7:CD008080.
-5. Bennett MH, et al. Hyperbaric oxygen for idiopathic sudden sensorineural hearing loss and tinnitus. *Cochrane Database Syst Rev*. 2012;10:CD004739.
-6. Siegel LG. The treatment of idiopathic sudden sensorineural hearing loss. *Otolaryngol Clin North Am*. 1975;8:467-73.
-7. Lin HC, et al. Sudden sensorineural hearing loss increases the risk of stroke: a 5-year follow-up study. *Stroke*. 2008;39:2744-8.
-8. Kuhn M, et al. Sudden sensorineural hearing loss: a review of diagnosis, treatment, and prognosis. *Trends Amplif*. 2011;15:91-105.
-9. ENT UK. [Sudden onset sensorineural hearing loss: guidance](https://www.entuk.org/). London: ENT UK.
-10. Rodríguez-Izquierdo, et al. Current role of the nonsteroid treatment of idiopathic sudden sensorineural hearing loss (ISSNHL): a narrative review. *J Clin Med*. 2025;14(8):2811. doi:10.3390/jcm14082811.
-11. National Institute for Health and Care Excellence. [Hearing loss in adults: assessment and management (NG98)](https://www.nice.org.uk/guidance/ng98). 2018.
+1. Chandrasekhar SS, Tsai Do BS, Schwartz SR, et al. Clinical practice guideline: Sudden hearing loss (update). *Otolaryngol Head Neck Surg*. 2019;161(1 Suppl):S1-S45. [doi:10.1177/0194599819859885](https://doi.org/10.1177/0194599819859885) · [PubMed 31369359](https://pubmed.ncbi.nlm.nih.gov/31369359/).
+2. Herrera M, García Berrocal JR, García Arumí A, Lavilla MJ, Plaza G. Update on consensus on diagnosis and treatment of idiopathic sudden sensorineural hearing loss. *Acta Otorrinolaringol Esp*. 2019;70(5):290-300. [doi:10.1016/j.otorri.2018.04.010](https://doi.org/10.1016/j.otorri.2018.04.010).
+3. Plontke SK, et al. High-dose glucocorticoids for the treatment of sudden hearing loss (HODOKORT). *NEJM Evid*. 2024;3(1):EVIDoa2300172. [doi:10.1056/EVIDoa2300172](https://doi.org/10.1056/EVIDoa2300172).
+4. Plontke SK, Meisner C, Agrawal S, et al. Intratympanic corticosteroids for sudden sensorineural hearing loss. *Cochrane Database Syst Rev*. 2022;7:CD008080. [doi:10.1002/14651858.CD008080.pub2](https://doi.org/10.1002/14651858.CD008080.pub2).
+5. Bennett MH, Kertesz T, Perleth M, Yeung P, Lehm JP. Hyperbaric oxygen for idiopathic sudden sensorineural hearing loss and tinnitus. *Cochrane Database Syst Rev*. 2012;10:CD004739. [doi:10.1002/14651858.CD004739.pub4](https://doi.org/10.1002/14651858.CD004739.pub4).
+6. Siegel LG. The treatment of idiopathic sudden sensorineural hearing loss. *Otolaryngol Clin North Am*. 1975;8(2):467-73. (Historical article without a DOI.)
+7. Lin HC, Chao PZ, Lee HC. Sudden sensorineural hearing loss increases the risk of stroke: a 5-year follow-up study. *Stroke*. 2008;39(10):2744-8. [doi:10.1161/STROKEAHA.108.519090](https://doi.org/10.1161/STROKEAHA.108.519090).
+8. Kuhn M, Heman-Ackah SE, Shaikh JA, Roehm PC. Sudden sensorineural hearing loss: a review of diagnosis, treatment, and prognosis. *Trends Amplif*. 2011;15(3):91-105. [doi:10.1177/1084713811408349](https://doi.org/10.1177/1084713811408349).
+9. National Institute for Health and Care Excellence. [Hearing loss in adults. Quality standard QS185, statement 2: sudden onset of hearing loss](https://www.nice.org.uk/guidance/qs185/chapter/Quality-statement-2-Sudden-onset-of-hearing-loss). 2019.
+10. Rodríguez-Izquierdo C, Herrera M, Avdiyuk A, Rodríguez-Ocaña D, Plaza G. Current role of the nonsteroid treatment of idiopathic sudden sensorineural hearing loss (ISSNHL): a narrative review. *J Clin Med*. 2025;14(8):2811. [doi:10.3390/jcm14082811](https://doi.org/10.3390/jcm14082811).
+11. National Institute for Health and Care Excellence. [Hearing loss in adults: assessment and management (NG98), recommendations 1.1.1 to 1.1.3 (referral)](https://www.nice.org.uk/guidance/ng98/chapter/Recommendations). 2018.
 
 *Sources reviewed in December 2026.*

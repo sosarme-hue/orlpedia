@@ -2,7 +2,7 @@
 title: Historia de la cirugía endoscópica nasosinusal
 desc: Del Lichtleiter de Bozzini a la óptica de Hopkins, la escuela de Graz y la cirugía de base de cráneo: cómo el endoscopio sustituyó a las grandes incisiones en la cirugía de los senos paranasales.
 img: histor-historia-de-la-cirugia-endo
-img_alt: Ilustración de un endoscopio rígido y de las fosas nasales
+img_alt: Extremos de inserción de varios endoscopios, entre ellos uno transnasal
 img_pie: La óptica de varillas y la luz fría permitieron operar los senos paranasales a través de la nariz.
 grupo: Historia de la ORL
 rel: tratamientos/cirugia-endoscopica-nasosinusal, personajes/walter-messerklinger, personajes/heinz-stammberger, pruebas/endoscopia-nasal, enfermedades/rinosinusitis-cronica-con-polipos-nasales, guias/epos-2020-rinosinusitis-y-polipos-nasales

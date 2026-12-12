@@ -2,7 +2,7 @@
 title: Terapia sonora y tratamiento de los acúfenos
 desc: Los acúfenos no suelen desaparecer, pero su impacto se puede reducir mucho. Qué es la terapia sonora, qué aportan los audífonos, la terapia de reentrenamiento, la terapia cognitivo-conductual y la neuromodulación, qué dice la evidencia y qué tratamientos no funcionan.
 img: audiol-terapia-sonora-y-tratamient
-img_alt: Persona escuchando un sonido suave de fondo con un pequeño dispositivo en el oído
+img_alt: Generador electrónico de ruido blanco y sonidos de ventilador
 img_pie: La terapia sonora usa sonidos agradables para que el acúfeno destaque menos y moleste menos.
 health: si
 grupo: Audición y rehabilitación auditiva
@@ -112,7 +112,7 @@ Puede hacerse de forma individual, en grupo o **por internet guiada**, que en va
 
 | Situación | Prioridad |
 |---|---|
-| Acúfeno con **pérdida brusca de audición** en un oído | **Urgente, en horas o uno o dos días** (posible [hipoacusia súbita](../../enfermedades/hipoacusia-subita/)) |
+| Acúfeno con **pérdida brusca de audición** en un oído | **Urgente, hoy mismo** (posible [hipoacusia súbita](../../enfermedades/hipoacusia-subita/)) |
 | Acúfeno con síntomas neurológicos (debilidad, alteración del habla, visión doble) | **Urgencias o 112 de inmediato** |
 | Ideas de muerte o de autolesión | **Valoración de salud mental el mismo día** |
 | Acúfeno pulsátil, unilateral o con hipoacusia asimétrica | Preferente al ORL |

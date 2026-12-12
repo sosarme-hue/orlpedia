@@ -2,7 +2,7 @@
 title: Septal haematoma
 desc: After a blow to the nose, blood can collect between the septal cartilage and its lining. If it is not drained within hours or a few days, the cartilage dies, may become infected (septal abscess) and the nose collapses. How to recognise it, what to do and why it is an emergency.
 img: urgenc-hematoma-septal
-img_alt: Diagram of a cross-section of the nose showing the nasal septum and its cartilage
+img_alt: Illustration of a nasal septal haematoma
 img_pie: The septal cartilage is nourished by the lining that covers it; if blood separates them, the cartilage can die.
 health: si
 grupo: ENT emergencies
@@ -177,7 +177,7 @@ The role of the GP, practice nurse and paediatrician is decisive: **think of it 
 6. National Institute for Health and Care Excellence. [Child maltreatment: when to suspect maltreatment in under 18s (CG89)](https://www.nice.org.uk/guidance/cg89). 2009, updated 2017.
 7. Flint PW, Francis HW, Haughey BH, et al., eds. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Philadelphia: Elsevier; 2021.
 8. Watkinson JC, Clarke RW, eds. *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8th ed. Boca Raton: CRC Press; 2018.
-9. ENT UK. [Patient information: nasal injuries and broken nose](https://www.entuk.org/).
+9. ENT UK. Patient information: nasal injuries and broken nose (website: [entuk.org](https://www.entuk.org/)).
 10. Nanu DP, Adelsberg D, Nguyen SA, Radulovich NP, Carr MM. Unmasking nasal septal hematoma/abscess: a systematic review and meta-analysis. *OTO Open*. 2024;8(4):e174. doi:10.1002/oto2.174
 
 *Sources reviewed and updated in December 2026.*

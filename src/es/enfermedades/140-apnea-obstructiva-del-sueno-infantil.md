@@ -2,7 +2,7 @@
 title: Apnea obstructiva del sueño infantil
 desc: La apnea obstructiva del sueño infantil afecta a un 1-5 % de los niños, sobre todo entre los 2 y los 8 años, y casi siempre se debe a amígdalas y vegetaciones grandes. Ronquido con pausas, conducta y rendimiento escolar, estudio del sueño, cuándo operar y qué hacer si persiste.
 img: enferm-apnea-obstructiva-del-sueno
-img_alt: Ilustración de un niño dormido con las amígdalas y las vegetaciones aumentadas de tamaño
+img_alt: Esquema de la obstrucción de la vía respiratoria superior durante el sueño
 img_pie: En los niños, las amígdalas y las vegetaciones grandes son la causa más frecuente de apnea del sueño.
 health: si
 grupo: Sueño y respiración

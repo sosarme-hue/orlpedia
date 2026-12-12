@@ -2,7 +2,7 @@
 title: Salivary stones
 desc: Salivary stones block the duct of a salivary gland, nearly always the submandibular gland, making it swell at mealtimes. Causes, ultrasound, sialendoscopy, gland-sparing surgery and when to refer.
 img: enferm-sialolitiasis
-img_alt: Illustration of the submandibular gland with a stone in its duct
+img_alt: Several extracted salivary stones of different sizes
 img_pie: Most salivary stones form in the submandibular gland and its duct.
 health: si
 grupo: Head and neck

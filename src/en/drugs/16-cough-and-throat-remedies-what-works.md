@@ -2,7 +2,7 @@
 title: Cough and throat remedies: what works
 desc: Cough syrups, mucolytics, throat lozenges, sprays, honey, painkillers, steroids and antibiotics for acute cough and sore throat and for chronic cough: what Cochrane reviews and NICE and ERS guidelines say, what not to give children and when to get help.
 img: farmac-farmacos-para-la-tos-y-la-g
-img_alt: A spoonful of honey, throat lozenges and a glass of water
+img_alt: Thick honey dripping from a honey dipper
 img_pie: Most coughs and sore throats get better on their own; some simple remedies help, but many syrups have little proven benefit.
 health: si
 grupo: Medicines in ENT

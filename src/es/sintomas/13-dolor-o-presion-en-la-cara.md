@@ -2,7 +2,7 @@
 title: Dolor o presión en la cara
 desc: El dolor o la presión en la cara se atribuye casi siempre a los senos, pero solo es sinusitis si hay además nariz tapada o moco. Migraña, cefaleas, dientes, mandíbula y neuralgias explican muchos casos. Causas, signos de alarma, qué explora el médico y cuándo derivar.
 img: sintom-dolor-o-presion-en-la-cara
-img_alt: Persona que se presiona las mejillas y la frente con los dedos por una molestia facial
+img_alt: Ilustración médica de los senos paranasales con sinusitis
 img_pie: La presión en la cara no siempre viene de los senos paranasales: la exploración y los síntomas que la acompañan orientan la causa.
 health: si
 grupo: Nariz

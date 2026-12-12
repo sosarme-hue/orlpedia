@@ -2,7 +2,7 @@
 title: Nasal obstruction and sleep
 desc: Breathing poorly through the nose fragments sleep, encourages snoring and mouth breathing and makes CPAP harder to tolerate, although on its own it rarely causes severe sleep apnoea. Causes, examination, medical and surgical treatment, and when to refer.
 img: enferm-obstruccion-nasal-y-sueno
-img_alt: Illustration of a sleeping person showing airflow through the nose and mouth
+img_alt: Woman asleep tucked under the blankets
 img_pie: The nose is the natural route for breathing during sleep; when it is blocked, sleep suffers.
 health: si
 grupo: Sleep and breathing

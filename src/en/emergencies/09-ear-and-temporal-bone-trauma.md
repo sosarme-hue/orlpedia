@@ -2,7 +2,7 @@
 title: Ear and temporal bone trauma
 desc: A blow to the ear or head can rupture the eardrum, dislocate the ossicles, damage the inner ear or fracture the temporal bone, with a risk of deafness, vertigo, facial palsy and cerebrospinal fluid leak. What to do now, what not to do and when to go to A&E.
 img: urgenc-traumatismo-del-oido-y-del-
-img_alt: Diagram of the outer, middle and inner ear inside the temporal bone
+img_alt: Skull CT showing a temporal bone fracture
 img_pie: The temporal bone protects the middle ear, the inner ear and the facial nerve, which can be injured in a head injury.
 health: si
 grupo: ENT emergencies

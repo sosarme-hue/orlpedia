@@ -2,7 +2,7 @@
 title: Sialendoscopia
 desc: Endoscopia de los conductos de las glándulas salivales con cámaras de menos de 2 mm. Permite ver, extraer cálculos, dilatar estrecheces y conservar la glándula. Indicaciones, cómo se hace, resultados, riesgos, cuidados y alternativas.
 img: tratam-sialendoscopia
-img_alt: Esquema de un endoscopio muy fino introducido por el orificio del conducto de una glándula salival
+img_alt: Ilustración médica de las glándulas salivales
 img_pie: La sialendoscopia entra por el orificio natural del conducto salival, dentro de la boca, sin incisiones en la piel.
 health: si
 grupo: Cabeza y cuello

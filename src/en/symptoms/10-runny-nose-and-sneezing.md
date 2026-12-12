@@ -2,7 +2,7 @@
 title: Runny nose and sneezing
 desc: A runny nose (rhinorrhoea) and sneezing are usually caused by a cold or by allergic or non-allergic rhinitis. The colour of mucus does not show whether antibiotics are needed. Causes by frequency, warning signs such as clear fluid from one side, what the doctor examines and when to refer.
 img: sintom-moqueo-y-estornudos
-img_alt: Person sneezing into a tissue
+img_alt: Man sneezing and covering it with his hand
 img_pie: A runny nose and sneezing are the nose's way of defending itself against viruses, allergens and irritants.
 health: si
 grupo: Nose

@@ -2,7 +2,7 @@
 title: Hipoacusia laboral y legislación
 desc: La pérdida auditiva por ruido en el trabajo es evitable y sigue siendo una enfermedad profesional frecuente. Qué dice el Real Decreto 286/2006, cómo se vigila con audiometrías, qué protectores funcionan, cómo se reconoce como enfermedad profesional y qué papel tiene atención primaria.
 img: audiol-hipoacusia-laboral-y-legisl
-img_alt: Trabajador con orejeras de protección auditiva en un entorno industrial
+img_alt: Orejeras de protección auditiva con las medidas de sus copas
 img_pie: La protección auditiva es la última barrera; antes hay que reducir el ruido en su origen.
 health: si
 grupo: Audición y rehabilitación auditiva
@@ -13,7 +13,7 @@ rel: enfermedades/hipoacusia-inducida-por-ruido, enfermedades/trauma-acustico-ag
 - **Qué es:** La hipoacusia laboral es la pérdida auditiva causada o agravada por el trabajo, sobre todo por el **ruido** mantenido, los **impulsos** (disparos, martillos, prensas) y algunas **sustancias ototóxicas** (disolventes, metales). Es neurosensorial, casi siempre bilateral, no se cura y se puede **prevenir casi por completo**.
 - **Por qué importa:** Un análisis clásico de la OMS (Nelson y colaboradores, 2005) atribuyó al ruido laboral alrededor del **16 %** de la pérdida auditiva discapacitante de los adultos en el mundo. En España la «hipoacusia o sordera provocada por el ruido» está en el cuadro de enfermedades profesionales (Real Decreto 1299/2006), pero se cree que se declara mucho menos de lo que ocurre.
 - **Qué recomiendan las guías:** Reducir el ruido en su origen; por encima de **80 dB(A)** de exposición diaria, protectores disponibles, formación y audiometría; por encima de **85 dB(A)**, protectores obligatorios y un programa de medidas; y no superar nunca **87 dB(A)** en el oído del trabajador (Real Decreto 286/2006, que traspone la Directiva europea 2003/10/CE).
-- **Cuándo consultar:** Si trabajas con ruido y notas pitidos, oído «tapado» al salir del trabajo o dificultad para entender en grupo; y **en el mismo día o en uno o dos días** si pierdes audición de forma brusca tras una explosión o un disparo.
+- **Cuándo consultar:** Si trabajas con ruido y notas pitidos, oído «tapado» al salir del trabajo o dificultad para entender en grupo; y **hoy mismo** si pierdes audición de forma brusca tras una explosión o un disparo.
 
 ## Qué es la hipoacusia laboral
 
@@ -131,7 +131,7 @@ El médico y la enfermera de familia son a menudo los primeros en ver a un traba
 
 | Situación | Prioridad | Por qué |
 |---|---|---|
-| Pérdida brusca tras explosión, disparo o golpe, con o sin acúfeno o vértigo | **Urgente, el mismo día o en uno o dos días** | Puede tratarse como una [hipoacusia súbita](../../enfermedades/hipoacusia-subita/); los corticoides solo tienen opción al principio |
+| Pérdida brusca tras explosión, disparo o golpe, con o sin acúfeno o vértigo | **Urgente, hoy mismo** | Puede tratarse como una [hipoacusia súbita](../../enfermedades/hipoacusia-subita/); los corticoides solo tienen opción al principio |
 | Pérdida asimétrica, acúfeno unilateral o vértigo | Preferente al ORL | No es típica del ruido; descartar otras causas (por ejemplo, schwannoma vestibular) |
 | Hipoacusia bilateral con dificultad de comunicación | Normal al ORL y audiología | Confirmar el diagnóstico, valorar audífonos y rehabilitación |
 | Caída en agudos en la audiometría laboral sin síntomas | Servicio de prevención | Revisar la protección, repetir audiometría, valorar cambio de puesto |

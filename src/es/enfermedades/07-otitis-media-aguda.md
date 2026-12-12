@@ -2,7 +2,7 @@
 title: Otitis media aguda
 desc: Infección aguda del oído medio, muy frecuente en niños pequeños tras un catarro. Causa dolor de oído, fiebre e irritabilidad. La mayoría se cura sola en pocos días con analgesia; el antibiótico se reserva para casos concretos. Diagnóstico, tratamiento, complicaciones y prevención.
 img: enferm-otitis-media-aguda
-img_alt: Esquema del oído medio con el tímpano abombado por pus detrás
+img_alt: Tímpano abombado por exudado mucopurulento en una otitis media aguda
 img_pie: En la otitis media aguda se acumula líquido infectado detrás del tímpano, que se abomba y duele.
 health: si
 grupo: Oído externo y medio

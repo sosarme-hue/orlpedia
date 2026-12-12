@@ -2,7 +2,7 @@
 title: Tracheostomy and tracheostomy care
 desc: A tracheostomy creates an opening in the windpipe so a person can breathe without using the mouth and larynx. Indications, surgical and percutaneous techniques, tubes, daily care, suctioning, speech and swallowing, decannulation, complications and what to do in an emergency.
 img: tratam-traqueotomia-y-cuidados-de-
-img_alt: Schematic illustration of a tracheostomy tube in place in the neck
+img_alt: Illustration of a tracheostomy tube placed in the windpipe
 img_pie: The tracheostomy tube keeps open the opening between the windpipe and the outside.
 health: si
 grupo: Throat, voice and airway

@@ -2,7 +2,7 @@
 title: Parálisis facial aguda
 desc: Una cara que se tuerce de golpe obliga a descartar primero un ictus. Si la parálisis afecta también a la frente suele ser periférica (de Bell, herpes zóster, otitis, traumatismo). Qué hacer ya, por qué importan las primeras 72 horas y cómo proteger el ojo.
 img: urgenc-paralisis-facial-aguda
-img_alt: Ilustración del recorrido del nervio facial desde el tronco cerebral hasta los músculos de la cara
+img_alt: Retrato de sir Charles Bell, cirujano y anatomista escocés
 img_pie: El nervio facial recorre un canal óseo estrecho dentro del hueso temporal antes de llegar a los músculos de la expresión.
 health: si
 grupo: Urgencias ORL

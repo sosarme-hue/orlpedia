@@ -2,7 +2,7 @@
 title: Sialadenitis y parotiditis
 desc: La inflamación de las glándulas salivales puede ser vírica (paperas), bacteriana, por cálculos, autoinmune o recurrente en la infancia. Cómo distinguirlas, qué pruebas se piden, cuándo hacen falta antibióticos y el papel de la vacuna triple vírica.
 img: enferm-sialadenitis-y-parotiditis
-img_alt: Ilustración de una cara con la región de la parótida hinchada delante de la oreja
+img_alt: Lámina histórica del Gray: disección de las glándulas salivales del lado derecho
 img_pie: La parótida inflamada levanta el lóbulo de la oreja y borra el ángulo de la mandíbula.
 health: si
 grupo: Cabeza y cuello

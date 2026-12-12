@@ -2,7 +2,7 @@
 title: Barotrauma ótico
 desc: Lesión del oído por un cambio brusco de presión que la trompa de Eustaquio no consigue igualar, típica al aterrizar en avión, al bucear o en la cámara hiperbárica. Suele afectar al oído medio y curar sola, pero el barotrauma del oído interno es una urgencia. Prevención, tratamiento y vuelta al buceo.
 img: enferm-barotrauma-otico
-img_alt: Esquema del oído con el tímpano retraído por una diferencia de presión entre el oído medio y el exterior
+img_alt: Médica militar realizando una maniobra de Valsalva a un compañero
 img_pie: Cuando la presión exterior aumenta y la trompa no se abre, el tímpano se hunde hacia el oído medio y puede sangrar o romperse.
 health: si
 grupo: Oído externo y medio
@@ -78,7 +78,7 @@ En el buceo, el vértigo y la hipoacusia tras una inmersión pueden deberse a un
 - **Acúfenos** intensos de aparición brusca.
 - **Vértigo**, náuseas, vómitos, inestabilidad, a veces desencadenados por la tos, el esfuerzo o los ruidos fuertes; ver [mareo y vértigo](../../sintomas/mareo-y-vertigo/).
 
-**Señales de alarma**: la **pérdida brusca de audición**, el **vértigo** o los **acúfenos intensos** tras un vuelo o una inmersión no son un simple «oído taponado» y deben valorarse **en horas o un día** (ver [sordera súbita](../../urgencias/sordera-subita-urgencia-auditiva/)). Si tras bucear aparecen **debilidad, hormigueos, dolor en las articulaciones, dificultad para respirar, confusión o dolor torácico**, llama al **112**.
+**Señales de alarma**: la **pérdida brusca de audición**, el **vértigo** o los **acúfenos intensos** tras un vuelo o una inmersión no son un simple «oído taponado» y deben valorarse **hoy mismo** (ver [sordera súbita](../../urgencias/sordera-subita-urgencia-auditiva/)). Si tras bucear aparecen **debilidad, hormigueos, dolor en las articulaciones, dificultad para respirar, confusión o dolor torácico**, llama al **112**.
 
 ## Diagnóstico
 

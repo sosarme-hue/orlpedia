@@ -2,7 +2,7 @@
 title: Acoustic and perceptual voice analysis
 desc: How an abnormal voice is measured: expert listening with the GRBAS and CAPE-V scales, acoustic analysis with a microphone and software (CPP, AVQI, jitter, shimmer), maximum phonation time and questionnaires such as the VHI. What it is for, how it is done and what it cannot tell you.
 img: prueba-analisis-acustico-y-percept
-img_alt: Person speaking into a microphone while a screen shows a spectrogram of their voice
+img_alt: Spectrogram of a man's voice saying a phrase
 img_pie: Voice analysis combines expert listening, microphone recordings and questionnaires completed by the patient.
 health: si
 grupo: Nose, throat and neck

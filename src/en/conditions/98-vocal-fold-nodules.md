@@ -2,7 +2,7 @@
 title: Vocal fold nodules
 desc: Small, symmetrical, benign thickenings on both vocal folds caused by voice overuse or misuse. They are the most common benign lesion in children and in teachers and singers. Why they appear, how they are diagnosed and why speech and language therapy, not surgery, is the main treatment.
 img: enferm-nodulos-de-cuerdas-vocales
-img_alt: Illustration of two vocal folds with small symmetrical swellings on their free edge
+img_alt: Endoscopic view of the vocal folds
 img_pie: Nodules appear on both vocal folds, facing each other, at the point where the folds strike hardest during speech.
 health: si
 grupo: Larynx and voice

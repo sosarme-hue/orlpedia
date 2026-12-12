@@ -2,7 +2,7 @@
 title: Lengua de signos, comunidad sorda y accesibilidad
 desc: Las lenguas de signos son lenguas naturales completas, reconocidas en España por la Ley 27/2007. Qué es la comunidad sorda, por qué importa el acceso temprano a una lengua, cómo convive la lengua de signos con audífonos e implantes y qué ayudas técnicas y derechos hacen accesible la sanidad.
 img: audiol-lengua-de-signos-comunidad-
-img_alt: Dos personas conversando en lengua de signos
+img_alt: Fotografía en blanco y negro de una mano haciendo un gesto
 img_pie: Las lenguas de signos tienen gramática propia y permiten expresar cualquier idea.
 health: si
 grupo: Audición y rehabilitación auditiva
@@ -97,7 +97,7 @@ El médico, el pediatra y la enfermera de familia pueden detectar necesidades de
 |---|---|---|
 | Bebé que no pasa el cribado auditivo | ORL infantil y programa de cribado | Preferente: diagnóstico antes de los 3 meses e intervención antes de los 6 |
 | Niño con hipoacusia confirmada | ORL, audiología, logopedia, atención temprana; asociaciones de familias | Preferente |
-| Pérdida brusca de audición | ORL | **Urgente, en horas o uno o dos días** |
+| Pérdida brusca de audición | ORL | **Urgente, hoy mismo** |
 | Adulto sordo que necesita intérprete o ayudas técnicas | Servicio de atención al paciente, trabajo social, asociaciones | Según la cita |
 | Pérdida progresiva en un adulto | ORL y audiología; valorar audífonos o implante | Normal |
 | Pérdida auditiva junto a pérdida de visión progresiva | ORL y oftalmología (descartar síndromes como el de Usher) | Preferente |

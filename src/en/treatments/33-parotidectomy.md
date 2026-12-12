@@ -2,7 +2,7 @@
 title: Parotidectomy
 desc: Surgery to remove part or all of the parotid gland, almost always for a tumour. How the facial nerve is protected, types of parotidectomy, results, risks (facial weakness, Frey syndrome), recovery and alternatives.
 img: tratam-parotidectomia
-img_alt: Diagram of the parotid gland in front of the ear with the branches of the facial nerve
+img_alt: 3D medical illustration of the parotid gland, in front of and below the ear
 img_pie: The facial nerve runs through the parotid and divides the gland into a superficial and a deep lobe.
 health: si
 grupo: Head and neck

@@ -2,7 +2,7 @@
 title: Dizziness and vertigo
 desc: Dizziness and vertigo are among the commonest reasons to see a doctor. Most cases have harmless inner-ear causes, such as positional vertigo, but sudden vertigo with neurological symptoms may be a stroke. Types, causes, warning signs, examination and what helps.
 img: sintom-mareo-y-vertigo
-img_alt: Illustration of a person who feels the surroundings spinning
+img_alt: 3D illustration of the spinning sensation of vertigo
 img_pie: Vertigo is a false sense of movement; it almost always has a harmless cause.
 health: si
 grupo: Ear and balance

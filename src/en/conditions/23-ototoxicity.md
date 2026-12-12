@@ -2,7 +2,7 @@
 title: Ototoxicity
 desc: Some medicines and chemicals can damage the inner ear and cause hearing loss, tinnitus or loss of balance, sometimes permanently. Cisplatin, aminoglycosides and others: who is most at risk, how hearing is monitored during treatment and what can be done to prevent it.
 img: enferm-ototoxicidad
-img_alt: Medicine packs next to a diagram of the inner ear
+img_alt: Micrograph of staircase-shaped stereocilia of a frog inner ear hair cell
 img_pie: Some essential medicines can affect the ear; monitoring hearing allows damage to be detected in time.
 health: si
 grupo: Hearing and tinnitus
@@ -14,7 +14,7 @@ rel: farmacos/farmacos-ototoxicos, enfermedades/hipoacusia-neurosensorial, enfer
 - **How common it is:** It depends on the drug: studies report hearing loss in around half or more of children treated with cisplatin, depending on dose and definition. About 1 in 500 people of European ancestry carries the mitochondrial variant m.1555A>G, which means a single dose of an aminoglycoside can cause profound deafness.
 - **Symptoms or how it is found:** Ringing, hearing less well (first in very high pitches, which the person does not notice), unsteadiness in the dark and oscillopsia (the surroundings "bounce" when walking). It is detected with serial audiograms that include high frequencies and with otoacoustic emissions.
 - **Treatment and follow-up:** Prevention is key: use the drug only when needed, adjust the dose, monitor hearing before, during and after treatment and, in children receiving cisplatin, consider sodium thiosulfate. If damage occurs, hearing aids, cochlear implants or vestibular rehabilitation.
-- **When to get help:** If you are receiving an ototoxic drug and notice ringing, poorer hearing or dizziness, tell your medical team **before the next dose**; do not stop it yourself. A sudden hearing loss should be assessed within hours or a day or two.
+- **When to get help:** If you are receiving an ototoxic drug and notice ringing, poorer hearing or dizziness, tell your medical team **before the next dose**; do not stop it yourself. A sudden hearing loss should be assessed today.
 
 ## What it is
 
@@ -135,7 +135,7 @@ When ototoxicity appears, **the decision to change or reduce the drug lies with 
 
 | Situation | Referral |
 |---|---|
-| Sudden hearing loss during or after a treatment | **Urgent**: ENT within hours or a day or two |
+| Sudden hearing loss during or after a treatment | **Urgent**: ENT within 24 hours |
 | New tinnitus or hearing loss during ototoxic treatment | Inform the prescribing team **before the next dose**; audiometry soon |
 | Unsteadiness with oscillopsia after aminoglycosides | Soon: ENT or neuro-otology, and vestibular rehabilitation |
 | Child cancer survivor treated with cisplatin | Scheduled audiological follow-up according to their unit's protocol |
@@ -157,7 +157,7 @@ When ototoxicity appears, **the decision to change or reduce the drug lies with 
 - Bilateral vestibular damage improves partly with compensation and rehabilitation, but usually leaves unsteadiness in the dark.
 - The effects of salicylates, loop diuretics and macrolides usually disappear on stopping.
 
-**Warning signs**: tell your medical team the same day if during a treatment you notice poorer hearing, new ringing or dizziness when walking. Seek help within hours or a day or two if the loss is sudden. Go to A&E immediately if dizziness comes with difficulty speaking, double vision or weakness.
+**Warning signs**: tell your medical team the same day if during a treatment you notice poorer hearing, new ringing or dizziness when walking. Seek help today if the loss is sudden. Go to A&E immediately if dizziness comes with difficulty speaking, double vision or weakness.
 
 ## Myths and facts
 

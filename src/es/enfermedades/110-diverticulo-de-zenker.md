@@ -2,7 +2,7 @@
 title: Divertículo de Zenker
 desc: El divertículo de Zenker es una bolsa que se forma en la pared posterior de la faringe, justo encima del esófago, donde se acumula comida. Causa disfagia, regurgitación de alimentos sin digerir, mal aliento y riesgo de aspiración en personas mayores. Causas, diagnóstico con esofagograma y tratamiento endoscópico o abierto.
 img: enferm-diverticulo-de-zenker
-img_alt: Ilustración de perfil del cuello con una bolsa que sale de la pared posterior de la faringe por encima del esófago
+img_alt: Radiografía lateral con contraste de un divertículo de Zenker
 img_pie: El divertículo de Zenker nace en una zona débil de la pared faríngea, por encima del músculo cricofaríngeo.
 health: si
 grupo: Deglución y vía aérea

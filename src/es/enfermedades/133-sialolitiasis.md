@@ -2,7 +2,7 @@
 title: Sialolitiasis
 desc: Los cálculos salivales taponan el conducto de una glándula salival, casi siempre la submandibular, y la hinchan al comer. Causas, ecografía, sialendoscopia, cirugía conservadora de la glándula y cuándo derivar.
 img: enferm-sialolitiasis
-img_alt: Ilustración de la glándula submandibular con un cálculo en su conducto
+img_alt: Varios cálculos salivales extraídos, de distintos tamaños
 img_pie: La mayoría de los cálculos salivales se forman en la glándula submandibular y su conducto.
 health: si
 grupo: Cabeza y cuello

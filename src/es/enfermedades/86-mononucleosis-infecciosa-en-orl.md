@@ -2,7 +2,7 @@
 title: Mononucleosis infecciosa en ORL
 desc: La «enfermedad del beso», causada casi siempre por el virus de Epstein-Barr, da anginas intensas, ganglios grandes y cansancio. Cómo se distingue de la amigdalitis estreptocócica, qué pruebas sirven, por qué no dar amoxicilina, riesgo de obstrucción de la vía aérea y del bazo.
 img: enferm-mononucleosis-infecciosa-en
-img_alt: Ilustración de una garganta con amígdalas grandes y exudado blanquecino y ganglios del cuello aumentados
+img_alt: Garganta con faringitis exudativa en una persona con mononucleosis
 img_pie: En la mononucleosis las amígdalas pueden aumentar mucho de tamaño y cubrirse de una membrana blanquecina.
 health: si
 grupo: Faringe, amígdalas y boca

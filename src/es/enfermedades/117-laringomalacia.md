@@ -2,7 +2,7 @@
 title: Laringomalacia
 desc: La causa más frecuente de estridor en el lactante: la laringe por encima de las cuerdas vocales es blanda y se colapsa al inspirar. Casi siempre mejora sola antes de los 18-24 meses; una minoría necesita supraglotoplastia. Signos de alarma, diagnóstico y tratamiento.
 img: enferm-laringomalacia
-img_alt: Ilustración esquemática de la laringe de un lactante vista desde arriba
+img_alt: Ilustración de la laringomalacia con rótulos en español
 img_pie: En la laringomalacia los tejidos situados por encima de las cuerdas vocales se pliegan hacia dentro al inspirar.
 health: si
 grupo: ORL infantil

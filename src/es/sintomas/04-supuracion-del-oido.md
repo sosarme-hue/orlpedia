@@ -2,7 +2,7 @@
 title: Supuración del oído
 desc: La supuración del oído (otorrea) es la salida de líquido, moco o pus por el conducto auditivo. Suele deberse a una otitis externa o a una otitis media que perfora el tímpano, pero si se repite, huele mal o es líquido claro tras un golpe necesita estudio. Causas y cuándo consultar.
 img: sintom-supuracion-del-oido
-img_alt: Ilustración del conducto auditivo con secreción
+img_alt: Vista otoscópica de un tímpano con otitis media aguda
 img_pie: La otorrea es un síntoma: su aspecto y su contexto orientan la causa.
 health: si
 grupo: Oído y equilibrio

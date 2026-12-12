@@ -2,7 +2,7 @@
 title: Vértigo agudo: cuándo es un ictus
 desc: La mayoría de los vértigos agudos son del oído interno, pero algunos son un ictus del cerebelo o del tronco cerebral que se confunde fácilmente con una neuritis. Qué signos lo delatan, qué es el protocolo HINTS, por qué la TC puede ser normal y cuándo llamar al 112.
 img: urgenc-vertigo-agudo-cuando-es-un-
-img_alt: Esquema del oído interno, el tronco cerebral y el cerebelo, que controlan el equilibrio
+img_alt: Ilustración médica de un ictus en el cerebro
 img_pie: El equilibrio depende del oído interno y de sus conexiones con el tronco cerebral y el cerebelo, que se nutren de la circulación posterior.
 health: si
 grupo: Urgencias ORL

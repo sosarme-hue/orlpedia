@@ -2,7 +2,7 @@
 title: Post-viral smell loss
 desc: A cold, flu or COVID-19 can damage the smell nerve cells and leave a loss lasting weeks, months or years. Why it happens, how common it is, how it is measured, what to expect from recovery, smell training and when to see a doctor.
 img: enferm-perdida-de-olfato-tras-infe
-img_alt: Illustration of the roof of the nose showing the olfactory epithelium and olfactory bulb
+img_alt: Illustration of a coronavirus showing its surface spikes
 img_pie: The smell nerve cells sit in the roof of the nose and can be damaged after a viral infection.
 health: si
 grupo: Smell, bleeding and trauma
@@ -199,6 +199,6 @@ Questions about recovery are answered in [will I get my sense of smell back?](..
 12. Reden J, Mueller A, Mueller C, et al. Recovery of olfactory function following closed head injury or infections of the upper respiratory tract. *Arch Otolaryngol Head Neck Surg*. 2006;132:265-9.
 13. Yan CH, Jang SS, Lin HC, et al. Use of platelet-rich plasma for COVID-19-related olfactory loss: a randomized controlled trial. *Int Forum Allergy Rhinol*. 2023;13(6):989-97.
 14. Boscolo-Rizzo P, et al. Olfactory and gustatory function 3 years after mild COVID-19: a cohort psychophysical study. *JAMA Otolaryngol Head Neck Surg*. 2024;150(1):79-81.
-15. [ENT UK: patient information](https://www.entuk.org/).
+15. ENT UK: patient information (website: [entuk.org](https://www.entuk.org/)).
 
 *Sources reviewed in December 2026.*

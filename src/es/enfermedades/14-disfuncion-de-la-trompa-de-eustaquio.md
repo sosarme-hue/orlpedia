@@ -2,7 +2,7 @@
 title: Disfunción de la trompa de Eustaquio
 desc: Cuando la trompa de Eustaquio no se abre bien, el oído medio no se ventila: sensación de oído taponado, presión, chasquidos y a veces dolor con los cambios de altitud. Suele ser pasajera tras un resfriado. Tipos, diagnóstico, maniobras, fármacos, dilatación con balón y cuándo derivar.
 img: enferm-disfuncion-de-la-trompa-de-
-img_alt: Esquema de la trompa de Eustaquio que une el oído medio con la nasofaringe
+img_alt: Reconstrucción tridimensional de la trompa de Eustaquio
 img_pie: La trompa de Eustaquio iguala la presión del oído medio con la del exterior cada vez que tragamos o bostezamos.
 health: si
 grupo: Oído externo y medio
@@ -152,7 +152,7 @@ El médico de familia y el pediatra ven la mayoría de las DTE. En la consulta s
 
 | Situación | Derivación |
 |---|---|
-| Pérdida de audición **brusca** o con tímpano normal, vértigo intenso, parálisis facial | **Urgente, en horas o un día** |
+| Pérdida de audición **brusca** o con tímpano normal, vértigo intenso, parálisis facial | **Urgente, hoy mismo** |
 | Adulto con **otitis serosa unilateral** sin causa clara, sobre todo con obstrucción nasal, epistaxis o bulto cervical | **Preferente, para endoscopia nasofaríngea** (descartar cáncer de nasofaringe) |
 | Síntomas que persisten más de 3 meses pese al tratamiento, retracción timpánica, bolsa de retracción | Normal o preferente a ORL |
 | Niño con derrame persistente más de 3 meses, hipoacusia o retraso del lenguaje | ORL infantil y valoración audiológica |

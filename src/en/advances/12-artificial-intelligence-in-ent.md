@@ -2,7 +2,7 @@
 title: Artificial intelligence in ENT
 desc: Artificial intelligence already analyses images of the eardrum and larynx, helps plan radiotherapy, tunes hearing aids and scores sleep studies. What it has shown, what is approved, its risks and why it does not replace a clinical examination.
 img: noveda-inteligencia-artificial-en-
-img_alt: Abstract illustration of a neural network over the profile of a head
+img_alt: Printed circuit board from an electronic device
 img_pie: Artificial intelligence learns patterns from thousands of examples, but its results must be validated in real patients.
 health: si
 grupo: Recent advances

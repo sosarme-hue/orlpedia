@@ -2,7 +2,7 @@
 title: Pure-tone audiometry
 desc: The reference test for measuring how well each ear hears: it finds the faintest sound heard at each frequency by air and bone conduction. How to prepare, how it is done, how to read an audiogram, WHO grades of hearing loss, typical patterns and limits.
 img: prueba-audiometria-tonal-liminar
-img_alt: Person wearing headphones inside a soundproof booth during a hearing test
+img_alt: Audiologist carrying out a hearing test on a man with hearing loss
 img_pie: In pure-tone audiometry you press a button or raise your hand each time you hear a beep.
 health: si
 grupo: Examination and audiology

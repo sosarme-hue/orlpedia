@@ -2,7 +2,7 @@
 title: Telangiectasia hemorrágica hereditaria
 desc: La telangiectasia hemorrágica hereditaria (enfermedad de Rendu-Osler-Weber) es una enfermedad genética de los vasos que causa epistaxis repetidas, manchas rojas en piel y mucosas y malformaciones en pulmón, hígado y cerebro. Diagnóstico, genes, cribado, tratamiento y seguimiento.
 img: enferm-telangiectasia-hemorragica-
-img_alt: Ilustración de pequeñas dilataciones vasculares rojas en los labios, la lengua y la mucosa nasal
+img_alt: Labios con múltiples telangiectasias, pequeñas manchas vasculares rojas
 img_pie: Las telangiectasias son pequeñas dilataciones de los vasos que sangran con facilidad, sobre todo en la nariz.
 health: si
 grupo: Olfato, sangrado y traumatismos

@@ -2,7 +2,7 @@
 title: Exostosis y osteomas del conducto auditivo
 desc: Crecimientos óseos benignos del conducto auditivo externo. Las exostosis, el «oído del surfista», se deben al agua fría repetida; los osteomas son únicos y raros. Cuándo dan problemas, cómo se diagnostican, cuándo operar y cómo prevenirlas.
 img: enferm-exostosis-y-osteomas-del-co
-img_alt: Esquema del conducto auditivo externo con abultamientos óseos que lo estrechan
+img_alt: Exostosis del conducto auditivo externo, conocida como oído del surfista
 img_pie: Las exostosis estrechan el conducto auditivo y favorecen que se retengan agua, cera y restos de piel.
 health: si
 grupo: Oído externo y medio

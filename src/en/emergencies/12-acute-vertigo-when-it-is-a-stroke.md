@@ -2,7 +2,7 @@
 title: Acute vertigo: when it is a stroke
 desc: Most acute vertigo comes from the inner ear, but some is a stroke of the cerebellum or brainstem that is easily mistaken for vestibular neuritis. Which signs give it away, what the HINTS examination is, why CT can be normal and when to call the emergency services.
 img: urgenc-vertigo-agudo-cuando-es-un-
-img_alt: Diagram of the inner ear, brainstem and cerebellum, which control balance
+img_alt: Medical illustration of a stroke in the brain
 img_pie: Balance depends on the inner ear and its connections with the brainstem and cerebellum, which are supplied by the posterior circulation.
 health: si
 grupo: ENT emergencies

@@ -2,7 +2,7 @@
 title: La voz profesional: docentes, cantantes y locutores
 desc: Quién usa la voz como herramienta de trabajo, por qué docentes, cantantes, actores, locutores y teleoperadores tienen más trastornos de la voz, cómo se previenen, cuándo hace falta laringoscopia, qué aporta la logopedia y qué reconoce la ley española como enfermedad profesional.
 img: audiol-la-voz-profesional-docentes
-img_alt: Persona hablando ante un micrófono en un aula o estudio
+img_alt: Micrófono de estudio sobre su soporte
 img_pie: Para muchas profesiones la voz es la principal herramienta de trabajo y merece los mismos cuidados que cualquier otra.
 health: si
 grupo: Voz, habla y logopedia

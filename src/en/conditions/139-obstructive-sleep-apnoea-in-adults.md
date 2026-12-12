@@ -2,7 +2,7 @@
 title: Obstructive sleep apnoea in adults
 desc: In obstructive sleep apnoea the throat closes again and again during the night, oxygen falls and sleep is broken up. It is thought to affect almost a billion people worldwide and most do not know it. Symptoms, sleep studies, CPAP, oral devices, surgery, hypoglossal nerve stimulation and new drugs.
 img: enferm-apnea-obstructiva-del-sueno
-img_alt: Illustration of the upper airway closing during sleep
+img_alt: Diagram of upper airway obstruction during sleep
 img_pie: In obstructive sleep apnoea the pharynx repeatedly collapses while the person is asleep.
 health: si
 grupo: Sleep and breathing

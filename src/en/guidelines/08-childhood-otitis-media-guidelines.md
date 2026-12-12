@@ -2,7 +2,7 @@
 title: Childhood otitis media guidelines
 desc: What the AAP (2013), the AAO-HNS (otitis media with effusion 2016 and tubes 2022), NICE and the Spanish consensus say about acute otitis media, glue ear and recurrent otitis in children: diagnosis, when to give antibiotics, watchful waiting, grommets and referral.
 img: guias-guias-de-otitis-media-en-la-
-img_alt: Clinician examining a child's ear with an otoscope
+img_alt: Diagram of the ear with outer, middle and inner ear in colour
 img_pie: Diagnosing acute otitis media requires a bulging or discharging eardrum, not just a red one.
 health: si
 grupo: Guidelines and societies

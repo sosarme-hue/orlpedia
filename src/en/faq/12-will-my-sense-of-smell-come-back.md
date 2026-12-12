@@ -2,7 +2,7 @@
 title: Will my sense of smell come back?
 desc: It depends on the cause. After a cold or COVID-19 most people recover within weeks or months, although some take years; with nasal polyps it usually improves with treatment; after a head injury or with age it is harder. What helps: smell training and treating the cause.
 img: pregun-recuperare-el-olfato
-img_alt: Person smelling a bottle of essential oil during smell training
+img_alt: Lavender fields in flower in England
 img_pie: Smell training with several odours, twice a day for months, is the best-supported treatment for post-viral smell loss.
 health: si
 grupo: Frequently asked questions

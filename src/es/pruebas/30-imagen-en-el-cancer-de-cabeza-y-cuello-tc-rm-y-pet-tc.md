@@ -2,7 +2,7 @@
 title: Imagen en el cáncer de cabeza y cuello: TC, RM y PET-TC
 desc: Cómo se usan la TC, la RM, la PET-TC y la ecografía para diagnosticar, estadificar (TNM) y vigilar el cáncer de boca, faringe y laringe. Qué aporta cada prueba, cómo se preparan, qué significan sus resultados y por qué una PET-TC a las 12 semanas puede evitar una cirugía del cuello.
 img: prueba-imagen-en-el-cancer-de-cabe
-img_alt: Equipo de tomografía en una sala de radiología
+img_alt: Imagen de PET-TC con metástasis en un ganglio linfático cervical
 img_pie: La imagen sirve para saber hasta dónde llega un tumor de cabeza y cuello y para planificar su tratamiento.
 health: si
 grupo: Imagen

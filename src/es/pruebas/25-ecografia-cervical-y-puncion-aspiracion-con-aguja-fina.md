@@ -2,7 +2,7 @@
 title: Ecografía cervical y punción aspiración con aguja fina (PAAF)
 desc: La ecografía del cuello y la punción con aguja fina son las pruebas básicas para estudiar un bulto cervical, un nódulo tiroideo o una glándula salival. Para qué sirven, cómo se hacen, qué se siente, cómo se leen los sistemas Bethesda y Milán y cuáles son sus límites.
 img: prueba-ecografia-cervical-y-puncio
-img_alt: Sonda de ecografía apoyada sobre el lado del cuello de una persona tumbada
+img_alt: Manos de un médico realizando una biopsia con aguja
 img_pie: La ecografía cervical usa ultrasonidos, no radiación, y permite guiar la punción con aguja fina en tiempo real.
 health: si
 grupo: Nariz, garganta y cuello

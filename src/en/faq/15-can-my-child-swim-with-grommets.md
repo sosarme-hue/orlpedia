@@ -2,7 +2,7 @@
 title: Can my child swim with grommets?
 desc: Yes. Current guidelines do not recommend banning swimming or routinely using earplugs in children with grommets (ventilation tubes): the benefit of earplugs is very small. Sensible precautions, situations where it is worth protecting the ear, and what to do if it discharges.
 img: pregun-puede-mi-hijo-nadar-con-dre
-img_alt: Child swimming in a pool wearing a swimming cap
+img_alt: Swimming pool in a back garden
 img_pie: Most children with grommets can bathe and swim at the surface without special protection.
 health: si
 grupo: Frequently asked questions

@@ -2,7 +2,7 @@
 title: Grommets (ventilation tubes)
 desc: Grommets are tiny tubes placed in the eardrum to ventilate the middle ear in persistent glue ear with hearing loss and in some recurrent ear infections. Indications under AAO-HNS 2022 and NICE NG233 (2023), how they are inserted, real benefits, risks, swimming and alternatives.
 img: tratam-tubos-de-ventilacion
-img_alt: Illustration of a ventilation tube in the eardrum
+img_alt: Grommet (tympanostomy tube) next to a coffee bean for scale
 img_pie: A grommet connects the middle ear with the outside while the Eustachian tube matures.
 health: si
 grupo: Ear

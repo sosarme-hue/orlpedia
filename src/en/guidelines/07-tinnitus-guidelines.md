@@ -2,7 +2,7 @@
 title: Tinnitus guidelines
 desc: What the AAO-HNS guideline (2014), NICE NG155 (2020) and the multidisciplinary European guideline (2019) recommend for tinnitus: assessment, audiometry, when to image, cognitive behavioural therapy, hearing aids, sound therapy, drugs that do not work and referral criteria.
 img: guias-guias-de-acufenos
-img_alt: Person sitting with eyes closed and hands over the ears
+img_alt: Analogue laboratory oscilloscope with its screen and controls
 img_pie: Tinnitus is common; guidelines focus on reducing distress and treating any associated hearing loss.
 health: si
 grupo: Guidelines and societies

@@ -2,7 +2,7 @@
 title: Ear, nose and throat in older people
 desc: With age, hearing, balance, smell, voice and swallowing change. What is normal and what is not, how these changes affect falls, memory and nutrition, which medicines play a part, what happens in primary care and when to refer.
 img: oido-n-el-oido-la-nariz-y-la-garga
-img_alt: Illustration of an older person with icons for the ear, nose, voice and swallowing
+img_alt: Older couple walking arm in arm along a road
 img_pie: Hearing, balance, smell, speaking and swallowing well are key to ageing independently.
 health: si
 grupo: Health and prevention

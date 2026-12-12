@@ -2,7 +2,7 @@
 title: EPOS 2020: rhinosinusitis and nasal polyps
 desc: Practical summary of the European position paper EPOS 2020 and its 2023 EPOS/EUFOREA update: definitions of acute and chronic rhinosinusitis, the new endotype-based classification, disease control, stepwise treatment, surgery, criteria for biologics and when to refer.
 img: guias-epos-2020-rinosinusitis-y-po
-img_alt: Diagram of the paranasal sinuses seen from the front of the face
+img_alt: Front-view diagram of the face with the paranasal sinuses coloured
 img_pie: Rhinosinusitis is inflammation of the lining of the nose and paranasal sinuses.
 health: si
 grupo: Guidelines and societies

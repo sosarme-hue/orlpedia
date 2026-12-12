@@ -2,7 +2,7 @@
 title: Hyperparathyroidism and parathyroid surgery
 desc: In primary hyperparathyroidism one or more parathyroid glands make too much PTH and calcium rises; it is usually found on a routine blood test. Diagnosis, locating the adenoma, criteria for surgery, minimally invasive parathyroidectomy and alternatives.
 img: enferm-hiperparatiroidismo-y-cirug
-img_alt: Illustration of the four parathyroid glands behind the thyroid, one of them enlarged
+img_alt: Historical Gray's Anatomy plate: the parathyroid glands
 img_pie: The parathyroid glands, the size of a grain of rice, lie behind the thyroid gland.
 health: si
 grupo: Head and neck

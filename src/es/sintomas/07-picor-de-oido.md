@@ -2,7 +2,7 @@
 title: Picor de oído
 desc: El picor de oído suele deberse a piel seca o con eccema, a hongos, a una otitis externa que empieza o al hábito de rascarse con bastoncillos. Casi nunca es grave, pero conviene consultar si hay dolor, supuración o sangrado. Causas, alarma y cuidados.
 img: sintom-picor-de-oido
-img_alt: Ilustración de una oreja con el conducto auditivo enrojecido
+img_alt: Una oreja humana aislada sobre fondo blanco
 img_pie: El picor del conducto auditivo es frecuente y casi siempre benigno.
 health: si
 grupo: Oído y equilibrio

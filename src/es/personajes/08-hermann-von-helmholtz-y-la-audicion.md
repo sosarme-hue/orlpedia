@@ -7,6 +7,7 @@ campo: Fisiología, física, acústica
 aporte: Propuso la teoría de la resonancia y el análisis de frecuencias en la cóclea
 premio: —
 img: person-hermann-von-helmholtz-y-la-
+img_alt: Retrato pintado de Hermann von Helmholtz, obra de Ludwig Knaus
 grupo: Personajes
 rel: oido-nariz-y-garganta/como-oimos-del-sonido-al-cerebro, personajes/alfonso-corti, personajes/georg-von-bekesy, pruebas/audiometria-tonal-liminar, audiologia/implante-coclear-en-adultos
 ---

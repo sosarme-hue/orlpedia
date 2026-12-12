@@ -2,7 +2,7 @@
 title: History of deaf education
 desc: From the monks of Oña and Juan Pablo Bonet's book (1620) to the Abbé de l'Épée's school, the 1880 Milan Congress, the recognition of sign languages and the era of newborn screening and cochlear implants. A history of light and shadow.
 img: histor-historia-de-la-educacion-de
-img_alt: Historical illustration of a classroom with a teacher and deaf pupils
+img_alt: Portrait of Abbé Charles-Michel de l'Épée
 img_pie: For centuries, deaf education has swung between spoken language and sign language.
 grupo: History of ENT
 rel: personajes/pedro-ponce-de-leon, audiologia/lengua-de-signos-comunidad-sorda-y-accesibilidad, personajes/alexander-graham-bell, audiologia/cribado-auditivo-neonatal, historia/historia-del-implante-coclear, audiologia/audicion-en-la-infancia-y-desarrollo-del-lenguaje

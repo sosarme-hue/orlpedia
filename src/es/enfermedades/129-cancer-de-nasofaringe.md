@@ -2,7 +2,7 @@
 title: Cáncer de nasofaringe
 desc: Tumor maligno de la parte más alta de la faringe, detrás de la nariz, muy ligado al virus de Epstein-Barr y frecuente en el sur de China y el Sudeste Asiático. Síntomas (bulto en el cuello, oído taponado de un lado), diagnóstico, TNM, radioterapia, quimioterapia, inmunoterapia y pronóstico.
 img: enferm-cancer-de-nasofaringe
-img_alt: Ilustración de un corte de la cabeza que muestra la nasofaringe, detrás de las fosas nasales
+img_alt: Ilustración esquemática de un carcinoma de nasofaringe
 img_pie: La nasofaringe es un espacio escondido detrás de la nariz, por eso sus tumores crecen sin dar la cara durante meses.
 health: si
 grupo: Cabeza y cuello

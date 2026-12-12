@@ -2,7 +2,7 @@
 title: Autoimmune inner ear disease
 desc: Autoimmune inner ear disease causes sensorineural hearing loss that worsens over weeks or months, almost always in both ears, and responds to steroids. It is rare but treatable if caught early. Causes, associated conditions, diagnosis, treatment and cochlear implants.
 img: enferm-hipoacusia-autoinmune-del-o
-img_alt: Illustration of the inner ear with immune cells around the cochlea
+img_alt: Diagram of a cross-section of the cochlea
 img_pie: In autoimmune inner ear disease the immune system damages the cochlea and, sometimes, the vestibular organs.
 health: si
 grupo: Hearing and tinnitus
@@ -14,7 +14,7 @@ rel: enfermedades/hipoacusia-neurosensorial, enfermedades/hipoacusia-subita, far
 - **How common it is:** It is **rare**: it is estimated to account for less than 1% of all sensorineural hearing loss. It is more common in women aged 20 to 50, although in some series the sex ratio is similar.
 - **Symptoms or how it is found:** Hearing getting steadily worse in one ear and then the other, often with tinnitus, a feeling of fullness and, in about half of cases, unsteadiness or vertigo. It is confirmed by **serial audiograms** showing deterioration and by the **response to steroids**; no blood test diagnoses it.
 - **Treatment and follow-up:** High-dose **corticosteroids** as early as possible; if the disease relapses or becomes steroid-dependent, steroid-sparing immunosuppressants with rheumatology support. Hearing aids and, if the loss becomes severe or profound, a **cochlear implant**, with good results.
-- **When to get help:** See a doctor **within a few days** if your hearing is getting progressively worse over weeks, and **within hours or a day or two** if the loss is sudden. Seek help immediately for vertigo with neurological symptoms, or hearing loss with a painful red eye or loss of vision.
+- **When to get help:** See a doctor **within a few days** if your hearing is getting progressively worse over weeks, and **today** if the loss is sudden. Seek help immediately for vertigo with neurological symptoms, or hearing loss with a painful red eye or loss of vision.
 
 ## What it is
 
@@ -130,7 +130,7 @@ The GP is often the first to hear "my hearing is getting worse, week by week". T
 
 | Situation | Referral |
 |---|---|
-| Sudden loss (under 72 hours) in one ear | **Urgent (same day or within 24-48 hours)** |
+| Sudden loss (under 72 hours) in one ear | **Urgent (today)** |
 | Loss worsening over weeks, in one or both ears | **Soon**, within days, to ENT |
 | Hearing loss with a painful red eye or loss of vision | **Urgent**: ENT and ophthalmology (suspected Cogan syndrome) |
 | Hearing loss with crusting sinusitis, haemoptysis or kidney involvement | **Urgent**: suspected vasculitis |
@@ -147,7 +147,7 @@ There is no known way to prevent AIED. It is possible, however, to **prevent irr
 
 AIED usually follows a **chronic, relapsing course**. With early treatment many patients stabilise or recover some hearing, but a proportion progress to severe or profound loss in one or both ears. Follow-up includes frequent audiograms at first (weekly or monthly during treatment) and then every few months, monitoring of medication side effects and coordination with rheumatology. A cochlear implant offers an effective way forward for those who reach profound deafness.
 
-**Warning signs**: seek help **immediately** if hearing loss comes with **vertigo and difficulty speaking, double vision or weakness**, or with a **very painful red eye or loss of vision**. See a doctor **within hours or a day or two** if you lose hearing suddenly or if it clearly worsens while your steroid dose is being reduced.
+**Warning signs**: seek help **immediately** if hearing loss comes with **vertigo and difficulty speaking, double vision or weakness**, or with a **very painful red eye or loss of vision**. See a doctor **today** if you lose hearing suddenly or if it clearly worsens while your steroid dose is being reduced.
 
 ## Myths and facts
 

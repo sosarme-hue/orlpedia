@@ -2,7 +2,7 @@
 title: Fungal sinusitis
 desc: Sinus diseases caused by fungi: from the benign fungal ball and allergic fungal rhinosinusitis to acute invasive fungal sinusitis, a serious emergency in people with weakened immunity or uncontrolled diabetes. Types, diagnosis and treatment.
 img: enferm-sinusitis-fungica
-img_alt: Illustration of a paranasal sinus filled with fungal material
+img_alt: Micrograph of the conidiophore of the fungus Aspergillus fumigatus
 img_pie: Fungi can fill a sinus without invading it or, in people with weakened immunity, invade the tissues.
 health: si
 grupo: Paranasal sinuses

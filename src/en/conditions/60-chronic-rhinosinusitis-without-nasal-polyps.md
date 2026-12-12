@@ -2,7 +2,7 @@
 title: Chronic rhinosinusitis without nasal polyps
 desc: Chronic rhinosinusitis without nasal polyps is inflammation of the nose and sinuses lasting 12 weeks or more, with blockage, discharge, facial pressure and loss of smell, but no visible polyps. Diagnosis with endoscopy and CT, rinses, steroid sprays, macrolides and endoscopic sinus surgery.
 img: enferm-rinosinusitis-cronica-sin-p
-img_alt: Illustration of the paranasal sinuses with thickened lining
+img_alt: Sinus image with frontal sinusitis marked
 img_pie: In chronic rhinosinusitis without nasal polyps the sinus lining stays thickened and inflamed for months without forming polyps.
 health: si
 grupo: Paranasal sinuses

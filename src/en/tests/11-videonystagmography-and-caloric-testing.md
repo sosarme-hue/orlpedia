@@ -112,7 +112,7 @@ GPs do not perform VNG, but they do decide **who should be referred** to neuro-o
 | Situation | Action |
 |---|---|
 | Acute vertigo with neurological signs or inability to walk | **A&E or 112 in Europe, 999 in the UK, or your local emergency number**, not a planned test |
-| Vertigo with sudden hearing loss | ENT within hours or a few days |
+| Vertigo with sudden hearing loss | ENT within 24 hours |
 | Recurrent vertigo attacks with hearing symptoms | Soon to ENT (Ménière's work-up, audiometry, vestibular tests) |
 | Persistent unsteadiness after neuritis, or chronic dizziness without a clear cause | Routine ENT or neuro-otology; consider [vestibular rehabilitation](../../audiologia/rehabilitacion-vestibular/) |
 | Unsteadiness worse in the dark after ototoxic treatment | Soon to ENT (suspected bilateral vestibulopathy) |

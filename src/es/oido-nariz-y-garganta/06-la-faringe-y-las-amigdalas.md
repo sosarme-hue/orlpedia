@@ -2,7 +2,7 @@
 title: La faringe y las amígdalas
 desc: La faringe es el tubo muscular que comparten el aire y los alimentos, desde detrás de la nariz hasta la entrada del esófago; en ella están las amígdalas y las vegetaciones, parte del anillo de Waldeyer. Anatomía, funciones, cambios con la edad, exploración y problemas más frecuentes.
 img: oido-n-la-faringe-y-las-amigdalas
-img_alt: Ilustración de un corte lateral de la cabeza con la rinofaringe, la orofaringe, la hipofaringe y las amígdalas
+img_alt: Lámina histórica del Gray: corte sagital de la nariz, la boca, la faringe y la laringe
 img_pie: La faringe se divide en tres pisos: rinofaringe, orofaringe e hipofaringe.
 health: si
 grupo: Cómo funcionan

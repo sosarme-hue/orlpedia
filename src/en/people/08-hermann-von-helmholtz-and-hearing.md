@@ -7,6 +7,7 @@ campo: Physiology, physics, acoustics
 aporte: Proposed the resonance theory and frequency analysis in the cochlea
 premio: —
 img: person-hermann-von-helmholtz-y-la-
+img_alt: Painted portrait of Hermann von Helmholtz by Ludwig Knaus
 grupo: People
 rel: oido-nariz-y-garganta/como-oimos-del-sonido-al-cerebro, personajes/alfonso-corti, personajes/georg-von-bekesy, pruebas/audiometria-tonal-liminar, audiologia/implante-coclear-en-adultos
 ---

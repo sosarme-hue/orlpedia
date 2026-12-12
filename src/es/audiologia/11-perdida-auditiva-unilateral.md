@@ -2,7 +2,7 @@
 title: Pérdida auditiva unilateral
 desc: Oír con un solo oído no es «oír a medias»: dificulta localizar los sonidos y entender en ruido, cansa y, en los niños, puede afectar al lenguaje y a la escuela. Causas, signos de alarma, estudio y opciones (CROS, conducción ósea e implante coclear) con su eficacia.
 img: audiol-perdida-auditiva-unilateral
-img_alt: Ilustración de una cabeza con ondas sonoras que llegan solo a uno de los dos oídos
+img_alt: Hombre hablando por el móvil junto al agua
 img_pie: Con un solo oído útil, la cabeza hace de pantalla para los sonidos que llegan por el lado sordo.
 health: si
 grupo: Audición y rehabilitación auditiva

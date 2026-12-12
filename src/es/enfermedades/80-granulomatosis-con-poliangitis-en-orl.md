@@ -2,7 +2,7 @@
 title: Granulomatosis con poliangitis en ORL
 desc: Vasculitis autoinmune que en la mayoría de los casos empieza por la nariz, los senos o el oído: costras y sangrado nasal, perforación del tabique, nariz en silla de montar, otitis serosa, sordera y estenosis subglótica. Diagnóstico con ANCA y biopsia, y tratamiento con rituximab y corticoides.
 img: enferm-granulomatosis-con-poliangi
-img_alt: Ilustración de las fosas nasales con costras en la mucosa y una perforación del tabique
+img_alt: Microfotografía de una biopsia pulmonar con granulomatosis con poliangitis, tinción H&E
 img_pie: La granulomatosis con poliangitis afecta con frecuencia a la nariz, los senos paranasales, el oído y la laringe.
 health: si
 grupo: Rinología avanzada y base del cráneo
@@ -161,7 +161,7 @@ El médico de familia puede ser el primero en ver una GPA disfrazada de «sinusi
 | Situación | Derivación |
 |---|---|
 | Dificultad respiratoria o estridor, tos con sangre, orina oscura o muy escasa, pérdida brusca de visión | **Urgencias de inmediato (112)** |
-| Pérdida brusca de audición | **ORL en 24-72 horas** (véase [sordera súbita](../../urgencias/sordera-subita-urgencia-auditiva/)) |
+| Pérdida brusca de audición | **ORL en menos de 24 horas** (véase [sordera súbita](../../urgencias/sordera-subita-urgencia-auditiva/)) |
 | Síntomas nasales u óticos con síntomas generales y sangre en la orina o función renal alterada | **Urgente** (mismo día o pocos días) a nefrología, reumatología o medicina interna |
 | Costras y sangrado nasal persistentes o perforación septal sin causa clara | **Preferente** a ORL |
 | Otitis serosa unilateral persistente en un adulto | **Preferente** a ORL (descartar también tumores de la rinofaringe) |

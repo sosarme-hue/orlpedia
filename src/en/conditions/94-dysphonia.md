@@ -2,7 +2,7 @@
 title: Dysphonia
 desc: Dysphonia is any voice disorder (hoarseness, a weak, rough or tiring voice). Almost a third of people have it at some point. Causes, when the larynx needs to be examined, voice therapy, surgery and why hoarseness lasting more than 3-4 weeks should not wait.
 img: enferm-disfonia
-img_alt: Illustration of the larynx with the vocal folds seen from above
+img_alt: Historical Gray's Anatomy plate: laryngoscopic view of the interior of the larynx
 img_pie: The voice is produced by vibration of the vocal folds; any change in their edge or movement alters the voice.
 health: si
 grupo: Larynx and voice

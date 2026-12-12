@@ -2,7 +2,7 @@
 title: Cáncer de cabeza y cuello de origen desconocido
 desc: Metástasis de un carcinoma en los ganglios del cuello sin que se encuentre el tumor de origen tras un estudio completo. Cada vez más casos se deben al VPH y nacen en amígdalas o base de lengua. Cómo se estudia (PAAF, p16, PET-TC, amigdalectomía y cirugía transoral), cómo se trata y pronóstico.
 img: enferm-cancer-de-cabeza-y-cuello-d
-img_alt: Ilustración del cuello con un ganglio aumentado de tamaño bajo el ángulo de la mandíbula
+img_alt: Imagen de PET-TC con metástasis en un ganglio linfático cervical
 img_pie: En el cáncer de origen desconocido el primer y único signo es un ganglio en el cuello.
 health: si
 grupo: Cabeza y cuello

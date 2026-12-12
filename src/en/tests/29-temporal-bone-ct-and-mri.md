@@ -2,7 +2,7 @@
 title: Temporal bone CT and MRI
 desc: High-resolution CT shows the bone of the ear (ossicles, cochlea, mastoid) and MRI shows the nerves, the membranous labyrinth and cholesteatoma. What each is for, how they are done, what the findings mean and when they are not needed.
 img: prueba-tc-y-rm-del-hueso-temporal
-img_alt: Magnetic resonance imaging scanner in a radiology room
+img_alt: Historical Gray's Anatomy plate: outer surface of the left temporal bone
 img_pie: Temporal bone CT and MRI complement each other: one shows the bone, the other the soft tissues and nerves.
 health: si
 grupo: Imaging

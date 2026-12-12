@@ -2,7 +2,7 @@
 title: Quimioterapia e inmunoterapia en cabeza y cuello
 desc: Cisplatino, cetuximab, pembrolizumab, nivolumab y otros fármacos contra el cáncer de cabeza y cuello: cuándo se combinan con la radioterapia o la cirugía, qué aportan en la enfermedad recurrente o metastásica, efectos adversos y cuidados.
 img: tratam-quimioterapia-e-inmunoterap
-img_alt: Sala de hospital de día oncológico con un sistema de infusión intravenosa
+img_alt: Modelo molecular de bolas del cisplatino
 img_pie: La mayoría de los tratamientos sistémicos del cáncer de cabeza y cuello se administran por vía intravenosa en el hospital de día.
 health: si
 grupo: Cabeza y cuello

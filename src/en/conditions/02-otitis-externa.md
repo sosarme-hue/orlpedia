@@ -2,7 +2,7 @@
 title: Otitis externa
 desc: Otitis externa is inflammation, almost always infective, of the skin of the ear canal: "swimmer's ear". It causes pain when the ear is touched, itching and discharge. It is treated with cleaning and ear drops, without oral antibiotics in most cases.
 img: enferm-otitis-externa
-img_alt: Illustration of an inflamed external ear canal
+img_alt: Otoscopic view of an ear canal with otitis externa
 img_pie: In otitis externa the canal skin swells, reddens and hurts when the ear is moved.
 health: si
 grupo: Outer and middle ear

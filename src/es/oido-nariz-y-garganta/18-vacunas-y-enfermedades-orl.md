@@ -2,7 +2,7 @@
 title: Vacunas y enfermedades ORL
 desc: Las vacunas han hecho casi desaparecer la epiglotitis, la sordera por rubéola y muchas meningitis que dejaban sordos, y reducen otitis, papilomas laríngeos y cánceres de orofaringe. Qué protege cada vacuna, cuánto, y qué no protegen.
 img: oido-n-vacunas-y-enfermedades-orl
-img_alt: Ilustración de una vacuna junto a un esquema del oído, la nariz y la garganta
+img_alt: Componentes de un kit de vacunación: vial de vacuna, diluyente y aguja bifurcada
 img_pie: Varias vacunas del calendario protegen el oído, la garganta y la vía respiratoria alta.
 health: si
 grupo: Salud y prevención
@@ -88,7 +88,7 @@ El virus varicela-zóster puede reactivarse en el ganglio geniculado y causar el
 
 ## Vacunas y oído: lo que no es cierto
 
-- **«Las vacunas causan sordera súbita.»** Tras la vacunación frente a la COVID-19, un análisis del sistema de farmacovigilancia de EE. UU. no encontró más [hipoacusia súbita](../../enfermedades/hipoacusia-subita/) de la esperada (Formeister y colaboradores, 2022), y una gran cohorte israelí halló como mucho un exceso muy pequeño en términos absolutos (Yanir y colaboradores, 2022); el beneficio de vacunarse supera con mucho ese posible riesgo. Cualquier sordera brusca, vacunada o no la persona, debe valorarse en horas o pocos días.
+- **«Las vacunas causan sordera súbita.»** Tras la vacunación frente a la COVID-19, un análisis del sistema de farmacovigilancia de EE. UU. no encontró más [hipoacusia súbita](../../enfermedades/hipoacusia-subita/) de la esperada (Formeister y colaboradores, 2022), y una gran cohorte israelí halló como mucho un exceso muy pequeño en términos absolutos (Yanir y colaboradores, 2022); el beneficio de vacunarse supera con mucho ese posible riesgo. Cualquier sordera brusca, vacunada o no la persona, debe valorarse hoy mismo.
 - **«La vacuna del VPH es solo para chicas.»** Falso: protege también a los varones frente al cáncer de orofaringe, ano y pene, y reduce la circulación del virus.
 - **«Si mi hijo está vacunado contra el neumococo, ya no tendrá otitis.»** Falso: la vacuna reduce las formas graves y parte de las otitis, pero los catarros y otras bacterias siguen causándolas.
 - **«Pasar el sarampión o las paperas fortalece las defensas.»** Falso: sus complicaciones (sordera, encefalitis, neumonía) son mucho más graves que los efectos de la vacuna.
@@ -101,7 +101,7 @@ La consulta de **enfermería pediátrica y de adultos** es el centro de la vacun
 |---|---|
 | Niño con otitis de repetición | Revisar que tenga la vacuna neumocócica y la antigripal; valorar factores de riesgo (guardería, tabaco en casa); derivar a ORL según criterios |
 | Adulto o niño candidato a implante coclear | Completar la pauta neumocócica antes de la cirugía, coordinada con el equipo de implantes |
-| Sordera súbita unilateral en adolescente o adulto joven con parotiditis | Valoración en horas o pocos días por ORL; notificar el caso a salud pública |
+| Sordera súbita unilateral en adolescente o adulto joven con parotiditis | Valoración hoy mismo por ORL; notificar el caso a salud pública |
 | Meningitis bacteriana reciente | Audiometría urgente y valoración preferente para implante si hay sordera profunda |
 | Niño no vacunado con fiebre, babeo y estridor | No explorar la garganta con depresor; **112** y traslado acompañado |
 | Embarazo | Ofrecer tos ferina, gripe y las demás vacunas recomendadas en el calendario vigente |

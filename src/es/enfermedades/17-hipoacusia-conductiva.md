@@ -2,7 +2,7 @@
 title: Hipoacusia conductiva
 desc: La hipoacusia conductiva aparece cuando el sonido no llega bien al oído interno por un problema en el conducto, el tímpano o los huesecillos. Es la pérdida auditiva que más a menudo tiene arreglo: causas, diapasones, audiometría, timpanometría, cirugía y audífonos.
 img: enferm-hipoacusia-conductiva
-img_alt: Esquema del oído externo y medio con el recorrido del sonido hasta la cóclea
+img_alt: Ilustración médica de la anatomía del oído medio
 img_pie: En la hipoacusia conductiva el oído interno funciona, pero el sonido se frena antes de llegar a él.
 health: si
 grupo: Audición y acúfenos
@@ -14,7 +14,7 @@ rel: pruebas/audiometria-tonal-liminar, pruebas/pruebas-con-diapason-rinne-y-web
 - **Cuánto afecta:** Es muy frecuente en la infancia por la otitis media con derrame, que padecen en algún momento hasta el 80 % de los niños antes de los 10 años (NICE, 2008), y en adultos por el tapón de cerumen, la otitis media crónica y la otosclerosis. La OMS estima que más de 1.500 millones de personas tienen algún grado de pérdida auditiva (2021-2026).
 - **Síntomas o cómo se detecta:** Oír amortiguado, sensación de oído taponado, a veces dolor, supuración o acúfeno grave. Se confirma con otoscopia, pruebas con diapasón, audiometría con vía aérea y ósea y timpanometría.
 - **Tratamiento y seguimiento:** Depende de la causa: extraer el cerumen, esperar a que se resuelva el derrame, tubos de ventilación, timpanoplastia, estapedotomía, audífonos o implantes de conducción ósea. Muchas veces la audición se recupera por completo.
-- **Cuándo consultar o ir a urgencias:** Consulta si la pérdida dura más de unas semanas, se repite o se acompaña de supuración maloliente. Ve en horas o en uno o dos días si la pérdida es brusca (puede ser una sordera súbita neurosensorial, aunque parezca un tapón) o aparece tras un golpe, con hinchazón detrás de la oreja, parálisis facial o vértigo intenso.
+- **Cuándo consultar o ir a urgencias:** Consulta si la pérdida dura más de unas semanas, se repite o se acompaña de supuración maloliente. Ve hoy mismo si la pérdida es brusca (puede ser una sordera súbita neurosensorial, aunque parezca un tapón) o aparece tras un golpe, con hinchazón detrás de la oreja, parálisis facial o vértigo intenso.
 
 ## Qué es
 
@@ -149,7 +149,7 @@ El pronóstico es en general **bueno**. El tapón y la mayoría de los derrames 
 
 ## Mitos y realidades
 
-- **«Si se oye mal, será cera.»** No siempre: una pérdida brusca con oído limpio puede ser una sordera súbita que necesita tratamiento en días.
+- **«Si se oye mal, será cera.»** No siempre: una pérdida brusca con oído limpio puede ser una sordera súbita que necesita valoración médica hoy.
 - **«Los bastoncillos limpian el oído.»** Empujan el cerumen hacia dentro, irritan la piel y pueden perforar el tímpano.
 - **«Las velas de oído sacan la cera.»** No extraen nada y causan quemaduras y tapones de cera de vela.
 - **«Si el niño tiene líquido en el oído hay que dar antibiótico.»** La otitis con derrame no se trata con antibióticos; casi siempre se resuelve sola.

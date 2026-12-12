@@ -2,7 +2,7 @@
 title: Cirugía de cornetes
 desc: Técnicas para reducir los cornetes inferiores cuando tapan la nariz pese al tratamiento médico: radiofrecuencia, turbinoplastia con microdesbridador, resección submucosa, lateralización y otras. Indicaciones, eficacia, riesgos, la nariz vacía y alternativas.
 img: tratam-cirugia-de-cornetes
-img_alt: Esquema de la pared lateral de la nariz con los cornetes inferior, medio y superior
+img_alt: Lámina histórica del Gray: interior de la nariz con estructuras rotuladas
 img_pie: La cirugía de cornetes reduce su volumen conservando la mucosa que humedece y calienta el aire.
 health: si
 grupo: Nariz y senos

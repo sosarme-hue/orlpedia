@@ -7,6 +7,7 @@ campo: Laryngology, peroral endoscopy, bronchoesophagology
 aporte: Made airway and oesophageal endoscopy safe and standardised tracheotomy
 premio: —
 img: person-chevalier-jackson
+img_alt: Medallion bearing the likeness of Chevalier Jackson
 grupo: People
 rel: personajes/gustav-killian, urgencias/atragantamiento-y-cuerpo-extrano-en-la-via-aerea, enfermedades/cuerpo-extrano-faringeo-y-esofagico, tratamientos/traqueotomia-y-cuidados-de-la-traqueostomia, historia/historia-de-la-traqueotomia, urgencias/pila-de-boton-y-imanes-en-ninos
 ---

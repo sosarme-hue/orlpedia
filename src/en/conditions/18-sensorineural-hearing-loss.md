@@ -2,7 +2,7 @@
 title: Sensorineural hearing loss
 desc: Sensorineural hearing loss is caused by damage to the cochlea or the hearing nerve. It is the most common type of hearing loss and is usually permanent, but it can be rehabilitated very well with hearing aids or cochlear implants. Causes, tests, when an MRI is needed and treatment.
 img: enferm-hipoacusia-neurosensorial
-img_alt: Illustration of the cochlea with its hair cells and the auditory nerve
+img_alt: Diagram of the organ of Corti in the cochlea
 img_pie: In sensorineural hearing loss the damage lies in the hair cells of the cochlea or in the auditory nerve pathway.
 health: si
 grupo: Hearing and tinnitus
@@ -14,7 +14,7 @@ rel: pruebas/audiometria-tonal-liminar, audiologia/audifonos-tipos-y-adaptacion,
 - **How common it is:** It is the most common type of hearing loss. The WHO estimates that around 430 million people have disabling hearing loss (2026), most of it sensorineural, and projects about 2.5 billion people with some degree of loss by 2050.
 - **Symptoms or how it is found:** Trouble following conversations, needing the volume up, tinnitus, discomfort with loud sounds. It is confirmed with pure-tone and speech audiometry; asymmetrical or one-sided loss requires an MRI to rule out retrocochlear causes.
 - **Treatment and follow-up:** Most cases cannot be cured but can be rehabilitated: hearing aids, cochlear implants, assistive listening devices, lipreading and communication tactics. Sudden hearing loss and some autoimmune or infectious causes do have urgent medical treatment.
-- **When to get help:** See your GP if you notice your hearing getting worse, gradually or in one ear. Get seen within hours or a day or two if the loss is sudden; go to A&E or call 112 in Europe, 999 in the UK, or your local emergency number at once if it comes with vertigo and slurred speech, double vision, weakness or a severe headache.
+- **When to get help:** See your GP if you notice your hearing getting worse, gradually or in one ear. Get seen today if the loss is sudden; go to A&E or call 112 in Europe, 999 in the UK, or your local emergency number at once if it comes with vertigo and slurred speech, double vision, weakness or a severe headache.
 
 ## What it is
 
@@ -102,7 +102,7 @@ See [grades of hearing loss](../../audiologia/grados-de-perdida-auditiva/).
 | Noise | Notch at 3-6 kHz, bilateral | Occupational or leisure exposure |
 | Ménière's disease | One-sided, low frequencies, fluctuating | Vertigo attacks lasting hours, aural fullness |
 | Vestibular schwannoma | One-sided, poor discrimination | One-sided tinnitus, unsteadiness |
-| Sudden hearing loss | One-sided, within 72 h | **Urgent**: treat within days |
+| Sudden hearing loss | One-sided, within 72 h | **Urgent**: medical assessment today |
 | Autoimmune | Bilateral, progressing over weeks or months | Sometimes an associated systemic disease |
 | Ototoxicity | Bilateral, high frequencies | Aminoglycosides, cisplatin |
 | Conductive or mixed loss | Air-bone gap | Abnormal otoscopy or tympanogram |

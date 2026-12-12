@@ -2,7 +2,7 @@
 title: Tympanometry and acoustic reflexes
 desc: The objective test that measures how the eardrum moves when air pressure changes and whether the stapedius muscle contracts to loud sounds. What it is for, how it is done, Jerger tympanogram types, normal values, reflexes and limits.
 img: prueba-timpanometria-y-reflejo-est
-img_alt: Soft probe placed at the entrance of the ear canal, connected to a tympanometer
+img_alt: Patient undergoing tympanometry in a hospital
 img_pie: In tympanometry a soft probe seals the ear canal and changes the air pressure for a few seconds.
 health: si
 grupo: Examination and audiology
@@ -120,7 +120,7 @@ Many GP surgeries and paediatric clinics do not have a tympanometer; where they 
 | Child with bilateral type B tympanograms and suspected hearing loss or language delay | Active observation for about 3 months (most effusions clear on their own) and referral to ENT or audiology for hearing tests; sooner if there is speech delay, school difficulties or extra risk (Down syndrome, cleft palate) |
 | Persistent unilateral type B in an adult | Soon (urgent-routine) ENT referral: the postnasal space must be examined to exclude an obstructing cause such as [nasopharyngeal cancer](../../enfermedades/cancer-de-nasofaringe/) |
 | Conductive loss with a normal eardrum and tympanogram | Routine ENT referral (possible otosclerosis or other ossicular cause) |
-| Sudden hearing loss with a normal tympanogram | **Urgent referral** (within hours or 1-2 days): it may be [sudden sensorineural hearing loss](../../enfermedades/hipoacusia-subita/) |
+| Sudden hearing loss with a normal tympanogram | **Urgent referral** (today): it may be [sudden sensorineural hearing loss](../../enfermedades/hipoacusia-subita/) |
 | Isolated type C without symptoms | None; repeat only if symptoms persist |
 
 **Important**: a normal tympanogram does **not** exclude inner ear hearing loss. With any sudden loss of hearing in one ear, seek help within hours or, at most, a day or two, even if "the ear looks fine".

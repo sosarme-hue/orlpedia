@@ -2,7 +2,7 @@
 title: Pain relief after ENT surgery
 desc: How pain is controlled after tonsillectomy and nose, ear or thyroid surgery: paracetamol, ibuprofen and other anti-inflammatories, metamizole, steroids, opioids (and why codeine and tramadol are not used in children), bleeding risk, regular dosing and practical advice.
 img: farmac-analgesia-tras-la-cirugia-o
-img_alt: Person resting at home after throat surgery
+img_alt: Skeletal formula of the paracetamol molecule
 img_pie: Pain after ENT surgery is best controlled with painkillers taken at regular times, plenty of fluids and a gradual return to normal food.
 health: si
 grupo: Medicines in ENT

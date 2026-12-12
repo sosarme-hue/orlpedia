@@ -2,7 +2,7 @@
 title: Hearing and cognitive decline
 desc: Hearing loss in mid and later life is the modifiable risk factor for dementia with the greatest weight according to the Lancet Commission. What is known about the link, possible mechanisms, what the ACHIEVE trial showed, what hearing aids and implants offer and what to do in practice.
 img: audiol-audicion-y-deterioro-cognit
-img_alt: Older person wearing a hearing aid talking with their family around a table
+img_alt: Illustration comparing a healthy brain with a brain affected by Alzheimer's disease
 img_pie: Hearing well helps people stay connected; treating hearing loss is a health measure at any age.
 health: si
 grupo: Hearing and hearing rehabilitation

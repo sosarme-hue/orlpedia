@@ -2,7 +2,7 @@
 title: Rhinitis medicamentosa
 desc: Rhinitis medicamentosa is rebound nasal congestion caused by using decongestant sprays (oxymetazoline, xylometazoline) for more than 5-7 days: the more you use them, the more blocked the nose becomes. Why it happens, how to stop the spray without suffering and which treatments help.
 img: enferm-rinitis-medicamentosa
-img_alt: Illustration of a nasal spray next to a nose with swollen turbinates
+img_alt: Nasal turbinates with reddened, inflamed mucosa
 img_pie: Continued use of nasal decongestants causes rebound blockage that makes people keep using them.
 health: si
 grupo: Rhinitis and nasal obstruction

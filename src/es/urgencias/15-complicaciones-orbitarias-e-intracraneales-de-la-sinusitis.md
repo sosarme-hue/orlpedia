@@ -2,7 +2,7 @@
 title: Complicaciones orbitarias e intracraneales de la sinusitis
 desc: Muy pocas sinusitis se complican, pero cuando la infección pasa al ojo o al cerebro puede costar la visión o la vida. Hinchazón del párpado con sinusitis, ojo saltón, visión doble, dolor de cabeza intenso o rigidez de nuca: qué hacer ya, la clasificación de Chandler y cómo se tratan.
 img: urgenc-complicaciones-orbitarias-e
-img_alt: Ilustración de los senos paranasales y su relación con la órbita y el cerebro
+img_alt: TC con sinusitis maxilar izquierda y celulitis facial y orbitaria
 img_pie: El seno etmoidal está separado de la órbita por una lámina ósea muy fina, y el seno frontal linda con el cerebro.
 health: si
 grupo: Urgencias ORL

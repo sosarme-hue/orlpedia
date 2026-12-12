@@ -2,7 +2,7 @@
 title: Mucocele de los senos paranasales
 desc: El mucocele es un quiste de moco que llena un seno paranasal cuyo drenaje se ha cerrado y que crece despacio hasta adelgazar el hueso y empujar el ojo o el cerebro. Suele ser frontal o etmoidal; se diagnostica con TC y RM y se trata con cirugía endoscópica.
 img: enferm-mucocele-de-los-senos-paran
-img_alt: Ilustración esquemática de un seno frontal ocupado por una lesión quística que desplaza el ojo
+img_alt: Lámina histórica del Gray: corte coronal de las fosas nasales y los senos
 img_pie: El mucocele crece lentamente dentro del seno y puede remodelar sus paredes óseas.
 health: si
 grupo: Senos paranasales

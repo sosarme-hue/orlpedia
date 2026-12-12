@@ -1,5 +1,5 @@
 ---
-title: Pérdida súbita de audición: por qué son horas, no semanas
+title: Pérdida súbita de audición: por qué hay que consultar hoy
 desc: Despertarse oyendo menos por un oído parece un tapón o un catarro, y muchas personas esperan días a ver si se pasa. Pero una sordera brusca de oído interno es una urgencia: el tratamiento funciona mejor cuanto antes empieza. Cómo reconocerla, qué hacer y qué no.
 health: si
 ---
@@ -36,7 +36,7 @@ El tratamiento, la dosis y la vía los decide el profesional según cada caso: a
 
 ## Lo que no se debe hacer
 
-- **No esperar «a ver si se pasa»** más allá de 24-48 horas si el oído sigue taponado sin una causa evidente.
+- **No esperar «a ver si se pasa»** si el oído se ha quedado taponado de golpe sin una causa evidente: pide valoración médica hoy.
 - **No ponerse gotas ni hacer lavados** por iniciativa propia pensando que es cera: si el tímpano está perforado o la causa es otra, no ayudan y retrasan la consulta.
 - **No tomar antibióticos** «por si es una otitis» sin que nadie haya mirado el oído.
 - No aceptar sin más tratamientos sin pruebas que los respalden: la guía de la AAO-HNS desaconseja usar de forma rutinaria antivirales, vasodilatadores o antioxidantes.
@@ -53,7 +53,7 @@ No todo el mundo recupera la audición. Quien se queda con una [pérdida auditiv
 
 ## En resumen
 
-Si un día te despiertas oyendo menos por un oído y no hay una causa evidente (no tienes catarro, no has tenido dolor ni supuración, no te notas cera), **pide que te miren el oído ese mismo día o al siguiente** en tu centro de salud o en urgencias. Explica que la pérdida ha sido brusca y si tienes pitidos o mareo. Con una otoscopia y un diapasón ya se puede orientar, y si se sospecha una sordera neurosensorial, el otorrinolaringólogo debe valorarte con una audiometría lo antes posible. Son horas, no semanas. La ficha de [guías de hipoacusia súbita](../../guias/guias-de-hipoacusia-subita/) recoge qué recomienda cada sociedad.
+Si un día te despiertas oyendo menos por un oído y no hay una causa evidente (no tienes catarro, no has tenido dolor ni supuración, no te notas cera), **pide valoración médica hoy** en tu centro de salud o en urgencias. Explica que la pérdida ha sido brusca y si tienes pitidos o mareo. Con una otoscopia y un diapasón ya se puede orientar, y si se sospecha una sordera neurosensorial, el otorrinolaringólogo debe valorarte con una audiometría lo antes posible. Si pierdes audición de forma repentina, consulta hoy: la sospecha de hipoacusia neurosensorial súbita requiere atención urgente. La ficha de [guías de hipoacusia súbita](../../guias/guias-de-hipoacusia-subita/) recoge qué recomienda cada sociedad.
 
 ## Fuentes
 

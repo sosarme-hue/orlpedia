@@ -2,7 +2,7 @@
 title: Guías de apnea obstructiva del sueño
 desc: Qué dicen las guías vigentes sobre la apnea obstructiva del sueño en adultos y niños: consenso español de 2022, AASM, NICE NG202, ERS, AAP y AAO-HNS. Diagnóstico, gravedad, CPAP, avance mandibular, cirugía, fármacos, conducción y derivación.
 img: guias-guias-de-apnea-obstructiva-d
-img_alt: Persona durmiendo con una mascarilla de presión positiva
+img_alt: Esfera de un despertador negro de cuerda
 img_pie: Las guías coinciden en que el tratamiento de la apnea del sueño se adapta a la gravedad, los síntomas y las preferencias de cada persona.
 health: si
 grupo: Guías y sociedades

@@ -13,7 +13,7 @@ rel: oido-nariz-y-garganta/como-oimos-del-sonido-al-cerebro, oido-nariz-y-gargan
 - **Qué es:** El oído es un órgano alojado en el hueso temporal. El **oído externo** (pabellón y conducto) recoge el sonido; el **oído medio** (tímpano, tres huesecillos y una cavidad con aire) lo transmite y amplifica; el **oído interno** (cóclea y vestíbulo) lo convierte en impulsos nerviosos e informa al cerebro de los movimientos de la cabeza.
 - **Por qué importa:** Cada pieza explica un grupo de problemas: el tapón y la otitis externa están en el conducto; la otitis media y la otosclerosis, en el oído medio; la presbiacusia, la sordera súbita y muchos vértigos, en el oído interno. La OMS calcula que más de 1.500 millones de personas viven con algún grado de pérdida auditiva (World Report on Hearing, 2021).
 - **Qué recomiendan las guías:** No introducir objetos en el conducto (AAO-HNS, guía de cerumen 2017), proteger el oído del ruido (OMS, Make Listening Safe), cribado auditivo a todos los recién nacidos (CODEPEH; JCIH 2019) y revisar la audición de los adultos mayores.
-- **Cuándo consultar:** Ante dolor, supuración, pérdida de audición, pitidos persistentes o vértigo. La **pérdida brusca de audición en un oído** se valora en horas o uno o dos días: no se espera.
+- **Cuándo consultar:** Ante dolor, supuración, pérdida de audición, pitidos persistentes o vértigo. La **pérdida brusca de audición en un oído** se valora hoy mismo: no se espera.
 
 ## El oído de un vistazo
 

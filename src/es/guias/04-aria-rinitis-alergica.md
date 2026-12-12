@@ -2,7 +2,7 @@
 title: ARIA: rinitis alérgica
 desc: Resumen práctico de la iniciativa ARIA (Allergic Rhinitis and its Impact on Asthma): clasificación de la rinitis alérgica, control con escala visual, tratamiento escalonado con corticoide nasal, antihistamínicos y combinaciones, inmunoterapia, relación con el asma, derivación y novedades de ARIA-EAACI 2024-2025.
 img: guias-aria-rinitis-alergica
-img_alt: Persona estornudando en un campo con flores en primavera
+img_alt: Micrografía coloreada de granos de polen de varias plantas comunes
 img_pie: La rinitis alérgica es una de las enfermedades crónicas más frecuentes y se asocia a menudo con asma.
 health: si
 grupo: Guías y sociedades

@@ -2,7 +2,7 @@
 title: NSAID-exacerbated respiratory disease
 desc: Asthma, nasal polyps and respiratory reactions after taking aspirin or other anti-inflammatories: the condition once called Samter's triad. It affects about 7% of people with asthma and 10% of those with polyps. How it is diagnosed, which painkillers are tolerated and how it is treated.
 img: enferm-enfermedad-respiratoria-exa
-img_alt: Illustration of the upper and lower airways next to some tablets
+img_alt: Sample of pure acetylsalicylic acid (aspirin)
 img_pie: In this condition the nose and airways react to aspirin and other anti-inflammatory drugs.
 health: si
 grupo: Paranasal sinuses

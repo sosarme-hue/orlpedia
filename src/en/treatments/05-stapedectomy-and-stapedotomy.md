@@ -2,7 +2,7 @@
 title: Stapedectomy and stapedotomy
 desc: Stapes surgery for otosclerosis replaces the fixed stapes with a tiny prosthesis that carries vibration to the inner ear again. Indications, how it is done, results, risks (including the rare total loss of hearing), aftercare and the hearing aid alternative.
 img: tratam-estapedectomia-y-estapedoto
-img_alt: Operating microscope set up for ear surgery
+img_alt: Intraoperative endoscopic view of a stapedotomy in the stapes footplate
 img_pie: Stapes surgery is performed through the ear canal with a microscope or an endoscope.
 health: si
 grupo: Ear

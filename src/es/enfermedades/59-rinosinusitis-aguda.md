@@ -2,7 +2,7 @@
 title: Rinosinusitis aguda
 desc: La rinosinusitis aguda es la inflamación de la nariz y los senos paranasales durante menos de 12 semanas. Casi siempre es vírica y se cura sola en 7-10 días; los antibióticos solo ayudan en pocos casos. Criterios EPOS y AAO-HNS 2025, tratamiento, complicaciones y cuándo consultar.
 img: enferm-rinosinusitis-aguda
-img_alt: Ilustración de la cara con los senos maxilares y frontales inflamados
+img_alt: Ilustración de los senos paranasales con sinusitis
 img_pie: En la rinosinusitis aguda se inflaman la mucosa de la nariz y la de los senos paranasales, casi siempre tras un resfriado.
 health: si
 grupo: Senos paranasales

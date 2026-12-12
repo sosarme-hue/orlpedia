@@ -2,7 +2,7 @@
 title: Pericondritis del pabellón auricular
 desc: Infección de la capa que nutre el cartílago de la oreja, casi siempre tras un piercing alto, un golpe o una cirugía. La causa sobre todo Pseudomonas. Respeta el lóbulo. Necesita antibiótico adecuado pronto para evitar la oreja deformada.
 img: enferm-pericondritis-del-pabellon-
-img_alt: Ilustración de una oreja enrojecida e hinchada con el lóbulo respetado
+img_alt: Oreja masculina grande y redondeada con la anatomía bien definida
 img_pie: En la pericondritis la oreja se enrojece e hincha, pero el lóbulo, que no tiene cartílago, suele quedar libre.
 health: si
 grupo: Oído externo y medio

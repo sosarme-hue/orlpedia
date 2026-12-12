@@ -2,7 +2,7 @@
 title: Quistes de cuerdas vocales
 desc: Pequeñas bolsas benignas dentro de la cuerda vocal, de moco o de queratina, que rigidizan la mucosa y causan una ronquera persistente que no mejora del todo con descanso. A menudo se confunden con nódulos. Cómo se diagnostican con estroboscopia y por qué suelen necesitar microcirugía.
 img: enferm-quistes-de-cuerdas-vocales
-img_alt: Ilustración de una cuerda vocal con una pequeña bolsa redondeada bajo la mucosa
+img_alt: Imágenes endoscópicas de quistes de cuerdas vocales y cicatrices asociadas
 img_pie: El quiste se sitúa bajo el epitelio de la cuerda vocal y reduce su capacidad de vibrar.
 health: si
 grupo: Laringe y voz

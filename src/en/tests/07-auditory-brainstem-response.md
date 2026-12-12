@@ -111,7 +111,7 @@ GPs and paediatricians do not perform ABR, but they decide when it is needed and
 | Newborn who does not pass screening (OAEs and AABR) | Referral to paediatric audiology for diagnostic ABR **before 3 months** |
 | Infant or young child with suspected hearing loss who cannot cooperate with audiometry | Referral to paediatric audiology or ENT, who will consider [paediatric audiometry](../audiometria-infantil/) and, if that is not enough, ABR |
 | Adult with asymmetric loss or unilateral tinnitus | Soon ENT referral; the usual test will be MRI (ABR if MRI is contraindicated) |
-| Sudden hearing loss in one ear | **Urgent referral**, within hours or 1-2 days (see [sudden sensorineural hearing loss](../../enfermedades/hipoacusia-subita/)) |
+| Sudden hearing loss in one ear | **Urgent referral**, today (see [sudden sensorineural hearing loss](../../enfermedades/hipoacusia-subita/)) |
 
 ## Questions to ask
 

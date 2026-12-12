@@ -2,7 +2,7 @@
 title: Childhood hearing and language development
 desc: How hearing and language are linked in children, milestones by age, warning signs, causes of childhood hearing loss (from glue ear to congenital deafness), how hearing is tested at each age and what support is available.
 img: audiol-audicion-en-la-infancia-y-d
-img_alt: Young girl listening closely to her mother speaking to her
+img_alt: Young girl absorbed in reading an open book
 img_pie: Hearing well in the early years is the foundation for learning to talk, read and relate to others.
 health: si
 grupo: Hearing and hearing rehabilitation

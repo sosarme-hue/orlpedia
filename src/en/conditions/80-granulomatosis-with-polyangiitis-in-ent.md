@@ -2,7 +2,7 @@
 title: Granulomatosis with polyangiitis in ENT
 desc: An autoimmune vasculitis that in most cases starts in the nose, sinuses or ear: nasal crusting and bleeding, septal perforation, saddle nose, glue ear, hearing loss and subglottic stenosis. Diagnosis with ANCA and biopsy, and treatment with rituximab and steroids.
 img: enferm-granulomatosis-con-poliangi
-img_alt: Illustration of the nasal cavity with crusting of the lining and a perforation of the septum
+img_alt: Micrograph of a lung biopsy showing granulomatosis with polyangiitis, H&E stain
 img_pie: Granulomatosis with polyangiitis often affects the nose, paranasal sinuses, ear and larynx.
 health: si
 grupo: Advanced rhinology and skull base
@@ -161,7 +161,7 @@ The GP may be the first to see GPA disguised as "recurrent sinusitis" or "adult 
 | Situation | Referral |
 |---|---|
 | Difficulty breathing or stridor, coughing up blood, dark or very scanty urine, sudden loss of vision | **Emergency care immediately (112/999)** |
-| Sudden loss of hearing | **ENT within 24-72 hours** (see [sudden hearing loss](../../urgencias/sordera-subita-urgencia-auditiva/)) |
+| Sudden loss of hearing | **ENT within 24 hours** (see [sudden hearing loss](../../urgencias/sordera-subita-urgencia-auditiva/)) |
 | Nasal or ear symptoms with systemic symptoms and blood in the urine or abnormal kidney function | **Urgent** (same day or within a few days) to nephrology, rheumatology or general medicine |
 | Persistent nasal crusting and bleeding or septal perforation without a clear cause | **Soon** to ENT |
 | Persistent one-sided glue ear in an adult | **Soon** to ENT (also to rule out nasopharyngeal tumours) |

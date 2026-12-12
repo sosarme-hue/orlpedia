@@ -2,7 +2,7 @@
 title: Pila de botón y imanes en niños
 desc: Una pila de botón atascada en el esófago puede quemarlo en dos horas, y dos imanes tragados pueden perforar el intestino. Qué hacer ya (urgencias inmediatas, miel en mayores de un año si lo indican), qué no hacer, cómo se trata y cómo proteger a los niños en casa.
 img: urgenc-pila-de-boton-y-imanes-en-n
-img_alt: Ilustración de pilas de botón y pequeños imanes junto a un juguete
+img_alt: Pilas de botón de varios tamaños
 img_pie: Las pilas de botón de litio y los imanes de neodimio parecen inofensivos, pero tragados pueden causar lesiones graves en horas.
 health: si
 grupo: Urgencias ORL

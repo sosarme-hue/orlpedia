@@ -2,7 +2,7 @@
 title: Ruido y salud auditiva
 desc: El ruido es la principal causa evitable de pérdida auditiva. Cómo se mide, cómo daña el oído, cuánto tiempo es seguro según el nivel, qué dice la ley sobre el ruido en el trabajo, efectos más allá del oído, protectores y cuándo consultar.
 img: oido-n-ruido-y-salud-auditiva
-img_alt: Ilustración de ondas sonoras que llegan al oído desde distintas fuentes de ruido
+img_alt: Martillo neumático equipado con un silenciador negro
 img_pie: El daño por ruido depende del nivel sonoro y del tiempo de exposición, y se acumula a lo largo de la vida.
 health: si
 grupo: Salud y prevención

@@ -2,7 +2,7 @@
 title: Ear and temporal bone cancer
 desc: Malignant tumours of the outer ear, ear canal, middle ear and temporal bone. Those on the outer ear are common skin cancers; those in the canal are rare and mistaken for chronic otitis. Bloody discharge and pain that will not settle call for a biopsy.
 img: enferm-cancer-de-oido-y-del-hueso-
-img_alt: Schematic illustration of the outer, middle and inner ear within the temporal bone
+img_alt: Lateral view of the skull with the temporal bone highlighted in green
 img_pie: The temporal bone houses the ear canal, middle ear, inner ear and facial nerve, so a tumour here affects very delicate neighbouring structures.
 health: si
 grupo: Paediatric ear, facial nerve and tumours

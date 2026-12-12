@@ -2,7 +2,7 @@
 title: Otoscopy and otomicroscopy
 desc: Looking inside the ear is the basic ENT examination. What the otoscope, the pneumatic otoscope and the microscope show, how the examination is done, which findings point to each condition, how accurate it is and what its limits are.
 img: prueba-otoscopia-y-otomicroscopia
-img_alt: Healthcare professional examining a patient's ear with an otoscope
+img_alt: Otoscope shown with the ear specula it uses
 img_pie: Otoscopy shows the ear canal and the eardrum in a few seconds.
 health: si
 grupo: Examination and audiology
@@ -82,7 +82,7 @@ In acute otitis media, the American Academy of Pediatrics guideline (2013) stres
 - **It depends on experience.** Several studies show only moderate agreement between GPs, paediatricians and ENT surgeons, especially in young children; specialist otomicroscopy is more accurate. In primary care, hands-on training and video otoscopy with shared images improve accuracy.
 - **Video otoscopy and telemedicine.** In studies of children, video otoscopy recorded by trained staff and reviewed remotely by a doctor was as accurate as, or more accurate than, face-to-face GP otoscopy (Lundberg and colleagues, 2017). It is useful in rural areas and in WHO primary ear care programmes.
 - **Artificial intelligence.** A systematic review and meta-analysis (Habib and colleagues, *Clinical Otolaryngology*, 2022) found that algorithms classified otoscopy images as normal or abnormal with an average accuracy of about 91%, but with marked heterogeneity and doubts about whether they work as well on other devices and populations. It does not yet replace clinical judgement (see [artificial intelligence in ENT](../../novedades/inteligencia-artificial-en-orl/)).
-- **It does not measure hearing.** A normal drum does not rule out sensorineural hearing loss, not even [sudden hearing loss](../../enfermedades/hipoacusia-subita/), which is an emergency: a normal drum with abrupt hearing loss needs assessment within hours or a few days, with [tuning fork tests](../pruebas-con-diapason-rinne-y-weber/) and audiometry.
+- **It does not measure hearing.** A normal drum does not rule out sensorineural hearing loss, not even [sudden hearing loss](../../enfermedades/hipoacusia-subita/), which is an emergency: a normal drum with abrupt hearing loss needs assessment today, with [tuning fork tests](../pruebas-con-diapason-rinne-y-weber/) and audiometry.
 - **Obstacles**: wax, narrow or tortuous canals, exostoses, swelling or discharge, and children who will not keep still.
 
 ## What happens in primary care and when to refer
@@ -91,7 +91,7 @@ Otoscopy is an essential tool for GPs, practice nurses and paediatricians. Combi
 
 | Situation after otoscopy | Priority of ENT referral |
 |---|---|
-| Sudden hearing loss with a normal drum | **Urgent, same day or within 24-72 hours** |
+| Sudden hearing loss with a normal drum | **Urgent, today** |
 | Otitis with a pushed-forward pinna or painful swelling behind the ear | **Urgent** (suspected [mastoiditis](../../enfermedades/mastoiditis/)) |
 | Very painful otitis externa in a person with diabetes or immunosuppression, with granulation tissue | **Urgent** (suspected malignant otitis externa) |
 | Suspected cholesteatoma, deep retraction pocket, polyp in the canal | Soon |

@@ -2,7 +2,7 @@
 title: Cervical lymphadenitis
 desc: Cervical lymphadenitis is inflammation of one or more lymph nodes in the neck, nearly always caused by a minor infection of the throat, mouth or skin. Causes in children and adults, when watching is enough, when antibiotics, ultrasound or needle sampling are needed, and which lumps must be checked for cancer.
 img: enferm-linfadenitis-cervical
-img_alt: Illustration of the lymph nodes of the neck with one enlarged node
+img_alt: Micrograph of a lymph node with toxoplasmosis lymphadenopathy, H&E stain
 img_pie: The lymph nodes of the neck filter lymph from the head and react to nearby infections.
 health: si
 grupo: Head and neck

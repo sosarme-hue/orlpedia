@@ -2,7 +2,7 @@
 title: Severe nosebleed
 desc: Most nosebleeds stop with 10-15 minutes of pressure, but some are heavy, come from the back of the nose or will not stop. What to do now, what not to do, when to go to A&E, how bleeding is packed, cauterised or ligated, and what happens if you take anticoagulants.
 img: urgenc-epistaxis-grave
-img_alt: Person sitting leaning forward pinching their nose
+img_alt: Nose clip for keeping the nostrils closed
 img_pie: Sitting leaning forward and pinching the soft part of the nose is the first step in a nosebleed.
 health: si
 grupo: ENT emergencies

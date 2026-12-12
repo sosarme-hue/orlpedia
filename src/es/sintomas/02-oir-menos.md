@@ -2,7 +2,7 @@
 title: Oír menos
 desc: Oír menos (hipoacusia) puede deberse a algo tan sencillo como un tapón de cera o a un daño del oído interno que exige actuar en horas, como la sordera súbita. Tipos, causas por edad, signos de alarma, pruebas y quién te atiende.
 img: sintom-oir-menos
-img_alt: Persona mayor que acerca la mano a la oreja para oír mejor
+img_alt: Una persona sometiéndose a una prueba de audición
 img_pie: La pérdida de audición es muy frecuente y casi siempre tiene solución o tratamiento.
 health: si
 grupo: Oído y equilibrio
@@ -12,7 +12,7 @@ rel: audiologia/grados-de-perdida-auditiva, enfermedades/hipoacusia-neurosensori
 
 - **Qué puede significar:** Oír menos (hipoacusia) indica un problema en el camino del sonido. Puede ser **de transmisión** (conductiva: el sonido no llega bien al oído interno por cera, líquido, perforación u otosclerosis), **neurosensorial** (daño de la cóclea o del nervio auditivo) o **mixta**.
 - **Causas más frecuentes:** El [tapón de cerumen](../../enfermedades/tapon-de-cerumen/) a cualquier edad; la [otitis media con derrame](../../enfermedades/otitis-media-con-derrame/) en los niños; la [presbiacusia](../../enfermedades/presbiacusia/) (pérdida ligada a la edad) y la exposición al ruido en los adultos.
-- **Signos de alarma:** La **pérdida brusca de audición en un oído** (en horas o hasta 3 días) es una urgencia que se valora el mismo día o al día siguiente; también la hipoacusia con vértigo intenso, parálisis facial, dolor y supuración, o la que aparece tras un golpe en la cabeza.
+- **Signos de alarma:** La **pérdida brusca de audición en un oído** (en horas o hasta 3 días) es una urgencia: pide valoración médica hoy mismo; también la hipoacusia con vértigo intenso, parálisis facial, dolor y supuración, o la que aparece tras un golpe en la cabeza.
 - **Quién lo valora:** El médico de familia o el pediatra (otoscopia y diapasones), el otorrinolaringólogo (diagnóstico de la causa y tratamiento médico o quirúrgico) y el audioprotesista o audiólogo (audiometría de adaptación y audífonos).
 
 ## Qué es y cómo describirlo
@@ -68,7 +68,7 @@ La OMS (2021) clasifica la audición según el promedio de umbrales del mejor o�
 
 ### La hipoacusia súbita, una urgencia auditiva
 
-La guía de la Academia Americana de Otorrinolaringología (AAO-HNS, actualización de 2019) define la **hipoacusia neurosensorial súbita** como una pérdida de al menos 30 dB en tres frecuencias consecutivas instaurada en 72 horas o menos. Su incidencia se estima en 5 a 27 casos por 100.000 personas y año. Suele ser unilateral, con acúfeno y sensación de taponamiento, y a menudo se confunde con un tapón o una otitis. Con la otoscopia normal, la **prueba de Weber** que lateraliza al oído sano orienta a pérdida neurosensorial (ver [pruebas con diapasón](../../pruebas/pruebas-con-diapason-rinne-y-weber/)). Como el tratamiento con corticoides es más útil cuanto antes se inicia, se recomienda valoración por ORL en horas o pocos días, no «esperar a ver» (ver [sordera súbita: urgencia auditiva](../../urgencias/sordera-subita-urgencia-auditiva/) y [guías de hipoacusia súbita](../../guias/guias-de-hipoacusia-subita/)). La guía NICE NG98 del Reino Unido (2018, actualizada en 2023) pide derivar de inmediato, para ser visto en 24 horas, la pérdida brusca de los últimos 30 días.
+La guía de la Academia Americana de Otorrinolaringología (AAO-HNS, actualización de 2019) define la **hipoacusia neurosensorial súbita** como una pérdida de al menos 30 dB en tres frecuencias consecutivas instaurada en 72 horas o menos. Su incidencia se estima en 5 a 27 casos por 100.000 personas y año. Suele ser unilateral, con acúfeno y sensación de taponamiento, y a menudo se confunde con un tapón o una otitis. Con la otoscopia normal, la **prueba de Weber** que lateraliza al oído sano orienta a pérdida neurosensorial (ver [pruebas con diapasón](../../pruebas/pruebas-con-diapason-rinne-y-weber/)). Como el tratamiento con corticoides es más útil cuanto antes se inicia, se recomienda valoración por ORL en menos de 24 horas, no «esperar a ver» (ver [sordera súbita: urgencia auditiva](../../urgencias/sordera-subita-urgencia-auditiva/) y [guías de hipoacusia súbita](../../guias/guias-de-hipoacusia-subita/)). La guía NICE NG98 del Reino Unido (2018, actualizada en 2023) pide derivar de inmediato, para ser visto en 24 horas, la pérdida brusca de los últimos 30 días.
 
 ### En los niños
 
@@ -82,7 +82,7 @@ La presbiacusia es la causa más común. No es «cosa de la edad» sin importanc
 
 **Acude a urgencias** o consulta **el mismo día o al día siguiente** si:
 
-- Pierdes audición **de forma brusca** en un oído, en horas o hasta 3 días, aunque no duela.
+- Pierdes audición **de forma brusca** en un oído (en horas o hasta 3 días), aunque no duela: consulta hoy mismo.
 - La pérdida se acompaña de **vértigo intenso, dificultad para hablar, visión doble, debilidad o torpeza** (llama al **112**: puede ser un ictus).
 - Aparece **parálisis facial**, o hinchazón y dolor detrás de la oreja.
 - Sale **líquido claro o sangre por el oído** tras un golpe en la cabeza, o pierdes audición tras una explosión o un buceo.

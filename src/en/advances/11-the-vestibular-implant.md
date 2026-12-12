@@ -2,7 +2,7 @@
 title: The vestibular implant
 desc: A "cochlear implant for balance" that electrically stimulates the nerves of the semicircular canals to restore some vestibular function in people with bilateral vestibulopathy. How it works, what the first trials have shown and why it is still experimental.
 img: noveda-implante-vestibular
-img_alt: Illustration of the inner ear showing the semicircular canals
+img_alt: Prototype otolith vestibular implant and its components
 img_pie: The semicircular canals detect head rotation; the vestibular implant tries to replace that signal when it has been lost.
 health: si
 grupo: Recent advances

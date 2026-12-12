@@ -2,7 +2,7 @@
 title: Allergic rhinitis
 desc: Allergic rhinitis is inflammation of the nasal lining triggered by allergens such as pollen, house dust mites, moulds or animal dander. It causes sneezing, a runny, itchy and blocked nose. It affects roughly one in four or five people and is controlled with nasal steroids, antihistamines and immunotherapy.
 img: enferm-rinitis-alergica
-img_alt: Illustration of a nose with inflamed lining next to pollen grains
+img_alt: Medical illustration of the nose affected by allergic rhinitis
 img_pie: In allergic rhinitis the nasal lining reacts to harmless substances such as pollen or dust mites.
 health: si
 grupo: Rhinitis and nasal obstruction

@@ -2,7 +2,7 @@
 title: Cuerpo extraño en la nariz
 desc: Los niños pequeños se meten en la nariz cuentas, trozos de juguete, comida, papel o pilas. Qué hacer ya, la técnica del «beso de la madre», por qué una pila de botón o dos imanes son una urgencia, qué no hacer y cuándo acudir al otorrinolaringólogo.
 img: urgenc-cuerpo-extrano-en-la-nariz
-img_alt: Madre que tapa con el dedo un orificio nasal de su hijo pequeño
+img_alt: Caja con cuentas de colores variadas
 img_pie: La presión positiva por la boca, con el otro orificio tapado, consigue expulsar muchos cuerpos extraños nasales sin instrumental.
 health: si
 grupo: Urgencias ORL

@@ -2,7 +2,7 @@
 title: Otomicosis
 desc: La otomicosis es una infección del conducto auditivo por hongos, sobre todo Aspergillus y Candida. Da picor intenso, taponamiento y restos blancos o negros. Suele aparecer tras gotas antibióticas, humedad o audífonos y se trata con limpieza y antifúngicos tópicos.
 img: enferm-otomicosis
-img_alt: Ilustración de un conducto auditivo con restos de hongos
+img_alt: Conducto auditivo con otomicosis, una infección por hongos
 img_pie: En la otomicosis los hongos forman en el conducto unos restos algodonosos blancos, grises o negros.
 health: si
 grupo: Oído externo y medio

@@ -2,7 +2,7 @@
 title: Chronic rhinosinusitis with nasal polyps
 desc: Long-term inflammation of the nose and sinuses with visible polyps on both sides. It blocks the nose and takes away the sense of smell; it affects about 2-4% of adults. Diagnosis by endoscopy and CT, nasal steroids, endoscopic surgery and biologics.
 img: enferm-rinosinusitis-cronica-con-p
-img_alt: Illustration of a nasal cavity with polyps filling the middle meatus
+img_alt: Endoscopic view of a nasal polyp in the middle meatus
 img_pie: Nasal polyps are benign outgrowths of inflamed lining that usually appear on both sides of the nose.
 health: si
 grupo: Paranasal sinuses

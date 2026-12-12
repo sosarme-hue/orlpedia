@@ -2,7 +2,7 @@
 title: Is a neck lump cancer?
 desc: Most neck lumps are lymph nodes swollen by an infection and go down within two or three weeks, especially in children. In an adult, a lump that persists for more than 2-3 weeks, is hard, fixed or larger than 1.5 cm should be investigated in case it is cancer.
 img: pregun-un-bulto-en-el-cuello-es-ca
-img_alt: Doctor feeling the lymph nodes in an adult patient's neck
+img_alt: Diagram of a lymph node showing lymph flow through its sinuses
 img_pie: Feeling the neck and examining the mouth and throat are the first steps when assessing a neck lump.
 health: si
 grupo: Frequently asked questions

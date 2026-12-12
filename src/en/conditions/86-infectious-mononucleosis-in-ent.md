@@ -2,7 +2,7 @@
 title: Infectious mononucleosis in ENT
 desc: Glandular fever, the "kissing disease", is almost always caused by Epstein-Barr virus and brings severe tonsillitis, large neck glands and fatigue. How to tell it from strep throat, which tests help, why to avoid amoxicillin, and airway and spleen risks.
 img: enferm-mononucleosis-infecciosa-en
-img_alt: Illustration of a throat with large tonsils covered in whitish exudate and enlarged neck glands
+img_alt: Throat with exudative pharyngitis in a person with mononucleosis
 img_pie: In glandular fever the tonsils can become very large and covered with a whitish membrane.
 health: si
 grupo: Pharynx, tonsils and mouth

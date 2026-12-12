@@ -2,7 +2,7 @@
 title: Audífonos sin receta (OTC)
 desc: Qué son los audífonos de venta libre (OTC) que autorizó la FDA en 2022, para quién están pensados y para quién no, en qué se diferencian de un amplificador y de un audífono adaptado, qué dicen los ensayos y cuál es la situación en España y en Europa.
 img: audiol-audifonos-sin-receta
-img_alt: Audífono pequeño junto a un teléfono móvil con una aplicación de ajuste
+img_alt: Cargador de audífonos retroauriculares con un audífono colocado en él
 img_pie: Los audífonos sin receta se ajustan desde el propio aparato o con una aplicación, sin la adaptación de un profesional.
 health: si
 grupo: Audición y rehabilitación auditiva

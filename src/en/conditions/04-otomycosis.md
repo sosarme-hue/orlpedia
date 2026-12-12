@@ -2,7 +2,7 @@
 title: Otomycosis
 desc: Otomycosis is a fungal infection of the ear canal, mainly due to Aspergillus and Candida. It causes intense itching, a blocked feeling and white or black debris. It often follows antibiotic drops, moisture or hearing aid use and is treated with cleaning and topical antifungals.
 img: enferm-otomicosis
-img_alt: Illustration of an ear canal containing fungal debris
+img_alt: Ear canal with otomycosis, a fungal infection
 img_pie: In otomycosis the fungi form cotton-wool-like white, grey or black debris in the canal.
 health: si
 grupo: Outer and middle ear

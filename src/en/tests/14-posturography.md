@@ -2,7 +2,7 @@
 title: Posturography
 desc: Posturography uses a platform with sensors to measure how you keep your balance standing up and how much you rely on your eyes, your feet and your inner ear. What it is for and what it is not for, how the sensory organisation test is done, how it is interpreted and its role in rehabilitation and falls.
 img: prueba-posturografia
-img_alt: Person standing on a platform wearing a safety harness inside a booth with a visual surround
+img_alt: Diagram of the conditions of a dynamic posturography test
 img_pie: In dynamic posturography the person stands on a platform with sensors, held by a harness so that they cannot fall.
 health: si
 grupo: Balance

@@ -7,6 +7,7 @@ campo: Singing, voice physiology, laryngology
 aporte: Invented indirect mirror laryngoscopy and studied the physiology of the vocal folds in life
 premio: Honorary MD (Königsberg); Grand Cross of the Order of Alfonso XII (1905)
 img: person-manuel-garcia
+img_alt: Portrait of Manuel García painted by John Singer Sargent
 grupo: People
 rel: historia/el-laringoscopio-y-manuel-garcia, oido-nariz-y-garganta/como-se-produce-la-voz, pruebas/nasofibrolaringoscopia, audiologia/la-voz-profesional-docentes-cantantes-y-locutores, historia/la-orl-en-espana, enfermedades/disfonia
 ---

@@ -2,7 +2,7 @@
 title: Otitis media con derrame
 desc: Líquido en el oído medio sin infección aguda, la causa más frecuente de pérdida de audición en la infancia. Casi siempre se resuelve sola en semanas o meses. Cuándo vigilar, cuándo poner tubos de ventilación o audífonos y cómo proteger el lenguaje.
 img: enferm-otitis-media-con-derrame
-img_alt: Esquema del oído medio ocupado por líquido detrás de un tímpano retraído
+img_alt: Ilustración médica de una otitis media con líquido en el oído medio
 img_pie: En la otitis media con derrame el oído medio está ocupado por líquido o moco espeso, sin signos de infección aguda.
 health: si
 grupo: Oído externo y medio

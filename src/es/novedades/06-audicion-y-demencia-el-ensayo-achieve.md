@@ -2,7 +2,7 @@
 title: Audición y demencia: el ensayo ACHIEVE
 desc: La pérdida auditiva es el factor de riesgo modificable de demencia con más peso según la Comisión Lancet. El ensayo ACHIEVE (Lancet, 2023) probó si los audífonos frenan el deterioro cognitivo: qué encontró, en quién parece funcionar y qué significa para ti.
 img: noveda-audicion-y-demencia-el-ensa
-img_alt: Ilustración de una persona mayor con audífono conversando en familia
+img_alt: Retrato de una mujer mayor con gafas
 img_pie: Oír bien ayuda a mantener la conversación, la actividad social y la estimulación del cerebro.
 health: si
 grupo: Avances recientes
@@ -86,7 +86,7 @@ En la consulta de atención primaria, ACHIEVE refuerza tres mensajes:
 | Mayor que oye peor de forma lenta en los dos oídos | Otoscopia, audiometría y valoración de audífonos con el audioprotesista o audiólogo |
 | Usuario de audífono que no lo lleva | Revisar ajuste, molestias y expectativas; el seguimiento audiológico mejora el uso |
 | Pérdida grave o profunda con mala comprensión pese al audífono | Valorar [implante coclear](../../audiologia/implante-coclear-en-adultos/) en ORL; los mayores también pueden beneficiarse |
-| Pérdida brusca en un oído | Valoración en horas o pocos días: ver [sordera súbita](../../urgencias/sordera-subita-urgencia-auditiva/) |
+| Pérdida brusca en un oído | Valoración hoy mismo: ver [sordera súbita](../../urgencias/sordera-subita-urgencia-auditiva/) |
 | Quejas de memoria con hipoacusia | Valorar ambas cosas; tratar la audición no sustituye al estudio del deterioro cognitivo |
 
 El **audioprotesista o audiólogo** ajusta y verifica los audífonos y entrena al usuario; el **logopeda** puede ayudar con estrategias de comunicación y lectura labial; y **enfermería** y la familia son clave para que el audífono se use cada día (ver [audífonos: tipos y adaptación](../../audiologia/audifonos-tipos-y-adaptacion/) y [el oído, la nariz y la garganta en las personas mayores](../../oido-nariz-y-garganta/el-oido-la-nariz-y-la-garganta-en-las-personas-mayores/)).

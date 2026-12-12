@@ -2,7 +2,7 @@
 title: Immunotherapy in head and neck cancer
 desc: PD-1 inhibitors (pembrolizumab, nivolumab) have changed the treatment of recurrent or metastatic head and neck cancer and are now being given before surgery. Key trials, who benefits, side effects and what we still need to learn.
 img: noveda-inmunoterapia-en-el-cancer-
-img_alt: Illustration of lymphocytes attacking a tumour cell
+img_alt: Scanning electron micrograph of a human T lymphocyte
 img_pie: Immunotherapy does not attack the tumour directly: it releases the brakes that stop the immune system from recognising it.
 health: si
 grupo: Recent advances

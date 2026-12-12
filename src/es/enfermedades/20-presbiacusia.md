@@ -2,7 +2,7 @@
 title: Presbiacusia
 desc: La presbiacusia es la pérdida de audición que aparece con la edad: bilateral, lenta y sobre todo en los agudos. Afecta a más de una cuarta parte de los mayores de 60 años y casi nunca se trata a tiempo. Causas, detección, audífonos, implante coclear y relación con el deterioro cognitivo.
 img: enferm-presbiacusia
-img_alt: Persona mayor conversando con su familia mientras usa un audífono discreto
+img_alt: Hombre mayor que lleva un audífono en la oreja
 img_pie: Tratar la pérdida auditiva de la edad ayuda a mantener la conversación, la vida social y la autonomía.
 health: si
 grupo: Audición y acúfenos
@@ -14,7 +14,7 @@ rel: audiologia/audifonos-tipos-y-adaptacion, audiologia/audicion-y-deterioro-co
 - **Cuánto afecta:** Según la OMS, más del 25 % de las personas mayores de 60 años tienen una pérdida auditiva discapacitante (2021-2026). La OMS calcula también que más del 80 % de quienes se beneficiarían de un audífono no lo usan.
 - **Síntomas o cómo se detecta:** Oír pero no entender, sobre todo en grupo o con ruido; subir el volumen de la televisión; pedir que repitan; acúfenos. Se confirma con otoscopia y audiometría tonal y verbal.
 - **Tratamiento y seguimiento:** Audífonos bien adaptados (y usados a diario), estrategias de comunicación, sistemas de ayuda a la escucha e implante coclear si la pérdida es grave o profunda. Revisión auditiva periódica.
-- **Cuándo consultar o ir a urgencias:** Consulta si tú o tu familia notáis que oyes peor. No es la presbiacusia, y hay que consultar en horas o en uno o dos días, una pérdida brusca, en un solo oído o con vértigo; y en urgencias de inmediato si hay además alteración del habla, debilidad o visión doble.
+- **Cuándo consultar o ir a urgencias:** Consulta si tú o tu familia notáis que oyes peor. No es la presbiacusia, y hay que consultar hoy mismo, una pérdida brusca, en un solo oído o con vértigo; y en urgencias de inmediato si hay además alteración del habla, debilidad o visión doble.
 
 ## Qué es
 

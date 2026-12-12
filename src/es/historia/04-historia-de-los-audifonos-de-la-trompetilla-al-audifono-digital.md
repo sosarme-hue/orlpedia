@@ -2,7 +2,7 @@
 title: Historia de los audífonos: de la trompetilla al audífono digital
 desc: De la mano ahuecada detrás de la oreja y las trompetillas de latón a los audífonos digitales, recargables y conectados al móvil. Cuatro siglos de inventos, quiénes los hicieron posibles y qué cambió para las personas con hipoacusia.
 img: histor-historia-de-los-audifonos-d
-img_alt: Ilustración de una trompetilla acústica antigua junto a un audífono moderno detrás de la oreja
+img_alt: Trompetilla acústica antigua expuesta en un museo
 img_pie: En cuatro siglos, el audífono pasó de ser un cuerno de latón a un pequeño ordenador que cabe detrás de la oreja.
 grupo: Historia de la ORL
 rel: audiologia/audifonos-tipos-y-adaptacion, audiologia/audifonos-sin-receta, historia/historia-del-implante-coclear, personajes/alexander-graham-bell, enfermedades/presbiacusia, novedades/audifonos-sin-receta-e-inteligencia-artificial

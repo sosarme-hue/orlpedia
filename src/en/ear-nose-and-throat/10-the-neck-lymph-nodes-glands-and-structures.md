@@ -2,7 +2,7 @@
 title: The neck: lymph nodes, glands and structures
 desc: The neck packs the airway and food passage, major blood vessels, key nerves, the thyroid, the parathyroids, the salivary glands and some 300 lymph nodes into a small space. How it is organised, the nodal levels, what is normal to feel and when a lump needs investigating.
 img: oido-n-el-cuello-ganglios-glandula
-img_alt: Anatomical illustration of the neck showing the lymph node groups, the thyroid gland, the salivary glands and the great vessels
+img_alt: Diagram of the superficial cervical lymph nodes and their levels
 img_pie: The lymph nodes of the neck are grouped into levels that receive lymph from specific areas of the head and neck.
 health: si
 grupo: How they work

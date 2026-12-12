@@ -2,7 +2,7 @@
 title: Botulinum toxin injections in ENT
 desc: Botulinum toxin relaxes muscles and slows glands for a few months. In ENT it is the treatment of choice for laryngeal dystonia and is used for drooling, Frey syndrome, cricopharyngeal dysfunction and the after-effects of facial palsy. Effectiveness, risks and alternatives.
 img: tratam-inyeccion-de-toxina-botulin
-img_alt: Illustration of an injection into the larynx through the neck guided by electromyography
+img_alt: 3D ribbon model of botulinum toxin type A
 img_pie: In laryngeal dystonia the toxin is injected into the vocal fold muscles, through the neck or endoscopically.
 health: si
 grupo: Throat, voice and airway

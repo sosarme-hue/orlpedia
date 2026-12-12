@@ -2,7 +2,7 @@
 title: Newborn hearing screening
 desc: What the newborn hearing test is, how it is done with otoacoustic emissions or automated brainstem responses, what a "refer" result means, the 1-3-6 timetable, risk factors and follow-up according to CODEPEH, JCIH and the NHS programme.
 img: audiol-cribado-auditivo-neonatal
-img_alt: Sleeping newborn with a small probe in the ear during a hearing test
+img_alt: Newborn baby undergoing a hearing screening test
 img_pie: Newborn hearing screening is quick, painless and done while the baby is asleep.
 health: si
 grupo: Hearing and hearing rehabilitation

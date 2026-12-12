@@ -2,7 +2,7 @@
 title: Otoplastia
 desc: La otoplastia corrige las orejas prominentes («de soplillo») remodelando el cartílago. A qué edad se hace, técnicas con suturas o con incisiones del cartílago, moldeado en recién nacidos, resultados, complicaciones y qué esperar del postoperatorio.
 img: tratam-otoplastia
-img_alt: Ilustración de una oreja antes y después de recrear el pliegue del antehélix
+img_alt: Lámina histórica del Gray del pabellón auricular
 img_pie: La otoplastia busca recrear el pliegue del antehélix y reducir la concha para acercar la oreja a la cabeza con un aspecto natural.
 health: si
 grupo: Oído

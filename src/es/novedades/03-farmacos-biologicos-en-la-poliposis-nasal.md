@@ -2,7 +2,7 @@
 title: Fármacos biológicos en la poliposis nasal
 desc: Dupilumab, omalizumab, mepolizumab y tezepelumab reducen el tamaño de los pólipos, devuelven el olfato a muchos pacientes y evitan cirugías. Ensayos SINUS, POLYP, SYNAPSE, WAYPOINT y ANCHOR, criterios EPOS/EUFOREA 2023, para quién son y qué falta por saber.
 img: noveda-farmacos-biologicos-en-la-p
-img_alt: Ilustración de anticuerpos monoclonales y de una fosa nasal con pólipos
+img_alt: Estructura 3D del fragmento de un anticuerpo monoclonal unido al receptor de la IL-4
 img_pie: Los biológicos son anticuerpos que bloquean una molécula concreta de la inflamación de tipo 2 que alimenta los pólipos.
 health: si
 grupo: Avances recientes

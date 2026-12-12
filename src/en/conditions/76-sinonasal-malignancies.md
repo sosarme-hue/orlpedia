@@ -2,7 +2,7 @@
 title: Sinonasal malignancies
 desc: Rare cancers of the nose and paranasal sinuses: squamous cell carcinoma, adenocarcinoma (linked to wood dust), olfactory neuroblastoma, mucosal melanoma and others. One-sided warning symptoms, diagnosis, TNM staging, endoscopic or open surgery, radiotherapy, chemotherapy and outlook.
 img: enferm-tumores-malignos-nasosinusa
-img_alt: Illustration of the face with one nasal passage and maxillary sinus filled by a mass
+img_alt: Micrograph of an olfactory neuroblastoma (esthesioneuroblastoma)
 img_pie: Sinonasal malignancies usually cause one-sided symptoms that at first resemble sinusitis.
 health: si
 grupo: Advanced rhinology and skull base

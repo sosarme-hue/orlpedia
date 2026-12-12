@@ -2,7 +2,7 @@
 title: Perforación timpánica
 desc: Un agujero en el tímpano por una otitis, un golpe, un bastoncillo o un cambio brusco de presión. La mayoría de las perforaciones traumáticas se cierran solas en semanas. Síntomas, otoscopia, cuidados para mantener el oído seco, cuándo operar (miringoplastia) y cuándo ir a urgencias.
 img: enferm-perforacion-timpanica
-img_alt: Esquema de un tímpano con un orificio visto a través del conducto auditivo
+img_alt: Vista otoscópica de un tímpano con una perforación grande
 img_pie: La perforación timpánica es un orificio en la membrana que separa el conducto auditivo del oído medio.
 health: si
 grupo: Oído externo y medio

@@ -2,7 +2,7 @@
 title: Cuidado de la voz
 desc: Cómo cuidar la voz en el día a día y en el trabajo: hidratación, pausas, amplificación, técnica respiratoria, qué hábitos la dañan, cómo afectan el tabaco, el reflujo y algunos fármacos, ejercicios de calentamiento, voz en niños y mayores, y cuándo una ronquera debe consultarse.
 img: oido-n-cuidado-de-la-voz
-img_alt: Ilustración de una persona hablando con un esquema de la laringe y las cuerdas vocales
+img_alt: Primer plano de un micrófono de condensador
 img_pie: Una voz sana necesita cuerdas vocales hidratadas, buen apoyo respiratorio y pausas para recuperarse.
 health: si
 grupo: Salud y prevención

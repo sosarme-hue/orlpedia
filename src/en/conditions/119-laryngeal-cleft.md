@@ -2,7 +2,7 @@
 title: Laryngeal cleft
 desc: A rare congenital anomaly in which the back wall of the larynx fails to close and opens into the oesophagus. It causes coughing and choking with feeds, aspiration pneumonia and, in deep forms, severe breathing difficulty. Types, diagnosis and endoscopic or open repair.
 img: enferm-hendidura-laringea
-img_alt: Diagram of an infant's larynx and oesophagus seen from behind
+img_alt: Historical Gray's Anatomy plate: entrance to the larynx viewed from behind
 img_pie: In a laryngeal cleft part of the wall between the larynx and the oesophagus is missing, so food can enter the airway.
 health: si
 grupo: Paediatric ENT

@@ -2,7 +2,7 @@
 title: Thyroid nodules and thyroid surgery
 desc: Thyroid nodules show up on ultrasound in up to half of adults and over 90% are benign. How they are assessed (TSH, TI-RADS ultrasound, needle biopsy and Bethesda), when they are watched, when they are operated on and the risks of thyroidectomy.
 img: enferm-nodulo-tiroideo-y-cirugia-d
-img_alt: Illustration of the thyroid gland with a nodule in one lobe
+img_alt: Thyroid gland scan performed with iodine-123
 img_pie: The butterfly-shaped thyroid sits in front of the windpipe and moves on swallowing.
 health: si
 grupo: Head and neck

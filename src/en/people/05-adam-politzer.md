@@ -7,6 +7,7 @@ campo: Otology
 aporte: Turned otology into a scientific specialty and described otosclerosis as a distinct disease
 premio: —
 img: person-adam-politzer
+img_alt: Photographic portrait of Adam Politzer, pioneer of otology
 grupo: People
 rel: enfermedades/otosclerosis, pruebas/otoscopia-y-otomicroscopia, enfermedades/otitis-media-con-derrame, personajes/robert-barany, historia/historia-de-la-otorrinolaringologia, historia/historia-de-la-cirugia-del-oido-y-el-microscopio-quirurgico
 ---

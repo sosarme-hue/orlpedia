@@ -127,7 +127,7 @@ El médico de familia puede **diagnosticar y tratar** la mayoría de los VPPB de
 |---|---|
 | Vértigo agudo con signos neurológicos, incapacidad de caminar, cefalea brusca intensa | **Urgencias hospitalarias o 112**, sin demora |
 | Vértigo agudo continuo con nistagmo en persona con factores de riesgo vascular, sin HINTS fiable disponible | Urgencias hospitalarias el mismo día |
-| Vértigo con hipoacusia brusca | ORL en horas o pocos días (ver [sordera súbita](../../urgencias/sordera-subita-urgencia-auditiva/)) |
+| Vértigo con hipoacusia brusca | ORL en menos de 24 horas (ver [sordera súbita](../../urgencias/sordera-subita-urgencia-auditiva/)) |
 | Dix-Hallpike atípico (nistagmo hacia abajo, persistente, sin agotamiento) | Neurología u otoneurología preferente, con resonancia magnética |
 | VPPB que no mejora tras 2-3 maniobras bien hechas o recidiva muy frecuente | ORL u otoneurología, preferente |
 | Mareo crónico de más de tres meses con desencadenantes visuales o posturales | Valorar mareo postural perceptivo persistente y rehabilitación vestibular |

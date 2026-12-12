@@ -2,7 +2,7 @@
 title: Síndrome de mal de desembarco
 desc: Sensación persistente de balanceo, como si se siguiera en un barco, que aparece al bajar de un crucero, un avión o un tren y mejora curiosamente al volver a moverse en coche. Criterios Bárány de 2020, por qué las pruebas son normales, readaptación, estimulación cerebral y pronóstico.
 img: enferm-sindrome-de-mal-de-desembar
-img_alt: Ilustración de una persona en tierra con sensación de balanceo tras un viaje en barco
+img_alt: Barco navegando por un fiordo noruego visto desde lo alto
 img_pie: En el síndrome de mal de desembarco el cerebro sigue «meciéndose» después de haber terminado el movimiento.
 health: si
 grupo: Equilibrio y otoneurología

@@ -2,7 +2,7 @@
 title: Hipoacusia inducida por ruido
 desc: La exposición prolongada a ruido intenso, en el trabajo o en el ocio, destruye células del oído interno y causa una pérdida auditiva permanente, a menudo con acúfenos. Es la hipoacusia evitable más frecuente. Cómo se produce, cómo se detecta, la ley española y cómo prevenirla.
 img: enferm-hipoacusia-inducida-por-rui
-img_alt: Trabajador con protectores auditivos de orejera en un entorno industrial ruidoso
+img_alt: Ilustración médica de la anatomía del oído externo, medio e interno
 img_pie: El ruido daña el oído de forma acumulativa; protegerse a tiempo es la única medida que evita la pérdida.
 health: si
 grupo: Audición y acúfenos
@@ -14,7 +14,7 @@ rel: audiologia/hipoacusia-laboral-y-legislacion, oido-nariz-y-garganta/ruido-y-
 - **Cuánto afecta:** La OMS calcula que más de 1.000 millones de adolescentes y adultos jóvenes están en riesgo por prácticas de escucha poco seguras (auriculares, discotecas, conciertos), y la hipoacusia por ruido es una de las enfermedades profesionales más frecuentes en el mundo y en España.
 - **Síntomas o cómo se detecta:** Al principio, pitidos y oído «tapado» tras la exposición que se pasan en horas; después, dificultad para entender en ambientes ruidosos y acúfenos persistentes. Se detecta con la audiometría tonal, que muestra la muesca en 3.000-6.000 Hz.
 - **Tratamiento y seguimiento:** No hay fármaco que devuelva la audición perdida. Lo esencial es evitar más daño (reducir el ruido y usar protectores), adaptar audífonos cuando la pérdida dificulta la comunicación y tratar los acúfenos. Las personas expuestas en el trabajo tienen derecho a vigilancia audiométrica periódica.
-- **Cuándo consultar o ir a urgencias:** Consulta si notas que oyes peor, que te cuesta seguir conversaciones o que los pitidos no desaparecen. Una pérdida brusca en un oído, tras un estallido o sin causa, debe valorarse en horas o en uno o dos días.
+- **Cuándo consultar o ir a urgencias:** Consulta si notas que oyes peor, que te cuesta seguir conversaciones o que los pitidos no desaparecen. Una pérdida brusca en un oído, tras un estallido o sin causa, debe valorarse hoy mismo.
 
 ## Qué es
 
@@ -142,7 +142,7 @@ Tras una exposición intensa con pérdida brusca (por ejemplo, un disparo), el a
 
 | Situación | Derivación |
 |---|---|
-| Pérdida brusca en uno o ambos oídos, tras un ruido o sin causa | **Urgente**: valoración por ORL en horas o en uno o dos días |
+| Pérdida brusca en uno o ambos oídos, tras un ruido o sin causa | **Urgente**: valoración por ORL en menos de 24 horas |
 | Hipoacusia con vértigo, otorrea, dolor o síntomas neurológicos | Preferente (urgente si hay síntomas neurológicos agudos) |
 | Pérdida o acúfenos **asimétricos** sin explicación | Preferente, para descartar lesión retrococlear |
 | Hipoacusia que dificulta la comunicación | Normal: ORL o audiología para estudio y adaptación de audífonos |
@@ -175,7 +175,7 @@ En el **ocio**, la OMS impulsa la iniciativa *Make Listening Safe*: el estándar
 - Quien sigue expuesto debe hacerse **audiometrías periódicas**: un empeoramiento de 10 dB o más de media en 2.000-4.000 Hz respecto a la basal es una señal para revisar la protección.
 - La HIR en la juventud **adelanta y agrava** la presbiacusia y aumenta el riesgo de aislamiento; la hipoacusia no tratada es uno de los factores de riesgo modificables de demencia según la Comisión *Lancet* de 2024 (ver [audición y deterioro cognitivo](../../audiologia/audicion-y-deterioro-cognitivo/)).
 
-**Señales de alarma**: consulta en horas o en uno o dos días si pierdes audición de forma brusca, sobre todo en un oído, o si tras un estallido notas el oído tapado, con pitido intenso que no mejora en unas horas. Acude a urgencias de inmediato si la pérdida de audición se acompaña de vértigo con dificultad para hablar, visión doble, debilidad o torpeza.
+**Señales de alarma**: consulta hoy mismo si pierdes audición de forma brusca, sobre todo en un oído, o si tras un estallido notas el oído tapado, con pitido intenso que no mejora en unas horas. Acude a urgencias de inmediato si la pérdida de audición se acompaña de vértigo con dificultad para hablar, visión doble, debilidad o torpeza.
 
 ## Mitos y realidades
 

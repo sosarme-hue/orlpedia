@@ -7,6 +7,7 @@ campo: Education of deaf people
 aporte: First documented teacher of deaf children; showed they could learn to read, write and speak
 premio: —
 img: person-pedro-ponce-de-leon
+img_alt: Detail of the monument to Pedro Ponce de León in Madrid's Retiro Park
 grupo: People
 rel: historia/historia-de-la-educacion-de-las-personas-sordas, audiologia/lengua-de-signos-comunidad-sorda-y-accesibilidad, enfermedades/hipoacusia-congenita, audiologia/audicion-en-la-infancia-y-desarrollo-del-lenguaje, historia/la-orl-en-espana
 ---

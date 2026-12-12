@@ -2,7 +2,7 @@
 title: Zenker’s diverticulum
 desc: Zenker’s diverticulum is a pouch that forms in the back wall of the pharynx, just above the oesophagus, where food collects. It causes dysphagia, regurgitation of undigested food, bad breath and a risk of aspiration in older people. Causes, diagnosis with a barium swallow and endoscopic or open treatment.
 img: enferm-diverticulo-de-zenker
-img_alt: Side-view illustration of the neck with a pouch arising from the back wall of the pharynx above the oesophagus
+img_alt: Lateral contrast X-ray of a Zenker's diverticulum
 img_pie: Zenker’s diverticulum arises from a weak area of the pharyngeal wall, above the cricopharyngeus muscle.
 health: si
 grupo: Swallowing and airway

@@ -2,7 +2,7 @@
 title: Allergy testing in rhinitis
 desc: Skin prick testing, specific IgE blood tests, molecular diagnosis and nasal allergen challenge: what each test is for, when to request them, how to prepare, how to interpret them and why being sensitised is not the same as being allergic.
 img: prueba-pruebas-de-alergia-en-rinit
-img_alt: Forearm with small drops of allergen extracts arranged in a row during a skin test
+img_alt: Allergy skin prick testing on the arm
 img_pie: In skin prick testing, drops of allergen extracts are placed on the forearm and the reaction is read after 15-20 minutes.
 health: si
 grupo: Nose, throat and neck

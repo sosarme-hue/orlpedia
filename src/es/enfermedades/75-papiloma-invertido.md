@@ -2,7 +2,7 @@
 title: Papiloma invertido
 desc: Tumor benigno de la mucosa nasal y de los senos que crece hacia dentro, suele ser unilateral, tiende a reaparecer y en una minoría se asocia a un carcinoma. Síntomas, endoscopia, TC y RM, estadios de Krouse, cirugía endoscópica y seguimiento a largo plazo.
 img: enferm-papiloma-invertido
-img_alt: Ilustración de una masa de aspecto polipoide en una fosa nasal, vista por endoscopia
+img_alt: Microfotografía a gran aumento de un papiloma invertido, tinción H&E
 img_pie: El papiloma invertido suele aparecer en un solo lado de la nariz, en la pared lateral de la fosa o en el seno maxilar.
 health: si
 grupo: Rinología avanzada y base del cráneo

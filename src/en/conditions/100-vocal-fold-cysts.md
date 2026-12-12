@@ -2,7 +2,7 @@
 title: Vocal fold cysts
 desc: Small benign sacs inside the vocal fold, filled with mucus or keratin, that stiffen the lining and cause persistent hoarseness that does not fully settle with rest. They are often mistaken for nodules. How they are diagnosed with stroboscopy and why they usually need microsurgery.
 img: enferm-quistes-de-cuerdas-vocales
-img_alt: Illustration of a vocal fold with a small rounded sac beneath the lining
+img_alt: Endoscopic images of vocal fold cysts and associated scarring
 img_pie: A cyst sits beneath the epithelium of the vocal fold and reduces its ability to vibrate.
 health: si
 grupo: Larynx and voice

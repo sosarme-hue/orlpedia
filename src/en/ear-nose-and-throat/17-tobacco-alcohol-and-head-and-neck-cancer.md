@@ -2,7 +2,7 @@
 title: Tobacco, alcohol and head and neck cancer
 desc: Tobacco and alcohol cause most cancers of the mouth, pharynx and larynx, and together they multiply the risk. How they damage the lining, how much the risk falls when you stop, other factors (HPV, betel, occupational), warning signs and when to see a doctor.
 img: oido-n-tabaco-alcohol-y-cancer-de-
-img_alt: Schematic illustration of the mouth, pharynx and larynx as areas exposed to tobacco smoke and alcohol
+img_alt: White cigarette against a white wall
 img_pie: The lining of the mouth, pharynx and larynx takes the full force of tobacco smoke and alcohol.
 health: si
 grupo: Health and prevention

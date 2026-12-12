@@ -2,7 +2,7 @@
 title: Middle ear implants
 desc: What active middle ear implants are, devices that directly vibrate the ossicles or the round window; who they are for (sensorineural loss with hearing aid intolerance, mixed and conductive loss), what the surgery involves, results, risks and alternatives.
 img: audiol-implantes-de-oido-medio
-img_alt: Diagram of the middle ear with a small transducer attached to the ossicular chain
+img_alt: Middle ear implant: internal part with its vibrator and external processor
 img_pie: A middle ear implant turns sound into mechanical vibration and applies it directly to the ossicles or the round window.
 health: si
 grupo: Hearing and hearing rehabilitation
@@ -125,7 +125,7 @@ GPs do not decide on these implants, but they do spot people who might benefit: 
 | Medical intolerance of hearing aids (recurrent otitis externa, eczema, discharge) | Routine to ENT, mentioning the problem with the hearing aid |
 | Mixed loss after ear surgery, not helped by hearing aids | Routine to ENT |
 | Implant user with pain, discharge, wound inflammation or fever | Soon or same day, depending on severity |
-| Sudden hearing loss in the implanted ear or severe vertigo | **Urgent**: ENT assessment within 24-72 hours |
+| Sudden hearing loss in the implanted ear or severe vertigo | **Urgent**: ENT assessment today |
 
 Practice nurses can help with scar care and early detection of skin problems, and the audiologist with checks of the external processor.
 

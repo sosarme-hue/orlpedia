@@ -2,7 +2,7 @@
 title: EPOS 2020: rinosinusitis y pólipos nasales
 desc: Resumen práctico del documento europeo EPOS 2020 y de su actualización EPOS/EUFOREA 2023: definiciones de rinosinusitis aguda y crónica, nueva clasificación por endotipos, control de la enfermedad, tratamiento escalonado, cirugía, criterios para los biológicos y cuándo derivar.
 img: guias-epos-2020-rinosinusitis-y-po
-img_alt: Esquema de los senos paranasales en una vista frontal de la cara
+img_alt: Esquema frontal de la cara con los senos paranasales coloreados
 img_pie: La rinosinusitis es la inflamación de la mucosa de la nariz y de los senos paranasales.
 health: si
 grupo: Guías y sociedades

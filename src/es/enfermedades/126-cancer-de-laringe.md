@@ -2,7 +2,7 @@
 title: Cáncer de laringe
 desc: El cáncer de laringe es casi siempre un carcinoma epidermoide ligado al tabaco y al alcohol. Una ronquera de más de 3 semanas en un fumador debe estudiarse con laringoscopia: en fase precoz se cura en la mayoría de los casos y a menudo se conserva la voz.
 img: enferm-cancer-de-laringe
-img_alt: Ilustración de la laringe vista desde arriba con una lesión en una cuerda vocal
+img_alt: Vista endoscópica de un cáncer de laringe
 img_pie: El cáncer de la cuerda vocal produce ronquera desde muy pronto, lo que permite diagnosticarlo en fase curable.
 health: si
 grupo: Cabeza y cuello

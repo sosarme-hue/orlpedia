@@ -2,7 +2,7 @@
 title: Estridor y obstrucción aguda de la vía aérea
 desc: El estridor es el ruido agudo que hace el aire al pasar por una laringe o una tráquea estrechadas. En niños suele ser crup, pero puede ser una epiglotitis, un cuerpo extraño o una anafilaxia; en adultos, angioedema, infecciones o tumores. Qué hacer ya, qué no hacer y cómo se trata.
 img: urgenc-estridor-y-obstruccion-agud
-img_alt: Ilustración de una laringe con la luz estrechada por inflamación
+img_alt: Anestesista intubando a un paciente con un videolaringoscopio
 img_pie: Un pequeño edema en la laringe o la subglotis reduce mucho el paso del aire, sobre todo en los niños pequeños.
 health: si
 grupo: Urgencias ORL

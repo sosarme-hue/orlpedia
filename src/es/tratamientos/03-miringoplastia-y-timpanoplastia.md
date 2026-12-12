@@ -2,7 +2,7 @@
 title: Miringoplastia y timpanoplastia
 desc: Cirugía para cerrar una perforación del tímpano (miringoplastia) y, si hace falta, reparar los huesecillos y sanear el oído medio (timpanoplastia). Indicaciones, injertos de fascia o cartílago, vía microscópica o endoscópica, resultados, riesgos, cuidados y alternativas.
 img: tratam-miringoplastia-y-timpanopla
-img_alt: Cirujano otorrinolaringólogo operando con microscopio quirúrgico
+img_alt: Tímpano antes y después de una timpanoplastia
 img_pie: La miringoplastia cierra la perforación del tímpano con un injerto del propio paciente.
 health: si
 grupo: Oído

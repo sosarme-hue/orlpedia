@@ -2,7 +2,7 @@
 title: ¿Hacen falta antibióticos para la otitis?
 desc: Muchas veces no. La mayoría de las otitis medias agudas se curan solas en 2-3 días con analgésicos; el antibiótico se reserva para bebés, casos graves o que no mejoran. La otitis externa se trata con gotas y la otitis con derrame no necesita antibiótico.
 img: pregun-hacen-falta-antibioticos-pa
-img_alt: Ilustración de un oído medio inflamado detrás del tímpano
+img_alt: Placa de cultivo de Staphylococcus aureus con prueba de sensibilidad a antibióticos
 img_pie: No todas las otitis son iguales: el tipo de otitis decide si hace falta antibiótico y de qué forma.
 health: si
 grupo: Preguntas frecuentes

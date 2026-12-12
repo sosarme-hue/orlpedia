@@ -2,7 +2,7 @@
 title: Implante coclear en adultos
 desc: Cómo funciona el implante coclear, quién es candidato (criterios de NICE, la regla 60/60 y la pérdida unilateral), cómo es la evaluación, la cirugía y la rehabilitación, qué resultados cabe esperar, sus riesgos, su relación con el deterioro cognitivo y la situación en España.
 img: audiol-implante-coclear-en-adultos
-img_alt: Esquema de un implante coclear con el procesador externo y el electrodo dentro de la cóclea
+img_alt: Ilustración médica de un implante coclear colocado en el oído
 img_pie: El implante coclear convierte el sonido en impulsos eléctricos que estimulan directamente el nervio auditivo.
 health: si
 grupo: Audición y rehabilitación auditiva
@@ -122,7 +122,7 @@ El médico y la enfermera de familia son clave para que los candidatos **lleguen
 | Adulto con audífonos que no entiende conversaciones, depende de la lectura labial o no usa el teléfono | Derivar a ORL pidiendo valoración de implante coclear (la regla 60/60 sirve de orientación) |
 | Persona mayor «demasiado mayor para operarse» | La edad no excluye: derivar si está en buen estado general |
 | Sordera profunda unilateral con acúfeno o dificultad en ruido | Derivación normal a ORL |
-| Pérdida brusca de audición | **Urgente**: ORL en 24-72 horas (ver [hipoacusia súbita](../../enfermedades/hipoacusia-subita/)) |
+| Pérdida brusca de audición | **Urgente**: ORL en menos de 24 horas (ver [hipoacusia súbita](../../enfermedades/hipoacusia-subita/)) |
 | Sordera tras meningitis | **Muy preferente**: riesgo de osificación coclear |
 | Persona implantada con otitis media aguda | Tratamiento antibiótico precoz y contacto con su equipo de implantes |
 | Inflamación, dolor o supuración sobre el receptor, o fallo brusco del sonido | Preferente a la unidad de implantes |

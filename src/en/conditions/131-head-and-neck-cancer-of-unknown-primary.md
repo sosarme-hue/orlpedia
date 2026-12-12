@@ -2,7 +2,7 @@
 title: Head and neck cancer of unknown primary
 desc: Carcinoma that has spread to the lymph nodes of the neck without the original tumour being found after a full work-up. More and more cases are HPV-related and arise in the tonsils or tongue base. How it is investigated (FNA, p16, PET-CT, tonsillectomy and transoral surgery), treated and the outlook.
 img: enferm-cancer-de-cabeza-y-cuello-d
-img_alt: Illustration of the neck with an enlarged lymph node below the angle of the jaw
+img_alt: PET-CT scan showing a metastasis in a cervical lymph node
 img_pie: In cancer of unknown primary, the first and only sign is a lymph node in the neck.
 health: si
 grupo: Head and neck

@@ -2,7 +2,7 @@
 title: Traqueotomía y cuidados de la traqueostomía
 desc: La traqueotomía abre un orificio en la tráquea para respirar sin pasar por la boca y la laringe. Indicaciones, técnica quirúrgica y percutánea, cánulas, cuidados diarios, aspiración, habla y deglución, decanulación, complicaciones y qué hacer ante una urgencia.
 img: tratam-traqueotomia-y-cuidados-de-
-img_alt: Ilustración esquemática de una cánula de traqueostomía colocada en el cuello
+img_alt: Ilustración de la colocación de una cánula de traqueotomía en la tráquea
 img_pie: La cánula de traqueostomía mantiene abierto el orificio que comunica la tráquea con el exterior.
 health: si
 grupo: Garganta, voz y vía aérea

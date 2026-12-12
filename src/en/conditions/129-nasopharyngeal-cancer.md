@@ -2,7 +2,7 @@
 title: Nasopharyngeal cancer
 desc: A malignant tumour of the uppermost part of the throat, behind the nose, closely linked to Epstein-Barr virus and common in southern China and South-East Asia. Symptoms (neck lump, one blocked ear), diagnosis, TNM staging, radiotherapy, chemotherapy, immunotherapy and outlook.
 img: enferm-cancer-de-nasofaringe
-img_alt: Illustration of a cross-section of the head showing the nasopharynx behind the nasal cavity
+img_alt: Schematic illustration of a nasopharyngeal carcinoma in the head
 img_pie: The nasopharynx is a hidden space behind the nose, which is why its tumours can grow unnoticed for months.
 health: si
 grupo: Head and neck

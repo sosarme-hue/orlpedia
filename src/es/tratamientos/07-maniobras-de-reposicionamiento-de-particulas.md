@@ -2,7 +2,7 @@
 title: Maniobras de reposicionamiento de partículas (Epley y otras)
 desc: Las maniobras de Epley, Semont, Gufoni, la «barbacoa» y otras devuelven los otolitos sueltos a su sitio y curan en minutos la mayoría de los vértigos posicionales. Cómo se hacen, qué canal tratan, eficacia, qué hacer después, autotratamiento en casa y cuándo pensar en otra cosa.
 img: tratam-maniobras-de-reposicionamie
-img_alt: Profesional sanitario realizando una maniobra de reposicionamiento a una paciente tumbada en una camilla
+img_alt: Ilustración de los pasos de la maniobra de Epley
 img_pie: Las maniobras de reposicionamiento usan la gravedad para devolver los otolitos al utrículo.
 health: si
 grupo: Oído
@@ -141,7 +141,7 @@ El VPPB es un problema de **atención primaria**: el médico de familia, la enfe
 | Sospecha de VPPB del conducto lateral o anterior, o diagnóstico dudoso | Derivación **preferente** a ORL u otoneurología |
 | Fracaso tras 2-3 maniobras bien hechas, recaídas muy frecuentes | Derivación preferente; revisar diagnóstico |
 | Nistagmo atípico, signos neurológicos, cefalea brusca, vértigo continuo | **Urgencias / 112** |
-| Vértigo con pérdida brusca de audición | **ORL en 24-48 horas** |
+| Vértigo con pérdida brusca de audición | **ORL en menos de 24 horas** |
 
 El **fisioterapeuta vestibular** trata los VPPB complejos y la inestabilidad residual; **enfermería** educa sobre caídas, recaídas y autotratamiento. El resumen de recomendaciones está en [guías de vértigo posicional y criterios de la Bárány Society](../../guias/guias-de-vertigo-posicional-y-criterios-de-la-barany-society/), y la diferencia entre mareo y vértigo en [¿el vértigo es lo mismo que el mareo?](../../preguntas-frecuentes/el-vertigo-es-lo-mismo-que-el-mareo/).
 

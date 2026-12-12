@@ -2,7 +2,7 @@
 title: ¿Es bueno limpiarse los oídos con bastoncillos?
 desc: No. El oído se limpia solo y el cerumen protege el conducto. Los bastoncillos empujan la cera hacia dentro, favorecen tapones, otitis externas y, a veces, perforaciones. Qué hacer en su lugar y cuándo consultar.
 img: pregun-es-bueno-limpiarse-los-oido
-img_alt: Ilustración de un oído externo con el conducto auditivo y el tímpano
+img_alt: Pintura india antigua de un limpiador de oídos atendiendo a un hombre
 img_pie: El conducto auditivo tiene su propio sistema de limpieza: la cera avanza sola hacia fuera.
 health: si
 grupo: Preguntas frecuentes

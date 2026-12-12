@@ -2,7 +2,7 @@
 title: The professional voice: teachers, singers and broadcasters
 desc: Who relies on their voice for work, why teachers, singers, actors, broadcasters and call-centre staff have more voice disorders, how they can be prevented, when laryngoscopy is needed, what speech and language therapy offers and how occupational voice disorders are recognised.
 img: audiol-la-voz-profesional-docentes
-img_alt: Person speaking into a microphone in a classroom or studio
+img_alt: Studio microphone mounted on a stand
 img_pie: For many professions the voice is the main tool of the trade and deserves the same care as any other.
 health: si
 grupo: Voice, speech and speech therapy

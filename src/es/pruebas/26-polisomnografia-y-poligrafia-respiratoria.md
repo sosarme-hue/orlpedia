@@ -2,7 +2,7 @@
 title: Polisomnografía y poligrafía respiratoria
 desc: Las pruebas que confirman la apnea obstructiva del sueño y miden su gravedad: la polisomnografía en el laboratorio y la poligrafía respiratoria en casa. Qué registra cada una, cómo prepararse, qué significan el IAH y la saturación, cuándo se usa cada una y en qué fallan.
 img: prueba-polisomnografia-y-poligrafi
-img_alt: Persona durmiendo con sensores en la cara, el pecho y el dedo conectados a un equipo de registro
+img_alt: Paciente con los sensores colocados para un estudio del sueño domiciliario
 img_pie: La polisomnografía y la poligrafía registran la respiración, el oxígeno y, en el caso de la primera, también el sueño durante toda una noche.
 health: si
 grupo: Nariz, garganta y cuello

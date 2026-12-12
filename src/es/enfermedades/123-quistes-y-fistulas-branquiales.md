@@ -2,7 +2,7 @@
 title: Quistes y fístulas branquiales
 desc: Las anomalías branquiales son restos de los arcos faríngeos del embrión que forman quistes, fístulas o senos en el lateral del cuello o junto al oído. Son la segunda masa congénita cervical más frecuente. Tipos, diagnóstico, cirugía y por qué en el adulto hay que descartar un cáncer.
 img: enferm-quistes-y-fistulas-branquia
-img_alt: Ilustración del cuello de perfil con un quiste delante del músculo esternocleidomastoideo
+img_alt: Esquema de los arcos faríngeos del embrión, redibujado del Gray
 img_pie: El quiste branquial más frecuente aparece en el lateral del cuello, por delante del músculo esternocleidomastoideo.
 health: si
 grupo: ORL infantil

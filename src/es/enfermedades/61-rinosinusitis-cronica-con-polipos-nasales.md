@@ -2,7 +2,7 @@
 title: Rinosinusitis crónica con pólipos nasales
 desc: Inflamación crónica de la nariz y los senos paranasales con pólipos visibles en ambas fosas. Tapona la nariz y quita el olfato; afecta a un 2-4 % de los adultos. Diagnóstico con endoscopia y TC, corticoides nasales, cirugía endoscópica y biológicos.
 img: enferm-rinosinusitis-cronica-con-p
-img_alt: Ilustración de una fosa nasal con pólipos que ocupan el meato medio
+img_alt: Vista endoscópica de un pólipo nasal en el meato medio
 img_pie: Los pólipos nasales son crecimientos benignos de la mucosa inflamada que suelen aparecer en ambos lados de la nariz.
 health: si
 grupo: Senos paranasales

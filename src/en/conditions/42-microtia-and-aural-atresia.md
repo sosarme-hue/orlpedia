@@ -2,7 +2,7 @@
 title: Microtia and aural atresia
 desc: Microtia is a small or malformed outer ear present from birth, and aural atresia is the absence of the ear canal. They usually occur together, affect about 2 in every 10,000 newborns and cause conductive hearing loss. Classification, hearing, bone conduction implants and reconstruction.
 img: enferm-microtia-y-atresia-aural
-img_alt: Schematic illustration of a small outer ear next to a normal-sized one
+img_alt: An ear with unilateral grade III microtia
 img_pie: In microtia the outer ear does not fully develop, and the ear canal is often missing as well.
 health: si
 grupo: Paediatric ear, facial nerve and tumours

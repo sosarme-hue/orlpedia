@@ -2,7 +2,7 @@
 title: Voz tras la laringectomía
 desc: Cómo se vuelve a hablar después de quitar la laringe: voz con prótesis traqueoesofágica, voz esofágica y laringófono; ventajas y problemas de cada método, cuidados del estoma y de la prótesis, filtros intercambiadores de calor y humedad, olfato, deglución y vida diaria de la persona laringectomizada.
 img: audiol-voz-tras-la-laringectomia
-img_alt: Ilustración esquemática del cuello de una persona laringectomizada con su estoma y una prótesis de voz
+img_alt: Prótesis fonatoria traqueoesofágica utilizada para hablar tras una laringectomía
 img_pie: Tras la laringectomía total se respira por un estoma en el cuello y la voz se recupera con métodos que usan el esófago o un aparato externo.
 health: si
 grupo: Voz, habla y logopedia

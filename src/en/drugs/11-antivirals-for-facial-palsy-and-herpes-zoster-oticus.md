@@ -2,7 +2,7 @@
 title: Antivirals for facial palsy and herpes zoster oticus
 desc: Aciclovir, valaciclovir and famciclovir are used in Ramsay Hunt syndrome and sometimes, alongside steroids, in severe Bell's palsy. What the trials and guidelines say, the time window, side effects, the dangerous brivudine interaction and the shingles vaccine.
 img: farmac-antivirales-en-la-paralisis
-img_alt: Schematic illustration of the course of the facial nerve
+img_alt: Ball-and-stick model of the aciclovir molecule
 img_pie: The facial nerve runs through the temporal bone in a narrow canal, where inflammation can compress it.
 health: si
 grupo: Medicines in ENT

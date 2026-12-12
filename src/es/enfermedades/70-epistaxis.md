@@ -2,7 +2,7 @@
 title: Epistaxis
 desc: La epistaxis o sangrado por la nariz es muy frecuente y casi siempre benigna y anterior. Por qué sangra la nariz, cómo detenerla con compresión, cuándo hace falta cauterizar o taponar, el papel de los anticoagulantes, la hipertensión y la telangiectasia hereditaria, y cuándo ir a urgencias.
 img: enferm-epistaxis
-img_alt: Ilustración del tabique nasal con la zona de Kiesselbach, donde se origina la mayoría de los sangrados
+img_alt: Dibujo de las arterias que irrigan el plexo de Kiesselbach en el tabique nasal
 img_pie: La mayoría de los sangrados nasales nacen en la parte anterior del tabique, muy rica en vasos.
 health: si
 grupo: Olfato, sangrado y traumatismos
@@ -194,7 +194,7 @@ La gran mayoría de las epistaxis son **benignas y autolimitadas**. Las recurren
 8. Faughnan ME, Mager JJ, Hetts SW, et al. Second international guidelines for the diagnosis and management of hereditary hemorrhagic telangiectasia. *Ann Intern Med*. 2020;173:989-1001.
 9. Al-Samkari H, Kasthuri RS, Iyer VN, et al. Pomalidomide for epistaxis in hereditary hemorrhagic telangiectasia. *N Engl J Med*. 2024;391:1015-27.
 10. National Institute for Health and Care Excellence. [Clinical Knowledge Summaries: Epistaxis (nosebleeds)](https://cks.nice.org.uk/topics/epistaxis-nosebleeds/).
-11. [ENT UK: información para pacientes](https://www.entuk.org/).
+11. ENT UK: información para pacientes (web: [entuk.org](https://www.entuk.org/)).
 12. [Sociedad Española de Otorrinolaringología y Cirugía de Cabeza y Cuello (SEORL-CCC)](https://seorl.net/).
 
 *Fuentes revisadas en diciembre de 2026.*

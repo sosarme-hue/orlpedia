@@ -7,6 +7,7 @@ campo: Otología, neurotología, implantes auditivos
 aporte: Pionero del implante coclear, del implante de tronco cerebral y de la cirugía del neurinoma del acústico
 premio: —
 img: person-william-house
+img_alt: Retrato fotográfico de William F. House en 1968
 grupo: Personajes
 rel: historia/historia-del-implante-coclear, audiologia/implante-coclear-en-adultos, audiologia/implante-auditivo-de-tronco-cerebral, enfermedades/schwannoma-vestibular, personajes/graeme-clark, personajes/ingeborg-y-erwin-hochmair
 ---

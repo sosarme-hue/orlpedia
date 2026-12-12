@@ -2,7 +2,7 @@
 title: ¿Qué hago si me sangra la nariz?
 desc: Siéntate, inclínate hacia delante y aprieta la parte blanda de la nariz sin soltar durante 10-15 minutos. No eches la cabeza hacia atrás. Qué hacer paso a paso, qué no hacer, cuándo ir a urgencias y cuándo estudiar un sangrado que se repite.
 img: pregun-que-hago-si-me-sangra-la-na
-img_alt: Persona inclinada hacia delante presionando las aletas de la nariz
+img_alt: Caja de botiquín de primeros auxilios cerrada
 img_pie: La compresión continua de la parte blanda de la nariz detiene la mayoría de los sangrados.
 health: si
 grupo: Preguntas frecuentes

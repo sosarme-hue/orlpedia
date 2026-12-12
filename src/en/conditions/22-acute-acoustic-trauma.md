@@ -2,7 +2,7 @@
 title: Acute acoustic trauma
 desc: A single very loud noise, such as a gunshot, a firecracker or an explosion, can injure the inner ear in an instant and cause deafness, ringing and a blocked ear. It is a hearing emergency: the sooner it is assessed, the more options there are. Causes, diagnosis, treatment and prevention.
 img: enferm-trauma-acustico-agudo
-img_alt: Illustration of an intense sound wave reaching the ear
+img_alt: New Year's Eve fireworks over Sydney Harbour
 img_pie: A single high-intensity sound impulse can damage the inner ear immediately.
 health: si
 grupo: Hearing and tinnitus

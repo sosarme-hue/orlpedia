@@ -2,7 +2,7 @@
 title: Guías de cáncer de cabeza y cuello: NCCN, ESMO y NICE
 desc: Cómo se organizan las guías de cáncer de cabeza y cuello (NCCN 2026, EHNS-ESMO-ESTRO, ESMO-EURACAN, NICE NG36 y NG12): sospecha y derivación, estadificación TNM, tratamiento por estadios, inmunoterapia, seguimiento y diferencias entre sociedades.
 img: guias-guias-de-cancer-de-cabeza-y-
-img_alt: Equipo multidisciplinar revisando pruebas de imagen de cabeza y cuello
+img_alt: Ilustración médica en 3D de la formación de un cáncer en la orofaringe
 img_pie: El cáncer de cabeza y cuello se decide en comité multidisciplinar, con cirujanos, oncólogos, radioterapeutas, logopedas y nutricionistas.
 health: si
 grupo: Guías y sociedades

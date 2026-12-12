@@ -2,7 +2,7 @@
 title: TC de senos paranasales
 desc: La tomografía computarizada de los senos paranasales muestra con detalle el hueso y la ocupación de los senos. Cuándo está indicada y cuándo no (casi nunca en la sinusitis aguda sin complicaciones), cómo se hace, cuánta radiación supone, qué es la escala de Lund-Mackay y qué variantes anatómicas mira el cirujano.
 img: prueba-tc-de-senos-paranasales
-img_alt: Imagen de tomografía computarizada en corte coronal de la cara que muestra las fosas nasales y los senos paranasales
+img_alt: TC con niveles hidroaéreos en ambos senos maxilares
 img_pie: El corte coronal de la TC de senos permite ver a la vez las fosas nasales, los senos maxilares y etmoidales, las órbitas y la base del cráneo.
 health: si
 grupo: Imagen

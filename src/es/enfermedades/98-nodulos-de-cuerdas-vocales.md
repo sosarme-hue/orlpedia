@@ -2,7 +2,7 @@
 title: Nódulos de cuerdas vocales
 desc: Engrosamientos pequeños, simétricos y benignos en ambas cuerdas vocales causados por el abuso o mal uso de la voz. Son la lesión benigna más frecuente en niños y en docentes y cantantes. Por qué aparecen, cómo se diagnostican y por qué la logopedia, y no la cirugía, es el tratamiento principal.
 img: enferm-nodulos-de-cuerdas-vocales
-img_alt: Ilustración de dos cuerdas vocales con pequeños engrosamientos simétricos en su borde libre
+img_alt: Vista endoscópica de las cuerdas vocales
 img_pie: Los nódulos aparecen en ambas cuerdas vocales, enfrentados, en el punto donde más chocan al hablar.
 health: si
 grupo: Laringe y voz

@@ -2,7 +2,7 @@
 title: Vértigo posicional paroxístico benigno
 desc: El VPPB es la causa más frecuente de vértigo: crisis de segundos al tumbarse, girarse en la cama o mirar hacia arriba, por otoconias desplazadas a un canal semicircular. Se diagnostica con la maniobra de Dix-Hallpike y se cura casi siempre con una maniobra de reposicionamiento.
 img: enferm-vertigo-posicional-paroxist
-img_alt: Ilustración del oído interno con los canales semicirculares y el utrículo
+img_alt: Ilustración de la maniobra de Dix-Hallpike
 img_pie: En el VPPB, pequeños cristales del utrículo se desplazan a un canal semicircular y provocan vértigo con los cambios de postura.
 health: si
 grupo: Equilibrio y otoneurología
@@ -144,7 +144,7 @@ No hay una forma segura de evitar el primer episodio. Para reducir recidivas y c
 
 El pronóstico es **excelente**: la mayoría de los pacientes quedan sin vértigo en una a tres sesiones de maniobras. Una parte refiere durante días o semanas una **inestabilidad residual**, cuya frecuencia varía mucho entre estudios y que suele mejorar sola o con rehabilitación vestibular. Las **recidivas** son frecuentes, pero se tratan igual de bien. El VPPB no daña la audición ni el cerebro, aunque en personas mayores las caídas que provoca pueden tener consecuencias graves. Si el vértigo persiste de forma crónica tras curar el VPPB, conviene pensar en un mareo postural perceptivo persistente.
 
-**Señales de alarma**: busca atención urgente (112 o urgencias hospitalarias) si el vértigo es **continuo** y no solo con los cambios de postura, o si se acompaña de **dolor de cabeza intenso** de inicio brusco, **visión doble**, **dificultad para hablar o tragar**, **debilidad o entumecimiento** en la cara, un brazo o una pierna, **torpeza** o **imposibilidad de mantenerse de pie o caminar**. Consulta en horas o pocos días si notas una **pérdida brusca de audición** en un oído.
+**Señales de alarma**: busca atención urgente (112 o urgencias hospitalarias) si el vértigo es **continuo** y no solo con los cambios de postura, o si se acompaña de **dolor de cabeza intenso** de inicio brusco, **visión doble**, **dificultad para hablar o tragar**, **debilidad o entumecimiento** en la cara, un brazo o una pierna, **torpeza** o **imposibilidad de mantenerse de pie o caminar**. Consulta hoy mismo si notas una **pérdida brusca de audición** en un oído.
 
 ## Mitos y realidades
 

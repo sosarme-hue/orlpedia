@@ -2,7 +2,7 @@
 title: TC y RM del hueso temporal
 desc: La TC de alta resolución muestra el hueso del oído (huesecillos, cóclea, mastoides) y la RM, los nervios, el laberinto membranoso y el colesteatoma. Para qué sirve cada una, cómo se hacen, qué significan sus hallazgos y cuándo no hace falta pedirlas.
 img: prueba-tc-y-rm-del-hueso-temporal
-img_alt: Equipo de resonancia magnética en una sala de radiología
+img_alt: Lámina histórica del Gray: cara externa del hueso temporal izquierdo
 img_pie: La TC y la RM del hueso temporal se complementan: una enseña el hueso y la otra, los tejidos blandos y los nervios.
 health: si
 grupo: Imagen

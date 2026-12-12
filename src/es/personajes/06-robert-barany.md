@@ -7,6 +7,7 @@ campo: Otología, otoneurología
 aporte: Explicó la prueba calórica y sentó las bases de la exploración del sistema vestibular
 premio: Premio Nobel de Fisiología o Medicina (1914)
 img: person-robert-barany
+img_alt: Retrato fotográfico del doctor Robert Bárány
 grupo: Personajes
 rel: pruebas/videonistagmografia-y-pruebas-caloricas, enfermedades/vertigo-posicional-paroxistico-benigno, guias/guias-de-vertigo-posicional-y-criterios-de-la-barany-society, oido-nariz-y-garganta/el-sistema-vestibular-y-el-equilibrio, personajes/adam-politzer, personajes/prosper-meniere
 ---

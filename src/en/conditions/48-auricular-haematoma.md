@@ -2,7 +2,7 @@
 title: Auricular haematoma
 desc: A collection of blood between the ear cartilage and its covering after a blow or strong friction, typical of wrestlers, judokas and rugby players. If not drained promptly, the ear becomes deformed ("cauliflower ear"). Drainage, compression dressing and prevention.
 img: enferm-otohematoma
-img_alt: Illustration of an ear with a purplish swelling in its upper part
+img_alt: Boxer at Rest, Hellenistic Greek bronze sculpture of a seated boxer
 img_pie: In an auricular haematoma, blood collects under the skin on the front of the ear and smooths out its folds.
 health: si
 grupo: Paediatric ear, facial nerve and tumours

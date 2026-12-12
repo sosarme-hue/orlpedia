@@ -2,7 +2,7 @@
 title: Parotidectomía
 desc: Cirugía que extirpa parte o toda la glándula parótida, casi siempre por un tumor. Cómo se protege el nervio facial, tipos de parotidectomía, resultados, riesgos (debilidad facial, síndrome de Frey), recuperación y alternativas.
 img: tratam-parotidectomia
-img_alt: Esquema de la glándula parótida delante de la oreja con las ramas del nervio facial
+img_alt: Ilustración médica en 3D de la glándula parótida, delante y debajo del oído
 img_pie: El nervio facial atraviesa la parótida y divide la glándula en un lóbulo superficial y otro profundo.
 health: si
 grupo: Cabeza y cuello

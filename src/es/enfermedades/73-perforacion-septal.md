@@ -2,7 +2,7 @@
 title: Perforación septal
 desc: Un agujero en el tabique nasal que comunica las dos fosas. Puede no dar síntomas o causar costras, sangrado, silbidos y nariz tapada. Causas (cirugía previa, traumatismos, cocaína, vasculitis), estudio, cuidados locales, botones septales y cirugía de cierre.
 img: enferm-perforacion-septal
-img_alt: Ilustración esquemática de un tabique nasal con un orificio que comunica ambas fosas
+img_alt: Vista de una perforación grande del tabique nasal
 img_pie: La perforación septal es un orificio en el tabique que separa las dos fosas nasales.
 health: si
 grupo: Olfato, sangrado y traumatismos

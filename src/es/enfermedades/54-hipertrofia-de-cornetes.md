@@ -2,7 +2,7 @@
 title: Hipertrofia de cornetes
 desc: Los cornetes inferiores calientan y humedecen el aire, pero cuando se agrandan de forma persistente tapan la nariz. Causas (rinitis, desviación septal, fármacos), cómo se distingue el componente mucoso del óseo, tratamiento médico y técnicas de reducción que conservan la mucosa.
 img: enferm-hipertrofia-de-cornetes
-img_alt: Ilustración de un corte de la fosa nasal con un cornete inferior agrandado
+img_alt: Lámina histórica del Gray: pared lateral de la fosa nasal con los cornetes
 img_pie: Los cornetes inferiores pueden hincharse y estrechar el paso del aire por la nariz.
 health: si
 grupo: Rinitis y obstrucción nasal

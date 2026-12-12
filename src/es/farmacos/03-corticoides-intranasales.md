@@ -2,7 +2,7 @@
 title: Corticoides intranasales
 desc: Los sprays nasales de corticoide son el tratamiento más eficaz de la rinitis alérgica y la base del tratamiento de la rinosinusitis crónica y los pólipos nasales. Cómo actúan, qué esperar, cómo aplicarlos bien, efectos adversos y dudas frecuentes en niños y embarazo.
 img: farmac-corticoides-intranasales
-img_alt: Pulverizador nasal dosificador, ilustración genérica
+img_alt: Mano pulsando un espray nasal que libera una nube de gotas sobre fondo negro
 img_pie: Los corticoides intranasales actúan sobre la inflamación de la mucosa nasal con una absorción mínima hacia el resto del cuerpo.
 health: si
 grupo: Fármacos en ORL

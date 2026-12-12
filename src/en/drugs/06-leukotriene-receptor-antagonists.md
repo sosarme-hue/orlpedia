@@ -2,7 +2,7 @@
 title: Leukotriene receptor antagonists
 desc: Montelukast blocks leukotrienes, mediators of allergic inflammation. In ENT its role is secondary: less effective than an intranasal steroid for rhinitis, useful for some patients who also have asthma. Effectiveness, the neuropsychiatric warning and alternatives.
 img: farmac-antileucotrienos
-img_alt: Tablets on a light surface
+img_alt: Ball-and-stick model of the montelukast molecule
 img_pie: Leukotriene receptor antagonists are taken by mouth and play a supporting role in rhinitis and rhinosinusitis.
 health: si
 grupo: Medicines in ENT

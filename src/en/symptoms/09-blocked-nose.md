@@ -2,7 +2,7 @@
 title: Blocked nose
 desc: A blocked nose (nasal obstruction or congestion) is usually caused by a cold or rhinitis, but also by the septum, the turbinates, polyps or overuse of decongestant sprays. Causes, warning signs, what the doctor examines and when to refer.
 img: sintom-nariz-tapada
-img_alt: Person with a blocked nose breathing through the mouth
+img_alt: Man blowing his nose into a tissue
 img_pie: Nasal obstruction is very common and almost always benign, but persistent blockage on one side deserves examination.
 health: si
 grupo: Nose

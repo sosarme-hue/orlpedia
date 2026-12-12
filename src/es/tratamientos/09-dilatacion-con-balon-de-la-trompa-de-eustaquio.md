@@ -2,7 +2,7 @@
 title: Dilatación con balón de la trompa de Eustaquio
 desc: Un pequeño balón introducido por la nariz ensancha la trompa de Eustaquio en adultos con disfunción tubárica obstructiva persistente. Indicaciones, cómo se hace, qué dicen los ensayos, riesgos, por qué no sirve en la trompa abierta y qué alternativas hay.
 img: tratam-dilatacion-con-balon-de-la-
-img_alt: Ilustración de un catéter con balón en la trompa de Eustaquio a través de la nariz
+img_alt: Catéter con balón inflado en su extremo
 img_pie: El balón se infla durante unos minutos en la porción cartilaginosa de la trompa, cerca de su desembocadura en la nasofaringe.
 health: si
 grupo: Oído
@@ -114,7 +114,7 @@ La mayoría de los episodios de oído taponado se deben a catarros, rinitis o ba
 | Oído taponado tras un catarro o un vuelo, otoscopia normal o con leve retracción | Esperar 4-6 semanas, autoinsuflación suave, tratar la rinitis; ver [oído taponado](../../sintomas/oido-taponado/) |
 | Síntomas que duran **más de 3 meses** o recurren y limitan la vida diaria | Derivación **normal** a ORL |
 | Líquido o taponamiento **unilateral** persistente en un **adulto**, sobre todo con sangrado nasal, obstrucción nasal unilateral o bultos en el cuello | Derivación **preferente** o por **vía rápida** para descartar tumor de nasofaringe |
-| **Pérdida brusca de audición** en un oído sin causa visible en la otoscopia | Valoración **en horas o 1-2 días** (posible hipoacusia súbita) |
+| **Pérdida brusca de audición** en un oído sin causa visible en la otoscopia | Valoración **hoy mismo** (posible hipoacusia súbita) |
 | Autofonía que mejora al tumbarse | Pensar en trompa patulosa: derivación normal; **no** indicar descongestionantes ni maniobras |
 | Bolsa de retracción profunda, otorrea persistente o sospecha de colesteatoma | Derivación preferente |
 

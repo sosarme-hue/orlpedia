@@ -2,7 +2,7 @@
 title: Tonsillar hypertrophy
 desc: Large tonsils are common in childhood and almost always normal; they only matter if they cause snoring, sleep apnoea or trouble swallowing. Brodsky grades, causes, sleep studies, when to watch, tonsillectomy or tonsillotomy, and why an asymmetric tonsil in an adult needs investigating.
 img: enferm-hipertrofia-amigdalar
-img_alt: Illustration of an open mouth with two enlarged palatine tonsils either side of the uvula
+img_alt: Medical illustration of the tonsils and adenoids
 img_pie: The palatine tonsils sit on either side of the throat and can enlarge, especially in childhood.
 health: si
 grupo: Pharynx, tonsils and mouth

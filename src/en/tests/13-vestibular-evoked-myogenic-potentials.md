@@ -2,7 +2,7 @@
 title: Vestibular evoked myogenic potentials (VEMP)
 desc: VEMPs test the saccule and utricle, the two inner-ear sensors that detect gravity and straight-line movement, by recording a tiny muscle response in the neck or under the eyes to a sound or a vibration. What they are for, how they are done and how they are interpreted.
 img: prueba-potenciales-vestibulares-mi
-img_alt: Person sitting with headphones and small adhesive electrodes on the neck and under the eyes
+img_alt: Historical Gray's Anatomy plate: muscles of the neck, lateral view
 img_pie: In vestibular evoked myogenic potentials, surface electrodes record the muscle response to a brief sound or a vibration.
 health: si
 grupo: Balance

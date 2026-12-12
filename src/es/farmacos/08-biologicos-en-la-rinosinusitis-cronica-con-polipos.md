@@ -2,7 +2,7 @@
 title: Biológicos en la rinosinusitis crónica con pólipos
 desc: Dupilumab, omalizumab, mepolizumab y tezepelumab son anticuerpos que frenan la inflamación de tipo 2 y reducen los pólipos nasales, la obstrucción y la pérdida de olfato. Para quién están indicados, qué han demostrado los ensayos, riesgos, costes y cómo se evalúa la respuesta.
 img: farmac-biologicos-en-la-rinosinusi
-img_alt: Jeringa precargada de un medicamento biológico
+img_alt: Estructura cristalina de un anticuerpo IgG con sus cadenas pesadas y ligeras en colores
 img_pie: Los biológicos se administran por inyección subcutánea y se reservan para la poliposis nasal grave no controlada.
 health: si
 grupo: Fármacos en ORL

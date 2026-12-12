@@ -2,7 +2,7 @@
 title: Hipertrofia amigdalar
 desc: Las amígdalas grandes son frecuentes en la infancia y casi siempre normales; solo importan si hacen roncar, provocan apnea del sueño o dificultan tragar. Grados de Brodsky, causas, estudio del sueño, cuándo vigilar, amigdalectomía o amigdalotomía, y por qué una amígdala asimétrica en el adulto se estudia.
 img: enferm-hipertrofia-amigdalar
-img_alt: Ilustración de la boca abierta con dos amígdalas palatinas agrandadas a ambos lados de la úvula
+img_alt: Ilustración médica de las amígdalas palatinas y las adenoides
 img_pie: Las amígdalas palatinas se sitúan a ambos lados de la garganta y pueden agrandarse, sobre todo en la infancia.
 health: si
 grupo: Faringe, amígdalas y boca

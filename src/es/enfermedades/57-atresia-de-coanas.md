@@ -2,7 +2,7 @@
 title: Atresia de coanas
 desc: La atresia de coanas es el cierre congénito de la parte posterior de la nariz. Si es bilateral, el recién nacido se ahoga al mamar y necesita atención inmediata; si es unilateral, se descubre más tarde por mocos y obstrucción de un lado. Diagnóstico, CHARGE y cirugía endoscópica.
 img: enferm-atresia-de-coanas
-img_alt: Ilustración de la fosa nasal de un lactante con la salida posterior cerrada
+img_alt: TC axial y coronal de un recién nacido con atresia de coanas membranosa bilateral
 img_pie: En la atresia de coanas la salida posterior de la fosa nasal hacia la rinofaringe está cerrada por una placa ósea o mixta.
 health: si
 grupo: Rinitis y obstrucción nasal

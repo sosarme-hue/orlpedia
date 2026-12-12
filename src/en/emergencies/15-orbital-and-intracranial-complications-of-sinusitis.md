@@ -2,7 +2,7 @@
 title: Orbital and intracranial complications of sinusitis
 desc: Very few cases of sinusitis become complicated, but when infection spreads to the eye socket or the brain it can cost sight or life. Swollen eyelid with sinusitis, bulging eye, double vision, severe headache or stiff neck: what to do now, the Chandler classification and how they are treated.
 img: urgenc-complicaciones-orbitarias-e
-img_alt: Illustration of the paranasal sinuses and their relationship with the orbit and the brain
+img_alt: CT scan showing left maxillary sinusitis with facial and orbital cellulitis
 img_pie: The ethmoid sinus is separated from the orbit by a very thin plate of bone, and the frontal sinus borders the brain.
 health: si
 grupo: ENT emergencies

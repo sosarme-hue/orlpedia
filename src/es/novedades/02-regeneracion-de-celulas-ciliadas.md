@@ -2,7 +2,7 @@
 title: Regeneración de células ciliadas
 desc: Las aves regeneran sus células ciliadas; los humanos, no. Qué se sabe de las vías Atoh1, Notch y Wnt, por qué fracasaron FX-322 y LY3056480, qué se investiga en sinaptopatía, terapia celular y otoprotección, y por qué aún no hay ningún fármaco que "cure" la sordera.
 img: noveda-regeneracion-de-celulas-cil
-img_alt: Ilustración de las células ciliadas del oído interno
+img_alt: Lámina histórica del Gray: corte del órgano de Corti ampliado
 img_pie: Las células ciliadas convierten la vibración del sonido en señales nerviosas; en los mamíferos, cuando mueren, no se recuperan.
 health: si
 grupo: Avances recientes
@@ -65,7 +65,7 @@ El **tiosulfato sódico** administrado por vía intravenosa unas horas después 
 |---|---|
 | Proteger los oídos del ruido | Las células perdidas no vuelven ([escucha segura](../../oido-nariz-y-garganta/escucha-segura-auriculares-conciertos-y-ocio/)) |
 | Vigilar los fármacos ototóxicos | Audiometrías de control con cisplatino o aminoglucósidos |
-| Consultar en horas o pocos días ante una pérdida brusca | La [hipoacusia súbita](../../enfermedades/hipoacusia-subita/) tiene una ventana de tratamiento |
+| Consultar hoy mismo ante una pérdida brusca | La [hipoacusia súbita](../../enfermedades/hipoacusia-subita/) tiene una ventana de tratamiento |
 | Usar audífonos o implante si están indicados | Hoy son el tratamiento eficaz |
 | Informarse de ensayos en registros oficiales | ClinicalTrials.gov, Registro Español de Estudios Clínicos (REec) |
 

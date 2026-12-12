@@ -2,7 +2,7 @@
 title: Auditory processing disorder
 desc: In auditory processing disorder the ear picks up sound well, but the brain has difficulty analysing it: understanding in noise, following spoken instructions or telling similar sounds apart is hard. What it is, why the diagnosis is debated, how it is assessed and what helps.
 img: enferm-trastorno-del-procesamiento
-img_alt: Child in a noisy classroom trying to understand the teacher
+img_alt: Historical Gray's Anatomy plate: lateral surface of the left cerebral hemisphere
 img_pie: In auditory processing disorder peripheral hearing is usually normal, but understanding in noisy places is especially difficult.
 health: si
 grupo: Hearing and tinnitus
@@ -184,7 +184,7 @@ The paediatrician or GP is often the first to hear "they never listen", "they do
 
 The central auditory system matures until adolescence, so many children **improve with age**, especially with appropriate support. Reassessment every one or two years allows support to be adjusted. In adults with acquired APD, the course depends on the cause; rehabilitation and strategies improve daily life.
 
-**Warning signs**: seek advice promptly if a child **loses words or skills** they already had, has **seizures or absence-like episodes**, or if difficulties appear after a **head injury**. For **sudden hearing loss** in one ear, see a doctor within hours or a day or two; for difficulty speaking, weakness or visual disturbance, call **112 in Europe, 999 in the UK, or your local emergency number**.
+**Warning signs**: seek advice promptly if a child **loses words or skills** they already had, has **seizures or absence-like episodes**, or if difficulties appear after a **head injury**. For **sudden hearing loss** in one ear, see a doctor today; for difficulty speaking, weakness or visual disturbance, call **112 in Europe, 999 in the UK, or your local emergency number**.
 
 ## Myths and facts
 

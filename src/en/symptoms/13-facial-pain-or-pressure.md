@@ -2,7 +2,7 @@
 title: Facial pain or pressure
 desc: Facial pain or pressure is usually blamed on the sinuses, but it is only sinusitis if there is also a blocked nose or discharge. Migraine, headaches, teeth, the jaw joint and neuralgias explain many cases. Causes, warning signs, what the doctor examines and when to refer.
 img: sintom-dolor-o-presion-en-la-cara
-img_alt: Person pressing their cheeks and forehead with their fingers because of facial discomfort
+img_alt: Medical illustration of the paranasal sinuses with sinusitis
 img_pie: Facial pressure does not always come from the sinuses: the examination and the accompanying symptoms point to the cause.
 health: si
 grupo: Nose

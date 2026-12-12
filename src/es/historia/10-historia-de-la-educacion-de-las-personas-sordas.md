@@ -2,7 +2,7 @@
 title: Historia de la educación de las personas sordas
 desc: De los monjes de Oña y el libro de Juan Pablo Bonet (1620) a la escuela del abate de l'Épée, el Congreso de Milán de 1880, el reconocimiento de las lenguas de signos y la era del cribado neonatal y el implante coclear. Una historia con luces y sombras.
 img: histor-historia-de-la-educacion-de
-img_alt: Ilustración histórica de un aula con un maestro y alumnos sordos
+img_alt: Retrato del abad Charles-Michel de l'Épée
 img_pie: La educación de las personas sordas ha oscilado durante siglos entre la palabra hablada y la lengua de signos.
 grupo: Historia de la ORL
 rel: personajes/pedro-ponce-de-leon, audiologia/lengua-de-signos-comunidad-sorda-y-accesibilidad, personajes/alexander-graham-bell, audiologia/cribado-auditivo-neonatal, historia/historia-del-implante-coclear, audiologia/audicion-en-la-infancia-y-desarrollo-del-lenguaje

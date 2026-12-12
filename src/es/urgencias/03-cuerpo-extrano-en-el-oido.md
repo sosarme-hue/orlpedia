@@ -2,7 +2,7 @@
 title: Cuerpo extraño en el oído
 desc: Cuentas, piezas de juguete, semillas, insectos, restos de bastoncillo o pilas de botón pueden quedar en el conducto auditivo. Qué hacer ya, qué no hacer, cuándo es urgente (pila, insecto vivo, dolor o sangrado), cómo se extraen y cuándo hace falta el otorrinolaringólogo.
 img: urgenc-cuerpo-extrano-en-el-oido
-img_alt: Profesional sanitario mirando el oído de un niño con un otoscopio
+img_alt: Cuerpo extraño en el conducto auditivo externo
 img_pie: La extracción de un cuerpo extraño del oído requiere buena visión, el instrumento adecuado y un niño tranquilo.
 health: si
 grupo: Urgencias ORL

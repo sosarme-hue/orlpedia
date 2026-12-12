@@ -2,7 +2,7 @@
 title: Amigdalectomía
 desc: Quitar las amígdalas sigue siendo una de las operaciones más frecuentes, pero ya no se hace «a todos los niños con anginas». Indicaciones según AAO-HNS 2019 y SIGN, apnea del sueño infantil, ensayo NATTINA en adultos, técnicas, recuperación, hemorragia y alternativas.
 img: tratam-amigdalectomia
-img_alt: Ilustración de la orofaringe con las amígdalas palatinas a ambos lados de la úvula
+img_alt: Garganta humana con las amígdalas visibles
 img_pie: Las amígdalas palatinas se sitúan a ambos lados de la garganta, entre los pilares del paladar.
 health: si
 grupo: Garganta, voz y vía aérea

@@ -2,7 +2,7 @@
 title: Laryngopharyngeal reflux
 desc: Stomach contents (acid, pepsin, bile) that reach the larynx and pharynx can cause throat clearing, hoarseness, a lump-in-the-throat feeling and cough. It is common, over-diagnosed and does not always respond to omeprazole. How it is suspected, which tests help and how it is treated.
 img: enferm-reflujo-laringofaringeo
-img_alt: Illustration of the larynx and oesophagus with arrows showing stomach contents rising
+img_alt: Endoscopic image of the larynx with signs of laryngopharyngeal reflux
 img_pie: In laryngopharyngeal reflux, stomach contents rise beyond the oesophagus and reach the larynx and pharynx.
 health: si
 grupo: Larynx and voice

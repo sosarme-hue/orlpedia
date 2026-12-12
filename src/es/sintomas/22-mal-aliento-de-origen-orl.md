@@ -2,7 +2,7 @@
 title: Mal aliento de origen ORL
 desc: El mal aliento (halitosis) nace en la boca en la gran mayoría de los casos, pero una parte procede de la nariz, los senos paranasales, las amígdalas o la faringe. Cómo distinguirlo, qué causas ORL buscar, qué pruebas sirven, qué no hacer y cuándo consultar.
 img: sintom-mal-aliento-de-origen-orl
-img_alt: Persona que se tapa la boca con la mano con gesto de preocupación
+img_alt: Primer plano de las cerdas de un cepillo de dientes
 img_pie: La mayoría de los casos de mal aliento se originan en la boca; cuando no es así, conviene mirar la nariz, los senos y las amígdalas.
 health: si
 grupo: Garganta, voz y cuello

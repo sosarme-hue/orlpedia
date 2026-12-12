@@ -2,7 +2,7 @@
 title: Tabaco, alcohol y cáncer de cabeza y cuello
 desc: El tabaco y el alcohol causan la mayoría de los cánceres de boca, faringe y laringe, y juntos multiplican el riesgo. Cómo dañan la mucosa, cuánto baja el riesgo al dejarlos, otros factores (VPH, betel, laborales), señales de alarma y cuándo consultar.
 img: oido-n-tabaco-alcohol-y-cancer-de-
-img_alt: Ilustración esquemática de la boca, la faringe y la laringe como zonas expuestas al humo del tabaco y al alcohol
+img_alt: Cigarrillo blanco sobre una pared blanca
 img_pie: La mucosa de la boca, la faringe y la laringe recibe de lleno el humo del tabaco y el alcohol.
 health: si
 grupo: Salud y prevención

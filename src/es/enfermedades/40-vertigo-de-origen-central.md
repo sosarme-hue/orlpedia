@@ -2,7 +2,7 @@
 title: Vértigo de origen central
 desc: El vértigo central nace en el tronco del encéfalo, el cerebelo o sus conexiones, no en el oído. Puede deberse a un ictus, una migraña vestibular, una esclerosis múltiple o un tumor. Cómo distinguirlo de un vértigo periférico con HINTS, cuándo llamar al 112 y qué tratamiento tiene cada causa.
 img: enferm-vertigo-de-origen-central
-img_alt: Ilustración del cerebro con el tronco del encéfalo y el cerebelo destacados
+img_alt: Esquema lateral del cerebro con los lóbulos, el cerebelo y el tronco encefálico coloreados
 img_pie: El vértigo central se origina en las estructuras del cerebro que procesan el equilibrio, como el tronco del encéfalo y el cerebelo.
 health: si
 grupo: Equilibrio y otoneurología

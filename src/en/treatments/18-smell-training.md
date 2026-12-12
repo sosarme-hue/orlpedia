@@ -2,7 +2,7 @@
 title: Smell training
 desc: Sniffing four specific scents every day for months helps people recover their sense of smell after viral infections, COVID-19 or head injury. What it is, how to do it, how well it works, who benefits, how long to keep going and what the alternatives are.
 img: tratam-entrenamiento-olfativo
-img_alt: Illustration of four scent jars prepared for smell training
+img_alt: Glass vial of sandalwood essential oil
 img_pie: Smell training means sniffing a small set of scents attentively and repeatedly, twice a day, for months.
 health: si
 grupo: Nose and sinuses

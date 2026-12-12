@@ -2,7 +2,7 @@
 title: Flying, diving and your ears
 desc: The pressure changes of flying and diving put the Eustachian tube to the test. Why ears hurt on landing or on descent, how to equalise properly, who should not fly or dive, what barotrauma is and when an ear problem after a flight or a dive is an emergency.
 img: oido-n-viajar-en-avion-bucear-y-oi
-img_alt: Illustration of an aeroplane and a diver next to a diagram of the middle ear and Eustachian tube
+img_alt: Two scuba divers giving the OK sign underwater
 img_pie: When flying and diving, the middle ear has to equalise its pressure with the outside through the Eustachian tube.
 health: si
 grupo: Health and prevention

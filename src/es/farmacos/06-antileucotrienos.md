@@ -2,7 +2,7 @@
 title: Antileucotrienos
 desc: El montelukast bloquea los leucotrienos, mediadores de la inflamación alérgica. En ORL su papel es secundario: menos eficaz que el corticoide intranasal en la rinitis, útil en algunos pacientes con asma asociada. Eficacia, alerta neuropsiquiátrica y alternativas.
 img: farmac-antileucotrienos
-img_alt: Comprimidos sobre una superficie clara
+img_alt: Modelo molecular de bolas y varillas del montelukast
 img_pie: Los antileucotrienos se toman por boca y su papel en la rinitis y la rinosinusitis es complementario.
 health: si
 grupo: Fármacos en ORL

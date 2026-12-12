@@ -2,7 +2,7 @@
 title: Rinitis medicamentosa
 desc: La rinitis medicamentosa es la congestión nasal de rebote que aparece al usar sprays descongestionantes (oximetazolina, xilometazolina) más de 5-7 días: cuanto más se usan, más se tapa la nariz. Por qué ocurre, cómo dejar el spray sin sufrir y qué tratamientos ayudan.
 img: enferm-rinitis-medicamentosa
-img_alt: Ilustración de un spray nasal junto a una nariz con los cornetes inflamados
+img_alt: Cornetes nasales con la mucosa enrojecida e inflamada
 img_pie: El uso continuado de descongestionantes nasales provoca una obstrucción de rebote que obliga a seguir usándolos.
 health: si
 grupo: Rinitis y obstrucción nasal

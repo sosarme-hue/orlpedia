@@ -2,7 +2,7 @@
 title: Are antibiotics needed for ear infections?
 desc: Often not. Most acute middle ear infections clear up on their own within 2-3 days with pain relief; antibiotics are kept for babies, severe cases or those that do not improve. Otitis externa is treated with drops and glue ear does not need antibiotics.
 img: pregun-hacen-falta-antibioticos-pa
-img_alt: Illustration of an inflamed middle ear behind the eardrum
+img_alt: Culture plate of Staphylococcus aureus with an antibiotic sensitivity test
 img_pie: Not all ear infections are the same: the type decides whether antibiotics are needed and in what form.
 health: si
 grupo: Frequently asked questions

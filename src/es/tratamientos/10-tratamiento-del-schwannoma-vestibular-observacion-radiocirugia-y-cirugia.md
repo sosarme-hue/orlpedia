@@ -2,7 +2,7 @@
 title: Tratamiento del schwannoma vestibular: observación, radiocirugía y cirugía
 desc: El schwannoma vestibular (neurinoma del acústico) es un tumor benigno que muchas veces no crece. Cómo se decide entre vigilar con resonancias, radiocirugía o cirugía, qué dicen la guía EANO y el ensayo V-REX, y qué pasa con la audición, el equilibrio y el nervio facial.
 img: tratam-tratamiento-del-schwannoma-
-img_alt: Ilustración del conducto auditivo interno y el ángulo pontocerebeloso con un tumor del nervio vestibular
+img_alt: TC de planificación de radiocirugía de un schwannoma vestibular izquierdo
 img_pie: El schwannoma vestibular nace en la vaina del nervio vestibular, dentro del conducto auditivo interno, y puede extenderse hacia el ángulo pontocerebeloso.
 health: si
 grupo: Oído
@@ -108,7 +108,7 @@ El médico de familia es a menudo quien detecta la **asimetría auditiva**. Las 
 | Situación | Actitud |
 |---|---|
 | Hipoacusia o acúfeno **unilateral** progresivo sin causa en la otoscopia | Audiometría y derivación **normal-preferente** a ORL para valorar resonancia |
-| **Pérdida brusca de audición** en un oído | Valoración **en horas o 1-2 días** (hipoacusia súbita; hasta un pequeño porcentaje esconde un schwannoma) |
+| **Pérdida brusca de audición** en un oído | Valoración **hoy mismo** (hipoacusia súbita; hasta un pequeño porcentaje esconde un schwannoma) |
 | Schwannoma conocido en observación con nueva cefalea intensa, vómitos, torpeza para caminar, visión borrosa o somnolencia | **Urgencias** (posible hidrocefalia) |
 | Debilidad facial nueva tras cirugía o radiocirugía | Consulta **en 1-2 días** con el equipo tratante; proteger el ojo |
 | Ojo que no cierra, enrojecido o doloroso | Valoración **el mismo día** (riesgo de úlcera corneal) |

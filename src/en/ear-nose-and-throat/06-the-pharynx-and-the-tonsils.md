@@ -2,7 +2,7 @@
 title: The pharynx and the tonsils
 desc: The pharynx is the muscular tube shared by air and food, from behind the nose to the entrance of the oesophagus; it holds the tonsils and adenoids, part of Waldeyer's ring. Anatomy, functions, changes with age, examination and the commonest problems.
 img: oido-n-la-faringe-y-las-amigdalas
-img_alt: Illustration of a side view of the head showing the nasopharynx, oropharynx, hypopharynx and tonsils
+img_alt: Historical Gray's Anatomy plate: sagittal section of nose, mouth, pharynx and larynx
 img_pie: The pharynx has three levels: nasopharynx, oropharynx and hypopharynx.
 health: si
 grupo: How they work

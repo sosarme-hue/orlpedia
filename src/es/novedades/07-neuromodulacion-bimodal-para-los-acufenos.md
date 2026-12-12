@@ -2,7 +2,7 @@
 title: Neuromodulación bimodal para los acúfenos
 desc: Combinar sonidos con una estimulación eléctrica suave de la lengua o de la cara busca «reprogramar» los circuitos que generan el acúfeno. Ensayos TENT-A, aprobación de la FDA en 2023, qué beneficio ofrece, sus límites y dónde encaja junto a la terapia cognitivo-conductual y los audífonos.
 img: noveda-neuromodulacion-bimodal-par
-img_alt: Ilustración de unos auriculares y un pequeño dispositivo de estimulación
+img_alt: Lámina histórica del Gray: músculos extrínsecos de la lengua, lado izquierdo
 img_pie: La neuromodulación bimodal combina sonido con estimulación somatosensorial para modificar la actividad de las vías auditivas.
 health: si
 grupo: Avances recientes
@@ -70,7 +70,7 @@ Según los ensayos, los candidatos serían adultos con **acúfeno crónico** (m�
 | Bilateral, con hipoacusia simétrica por edad o ruido | Acúfeno asociado a pérdida auditiva | Audiometría; audífonos, educación, terapia sonora |
 | **Unilateral** o con hipoacusia asimétrica | Puede deberse a un [schwannoma vestibular](../../enfermedades/schwannoma-vestibular/) | Derivación a ORL y resonancia magnética |
 | **Pulsátil** (late con el pulso) | Causa vascular (estenosis, malformación, paraganglioma) | Derivación preferente; estudio de imagen |
-| Con pérdida auditiva **brusca** | [Sordera súbita](../../urgencias/sordera-subita-urgencia-auditiva/) | Valoración en horas o pocos días |
+| Con pérdida auditiva **brusca** | [Sordera súbita](../../urgencias/sordera-subita-urgencia-auditiva/) | Valoración hoy mismo |
 | Con vértigo episódico y plenitud ótica | [Enfermedad de Ménière](../../enfermedades/enfermedad-de-meniere/) | Derivación a ORL |
 | Con ideas de suicidio, ansiedad o depresión grave | Urgencia de salud mental | Atención inmediata; 024 (línea de atención a la conducta suicida) o 112 |
 | Somático (cambia con mandíbula o cuello) | Componente somatosensorial | Valorar trastorno temporomandibular o cervical; candidato a estudios bimodales |

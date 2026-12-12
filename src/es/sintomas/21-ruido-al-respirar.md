@@ -2,7 +2,7 @@
 title: Ruido al respirar (estridor)
 desc: El estridor es un ruido agudo al respirar que indica que el aire pasa por un tramo estrecho de la laringe o la tráquea. En el lactante suele deberse a laringomalacia y en el niño pequeño al crup, pero también puede avisar de una obstrucción grave. Causas, signos de alarma y quién lo valora.
 img: sintom-ruido-al-respirar
-img_alt: Ilustración de la vía aérea superior con un estrechamiento en la laringe
+img_alt: Ilustración médica de la anatomía de la tráquea
 img_pie: El estridor nace en la laringe o la tráquea; su momento en el ciclo respiratorio orienta sobre dónde está el estrechamiento.
 health: si
 grupo: Garganta, voz y cuello

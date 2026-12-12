@@ -2,7 +2,7 @@
 title: Chemotherapy and immunotherapy for head and neck cancer
 desc: Cisplatin, cetuximab, pembrolizumab, nivolumab and other drugs against head and neck cancer: when they are combined with radiotherapy or surgery, what they offer in recurrent or metastatic disease, side effects and care.
 img: tratam-quimioterapia-e-inmunoterap
-img_alt: Oncology day unit with an intravenous infusion system
+img_alt: Ball model of the cisplatin molecule
 img_pie: Most systemic treatments for head and neck cancer are given intravenously in the hospital day unit.
 health: si
 grupo: Head and neck

@@ -14,7 +14,7 @@ rel: farmacos/betahistina-y-diureticos-en-la-enfermedad-de-meniere, tratamientos
 - **Cuánto afecta:** Es poco frecuente: los estudios dan prevalencias muy dispares, de 3,5 a 513 por 100 000 habitantes; en EE. UU. se estima alrededor de 190 por 100 000 (Harris y Alexander, 2010). Suele empezar entre los 40 y los 60 años.
 - **Síntomas o cómo se detecta:** Por la historia de crisis típicas y una audiometría que demuestra una hipoacusia neurosensorial de frecuencias graves y medias en el oído afectado, según los criterios de la Bárány Society (2015). La resonancia descarta otras causas y, con técnicas especiales, puede mostrar el hidrops.
 - **Tratamiento y seguimiento:** Tratamiento escalonado: fármacos para la crisis, educación y hábitos de vida, betahistina o diuréticos (con evidencia limitada), corticoides o gentamicina intratimpánicos y, en pocos casos, cirugía. Rehabilitación vestibular, audífonos y apoyo psicológico cuando hacen falta.
-- **Cuándo consultar o ir a urgencias:** Consulta si tienes crisis de vértigo con zumbidos u oído taponado. Ve a urgencias si es tu primer vértigo intenso con cualquier síntoma neurológico, y consulta en horas o un día si pierdes audición de forma brusca.
+- **Cuándo consultar o ir a urgencias:** Consulta si tienes crisis de vértigo con zumbidos u oído taponado. Ve a urgencias si es tu primer vértigo intenso con cualquier síntoma neurológico, y consulta hoy mismo si pierdes audición de forma brusca.
 
 ## Qué es
 
@@ -124,7 +124,7 @@ El médico de familia sospecha la enfermedad por la historia (crisis espontánea
 | Situación | Actitud |
 |---|---|
 | Vértigo con síntomas neurológicos (habla, visión doble, debilidad, ataxia), cefalea brusca intensa o primer vértigo intenso en persona con riesgo vascular | **Urgente (112 / urgencias)**: descartar ictus |
-| Pérdida brusca de audición en uno o ambos oídos | **Urgente en horas o 1-2 días** a ORL; ver [sordera súbita](../../urgencias/sordera-subita-urgencia-auditiva/) |
+| Pérdida brusca de audición en uno o ambos oídos | **Urgente hoy mismo** a ORL; ver [sordera súbita](../../urgencias/sordera-subita-urgencia-auditiva/) |
 | Crisis de caída (Tumarkin) | **Preferente** a ORL; consejo inmediato sobre conducción y trabajos de riesgo |
 | Sospecha de Ménière (crisis de vértigo con síntomas auditivos fluctuantes) | **Normal-preferente** a ORL para audiometría y resonancia |
 | Hipoacusia asimétrica o acúfeno unilateral persistente | Derivación a ORL para estudio (resonancia) |
@@ -140,7 +140,7 @@ La evolución es **imprevisible**. Muchas personas tienen años de crisis en rac
 
 **Conducción y trabajo**: si las crisis son imprevisibles o hay crisis de caída, no se debe conducir ni trabajar en alturas o con maquinaria peligrosa hasta que estén controladas. En España, el Reglamento General de Conductores (anexo IV) exige que no haya alteraciones del equilibrio «permanentes, evolutivos o intensos», y lo valora el centro de reconocimiento de conductores; en el Reino Unido hay que informar a la DVLA de los vértigos súbitos e incapacitantes.
 
-**Señales de alarma**: llama al **112** o acude a urgencias si el vértigo se acompaña de **dificultad para hablar**, **visión doble**, **debilidad o entumecimiento**, **torpeza**, **dolor de cabeza intenso y brusco** o **imposibilidad de caminar**, o si los vómitos impiden beber durante horas. Consulta en horas o en uno o dos días si pierdes audición de forma brusca o si empiezas a tener **caídas súbitas**.
+**Señales de alarma**: llama al **112** o acude a urgencias si el vértigo se acompaña de **dificultad para hablar**, **visión doble**, **debilidad o entumecimiento**, **torpeza**, **dolor de cabeza intenso y brusco** o **imposibilidad de caminar**, o si los vómitos impiden beber durante horas. Consulta hoy mismo si pierdes audición de forma brusca o si empiezas a tener **caídas súbitas**.
 
 ## Mitos y realidades
 

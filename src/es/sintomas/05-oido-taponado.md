@@ -2,7 +2,7 @@
 title: Oído taponado
 desc: La sensación de oído taponado o lleno suele deberse a cera, agua, un catarro o un problema de la trompa de Eustaquio, pero también puede ser la primera señal de una sordera súbita, que se trata en horas. Causas, alarma, pruebas y qué hacer.
 img: sintom-oido-taponado
-img_alt: Ilustración de una persona que se toca la oreja con gesto de molestia
+img_alt: Restos de cerumen seco extraídos del oído
 img_pie: La sensación de oído taponado tiene causas muy distintas, casi siempre benignas.
 health: si
 grupo: Oído y equilibrio
@@ -12,7 +12,7 @@ rel: enfermedades/tapon-de-cerumen, enfermedades/disfuncion-de-la-trompa-de-eust
 
 - **Qué puede significar:** La sensación de oído taponado, lleno o «con presión» (en los textos médicos, **plenitud ótica**) aparece cuando algo impide que el sonido o el aire circulen con normalidad por el oído externo o medio, pero también cuando sufre el oído interno. Es un síntoma, no un diagnóstico.
 - **Causas más frecuentes:** El [tapón de cerumen](../../enfermedades/tapon-de-cerumen/), el agua retenida tras el baño, la [disfunción de la trompa de Eustaquio](../../enfermedades/disfuncion-de-la-trompa-de-eustaquio/) con los catarros y las alergias, la [otitis media con derrame](../../enfermedades/otitis-media-con-derrame/) y el [barotrauma](../../enfermedades/barotrauma-otico/) tras volar o bucear.
-- **Signos de alarma:** Un oído que se tapona **de golpe y oye mucho menos** sin cera visible puede ser una [hipoacusia súbita](../../enfermedades/hipoacusia-subita/), que se valora **en horas o en uno o dos días**. También el taponamiento con vértigo intenso, parálisis facial, dolor y supuración, o el que persiste en un solo oído en un adulto.
+- **Signos de alarma:** Un oído que se tapona **de golpe y oye mucho menos** sin cera visible puede ser una [hipoacusia súbita](../../enfermedades/hipoacusia-subita/), que se valora **hoy mismo**. También el taponamiento con vértigo intenso, parálisis facial, dolor y supuración, o el que persiste en un solo oído en un adulto.
 - **Quién lo valora:** El médico de familia o el pediatra (otoscopia y diapasones), el otorrinolaringólogo (endoscopia, timpanometría, audiometría y tratamiento) y, si hay pérdida de audición permanente, el audiólogo o audioprotesista.
 
 ## Qué es y cómo describirlo
@@ -55,7 +55,7 @@ Existe además el caso contrario, la **trompa de Eustaquio abierta (patulosa)**,
 | **Otitis media aguda** | Dolor intenso, fiebre, tras un catarro | Moderada; suele curar sola |
 | **Otitis externa** | Dolor al tocar la oreja, picor, conducto hinchado | Moderada; gotas óticas |
 | **Barotrauma ótico** | Tras volar, bucear o una explosión; dolor; a veces sangre en el tímpano | Leve-moderada; si hay vértigo o sordera, urgente |
-| **Hipoacusia súbita** | Un oído, inicio en horas, sin cera ni otitis; zumbido; Weber hacia el oído sano | **Urgente: en horas o en uno o dos días** |
+| **Hipoacusia súbita** | Un oído, inicio en horas, sin cera ni otitis; zumbido; Weber hacia el oído sano | **Urgente: hoy mismo** |
 | **Enfermedad de Ménière** | Crisis de vértigo de 20 min a 12 h con plenitud, zumbido grave y sordera fluctuante | Crónica; valoración preferente |
 | **[Trompa de Eustaquio abierta](../../enfermedades/trompa-de-eustaquio-abierta/)** | Autofonía, oye su respiración; mejora tumbado; pérdida de peso | Benigna pero molesta |
 | **Dehiscencia del canal semicircular superior** | Oye sus pasos, latidos o movimientos de los ojos; vértigo con ruidos fuertes | Rara; estudio por ORL |

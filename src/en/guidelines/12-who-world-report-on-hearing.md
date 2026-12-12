@@ -2,7 +2,7 @@
 title: WHO World Report on Hearing
 desc: The first WHO World Report on Hearing (2021): key figures, the new grading of hearing loss, the H.E.A.R.I.N.G. package, integrated people-centred ear and hearing care, targets for 2030 and what it means for the UK, Spain and everyday practice.
 img: guias-informe-mundial-sobre-la-aud
-img_alt: Older person wearing a hearing aid talking with family
+img_alt: Large globe on display in a university hall
 img_pie: The WHO proposes integrating ear and hearing care into primary care across the whole life course.
 health: si
 grupo: Guidelines and societies
@@ -13,7 +13,7 @@ rel: oido-nariz-y-garganta/la-perdida-auditiva-en-el-mundo, audiologia/grados-de
 - **What it is:** The **World Report on Hearing** of the **World Health Organization**, published on **3 March 2021**, World Hearing Day. It is the first WHO document to bring together the epidemiology, the solutions and a roadmap for ear and hearing care worldwide, in response to World Health Assembly resolution **WHA70.13** (2017).
 - **Why it matters:** More than **1.5 billion** people have some degree of hearing loss and about **430 million** have disabling hearing loss; by **2050** the figures could reach **2.5 billion** and **700 million** respectively. Unaddressed hearing loss costs close to **US$ 980 billion a year** (WHO, 2021).
 - **What it recommends:** A life-course package of interventions (**H.E.A.R.I.N.G.**) integrated into **primary care** and universal health coverage, a **new grading of hearing loss** and improvement targets for 2030.
-- **When to get help:** If you hear less well, have persistent ringing, ear discharge, or your child does not respond to sounds or is not talking as expected for their age; for **sudden hearing loss in one ear**, within hours or a day or two.
+- **When to get help:** If you hear less well, have persistent ringing, ear discharge, or your child does not respond to sounds or is not talking as expected for their age; for **sudden hearing loss in one ear**, today.
 
 *This text summarises a public health document. It does not replace assessment by a professional or a hearing test.*
 

@@ -2,7 +2,7 @@
 title: Mal de débarquement syndrome
 desc: A persistent rocking sensation, as if still on a boat, that begins after getting off a cruise, a plane or a train and, oddly, improves when travelling by car again. 2020 Bárány criteria, why tests are normal, readaptation, brain stimulation and outlook.
 img: enferm-sindrome-de-mal-de-desembar
-img_alt: Illustration of a person on land feeling a rocking sensation after a boat trip
+img_alt: Boat sailing a Norwegian fjord seen from above
 img_pie: In mal de débarquement syndrome the brain keeps "rocking" after the motion has ended.
 health: si
 grupo: Balance and neurotology

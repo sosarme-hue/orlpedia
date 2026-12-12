@@ -2,7 +2,7 @@
 title: History of tracheostomy
 desc: Opening the windpipe to save a life is one of the oldest operations in medicine. From Greek descriptions to 19th-century diphtheria, the 1952 Copenhagen polio epidemic, percutaneous tracheostomy and today's safe care.
 img: histor-historia-de-la-traqueotomia
-img_alt: Old illustration of a tracheostomy tube and its placement in the neck
+img_alt: Portrait of the anatomist Girolamo Fabrizi d'Acquapendente
 img_pie: The tracheostomy tube has evolved from a straight metal pipe to devices with a cuff, inner cannula and speaking valve.
 grupo: History of ENT
 rel: tratamientos/traqueotomia-y-cuidados-de-la-traqueostomia, urgencias/emergencias-en-el-paciente-traqueostomizado, personajes/chevalier-jackson, historia/historia-de-la-laringectomia-y-la-voz-sin-laringe, urgencias/estridor-y-obstruccion-aguda-de-la-via-aerea, historia/historia-de-la-otorrinolaringologia

@@ -7,6 +7,7 @@ campo: Otología, neurociencia auditiva, implantes cocleares
 aporte: Desarrolló el implante coclear multicanal de Melbourne (primer paciente, 1978)
 premio: Premio Lasker-DeBakey de Investigación Clínica (2013); Russ Prize (2015)
 img: person-graeme-clark
+img_alt: Retrato al óleo del profesor Graeme Clark
 grupo: Personajes
 rel: historia/historia-del-implante-coclear, audiologia/implante-coclear-en-ninos, audiologia/implante-coclear-en-adultos, tratamientos/cirugia-del-implante-coclear, personajes/william-house, personajes/ingeborg-y-erwin-hochmair
 ---

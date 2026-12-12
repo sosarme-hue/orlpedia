@@ -2,7 +2,7 @@
 title: Tumores malignos nasosinusales
 desc: Cánceres raros de la nariz y los senos paranasales: carcinoma epidermoide, adenocarcinoma (ligado al polvo de madera), estesioneuroblastoma, melanoma mucoso y otros. Síntomas de alarma unilaterales, diagnóstico, estadificación TNM, cirugía endoscópica o abierta, radioterapia, quimioterapia y pronóstico.
 img: enferm-tumores-malignos-nasosinusa
-img_alt: Ilustración de la cara con la fosa nasal y el seno maxilar de un lado ocupados por una masa
+img_alt: Microfotografía de un estesioneuroblastoma o neuroblastoma olfativo
 img_pie: Los tumores malignos nasosinusales suelen dar síntomas de un solo lado, parecidos al principio a los de una sinusitis.
 health: si
 grupo: Rinología avanzada y base del cráneo

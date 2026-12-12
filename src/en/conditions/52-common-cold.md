@@ -2,7 +2,7 @@
 title: Common cold
 desc: The common cold is a mild viral infection of the nose and throat, mostly caused by rhinoviruses. Adults have 2-4 a year and children 6-8. It clears up on its own in 7-10 days; antibiotics do not help. What really relieves symptoms, what does not, and when to seek help.
 img: enferm-resfriado-comun
-img_alt: Illustration of a person with a tissue and cold symptoms
+img_alt: Model of the capsid of a human rhinovirus, a cause of the common cold
 img_pie: The common cold is a mild viral infection that gets better on its own within one or two weeks.
 health: si
 grupo: Rhinitis and nasal obstruction

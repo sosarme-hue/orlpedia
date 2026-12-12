@@ -2,7 +2,7 @@
 title: Auditory neuropathy
 desc: In auditory neuropathy the inner ear picks up sound, but the signal does not reach the brain properly synchronised: people hear but understand poorly, especially in noise. Causes (prematurity, jaundice, OTOF), diagnosis with otoacoustic emissions and ABR, hearing aids, cochlear implants and gene therapy.
 img: enferm-neuropatia-auditiva
-img_alt: Diagram of the cochlea and auditory nerve with a disorganised signal
+img_alt: Historical Gray's Anatomy plate: diagram of the reticular lamina of the organ of Corti
 img_pie: In auditory neuropathy the outer hair cells work, but transmission of the signal to the nerve and brainstem is poor or desynchronised.
 health: si
 grupo: Hearing and tinnitus
@@ -170,7 +170,7 @@ Paediatricians, health visitors and practice nurses are key to ensuring that **n
 
 The outlook depends on the cause, the timing of diagnosis and the intervention. Children with presynaptic forms who are implanted in time usually develop spoken language comparable to that of other implanted children. Transient neonatal forms may normalise. Progressive postsynaptic forms need ongoing follow-up and multimodal communication. Follow-up includes audiometry, speech audiometry, language assessment and school support.
 
-**Warning signs**: seek advice soon if a baby **does not startle at loud noises**, does not turn towards voices by around 6 months or does not say simple words by 12-18 months; if a child with hearing aids **is not progressing** with language; or if hearing **worsens with fever**. For **sudden hearing loss** in one ear, see a doctor within hours or a day or two.
+**Warning signs**: seek advice soon if a baby **does not startle at loud noises**, does not turn towards voices by around 6 months or does not say simple words by 12-18 months; if a child with hearing aids **is not progressing** with language; or if hearing **worsens with fever**. For **sudden hearing loss** in one ear, see a doctor today.
 
 ## Myths and facts
 

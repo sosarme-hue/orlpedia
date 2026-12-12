@@ -2,7 +2,7 @@
 title: The vestibular system and balance
 desc: Balance depends on the inner ear, vision, sensors in muscles and joints, and the brain, which brings it all together. How the semicircular canals and otoliths work, which reflexes keep us steady, why vertigo happens and how balance is examined.
 img: oido-n-el-sistema-vestibular-y-el-
-img_alt: Illustration of the posterior labyrinth with the three semicircular canals, the utricle and the saccule
+img_alt: Medical illustration of inner ear anatomy
 img_pie: The semicircular canals sense head rotation and the otoliths sense gravity and linear acceleration.
 health: si
 grupo: How they work

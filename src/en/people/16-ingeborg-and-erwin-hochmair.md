@@ -7,6 +7,7 @@ campo: Electrical engineering, hearing implants
 aporte: Created the first microelectronic multichannel cochlear implant (Vienna, 1977) and founded MED-EL
 premio: Lasker~DeBakey Award (Ingeborg Hochmair, 2013); Russ Prize (both, 2015)
 img: person-ingeborg-y-erwin-hochmair
+img_alt: Portrait of the engineer Ingeborg Hochmair-Desoyer
 grupo: People
 rel: historia/historia-del-implante-coclear, audiologia/implante-coclear-en-adultos, audiologia/implantes-de-oido-medio, audiologia/implantes-de-conduccion-osea, personajes/graeme-clark, personajes/william-house
 ---

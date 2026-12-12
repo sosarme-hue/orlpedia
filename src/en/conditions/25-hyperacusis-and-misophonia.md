@@ -2,7 +2,7 @@
 title: Hyperacusis and misophonia
 desc: Hyperacusis is intolerance of everyday sounds that do not bother most people; in misophonia, specific sounds (chewing, breathing, typing) trigger anger or disgust. Causes, assessment, sound therapy, cognitive behavioural therapy and what to avoid.
 img: enferm-hiperacusia-y-misofonia
-img_alt: Person covering their ears in an environment with everyday noise
+img_alt: Three types of earplugs: foam, mouldable and pre-formed
 img_pie: In hyperacusis and misophonia the problem is not an ear that hears more, but how the auditory system and the brain process and appraise sound.
 health: si
 grupo: Hearing and tinnitus
@@ -176,7 +176,7 @@ The GP or paediatrician listens, examines the ear, reviews medicines and risk fa
 
 Hyperacusis usually **improves with treatment** over months; progress is slow and uneven, and setbacks after intense exposure are common but temporary. Misophonia tends to be more persistent, but CBT and coping strategies greatly reduce its impact. Repeated questionnaires and ULLs allow progress to be measured.
 
-**Warning signs**: seek help **immediately** (112 in Europe, 999 in the UK, or your local emergency number) if sound intolerance appears with **facial weakness**, difficulty speaking, double vision or a sudden severe headache. See a doctor **within hours or a day or two** if it comes with **sudden hearing loss** in one ear, severe vertigo or a head injury.
+**Warning signs**: seek help **immediately** (112 in Europe, 999 in the UK, or your local emergency number) if sound intolerance appears with **facial weakness**, difficulty speaking, double vision or a sudden severe headache. See a doctor **today** if it comes with **sudden hearing loss** in one ear, severe vertigo or a head injury.
 
 ## Myths and facts
 

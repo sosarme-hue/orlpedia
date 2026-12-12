@@ -2,7 +2,7 @@
 title: Tonsillectomy
 desc: Removing the tonsils is still one of the most common operations, but it is no longer done for every child with sore throats. Indications according to AAO-HNS 2019 and SIGN, childhood sleep apnoea, the NATTINA trial in adults, techniques, recovery, bleeding and alternatives.
 img: tratam-amigdalectomia
-img_alt: Illustration of the oropharynx with the palatine tonsils on either side of the uvula
+img_alt: Human throat with the tonsils visible
 img_pie: The palatine tonsils sit on either side of the throat, between the arches of the palate.
 health: si
 grupo: Throat, voice and airway

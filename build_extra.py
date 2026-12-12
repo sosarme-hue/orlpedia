@@ -281,7 +281,7 @@ def home(lang, g, allsec):
     portals = '<div class="wrap"><div class="oportals">' + "".join(
         f'<a class="oportal {c}" href="{u}" data-letter="{lt}"><div><span class="eyebrow">{ey}</span><h2>{h}</h2><p>{p}</p></div><strong>{s} · {n} {L("fichas", "articles")}</strong></a>' for c, lt, ey, h, p, s, u, n in PORT) + '</div>'
     alert = (f'<div class="oalert" id="urgente"><strong>{L("La pérdida súbita de audición necesita atención inmediata.", "Sudden hearing loss needs immediate medical attention.")}</strong>'
-             f'<p>{L("No esperes a completar una búsqueda en internet si pierdes audición de forma repentina: se valora en horas, no en semanas. También son urgencias la dificultad para respirar o el estridor, el babeo o no poder tragar, un sangrado nasal que no cede, la sospecha de que un niño ha tragado una pila de botón y el vértigo con síntomas neurológicos: llama al 112. Esta web no hace triaje.", "Do not delay seeking care to finish an internet search if you suddenly lose hearing: it needs assessment within hours, not weeks. Difficulty breathing or stridor, drooling or being unable to swallow, a nosebleed that will not stop, a child who may have swallowed a button battery and vertigo with neurological symptoms are emergencies too: call 112 in Europe or your local emergency number. This site does not triage.")}</p>'
+             f'<p>{L("No esperes a completar una búsqueda en internet si pierdes audición de forma repentina: solicita valoración médica hoy. También son urgencias la dificultad para respirar o el estridor, el babeo o no poder tragar, un sangrado nasal que no cede, la sospecha de que un niño ha tragado una pila de botón y el vértigo con síntomas neurológicos: llama al 112. Esta web no hace triaje.", "Do not delay seeking care to finish an internet search if you suddenly lose hearing: ask for a medical assessment today. Difficulty breathing or stridor, drooling or being unable to swallow, a nosebleed that will not stop, a child who may have swallowed a button battery and vertigo with neurological symptoms are emergencies too: call 112 in Europe or your local emergency number. This site does not triage.")}</p>'
              f'<p class="olinks">{alink("urgencias/sordera-subita-urgencia-auditiva")} · {alink("urgencias/pila-de-boton-y-imanes-en-ninos")} · {alink("urgencias/vertigo-agudo-cuando-es-un-ictus")} · '
              f'<a href="{sec_url("urgencias")}">{L(f"Las {n_urg} urgencias ORL →", f"All {n_urg} ENT emergencies →")}</a> · '
              f'<a href="{L("https://www.nidcd.nih.gov/es/espanol/sordera-subita", "https://www.nidcd.nih.gov/health/sudden-deafness")}" target="_blank" rel="noopener">{L("NIDCD: sordera súbita ↗", "NIDCD: sudden deafness ↗")}</a></p></div></div>')
@@ -438,9 +438,9 @@ def home(lang, g, allsec):
 
     body = ('<div class="och">' + hero + portals + alert + laminas + oido + nariz + garganta + trans + audio + aprender + urg + pru + tra + historia
             + guias + bl + faq + consulta + consulta_js + red + editorial + zoom_dlg + '</div>')
-    title = L("Orlpedia · Escuchar. Respirar. Hablar y tragar: otorrinolaringología", "Orlpedia · Hear. Breathe. Speak and swallow: otolaryngology (ENT)")
-    desc = L("Escuchar. Respirar. Hablar y tragar. Enciclopedia de otorrinolaringología en español y en inglés: oído y equilibrio, nariz y senos paranasales, garganta, voz y laringe, audiología y rehabilitación, urgencias, pruebas, tratamientos y fármacos, con fuentes científicas actuales.",
-             "Hear. Breathe. Speak and swallow. An encyclopedia of otolaryngology (ENT) in English and Spanish: ear and balance, nose and sinuses, throat, voice and larynx, audiology and rehabilitation, emergencies, tests, treatments and medicines, with up-to-date scientific sources.")
+    title = L("Orlpedia | Otorrinolaringología, oído, nariz y garganta", "Orlpedia | Otolaryngology: ear, nose and throat (ENT)")
+    desc = L("Enciclopedia independiente de otorrinolaringología: enfermedades del oído, la nariz y la garganta, pruebas y tratamientos, con fuentes científicas actuales.",
+             "An independent encyclopedia of otolaryngology: ear, nose and throat conditions, tests and treatments, with up-to-date scientific sources.")
     g["write"](path, g["page"](lang, path, title, desc, body, full_title=True))
 
 

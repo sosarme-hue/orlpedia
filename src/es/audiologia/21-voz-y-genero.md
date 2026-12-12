@@ -2,7 +2,7 @@
 title: Voz y género
 desc: Por qué las voces de hombres y mujeres suenan distinto, cómo influyen las hormonas a lo largo de la vida y qué opciones existen (logopedia, hormonas y fonocirugía) para las personas trans y no binarias que desean una voz acorde con su identidad.
 img: audiol-voz-y-genero
-img_alt: Ilustración de la laringe y las cuerdas vocales con ondas sonoras de distinta frecuencia
+img_alt: Coro de un instituto estadounidense actuando en un concierto
 img_pie: La voz depende de la laringe, pero también de la resonancia, la entonación y la forma de hablar.
 health: si
 grupo: Voz, habla y logopedia

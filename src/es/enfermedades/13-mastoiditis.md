@@ -2,7 +2,7 @@
 title: Mastoiditis
 desc: Infección de las celdillas óseas de la mastoides, detrás de la oreja, casi siempre como complicación de una otitis media aguda en niños pequeños. Es poco frecuente pero potencialmente grave: requiere ingreso, antibiótico intravenoso y a veces cirugía. Síntomas, diagnóstico, tratamiento y cuándo ir a urgencias.
 img: enferm-mastoiditis
-img_alt: Esquema del hueso temporal con la mastoides y sus celdillas aéreas detrás del oído medio
+img_alt: Esquema de una otitis media con mastoiditis en el oído derecho
 img_pie: La mastoides es la parte del hueso temporal que se palpa detrás de la oreja; sus celdillas comunican con el oído medio.
 health: si
 grupo: Oído externo y medio

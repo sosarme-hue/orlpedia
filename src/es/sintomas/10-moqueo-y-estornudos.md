@@ -2,7 +2,7 @@
 title: Moqueo y estornudos
 desc: El moqueo (rinorrea) y los estornudos suelen deberse a un resfriado o a una rinitis alérgica o no alérgica. El color del moco no indica si hace falta antibiótico. Causas por frecuencia, signos de alarma como el líquido claro de un solo lado, qué explora el médico y cuándo derivar.
 img: sintom-moqueo-y-estornudos
-img_alt: Persona que estornuda sobre un pañuelo
+img_alt: Hombre estornudando y tapándose con la mano
 img_pie: Moqueo y estornudos son la forma en que la nariz se defiende de virus, alérgenos e irritantes.
 health: si
 grupo: Nariz

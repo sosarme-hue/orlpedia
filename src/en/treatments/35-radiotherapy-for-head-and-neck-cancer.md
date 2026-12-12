@@ -2,7 +2,7 @@
 title: Radiotherapy for head and neck cancer
 desc: Radiotherapy cures or controls many cancers of the mouth, pharynx, larynx, nasopharynx and salivary glands, alone, after surgery or with chemotherapy. How IMRT works, what it feels like, side effects (dry mouth, mucositis, swallowing problems), care and follow-up.
 img: tratam-radioterapia-en-cabeza-y-cu
-img_alt: Radiotherapy linear accelerator with a head and neck immobilisation mask
+img_alt: Patient positioned on the linear accelerator before a radiotherapy session
 img_pie: Modern radiotherapy concentrates the dose on the tumour and reduces the dose to the salivary glands and swallowing muscles.
 health: si
 grupo: Head and neck

@@ -7,6 +7,7 @@ campo: Canto, fisiología de la voz, laringología
 aporte: Inventó la laringoscopia indirecta con espejo y estudió en vivo la fisiología de las cuerdas vocales
 premio: Doctor honoris causa en Medicina (Königsberg); Gran Cruz de Alfonso XII (1905)
 img: person-manuel-garcia
+img_alt: Retrato de Manuel García pintado por John Singer Sargent
 grupo: Personajes
 rel: historia/el-laringoscopio-y-manuel-garcia, oido-nariz-y-garganta/como-se-produce-la-voz, pruebas/nasofibrolaringoscopia, audiologia/la-voz-profesional-docentes-cantantes-y-locutores, historia/la-orl-en-espana, enfermedades/disfonia
 ---

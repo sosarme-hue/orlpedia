@@ -2,7 +2,7 @@
 title: Eardrum perforation
 desc: A hole in the eardrum caused by an ear infection, a blow, a cotton bud or a sudden change in pressure. Most traumatic perforations close on their own within weeks. Symptoms, otoscopy, how to keep the ear dry, when to operate (myringoplasty) and when to go to A&E.
 img: enferm-perforacion-timpanica
-img_alt: Diagram of an eardrum with a hole, seen through the ear canal
+img_alt: Otoscopic view of an eardrum with a large perforation
 img_pie: An eardrum perforation is a hole in the membrane that separates the ear canal from the middle ear.
 health: si
 grupo: Outer and middle ear

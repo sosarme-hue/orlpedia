@@ -2,7 +2,7 @@
 title: Mareo y vértigo
 desc: El mareo y el vértigo son de los motivos de consulta más frecuentes. La mayoría tiene causas benignas del oído interno, como el vértigo posicional, pero un vértigo brusco con síntomas neurológicos puede ser un ictus. Tipos, causas, alarma, exploración y qué ayuda.
 img: sintom-mareo-y-vertigo
-img_alt: Ilustración de una persona con sensación de que el entorno gira
+img_alt: Ilustración en 3D de la sensación de giro propia del vértigo
 img_pie: El vértigo es la sensación falsa de movimiento; casi siempre tiene una causa benigna.
 health: si
 grupo: Oído y equilibrio

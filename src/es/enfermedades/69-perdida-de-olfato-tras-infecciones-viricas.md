@@ -2,7 +2,7 @@
 title: Pérdida de olfato tras infecciones víricas
 desc: Un resfriado, una gripe o la COVID-19 pueden dañar las neuronas del olfato y dejar una pérdida que dura semanas, meses o años. Por qué ocurre, cuánto afecta, cómo se mide, qué esperar de la recuperación, el entrenamiento olfativo y cuándo consultar.
 img: enferm-perdida-de-olfato-tras-infe
-img_alt: Ilustración del techo de la nariz con el epitelio olfativo y el bulbo olfativo
+img_alt: Ilustración de un coronavirus con las espículas de su superficie
 img_pie: Las neuronas del olfato están en el techo de la nariz y pueden dañarse tras una infección vírica.
 health: si
 grupo: Olfato, sangrado y traumatismos

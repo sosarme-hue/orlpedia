@@ -2,7 +2,7 @@
 title: Guías de otitis media en la infancia
 desc: Qué dicen la AAP (2013), la AAO-HNS (otitis media con derrame 2016 y tubos 2022), NICE y el consenso español sobre la otitis media aguda, la otitis con derrame y la otitis recurrente en niños: diagnóstico, cuándo dar antibiótico, vigilancia, drenajes y derivación.
 img: guias-guias-de-otitis-media-en-la-
-img_alt: Profesional sanitaria examinando el oído de un niño con un otoscopio
+img_alt: Esquema del oído con el oído externo, medio e interno en colores
 img_pie: El diagnóstico de la otitis media aguda exige ver un tímpano abombado o con supuración, no solo enrojecido.
 health: si
 grupo: Guías y sociedades

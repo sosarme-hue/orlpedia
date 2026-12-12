@@ -2,7 +2,7 @@
 title: Implantes de oído medio
 desc: Qué son los implantes activos de oído medio, que hacen vibrar directamente los huesecillos o la ventana redonda; para quién están indicados (hipoacusia neurosensorial con intolerancia al audífono, hipoacusia mixta y de transmisión), cómo es la cirugía, resultados, riesgos y alternativas.
 img: audiol-implantes-de-oido-medio
-img_alt: Esquema del oído medio con un pequeño transductor unido a la cadena de huesecillos
+img_alt: Implante de oído medio: parte interna con su vibrador y procesador externo
 img_pie: Un implante de oído medio convierte el sonido en vibración mecánica y la aplica directamente sobre los huesecillos o la ventana redonda.
 health: si
 grupo: Audición y rehabilitación auditiva
@@ -125,7 +125,7 @@ El médico de familia no indica estos implantes, pero sí detecta a quien podrí
 | Intolerancia médica al audífono (otitis externas de repetición, eccema, supuración) | Normal al ORL, mencionando el problema con el audífono |
 | Hipoacusia mixta tras cirugía de oído, sin buen resultado con audífono | Normal al ORL |
 | Portador con dolor, supuración, inflamación de la herida o fiebre | Preferente o el mismo día, según la gravedad |
-| Pérdida brusca de la audición en el oído implantado o vértigo intenso | **Urgente**: valoración ORL en 24-72 horas |
+| Pérdida brusca de la audición en el oído implantado o vértigo intenso | **Urgente**: valoración ORL en menos de 24 horas |
 
 Enfermería de atención primaria puede ayudar con la higiene de la cicatriz y la detección precoz de problemas de la piel, y el audioprotesista o el audiólogo con la revisión del procesador externo.
 

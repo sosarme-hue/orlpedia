@@ -2,7 +2,7 @@
 title: What should I do if my nose bleeds?
 desc: Sit down, lean forward and pinch the soft part of your nose without letting go for 10-15 minutes. Do not tip your head back. What to do step by step, what not to do, when to go to A&E and when a recurring nosebleed needs investigating.
 img: pregun-que-hago-si-me-sangra-la-na
-img_alt: Person leaning forward and pinching the soft part of the nose
+img_alt: A closed first aid kit box
 img_pie: Continuous pressure on the soft part of the nose stops most nosebleeds.
 health: si
 grupo: Frequently asked questions
@@ -102,6 +102,6 @@ In general practice or A&E, blood pressure and pulse are measured, medicines are
 7. Al-Samkari H, Kasthuri RS, Iyer VN, et al. Pomalidomide for epistaxis in hereditary hemorrhagic telangiectasia. *N Engl J Med*. 2024;391:1015-27.
 8. INTEGRATE (The UK ENT Trainee Research Network). Epistaxis 2016: national audit of management. *J Laryngol Otol*. 2017;131:1131-41.
 9. National Institute for Health and Care Excellence. [Clinical Knowledge Summaries: Epistaxis (nosebleeds)](https://cks.nice.org.uk/topics/epistaxis-nosebleeds/). Current version.
-10. [ENT UK](https://www.entuk.org/): patient information.
+10. ENT UK (website: [entuk.org](https://www.entuk.org/)): patient information.
 
 *Sources reviewed in December 2026.*

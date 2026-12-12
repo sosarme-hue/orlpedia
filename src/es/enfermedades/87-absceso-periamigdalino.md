@@ -2,7 +2,7 @@
 title: Absceso periamigdalino
 desc: Una colección de pus junto a la amígdala que da dolor de garganta muy intenso en un lado, voz de «patata caliente», dificultad para abrir la boca y para tragar. Es la infección profunda más frecuente de cabeza y cuello: diagnóstico, drenaje, antibióticos y cuándo operar.
 img: enferm-absceso-periamigdalino
-img_alt: Ilustración de una garganta con abombamiento del paladar a un lado y úvula desviada
+img_alt: Absceso periamigdalino en el lado derecho de la garganta
 img_pie: En el absceso periamigdalino el paladar se abomba por encima de una amígdala y empuja la úvula hacia el lado contrario.
 health: si
 grupo: Faringe, amígdalas y boca

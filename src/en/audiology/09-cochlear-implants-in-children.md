@@ -2,7 +2,7 @@
 title: Cochlear implants in children
 desc: What a paediatric cochlear implant is, which children are candidates, why age at implantation matters so much, how assessment, surgery and rehabilitation with speech and language therapy work, what results to expect, the risks, and the role of family, school and primary care.
 img: audiol-implante-coclear-en-ninos
-img_alt: Young child wearing the external processor of a cochlear implant behind the ear
+img_alt: Child wearing a cochlear implant sound processor
 img_pie: A cochlear implant gives children with profound deafness access to sound; age and rehabilitation shape the outcome.
 health: si
 grupo: Hearing and hearing rehabilitation

@@ -2,7 +2,7 @@
 title: Can I fly with an ear infection or a cold?
 desc: With a mild cold or otitis externa you can usually fly with precautions; with acute otitis media, a bad sinus infection or after ear surgery it is wise to ask first. Why ears hurt on planes, how to prevent it and when to postpone a trip.
 img: pregun-se-puede-volar-con-otitis-o
-img_alt: Passenger on a plane pinching her nose to equalise the pressure in her ears
+img_alt: Passenger aircraft on the apron at an airport
 img_pie: Swallowing, yawning or a gentle Valsalva manoeuvre help open the Eustachian tube during descent.
 health: si
 grupo: Frequently asked questions
@@ -61,7 +61,7 @@ In a Danish study of passengers on landing (Stangerup and colleagues, *Aviation,
 
 It is normal for the ear to feel blocked for a few hours after landing. Seek advice if severe pain or a [blocked ear](../../sintomas/oido-taponado/) lasts more than a day or two, if there is blood or discharge, if your hearing is clearly reduced or if vertigo or tinnitus appear. Your GP or practice nurse will perform [otoscopy](../../pruebas/otoscopia-y-otomicroscopia/) and, if needed, [tuning fork tests](../../pruebas/pruebas-con-diapason-rinne-y-weber/); most barotrauma heals on its own within days or weeks.
 
-**Warning signs**: **sudden hearing loss** in one ear, **vertigo with nausea** or loud tinnitus after a flight can indicate inner ear injury (perilymphatic fistula) and need to be assessed **within hours or a day or two**. See [sudden hearing loss](../../urgencias/sordera-subita-urgencia-auditiva/).
+**Warning signs**: **sudden hearing loss** in one ear, **vertigo with nausea** or loud tinnitus after a flight can indicate inner ear injury (perilymphatic fistula) and need to be assessed **today**. See [sudden hearing loss](../../urgencias/sordera-subita-urgencia-auditiva/).
 
 More details in [flying, diving and your ears](../../oido-nariz-y-garganta/viajar-en-avion-bucear-y-oidos/).
 

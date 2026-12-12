@@ -2,7 +2,7 @@
 title: Dolor de garganta
 desc: El dolor de garganta suele deberse a una infección vírica que se cura sola en una semana; solo una minoría es una amigdalitis por estreptococo que se beneficia de antibiótico. Causas, escalas Centor y FeverPAIN, signos de alarma, cuándo consultar y qué alivia de verdad.
 img: sintom-dolor-de-garganta
-img_alt: Persona que se toca el cuello con gesto de molestia al tragar
+img_alt: Garganta enrojecida por faringitis vista con la boca abierta
 img_pie: La mayoría de los dolores de garganta son víricos y mejoran solos en unos días; algunos signos obligan a consultar sin demora.
 health: si
 grupo: Garganta, voz y cuello

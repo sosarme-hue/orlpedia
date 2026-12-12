@@ -2,7 +2,7 @@
 title: Enfermedad respiratoria exacerbada por AINE
 desc: Asma, pólipos nasales y reacciones respiratorias tras tomar aspirina u otros antiinflamatorios: es la antigua tríada de Samter. Afecta a cerca del 7 % de los asmáticos y al 10 % de las personas con pólipos. Cómo se diagnostica, qué analgésicos se toleran y cómo se trata.
 img: enferm-enfermedad-respiratoria-exa
-img_alt: Ilustración de las vías respiratorias altas y bajas junto a unos comprimidos
+img_alt: Muestra de ácido acetilsalicílico puro en polvo
 img_pie: En esta enfermedad la nariz y los bronquios reaccionan a la aspirina y a otros antiinflamatorios.
 health: si
 grupo: Senos paranasales

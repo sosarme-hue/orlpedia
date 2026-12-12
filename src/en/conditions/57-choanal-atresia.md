@@ -2,7 +2,7 @@
 title: Choanal atresia
 desc: Choanal atresia is a congenital blockage at the back of the nose. When both sides are closed, the newborn struggles to breathe while feeding and needs immediate care; when one side is closed, it shows up later as one-sided blockage and discharge. Diagnosis, CHARGE syndrome and endoscopic repair.
 img: enferm-atresia-de-coanas
-img_alt: Illustration of an infant's nasal cavity with its back opening closed
+img_alt: Axial and coronal CT of a newborn with bilateral membranous choanal atresia
 img_pie: In choanal atresia the back opening of the nasal cavity into the nasopharynx is closed by a bony or mixed plate.
 health: si
 grupo: Rhinitis and nasal obstruction

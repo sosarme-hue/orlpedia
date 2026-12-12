@@ -151,6 +151,6 @@ In Spain, rhinoplasty or septorhinoplasty for **functional, post-traumatic or re
 8. National Institute for Health and Care Excellence. [Obsessive-compulsive disorder and body dysmorphic disorder: treatment (CG31)](https://www.nice.org.uk/guidance/cg31). 2005.
 9. Flint PW, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Elsevier; 2021.
 10. Watkinson JC, Clarke RW (eds.). *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8th ed. CRC Press; 2018.
-11. ENT UK. [Patient information: rhinoplasty and septorhinoplasty](https://www.entuk.org/).
+11. ENT UK. Patient information: rhinoplasty and septorhinoplasty (website: [entuk.org](https://www.entuk.org/)).
 
 *Sources reviewed in December 2026.*

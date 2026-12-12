@@ -2,7 +2,7 @@
 title: Septal perforation
 desc: A hole in the nasal septum that joins the two sides of the nose. It may cause no symptoms or lead to crusting, bleeding, whistling and a blocked feeling. Causes (previous surgery, trauma, cocaine, vasculitis), work-up, local care, septal buttons and surgical closure.
 img: enferm-perforacion-septal
-img_alt: Schematic illustration of a nasal septum with a hole connecting both nasal passages
+img_alt: Large perforation of the nasal septum
 img_pie: A septal perforation is a hole in the wall that separates the two nasal passages.
 health: si
 grupo: Smell, bleeding and trauma
@@ -193,7 +193,7 @@ A perforation does not close by itself, but it **can stabilise** and stop causin
 8. European Union Drugs Agency (EUDA). [European Drug Report 2025](https://www.euda.europa.eu/).
 9. Spanish Observatory on Drugs and Addictions. [EDADES survey](https://pnsd.sanidad.gob.es/), Ministry of Health, Spain.
 10. Scott-Brown's Otorhinolaryngology Head and Neck Surgery. 8th ed. CRC Press; 2018. Vol. 1: Rhinology.
-11. ENT UK. [Patient information and professional resources](https://www.entuk.org/).
+11. ENT UK. Patient information and professional resources (website: [entuk.org](https://www.entuk.org/)).
 12. Brescia G, Franz L, Frasconi S, et al. Conventional septoplasty complications: a systematic review and meta-analysis. *Am J Otolaryngol*. 2023;44:103811.
 
 *Sources reviewed in December 2026.*

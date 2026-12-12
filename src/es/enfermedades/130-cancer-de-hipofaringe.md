@@ -2,7 +2,7 @@
 title: Cáncer de hipofaringe
 desc: Cáncer de la parte baja de la faringe, entre la laringe y el esófago, casi siempre carcinoma epidermoide ligado al tabaco y al alcohol. Suele diagnosticarse tarde. Síntomas (dificultad para tragar, dolor de oído reflejo, bulto en el cuello), diagnóstico, TNM, preservación de la laringe, cirugía, quimiorradioterapia y pronóstico.
 img: enferm-cancer-de-hipofaringe
-img_alt: Ilustración de la faringe y la laringe con los senos piriformes a ambos lados
+img_alt: Vista endoscópica de un tumor exofítico en el seno piriforme izquierdo de la hipofaringe
 img_pie: La hipofaringe rodea la laringe por detrás y por los lados y conduce los alimentos hacia el esófago.
 health: si
 grupo: Cabeza y cuello

@@ -2,7 +2,7 @@
 title: Vestibular schwannoma
 desc: Vestibular schwannoma (acoustic neuroma) is a benign tumour of the balance nerve that causes asymmetric hearing loss, tinnitus and unsteadiness. When to request an MRI, classification, observation, radiosurgery or surgery, the V-REX trial and hearing rehabilitation.
 img: enferm-schwannoma-vestibular
-img_alt: Illustration of the internal auditory canal with a tumour on the vestibular nerve
+img_alt: Medical illustration of an acoustic neuroma next to the inner ear
 img_pie: A vestibular schwannoma grows slowly from the sheath of the balance nerve inside the internal auditory canal.
 health: si
 grupo: Balance and neurotology
@@ -14,7 +14,7 @@ rel: tratamientos/tratamiento-del-schwannoma-vestibular-observacion-radiocirugia
 - **How common it is:** Its incidence has risen with MRI: recent population studies put it at about **3-5 cases per 100,000 people per year**, and over 20 per 100,000 in people over 70 (systematic review, 2022). About **95% are one-sided and sporadic**; bilateral tumours are associated with ***NF2*-related schwannomatosis**.
 - **Symptoms or how it is found:** Progressive **asymmetric sensorineural hearing loss** (the first symptom in over 90%), **one-sided tinnitus**, unsteadiness and sometimes **sudden hearing loss**. It is diagnosed with **gadolinium-enhanced MRI** of the internal auditory canals.
 - **Treatment and follow-up:** Three options: **observation with MRI scans** (many small tumours do not grow), **stereotactic radiosurgery** or **microsurgery**. In the **V-REX** trial (*JAMA*, 2023), upfront radiosurgery reduced tumour volume at 4 years compared with observation in tumours under 2 cm. The choice is individualised by specialist teams.
-- **When to get help:** See your GP if you hear less in one ear or have ringing on one side only. Seek assessment within hours or a few days for **sudden hearing loss** in one ear. Go to A&E if you develop a severe headache with vomiting, drowsiness, difficulty walking or facial weakness.
+- **When to get help:** See your GP if you hear less in one ear or have ringing on one side only. Seek assessment today for **sudden hearing loss** in one ear. Go to A&E if you develop a severe headache with vomiting, drowsiness, difficulty walking or facial weakness.
 
 ## What it is
 
@@ -120,7 +120,7 @@ As well as selected surgery and radiotherapy, **bevacizumab** (an anti-angiogeni
 
 ## What happens in primary care and when to refer
 
-The GP performs **otoscopy** and **tuning fork tests**, requests or reviews **audiometry** and refers any unexplained asymmetric sensorineural hearing loss or persistent one-sided tinnitus. With **sudden hearing loss** there is no waiting: it is assessed within hours or a few days.
+The GP performs **otoscopy** and **tuning fork tests**, requests or reviews **audiometry** and refers any unexplained asymmetric sensorineural hearing loss or persistent one-sided tinnitus. With **sudden hearing loss** there is no waiting: it is assessed today.
 
 | Situation | Referral |
 |---|---|
@@ -139,7 +139,7 @@ There is no known way to prevent sporadic tumours. What matters is **early diagn
 
 The outlook for life is **excellent**: this is a benign tumour. What is at stake is **hearing**, **facial function** and **quality of life**. Under observation, MRI is repeated at 6-12 months and then yearly for a few years, with longer intervals later if there is no growth; after radiosurgery or surgery, regular MRI scans are also done for years. Hearing tends to deteriorate over time whichever option is chosen. Many people continue full working and social lives; patient associations (in the UK, the British Acoustic Neuroma Association) and support groups help people face the decision.
 
-**Warning signs**: go to **A&E** or call **112 in Europe, 999 in the UK, or your local emergency number** if you have a known (or suspected) tumour and develop a **severe, worsening headache with vomiting, drowsiness, confusion, unsteady gait or blurred vision**. Seek help within hours or a day or two if you suddenly lose hearing or your face droops.
+**Warning signs**: go to **A&E** or call **112 in Europe, 999 in the UK, or your local emergency number** if you have a known (or suspected) tumour and develop a **severe, worsening headache with vomiting, drowsiness, confusion, unsteady gait or blurred vision**. Seek help today if you suddenly lose hearing or your face droops.
 
 ## Myths and facts
 

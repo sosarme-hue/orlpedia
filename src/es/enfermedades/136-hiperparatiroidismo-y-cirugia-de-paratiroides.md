@@ -2,7 +2,7 @@
 title: Hiperparatiroidismo y cirugía de paratiroides
 desc: En el hiperparatiroidismo primario una o varias paratiroides fabrican demasiada PTH y sube el calcio; suele descubrirse en un análisis rutinario. Diagnóstico, localización del adenoma, criterios de cirugía, paratiroidectomía mínimamente invasiva y alternativas.
 img: enferm-hiperparatiroidismo-y-cirug
-img_alt: Ilustración de las cuatro glándulas paratiroides detrás de la tiroides, una de ellas aumentada
+img_alt: Lámina histórica del Gray: glándulas paratiroides
 img_pie: Las paratiroides, del tamaño de un grano de arroz, se sitúan detrás de la glándula tiroides.
 health: si
 grupo: Cabeza y cuello

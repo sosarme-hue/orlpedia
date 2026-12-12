@@ -2,7 +2,7 @@
 title: ARIA: allergic rhinitis
 desc: Practical summary of the ARIA initiative (Allergic Rhinitis and its Impact on Asthma): classification of allergic rhinitis, control with a visual analogue scale, stepwise treatment with nasal steroids, antihistamines and combinations, immunotherapy, the link with asthma, referral and what is new in ARIA-EAACI 2024-2025.
 img: guias-aria-rinitis-alergica
-img_alt: Person sneezing in a field of spring flowers
+img_alt: Colourised micrograph of pollen grains from several common plants
 img_pie: Allergic rhinitis is one of the commonest chronic conditions and is often linked with asthma.
 health: si
 grupo: Guidelines and societies

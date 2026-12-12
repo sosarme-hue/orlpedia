@@ -2,7 +2,7 @@
 title: Transoral robotic and laser surgery
 desc: Removing tumours of the throat and larynx through the mouth, without cutting the neck or jaw, using a laser and microscope or a robot. Indications, results compared with radiotherapy, the ORATOR and E3311 trials, risks, recovery and limits.
 img: tratam-cirugia-transoral-robotica-
-img_alt: Diagram of a surgical approach through the mouth to the oropharynx and larynx
+img_alt: Patient-side arms of a robotic surgery system
 img_pie: Transoral surgery reaches the tumour through the mouth, with no external incisions on the face or neck.
 health: si
 grupo: Head and neck

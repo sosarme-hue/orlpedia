@@ -2,7 +2,7 @@
 title: Linfadenitis cervical
 desc: La linfadenitis cervical es la inflamación de uno o varios ganglios del cuello, casi siempre por una infección banal de garganta, boca o piel. Causas en niños y adultos, cuándo basta vigilar, cuándo hacen falta antibióticos, ecografía o punción y qué bultos hay que estudiar por si fueran cáncer.
 img: enferm-linfadenitis-cervical
-img_alt: Ilustración de los ganglios linfáticos del cuello con un ganglio aumentado de tamaño
+img_alt: Microfotografía de un ganglio linfático con linfadenopatía por toxoplasmosis, tinción H&E
 img_pie: Los ganglios del cuello filtran la linfa de la cabeza y reaccionan ante las infecciones cercanas.
 health: si
 grupo: Cabeza y cuello

@@ -2,7 +2,7 @@
 title: Goteo posnasal
 desc: El goteo posnasal es la sensación de moco que cae desde la nariz hacia la garganta y obliga a carraspear o toser. Suele deberse a rinitis, catarros o sinusitis, pero a veces la nariz está sana y el problema es una garganta hipersensible. Causas, alarmas y qué hacer.
 img: sintom-goteo-posnasal
-img_alt: Esquema de la nariz y la garganta con moco que desciende por detrás del paladar
+img_alt: Ilustración médica del aparato respiratorio superior
 img_pie: El moco que baja por detrás de la nariz es normal; molesta cuando aumenta, se espesa o la garganta se vuelve más sensible.
 health: si
 grupo: Nariz

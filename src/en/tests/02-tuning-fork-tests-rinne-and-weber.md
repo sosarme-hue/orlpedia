@@ -2,7 +2,7 @@
 title: Tuning fork tests: Rinne and Weber
 desc: With a 512 Hz tuning fork and two minutes, a clinician can tell whether hearing loss is conductive or sensorineural. How the Rinne and Weber tests are done and read together, how accurate they are, their pitfalls and why they matter in sudden hearing loss.
 img: prueba-pruebas-con-diapason-rinne-
-img_alt: Metal tuning fork resting on the mastoid bone behind the ear
+img_alt: Metal tuning fork of the kind used in hearing tests
 img_pie: Tuning fork tests compare how sound is heard through the air and through bone.
 health: si
 grupo: Examination and audiology
@@ -106,7 +106,7 @@ A GP, paediatrician or emergency doctor can perform the combination **otoscopy +
 
 | Situation | What to do |
 |---|---|
-| Sudden one-sided hearing loss, normal drum, Weber to the good ear | **Urgent ENT referral (within hours or 1-2 days)**; do not "wait and see" |
+| Sudden one-sided hearing loss, normal drum, Weber to the good ear | **Urgent ENT referral (today)**; do not "wait and see" |
 | Sudden loss with severe vertigo, neurological signs or severe headache | **A&E or 112 in Europe, 999 in the UK, or your local emergency number** (rule out stroke) |
 | Conductive loss with normal drum (suspected otosclerosis) | Audiometry and routine ENT referral |
 | Conductive loss from wax or otitis | Treat the cause and recheck |

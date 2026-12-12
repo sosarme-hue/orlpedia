@@ -7,6 +7,7 @@ campo: Otology, auditory neuroscience, cochlear implants
 aporte: Developed the Melbourne multichannel cochlear implant (first patient, 1978)
 premio: Lasker~DeBakey Clinical Medical Research Award (2013); Russ Prize (2015)
 img: person-graeme-clark
+img_alt: Oil portrait of Professor Graeme Clark
 grupo: People
 rel: historia/historia-del-implante-coclear, audiologia/implante-coclear-en-ninos, audiologia/implante-coclear-en-adultos, tratamientos/cirugia-del-implante-coclear, personajes/william-house, personajes/ingeborg-y-erwin-hochmair
 ---

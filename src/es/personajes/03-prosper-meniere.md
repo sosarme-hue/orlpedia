@@ -7,6 +7,7 @@ campo: Otología, otoneurología
 aporte: Demostró que el oído interno puede causar crisis de vértigo con hipoacusia y acúfenos
 premio: Caballero de la Legión de Honor
 img: person-prosper-meniere
+img_alt: Retrato pintado de Prosper Ménière, obra de G. Bodinier
 grupo: Personajes
 rel: enfermedades/enfermedad-de-meniere, oido-nariz-y-garganta/el-sistema-vestibular-y-el-equilibrio, sintomas/mareo-y-vertigo, farmacos/betahistina-y-diureticos-en-la-enfermedad-de-meniere, personajes/robert-barany
 ---

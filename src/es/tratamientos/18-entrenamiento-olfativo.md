@@ -2,7 +2,7 @@
 title: Entrenamiento olfativo
 desc: Oler cada día cuatro aromas concretos durante meses ayuda a recuperar el olfato tras infecciones víricas, COVID-19 o traumatismos. Qué es, cómo se hace, qué eficacia ha demostrado, a quién beneficia, cuánto tiempo hay que mantenerlo y qué alternativas hay.
 img: tratam-entrenamiento-olfativo
-img_alt: Ilustración de cuatro frascos de aromas preparados para el entrenamiento olfativo
+img_alt: Frasco de cristal con aceite esencial de sándalo
 img_pie: El entrenamiento olfativo consiste en oler de forma consciente y repetida un pequeño grupo de aromas, dos veces al día, durante meses.
 health: si
 grupo: Nariz y senos

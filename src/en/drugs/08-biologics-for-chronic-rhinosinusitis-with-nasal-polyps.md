@@ -2,7 +2,7 @@
 title: Biologics for chronic rhinosinusitis with nasal polyps
 desc: Dupilumab, omalizumab, mepolizumab and tezepelumab are antibodies that dampen type 2 inflammation and shrink nasal polyps, ease blockage and restore smell. Who they are for, what the trials showed, risks, costs and how response is assessed.
 img: farmac-biologicos-en-la-rinosinusi
-img_alt: Pre-filled syringe of a biologic medicine
+img_alt: Crystal structure of an IgG antibody with heavy and light chains in colour
 img_pie: Biologics are given by injection under the skin and are reserved for severe uncontrolled nasal polyps.
 health: si
 grupo: Medicines in ENT

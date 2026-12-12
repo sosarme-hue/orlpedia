@@ -154,7 +154,7 @@ La mayoría de las hemorragias son leves y ceden con observación o medidas loca
 4. Wilson JA, et al. Tonsillectomy versus conservative management for adults with recurrent acute tonsillitis in the UK (NATTINA): a multicentre, open-label, randomised controlled trial. *Lancet*. 2023;401(10393):2051-9.
 5. Smaily H, Cherfane P. The utility and safety of prophylactic tranexamic acid in tonsillectomy: a systematic review and meta-analysis. *Otolaryngol Head Neck Surg*. 2025;172(1). doi:10.1002/ohn.973.
 6. Almotairi, et al. The efficacy of tranexamic acid in pediatric tonsillectomy: a systematic review and meta-analysis. *Cureus*. 2025. doi:10.7759/cureus.92834.
-7. ENT UK. [Post-tonsillectomy haemorrhage: guidance and patient information](https://www.entuk.org/).
+7. ENT UK. Post-tonsillectomy haemorrhage: guidance and patient information (web: [entuk.org](https://www.entuk.org/)).
 8. NICE. [Tonsillectomy using electrosurgery (interventional procedures guidance IPG150)](https://www.nice.org.uk/guidance/ipg150). 2005.
 9. Sociedad Española de Otorrinolaringología y Cirugía de Cabeza y Cuello (SEORL-CCC). [Información para pacientes: amigdalectomía](https://seorl.net/).
 

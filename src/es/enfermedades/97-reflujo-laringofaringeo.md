@@ -2,7 +2,7 @@
 title: Reflujo laringofaríngeo
 desc: El contenido del estómago (ácido, pepsina, bilis) que alcanza la laringe y la faringe puede causar carraspeo, ronquera, sensación de nudo y tos. Es frecuente, se sobrediagnostica y no siempre responde al omeprazol. Cómo se sospecha, qué pruebas sirven y cómo se trata.
 img: enferm-reflujo-laringofaringeo
-img_alt: Ilustración de la laringe y el esófago con flechas que indican el ascenso del contenido gástrico
+img_alt: Imagen endoscópica de la laringe con signos de reflujo laringofaríngeo
 img_pie: En el reflujo laringofaríngeo el contenido del estómago asciende más allá del esófago y alcanza la laringe y la faringe.
 health: si
 grupo: Laringe y voz

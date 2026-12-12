@@ -2,7 +2,7 @@
 title: Tinnitus
 desc: Tinnitus is ringing, buzzing or other noise heard without any external source. It affects one in seven adults and, although it rarely signals anything serious, for some people it disrupts sleep and mood. Causes, assessment, when to worry and treatments that work.
 img: enferm-acufenos
-img_alt: Person with a hand near the ear, as if listening to an internal sound
+img_alt: The Starry Night, Van Gogh's painting of a swirling night sky
 img_pie: Tinnitus is very common; understanding it and treating what comes with it greatly reduces its impact.
 health: si
 grupo: Hearing and tinnitus
@@ -14,7 +14,7 @@ rel: sintomas/pitidos-o-zumbidos-en-el-oido, audiologia/terapia-sonora-y-tratami
 - **How common it is:** The meta-analysis by Jarach and colleagues (*JAMA Neurology*, 2022) estimated that **14.4%** of adults worldwide have tinnitus (more than 740 million people) and **2.3%** have severe tinnitus; it becomes more common with age (nearly one in four people over 65).
 - **Symptoms or how it is found:** The sound in one or both ears or "inside the head", often with hearing loss, sensitivity to noise, poor sleep, difficulty concentrating, anxiety or low mood. Assessment includes otoscopy, audiometry and impact questionnaires; imaging only in specific cases.
 - **Treatment and follow-up:** No medicine removes it, but there are effective treatments to reduce its impact: information and counselling, hearing aids if there is hearing loss, sound therapy and, with the best evidence, cognitive behavioural therapy. Most people habituate over time.
-- **When to get help:** See your GP if tinnitus lasts more than a few weeks, is in one ear only, **pulses with your heartbeat** or affects your sleep or mood. Go to A&E immediately if it comes with weakness, slurred speech or double vision, after a head injury, or if you have thoughts of harming yourself; seek help within hours or a day or two if it comes with sudden hearing loss.
+- **When to get help:** See your GP if tinnitus lasts more than a few weeks, is in one ear only, **pulses with your heartbeat** or affects your sleep or mood. Go to A&E immediately if it comes with weakness, slurred speech or double vision, after a head injury, or if you have thoughts of harming yourself; seek help today if it comes with sudden hearing loss.
 
 ## What it is
 
@@ -132,7 +132,7 @@ The GP can deal with much of the problem:
 |---|---|
 | Suicidal thoughts or self-harm | **Immediate**: urgent mental health services or 999/112 |
 | Tinnitus with acute neurological symptoms, or after head injury with red flags | **A&E immediately** |
-| Tinnitus with sudden hearing loss | **Urgent**: ENT within hours or a day or two |
+| Tinnitus with sudden hearing loss | **Urgent**: ENT within 24 hours |
 | Pulsatile tinnitus | Soon: ENT, with imaging; sooner if there is papilloedema or neurological signs |
 | Persistent one-sided tinnitus or asymmetrical hearing loss | Soon: ENT and MRI |
 | Tinnitus with episodic vertigo | Soon: ENT |

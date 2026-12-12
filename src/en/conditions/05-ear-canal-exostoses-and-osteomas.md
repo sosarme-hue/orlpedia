@@ -2,7 +2,7 @@
 title: Ear canal exostoses and osteomas
 desc: Benign bony growths in the external ear canal. Exostoses, or "surfer's ear", are caused by repeated cold water exposure; osteomas are single and rare. When they cause problems, how they are diagnosed, when to operate and how to prevent them.
 img: enferm-exostosis-y-osteomas-del-co
-img_alt: Diagram of the external ear canal with bony swellings narrowing it
+img_alt: Exostoses of the external ear canal, known as surfer's ear
 img_pie: Exostoses narrow the ear canal and make it easier for water, wax and skin debris to become trapped.
 health: si
 grupo: Outer and middle ear

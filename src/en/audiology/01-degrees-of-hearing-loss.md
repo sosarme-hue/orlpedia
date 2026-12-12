@@ -2,7 +2,7 @@
 title: Degrees of hearing loss
 desc: How hearing loss is measured and graded (mild, moderate, moderately severe, severe, profound and complete) under the WHO 2021 system and other scales, what each grade means in daily life and which hearing support usually fits.
 img: audiol-grados-de-perdida-auditiva
-img_alt: Schematic audiogram with coloured bands for the different degrees of hearing loss
+img_alt: Two-channel clinical audiometer on a plain background
 img_pie: The degree of hearing loss is set with pure-tone audiometry, by averaging the thresholds at several frequencies.
 health: si
 grupo: Hearing and hearing rehabilitation
@@ -13,7 +13,7 @@ rel: pruebas/audiometria-tonal-liminar, sintomas/oir-menos, enfermedades/presbia
 - **What it is:** A way of expressing how well a person hears compared with normal hearing, based on the thresholds of pure-tone audiometry (in decibels, dB HL). Since 2021 the WHO has used six grades: mild, moderate, moderately severe, severe, profound and complete, plus unilateral hearing loss.
 - **Why it matters:** The grade gives an idea of communication difficulties, the need for hearing aids, implants or other support, and follow-up. According to the WHO (2021), about 1.5 billion people have some degree of hearing loss and about 430 million have disabling hearing loss.
 - **What the guidelines recommend:** Measure hearing with audiometry (not by impression or with apps), grade it with the average of 500, 1,000, 2,000 and 4,000 Hz in the better ear, and always also assess speech understanding, the type of loss and its impact on daily life.
-- **When to get help:** If you notice you hear less, turn the television up, struggle to follow conversations in groups or in noise, or someone close to you mentions it. A sudden loss in one ear is urgent and should be assessed within hours or a day or two.
+- **When to get help:** If you notice you hear less, turn the television up, struggle to follow conversations in groups or in noise, or someone close to you mentions it. A sudden loss in one ear is urgent and should be assessed today.
 
 ## What the degree of hearing loss means
 

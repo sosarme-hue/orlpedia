@@ -7,6 +7,7 @@ campo: Anatomy, otology, surgery
 aporte: Wrote the first great modern treatise on the ear and described the manoeuvre that bears his name
 premio: —
 img: person-antonio-maria-valsalva
+img_alt: Sculpted bust of the anatomist Antonio Maria Valsalva
 grupo: People
 rel: personajes/bartolomeo-eustachi, oido-nariz-y-garganta/la-trompa-de-eustaquio, enfermedades/barotrauma-otico, oido-nariz-y-garganta/viajar-en-avion-bucear-y-oidos, enfermedades/otosclerosis, personajes/adam-politzer
 ---

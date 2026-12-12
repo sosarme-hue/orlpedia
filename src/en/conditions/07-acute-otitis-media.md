@@ -2,7 +2,7 @@
 title: Acute otitis media
 desc: Acute infection of the middle ear, very common in young children after a cold. It causes earache, fever and irritability. Most cases clear up on their own within days with pain relief; antibiotics are kept for specific cases. Diagnosis, treatment, complications and prevention.
 img: enferm-otitis-media-aguda
-img_alt: Diagram of the middle ear with the eardrum bulging from pus behind it
+img_alt: Bulging eardrum with mucopurulent fluid behind it in acute otitis media
 img_pie: In acute otitis media infected fluid collects behind the eardrum, which bulges and hurts.
 health: si
 grupo: Outer and middle ear

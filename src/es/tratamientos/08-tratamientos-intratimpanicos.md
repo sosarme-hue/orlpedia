@@ -131,7 +131,7 @@ Se estudian **geles y nanopartículas** que mantengan el fármaco más tiempo ju
 
 ## Qué se hace en atención primaria
 
-El médico de familia no pone inyecciones intratimpánicas, pero su papel es decisivo: **reconocer la sordera súbita** (otoscopia normal, Weber hacia el oído sano), iniciar el tratamiento si el protocolo local lo prevé y **derivar en 24-48 horas**; sospechar el **Ménière** ante crisis de vértigo de horas con hipoacusia fluctuante, acúfeno y plenitud ótica; vigilar la glucosa y la tensión de quienes reciben corticoides, y atender las posibles complicaciones (otitis, perforación) tras las inyecciones. La **enfermería** colabora en la educación sobre cuidados del oído; el **fisioterapeuta vestibular**, en la compensación tras la gentamicina; el **audioprotesista**, en la adaptación de audífonos si queda pérdida.
+El médico de familia no pone inyecciones intratimpánicas, pero su papel es decisivo: **reconocer la sordera súbita** (otoscopia normal, Weber hacia el oído sano), iniciar el tratamiento si el protocolo local lo prevé y **derivar hoy mismo**; sospechar el **Ménière** ante crisis de vértigo de horas con hipoacusia fluctuante, acúfeno y plenitud ótica; vigilar la glucosa y la tensión de quienes reciben corticoides, y atender las posibles complicaciones (otitis, perforación) tras las inyecciones. La **enfermería** colabora en la educación sobre cuidados del oído; el **fisioterapeuta vestibular**, en la compensación tras la gentamicina; el **audioprotesista**, en la adaptación de audífonos si queda pérdida.
 
 ## Situación en España
 
@@ -140,7 +140,7 @@ La dexametasona, la metilprednisolona y la gentamicina se usan por vía intratim
 ## Fuentes
 
 1. Chandrasekhar SS, et al. Clinical practice guideline: Sudden hearing loss (update). *Otolaryngol Head Neck Surg*. 2019;161(1 Suppl):S1-S45.
-2. Plaza G, et al. Actualización del consenso sobre el diagnóstico y tratamiento de la sordera súbita idiopática. *Acta Otorrinolaringol Esp*. 2019;70(5):290-300.
+2. Herrera M, García Berrocal JR, García Arumí A, Lavilla MJ, Plaza G. Actualización del consenso sobre el diagnóstico y tratamiento de la sordera súbita idiopática. *Acta Otorrinolaringol Esp*. 2019;70(5):290-300.
 3. Plontke SK, et al. Intratympanic corticosteroids for sudden sensorineural hearing loss. *Cochrane Database Syst Rev*. 2022;7:CD008080.
 4. Plontke SK, et al. High-dose glucocorticoids for the treatment of sudden hearing loss (HODOKORT). *NEJM Evidence*. 2024;3(1).
 5. Basura GJ, Adams ME, Monfared A, et al. Clinical Practice Guideline: Ménière's Disease. *Otolaryngol Head Neck Surg*. 2020;162(2 Suppl):S1-S55.

@@ -2,7 +2,7 @@
 title: Otoscopia y otomicroscopia
 desc: Mirar dentro del oído es la exploración básica de la otorrinolaringología. Qué se ve con el otoscopio, el otoscopio neumático y el microscopio, cómo se hace, qué hallazgos orientan a cada enfermedad, cuánto acierta y qué limitaciones tiene.
 img: prueba-otoscopia-y-otomicroscopia
-img_alt: Profesional sanitario explorando el oído de un paciente con un otoscopio
+img_alt: Otoscopio junto a los espéculos auriculares que utiliza
 img_pie: La otoscopia permite ver el conducto auditivo externo y el tímpano en pocos segundos.
 health: si
 grupo: Exploración y audiología
@@ -82,7 +82,7 @@ En la otitis media aguda, la guía de la Academia Americana de Pediatría (2013)
 - **Depende de la experiencia.** Varios estudios muestran concordancia solo moderada entre médicos de primaria, pediatras y otorrinolaringólogos, sobre todo en niños pequeños; la otomicroscopia del especialista es más precisa. En atención primaria, la formación práctica y la videotoscopia con imágenes compartidas mejoran el acierto.
 - **Videotoscopia y telemedicina.** En estudios con niños, la videotoscopia hecha por personal entrenado y valorada a distancia por un médico tuvo una precisión similar o mejor que la otoscopia presencial del médico de familia (Lundberg y colaboradores, 2017). Es útil en zonas rurales y en programas de la OMS de cuidado primario del oído.
 - **Inteligencia artificial.** Una revisión sistemática con metanálisis (Habib y colaboradores, *Clinical Otolaryngology*, 2022) encontró que los algoritmos clasificaban imágenes de otoscopia en normal o patológica con una precisión media de alrededor del 91 %, pero con mucha heterogeneidad y con dudas sobre si funcionan igual en otros equipos y poblaciones. Aún no sustituye la valoración clínica (ver [inteligencia artificial en ORL](../../novedades/inteligencia-artificial-en-orl/)).
-- **No mide la audición.** Un tímpano normal no excluye una hipoacusia neurosensorial, ni siquiera una [hipoacusia súbita](../../enfermedades/hipoacusia-subita/), que es una urgencia: la otoscopia normal con pérdida brusca de audición obliga a valorar en horas o pocos días, con [pruebas con diapasón](../pruebas-con-diapason-rinne-y-weber/) y audiometría.
+- **No mide la audición.** Un tímpano normal no excluye una hipoacusia neurosensorial, ni siquiera una [hipoacusia súbita](../../enfermedades/hipoacusia-subita/), que es una urgencia: la otoscopia normal con pérdida brusca de audición obliga a valorar hoy mismo, con [pruebas con diapasón](../pruebas-con-diapason-rinne-y-weber/) y audiometría.
 - **Obstáculos**: cerumen, conductos estrechos o tortuosos, exostosis, edema o secreciones, y niños que no colaboran.
 
 ## Qué se hace en atención primaria y cuándo derivar
@@ -91,7 +91,7 @@ La otoscopia es una herramienta esencial del médico, la enfermera y el pediatra
 
 | Situación tras la otoscopia | Prioridad de derivación a ORL |
 |---|---|
-| Hipoacusia brusca con tímpano normal | **Urgente, el mismo día o en 24-72 horas** |
+| Hipoacusia brusca con tímpano normal | **Urgente, hoy mismo** |
 | Otitis con despegamiento del pabellón o dolor e hinchazón detrás de la oreja | **Urgente** (sospecha de [mastoiditis](../../enfermedades/mastoiditis/)) |
 | Otitis externa muy dolorosa en diabético o inmunodeprimido, con tejido de granulación | **Urgente** (sospecha de otitis externa maligna) |
 | Sospecha de colesteatoma, bolsa de retracción profunda, pólipo en el conducto | Preferente |

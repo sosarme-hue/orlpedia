@@ -2,7 +2,7 @@
 title: Cribado auditivo neonatal
 desc: Qué es la prueba de audición del recién nacido, cómo se hace con otoemisiones o potenciales automáticos, qué significa «no pasa», el calendario 1-3-6, los factores de riesgo y el seguimiento según CODEPEH, JCIH y el programa español.
 img: audiol-cribado-auditivo-neonatal
-img_alt: Recién nacido dormido con una pequeña sonda en el oído durante una prueba de audición
+img_alt: Recién nacido sometiéndose a una prueba de cribado auditivo
 img_pie: El cribado auditivo neonatal es rápido, indoloro y se hace mientras el bebé duerme.
 health: si
 grupo: Audición y rehabilitación auditiva

@@ -2,7 +2,7 @@
 title: Anosmia and hyposmia
 desc: Hyposmia means a reduced sense of smell and anosmia means no sense of smell at all. Around one in five adults is affected, more with age. Causes (sinuses, viruses, head injury, neurological disease), smell tests, smell training, treatment and safety.
 img: enferm-anosmia-e-hiposmia
-img_alt: Illustration of a nose and the olfactory pathway to the brain
+img_alt: Historical Gray's Anatomy plate: diagram of the olfactory neurons
 img_pie: Odour molecules stimulate nerve cells in the roof of the nose, which send signals to the olfactory bulb.
 health: si
 grupo: Smell, bleeding and trauma

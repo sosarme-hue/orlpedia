@@ -2,7 +2,7 @@
 title: Trastorno del procesamiento auditivo
 desc: En el trastorno del procesamiento auditivo el oído capta bien el sonido, pero el cerebro tiene dificultades para analizarlo: cuesta entender con ruido, seguir instrucciones orales o distinguir sonidos parecidos. Qué es, por qué es un diagnóstico debatido, cómo se evalúa y qué ayuda.
 img: enferm-trastorno-del-procesamiento
-img_alt: Niño en un aula ruidosa que intenta entender a la maestra
+img_alt: Lámina histórica del Gray: cara lateral del hemisferio cerebral izquierdo
 img_pie: En el trastorno del procesamiento auditivo la audición periférica suele ser normal, pero entender en ambientes ruidosos resulta especialmente difícil.
 health: si
 grupo: Audición y acúfenos
@@ -184,7 +184,7 @@ El pediatra o el médico de familia es quien primero oye «no me hace caso», «
 
 El sistema auditivo central madura hasta la adolescencia, por lo que muchos niños **mejoran con la edad**, sobre todo si tienen apoyos adecuados. La reevaluación cada uno o dos años permite ajustar las ayudas. En adultos con TPA adquirido, la evolución depende de la causa; la rehabilitación y las estrategias mejoran la vida diaria.
 
-**Señales de alarma**: consulta pronto si un niño **pierde palabras o habilidades** que ya tenía, si hay **crisis o episodios de desconexión**, o si las dificultades aparecen tras un **golpe en la cabeza**. Ante una **pérdida brusca de audición** en un oído, consulta en horas o uno o dos días; ante dificultad para hablar, debilidad o alteración de la visión, llama al **112**.
+**Señales de alarma**: consulta pronto si un niño **pierde palabras o habilidades** que ya tenía, si hay **crisis o episodios de desconexión**, o si las dificultades aparecen tras un **golpe en la cabeza**. Ante una **pérdida brusca de audición** en un oído, consulta hoy mismo; ante dificultad para hablar, debilidad o alteración de la visión, llama al **112**.
 
 ## Mitos y realidades
 

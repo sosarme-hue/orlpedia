@@ -2,7 +2,7 @@
 title: Traumatismo del oído y del hueso temporal
 desc: Un golpe en la oreja o en la cabeza puede romper el tímpano, desarticular los huesecillos, dañar el oído interno o fracturar el hueso temporal, con riesgo de sordera, vértigo, parálisis facial y fuga de líquido cefalorraquídeo. Qué hacer ya, qué no hacer y cuándo ir a urgencias.
 img: urgenc-traumatismo-del-oido-y-del-
-img_alt: Esquema del oído externo, medio e interno dentro del hueso temporal
+img_alt: TC del cráneo con una fractura del hueso temporal
 img_pie: El hueso temporal protege el oído medio, el oído interno y el nervio facial, que pueden lesionarse en un traumatismo craneal.
 health: si
 grupo: Urgencias ORL

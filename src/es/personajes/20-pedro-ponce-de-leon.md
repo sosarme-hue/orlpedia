@@ -7,6 +7,7 @@ campo: Educación de las personas sordas
 aporte: Primer maestro documentado de niños sordos; demostró que podían aprender a leer, escribir y hablar
 premio: —
 img: person-pedro-ponce-de-leon
+img_alt: Detalle del monumento a fray Pedro Ponce de León en el Retiro de Madrid
 grupo: Personajes
 rel: historia/historia-de-la-educacion-de-las-personas-sordas, audiologia/lengua-de-signos-comunidad-sorda-y-accesibilidad, enfermedades/hipoacusia-congenita, audiologia/audicion-en-la-infancia-y-desarrollo-del-lenguaje, historia/la-orl-en-espana
 ---

@@ -2,7 +2,7 @@
 title: Vestibular neuritis
 desc: Vestibular neuritis causes intense, continuous vertigo lasting days, with nausea and unsteadiness but no hearing loss, due to inflammation of the vestibular nerve. How to tell it apart from a stroke with the HINTS examination, treatment, vestibular rehabilitation and outlook.
 img: enferm-neuritis-vestibular
-img_alt: Illustration of the inner ear and the vestibular nerve
+img_alt: Diagram of the right bony labyrinth, lateral view
 img_pie: In vestibular neuritis the nerve that carries balance information from the inner ear to the brain becomes inflamed.
 health: si
 grupo: Balance and neurotology

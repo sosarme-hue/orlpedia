@@ -2,7 +2,7 @@
 title: La trompa de Eustaquio
 desc: La trompa de Eustaquio es el conducto que une el oído medio con la parte alta de la garganta. Se abre al tragar o bostezar para igualar la presión, drenar el oído y protegerlo. Anatomía, funciones, por qué falla más en los niños, tipos de disfunción, pruebas y tratamientos.
 img: oido-n-la-trompa-de-eustaquio
-img_alt: Ilustración del oído medio y la trompa de Eustaquio que lo comunica con la nasofaringe
+img_alt: Lámina histórica del Gray: corte de las estructuras del oído
 img_pie: La trompa de Eustaquio comunica el oído medio con la nasofaringe y se abre un instante al tragar o bostezar.
 health: si
 grupo: Cómo funcionan
@@ -108,7 +108,7 @@ El médico de familia o el pediatra hacen la otoscopia, la exploración nasal y,
 
 | Situación | Prioridad |
 |---|---|
-| Pérdida brusca de audición en un oído, con o sin taponamiento | **Urgente, en horas o 1-2 días** ([sordera súbita](../../urgencias/sordera-subita-urgencia-auditiva/)) |
+| Pérdida brusca de audición en un oído, con o sin taponamiento | **Urgente, hoy mismo** ([sordera súbita](../../urgencias/sordera-subita-urgencia-auditiva/)) |
 | Adulto con otitis serosa unilateral sin catarro claro, sobre todo con obstrucción nasal, epistaxis o bulto en el cuello | **Preferente o vía rápida** (descartar tumor de nasofaringe) |
 | Síntomas de más de 3 meses, retracción del tímpano, supuración o sospecha de colesteatoma | **Preferente (ORL)** |
 | Niño con otitis con derrame más de 3 meses con hipoacusia o retraso del lenguaje | **Normal-preferente (ORL y audiología)** |

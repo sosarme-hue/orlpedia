@@ -2,7 +2,7 @@
 title: Hoarseness guidelines
 desc: What the AAO-HNS dysphonia guideline (2018), NICE NG12, the European Laryngological Society and the laryngopharyngeal reflux consensus say: when to look at the vocal cords, which drugs not to give blindly, voice therapy, surgery and suspected cancer.
 img: guias-guias-de-disfonia-y-ronquera
-img_alt: Illustration of the vocal cords seen from above
+img_alt: Historical Gray's Anatomy plate: cartilages of the larynx, trachea and bronchi
 img_pie: Hoarseness lasting more than four weeks, or less with warning signs, needs someone to look at the larynx.
 health: si
 grupo: Guidelines and societies

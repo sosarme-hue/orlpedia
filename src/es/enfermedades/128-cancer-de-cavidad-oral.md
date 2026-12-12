@@ -2,7 +2,7 @@
 title: Cáncer de cavidad oral
 desc: El cáncer de la boca (lengua, suelo de boca, encías, mejillas, paladar duro) se relaciona con el tabaco, el alcohol y la nuez de areca. Una úlcera o una mancha roja o blanca que no cura en 3 semanas debe biopsiarse. Lesiones precursoras, estadios, cirugía, reconstrucción y seguimiento.
 img: enferm-cancer-de-cavidad-oral
-img_alt: Ilustración de la cavidad oral con la lengua, el suelo de la boca y las encías
+img_alt: Microfotografía de un carcinoma epidermoide bien diferenciado, tinción hematoxilina-eosina
 img_pie: El borde lateral de la lengua y el suelo de la boca son las localizaciones más frecuentes del cáncer de cavidad oral.
 health: si
 grupo: Cabeza y cuello

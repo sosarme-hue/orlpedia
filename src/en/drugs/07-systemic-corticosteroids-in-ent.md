@@ -2,7 +2,7 @@
 title: Systemic corticosteroids in ENT
 desc: Prednisolone, methylprednisolone and dexamethasone are used in ENT in short courses: sudden hearing loss, Bell's palsy, nasal polyps, airway oedema or croup. When they help according to the evidence, when they do not, cumulative risks and alternatives.
 img: farmac-corticoides-sistemicos-en-o
-img_alt: Blister pack of tablets next to a glass of water
+img_alt: Ball-and-stick model of the prednisone molecule
 img_pie: Oral corticosteroids are used in ENT in short courses and for specific indications.
 health: si
 grupo: Medicines in ENT
@@ -35,7 +35,7 @@ Equivalences are approximate. The dose, route and duration are decided by the do
 
 ### Sudden sensorineural hearing loss
 
-Sudden hearing loss is a **hearing emergency**: it should be assessed within hours or a few days, with an [audiogram](../../pruebas/audiometria-tonal-liminar/) confirming a sensorineural loss. See [sudden deafness: a hearing emergency](../../urgencias/sordera-subita-urgencia-auditiva/).
+Sudden hearing loss is a **hearing emergency**: it should be assessed today, with an [audiogram](../../pruebas/audiometria-tonal-liminar/) confirming a sensorineural loss. See [sudden deafness: a hearing emergency](../../urgencias/sordera-subita-urgencia-auditiva/).
 
 - The **AAO-HNS** guideline (2019) regards corticosteroids as an **option** (not a firm recommendation) within the first two weeks, and **intratympanic salvage** as an option if there is no recovery at 2-6 weeks. European [sudden hearing loss guidelines](../../guias/guias-de-hipoacusia-subita/), ENT UK consensus and SEORL-CCC recommend them more firmly, without agreement on dose or route.
 - The evidence is **weak**: spontaneous recovery occurs in 30-65% of cases, and the few placebo-controlled trials (such as the Swedish trial by Nosrati-Zarenoe and Hultcrantz, 2012) showed no clear difference. The **Cochrane** review of steroids in sudden hearing loss (Wei and colleagues, 2013) concluded that the evidence is insufficient to confirm or rule out a meaningful benefit; the 2022 Cochrane review of the intratympanic route (Plontke and colleagues) reached equally cautious conclusions for first-line treatment, with somewhat more support for salvage.
@@ -132,7 +132,7 @@ GPs often start treatment in Bell's palsy and, when rapid ENT access is not avai
 
 | Situation | Referral |
 |---|---|
-| Sudden hearing loss in one ear | **ENT within 24-72 hours**; start treatment if agreed |
+| Sudden hearing loss in one ear | **ENT within 24 hours**; start treatment if agreed |
 | Peripheral facial palsy | Steroid within 72 h; ENT or neurology if atypical, complete or not improving at 3 weeks |
 | Acute vertigo with neurological signs | **A&E** (exclude stroke) |
 | Difficulty breathing, stridor, drooling | **A&E or 999/112** |

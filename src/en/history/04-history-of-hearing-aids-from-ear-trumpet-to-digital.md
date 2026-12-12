@@ -2,7 +2,7 @@
 title: History of hearing aids: from ear trumpet to digital
 desc: From a hand cupped behind the ear and brass ear trumpets to digital, rechargeable hearing aids that connect to a phone. Four centuries of inventions, the people who made them possible and what changed for people with hearing loss.
 img: histor-historia-de-los-audifonos-d
-img_alt: Illustration of an antique ear trumpet next to a modern behind-the-ear hearing aid
+img_alt: Antique ear trumpet on display in a museum
 img_pie: In four centuries the hearing aid went from a brass horn to a small computer that fits behind the ear.
 grupo: History of ENT
 rel: audiologia/audifonos-tipos-y-adaptacion, audiologia/audifonos-sin-receta, historia/historia-del-implante-coclear, personajes/alexander-graham-bell, enfermedades/presbiacusia, novedades/audifonos-sin-receta-e-inteligencia-artificial

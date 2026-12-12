@@ -2,7 +2,7 @@
 title: Rehabilitación vestibular
 desc: Qué es la rehabilitación vestibular, cómo ayuda al cerebro a compensar un oído interno dañado, a quién beneficia (neuritis, vestibulopatía bilateral, mareo crónico, PPPD, caídas), qué ejercicios incluye, qué dice la guía de 2022 y la evidencia, y cuándo derivar.
 img: audiol-rehabilitacion-vestibular
-img_alt: Persona haciendo ejercicios de equilibrio con la mirada fija en un punto, guiada por una fisioterapeuta
+img_alt: Persona manteniendo el equilibrio sobre una tabla de equilibrio con rodillo
 img_pie: Los ejercicios de rehabilitación vestibular entrenan al cerebro para recuperar la estabilidad de la mirada y del equilibrio.
 health: si
 grupo: Voz, habla y logopedia
@@ -85,7 +85,7 @@ En la consulta de familia se diagnostican y tratan la mayoría de los VPPB, se r
 | Situación | Derivación |
 |---|---|
 | Vértigo con signos neurológicos, HINTS de tipo central, cefalea brusca o imposibilidad de caminar | **Urgencias de inmediato (112)**: posible ictus ([vértigo agudo: cuándo es un ictus](../../urgencias/vertigo-agudo-cuando-es-un-ictus/)) |
-| Vértigo con hipoacusia brusca | **ORL en horas o pocos días** |
+| Vértigo con hipoacusia brusca | **ORL en menos de 24 horas** |
 | Inestabilidad persistente más de 4-6 semanas tras una neuritis, o mareo crónico con impacto en la vida diaria | Fisioterapia vestibular y ORL u otoneurología |
 | Sospecha de vestibulopatía bilateral (oscilopsia al caminar, inestabilidad en la oscuridad) | ORL u otoneurología para pruebas y rehabilitación |
 | VPPB que no responde a maniobras o recurre a menudo | ORL u otoneurología |

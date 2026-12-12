@@ -2,7 +2,7 @@
 title: Migraña vestibular
 desc: La migraña vestibular es la causa más frecuente de vértigo episódico espontáneo: crisis de vértigo de minutos a días en personas con migraña, con o sin dolor de cabeza. Criterios de la Bárány Society, diagnóstico diferencial con Ménière e ictus, desencadenantes, tratamiento y prevención.
 img: enferm-migrana-vestibular
-img_alt: Ilustración de la cabeza con el oído interno y las vías cerebrales del equilibrio
+img_alt: Hombre con los ojos cerrados sujetándose las sienes
 img_pie: En la migraña vestibular el oído suele estar sano; el problema está en cómo el cerebro procesa las señales del equilibrio.
 health: si
 grupo: Equilibrio y otoneurología
@@ -157,7 +157,7 @@ No se puede evitar la predisposición, pero sí reducir las crisis: **diario de 
 
 La evolución es **fluctuante**: hay épocas con muchas crisis y otras casi libres. En un seguimiento de casi 9 años (Radtke y colaboradores, *Neurology*, 2012), la frecuencia de las crisis disminuyó en algo más de la mitad de los pacientes, pero el porcentaje con alteraciones leves en la exploración y con síntomas auditivos aumentó con el tiempo, lo que obliga a revisar el diagnóstico si cambian los síntomas. La migraña vestibular **no causa sordera grave** ni daña el oído de forma progresiva. Una parte de las personas desarrolla un mareo crónico (mareo postural perceptivo persistente), que tiene tratamiento propio.
 
-**Señales de alarma**: llama al **112** o acude a urgencias si el vértigo se acompaña de **dificultad para hablar, visión doble, debilidad o adormecimiento de un lado del cuerpo, torpeza, imposibilidad de caminar, dolor de cabeza brusco y muy intenso («el peor de mi vida») o pérdida de conciencia**, sobre todo si es la primera vez o es diferente de tus crisis habituales. Consulta en horas o en uno o dos días si pierdes audición de forma brusca en un oído.
+**Señales de alarma**: llama al **112** o acude a urgencias si el vértigo se acompaña de **dificultad para hablar, visión doble, debilidad o adormecimiento de un lado del cuerpo, torpeza, imposibilidad de caminar, dolor de cabeza brusco y muy intenso («el peor de mi vida») o pérdida de conciencia**, sobre todo si es la primera vez o es diferente de tus crisis habituales. Consulta hoy mismo si pierdes audición de forma brusca en un oído.
 
 ## Mitos y realidades
 

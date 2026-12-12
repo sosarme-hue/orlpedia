@@ -2,7 +2,7 @@
 title: Distonía laríngea (disfonía espasmódica)
 desc: La distonía laríngea, antes llamada disfonía espasmódica, es un trastorno neurológico en el que los músculos de la laringe se contraen de forma involuntaria al hablar y la voz se corta o suena estrangulada. Tipos, diagnóstico, toxina botulínica, logopedia y cirugía.
 img: enferm-distonia-laringea
-img_alt: Ilustración de la laringe y de las conexiones cerebrales que controlan la voz
+img_alt: Lámina histórica del Gray: músculos de la laringe en vista lateral
 img_pie: En la distonía laríngea el cerebro envía órdenes desajustadas a los músculos de la laringe durante el habla.
 health: si
 grupo: Laringe y voz

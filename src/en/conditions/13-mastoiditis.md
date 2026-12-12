@@ -2,7 +2,7 @@
 title: Mastoiditis
 desc: Infection of the air cells of the mastoid bone behind the ear, usually a complication of acute otitis media in young children. It is uncommon but potentially serious: it needs hospital admission, intravenous antibiotics and sometimes surgery. Symptoms, diagnosis, treatment and when to seek emergency care.
 img: enferm-mastoiditis
-img_alt: Diagram of the temporal bone showing the mastoid and its air cells behind the middle ear
+img_alt: Diagram of otitis media with mastoiditis in the right ear
 img_pie: The mastoid is the part of the temporal bone you can feel behind the ear; its air cells connect with the middle ear.
 health: si
 grupo: Outer and middle ear

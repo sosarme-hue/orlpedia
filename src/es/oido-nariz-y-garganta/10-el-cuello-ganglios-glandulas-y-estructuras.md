@@ -2,7 +2,7 @@
 title: El cuello: ganglios, glándulas y estructuras
 desc: El cuello concentra en poco espacio la vía aérea y digestiva, grandes vasos, nervios clave, la tiroides, las paratiroides, las glándulas salivales y unos 300 ganglios linfáticos. Cómo se organiza, los niveles ganglionares, qué es normal palpar y cuándo un bulto debe estudiarse.
 img: oido-n-el-cuello-ganglios-glandula
-img_alt: Ilustración anatómica del cuello con los grupos ganglionares, la glándula tiroides, las glándulas salivales y los grandes vasos
+img_alt: Esquema de los ganglios linfáticos cervicales superficiales y sus niveles
 img_pie: Los ganglios del cuello se agrupan en niveles que reciben la linfa de zonas concretas de la cabeza y el cuello.
 health: si
 grupo: Cómo funcionan

@@ -2,7 +2,7 @@
 title: Lump in the neck
 desc: Most neck lumps are lymph nodes swollen by an infection and they settle within two or three weeks. In adults, a lump that persists, grows, is hard or comes with hoarseness, difficulty swallowing or weight loss needs investigating for possible cancer. Causes, warning signs, tests and who assesses it.
 img: sintom-bulto-en-el-cuello
-img_alt: Doctor feeling the lymph nodes in the neck of a seated patient
+img_alt: Diagram of the neck muscles, left side
 img_pie: Systematic palpation of the neck is the first step in assessing a neck lump.
 health: si
 grupo: Throat, voice and neck

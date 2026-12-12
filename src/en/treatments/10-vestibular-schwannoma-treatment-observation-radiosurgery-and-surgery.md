@@ -2,7 +2,7 @@
 title: Vestibular schwannoma treatment: observation, radiosurgery and surgery
 desc: Vestibular schwannoma (acoustic neuroma) is a benign tumour that often does not grow. How the choice is made between MRI surveillance, radiosurgery and surgery, what the EANO guideline and the V-REX trial say, and what happens to hearing, balance and the facial nerve.
 img: tratam-tratamiento-del-schwannoma-
-img_alt: Illustration of the internal auditory canal and cerebellopontine angle with a tumour of the vestibular nerve
+img_alt: Radiosurgery planning CT of a left vestibular schwannoma
 img_pie: Vestibular schwannoma arises from the sheath of the vestibular nerve inside the internal auditory canal and may extend into the cerebellopontine angle.
 health: si
 grupo: Ear
@@ -108,7 +108,7 @@ The GP is often the person who picks up **asymmetric hearing**. Guidelines (such
 | Situation | Action |
 |---|---|
 | Progressive **one-sided** hearing loss or tinnitus with normal otoscopy | Audiometry and **routine-to-soon** ENT referral to consider MRI |
-| **Sudden hearing loss** in one ear | Assessment **within hours or 1-2 days** (sudden sensorineural hearing loss; a small percentage turn out to have a schwannoma) |
+| **Sudden hearing loss** in one ear | Assessment **today** (sudden sensorineural hearing loss; a small percentage turn out to have a schwannoma) |
 | Known schwannoma under observation with new severe headache, vomiting, unsteady walking, blurred vision or drowsiness | **A&E** (possible hydrocephalus) |
 | New facial weakness after surgery or radiosurgery | Contact the treating team **within 1-2 days**; protect the eye |
 | Eye that will not close, red or painful | **Same-day** assessment (risk of corneal ulcer) |

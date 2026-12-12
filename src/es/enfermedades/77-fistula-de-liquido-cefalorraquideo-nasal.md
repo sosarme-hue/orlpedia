@@ -2,7 +2,7 @@
 title: Fístula de líquido cefalorraquídeo nasal
 desc: Goteo de líquido claro por la nariz que procede del cerebro a través de un defecto de la base del cráneo. Causas (traumatismos, cirugía, espontánea por hipertensión intracraneal), diagnóstico con beta-2-transferrina, TC y RM, riesgo de meningitis y reparación endoscópica.
 img: enferm-fistula-de-liquido-cefalorr
-img_alt: Ilustración de la base del cráneo y las fosas nasales con un pequeño defecto óseo sobre el techo de la nariz
+img_alt: Lámina histórica del Gray: base del cráneo vista desde su cara interna
 img_pie: En una fístula de líquido cefalorraquídeo, un defecto en el techo de la nariz comunica el espacio que rodea al cerebro con las fosas nasales.
 health: si
 grupo: Rinología avanzada y base del cráneo

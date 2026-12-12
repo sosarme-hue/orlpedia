@@ -2,7 +2,7 @@
 title: Tympanic and jugular paraganglioma
 desc: A vascular tumour, almost always benign and slow-growing, arising in the middle ear or next to the jugular vein. Its typical symptom is pulsatile tinnitus that beats with the heart. Up to a third are inherited. Diagnosis, classification and options: watch, operate or irradiate.
 img: enferm-paraganglioma-timpanico-y-y
-img_alt: Illustration of an eardrum with a reddish mass behind it
+img_alt: Digital subtraction angiogram of a carotid body tumour and jugular paraganglioma
 img_pie: A tympanic paraganglioma appears as a reddish, pulsating mass behind the eardrum.
 health: si
 grupo: Paediatric ear, facial nerve and tumours

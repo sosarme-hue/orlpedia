@@ -2,7 +2,7 @@
 title: Ototoxicidad
 desc: Algunos fármacos y sustancias químicas pueden dañar el oído interno y causar hipoacusia, acúfenos o pérdida del equilibrio, a veces permanentes. Cisplatino, aminoglucósidos y otros: quién tiene más riesgo, cómo se vigila la audición durante el tratamiento y qué se puede hacer para prevenirla.
 img: enferm-ototoxicidad
-img_alt: Envases de medicamentos junto a un esquema del oído interno
+img_alt: Micrografía de los estereocilios en escalera de una célula ciliada del oído interno de rana
 img_pie: Algunos medicamentos imprescindibles pueden afectar al oído; vigilar la audición permite detectar el daño a tiempo.
 health: si
 grupo: Audición y acúfenos
@@ -14,7 +14,7 @@ rel: farmacos/farmacos-ototoxicos, enfermedades/hipoacusia-neurosensorial, enfer
 - **Cuánto afecta:** Depende del fármaco: los estudios describen hipoacusia en alrededor de la mitad o más de los niños tratados con cisplatino, según la dosis y la definición usada. Alrededor de 1 de cada 500 personas de origen europeo porta la variante mitocondrial m.1555A>G, que hace que una sola dosis de aminoglucósido pueda causar sordera profunda.
 - **Síntomas o cómo se detecta:** Pitidos, oír peor (primero en los tonos muy agudos, que la persona no nota), inestabilidad en la oscuridad y oscilopsia (el entorno «baila» al caminar). Se detecta con audiometrías seriadas que incluyan frecuencias altas y con otoemisiones.
 - **Tratamiento y seguimiento:** Prevenir es lo esencial: usar el fármaco solo cuando hace falta, ajustar la dosis, vigilar la audición antes, durante y después del tratamiento y, en niños con cisplatino, valorar el tiosulfato sódico. Si el daño se produce, audífonos, implante coclear o rehabilitación vestibular.
-- **Cuándo consultar o ir a urgencias:** Si recibes un fármaco ototóxico y notas pitidos, oyes peor o te mareas, avisa a tu equipo médico **antes de la siguiente dosis**; no lo suspendas por tu cuenta. Una pérdida brusca de audición debe valorarse en horas o en uno o dos días.
+- **Cuándo consultar o ir a urgencias:** Si recibes un fármaco ototóxico y notas pitidos, oyes peor o te mareas, avisa a tu equipo médico **antes de la siguiente dosis**; no lo suspendas por tu cuenta. Una pérdida brusca de audición debe valorarse hoy mismo.
 
 ## Qué es
 
@@ -135,7 +135,7 @@ Cuando aparece ototoxicidad, **la decisión de cambiar o reducir el fármaco cor
 
 | Situación | Derivación |
 |---|---|
-| Pérdida brusca de audición durante o tras un tratamiento | **Urgente**: ORL en horas o en uno o dos días |
+| Pérdida brusca de audición durante o tras un tratamiento | **Urgente**: ORL en menos de 24 horas |
 | Acúfenos o hipoacusia nuevos durante un tratamiento ototóxico | Avisar al equipo prescriptor **antes de la siguiente dosis**; audiometría preferente |
 | Inestabilidad con oscilopsia tras aminoglucósidos | Preferente: ORL u otoneurología, y rehabilitación vestibular |
 | Niño superviviente de cáncer tratado con cisplatino | Seguimiento audiológico programado según el protocolo de su unidad |

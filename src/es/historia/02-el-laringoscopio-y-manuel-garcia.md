@@ -2,7 +2,7 @@
 title: El laringoscopio y Manuel García
 desc: En 1854 un profesor de canto español, Manuel García, vio por primera vez sus propias cuerdas vocales con un espejo de dentista y la luz del sol. Cómo aquel experimento dio origen a la laringología y a la laringoscopia que hoy se hace con fibra óptica y vídeo.
 img: histor-el-laringoscopio-y-manuel-g
-img_alt: Ilustración antigua de un espejo laríngeo y un espejo frontal
+img_alt: Espejo frontal clásico de otorrinolaringología con su cinta
 img_pie: El espejo laríngeo y una fuente de luz bastaron para ver la laringe en una persona viva.
 grupo: Historia de la ORL
 rel: personajes/manuel-garcia, pruebas/nasofibrolaringoscopia, pruebas/videolaringoestroboscopia, oido-nariz-y-garganta/como-se-produce-la-voz, historia/historia-de-la-otorrinolaringologia, enfermedades/disfonia

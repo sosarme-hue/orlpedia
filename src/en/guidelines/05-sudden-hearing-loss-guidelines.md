@@ -2,8 +2,8 @@
 title: Sudden hearing loss guidelines
 desc: What the AAO-HNS guideline (2019), the Spanish SEORL-CCC consensus (2019) and NICE say about sudden hearing loss: definition, urgent audiometry, steroids, intratympanic treatment, hyperbaric oxygen, MRI, what to avoid and when to refer.
 img: guias-guias-de-hipoacusia-subita
-img_alt: Person holding a hand to one ear with a worried expression
-img_pie: Sudden loss of hearing in one ear should be assessed within hours or a few days, not weeks.
+img_alt: Medical stethoscope on a plain background
+img_pie: Sudden loss of hearing in one ear should be assessed today.
 health: si
 grupo: Guidelines and societies
 rel: enfermedades/hipoacusia-subita, urgencias/sordera-subita-urgencia-auditiva, tratamientos/tratamientos-intratimpanicos, farmacos/corticoides-sistemicos-en-orl, pruebas/audiometria-tonal-liminar, guias/guias-de-la-aao-hns
@@ -13,7 +13,7 @@ rel: enfermedades/hipoacusia-subita, urgencias/sordera-subita-urgencia-auditiva,
 - **Reference guidelines:** The **AAO-HNS clinical practice guideline** (2019 update), the **consensus document of the SEORL-CCC Audiology Committee** in Spain (2019) and, in the UK, **NICE NG98** on hearing loss in adults (2018), which sets referral timescales.
 - **First step:** Distinguish **sensorineural** from **conductive** hearing loss (wax, otitis) in the surgery with otoscopy and a tuning fork, and confirm with **audiometry** as soon as possible.
 - **Treatment:** **Corticosteroids** (oral or intratympanic) are an **option** best started within the **first two weeks**; **intratympanic salvage** treatment is recommended if recovery is incomplete; hyperbaric oxygen is an option where available.
-- **When to refer:** Any sudden loss of hearing in one ear with no visible cause should be referred **the same day or within 24 hours** to ENT or A&E. **Go to A&E or call 112 in Europe, 999 in the UK, or your local emergency number** if it comes with weakness, slurred speech, double vision or severe unsteadiness.
+- **When to refer:** Any sudden loss of hearing in one ear with no visible cause needs a medical assessment **today**; NICE NG98 asks for ENT assessment **within 24 hours** if it developed over 3 days or less, started within the last 30 days and is not explained by an outer or middle ear cause. **Go to A&E or call 112 in Europe, 999 in the UK, or your local emergency number** if it comes with weakness, slurred speech, double vision or severe unsteadiness.
 
 *This text is a plain-language summary of current guidelines. It does not replace individual assessment: treatment decisions belong to your clinical team.*
 

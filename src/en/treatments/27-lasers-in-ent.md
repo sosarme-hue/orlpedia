@@ -2,7 +2,7 @@
 title: Lasers in ENT
 desc: Lasers can cut, vaporise and coagulate with great precision in the larynx, pharynx, nose and ear. Types (CO2, KTP, blue, diode, Nd:YAG, thulium), what they are used for, how they compare with other techniques, risks such as airway fire, and alternatives.
 img: tratam-laser-en-orl
-img_alt: Illustration of a laser beam directed through an operating microscope towards the larynx
+img_alt: Surgical CO2 laser unit for ENT use
 img_pie: In ENT, lasers are used mainly in surgery of the larynx through the mouth.
 health: si
 grupo: Throat, voice and airway

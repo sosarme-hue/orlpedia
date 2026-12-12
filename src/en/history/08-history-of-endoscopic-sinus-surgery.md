@@ -2,7 +2,7 @@
 title: History of endoscopic sinus surgery
 desc: From Bozzini's Lichtleiter to the Hopkins rod-lens, the Graz school and skull base surgery: how the endoscope replaced large incisions in surgery of the paranasal sinuses.
 img: histor-historia-de-la-cirugia-endo
-img_alt: Illustration of a rigid endoscope and the nasal cavities
+img_alt: Insertion tips of several endoscopes, including a transnasal one
 img_pie: Rod-lens optics and cold light made it possible to operate on the sinuses through the nose.
 grupo: History of ENT
 rel: tratamientos/cirugia-endoscopica-nasosinusal, personajes/walter-messerklinger, personajes/heinz-stammberger, pruebas/endoscopia-nasal, enfermedades/rinosinusitis-cronica-con-polipos-nasales, guias/epos-2020-rinosinusitis-y-polipos-nasales

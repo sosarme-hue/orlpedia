@@ -2,7 +2,7 @@
 title: Paraganglioma timpánico y yugular
 desc: Tumor vascular, casi siempre benigno y de crecimiento lento, que nace en el oído medio o junto a la vena yugular. Su síntoma típico es un acúfeno pulsátil que late con el corazón. Hasta un tercio son hereditarios. Diagnóstico, clasificación y opciones: vigilar, operar o radiar.
 img: enferm-paraganglioma-timpanico-y-y
-img_alt: Ilustración de un tímpano con una masa rojiza detrás
+img_alt: Arteriografía por sustracción digital de un tumor del cuerpo carotídeo y un paraganglioma yugular
 img_pie: El paraganglioma timpánico se ve como una masa rojiza que late detrás del tímpano.
 health: si
 grupo: Oído en la infancia, nervio facial y tumores

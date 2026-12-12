@@ -2,7 +2,7 @@
 title: Vestibulopatía bilateral
 desc: La vestibulopatía bilateral es la pérdida de función de los dos oídos internos del equilibrio: inestabilidad al caminar que empeora a oscuras, visión que «baila» al moverse y caídas. Causas (gentamicina, Ménière, CANVAS), criterios de la Bárány Society, pruebas y rehabilitación.
 img: enferm-vestibulopatia-bilateral
-img_alt: Ilustración de los dos oídos internos y de una persona caminando con inestabilidad
+img_alt: Esquema de la vía nerviosa del sistema vestibular y del equilibrio
 img_pie: Cuando fallan los dos laberintos, el equilibrio depende de la vista y de la sensibilidad de los pies.
 health: si
 grupo: Equilibrio y otoneurología

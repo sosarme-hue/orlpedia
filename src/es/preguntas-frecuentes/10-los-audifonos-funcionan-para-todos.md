@@ -2,7 +2,7 @@
 title: ¿Los audífonos funcionan para todos?
 desc: Ayudan a la gran mayoría de las personas con hipoacusia leve a severa, pero no devuelven un oído normal y no sirven igual para todos: en la sordera profunda puede estar indicado un implante coclear y en otras pérdidas, implantes de conducción ósea. Qué esperar y de qué depende el éxito.
 img: pregun-los-audifonos-funcionan-par
-img_alt: Audífono retroauricular sobre una mano
+img_alt: Colocación de un audífono con receptor en el canal
 img_pie: Un audífono bien indicado, ajustado y revisado mejora la comunicación y la calidad de vida.
 health: si
 grupo: Preguntas frecuentes
@@ -13,7 +13,7 @@ rel: audiologia/audifonos-tipos-y-adaptacion, audiologia/implante-coclear-en-adu
 - **Respuesta corta:** los audífonos ayudan a **la gran mayoría** de las personas con pérdida auditiva **leve, moderada o severa**, sobre todo la neurosensorial de la edad ([presbiacusia](../../enfermedades/presbiacusia/)). Pero **no devuelven un oído normal**, el beneficio varía de una persona a otra y en algunos casos **no son la mejor solución**: en la sordera profunda con mala comprensión puede estar indicado un **implante coclear**, y en ciertas pérdidas de transmisión o en oídos que supuran, un **implante de conducción ósea**.
 - **Por qué importa:** la OMS (Informe mundial sobre la audición, 2021) calcula que más de 1.500 millones de personas tienen algún grado de pérdida auditiva, 430 millones con pérdida discapacitante, y que **alrededor del 83 %** de quienes podrían beneficiarse de un audífono no lo usan. La hipoacusia no tratada se asocia a aislamiento, depresión, caídas y deterioro cognitivo.
 - **Qué recomiendan las guías:** diagnóstico con exploración y [audiometría](../../pruebas/audiometria-tonal-liminar/), adaptación personalizada con verificación, seguimiento y, si el beneficio es insuficiente, valorar implantes (NICE NG98; OMS 2021).
-- **Cuándo consultar:** si oyes peor, subes el volumen de la televisión o te cuesta seguir conversaciones en grupo. **De forma urgente (en horas o pocos días)** si pierdes audición bruscamente en un oído.
+- **Cuándo consultar:** si oyes peor, subes el volumen de la televisión o te cuesta seguir conversaciones en grupo. **De forma urgente (hoy mismo)** si pierdes audición bruscamente en un oído.
 
 ## Para quién funcionan bien y para quién no tanto
 

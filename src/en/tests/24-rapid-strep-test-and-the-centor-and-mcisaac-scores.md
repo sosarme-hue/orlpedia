@@ -2,7 +2,7 @@
 title: Rapid strep test and the Centor and McIsaac scores
 desc: How clinicians decide whether a sore throat is caused by strep and needs antibiotics: the Centor, McIsaac and FeverPAIN scores, the in-clinic rapid antigen test, molecular tests and throat culture. How it is done, how reliable it is and what guidelines recommend.
 img: prueba-test-rapido-de-estreptococo
-img_alt: Healthcare professional taking a throat swab from a person with their mouth wide open
+img_alt: Micrograph of Streptococcus pyogenes bacteria in a pus sample
 img_pie: The rapid strep test analyses a swab taken from the tonsils within a few minutes.
 health: si
 grupo: Nose, throat and neck

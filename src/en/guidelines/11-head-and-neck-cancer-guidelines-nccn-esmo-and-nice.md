@@ -2,7 +2,7 @@
 title: Head and neck cancer guidelines: NCCN, ESMO and NICE
 desc: How head and neck cancer guidelines are organised (NCCN 2026, EHNS-ESMO-ESTRO, ESMO-EURACAN, NICE NG36 and NG12): suspicion and referral, TNM staging, treatment by stage, immunotherapy, follow-up and differences between societies.
 img: guias-guias-de-cancer-de-cabeza-y-
-img_alt: Multidisciplinary team reviewing head and neck imaging
+img_alt: 3D medical illustration of cancer forming in the oropharynx
 img_pie: Head and neck cancer is managed by a multidisciplinary team of surgeons, oncologists, radiotherapists, speech and language therapists and dietitians.
 health: si
 grupo: Guidelines and societies

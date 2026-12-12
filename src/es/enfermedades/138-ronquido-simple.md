@@ -2,7 +2,7 @@
 title: Ronquido simple
 desc: El ronquido simple es el ruido que produce la vibración de la garganta al dormir, sin pausas respiratorias ni somnolencia de día. Afecta a cerca de 4 de cada 10 hombres y 3 de cada 10 mujeres de mediana edad. Cómo distinguirlo de la apnea, qué medidas funcionan y qué productos no.
 img: enferm-ronquido-simple
-img_alt: Ilustración de una persona durmiendo con la vía respiratoria superior estrechada
+img_alt: Pareja en la cama una mañana de invierno
 img_pie: El ronquido se produce cuando el aire hace vibrar el paladar blando y otras partes blandas de la garganta durante el sueño.
 health: si
 grupo: Sueño y respiración

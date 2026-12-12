@@ -2,7 +2,7 @@
 title: Otoplasty
 desc: Otoplasty (pinnaplasty) corrects prominent ears by reshaping the cartilage. At what age it is done, suture and cartilage-scoring techniques, ear moulding in newborns, results, complications and what to expect after surgery.
 img: tratam-otoplastia
-img_alt: Illustration of an ear before and after recreating the antihelical fold
+img_alt: Historical Gray's Anatomy plate of the outer ear (auricle)
 img_pie: Otoplasty aims to recreate the antihelical fold and reduce the concha so the ear sits closer to the head and looks natural.
 health: si
 grupo: Ear

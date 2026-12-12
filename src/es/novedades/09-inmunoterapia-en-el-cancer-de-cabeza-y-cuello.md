@@ -2,7 +2,7 @@
 title: Inmunoterapia en el cáncer de cabeza y cuello
 desc: Los inhibidores de PD-1 (pembrolizumab, nivolumab) han cambiado el tratamiento del cáncer de cabeza y cuello recurrente o metastásico y empiezan a usarse antes de la cirugía. Ensayos clave, para quién sirven, efectos adversos y qué falta por saber.
 img: noveda-inmunoterapia-en-el-cancer-
-img_alt: Ilustración de linfocitos atacando una célula tumoral
+img_alt: Micrografía electrónica de barrido de un linfocito T humano
 img_pie: La inmunoterapia no ataca directamente el tumor: quita los frenos que impiden al sistema inmunitario reconocerlo.
 health: si
 grupo: Avances recientes

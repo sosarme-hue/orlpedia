@@ -2,7 +2,7 @@
 title: Pituitary tumours: the endoscopic approach
 desc: Pituitary tumours (adenomas or PitNETs) are almost always benign and common: about one in every thousand people. When they need surgery, how endoscopic transsphenoidal surgery by ENT and neurosurgery works, what results it gives and how the nose is cared for afterwards.
 img: enferm-tumores-de-hipofisis-aborda
-img_alt: Schematic side view of the nose, sphenoid sinus and pituitary gland
+img_alt: Historical Gray's Anatomy plate: sagittal section showing the pituitary gland and optic chiasm
 img_pie: The pituitary gland is reached through the nose and the sphenoid sinus without facial incisions.
 health: si
 grupo: Advanced rhinology and skull base

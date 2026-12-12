@@ -2,7 +2,7 @@
 title: Loss of smell
 desc: Loss of smell (hyposmia or anosmia) is common and often goes unnoticed. The main causes are rhinosinusitis, viral infections, head injury and age; sometimes it is an early sign of a neurological disease. Causes, tests, smell training and when to see a doctor.
 img: sintom-perdida-de-olfato
-img_alt: Person trying to smell a flower without noticing its scent
+img_alt: Person smelling a bunch of fresh lavender flowers
 img_pie: Smell shapes the flavour of food, safety and mood; losing it deserves assessment.
 health: si
 grupo: Nose

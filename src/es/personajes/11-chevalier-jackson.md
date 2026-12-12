@@ -7,6 +7,7 @@ campo: Laringología, endoscopia peroral, broncoesofagología
 aporte: Hizo segura la endoscopia de la vía aérea y digestiva y normalizó la traqueotomía
 premio: —
 img: person-chevalier-jackson
+img_alt: Medallón con la efigie de Chevalier Jackson
 grupo: Personajes
 rel: personajes/gustav-killian, urgencias/atragantamiento-y-cuerpo-extrano-en-la-via-aerea, enfermedades/cuerpo-extrano-faringeo-y-esofagico, tratamientos/traqueotomia-y-cuidados-de-la-traqueostomia, historia/historia-de-la-traqueotomia, urgencias/pila-de-boton-y-imanes-en-ninos
 ---

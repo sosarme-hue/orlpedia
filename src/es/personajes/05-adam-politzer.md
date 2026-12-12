@@ -7,6 +7,7 @@ campo: Otología
 aporte: Convirtió la otología en una especialidad científica y describió la otosclerosis como enfermedad propia
 premio: —
 img: person-adam-politzer
+img_alt: Retrato fotográfico de Adam Politzer, pionero de la otología
 grupo: Personajes
 rel: enfermedades/otosclerosis, pruebas/otoscopia-y-otomicroscopia, enfermedades/otitis-media-con-derrame, personajes/robert-barany, historia/historia-de-la-otorrinolaringologia, historia/historia-de-la-cirugia-del-oido-y-el-microscopio-quirurgico
 ---

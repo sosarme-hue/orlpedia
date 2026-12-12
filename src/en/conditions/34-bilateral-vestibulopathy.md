@@ -2,7 +2,7 @@
 title: Bilateral vestibulopathy
 desc: Bilateral vestibulopathy is loss of balance function in both inner ears: unsteadiness when walking that worsens in the dark, vision that "bounces" on the move, and falls. Causes (gentamicin, Ménière’s, CANVAS), Bárány Society criteria, tests and rehabilitation.
 img: enferm-vestibulopatia-bilateral
-img_alt: Illustration of both inner ears and a person walking unsteadily
+img_alt: Diagram of the neural pathway of the vestibular balance system
 img_pie: When both labyrinths fail, balance depends on vision and on sensation from the feet.
 health: si
 grupo: Balance and neurotology

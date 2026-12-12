@@ -1,9 +1,9 @@
 ---
 title: Sordera súbita: urgencia auditiva
-desc: Perder audición de golpe en un oído, en horas o en pocos días, es una urgencia que debe valorarse ese mismo día o al siguiente. Qué hacer ya, cómo distinguirla de un tapón, qué pruebas se hacen, qué dicen las guías sobre los corticoides y cuándo ir a urgencias.
+desc: Si pierdes audición de golpe en un oído, pide valoración médica hoy: la sospecha de sordera súbita es una urgencia. Qué hacer ya, cómo distinguirla de un tapón, qué pruebas se hacen, qué dicen las guías sobre los corticoides y cuándo ir a urgencias.
 img: urgenc-sordera-subita-urgencia-aud
-img_alt: Persona que se tapa un oído con gesto de preocupación
-img_pie: La pérdida brusca de audición en un oído merece una valoración médica en horas o en uno o dos días.
+img_alt: Entrada de urgencias de un hospital estadounidense
+img_pie: La pérdida brusca de audición en un oído merece una valoración médica hoy mismo.
 health: si
 grupo: Urgencias ORL
 rel: enfermedades/hipoacusia-subita, pruebas/audiometria-tonal-liminar, pruebas/pruebas-con-diapason-rinne-y-weber, tratamientos/tratamientos-intratimpanicos, guias/guias-de-hipoacusia-subita, farmacos/corticoides-sistemicos-en-orl
@@ -11,7 +11,7 @@ rel: enfermedades/hipoacusia-subita, pruebas/audiometria-tonal-liminar, pruebas/
 **En resumen**
 
 - **Qué es:** Una pérdida de audición de tipo neurosensorial (del oído interno o del nervio) que aparece en menos de 72 horas, casi siempre en un solo oído, a menudo con pitido, sensación de oído taponado o mareo. En nueve de cada diez casos no se encuentra la causa (sordera súbita idiopática).
-- **Qué hacer ya:** Pide cita con tu médico de familia **ese mismo día** o acude a urgencias si no puedes verle en 24 horas. Él comprobará que no es un tapón ni una otitis y te derivará al otorrinolaringólogo para una audiometría lo antes posible.
+- **Qué hacer ya:** Solicita valoración médica **hoy**: con tu médico de familia o, si no puede verte hoy, en urgencias. Él comprobará que no es un tapón ni una otitis y te derivará al otorrinolaringólogo para una audiometría lo antes posible.
 - **Qué no hacer:** No esperes «a ver si se pasa», no te metas bastoncillos ni gotas por tu cuenta, no te automediques con corticoides que tengas en casa y no atribuyas el oído taponado a un catarro sin que te miren el oído.
 - **Cuándo ir a urgencias o llamar al 112:** Ve a urgencias si no consigues valoración médica en el día. Llama al **112** si la pérdida de audición llega con **vértigo intenso y dificultad para hablar, visión doble, debilidad, torpeza, imposibilidad de caminar o un dolor de cabeza brusco y muy intenso**: puede ser un ictus.
 
@@ -90,7 +90,7 @@ El primer paso, que recomienda expresamente la guía de la AAO-HNS, es **disting
 | **[Tapón de cera](../../enfermedades/tapon-de-cerumen/)** | Se ve en la otoscopia; Weber hacia el oído taponado | Retirarlo y comprobar que la audición vuelve |
 | **Otitis media con derrame o catarro con trompa obstruida** | Tímpano retraído o con líquido; Weber hacia el oído afectado; timpanometría plana | Vigilar; reevaluar si no mejora |
 | **Otitis externa** | Dolor al tocar la oreja, conducto inflamado | Tratamiento tópico |
-| **Sordera súbita neurosensorial** | Otoscopia normal; Weber hacia el oído sano | Derivación al ORL en 24-72 horas |
+| **Sordera súbita neurosensorial** | Otoscopia normal; Weber hacia el oído sano | Derivación al ORL en menos de 24 horas |
 | **Ictus de fosa posterior** | Vértigo con signos neurológicos, HINTS central, cefalea, factores vasculares | 112 y código ictus |
 | **Enfermedad de Ménière** | Episodios de vértigo de 20 minutos a 12 horas con pérdida en graves y plenitud | Estudio por ORL |
 | **Barotrauma o fístula perilinfática** | Antecedente de vuelo, buceo o esfuerzo intenso | Derivación urgente; evitar esfuerzos |
@@ -130,7 +130,7 @@ El médico o la enfermera de familia hacen anamnesis, otoscopia, diapasón, expl
 |---|---|
 | Síntomas neurológicos, cefalea brusca intensa, vértigo con HINTS central | **Urgencias hospitalarias de inmediato (112)** |
 | Pérdida súbita bilateral, tras traumatismo craneal, barotrauma o con parálisis facial | **Urgente, el mismo día** (urgencias de ORL) |
-| Pérdida neurosensorial súbita unilateral de menos de 30 días | **Urgente, en 24-72 horas** al ORL con audiometría; la guía NICE NG98 pide ver en 24 horas la que tiene menos de 30 días |
+| Pérdida neurosensorial súbita unilateral de menos de 30 días | **Urgente, hoy mismo** al ORL con audiometría; la guía NICE NG98 pide ver en 24 horas la que tiene menos de 30 días |
 | Pérdida súbita de más de 30 días, o que empeora a lo largo de semanas | **Preferente** (NICE: en dos semanas) |
 | Tapón u otitis que explican el cuadro y la audición se recupera | Sin derivación; control en primaria |
 

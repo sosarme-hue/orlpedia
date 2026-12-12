@@ -2,7 +2,7 @@
 title: Hearing aids: types and fitting
 desc: What hearing aids are and how they work, the main types (behind-the-ear, RIC, in-the-canal, CROS), who needs them, what a good fitting with real-ear verification involves, getting used to them, daily care, the evidence on benefit and funding in the UK and Spain.
 img: audiol-audifonos-tipos-y-adaptacio
-img_alt: Several hearing aid models of different sizes on a light surface
+img_alt: Pair of light blue behind-the-ear hearing aids beside a ruler for scale
 img_pie: Hearing aids come in many sizes and shapes; the best one is the one that suits each person's hearing loss and needs.
 health: si
 grupo: Hearing and hearing rehabilitation

@@ -2,7 +2,7 @@
 title: Obstructive sleep apnoea in children
 desc: Obstructive sleep apnoea affects 1-5% of children, mostly between 2 and 8 years of age, and is nearly always due to large tonsils and adenoids. Snoring with pauses, behaviour and school performance, sleep studies, when to operate and what to do if it persists.
 img: enferm-apnea-obstructiva-del-sueno
-img_alt: Illustration of a sleeping child with enlarged tonsils and adenoids
+img_alt: Diagram of upper airway obstruction during sleep
 img_pie: In children, large tonsils and adenoids are the most common cause of sleep apnoea.
 health: si
 grupo: Sleep and breathing

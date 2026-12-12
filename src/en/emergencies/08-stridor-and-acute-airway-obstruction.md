@@ -2,7 +2,7 @@
 title: Stridor and acute airway obstruction
 desc: Stridor is the high-pitched noise air makes passing through a narrowed larynx or trachea. In children it is usually croup, but it may be epiglottitis, a foreign body or anaphylaxis; in adults, angioedema, infections or tumours. What to do now, what not to do and how it is treated.
 img: urgenc-estridor-y-obstruccion-agud
-img_alt: Illustration of a larynx with its lumen narrowed by inflammation
+img_alt: Anaesthetist intubating a patient with a video laryngoscope
 img_pie: A small amount of swelling in the larynx or subglottis greatly reduces airflow, especially in young children.
 health: si
 grupo: ENT emergencies

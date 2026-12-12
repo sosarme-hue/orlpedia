@@ -103,7 +103,7 @@ En la consulta de familia o en urgencias de primaria se hace la anamnesis (inici
 | Situación | Actuación |
 |---|---|
 | Vértigo con síntomas o signos neurológicos, cefalea brusca, HINTS central o imposibilidad de caminar | **Urgencias hospitalarias / 112** |
-| Vértigo con pérdida brusca de audición | Valoración ORL **en horas o 1-2 días** (posible hipoacusia súbita) |
+| Vértigo con pérdida brusca de audición | Valoración ORL **hoy mismo** (posible hipoacusia súbita) |
 | Neuritis vestibular sin mejoría tras una semana o con inestabilidad persistente | Derivación **preferente** a ORL o a rehabilitación vestibular |
 | Crisis recurrentes con hipoacusia fluctuante y acúfenos | Derivación **normal o preferente** a ORL (sospecha de Ménière) |
 | Vértigo posicional que no responde a 2-3 maniobras bien hechas | Derivación **normal** a ORL u otoneurología |

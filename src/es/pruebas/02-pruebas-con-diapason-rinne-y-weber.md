@@ -2,7 +2,7 @@
 title: Pruebas con diapasón: Rinne y Weber
 desc: Con un diapasón de 512 Hz y dos minutos se puede saber si una pérdida de audición es de transmisión o neurosensorial. Cómo se hacen las pruebas de Rinne y Weber, cómo se interpretan juntas, cuánto aciertan, sus trampas y por qué son clave ante una sordera súbita.
 img: prueba-pruebas-con-diapason-rinne-
-img_alt: Diapasón metálico apoyado sobre la apófisis mastoides, detrás de la oreja
+img_alt: Diapasón metálico como los usados en exploración auditiva
 img_pie: Las pruebas con diapasón comparan cómo se oye el sonido por el aire y a través del hueso.
 health: si
 grupo: Exploración y audiología
@@ -106,7 +106,7 @@ El médico de familia, el pediatra o el médico de urgencias pueden hacer en poc
 
 | Situación | Qué hacer |
 |---|---|
-| Pérdida brusca de audición unilateral, tímpano normal, Weber hacia el oído sano | **Derivación urgente a ORL (en horas o en 1-2 días)**; no esperar «a ver si pasa» |
+| Pérdida brusca de audición unilateral, tímpano normal, Weber hacia el oído sano | **Derivación urgente a ORL (hoy mismo)**; no esperar «a ver si pasa» |
 | Pérdida brusca con vértigo intenso, alteración neurológica o dolor de cabeza intenso | **Urgencias hospitalarias o 112** (descartar ictus) |
 | Pérdida conductiva con tímpano normal (sospecha de otosclerosis) | Audiometría y derivación normal a ORL |
 | Pérdida conductiva por tapón u otitis | Tratar la causa y comprobar después |

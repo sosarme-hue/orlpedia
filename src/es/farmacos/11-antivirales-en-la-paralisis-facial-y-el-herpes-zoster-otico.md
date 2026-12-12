@@ -2,7 +2,7 @@
 title: Antivirales en la parálisis facial y el herpes zóster ótico
 desc: Aciclovir, valaciclovir y famciclovir se usan en el síndrome de Ramsay Hunt y, a veces, junto a corticoides en la parálisis de Bell grave. Qué dicen los ensayos y las guías, en qué plazo, efectos adversos, la interacción peligrosa de la brivudina y la vacuna del zóster.
 img: farmac-antivirales-en-la-paralisis
-img_alt: Ilustración esquemática del recorrido del nervio facial
+img_alt: Modelo molecular de bolas y varillas del aciclovir
 img_pie: El nervio facial atraviesa el hueso temporal por un canal estrecho, donde la inflamación puede comprimirlo.
 health: si
 grupo: Fármacos en ORL

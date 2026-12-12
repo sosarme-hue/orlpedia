@@ -2,7 +2,7 @@
 title: Cirugía endoscópica nasosinusal
 desc: Cirugía de los senos paranasales a través de la nariz con endoscopio, sin cicatrices externas. Para la rinosinusitis crónica con o sin pólipos que no responde al tratamiento médico, mucoceles, sinusitis fúngica, tumores y base del cráneo. Indicaciones, extensión, resultados, riesgos, cuidados y biológicos.
 img: tratam-cirugia-endoscopica-nasosin
-img_alt: Esquema de un endoscopio introducido por la nariz hacia los senos paranasales
+img_alt: Vista endoscópica de un pólipo de coana grande en la fosa nasal izquierda
 img_pie: La cirugía endoscópica abre y limpia los senos paranasales a través de las fosas nasales.
 health: si
 grupo: Nariz y senos

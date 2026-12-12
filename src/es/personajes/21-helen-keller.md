@@ -7,6 +7,7 @@ campo: Activismo por los derechos de las personas con discapacidad, escritura
 aporte: Primera persona sordociega licenciada universitaria y defensora mundial de las personas sordociegas
 premio: Medalla Presidencial de la Libertad (1964)
 img: person-helen-keller
+img_alt: Helen Keller sentada sosteniendo una flor de magnolia, hacia 1920
 grupo: Personajes
 rel: personajes/alexander-graham-bell, enfermedades/hipoacusia-congenita, audiologia/lengua-de-signos-comunidad-sorda-y-accesibilidad, historia/historia-de-la-educacion-de-las-personas-sordas, oido-nariz-y-garganta/vacunas-y-enfermedades-orl
 ---

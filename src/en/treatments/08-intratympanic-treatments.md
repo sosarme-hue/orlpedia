@@ -131,7 +131,7 @@ Researchers are studying **gels and nanoparticles** that keep the drug next to t
 
 ## What happens in primary care
 
-GPs do not give intratympanic injections, but their role is crucial: **recognising sudden hearing loss** (normal otoscopy, Weber to the healthy ear), starting treatment if local protocols allow and **referring within 24-48 hours**; suspecting **Ménière's disease** in people with vertigo attacks lasting hours with fluctuating hearing loss, tinnitus and aural fullness; monitoring blood glucose and blood pressure in those on steroids, and dealing with possible complications (ear infection, perforation) after injections. **Nurses** help with advice on ear care; the **vestibular physiotherapist** with compensation after gentamicin; the **audiologist** with hearing aids if some loss remains.
+GPs do not give intratympanic injections, but their role is crucial: **recognising sudden hearing loss** (normal otoscopy, Weber to the healthy ear), starting treatment if local protocols allow and **referring today**; suspecting **Ménière's disease** in people with vertigo attacks lasting hours with fluctuating hearing loss, tinnitus and aural fullness; monitoring blood glucose and blood pressure in those on steroids, and dealing with possible complications (ear infection, perforation) after injections. **Nurses** help with advice on ear care; the **vestibular physiotherapist** with compensation after gentamicin; the **audiologist** with hearing aids if some loss remains.
 
 ## Situation in Spain and the UK
 

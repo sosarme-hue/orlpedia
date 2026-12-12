@@ -2,7 +2,7 @@
 title: Anosmia e hiposmia
 desc: La hiposmia es oler menos y la anosmia no oler nada. Afectan a alrededor de una de cada cinco personas adultas y son más frecuentes con la edad. Causas (senos, virus, golpes, enfermedades neurológicas), pruebas de olfato, entrenamiento olfativo, tratamiento y seguridad.
 img: enferm-anosmia-e-hiposmia
-img_alt: Ilustración de una nariz y de la vía olfativa hasta el cerebro
+img_alt: Lámina histórica del Gray: esquema de las neuronas de la vía olfativa
 img_pie: Las moléculas olorosas estimulan neuronas del techo de la nariz que envían la señal al bulbo olfativo.
 health: si
 grupo: Olfato, sangrado y traumatismos

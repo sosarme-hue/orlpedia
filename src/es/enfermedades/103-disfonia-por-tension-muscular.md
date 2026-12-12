@@ -2,7 +2,7 @@
 title: Disfonía por tensión muscular
 desc: La disfonía por tensión muscular es una alteración de la voz causada por un uso excesivo y desequilibrado de los músculos de la laringe y el cuello, sin lesión que la explique o compensando otra. Es frecuente, se diagnostica viendo la laringe y se trata sobre todo con logopedia.
 img: enferm-disfonia-por-tension-muscul
-img_alt: Ilustración de una persona hablando con tensión en el cuello y la laringe
+img_alt: Docente haciendo una presentación ante alumnos en un aula
 img_pie: En la disfonía por tensión muscular los músculos que rodean la laringe trabajan de más y la voz sale forzada.
 health: si
 grupo: Laringe y voz

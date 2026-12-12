@@ -2,7 +2,7 @@
 title: Guías de la AAO-HNS
 desc: Qué son las guías de práctica clínica de la Academia Americana de Otorrinolaringología (AAO-HNS), cómo se elaboran y gradúan, cuáles están vigentes (sordera súbita, VPPB, cerumen, otitis, amigdalectomía, ronquera, sinusitis, epistaxis…) y cómo usarlas desde Europa.
 img: guias-guias-de-la-aao-hns
-img_alt: Profesional sanitario consultando una guía clínica en una tableta
+img_alt: Sala de la biblioteca de un hospital con estanterías
 img_pie: Las guías de práctica clínica resumen la mejor evidencia disponible en recomendaciones graduadas.
 health: si
 grupo: Guías y sociedades

@@ -2,7 +2,7 @@
 title: Otitis media crónica
 desc: Inflamación persistente del oído medio, casi siempre con una perforación del tímpano y supuración que va y viene. Afecta a cerca de 300 millones de personas en el mundo. Tipos, otoscopia y audiometría, gotas, cirugía (timpanoplastia y mastoidectomía), audífonos y cuándo derivar.
 img: enferm-otitis-media-cronica
-img_alt: Esquema de un oído medio con el tímpano perforado y mucosa inflamada
+img_alt: Perforación subtotal del tímpano derecho tras una otitis media aguda grave
 img_pie: En la otitis media crónica la inflamación del oído medio se prolonga durante meses, a menudo con una perforación del tímpano.
 health: si
 grupo: Oído externo y medio

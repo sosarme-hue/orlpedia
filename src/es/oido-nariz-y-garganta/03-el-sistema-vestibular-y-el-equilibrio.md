@@ -2,7 +2,7 @@
 title: El sistema vestibular y el equilibrio
 desc: El equilibrio depende del oído interno, la vista, los receptores de músculos y articulaciones y el cerebro, que lo integra todo. Cómo funcionan los canales semicirculares y los otolitos, qué reflejos nos mantienen estables, por qué aparece el vértigo y cómo se explora.
 img: oido-n-el-sistema-vestibular-y-el-
-img_alt: Ilustración del laberinto posterior con los tres canales semicirculares, el utrículo y el sáculo
+img_alt: Ilustración médica de la anatomía del oído interno
 img_pie: Los canales semicirculares detectan los giros de la cabeza y los otolitos, la gravedad y las aceleraciones lineales.
 health: si
 grupo: Cómo funcionan

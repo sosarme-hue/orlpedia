@@ -2,7 +2,7 @@
 title: El olfato y el gusto
 desc: El olfato detecta miles de moléculas a través de unos 400 tipos de receptores en el techo de la nariz; el gusto solo distingue cinco sabores básicos. Juntos crean el «sabor» de los alimentos. Cómo funcionan, cómo se exploran, por qué fallan y cuándo consultar.
 img: oido-n-el-olfato-y-el-gusto
-img_alt: Ilustración de la mucosa olfatoria en el techo de la nariz y de las papilas gustativas de la lengua
+img_alt: Ilustración anatómica de la cabeza con el nervio olfatorio
 img_pie: El olor llega a la mucosa olfatoria por delante al respirar y por detrás, desde la boca, al comer.
 health: si
 grupo: Cómo funcionan

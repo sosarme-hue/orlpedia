@@ -2,7 +2,7 @@
 title: Otorrinolaringología, audiología, logopedia y atención primaria: quién hace qué
 desc: Médico de familia, pediatra, enfermera, otorrinolaringólogo, audioprotesista, logopeda, fisioterapeuta vestibular y otros profesionales: qué hace cada uno ante un problema de oído, nariz, garganta, voz, equilibrio o deglución, cómo se coordinan y a quién acudir primero.
 img: oido-n-otorrinolaringologia-audiol
-img_alt: Ilustración de un equipo de profesionales sanitarios alrededor de un esquema de oído, nariz y garganta
+img_alt: Médico con un fonendoscopio colgado al cuello
 img_pie: Los problemas de oído, nariz y garganta se atienden mejor cuando cada profesional sabe qué le toca y cuándo derivar.
 health: si
 grupo: Salud y prevención
@@ -13,7 +13,7 @@ rel: audiologia/logopedia-que-hace-y-cuando, audiologia/audifonos-tipos-y-adapta
 - **Qué es:** Una guía de los profesionales que atienden el oído, la nariz, la garganta, la voz, el equilibrio y la deglución. El **médico de familia, el pediatra y la enfermera** son la puerta de entrada y resuelven la mayoría de los problemas; el **otorrinolaringólogo** (ORL) es el médico especialista que diagnostica y trata médica y quirúrgicamente; el **audioprotesista** (técnico superior en audiología protésica) adapta audífonos; el **logopeda** rehabilita la voz, el habla, el lenguaje y la deglución, y el **fisioterapeuta vestibular** rehabilita el equilibrio.
 - **Por qué importa:** Los problemas ORL están entre los motivos de consulta más frecuentes en atención primaria, y la pérdida auditiva afecta a más de 1.500 millones de personas en el mundo (OMS, *Informe mundial sobre la audición*, 2021). Ir al profesional adecuado ahorra tiempo y evita errores: un audífono no debe adaptarse sin descartar antes una causa tratable, y una ronquera persistente necesita ver la laringe, no solo reposo de voz.
 - **Qué recomiendan las guías:** La OMS propone una **atención del oído y la audición integrada y centrada en la persona**, con la atención primaria como base y reparto de tareas entre profesionales. Las guías de la AAO-HNS, NICE y la SEORL-CCC definen qué se puede manejar en primaria y qué se deriva, con qué prioridad.
-- **Cuándo consultar:** Empieza por tu centro de salud salvo urgencia. Ve a **urgencias o llama al 112** si hay dificultad para respirar, estridor, babeo, sangrado nasal que no cede tras 20 minutos de presión o vértigo con alteración neurológica. Pide cita **en horas o en uno o dos días** ante una pérdida brusca de audición en un oído o una parálisis facial.
+- **Cuándo consultar:** Empieza por tu centro de salud salvo urgencia. Ve a **urgencias o llama al 112** si hay dificultad para respirar, estridor, babeo, sangrado nasal que no cede tras 20 minutos de presión o vértigo con alteración neurológica. Pide cita **hoy mismo** ante una pérdida brusca de audición en un oído o una parálisis facial.
 
 ## El equipo de un vistazo
 

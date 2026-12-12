@@ -1,9 +1,9 @@
 ---
 title: Hipoacusia súbita
-desc: La hipoacusia neurosensorial súbita es una pérdida de audición de al menos 30 dB que aparece en menos de 72 horas, casi siempre en un oído. Es una urgencia auditiva: hay que confirmarla y tratarla en días. Causas, cómo distinguirla de un tapón, corticoides, RM y pronóstico.
+desc: La hipoacusia neurosensorial súbita es una pérdida de audición de al menos 30 dB que aparece en menos de 72 horas, casi siempre en un oído. Si pierdes audición de forma repentina, pide valoración médica hoy: es una urgencia auditiva. Causas, cómo distinguirla de un tapón, corticoides, RM y pronóstico.
 img: enferm-hipoacusia-subita
-img_alt: Persona que se lleva la mano a un oído con gesto de preocupación
-img_pie: La pérdida brusca de audición en un oído con el conducto limpio debe valorarse en horas o pocos días.
+img_alt: Lámina histórica del Gray: cóclea y vestíbulo vistos desde arriba
+img_pie: La pérdida brusca de audición en un oído con el conducto limpio debe valorarse hoy mismo.
 health: si
 grupo: Audición y acúfenos
 rel: urgencias/sordera-subita-urgencia-auditiva, guias/guias-de-hipoacusia-subita, tratamientos/tratamientos-intratimpanicos, farmacos/corticoides-sistemicos-en-orl, pruebas/audiometria-tonal-liminar, enfermedades/schwannoma-vestibular
@@ -14,11 +14,11 @@ rel: urgencias/sordera-subita-urgencia-auditiva, guias/guias-de-hipoacusia-subit
 - **Cuánto afecta:** Se estiman entre 5 y 27 casos por 100.000 habitantes y año en los países occidentales (guía AAO-HNS, 2019), con un pico entre los 40 y los 60 años; probablemente está infradiagnosticada.
 - **Síntomas o cómo se detecta:** Oído «tapado» o sordo de golpe, a menudo al despertar, con acúfeno y a veces vértigo. La otoscopia es normal y el diapasón (Weber) se va al oído sano. Se confirma con audiometría.
 - **Tratamiento y seguimiento:** Corticoides (por boca o inyectados a través del tímpano) iniciados cuanto antes, idealmente en los primeros días; RM para descartar un schwannoma vestibular; audiometrías de control y rehabilitación auditiva si queda secuela.
-- **Cuándo consultar o ir a urgencias:** Ante una pérdida brusca de audición, consulta **el mismo día o en 24-48 horas**, no esperes «a que se destape». Llama al 112 si se acompaña de vértigo con dificultad para hablar, visión doble, debilidad, torpeza o dolor de cabeza intenso.
+- **Cuándo consultar o ir a urgencias:** Si pierdes audición de forma repentina, solicita valoración médica **hoy**. La sospecha de hipoacusia neurosensorial súbita requiere atención urgente; no esperes «a que se destape». Llama al 112 si se acompaña de vértigo con dificultad para hablar, visión doble, debilidad, torpeza o dolor de cabeza intenso.
 
 ## Qué es
 
-La **hipoacusia neurosensorial súbita** (o sordera súbita) es una pérdida rápida de audición por fallo de la **cóclea**, del **nervio auditivo** o, raramente, de la vía auditiva central. La definición más usada, de la guía de la Academia Americana de Otorrinolaringología (AAO-HNS, 2019) y del consenso español de la SEORL-CCC (2019), exige:
+La **hipoacusia neurosensorial súbita** (o sordera súbita) es una pérdida rápida de audición por fallo de la **cóclea**, del **nervio auditivo** o, raramente, de la vía auditiva central. La definición más usada, de la guía de la Academia Americana de Otorrinolaringología (AAO-HNS, 2019) y del consenso español de la SEORL-CCC (2019), exige: [2]
 
 - una pérdida **neurosensorial** (no de transmisión),
 - de **al menos 30 dB** en **tres frecuencias consecutivas** de la audiometría,
@@ -35,11 +35,11 @@ Se barajan varios mecanismos, sin que ninguno esté demostrado de forma concluye
 
 ## Cuánto afecta
 
-- La guía AAO-HNS (2019) cifra la incidencia en **5 a 27 casos por 100.000 personas y año** en Estados Unidos, con unos 66.000 casos nuevos anuales; estudios alemanes han dado cifras más altas. Muchas personas con pérdidas leves que se recuperan solas nunca consultan.
+- La guía AAO-HNS (2019) cifra la incidencia en **5 a 27 casos por 100.000 personas y año** en Estados Unidos, con unos 66.000 casos nuevos anuales; estudios alemanes han dado cifras más altas. Muchas personas con pérdidas leves que se recuperan solas nunca consultan. [1]
 - Afecta por igual a hombres y mujeres; es más frecuente entre los **40 y los 60 años** y rara en niños.
 - Es **unilateral** en más del 95 % de los casos. La forma **bilateral simultánea** es rara y obliga a buscar causas sistémicas (tóxicas, autoinmunes, infecciosas, neoplásicas o vasculares).
 - En **España** no hay registros nacionales; el consenso de la SEORL-CCC la considera una urgencia otológica frecuente en los servicios de ORL.
-- En el **Reino Unido**, ENT UK y el NHS la consideran una urgencia que debe valorar el ORL en 24 horas.
+- En el **Reino Unido**, la guía NICE NG98 pide valoración especializada en menos de 24 horas cuando la pérdida se ha instaurado en 3 días o menos, empezó en los últimos 30 días y no se explica por el oído externo o medio. [9] [11]
 
 ## Causas y factores de riesgo
 
@@ -115,10 +115,10 @@ El tratamiento debe empezar **lo antes posible**. La mayoría de los beneficios 
 
 | Tratamiento | Qué dicen las guías | Evidencia y comentarios |
 |---|---|---|
-| **[Corticoides sistémicos](../../farmacos/corticoides-sistemicos-en-orl/)** (orales o intravenosos) | AAO-HNS 2019: opción como tratamiento inicial en las 2 primeras semanas. Consenso SEORL-CCC 2019: tratamiento de primera línea | Es el estándar, aunque los ensayos frente a placebo son escasos y antiguos. El ensayo alemán **HODOKORT** (*NEJM Evidence*, 2024; 325 adultos en 39 centros de Alemania) no encontró ventaja de las dosis altas frente a la dosis estándar y sí más efectos adversos |
-| **[Corticoides intratimpánicos](../../tratamientos/tratamientos-intratimpanicos/)** | AAO-HNS: recomendados como **rescate** si la recuperación es incompleta entre 2 y 6 semanas; opción inicial si los sistémicos están contraindicados | Revisión Cochrane (Plontke, 2022): evidencia de certeza baja; como rescate puede añadir algo de mejoría. Evitan los efectos sistémicos (útil en diabéticos) |
+| **[Corticoides sistémicos](../../farmacos/corticoides-sistemicos-en-orl/)** (orales o intravenosos) | AAO-HNS 2019: opción como tratamiento inicial en las 2 primeras semanas. Consenso SEORL-CCC 2019: tratamiento de primera línea | Es el estándar, aunque los ensayos frente a placebo son escasos y antiguos. El ensayo alemán **HODOKORT** (*NEJM Evidence*, 2024; 325 adultos en 39 centros de Alemania) no encontró ventaja de las dosis altas frente a la dosis estándar y sí más efectos adversos [1] [2] [3] |
+| **[Corticoides intratimpánicos](../../tratamientos/tratamientos-intratimpanicos/)** | AAO-HNS: recomendados como **rescate** si la recuperación es incompleta entre 2 y 6 semanas; opción inicial si los sistémicos están contraindicados | Revisión Cochrane (Plontke, 2022): evidencia de certeza baja; como rescate puede añadir algo de mejoría. Evitan los efectos sistémicos (útil en diabéticos) [1] [4] |
 | **Combinación sistémica + intratimpánica** | Opción en algunos centros | Beneficio adicional incierto |
-| **Oxigenoterapia hiperbárica** | AAO-HNS: opción combinada con corticoides en las 2 primeras semanas desde el inicio, o como rescate en el primer mes | Revisión Cochrane (Bennett, 2012): posible mejoría en algunos pacientes, con evidencia limitada; disponibilidad escasa y coste |
+| **Oxigenoterapia hiperbárica** | AAO-HNS: opción combinada con corticoides en las 2 primeras semanas desde el inicio, o como rescate en el primer mes | Revisión Cochrane (Bennett, 2012): posible mejoría en algunos pacientes, con evidencia limitada; disponibilidad escasa y coste [1] [5] |
 | **Antivirales, vasodilatadores, trombolíticos, antioxidantes, vitaminas** | AAO-HNS: **no** recomendados de forma rutinaria | Sin beneficio demostrado; posibles efectos adversos |
 
 Los corticoides pueden elevar la glucosa y la tensión, alterar el sueño y el ánimo, y requieren precaución en personas con diabetes, úlcera, glaucoma o infecciones. La pauta la decide el profesional; no se automedica.
@@ -133,7 +133,7 @@ El papel del médico de familia y de urgencias es decisivo: **reconocerla** (oto
 
 | Situación | Derivación |
 |---|---|
-| Pérdida brusca unilateral con otoscopia normal | **Urgente: ORL el mismo día o en 24-48 horas** |
+| Pérdida brusca unilateral con otoscopia normal | **Urgente: valoración médica hoy y ORL en menos de 24 horas** (NICE NG98: pérdida instaurada en 3 días o menos, iniciada en los últimos 30 días y sin causa en el oído externo o medio) [11] |
 | Pérdida brusca con vértigo y signos neurológicos, cefalea brusca, HINTS central | **112 / urgencias hospitalarias** (código ictus) |
 | Pérdida bilateral simultánea o recurrente | Urgente, con estudio sistémico |
 | Pérdida tras traumatismo craneal, buceo o esfuerzo intenso | Urgente (posible fístula o fractura) |
@@ -153,10 +153,10 @@ No hay una prevención específica. Sí ayudan el control de los factores de rie
 - **Mejor pronóstico**: pérdida leve o moderada, curvas en graves o medias, sin vértigo, tratamiento precoz, edad joven.
 - **Peor pronóstico**: pérdida profunda, curva descendente en agudos o plana, vértigo asociado, edad avanzada, retraso en el tratamiento, diabetes.
 - Se hace **audiometría al terminar el tratamiento** y de nuevo **en los 6 meses siguientes**.
-- Algunos estudios poblacionales (por ejemplo, Lin y colaboradores, *Stroke*, 2008) han descrito un riesgo de ictus algo mayor en los años siguientes, lo que es un motivo más para controlar los factores cardiovasculares.
+- Algunos estudios poblacionales (por ejemplo, Lin y colaboradores, *Stroke*, 2008) han descrito un riesgo de ictus algo mayor en los años siguientes, lo que es un motivo más para controlar los factores cardiovasculares. [7]
 - Una pequeña parte tiene recurrencias, que obligan a pensar en Ménière o en causas autoinmunes.
 
-**Acude a urgencias**: si la pérdida brusca de audición se acompaña de **vértigo con dificultad para hablar, visión doble, debilidad o torpeza de un lado, imposibilidad de caminar o dolor de cabeza intenso y repentino**, llama al **112**. Una pérdida brusca aislada debe valorarla un profesional **en horas o en uno o dos días**.
+**Acude a urgencias**: si la pérdida brusca de audición se acompaña de **vértigo con dificultad para hablar, visión doble, debilidad o torpeza de un lado, imposibilidad de caminar o dolor de cabeza intenso y repentino**, llama al **112**. Una pérdida brusca aislada debe valorarla un profesional **hoy mismo**.
 
 ## Mitos y realidades
 
@@ -177,16 +177,16 @@ No hay una prevención específica. Sí ayudan el control de los factores de rie
 
 ## Fuentes
 
-1. Chandrasekhar SS, et al. Clinical practice guideline: Sudden hearing loss (update). *Otolaryngol Head Neck Surg*. 2019;161(1 Suppl):S1-S45.
-2. Plaza G, et al. Actualización del consenso sobre el diagnóstico y tratamiento de la sordera súbita idiopática. *Acta Otorrinolaringol Esp*. 2019;70(5):290-300.
-3. Plontke SK, et al. High-dose glucocorticoids for the treatment of sudden hearing loss (HODOKORT). *NEJM Evid*. 2024;3(1):EVIDoa2300172. doi:10.1056/EVIDoa2300172.
-4. Plontke SK, et al. Intratympanic corticosteroids for sudden sensorineural hearing loss. *Cochrane Database Syst Rev*. 2022;7:CD008080.
-5. Bennett MH, et al. Hyperbaric oxygen for idiopathic sudden sensorineural hearing loss and tinnitus. *Cochrane Database Syst Rev*. 2012;10:CD004739.
-6. Siegel LG. The treatment of idiopathic sudden sensorineural hearing loss. *Otolaryngol Clin North Am*. 1975;8:467-73.
-7. Lin HC, et al. Sudden sensorineural hearing loss increases the risk of stroke: a 5-year follow-up study. *Stroke*. 2008;39:2744-8.
-8. Kuhn M, et al. Sudden sensorineural hearing loss: a review of diagnosis, treatment, and prognosis. *Trends Amplif*. 2011;15:91-105.
-9. ENT UK. [Sudden onset sensorineural hearing loss: guidance](https://www.entuk.org/). Londres: ENT UK.
-10. Rodríguez-Izquierdo, et al. Current role of the nonsteroid treatment of idiopathic sudden sensorineural hearing loss (ISSNHL): a narrative review. *J Clin Med*. 2025;14(8):2811. doi:10.3390/jcm14082811.
-11. National Institute for Health and Care Excellence. [Hearing loss in adults: assessment and management (NG98)](https://www.nice.org.uk/guidance/ng98). 2018.
+1. Chandrasekhar SS, Tsai Do BS, Schwartz SR, et al. Clinical practice guideline: Sudden hearing loss (update). *Otolaryngol Head Neck Surg*. 2019;161(1 Suppl):S1-S45. [doi:10.1177/0194599819859885](https://doi.org/10.1177/0194599819859885) · [PubMed 31369359](https://pubmed.ncbi.nlm.nih.gov/31369359/).
+2. Herrera M, García Berrocal JR, García Arumí A, Lavilla MJ, Plaza G. Actualización del consenso sobre el diagnóstico y tratamiento de la sordera súbita idiopática. *Acta Otorrinolaringol Esp*. 2019;70(5):290-300. [doi:10.1016/j.otorri.2018.04.010](https://doi.org/10.1016/j.otorri.2018.04.010).
+3. Plontke SK, et al. High-dose glucocorticoids for the treatment of sudden hearing loss (HODOKORT). *NEJM Evid*. 2024;3(1):EVIDoa2300172. [doi:10.1056/EVIDoa2300172](https://doi.org/10.1056/EVIDoa2300172).
+4. Plontke SK, Meisner C, Agrawal S, et al. Intratympanic corticosteroids for sudden sensorineural hearing loss. *Cochrane Database Syst Rev*. 2022;7:CD008080. [doi:10.1002/14651858.CD008080.pub2](https://doi.org/10.1002/14651858.CD008080.pub2).
+5. Bennett MH, Kertesz T, Perleth M, Yeung P, Lehm JP. Hyperbaric oxygen for idiopathic sudden sensorineural hearing loss and tinnitus. *Cochrane Database Syst Rev*. 2012;10:CD004739. [doi:10.1002/14651858.CD004739.pub4](https://doi.org/10.1002/14651858.CD004739.pub4).
+6. Siegel LG. The treatment of idiopathic sudden sensorineural hearing loss. *Otolaryngol Clin North Am*. 1975;8(2):467-73. (Artículo histórico sin DOI.)
+7. Lin HC, Chao PZ, Lee HC. Sudden sensorineural hearing loss increases the risk of stroke: a 5-year follow-up study. *Stroke*. 2008;39(10):2744-8. [doi:10.1161/STROKEAHA.108.519090](https://doi.org/10.1161/STROKEAHA.108.519090).
+8. Kuhn M, Heman-Ackah SE, Shaikh JA, Roehm PC. Sudden sensorineural hearing loss: a review of diagnosis, treatment, and prognosis. *Trends Amplif*. 2011;15(3):91-105. [doi:10.1177/1084713811408349](https://doi.org/10.1177/1084713811408349).
+9. National Institute for Health and Care Excellence. [Hearing loss in adults. Quality standard QS185, statement 2: sudden onset of hearing loss](https://www.nice.org.uk/guidance/qs185/chapter/Quality-statement-2-Sudden-onset-of-hearing-loss). 2019.
+10. Rodríguez-Izquierdo C, Herrera M, Avdiyuk A, Rodríguez-Ocaña D, Plaza G. Current role of the nonsteroid treatment of idiopathic sudden sensorineural hearing loss (ISSNHL): a narrative review. *J Clin Med*. 2025;14(8):2811. [doi:10.3390/jcm14082811](https://doi.org/10.3390/jcm14082811).
+11. National Institute for Health and Care Excellence. [Hearing loss in adults: assessment and management (NG98), recomendaciones 1.1.1 a 1.1.3 (derivación)](https://www.nice.org.uk/guidance/ng98/chapter/Recommendations). 2018.
 
 *Fuentes revisadas en diciembre de 2026.*

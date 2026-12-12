@@ -2,7 +2,7 @@
 title: Cálculos amigdalares (caseum)
 desc: Los cálculos amigdalares o tonsilolitos son acúmulos blanquecinos de restos y bacterias en las criptas de las amígdalas. Son benignos y muy frecuentes, pero pueden dar mal aliento y sensación de cuerpo extraño. Causas, diferencias con la amigdalitis y el cáncer, qué hacer en casa y cuándo plantear láser o cirugía.
 img: enferm-calculos-amigdalares
-img_alt: Ilustración de una amígdala con pequeños puntos blanco-amarillentos en sus criptas
+img_alt: Primer plano de un cálculo amigdalar junto a una regla
 img_pie: El caseum se acumula en las criptas, los pliegues naturales de la superficie de las amígdalas.
 health: si
 grupo: Faringe, amígdalas y boca

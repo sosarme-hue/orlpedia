@@ -2,7 +2,7 @@
 title: Audífonos sin receta e inteligencia artificial
 desc: Desde 2022 en EE. UU. se venden audífonos sin receta para adultos con pérdida leve o moderada, y la inteligencia artificial ya separa la voz del ruido. Qué dicen los ensayos, qué cambia en Europa y España y por qué la revisión del oído sigue siendo necesaria.
 img: noveda-audifonos-sin-receta-e-inte
-img_alt: Ilustración de un audífono pequeño junto a un teléfono móvil
+img_alt: Audífono intraauricular, que se coloca dentro del oído
 img_pie: Los audífonos actuales se ajustan cada vez más desde el móvil, pero no sustituyen a la valoración del oído.
 health: si
 grupo: Avances recientes
@@ -81,7 +81,7 @@ Un audífono, con o sin receta, amplifica el sonido; **no diagnostica**. Antes d
 | Situación | Qué hacer |
 |---|---|
 | Adulto que nota que oye peor en ambos oídos, de forma lenta, sin otros síntomas | Revisión del oído en atención primaria; audiometría; valorar audífono (con o sin receta donde exista) |
-| Pérdida brusca en un oído (horas o pocos días) | Atención el mismo día o en 24-48 horas: el tratamiento precoz importa |
+| Pérdida brusca en un oído (horas o pocos días) | Atención hoy mismo: el tratamiento precoz importa |
 | Pérdida o acúfeno unilateral progresivo | Derivación preferente a ORL para descartar, entre otras, un [schwannoma vestibular](../../enfermedades/schwannoma-vestibular/) |
 | Pérdida grave o profunda, o mala comprensión pese al audífono | Valoración por ORL y audiología; puede estar indicado un [implante coclear](../../audiologia/implante-coclear-en-adultos/) |
 | Niños | Siempre valoración profesional y adaptación pediátrica |

@@ -2,7 +2,7 @@
 title: Itchy ear
 desc: An itchy ear is usually caused by dry or eczematous skin, fungal infection, early otitis externa or the habit of scratching with cotton buds. It is rarely serious, but see a clinician if there is pain, discharge or bleeding. Causes, warning signs and care.
 img: sintom-picor-de-oido
-img_alt: Illustration of an ear with a reddened ear canal
+img_alt: Human ear against a plain white background
 img_pie: Itching of the ear canal is common and almost always harmless.
 health: si
 grupo: Ear and balance

@@ -2,7 +2,7 @@
 title: Turbinate surgery
 desc: Procedures to reduce the inferior turbinates when they block the nose despite medical treatment: radiofrequency, microdebrider turbinoplasty, submucosal resection, outfracture and others. Indications, effectiveness, risks, empty nose syndrome and alternatives.
 img: tratam-cirugia-de-cornetes
-img_alt: Diagram of the side wall of the nose showing the inferior, middle and superior turbinates
+img_alt: Historical Gray's Anatomy plate: interior of the nose with labelled structures
 img_pie: Turbinate surgery reduces their bulk while preserving the lining that warms and humidifies the air.
 health: si
 grupo: Nose and sinuses
