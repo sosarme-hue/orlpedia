@@ -37,3 +37,5 @@ Nota: el cupo de búsquedas web compartido se agotó tras 3 búsquedas; lo demá
 - Complicaciones graves de la CENS "en torno al 1 % o menos": aproximación.
 - Dilatación con balón: no comprobé el estado actual de la guía NICE de procedimientos.
 - En el resultado de búsqueda apareció una "nueva guía de práctica clínica sobre el tratamiento quirúrgico de la RSC en adultos" (2025) que no pude identificar; no se cita.
+
+Revisión del 12-12-2026: no realizada; el cupo compartido de búsquedas web (200 por turno) ya estaba agotado al empezar y PubMed no es accesible desde la sesión. Sin correcciones; todo lo anterior sigue pendiente.

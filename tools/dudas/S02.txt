@@ -35,3 +35,5 @@ Lote S02 — datos no verificados o verificados solo de forma indirecta (diciemb
 - «Hiperacusia en una de cada tres o cuatro personas con acúfenos»: estimación aproximada de varias series, sin fuente concreta.
 - Actualización 2026 de la guía de acúfenos de la AAO-HNSF: no verificada directamente (igual que en S01); se afirma solo que trata la hiperacusia como problema asociado, lo que debe confirmarse.
 - Jüris L et al., Behav Res Ther 2014;54:11-9: paginación de memoria.
+
+[Revisión 12-12-2026] Verificación NO realizada: el cupo compartido de búsquedas web del turno estaba agotado desde la primera búsqueda y PubMed/NCBI no es accesible desde la sesión. Corregido: nada. Todo lo anterior sigue pendiente.

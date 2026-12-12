@@ -29,3 +29,5 @@ Lote E02 — datos no verificados del todo (ficha por ficha). Fecha: 12-12-2026.
 - AAO-HNS 2016: 90 % antes de la edad escolar, 2,2 millones de episodios al año en EE. UU., 75-90 % se resuelven en 3 meses, pérdida media de 28 dB con un 20 % por encima de 35 dB: de memoria.
 - Reintervención del 20-50 % y caída de los tubos a los 6-18 meses: rangos aproximados de la bibliografía.
 - OSTRICH (Lancet 2018;392:557-68) y Williamson (CMAJ 2015;187:961-9): páginas de memoria.
+
+Revisión 12-12-2026 (verificación): no se pudo comprobar nada. Cupo compartido de WebSearch agotado desde la primera búsqueda; pubmed.ncbi.nlm.nih.gov y eutils.ncbi.nlm.nih.gov no accesibles desde la sesión. Sin correcciones; todo lo anterior sigue pendiente.

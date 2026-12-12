@@ -30,3 +30,5 @@ Lote O03 — datos no verificados del todo (12-12-2026)
 - Medidas anatómicas (31-38 mm, 45° frente a 10°, 18 mm en el lactante) y duración de la apertura (0,3-0,5 s): cifras clásicas de manuales (Bluestone).
 - NICE CG60 (2008): no se comprobó si ha sido actualizada o sustituida.
 - Punto de corte ETDQ-7 ≥14,5 (McCoul 2012): de memoria.
+
+Revisión 12-12-2026 (verificación): no se pudo comprobar nada. Cupo compartido de WebSearch agotado desde la primera búsqueda; pubmed.ncbi.nlm.nih.gov y eutils.ncbi.nlm.nih.gov no accesibles desde la sesión. Sin correcciones; todo lo anterior sigue pendiente.

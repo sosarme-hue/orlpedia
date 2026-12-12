@@ -49,3 +49,5 @@ Lote O05 — datos no verificados del todo (la búsqueda web no estuvo disponibl
 - Beers 2023 y STOPP/START v3 (O'Mahony 2023, Eur Geriatr Med 14:625-32): referencias de memoria.
 - RNID «la mayoría de los mayores de 70 tienen algo de pérdida auditiva» (solo en la versión inglesa): de memoria.
 - Epistaxis AAO-HNS 2020 (Tunkel, Anne, Payne): autores de memoria.
+
+[Revisión 12-12-2026] Verificación NO realizada: el cupo compartido de búsquedas web del turno estaba agotado desde la primera búsqueda y PubMed/NCBI no es accesible desde la sesión. Corregido: nada. Todo lo anterior sigue pendiente.

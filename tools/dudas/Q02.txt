@@ -29,3 +29,5 @@ Nota general: el cupo compartido de búsquedas web estaba agotado al empezar est
 - Financiación pública en España para menores de 26 años (Orden SCB/480/2019): tomado de fichas hermanas, sin comprobar el texto del BOE.
 - ACHIEVE: reducción del 48 % en el subgrupo ARIC («casi la mitad»).
 - Comisión Lancet 2024: ~7 % de casos de demencia atribuibles a la hipoacusia.
+
+Revisión del 12-12-2026: no realizada; el cupo compartido de búsquedas web (200 por turno) ya estaba agotado al empezar y PubMed no es accesible desde la sesión. Sin correcciones; todo lo anterior sigue pendiente.

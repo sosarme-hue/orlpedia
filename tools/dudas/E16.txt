@@ -41,3 +41,5 @@ Nota general: el cupo de búsquedas web de la sesión estaba agotado (ninguna b�
 - Ensayos de biológicos (dupilumab) en la RSFA: se mencionan solo de forma genérica; no se afirma ninguna autorización.
 - No encontré (sin búsqueda) fuentes de 2023-2026 específicas de la sinusitis fúngica; la única reciente citada es Payne 2025 (contexto general). Conviene añadir una revisión o guía reciente si existe (p. ej., una actualización de ICAR o de las guías ECMM).
 - No hay datos epidemiológicos españoles ni británicos específicos; se dice así en la ficha.
+
+Revisión 12-12-2026 (verificación): no se pudo comprobar nada. Cupo compartido de WebSearch agotado desde la primera búsqueda; pubmed.ncbi.nlm.nih.gov y eutils.ncbi.nlm.nih.gov no accesibles desde la sesión. Sin correcciones; todo lo anterior sigue pendiente.

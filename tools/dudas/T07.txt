@@ -37,3 +37,5 @@ Nota general: la búsqueda web no estuvo disponible en esta sesión (cupo de bú
 - España: la CPAP está financiada dentro de las terapias respiratorias domiciliarias, y el DAM, no; el Reglamento General de Conductores (RD 818/2009, anexo IV) incluye la AOS. Lo sé, pero no lo comprobé en el BOE.
 - Reino Unido: obligación de informar a la DVLA si la AOS causa somnolencia excesiva (solo en la versión inglesa); el acceso al DAM en el NHS varía según la zona.
 - Páginas de HIPARCO (JAMA 2013;310:2407-15) y de Randerath 2021 (Eur Respir Rev 30:210200): de memoria.
+
+Revisión del 12-12-2026: no realizada; el cupo compartido de búsquedas web (200 por turno) ya estaba agotado al empezar y PubMed no es accesible desde la sesión. Sin correcciones; todo lo anterior sigue pendiente.

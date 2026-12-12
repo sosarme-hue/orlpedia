@@ -37,3 +37,5 @@ Lote U02 — datos no verificados del todo (ficha por ficha). Fecha: 12-12-2026.
 - Escala de Westley (≤ 2, 3-7, ≥ 8, ≥ 12): cortes habituales; algunas fuentes usan otros.
 - Protocolo SEUP de laringitis aguda: edición/año no comprobados (se cita sin año).
 - Referencias Cochrane (Gates 2018; Bjornson 2013 CD006619), EAACI 2021 (Muraro, Allergy 2022;77:357-77), WAO/EAACI AEH 2021 (Maurer, Allergy 2022;77:1961-90): de memoria.
+
+[Revisión 12-12-2026, 2.º turno] No se pudo comprobar nada: el cupo compartido de búsquedas web (200 por turno) ya estaba agotado al empezar, y PubMed/Crossref están bloqueados en la red de la sesión. Sin correcciones en este turno; todo lo anterior sigue pendiente.

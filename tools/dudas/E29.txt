@@ -35,3 +35,5 @@ Nota general: el cupo compartido de búsquedas web estaba agotado al empezar est
 - Incidencia de angioedema por IECA 0,1-0,7 % y 0,68 % con enalapril en OCTAVE: de memoria.
 - HELP: reducción ≈87 % con la pauta cada 2 semanas: de memoria.
 - «10-20 % de la población tendrá urticaria o angioedema en la vida»: cifra clásica no verificada.
+
+Revisión del 12-12-2026: no realizada; el cupo compartido de búsquedas web (200 por turno) ya estaba agotado al empezar y PubMed no es accesible desde la sesión. Sin correcciones; todo lo anterior sigue pendiente.

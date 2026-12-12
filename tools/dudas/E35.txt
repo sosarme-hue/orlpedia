@@ -28,3 +28,5 @@ Lote E35 - datos no verificados (sin búsqueda web disponible: el cupo compartid
 - Alonso-Álvarez ML et al., consenso SAHS infantil, Arch Bronconeumol 2011;47(Supl 5):2-18: páginas a confirmar; comprobar si hay un consenso español más reciente (2023-2026).
 - Nota de la AEMPS sobre la codeína en pediatría (2013): URL genérica de la AEMPS.
 - Puntos de corte de gravedad del IAHO (1-5, 5-10, >10) según criterio europeo habitual; la ERS 2016 usa umbrales algo distintos.
+
+REVISIÓN 12-12-2026 (agente verificador): sin verificar. El cupo compartido de WebSearch ya estaba agotado en la primera búsqueda y PubMed (pubmed.ncbi.nlm.nih.gov y eutils) no está permitido en la red de la sesión. No se ha corregido nada; todo lo anterior sigue pendiente.

@@ -39,3 +39,5 @@ Nota general: el cupo de búsqueda web compartido estaba agotado cuando se redac
 - Toripalimab/camrelizumab/tislelizumab en nasofaringe: autorización en la UE (toripalimab, 2024) no afirmada en el texto por no poder confirmarla.
 - Financiación SNS de pembrolizumab/nivolumab en cabeza y cuello: remitido a BIFIMED sin dar condiciones concretas.
 - EN: «24-hour acute oncology helpline» en el NHS: práctica estándar, sin cita.
+
+Revisión 12-12-2026 (agente de verificación): no se pudo comprobar nada. El cupo compartido de búsquedas web del turno ya estaba agotado en la primera búsqueda, y PubMed/eutils/Crossref no son accesibles desde esta sesión (red no permitida). Sin correcciones en este pase; todo lo anterior sigue pendiente.

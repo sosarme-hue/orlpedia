@@ -39,3 +39,5 @@ Nota general: en esta sesión no se pudo hacer ninguna búsqueda web (se había 
 - Resistencia a macrólidos: se cita de forma genérica (varía por país y época), sin cifra española.
 - Mitchell RB et al., guía AAO-HNS 2019 de amigdalectomía y SIGN 117 (2010): comprobar si SIGN 117 sigue vigente.
 - Escarlatina como enfermedad de declaración obligatoria en Inglaterra (versión inglesa): de memoria.
+
+REVISIÓN 12-12-2026 (agente verificador): sin verificar. El cupo compartido de WebSearch ya estaba agotado en la primera búsqueda y PubMed (pubmed.ncbi.nlm.nih.gov y eutils) no está permitido en la red de la sesión. No se ha corregido nada; todo lo anterior sigue pendiente.

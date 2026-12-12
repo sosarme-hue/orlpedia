@@ -46,3 +46,5 @@ Nota: la búsqueda web funcionó, pero no pude abrir PubMed, entnet.org ni epocr
 - Herráiz C et al. Acta Otorrinolaringol Esp 2001;52:534-8 (THI en castellano): de memoria.
 - De Ridder D et al. Prog Brain Res 2021;260:1-25: de memoria.
 - Teléfonos: 024 (España, conducta suicida) y Samaritans 116 123 (Reino Unido): conocidos, no vueltos a comprobar.
+
+[Revisión 12-12-2026, 2.º turno] No se pudo comprobar nada: el cupo compartido de búsquedas web (200 por turno) ya estaba agotado al empezar, y PubMed/Crossref están bloqueados en la red de la sesión. Sin correcciones en este turno; todo lo anterior sigue pendiente.

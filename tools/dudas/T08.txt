@@ -39,3 +39,5 @@ Nota: el cupo compartido de búsquedas web estaba agotado al empezar este lote; 
 - Fuga de quilo 1-2 %: aproximado.
 - McNeely 2008 Cancer 113:214-22 y Crile JAMA 1906;47:1780-6: páginas no verificadas.
 - Ferlito 2011 Head Neck 33:445-50: páginas no verificadas.
+
+Revisión 12-12-2026 (verificación): no se pudo comprobar nada. Cupo compartido de WebSearch agotado desde la primera búsqueda; pubmed.ncbi.nlm.nih.gov y eutils.ncbi.nlm.nih.gov no accesibles desde la sesión. Sin correcciones; todo lo anterior sigue pendiente.

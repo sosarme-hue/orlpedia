@@ -30,3 +30,5 @@ Dudas del lote H02 (12-12-2026). Nota: no se pudo hacer ninguna búsqueda web (c
 - Rosen 1953 y Shea 1998: se citan sin páginas por no poder verificarlas; Nylén 1954 (Acta Otolaryngol Suppl 116) sin páginas.
 - Mudry 2000 (Am J Otol 21:877-886) y Perkins 1980 (Laryngoscope 90:228-240): páginas de memoria.
 - Robot de Berna 2017 (Weber et al., Sci Robot): confirmar volumen y número de artículo.
+
+[Revisión 12-12-2026] Verificación NO realizada: el cupo compartido de búsquedas web del turno estaba agotado desde la primera búsqueda y PubMed/NCBI no es accesible desde la sesión. Corregido: nada. Todo lo anterior sigue pendiente.

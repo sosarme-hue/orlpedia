@@ -18,3 +18,5 @@ Nota general: la búsqueda web no estuvo disponible en esta sesión (cupo de bú
 - Koch & Iro 2017 (Acta Otorhinolaryngol Ital 37:132-41) y Koch, Zenk, Iro 2009 (Otolaryngol Clin North Am 42:1173-92): datos bibliográficos de memoria.
 - Proporción de cálculos submandibulares 80-90 %; diámetro de los endoscopios 0,8-1,6 mm; stent 2-4 semanas: de memoria.
 - Situación en España (disponibilidad desigual, litotricia extracorpórea en muy pocos centros) y en el Reino Unido (unidades salivales del NHS): impresión general, sin fuente.
+
+[Revisión 12-12-2026] Verificación NO realizada: el cupo compartido de búsquedas web del turno estaba agotado desde la primera búsqueda y PubMed/NCBI no es accesible desde la sesión. Corregido: nada. Todo lo anterior sigue pendiente.

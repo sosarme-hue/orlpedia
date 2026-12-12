@@ -45,3 +45,5 @@ AVISO GENERAL: el cupo de búsquedas web del turno estaba agotado al empezar est
 - Proporción de deformidad residual tras reducción cerrada («puede alcanzar un tercio»): rango amplio de series, formulado de forma prudente.
 - NICE NG232 (2023) existe; uso solo para criterios de traumatismo craneal.
 - Fuentes de 2023-2026: solo NICE NG232 y Whitcroft 2023 (olfato tras traumatismo).
+
+[Revisión 12-12-2026] Verificación NO realizada: el cupo compartido de búsquedas web del turno estaba agotado desde la primera búsqueda y PubMed/NCBI no es accesible desde la sesión. Corregido: nada. Todo lo anterior sigue pendiente.

@@ -45,3 +45,5 @@ Común a las cuatro fichas
 - Hasegawa 2021 (J Clin Oncol 39:2025-36): páginas de memoria.
 - Supervivencia global 50-65 %, > 80 % en precoces, < 40 % en avanzados: aproximados.
 - EN: Cancer Research UK sin cifra concreta.
+
+[Revisión 12-12-2026] Verificación NO realizada: el cupo compartido de búsquedas web del turno estaba agotado desde la primera búsqueda y PubMed/NCBI no es accesible desde la sesión. Corregido: nada. Todo lo anterior sigue pendiente.

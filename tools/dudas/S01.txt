@@ -28,3 +28,5 @@ Lote S01 — datos no verificados o verificados solo de forma indirecta (diciemb
 - Guía AAO-HNS de tubos de ventilación 2022 (Rosenfeld et al., 166(1 Suppl):S1-55): recomendaciones sobre gotas antibióticas y sobre no imponer precauciones con el agua de forma rutinaria citadas de memoria.
 - Brennan-Jones CG et al., Cochrane 2020 (CD013051): datos bibliográficos de memoria.
 - Afirmación de que NICE NG91 y el consenso AEP-SEIP valoran el antibiótico con menos reservas en la otorrea por perforación: resumen de memoria; comprobar la redacción exacta.
+
+Revisión 12-12-2026 (agente de verificación): no se pudo comprobar nada. El cupo compartido de búsquedas web del turno ya estaba agotado en la primera búsqueda, y PubMed/eutils/Crossref no son accesibles desde esta sesión (red no permitida). Sin correcciones en este pase; todo lo anterior sigue pendiente.

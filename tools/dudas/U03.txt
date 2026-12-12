@@ -37,3 +37,5 @@ Lote U03 — datos no verificados del todo (ficha por ficha). Fecha: 12-12-2026.
 - En la versión inglesa: «999 activa un prealerta a una unidad de ictus hiperagudo» (descripción genérica del circuito británico).
 
 General: la extensión de 09 (≈3.300 palabras según check.py) y 12 (≈3.100) supera el rango de 1.700-2.500 de la guía; similar a otras fichas de urgencias ya publicadas.
+
+REVISIÓN 12-12-2026 (agente verificador): sin verificar. El cupo compartido de WebSearch ya estaba agotado en la primera búsqueda y PubMed (pubmed.ncbi.nlm.nih.gov y eutils) no está permitido en la red de la sesión. No se ha corregido nada; todo lo anterior sigue pendiente.

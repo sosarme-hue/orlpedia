@@ -41,3 +41,5 @@ Aviso general: el cupo de búsquedas web compartido estaba agotado al empezar el
 - Chadha S, Kamenov K, Cieza A. Bull World Health Organ 2021;99:242-242A e ISBN 978-92-4-002048-1: de memoria.
 - Versión inglesa: BSL Act 2022, Control of Noise at Work Regulations 2005 y NICE NG98 (2018), de memoria.
 - No se citan cifras de la EDAD 2020 (INE) por no poder comprobarlas.
+
+Revisión del 12-12-2026: no realizada; el cupo compartido de búsquedas web (200 por turno) ya estaba agotado al empezar y PubMed no es accesible desde la sesión. Sin correcciones; todo lo anterior sigue pendiente.

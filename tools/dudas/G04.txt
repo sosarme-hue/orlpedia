@@ -12,3 +12,5 @@ Ficha: guias/13-guias-de-apnea-obstructiva-del-sueno (ES) y guidelines/13-obstru
 - PATS (Redline, JAMA 2023): paginación 330(21):2084-2095 de memoria.
 - Disponibilidad de la estimulación del hipogloso en España («muy limitada») y poligrafía desde atención primaria en «varias comunidades autónomas»: formulación prudente, sin datos concretos.
 - La ficha española supera el rango de la GUIA para guías (unas 2.090 palabras de cuerpo sin contar las fuentes; check.py cuenta 2.654 con tablas y fuentes).
+
+Revisión 12-12-2026 (verificación): no se pudo comprobar nada. Cupo compartido de WebSearch agotado desde la primera búsqueda; pubmed.ncbi.nlm.nih.gov y eutils.ncbi.nlm.nih.gov no accesibles desde la sesión. Sin correcciones; todo lo anterior sigue pendiente.

@@ -27,3 +27,5 @@ Lote H01 — datos no verificados (no hubo cupo de búsqueda web en esta sesión
 - El caso de las monedas de Habicot (1620) y la traqueotomía de Bretonneau de 1825: versiones de la bibliografía secundaria.
 - Válvula Passy-Muir, 1985: el año es aproximado.
 - No se encontraron fuentes de 2023-2026 específicas de historia; la más reciente es la de 2020 sobre la COVID-19 (las fichas de historia no son clínicas).
+
+Revisión 12-12-2026 (agente de verificación): no se pudo comprobar nada. El cupo compartido de búsquedas web del turno ya estaba agotado en la primera búsqueda, y PubMed/eutils/Crossref no son accesibles desde esta sesión (red no permitida). Sin correcciones en este pase; todo lo anterior sigue pendiente.

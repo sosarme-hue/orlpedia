@@ -44,3 +44,5 @@ Nota general: el cupo de búsqueda web compartido estaba agotado (límite de 200
 - Comisión de cabeza y cuello de la SEORL-CCC que «incluye la cirugía tiroidea y paratiroidea»: no verificado en la web de la sociedad.
 - Petranović Ovčariček 2021 (EANM), Bollerslev 2022 (ESE): autores y páginas de memoria.
 - Sin fuentes de 2023-2026 verificadas (las más recientes son de 2022).
+
+[Revisión 12-12-2026, 2.º turno] No se pudo comprobar nada: el cupo compartido de búsquedas web (200 por turno) ya estaba agotado al empezar, y PubMed/Crossref están bloqueados en la red de la sesión. Sin correcciones en este turno; todo lo anterior sigue pendiente.

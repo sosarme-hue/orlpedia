@@ -44,3 +44,5 @@ Nota general: el cupo de búsquedas web de la sesión estaba agotado cuando empe
 - Proporción de parosmia tras la COVID-19 y su inicio a los 2-3 meses: se expresa de forma cualitativa porque las cifras varían mucho entre cohortes.
 - Bloqueo del ganglio estrellado y gabapentina: descritos como series de casos; no se citan estudios concretos.
 - Fuentes de 2023-2026: Whitcroft 2023 y Yan 2023 (pendiente de verificar).
+
+Revisión 12-12-2026 (agente de verificación): no se pudo comprobar nada. El cupo compartido de búsquedas web del turno ya estaba agotado en la primera búsqueda, y PubMed/eutils/Crossref no son accesibles desde esta sesión (red no permitida). Sin correcciones en este pase; todo lo anterior sigue pendiente.

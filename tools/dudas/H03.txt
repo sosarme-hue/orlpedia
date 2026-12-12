@@ -1,3 +1,5 @@
+REVISIÓN 12-12-2026 (verificación): NO REALIZADA. El cupo compartido de búsquedas web (200/turno) ya estaba agotado al empezar (0 búsquedas posibles) y pubmed.ncbi.nlm.nih.gov no es accesible en la sesión (DNS bloqueado). Corregido: nada. Todo lo de abajo sigue pendiente de comprobar.
+
 Lote H03 — datos no verificados del todo (la búsqueda web no estuvo disponible: cupo de búsquedas de la sesión agotado; todo se ha redactado de memoria y con prudencia, sin cifras dudosas ni DOI)
 
 07 Historia de la amigdalectomía / History of tonsillectomy

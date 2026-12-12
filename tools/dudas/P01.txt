@@ -30,3 +30,5 @@ P01 — Datos no verificados del todo (12-12-2026)
 - Tabla orientativa de porcentajes de reconocimiento: categorías clásicas, con variaciones entre autores.
 - NICE TA566 (umbral >80 dB HL en 2+ frecuencias; <50 % AB a 70 dBA): de memoria.
 - Thornton y Raffin 1978 (J Speech Hear Res 21(3):507-518): de memoria.
+
+[Revisión 12-12-2026, 2.º turno] No se pudo comprobar nada: el cupo compartido de búsquedas web (200 por turno) ya estaba agotado al empezar, y PubMed/Crossref están bloqueados en la red de la sesión. Sin correcciones en este turno; todo lo anterior sigue pendiente.

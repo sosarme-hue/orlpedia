@@ -42,3 +42,5 @@ Nota general: el cupo de búsquedas web de la sesión estaba agotado cuando se r
 - GLOBOCAN 2022: «cerca de 190.000 casos nuevos de cáncer de laringe»: cifra de memoria (aprox. 189.000).
 - Dejonckere PH et al. 2001 (protocolo básico ELS): de memoria.
 - No se dan cifras españolas de incidencia del cáncer de laringe (no verificables en esta sesión); podría añadirse el dato de REDECAN/SEOM más reciente.
+
+[Revisión 12-12-2026, 2.º turno] No se pudo comprobar nada: el cupo compartido de búsquedas web (200 por turno) ya estaba agotado al empezar, y PubMed/Crossref están bloqueados en la red de la sesión. Sin correcciones en este turno; todo lo anterior sigue pendiente.

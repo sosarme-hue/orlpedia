@@ -41,3 +41,5 @@ GENERAL
 - Duración de los tubos de corta duración (6-18 meses): cifra habitual, no comprobada en una fuente concreta.
 - NICE CG60: confirmar si sigue vigente o ha sido sustituida/actualizada.
 - Ninguna fuente de 2023-2026 (la más reciente es Rosenfeld 2022). Buscar estudios o guías posteriores.
+
+Revisión 12-12-2026 (verificación): no se pudo comprobar nada. Cupo compartido de WebSearch agotado desde la primera búsqueda; pubmed.ncbi.nlm.nih.gov y eutils.ncbi.nlm.nih.gov no accesibles desde la sesión. Sin correcciones; todo lo anterior sigue pendiente.

@@ -36,3 +36,5 @@ Nota: PubMed no era accesible desde la sesión; las comprobaciones se hicieron c
 - Hentschel 2014, Wegner 2014, Rudic 2015, Batson 2017: de memoria, volumen y páginas sin comprobar.
 - Disminución de la incidencia y relación con la vacunación del sarampión: descrita como hipótesis, sin cita concreta.
 - John Shea, primera estapedectomía con prótesis en 1956: de memoria.
+
+Revisión 12-12-2026 (agente de verificación): no se pudo comprobar nada. El cupo compartido de búsquedas web del turno ya estaba agotado en la primera búsqueda, y PubMed/eutils/Crossref no son accesibles desde esta sesión (red no permitida). Sin correcciones en este pase; todo lo anterior sigue pendiente.

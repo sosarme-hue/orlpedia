@@ -1,3 +1,5 @@
+REVISIÓN 12-12-2026 (verificación): NO REALIZADA. El cupo compartido de búsquedas web (200/turno) ya estaba agotado al empezar (0 búsquedas posibles) y pubmed.ncbi.nlm.nih.gov no es accesible en la sesión (DNS bloqueado). Corregido: nada. Todo lo de abajo sigue pendiente de comprobar.
+
 Lote E19 — datos no verificados del todo (12/12/2026)
 
 Nota general: solo pude hacer UNA búsqueda web (perforación septal); el cupo compartido de búsquedas se agotó al intentar la segunda. El resto de datos procede de memoria y está citado con prudencia. Conviene revisar las referencias marcadas aquí.

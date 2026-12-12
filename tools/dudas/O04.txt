@@ -34,3 +34,5 @@ Nota: el cupo compartido de búsquedas web estaba agotado al empezar el lote; no
 - GINA: se cita la edición 2025 como vigente sin comprobar si existe la de 2026.
 - NICE NG12: criterio de ronquera persistente inexplicada en ≥45 años para vía rápida de cáncer de laringe, de memoria; fecha de la última actualización no comprobada.
 - Falta una segunda fuente clínica de 2023-2026 específica de higiene vocal (solo Lechien 2023 y GINA 2025).
+
+Revisión 12-12-2026 (agente de verificación): no se pudo comprobar nada. El cupo compartido de búsquedas web del turno ya estaba agotado en la primera búsqueda, y PubMed/eutils/Crossref no son accesibles desde esta sesión (red no permitida). Sin correcciones en este pase; todo lo anterior sigue pendiente.

@@ -31,3 +31,5 @@ Lote E30 — datos no verificados del todo. El cupo compartido de búsquedas web
 - Riesgo de colesteatoma «varias veces mayor» y resolución del derrame entre los 6 y 12 años: sin cifra ni fuente única comprobada.
 - ECEMC: tendencia descendente de la prevalencia en España citada sin cifra.
 - Informe CRANE: año del informe vigente sin comprobar.
+
+Revisión 12-12-2026 (verificación): no se pudo comprobar nada. Cupo compartido de WebSearch agotado desde la primera búsqueda; pubmed.ncbi.nlm.nih.gov y eutils.ncbi.nlm.nih.gov no accesibles desde la sesión. Sin correcciones; todo lo anterior sigue pendiente.

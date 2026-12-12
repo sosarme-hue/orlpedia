@@ -34,3 +34,5 @@ Nota general: el cupo de búsquedas web estaba agotado al empezar el lote; no pu
 - HypnoLaus: proporciones «casi la mitad de los hombres, casi una cuarta parte de las mujeres» con IAH ≥15 (49,7 % y 23,4 % según recuerdo).
 - Documento internacional de consenso (Mediano 2022): no verifiqué la lista de sociedades participantes; redactado de forma genérica.
 - Umbrales de perímetro cervical 43/40 cm (STOP-Bang): de memoria.
+
+REVISIÓN 12-12-2026 (agente verificador): sin verificar. El cupo compartido de WebSearch ya estaba agotado en la primera búsqueda y PubMed (pubmed.ncbi.nlm.nih.gov y eutils) no está permitido en la red de la sesión. No se ha corregido nada; todo lo anterior sigue pendiente.

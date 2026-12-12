@@ -44,3 +44,5 @@ Nota: PubMed, PMC, NCBI y uhms.org no eran accesibles desde la sesión (bloqueo 
 - Csortan 1994 y Buchanan 1999 (seudoefedrina): de memoria.
 - «El barotrauma del oído medio es la lesión más frecuente del buceo»: afirmación general sin cifra concreta.
 - Cierre espontáneo de las perforaciones en 1-2 meses: aproximado.
+
+[Revisión 12-12-2026] Verificación NO realizada: el cupo compartido de búsquedas web del turno estaba agotado desde la primera búsqueda y PubMed/NCBI no es accesible desde la sesión. Corregido: nada. Todo lo anterior sigue pendiente.

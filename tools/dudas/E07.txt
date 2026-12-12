@@ -37,3 +37,5 @@ Fecha: 12-12-2026
 GENERAL
 - La OMS (World Report on Hearing 2021) da 34 millones de niños con pérdida discapacitante; el dato se tomó de la nota descriptiva que confirmó E05.
 - Extensión: según check.py, las fichas 25, 26 y 28 en español tienen entre 2.700 y 2.900 palabras. El recuento incluye las rutas de los enlaces y las fuentes, y el texto queda algo por encima del rango alto de la guía (2.500).
+
+REVISIÓN 12-12-2026 (agente verificador): sin verificar. El cupo compartido de WebSearch ya estaba agotado en la primera búsqueda y PubMed (pubmed.ncbi.nlm.nih.gov y eutils) no está permitido en la red de la sesión. No se ha corregido nada; todo lo anterior sigue pendiente.

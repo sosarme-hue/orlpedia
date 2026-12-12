@@ -37,3 +37,5 @@ Nota general: solo pude hacer una búsqueda web (sobre la fístula de LCR) porqu
 - EULAR 2022 (Hellmich, Ann Rheum Dis 2024;83:30-47) y KDIGO 2024 (Kidney Int 2024;105(3S):S71-S116): páginas de memoria.
 - Avacopán "autorizado en la UE y el Reino Unido": de memoria; no doy fechas.
 - "Mitad de recaídas" y "80-90 % de remisión": cifras generales de revisiones, no de un estudio concreto.
+
+[Revisión 12-12-2026, 2.º turno] No se pudo comprobar nada: el cupo compartido de búsquedas web (200 por turno) ya estaba agotado al empezar, y PubMed/Crossref están bloqueados en la red de la sesión. Sin correcciones en este turno; todo lo anterior sigue pendiente.

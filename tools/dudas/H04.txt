@@ -32,3 +32,5 @@ H04 - Datos no verificados (no se pudo usar la búsqueda web: el cupo compartido
 - Fechas de Teresa de Cartagena (obra c. 1450-1460) y edad de sordera de Navarrete (c. 3 años, c. 1529).
 - Que el nombre «Quinta del Sordo» procedía de un propietario anterior sordo.
 - Edición de Hutton (RAE, 1967) de la obra de Teresa de Cartagena.
+
+[Revisión 12-12-2026, 2.º turno] No se pudo comprobar nada: el cupo compartido de búsquedas web (200 por turno) ya estaba agotado al empezar, y PubMed/Crossref están bloqueados en la red de la sesión. Sin correcciones en este turno; todo lo anterior sigue pendiente.

@@ -1,3 +1,5 @@
+REVISIÓN 12-12-2026 (verificación): NO REALIZADA. El cupo compartido de búsquedas web (200/turno) ya estaba agotado al empezar (0 búsquedas posibles) y pubmed.ncbi.nlm.nih.gov no es accesible en la sesión (DNS bloqueado). Corregido: nada. Todo lo de abajo sigue pendiente de comprobar.
+
 Lote O06 — datos no verificados del todo. Sin acceso a la búsqueda web en esta sesión (cupo de búsquedas agotado; nice.org.uk y dan.org no accesibles), así que todo se ha escrito de memoria con criterio prudente.
 
 21 Viajar en avión, bucear y oídos / Flying, diving and your ears

@@ -38,3 +38,5 @@ Nota general: la búsqueda web no estaba disponible (se había agotado el cupo d
 - Consenso español (Baselga Torres E, et al. An Pediatr 2016;85(5):256-65): volumen y páginas sin verificar.
 - Prevalencias de las malformaciones (vino de Oporto 0,3 %, linfáticas 1/2.000-4.000, 40 % de las venosas en cabeza y cuello) y alrededor del 80 % del tamaño final a los 3 meses (Chang 2008): aproximadas.
 - La ficha española supera algo el rango de palabras (unas 3.140 con las fuentes).
+
+Revisión 12-12-2026 (agente de verificación): no se pudo comprobar nada. El cupo compartido de búsquedas web del turno ya estaba agotado en la primera búsqueda, y PubMed/eutils/Crossref no son accesibles desde esta sesión (red no permitida). Sin correcciones en este pase; todo lo anterior sigue pendiente.
