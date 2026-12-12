@@ -152,12 +152,12 @@ La **enfermera** enseña los [lavados nasales](../../tratamientos/lavados-nasale
 2. Payne SC, et al. Clinical practice guideline: adult sinusitis update. *Otolaryngol Head Neck Surg*. 2025;173(Suppl 1):S1-S56.
 3. López Martín D, Piñeiro Pérez R, Martínez Campos L, et al. Actualización del documento de consenso sobre etiología, diagnóstico y tratamiento de la otitis media aguda y sinusitis. *An Pediatr (Barc)*. 2023;98(5):362-72.
 4. National Institute for Health and Care Excellence. [Sinusitis (acute): antimicrobial prescribing (NG79)](https://www.nice.org.uk/guidance/ng79). 2017.
-5. Schreiber CP, Hutchinson S, Webster CJ, et al. Prevalence of migraine in patients with a history of self-reported or physician-diagnosed "sinus" headache. *Arch Intern Med*. 2004;164:1769-72.
+5. Schreiber CP, Hutchinson S, Webster CJ, et al. Prevalence of migraine in patients with a history of self-reported or physician-diagnosed "sinus" headache. *Arch Intern Med*. 2004;164(16):1769-72. doi:10.1001/archinte.164.16.1769.
 6. Headache Classification Committee of the International Headache Society. The International Classification of Headache Disorders, 3rd edition (ICHD-3). *Cephalalgia*. 2018;38(1):1-211.
 7. International Classification of Orofacial Pain, 1st edition (ICOP). *Cephalalgia*. 2020;40(2):129-221.
 8. Jones NS. Midfacial segment pain: implications for rhinitis and sinusitis. *Curr Allergy Asthma Rep*. 2004;4:187-92.
 9. Bendtsen L, Zakrzewska JM, Abbott J, et al. European Academy of Neurology guideline on trigeminal neuralgia. *Eur J Neurol*. 2019;26:831-49.
-10. Dejaco C, Ramiro S, Bond M, et al. EULAR recommendations for the management of large vessel vasculitis: 2022 update. *Ann Rheum Dis*. 2024;83:741-51.
+10. Dejaco C, Ramiro S, Bond M, et al. EULAR recommendations for the use of imaging in large vessel vasculitis in clinical practice: 2023 update. *Ann Rheum Dis*. 2024;83(6):741-51. doi:10.1136/ard-2023-224543.
 11. Hastan D, Fokkens WJ, Bachert C, et al. Chronic rhinosinusitis in Europe – an underestimated disease. A GA²LEN study. *Allergy*. 2011;66:1216-23.
 12. Watkinson JC, Clarke RW (eds). *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8.ª ed. CRC Press; 2018. Volumen de rinología.
 

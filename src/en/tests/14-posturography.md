@@ -148,6 +148,6 @@ Posturography is not done in general practice, but a very useful basic assessmen
 7. Strupp M, Kim JS, Murofushi T, et al. Bilateral vestibulopathy: diagnostic criteria. Consensus document of the Classification Committee of the Bárány Society. *J Vestib Res*. 2017;27(4):177-189.
 8. Jacobson GP, Shepard NT, Barin K, et al. (eds.). *Balance Function Assessment and Management*. 3rd ed. Plural Publishing; 2021.
 9. Flint PW, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Elsevier; 2021.
-10. [National Institute for Health and Care Excellence (NICE). Falls: assessment and prevention in older people and in people 50 and over at higher risk (NG249)](https://www.nice.org.uk/guidance/ng249).
+10. [National Institute for Health and Care Excellence (NICE). Falls: assessment and prevention in older people and in people 50 and over at higher risk (NG249)](https://www.nice.org.uk/guidance/ng249). 2025.
 
 *Sources reviewed in December 2026.*

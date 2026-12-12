@@ -37,7 +37,7 @@ Para describirlo bien en la consulta ayuda pensar en: **dónde** se nota (gargan
 
 ### ¿Cuánto afecta?
 
-En una encuesta poblacional estadounidense (Adkins y colaboradores, *Clinical Gastroenterology and Hepatology*, 2020), alrededor de **1 de cada 6 adultos** refería algún grado de disfagia en el último año. La disfagia orofaríngea es mucho más frecuente con la edad: el libro blanco de la European Society for Swallowing Disorders y la European Union Geriatric Medicine Society (Baijens y colaboradores, 2016) la estimó en torno al **15-23 % de los mayores que viven en su casa**, **hasta el 40 % de los ingresados** y **más de la mitad de los residentes en centros**, y afecta a más de un tercio de las personas tras un **ictus** en la fase aguda. Aun así, está **infradiagnosticada**: muchas personas la atribuyen a la edad.
+En una encuesta poblacional estadounidense (Adkins y colaboradores, *Clinical Gastroenterology and Hepatology*, 2020), alrededor de **1 de cada 6 adultos** refería algún grado de disfagia. La disfagia orofaríngea es mucho más frecuente con la edad: el libro blanco de la European Society for Swallowing Disorders y la European Union Geriatric Medicine Society (Baijens y colaboradores, 2016) la considera un síndrome geriátrico, y un metaanálisis de 2022 (Doan y colaboradores) la estimó en **uno de cada tres mayores que viven en su casa**, **casi la mitad de los pacientes geriátricos ingresados** y **más de la mitad de los residentes en centros**, con cifras muy variables según el método de cribado. Además, afecta a más de un tercio de las personas tras un **ictus** en la fase aguda. Aun así, está **infradiagnosticada**: muchas personas la atribuyen a la edad.
 
 ## Causas por frecuencia y gravedad
 
@@ -163,10 +163,11 @@ El **logopeda** es clave: valora la deglución, enseña **maniobras posturales**
 6. Adkins C, Takakura W, Spiegel BMR, et al. Prevalence and characteristics of dysphagia based on a population-based survey. *Clin Gastroenterol Hepatol*. 2020;18:1970-9.
 7. Yadlapati R, Kahrilas PJ, Fox MR, et al. Esophageal motility disorders on high-resolution manometry: Chicago classification version 4.0. *Neurogastroenterol Motil*. 2021;33:e14058.
 8. Lucendo AJ, Molina-Infante J, Arias Á, et al. Guidelines on eosinophilic esophagitis: evidence-based statements and recommendations for diagnosis and management in children and adults. *United European Gastroenterol J*. 2017;5:335-58.
-9. Dellon ES, Muir AB, Katzka DA, et al. ACG clinical guideline: diagnosis and management of eosinophilic esophagitis. *Am J Gastroenterol*. 2025.
+9. Dellon ES, Muir AB, Katzka DA, et al. ACG clinical guideline: diagnosis and management of eosinophilic esophagitis. *Am J Gastroenterol*. 2025;120(1):31-59. doi:10.14309/ajg.0000000000003194.
 10. Dellon ES, Rothenberg ME, Collins MH, et al. Dupilumab in adults and adolescents with eosinophilic esophagitis. *N Engl J Med*. 2022;387:2317-30.
 11. Gyawali CP, Yadlapati R, Fass R, et al. Updates to the modern diagnosis of GERD: Lyon consensus 2.0. *Gut*. 2024;73:361-71.
-12. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). Versión vigente.
-13. Flint PW, Haughey BH, Lund VJ, et al (eds). *Cummings Otolaryngology–Head and Neck Surgery*. 7.ª ed. Elsevier; 2021. Capítulos de deglución y disfagia.
+12. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). 2015 (última actualización: mayo de 2025).
+13. Doan TN, et al. Prevalence and methods for assessment of oropharyngeal dysphagia in older adults: a systematic review and meta-analysis. *J Clin Med*. 2022;11(9):2605. doi:10.3390/jcm11092605.
+14. Flint PW, Haughey BH, Lund VJ, et al (eds). *Cummings Otolaryngology–Head and Neck Surgery*. 7.ª ed. Elsevier; 2021. Capítulos de deglución y disfagia.
 
 *Fuentes revisadas en diciembre de 2026.*

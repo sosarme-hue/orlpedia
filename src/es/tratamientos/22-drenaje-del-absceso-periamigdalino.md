@@ -19,7 +19,7 @@ rel: enfermedades/absceso-periamigdalino, enfermedades/amigdalitis-estreptococic
 
 Las amígdalas palatinas están envueltas por una **cápsula** fibrosa que las separa de los músculos constrictores de la faringe (ver [la faringe y las amígdalas](../../oido-nariz-y-garganta/la-faringe-y-las-amigdalas/)). Cuando una infección de la amígdala atraviesa esa cápsula, primero aparece una **celulitis** (inflamación difusa, sin pus) y después una colección de pus en el **espacio periamigdalino**, casi siempre en el **polo superior**. Una teoría complementaria atribuye parte de los casos a la infección de las **glándulas salivales menores de Weber**, situadas por encima de la amígdala, lo que explica que algunos abscesos aparezcan sin amigdalitis previa evidente.
 
-Es una infección **polimicrobiana**: lo habitual es encontrar ***Streptococcus pyogenes*** (estreptococo del grupo A), ***Fusobacterium necrophorum***, estreptococos del grupo *anginosus* y otros **anaerobios**. Aparece sobre todo entre los **15 y los 35 años**, es algo más frecuente en **fumadores** y suele seguir a una [amigdalitis](../../enfermedades/amigdalitis-estreptococica/) o una [faringitis aguda](../../enfermedades/faringitis-aguda/), haya recibido o no antibiótico. En series de Estados Unidos y del norte de Europa la incidencia ronda los **30 casos por 100.000 habitantes y año** (Galioto, *American Family Physician*, 2017; Klug y colaboradores, Dinamarca).
+Es una infección **polimicrobiana**: lo habitual es encontrar ***Streptococcus pyogenes*** (estreptococo del grupo A), ***Fusobacterium necrophorum***, estreptococos del grupo *anginosus* y otros **anaerobios**. Aparece sobre todo entre los **15 y los 35 años**, es algo más frecuente en **fumadores** y suele seguir a una [amigdalitis](../../enfermedades/amigdalitis-estreptococica/) o una [faringitis aguda](../../enfermedades/faringitis-aguda/), haya recibido o no antibiótico. En Estados Unidos la incidencia ronda los **30 casos por 100.000 habitantes y año** (Galioto, *American Family Physician*, 2017), y en Dinamarca se han descrito unos **41 por 100.000** (Klug, 2014), con un pico en la adolescencia y la juventud.
 
 Los síntomas típicos son:
 
@@ -87,7 +87,7 @@ Es la extirpación de las amígdalas **durante el episodio agudo**, con anestesi
 | **Amigdalectomía en caliente** | Resolución casi completa y sin recaídas en ese lado | Trata el episodio y evita futuros abscesos en una sola anestesia | Anestesia general, ingreso, riesgo de sangrado de la amigdalectomía |
 | **Antibiótico intravenoso sin drenaje** | Eficaz en la **celulitis** y en abscesos pequeños | Evita el procedimiento | Riesgo de fracaso si hay pus organizado |
 
-La revisión Cochrane de **Chang y colaboradores (2016)**, sobre punción frente a incisión en adultos, encontró **pocos ensayos y de baja calidad**: la incisión podría asociarse a menos recaídas, pero la diferencia es incierta. Por eso la elección depende sobre todo de la experiencia del equipo, de la tolerancia de la persona y del tamaño y la localización del absceso. Con cualquier técnica, la mayoría de las personas **mejoran claramente en 24-48 horas** y pueden irse a casa tras el procedimiento o tras una breve observación.
+La revisión Cochrane de **Chang y colaboradores (2016)**, sobre punción frente a incisión en niños de 8 años o más, adolescentes y adultos, encontró **pocos ensayos, con pruebas de muy baja calidad**: la recurrencia fue mayor tras la punción, pero la diferencia es incierta, y la incisión se asoció a más dolor en algunos estudios. Por eso la elección depende sobre todo de la experiencia del equipo, de la tolerancia de la persona y del tamaño y la localización del absceso. Con cualquier técnica, la mayoría de las personas **mejoran claramente en 24-48 horas** y pueden irse a casa tras el procedimiento o tras una breve observación.
 
 ## Riesgos y complicaciones
 
@@ -161,11 +161,12 @@ El drenaje del absceso periamigdalino se realiza en los **servicios de urgencias
 3. Chang BA, Thamboo A, Burton MJ, Diamond C, Nunez DA. Needle aspiration versus incision and drainage for the treatment of peritonsillar abscess. *Cochrane Database Syst Rev*. 2016;12:CD006287.
 4. Herzon FS. Peritonsillar abscess: incidence, current management practices, and a proposal for treatment guidelines. *Laryngoscope*. 1995;105(8 Pt 3 Suppl 74):1-17.
 5. Johnson RF, Stewart MG, Wright CC. An evidence-based review of the treatment of peritonsillar abscess. *Otolaryngol Head Neck Surg*. 2003;128:332-43.
-6. Galioto NJ. Peritonsillar abscess. *Am Fam Physician*. 2017;95:501-6.
+6. Galioto NJ. Peritonsillar abscess. *Am Fam Physician*. 2017;95(8):501-506.
 7. Klug TE, Greve T, Hentze M. Complications of peritonsillar abscess. *Ann Clin Microbiol Antimicrob*. 2020;19:32.
 8. Klug TE, Rusan M, Fuursted K, Ovesen T. Peritonsillar abscess: complication of acute tonsillitis or Weber's glands infection? *Otolaryngol Head Neck Surg*. 2016;155:199-207.
 9. Lee YJ, Jeong YM, Lee HS, Hwang SH. The efficacy of corticosteroids in the treatment of peritonsillar abscess: a meta-analysis. *Clin Exp Otorhinolaryngol*. 2016;9:89-97.
 10. Piñeiro Pérez R, Álvez González F, Baquero-Artigao F, et al. Actualización del documento de consenso sobre el diagnóstico y tratamiento de la faringoamigdalitis aguda. *An Pediatr (Barc)*. 2020;93:206.e1-206.e8.
 11. Watkinson JC, Clarke RW (eds.). *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8.ª ed. CRC Press; 2018.
+12. Klug TE. Incidence and microbiology of peritonsillar abscess: the influence of season, age, and gender. *Eur J Clin Microbiol Infect Dis*. 2014. doi:10.1007/s10096-014-2052-8.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

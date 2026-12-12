@@ -52,7 +52,7 @@ Durante décadas se enseñó a clasificar el mareo por la palabra que elige el p
 - En el estudio poblacional alemán de Neuhauser y colaboradores (*Neurology*, 2005), alrededor del **7 %** de los adultos había tenido **vértigo de origen vestibular** a lo largo de la vida y en torno al **5 %** en el último año. Si se incluye cualquier tipo de mareo, la cifra sube a casi una de cada tres personas a lo largo de la vida.
 - El **VPPB** es la causa más frecuente de vértigo: una prevalencia acumulada a lo largo de la vida de alrededor del **2,4 %** (von Brevern y colaboradores, *Journal of Neurology, Neurosurgery & Psychiatry*, 2007), más frecuente en mujeres y a partir de los 50 años.
 - La **migraña vestibular** afecta a cerca del **1 %** de la población adulta y es la causa más frecuente de vértigo episódico espontáneo.
-- En urgencias, el mareo motiva alrededor del **3-4 %** de las visitas; de ellas, una minoría (en torno a un **3-5 %** en series estadounidenses) corresponde a un ictus, pero es la minoría que más importa no pasar por alto, porque los ictus que se presentan como mareo son los que **más se escapan al diagnóstico inicial**.
+- En urgencias, el mareo motiva alrededor del **3-4 %** de las visitas; de ellas, una minoría (en torno a un **3-5 %** en series estadounidenses, según la revisión de Saber Tehrani y colaboradores en *Stroke*, 2018) corresponde a un ictus, pero es la minoría que más importa no pasar por alto, porque los ictus que se presentan como mareo son los que **más se escapan al diagnóstico inicial**.
 - En las personas mayores, el mareo y la inestabilidad son una causa importante de **caídas**, fracturas y pérdida de autonomía.
 
 ## Causas por frecuencia y gravedad
@@ -178,5 +178,6 @@ Es lo más importante: la combinación de **cronología, desencadenantes y sínt
 11. Hilton MP, Pinder DK. The Epley (canalith repositioning) manoeuvre for benign paroxysmal positional vertigo. *Cochrane Database Syst Rev*. 2014;(12):CD003162.
 12. McDonnell MN, Hillier SL. Vestibular rehabilitation for unilateral peripheral vestibular dysfunction. *Cochrane Database Syst Rev*. 2015;(1):CD005397.
 13. Adrion C, Fischer CS, Wagner J, et al. Efficacy and safety of betahistine treatment in patients with Meniere's disease: primary results of a long term, multicentre, double blind, randomised, placebo controlled, dose defined trial (BEMED trial). *BMJ*. 2016;352:h6816.
+14. Saber Tehrani AS, Kattah JC, Kerber KA, et al. Diagnosing stroke in acute dizziness and vertigo: pitfalls and pearls. *Stroke*. 2018;49:788-95.
 
 *Fuentes revisadas en diciembre de 2026.*

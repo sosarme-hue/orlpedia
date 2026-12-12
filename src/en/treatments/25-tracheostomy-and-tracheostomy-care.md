@@ -29,7 +29,7 @@ Air is **no longer warmed, humidified or filtered** by the nose (secretions thic
 
 ## How often it is done
 
-It is one of the most common procedures in hospitals with an intensive care unit: the UK national review by NCEPOD, *On the right trach?* (2014), estimated around **15,000 tracheostomies a year** in England and Wales and documented avoidable complications, many linked to how care was organised. It is much less common in children. There is no reliable published national figure for Spain.
+It is one of the most common procedures in hospitals with an intensive care unit: the UK national review by NCEPOD, *On the right trach?* (2014), which reviewed cases from UK hospitals (excluding Scotland) over 11 weeks, documented avoidable complications, many linked to how care was organised. It is much less common in children. There is no reliable published national figure for Spain.
 
 ## Indications
 
@@ -155,10 +155,11 @@ In Spain, tracheostomy is part of hospital care in the National Health System; t
 3. Young D, Harrison DA, Cuthbertson BH, Rowan K; TracMan Collaborators. Effect of early vs late tracheostomy placement on survival in patients receiving mechanical ventilation: the TracMan randomized trial. *JAMA*. 2013;309:2121-9.
 4. National Confidential Enquiry into Patient Outcome and Death (NCEPOD). *On the right trach? A review of the care received by patients who underwent a tracheostomy*. London: NCEPOD; 2014.
 5. McGrath BA, Wallace S, Lynch J, et al. Improving tracheostomy care in the United Kingdom: results of a guided quality improvement programme in 20 diverse hospitals. *Br J Anaesth*. 2020;125:e119-e129.
-6. Brenner MJ, Pandian V, Milliren CE, et al. Global Tracheostomy Collaborative: data-driven improvements in patient safety through multidisciplinary teamwork, standardisation, education, and patient partnership. *Br J Anaesth*. 2020;125:e104-e118.
+6. Brenner MJ, Pandian V, Milliren CE, et al. Global Tracheostomy Collaborative: data-driven improvements in patient safety through multidisciplinary teamwork, standardisation, education, and patient partnership. *Br J Anaesth*. 2020;125:e104-e118. doi:10.1016/j.bja.2020.04.054
 7. Chorath K, Hoang A, Rajasekaran K, Moreira A. Association of early vs late tracheostomy placement with pneumonia and ventilator days in critically ill patients: a meta-analysis. *JAMA Otolaryngol Head Neck Surg*. 2021;147:450-9.
 8. Intensive Care Society, Faculty of Intensive Care Medicine. *Guidance for tracheostomy care*. London; 2020.
 9. National Tracheostomy Safety Project. [Resources and emergency algorithms](https://www.tracheostomy.org.uk/). Accessed December 2026.
 10. Flint PW, Francis HW, Haughey BH, et al. (eds.). *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Elsevier; 2021.
+11. SEMICYUC, SEORL-CCC and SEDAR. Consensus document on tracheostomy in patients with COVID-19 [in Spanish]. *Acta Otorrinolaringol Esp*. 2020;71:386-92.
 
 *Sources reviewed and updated in December 2026.*

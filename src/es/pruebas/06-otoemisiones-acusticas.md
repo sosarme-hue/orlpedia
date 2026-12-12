@@ -121,6 +121,6 @@ El pediatra y la enfermera de pediatría comprueban en las revisiones del niño 
 6. Organización Mundial de la Salud. Hearing screening: considerations for implementation. Ginebra: OMS; 2021.
 7. Public Health England / NHS. [NHS Newborn Hearing Screening Programme: operational guidance](https://www.gov.uk/government/publications/newborn-hearing-screening-programme-nhsp-operational-guidance). Edición vigente.
 8. Lv J, Wang H, Cheng X, et al. AAV1-hOTOF gene therapy for autosomal recessive deafness 9: a single-arm trial. *Lancet*. 2024;403(10441):2317-2325.
-9. Wang H, Chen Y, Lv J, et al. Bilateral gene therapy in children with autosomal recessive deafness 9: single-arm trial results. *Nat Med*. 2024;30:1898-1904.
+9. Wang H, Chen Y, Lv J, et al. Bilateral gene therapy in children with autosomal recessive deafness 9: single-arm trial results. *Nat Med*. 2024;30(7):1898-1904. doi:10.1038/s41591-024-03023-5.
 10. Starr A, Picton TW, Sininger Y, Hood LJ, Berlin CI. Auditory neuropathy. *Brain*. 1996;119(3):741-753.
 11. Katz J, Chasin M, English K, Hood LJ, Tillery KL, eds. *Handbook of Clinical Audiology*. 7.ª ed. Wolters Kluwer; 2015.

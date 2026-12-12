@@ -12,7 +12,7 @@ rel: enfermedades/hipoacusia-congenita, enfermedades/neuropatia-auditiva, audiol
 
 - **What it is:** A treatment that uses a harmless virus (an AAV vector) injected into the cochlea to deliver a healthy copy of the **OTOF** gene, whose faults cause a profound congenital deafness called **DFNB9**. It is the first gene therapy to restore hearing to people born deaf.
 - **What it has shown:** In the first trials (China, the UK, the USA and Europe, published between **2024 and 2025** in *The Lancet*, *Nature Medicine* and the *NEJM*), most treated children went from no response to sound to hearing thresholds in the mild or moderate range, and several began to understand and produce words.
-- **Current status:** Still an **experimental** treatment: at the time of writing (December 2026) there is no record of a marketing authorisation from the EMA, and in Spain and the UK it is available, if at all, only within clinical trials. It affects a minority: around **2-8%** of non-syndromic genetic deafness, depending on the population.
+- **Current status:** In **April 2026** the FDA granted **accelerated approval** to the first product, DB-OTO (lunsotogene parvec, Otarmeni, from Regeneron), in the USA; the EMA is assessing it under accelerated assessment and, at the time of writing (December 2026), there is no record of a European authorisation, so in Spain and the UK it is available, if at all, only within clinical trials. It affects a minority: around **2-8%** of non-syndromic genetic deafness, depending on the population.
 - **What we still need to know:** How long the effect lasts, the best age to treat, whether it works as well in adults, and whether the approach will work for far more common genes such as **GJB2**.
 
 ## What OTOF deafness is
@@ -35,10 +35,10 @@ The procedure is done under general anaesthetic, through an approach similar to 
 
 | Study (year, journal) | Product | Population | Main result |
 |---|---|---|---|
-| Lv and colleagues (*Lancet*, 2024) | AAV1-hOTOF (Shanghai) | 6 children aged 1-6, one ear | 5 of 6 regained hearing: brainstem response thresholds fell from >95 dB to the mild-moderate range at 26 weeks; speech recognition improved |
+| Lv and colleagues (*Lancet*, 2024) | AAV1-hOTOF (Shanghai) | 6 children aged 1-6, one ear | 5 of 6 regained hearing, with clear improvement in brainstem response thresholds and speech recognition at 26 weeks |
 | Wang and colleagues (*Nature Medicine*, 2024) | AAV1-hOTOF | 5 children, both ears | All improved; they also gained **sound localisation** and better hearing in noise, the advantages of binaural hearing |
-| Qi and colleagues (*Nature Medicine*, 2025) | Dual AAV (China and Sweden) | 10 patients aged 1-24 | All improved; greatest benefit at ages 5-8, but responses also in teenagers and young adults |
-| CHORD (Regeneron, DB-OTO; results presented 2024-2025) | Dual AAV with a hair-cell-specific promoter | Infants and children (USA, UK and other countries) | Most reached mild or moderate thresholds; one of the first treated, a British girl operated on at 11 months in Cambridge, acquired her first words |
+| Qi and colleagues (*Nature Medicine*, 2025) | Dual AAV (China and Sweden) | 10 patients aged 1-24 | All improved: the mean threshold went from about 106 dB to about 52 dB at 6 months; greatest benefit at ages 5-8, but responses also in teenagers and young adults |
+| CHORD (Regeneron, DB-OTO; *NEJM*, 2025) | Dual AAV with a hair-cell-specific promoter | 12 infants and children aged 10 months to 16 years (USA, UK and other countries) | 9 of 12 (75%) met the primary and key secondary endpoints; basis of the FDA accelerated approval (April 2026); one of the first treated, a British girl operated on at 11 months in Cambridge, acquired her first words |
 | AK-OTOF (Akouos/Lilly) and SENS-501 (Sensorion, Audiogene trial) | Dual AAV | Young children | Ongoing; first cases reported in 2024 |
 
 Three common messages:
@@ -49,7 +49,7 @@ Three common messages:
 
 ## Current status and access
 
-- **Regulation**: several products have **orphan drug** designation and fast-track pathways at the FDA and the EMA. At the time of writing **no European marketing authorisation is on record**; any approval in the USA would not apply automatically in Spain or the UK.
+- **Regulation**: several products have **orphan drug** designation and fast-track pathways at the FDA and the EMA. In **April 2026** the FDA granted the first (accelerated) approval to DB-OTO (Otarmeni) for severe-to-profound hearing loss due to biallelic OTOF variants with preserved outer hair cell function; the EMA is assessing it under accelerated assessment. At the time of writing **no European marketing authorisation is on record**, and the US approval does not apply in Spain or the UK.
 - **In Spain and the UK**: some hospitals take part in international trials. Access requires a **confirmed genetic diagnosis** of DFNB9 (testing of deafness genes, usually with next-generation sequencing panels) and assessment by a paediatric hearing loss team; in England, the NHS Genomic Medicine Service offers testing for childhood hearing loss.
 - **Today, the effective and available treatment for DFNB9 is still the cochlear implant**, which gives very good results in these children because the auditory nerve is healthy. No child should delay an indicated implant while waiting for gene therapy, except within a trial and through shared decision-making with the team.
 
@@ -77,8 +77,8 @@ Three common messages:
 
 1. Lv J, Wang H, Cheng X, et al. AAV1-hOTOF gene therapy for autosomal recessive deafness 9: a single-arm trial. *Lancet*. 2024;403:2317-2325.
 2. Wang H, Chen Y, Lv J, et al. Bilateral gene therapy in children with autosomal recessive deafness 9: single-arm trial results. *Nat Med*. 2024;30:1898-1904.
-3. Qi J, et al. AAV gene therapy trial in patients aged 1-24 years with DFNB9 (China and Sweden). *Nat Med*. 2025.
-4. Regeneron. CHORD trial of DB-OTO: results communications 2024-2025. ClinicalTrials.gov.
+3. Qi J, et al. AAV gene therapy for autosomal recessive deafness 9: a single-arm trial. *Nat Med*. 2025;31(9):2917. doi:10.1038/s41591-025-03773-w.
+4. Valayannopoulos V, et al; CHORD Study Group. DB-OTO gene therapy for inherited deafness. *N Engl J Med*. 2026;394(11):1074-1083 (published online October 2025). doi:10.1056/NEJMoa2400521. Trial NCT05788536.
 5. Rodríguez-Ballesteros M, del Castillo FJ, Martín Y, et al. Auditory neuropathy in patients carrying mutations in the otoferlin gene (OTOF). *Hum Mutat*. 2003;22:451-456.
 6. Joint Committee on Infant Hearing. Year 2019 Position Statement. *J Early Hear Detect Interv*. 2019;4:1-44.
 7. CODEPEH. Recommendations for early detection of hearing loss and follow-up (current updates). *Rev Esp Pediatr Clin Invest*.

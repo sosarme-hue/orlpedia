@@ -61,7 +61,7 @@ Así, la bolsa y el esófago se convierten en una sola cavidad y la comida ya no
 
 ### 2. Septotomía con endoscopio flexible (digestivo)
 
-La realizan los **gastroenterólogos endoscopistas**, a menudo con **sedación** y sin necesidad de extender el cuello. Con un gastroscopio y un capuchón o un diverticuloscopio blando, se corta el tabique con un bisturí endoscópico (de aguja, de gancho, o de tipo «stag beetle»), coagulando a la vez. Es útil en personas frágiles o con cuello que no se puede extender. Un metaanálisis (Ishaq y colaboradores, *Gastrointestinal Endoscopy*, 2016) encontró un **éxito clínico en torno al 90 %**, efectos adversos cercanos al **10 %** (sobre todo pequeñas perforaciones y sangrado, en su mayoría tratados sin cirugía) y recurrencia de síntomas también en torno al 10 %, con mucha variación entre centros.
+La realizan los **gastroenterólogos endoscopistas**, a menudo con **sedación** y sin necesidad de extender el cuello. Con un gastroscopio y un capuchón o un diverticuloscopio blando, se corta el tabique con un bisturí endoscópico (de aguja, de gancho, o de tipo «stag beetle»), coagulando a la vez. Es útil en personas frágiles o con cuello que no se puede extender. Un metaanálisis (Ishaq y colaboradores, *Gastrointestinal Endoscopy*, 2016) (20 estudios, 813 pacientes) encontró un **éxito clínico del 91 %**, efectos adversos en el **11 %** (sobre todo pequeñas perforaciones y sangrado, en su mayoría tratados sin cirugía) y recurrencia de síntomas en el 11 %, con mucha variación entre centros.
 
 ### 3. Z-POEM (miotomía endoscópica por túnel submucoso)
 
@@ -88,7 +88,7 @@ Es la técnica con la **recidiva más baja** a largo plazo y la única que permi
 | **Z-POEM** | Digestivo | General; 1-2 días | Alta en series iniciales | Similares a la septotomía | Probablemente baja; seguimiento corto |
 | **Cirugía abierta** | ORL o cirugía general/torácica | General; varios días | Muy alta | Fístula salival, lesión del nervio laríngeo recurrente (ronquera), mediastinitis; más morbilidad global | La más baja |
 
-Las revisiones sistemáticas (Verdonck y Morton, *European Archives of Oto-Rhino-Laryngology*, 2015) y la guía de la **Sociedad Europea de Endoscopia Gastrointestinal** (ESGE, 2020) coinciden en que **las técnicas endoscópicas tienen menos complicaciones, estancias más cortas y vuelta más rápida a la comida**, a costa de algo más de recidiva, que en general se puede tratar repitiendo el procedimiento. No hay ensayos aleatorizados grandes que comparen directamente todas las opciones; por eso la elección depende sobre todo del tamaño de la bolsa, de la anatomía y de la **experiencia del equipo** disponible.
+Las revisiones sistemáticas (Verdonck y Morton, *European Archives of Oto-Rhino-Laryngology*, 2015) y la guía de la **Sociedad Europea de Endoscopia Gastrointestinal** (ESGE, 2020) coinciden en que **las técnicas endoscópicas tienen menos complicaciones, estancias más cortas y vuelta más rápida a la comida**, a costa de algo más de recidiva, que en general se puede tratar repitiendo el procedimiento. La ESGE sugiere el tratamiento endoscópico flexible como primera opción en el Zenker sintomático de cualquier tamaño (recomendación débil, evidencia de baja calidad) y, en 2020, reservaba la Z-POEM y las técnicas de túnel al contexto de investigación. No hay ensayos aleatorizados grandes que comparen directamente todas las opciones; por eso la elección depende sobre todo del tamaño de la bolsa, de la anatomía y de la **experiencia del equipo** disponible.
 
 ## Efectos adversos, complicaciones y contraindicaciones
 
@@ -144,7 +144,7 @@ El tratamiento del divertículo de Zenker forma parte de la cartera de servicios
 
 ## Fuentes
 
-1. Weusten BLAM, Barret M, Bredenoord AJ, et al. Endoscopic management of gastrointestinal motility disorders – part 2: European Society of Gastrointestinal Endoscopy (ESGE) Guideline. *Endoscopy*. 2020;52:600-14.
+1. Weusten BLAM, Barret M, Bredenoord AJ, et al. Endoscopic management of gastrointestinal motility disorders – part 2: European Society of Gastrointestinal Endoscopy (ESGE) Guideline. *Endoscopy*. 2020;52:600-14. doi:10.1055/a-1171-3174
 2. Verdonck J, Morton RP. Systematic review on treatment of Zenker's diverticulum. *Eur Arch Otorhinolaryngol*. 2015;272:3095-107.
 3. Ishaq S, Hassan C, Antonello A, et al. Flexible endoscopic treatment for Zenker's diverticulum: a systematic review and meta-analysis. *Gastrointest Endosc*. 2016;83:1076-89.
 4. Li QL, Chen WF, Zhang XC, et al. Submucosal tunneling endoscopic septum division: a novel technique for treating Zenker's diverticulum. *Gastroenterology*. 2016;151:1071-4.

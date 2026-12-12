@@ -84,7 +84,7 @@ The report describes each side: septum, turbinates, meatuses, secretions, mucosa
 
 ## Sensitivity, specificity and limitations
 
-- **Endoscopy versus CT**: in chronic rhinosinusitis a clearly abnormal endoscopy agrees well with CT, but a **normal endoscopy does not exclude** sinus changes, especially in the posterior ethmoid, frontal and sphenoid sinuses, which cannot be seen directly. This is why guidelines (EPOS 2020; the AAO-HNS adult sinusitis guideline, 2015) accept either as objective evidence and reserve CT for uncertain cases, failure of medical treatment, complications or surgical planning.
+- **Endoscopy versus CT**: in chronic rhinosinusitis a clearly abnormal endoscopy agrees well with CT, but a **normal endoscopy does not exclude** sinus changes, especially in the posterior ethmoid, frontal and sphenoid sinuses, which cannot be seen directly. This is why guidelines (EPOS 2020; the AAO-HNS adult sinusitis guideline, updated in 2025) accept either as objective evidence and reserve CT for uncertain cases, failure of medical treatment, complications or surgical planning.
 - **Symptoms and endoscopy do not always match**: someone may have many symptoms with little visible inflammation, or the reverse; this is why findings are combined with questionnaires such as the **SNOT-22**.
 - **Inter-observer variation**: scores such as Lund-Kennedy show moderate variability between examiners; recording and experience reduce it.
 - **Timing**: after steroid treatment, during an acute infection or after surgery, the picture changes; it must be interpreted in context.
@@ -119,7 +119,7 @@ In general practice the GP performs **anterior rhinoscopy** (with a speculum or 
 
 1. Fokkens WJ, Lund VJ, Hopkins C, et al. European Position Paper on Rhinosinusitis and Nasal Polyps 2020. *Rhinology*. 2020;58(Suppl S29):1-464.
 2. Fokkens WJ, Viskens AS, Backer V, et al. EPOS/EUFOREA update on indication and evaluation of biologics in chronic rhinosinusitis with nasal polyps 2023. *Rhinology*. 2023;61(3):194-202.
-3. Rosenfeld RM, Piccirillo JF, Chandrasekhar SS, et al. Clinical practice guideline (update): adult sinusitis. *Otolaryngol Head Neck Surg*. 2015;152(2 Suppl):S1-S39.
+3. Payne SC, McKenna M, Buckley J, et al. Clinical practice guideline: adult sinusitis update. *Otolaryngol Head Neck Surg*. 2025;173(Suppl 1):S1-S56. doi:10.1002/ohn.1344.
 4. Orlandi RR, Kingdom TT, Smith TL, et al. International consensus statement on allergy and rhinology: rhinosinusitis 2021. *Int Forum Allergy Rhinol*. 2021;11(3):213-739.
 5. Lund VJ, Kennedy DW. Staging for rhinosinusitis. *Otolaryngol Head Neck Surg*. 1997;117(3 Pt 2):S35-S40.
 6. Psaltis AJ, Li G, Vaezeafshar R, Cho KS, Hwang PH. Modification of the Lund-Kennedy endoscopic scoring system improves its reliability and correlation with patient-reported outcome measures. *Laryngoscope*. 2014;124(10):2216-2223.

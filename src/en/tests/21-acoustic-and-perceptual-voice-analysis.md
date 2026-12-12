@@ -63,7 +63,7 @@ The most widely used scales are:
 | **GRBAS** (Hirano, 1981) | Overall **G**rade, **R**oughness, **B**reathiness, **A**sthenia (weakness), **S**train | Each feature from 0 (normal) to 3 (severe) | Quick and very widespread in Europe and the UK; not very sensitive to small changes. The GRBASI variant adds **I** for instability |
 | **CAPE-V** (ASHA; Kempster and colleagues, 2009) | Overall severity, roughness, breathiness, strain, pitch, loudness, resonance and other features | 100 mm visual analogue line, with fixed tasks (vowels, six sentences, conversation) | Better at detecting change; slightly slower |
 
-The reliability of these scales depends heavily on the listener's **training** and on the use of **reference (anchor) voices**; agreement between listeners is good for overall severity and poorer for features such as asthenia or strain.
+The reliability of these scales depends heavily on the listener's **training** and on the use of **reference (anchor) voices**; agreement between listeners is good for overall severity and poorer for features such as asthenia or strain. In 2025 a revised version was published, the **CAPE-Vr**, with new sentences and a redesigned form (Kempster, Nagle and Solomon, *Journal of Voice*).
 
 ### 2. Recording and acoustic analysis
 
@@ -99,7 +99,7 @@ The simplest is **maximum phonation time**: after a deep breath, holding an "ah"
 | Questionnaire | Content | General interpretation |
 |---|---|---|
 | **VHI-30** (Voice Handicap Index; Jacobson, 1997) | 30 questions on functional, physical and emotional aspects; validated in Spanish (Núñez-Batalla and colleagues, 2007) and many other languages | 0 to 120; higher means greater impact |
-| **VHI-10** (Rosen, 2004) | Short 10-item version | 0 to 40; scores **above 11** were considered abnormal in the original study |
+| **VHI-10** (Rosen, 2004) | Short 10-item version | 0 to 40; scores **above 11** are considered abnormal according to the normative values of Arffa and colleagues (2012) |
 | **VoiSS**, **V-RQOL** | Voice symptoms and voice-related quality of life | Alternatives used in research and in the UK |
 | **Singing VHI** | Specific to singers | Picks up problems the general VHI misses |
 
@@ -131,7 +131,7 @@ The report usually includes the GRBAS or CAPE-V score, the acoustic measures wit
 - **Language- and population-specific cut-offs.** Reference values for AVQI or CPPS vary with language, sex, age and software; those validated for each setting must be used.
 - **Day-to-day variability.** The voice changes with fatigue, hydration, time of day and emotional state; a single recording is a snapshot.
 - **Subjectivity of listening.** Perceptual scales depend on the listener; training and anchor voices reduce, but do not remove, the problem.
-- **Diagnostic accuracy of the AVQI.** In validation studies the AVQI separates normal from dysphonic voices with an area under the ROC curve usually above 0.85-0.90, but this falls in mild dysphonia and outside the language and equipment in which it was validated.
+- **Diagnostic accuracy of the AVQI.** In validation studies the AVQI separates normal from dysphonic voices with an area under the ROC curve usually around or above 0.85, but this falls in mild dysphonia and outside the language and equipment in which it was validated.
 
 ## What happens in primary care and when to refer
 
@@ -140,7 +140,7 @@ GPs and practice nurses do not perform formal acoustic analysis, but they **do l
 | Situation | Action |
 |---|---|
 | Hoarseness for less than 3-4 weeks after a cold, no red flags | Voice rest in moderation, hydration, stop smoking; review if no improvement |
-| Hoarseness for **more than 4 weeks** without a clear cause, or **more than 3 weeks in a smoker** or someone over 45 | Refer to ENT for laryngoscopy; in the UK, NICE NG12 recommends a suspected-cancer pathway referral for people aged 45 and over with persistent unexplained hoarseness |
+| Hoarseness for **more than 4 weeks** without a clear cause, or sooner in a **smoker** or with other warning signs | Refer to ENT for laryngoscopy; in the UK, NICE NG12 recommends a suspected-cancer pathway referral for people aged 45 and over with persistent unexplained hoarseness |
 | Hoarseness with a neck lump, difficulty swallowing, ear pain or coughing blood | Urgent suspected-cancer pathway |
 | Hoarseness after thyroid or chest surgery or after intubation | Soon referral: possible vocal fold paralysis |
 | Hoarseness with stridor or difficulty breathing | **A&E** |
@@ -177,7 +177,7 @@ None known. It is a **non-invasive** test, with no radiation, no contrast and no
 4. Hirano M. *Clinical examination of voice*. Vienna: Springer; 1981.
 5. Maryn Y, Roy N, De Bodt M, Van Cauwenberge P, Corthals P. Acoustic measurement of overall voice quality: a meta-analysis. *J Acoust Soc Am*. 2009;126(5):2619-2634.
 6. Maryn Y, Corthals P, Van Cauwenberge P, Roy N, De Bodt M. Toward improved ecological validity in the acoustic measurement of overall voice quality: combining continuous speech and sustained vowels. *J Voice*. 2010;24(5):540-555.
-7. Núñez-Batalla F, Díaz-Fresno E, Álvarez-Fernández A, Muñoz Cordero G, Llorente Pendás JL. Application of the Acoustic Voice Quality Index for objective measurement of dysphonia severity. *Acta Otorrinolaringol Esp*. 2017;68(4):204-211.
+7. Núñez-Batalla F, et al. Application of the Acoustic Voice Quality Index for objective measurement of dysphonia severity. *Acta Otorrinolaringol Esp*. 2017;68(4):204-211. doi:10.1016/j.otorri.2016.11.010.
 8. Núñez-Batalla F, Corte-Santos P, Señaris-González B, et al. Adaptation and validation to the Spanish of the Voice Handicap Index (VHI-30) and its shortened version (VHI-10). *Acta Otorrinolaringol Esp*. 2007;58(9):386-392.
 9. Jacobson BH, Johnson A, Grywalski C, et al. The Voice Handicap Index (VHI): development and validation. *Am J Speech Lang Pathol*. 1997;6(3):66-70.
 10. Rosen CA, Lee AS, Osborne J, Zullo T, Murry T. Development and validation of the Voice Handicap Index-10. *Laryngoscope*. 2004;114(9):1549-1556.
@@ -185,3 +185,5 @@ None known. It is a **non-invasive** test, with no radiation, no contrast and no
 12. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). Current version accessed 2026.
 13. American Speech-Language-Hearing Association. [Practice Portal: Voice Disorders](https://www.asha.org/practice-portal/clinical-topics/voice-disorders/). Accessed 2026.
 14. Boersma P, Weenink D. [Praat: doing phonetics by computer](https://www.fon.hum.uva.nl/praat/). University of Amsterdam; current version accessed 2026.
+15. Arffa RE, Krishna P, Gartner-Schmidt J, Rosen CA. Normative values for the Voice Handicap Index-10. *J Voice*. 2012;26(4):462-465.
+16. Kempster GB, Nagle KF, Solomon NP. Development and rationale for the Consensus Auditory-Perceptual Evaluation of Voice – Revised (CAPE-Vr). *J Voice*. 2025.

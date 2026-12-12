@@ -1,26 +1,9 @@
-REVISIÓN CIENTÍFICA (12/12/2026): NO REALIZADA. El cupo de búsquedas web (200 por turno, compartido entre agentes) se agotó antes de llegar a este lote; PubMed, NICE y Crossref además están bloqueados en la red de la sesión. No se ha cambiado nada en las fichas; todo lo de abajo sigue pendiente.
+P08 — Revisión científica 12-12-2026 (cupo de búsqueda limitado; WebFetch sin acceso a PubMed/NICE/NCBI desde la sesión).
 
-P08 — Datos no verificados (la búsqueda web no estuvo disponible en esta sesión: cupo agotado; todo se redactó con conocimiento previo y conviene contrastarlo)
+Corregido: 29 — retirada la afirmación de que la guía AAO-HNS de hipoacusia relacionada con la edad (2024) «no recomienda imagen rutinaria» (no confirmable); ahora se apoya en NICE NG98 (RM para la asimetría) y se describe la guía 2024 por su contenido confirmado (cribado ≥50 años, audiometría, rehabilitación). Cifra del non-EPI DWI atribuida a los metaanálisis en conjunto (Lingam 2017; van Egmond 2016; otros metaanálisis dan ~92 %/92 %). 30 — NG36: «considerar» (no «ofrecer») la PET-TC como primera prueba en el primario desconocido; NG36 marcada como actualizada en 2018; añadida la 9.ª versión AJCC/UICC del TNM de nasofaringe (publicada 2024, vigente desde enero 2025; estadios I-III; ENE radiológica avanzada como N3) con su referencia (JAMA Oncol 2024, doi:10.1001/jamaoncol.2024.4354).
 
-== 29 TC y RM del hueso temporal / Temporal bone CT and MRI ==
-- Solo una fuente de 2023-2026 confirmada de memoria (guía AAO-HNS de hipoacusia relacionada con la edad, Tsai Do y cols., Otolaryngol Head Neck Surg 2024;170 Suppl 2:S1-S54): verificar volumen/páginas y que efectivamente desaconseja la imagen rutinaria. Falta una segunda fuente 2023-2026 (p. ej., revisión vigente de los ACR Appropriateness Criteria «Hearing Loss and/or Vertigo» o «Tinnitus»; se citan sin año).
-- Lingam y Bassett 2017: sensibilidad/especificidad «en torno al 90 %» del non-EPI DWI (cifras exactas del metaanálisis no comprobadas).
-- Proporción de hipoacusias súbitas por schwannoma u otra lesión retrococlear: redactado como «pocas unidades por ciento», sin cifra concreta.
-- NICE NG98: definición de asimetría (15 dB en dos frecuencias contiguas) y recomendación de derivar; comprobar redacción exacta.
-- Grosor de corte de la TC (0,5-0,6 mm) y duración de la RM (15-40 min): valores orientativos.
-- Hidrops: gadolinio intravenoso unas 4 horas antes (protocolos varían; también existe vía intratimpánica 24 h antes).
-- Saber Tehrani 2014 (Neurology 83(2):169-173): comprobar cita.
-- Little y Kesser 2006 (Arch Otolaryngol Head Neck Surg 132(12):1300-1304): comprobar cita.
-- URL de la EMA sobre gadolinio y del buscador ACR: comprobar que siguen activas.
+Comprobado: guía AAO-HNS de hipoacusia relacionada con la edad (OHNS 2024;170 Supl 2:S1-S54); GLOBOCAN 2022 (~890 000 = suma por localizaciones, coherente con Bray 2024).
 
-== 30 Imagen en el cáncer de cabeza y cuello / Head and neck cancer imaging ==
-- GLOBOCAN 2022: «unos 890 000 casos nuevos» = suma aproximada de labio/cavidad oral, nasofaringe, orofaringe, hipofaringe y laringe; comprobar cifras por localización en Bray 2024.
-- No se incluyó cifra española (SEOM/REDECAN) por no poder verificarla.
-- PET-NECK: 564 pacientes, SG a 2 años 84,9 % vs 81,5 %, 54 vs 221 vaciamientos (de memoria; verificar).
-- Rusthoven 2004: PET detecta el primario en «alrededor de una cuarta parte» (24,5 % recordado) de los casos ocultos.
-- NICE NG36: que recomienda PET-TC en el primario desconocido (y su papel en el seguimiento tras quimiorradioterapia) — comprobar texto vigente y fecha de última actualización.
-- NICE NG12: fecha de la última actualización no comprobada; umbral de edad de la ronquera (>45 años) según NG12.
-- No se menciona la 9.ª edición del TNM de la UICC (2025) ni la versión 9 de la AJCC para nasofaringe (2024) por no poder confirmarlas; si están vigentes, actualizar la sección de estadificación.
-- NCCN: citada como «versión vigente, 2026» sin número de versión.
-- Preparación PET (ayuno 4-6 h, reposo 60 min) según EANM 2015; las normas locales pueden variar.
-- Umbrales de ganglio sospechoso (eje corto >10 mm, 11 mm yugulodigástrico): criterios clásicos, varían entre autores.
+Queda sin comprobar:
+- 29: cifras exactas de Lingam y Bassett 2017; definición literal de asimetría de NG98 (15 dB en dos frecuencias contiguas); citas de Saber Tehrani 2014 y Little y Kesser 2006 (no buscadas); URL de EMA y ACR; protocolos de hidrops.
+- 30: cifras de PET-NECK (564 pacientes; SG 84,9 % vs 81,5 %; 54 vs 221 vaciamientos) y Rusthoven 2004 (24,5 %) no rebuscadas; si NG36 recomienda la PET-TC de seguimiento tras quimiorradioterapia; cambios de la 9.ª ed. UICC (2025) en otras localizaciones de cabeza y cuello (no incorporados); número de versión NCCN; fecha de última actualización de NG12.

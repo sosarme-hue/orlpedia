@@ -39,7 +39,7 @@ Two types of scanner are used today:
 | Facial trauma with suspected sinus or orbital fracture | **Yes** | Plain X-ray is inadequate |
 | Isolated headache or facial pain without nasal symptoms | **Usually not** | Most is not sinus-related; see [facial pain or pressure](../../sintomas/dolor-o-presion-en-la-cara/) |
 
-**Plain sinus X-rays** have been all but abandoned: they are neither sensitive nor specific, and the AAO-HNS guideline advises against imaging in uncomplicated acute rhinosinusitis.
+**Plain sinus X-rays** have been all but abandoned: they are neither sensitive nor specific, and the 2015 AAO-HNS guideline already advised against imaging in uncomplicated acute rhinosinusitis; its 2025 update keeps a specific statement on imaging in acute rhinosinusitis.
 
 ## Screening or diagnosis
 
@@ -156,7 +156,7 @@ GPs diagnose acute rhinosinusitis clinically and treat it without imaging, with 
 ## Sources
 
 1. Fokkens WJ, Lund VJ, Hopkins C, et al. European Position Paper on Rhinosinusitis and Nasal Polyps 2020 (EPOS 2020). *Rhinology*. 2020;58(Suppl S29):1-464.
-2. Payne SC, et al. Clinical practice guideline: adult sinusitis update. *Otolaryngol Head Neck Surg*. 2025;173(Suppl 1):S1-S56.
+2. Payne SC, et al. Clinical practice guideline: adult sinusitis update. *Otolaryngol Head Neck Surg*. 2025;173(Suppl 1):S1-S56. doi:10.1002/ohn.1344.
 3. Rosenfeld RM, Piccirillo JF, Chandrasekhar SS, et al. Clinical practice guideline (update): adult sinusitis. *Otolaryngol Head Neck Surg*. 2015;152(2 Suppl):S1-S39.
 4. Orlandi RR, Kingdom TT, Smith TL, et al. International consensus statement on allergy and rhinology: rhinosinusitis 2021. *Int Forum Allergy Rhinol*. 2021;11(3):213-739.
 5. Lund VJ, Mackay IS. Staging in rhinosinusitus. *Rhinology*. 1993;31(4):183-184.

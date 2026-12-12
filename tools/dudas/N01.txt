@@ -1,36 +1,8 @@
-REVISIÓN CIENTÍFICA 12/12/2026: NO REALIZADA. El cupo de búsquedas web (200 por turno, compartido) se agotó antes de llegar a este lote; no se ha corregido nada. Todo lo de abajo sigue pendiente.
+REVISIÓN CIENTÍFICA 12/12/2026 (lote N01, cupo compartido: 28 búsquedas para N01-N03).
+CORREGIDO: 01 OTOF: autorización acelerada FDA de DB-OTO/Otarmeni (abril 2026) y EMA en evaluación acelerada; cita completa de Qi (Nat Med 2025;31:2917, DOI) y de CHORD (Valayannopoulos, NEJM 2026;394:1074-1083, NCT05788536; 9/12 respondedores); cifras de Qi (106→52 dB); retirada la cifra no verificada de Lv («>95 dB a leve-moderado»). 02: REGAIN (n=44 fase 2a, umbrales 6 y 12 semanas, DOI). 03: tezepelumab aprobado FDA y UE (octubre 2025), WAYPOINT n=408, −92 % cirugía/corticoides (HR 0,08), −98 % cirugía, NEJM 2025;392:1178-1188; depemokimab autorizado UE (febrero 2026), MHRA y Japón, FDA no para poliposis; ANCHOR n=528, Lancet 2025;405:911-926; EVEREST publicado (Lancet Respir Med 2025;13:1067-1077); POLINA 2.0 (2023;33:317-331); recidiva 40 % a 18 meses atribuida a DeConde 2017.
 
-DUDAS DEL LOTE N01 (12-12-2026)
-Nota general: el cupo de búsqueda web estaba agotado cuando se redactó el lote; no se hizo ninguna búsqueda. Todo lo de abajo se escribió de memoria y conviene verificarlo.
-
-01 Terapia génica para la sordera (OTOF)
-- Lv et al., Lancet 2024: cifras exactas de umbrales ABR tras el tratamiento (se dice "de >95 dB a grado leve-moderado").
-- Qi et al., Nat Med 2025: lista de autores, título exacto, volumen y páginas (citado sin ellos); n=10 y edad de 1 a 24 años.
-- CHORD (Regeneron, DB-OTO): si los resultados se han publicado ya en NEJM, número de NCT y estado regulatorio ante la FDA (no se afirma que esté aprobado). Países participantes.
-- AK-OTOF (Akouos/Lilly) y SENS-501 (Sensorion, Audiogene): estado actual de los ensayos.
-- Que no haya autorización de la EMA a diciembre de 2026.
-- Frecuencia de OTOF (2-8 % de las sorderas genéticas no sindrómicas) y referencia Rodríguez-Ballesteros 2003 (Hum Mutat 22:451-456).
-
-02 Regeneración de células ciliadas
-- Schilder et al., Nat Commun 2024;15:1896 (REGAIN, LY3056480): autores y paginación.
-- McLean et al., Otol Neurotol 2021;42:e849-e857 (FX-322): paginación; tamaño del ensayo de fase 2b (~140).
-- CGF166 (Novartis): no hay resultados publicados de eficacia (se dice "sin beneficio comunicado").
-- Fecha exacta de la autorización de tiosulfato sódico por la Comisión Europea (2023) y la FDA (septiembre de 2022).
-- Estado de los ensayos de terapia celular (p. ej., neuronas auditivas derivadas de células madre): no se nombra ninguna compañía.
-
-03 Biológicos en la poliposis nasal
-- Tezepelumab: aprobación FDA para poliposis en octubre de 2025 (casi seguro) y su situación en la UE / MHRA; cifras de WAYPOINT (>90 % menos cirugía, ~85 % menos corticoides orales); volumen y páginas de NEJM 2025.
-- Depemokimab (ANCHOR-1/2, Lancet 2025): estado regulatorio (si la FDA/EMA ya lo han autorizado para poliposis), nº de pacientes (~530), autores.
-- EVEREST (dupilumab frente a omalizumab): revista y año de publicación.
-- Financiación en España de cada biológico para la poliposis (BIFIMED) y situación NICE en el Reino Unido.
-- Documento POLINA: edición vigente, autores y año.
-- Scangas et al., Laryngoscope 2021: paginación.
-- Cifra de recidiva del 40 % a 18 meses tras la cirugía (series concretas).
-
-04 Implantes cocleares: nuevas indicaciones
-- Proporción de adultos candidatos implantados (<10 %): cifra aproximada, sin fuente concreta citada.
-- "Más de un millón de dispositivos implantados en el mundo".
-- Situación exacta en la cartera común de servicios del SNS (bilateral en adultos, SSD, renovación de procesadores) por comunidades.
-- NHS: que la sordera unilateral no se financie de forma rutinaria (NICE TA566 no la incluye).
-- Fechas FDA: SSD/AHL 2019 (MED-EL) y 2022 (Cochlear); 9 meses (2020). Medicare NCD 50.3 revisión 2022 (≤60 %).
-- Paginación de Dettman 2016, Zwolan 2020 y Manrique 2019.
+QUEDA SIN COMPROBAR:
+01 - Frecuencia de OTOF (2-8 %) y paginación de Rodríguez-Ballesteros 2003; estado de AK-OTOF y SENS-501; página final de Qi 2025.
+02 - Paginación de McLean 2021 (FX-322) y tamaño de la fase 2b; CGF166; fechas exactas de autorización del tiosulfato sódico (FDA 2022, CE 2023).
+03 - Financiación BIFIMED y situación NICE de cada biológico; paginación de Scangas 2021; DeConde 2017 citado sin búsqueda (referencia conocida, conviene confirmar coautores).
+04 - Todo el apartado de dudas de la ficha 04 (cifras de candidatos implantados, «más de un millón», cartera SNS, NICE TA566 y SSD, fechas FDA y Medicare NCD 50.3, paginación de Dettman 2016, Zwolan 2020 y Manrique 2019): no comprobado por falta de cupo.

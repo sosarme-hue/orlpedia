@@ -25,7 +25,7 @@ The anatomy of the ear explains where it can come from:
 - **From the middle ear**: mucus or pus passes into the canal through an [eardrum perforation](../../enfermedades/perforacion-timpanica/) or a grommet. The middle ear lining produces mucus, so the discharge is usually **mucoid or mucopurulent** and stringy.
 - **From further in**: rarely, **cerebrospinal fluid** leaks through a temporal bone fracture or a malformation.
 
-**Chronic suppurative otitis media** is a major cause of avoidable hearing loss worldwide: the World Health Organization estimated in 2004 that between 65 and 330 million people have discharging ears, mostly in low-income countries, and over half have significant hearing loss. In countries such as Spain and the UK, the commonest reason for consulting with ear discharge is otitis externa, peaking in summer.
+**Chronic suppurative otitis media** is a major cause of avoidable hearing loss worldwide: the World Health Organization estimated in 2004 that between 65 and 330 million people have discharging ears, mostly in low-income countries, of whom around 60% have significant hearing loss. In countries such as Spain and the UK, the commonest reason for consulting with ear discharge is otitis externa, peaking in summer.
 
 ### How to describe it to your clinician
 

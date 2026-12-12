@@ -42,7 +42,7 @@ Para describir el ronquido conviene contar con el testimonio de quien duerme al 
 
 | Causa o factor | Pistas | Importancia |
 |---|---|---|
-| **Sobrepeso y obesidad** | Cuello de más de 43 cm en hombres o 40 cm en mujeres; ronquido que empeora al ganar peso | El factor más importante y modificable |
+| **Sobrepeso y obesidad** | Cuello de más de 43 cm en hombres o 41 cm en mujeres; ronquido que empeora al ganar peso | El factor más importante y modificable |
 | **Edad y sexo masculino; menopausia** | Más frecuente con los años; en mujeres aumenta tras la menopausia | No modificables |
 | **Alcohol, sedantes, hipnóticos, opioides por la noche** | Ronquido peor tras cenar con vino o tomar pastillas para dormir | Modificable |
 | **Postura boca arriba** | Ronca menos de lado | Modificable |
@@ -109,7 +109,7 @@ Las recomendaciones de las distintas sociedades se resumen en [guías de apnea o
 
 - **Medidas generales** (para todos): perder peso, evitar alcohol y sedantes por la noche, dejar de fumar, dormir de lado (hay dispositivos posturales), tratar la rinitis con [lavados nasales](../../tratamientos/lavados-nasales-con-suero-salino/) y, si procede, corticoides intranasales.
 - **[CPAP y dispositivos de avance mandibular](../../tratamientos/cpap-y-dispositivos-de-avance-mandibular/)**: la CPAP es el tratamiento de elección en la AOS moderada o grave con síntomas; elimina el ronquido y las apneas mientras se usa. Los dispositivos de avance mandibular, hechos a medida por un odontólogo, son una alternativa en el ronquido simple y en la AOS leve o moderada, o si no se tolera la CPAP (guía AASM y AADSM, Ramar y colaboradores, 2015).
-- **Fármacos para la obesidad**: en el ensayo **SURMOUNT-OSA** (Malhotra y colaboradores, *NEJM*, 2024), la **tirzepatida** redujo el IAH unos 20 eventos por hora más que el placebo en adultos con obesidad y AOS moderada o grave, en paralelo a la pérdida de peso; la FDA la aprobó para esta indicación en diciembre de 2024. Su situación en Europa y en España debe consultarse en la EMA y en CIMA.
+- **Fármacos para la obesidad**: en el ensayo **SURMOUNT-OSA** (Malhotra y colaboradores, *NEJM*, 2024), la **tirzepatida** redujo el IAH entre 20 y 24 eventos por hora más que el placebo al cabo de un año (según el ensayo, sin o con CPAP) en adultos con obesidad y AOS moderada o grave, en paralelo a la pérdida de peso; la FDA la aprobó para esta indicación en diciembre de 2024. Su situación en Europa y en España debe consultarse en la EMA y en CIMA.
 - **Cirugía**: en adultos, cirugía nasal (septoplastia, cornetes) para mejorar la respiración y la tolerancia a la CPAP, cirugías del paladar y la faringe en casos seleccionados, cirugía de avance maxilomandibular, y **[estimulación del nervio hipogloso](../../tratamientos/cirugia-de-la-apnea-del-sueno-y-estimulacion-del-hipogloso/)** en personas con AOS moderada o grave que no toleran la CPAP y cumplen criterios (ensayo STAR, *NEJM*, 2014). La cirugía del paladar **solo para el ronquido** tiene resultados que tienden a disminuir con los años.
 - **En niños**: la **[amigdalectomía](../../tratamientos/amigdalectomia/)** con adenoidectomía es el tratamiento de primera línea de la AOS infantil con amígdalas grandes (guía de la Academia Americana de Pediatría, 2012). En niños con ronquido y AOS leve, el ensayo **PATS** (Redline y colaboradores, *JAMA*, 2023) no encontró mejoría en la función ejecutiva ni en la atención a los 12 meses frente a la espera vigilante, pero sí en los síntomas, la conducta y la calidad de vida, lo que apoya decidir caso por caso. Los corticoides nasales y el montelukast son opciones en casos leves.
 
@@ -144,6 +144,6 @@ Las recomendaciones de las distintas sociedades se resumen en [guías de apnea o
 9. Malhotra A, Grunstein RR, Fietze I, et al. Tirzepatide for the treatment of obstructive sleep apnea and obesity (SURMOUNT-OSA). *N Engl J Med*. 2024;391:1193-205.
 10. Strollo PJ Jr, Soose RJ, Maurer JT, et al. Upper-airway stimulation for obstructive sleep apnea (STAR). *N Engl J Med*. 2014;370:139-49.
 11. Marcus CL, Brooks LJ, Draper KA, et al. Diagnosis and management of childhood obstructive sleep apnea syndrome. *Pediatrics*. 2012;130:576-84.
-12. Redline S, Cook K, Chervin RD, et al. Adenotonsillectomy for snoring and mild sleep apnea in children: a randomized clinical trial (PATS). *JAMA*. 2023;330:2084-95.
+12. Redline S, Cook K, Chervin RD, et al. Adenotonsillectomy for snoring and mild sleep apnea in children: a randomized clinical trial (PATS). *JAMA*. 2023;330(21):2084-95. doi:10.1001/jama.2023.22114.
 
 *Fuentes revisadas en diciembre de 2026.*

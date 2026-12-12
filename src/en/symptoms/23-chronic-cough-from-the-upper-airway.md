@@ -130,7 +130,7 @@ The **speech and language therapist** plays a key role in refractory cough: teac
 | **Speech and language therapy and physiotherapy** | First line in refractory cough; no side effects |
 | **Low-dose slow-release morphine** | Improved cough in a crossover trial (Morice, *Am J Respir Crit Care Med*, 2007); the ERS suggests it for selected cases with monitoring of side effects |
 | **Gabapentin or pregabalin** | Improved quality of life in trials (Ryan, *Lancet*, 2012; Vertigan, *Chest*, 2016, with speech therapy); side effects common (dizziness, drowsiness) |
-| **Gefapixant** (P2X3 antagonist) | In COUGH-1 and COUGH-2 (*Lancet*, 2022) it modestly reduced cough frequency; it alters taste in many patients. The European Medicines Agency authorised it in 2023; availability in the UK and Spain should be checked locally |
+| **Gefapixant** (P2X3 antagonist) | In COUGH-1 and COUGH-2 (*Lancet*, 2022) it modestly reduced cough frequency; it alters taste in many patients. It was authorised in the European Union in September 2023, following a positive opinion from the European Medicines Agency; availability in the UK and Spain should be checked locally |
 | **Over-the-counter cough medicines** (dextromethorphan, linctuses) | Little evidence in chronic cough; they do not treat the cause (see [medicines for cough and sore throat](../../farmacos/farmacos-para-la-tos-y-la-garganta-que-funciona/)) |
 
 None of these treatments should be taken without medical advice and follow-up; doses are set by the clinician according to the product information.
@@ -161,9 +161,9 @@ None of these treatments should be taken without medical advice and follow-up; d
 9. McGarvey LP, Birring SS, Morice AH, et al. Efficacy and safety of gefapixant, a P2X3 receptor antagonist, in refractory chronic cough and unexplained chronic cough (COUGH-1 and COUGH-2). *Lancet*. 2022;399(10328):909-23.
 10. European Medicines Agency. [Lyfnua (gefapixant): EPAR](https://www.ema.europa.eu/en/medicines/human/EPAR/lyfnua). 2023.
 11. Payne SC, et al. Clinical practice guideline: adult sinusitis update. *Otolaryngol Head Neck Surg*. 2025;173(Suppl 1):S1-S56.
-12. Lechien JR, et al. Dubai definition and diagnostic criteria of laryngopharyngeal reflux: the IFOS consensus. *Laryngoscope*. 2024.
+12. Lechien JR, Vaezi MF, Chan WW, et al. The Dubai definition and diagnostic criteria of laryngopharyngeal reflux: the IFOS consensus. *Laryngoscope*. 2024;134(4):1614-24. doi:10.1002/lary.31134.
 13. Chang AB, Oppenheimer JJ, Weinberger MM, et al. Management of children with chronic wet cough and protracted bacterial bronchitis: CHEST guideline and expert panel report. *Chest*. 2017;151(4):884-90.
-14. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12).
+14. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). 2015 (last updated May 2025).
 15. National Institute for Health and Care Excellence. [Clinical Knowledge Summaries: Cough](https://cks.nice.org.uk/topics/cough/).
 
 *Sources reviewed in December 2026.*

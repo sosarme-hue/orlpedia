@@ -84,7 +84,7 @@ These are splints worn on both dental arches at night that **bring the lower jaw
 
 - Troublesome **simple snoring**, once apnoea has been excluded (AASM, Ramar and colleagues, 2015).
 - **Mild or moderate OSA**, especially without significant obesity and with apnoeas that worsen when lying on the back.
-- **OSA of any severity in people who cannot tolerate CPAP** or prefer an alternative (AASM 2015; NICE NG202 recommends offering them in mild OSA with symptoms and considering them in moderate or severe OSA when CPAP is not tolerated).
+- **OSA of any severity in people who cannot tolerate CPAP** or prefer an alternative (AASM 2015; NICE NG202 advises considering a customised or semi-customised splint in people aged 18 and over with good dental and periodontal health when CPAP is not tolerated or is declined).
 
 Requirements: enough **healthy teeth** in both arches to hold the splint, healthy gums, a temporomandibular joint without major problems and the ability to move the jaw forward.
 

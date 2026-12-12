@@ -25,7 +25,7 @@ La idea de iluminar la laringe con destellos se ensayó desde finales del siglo 
 
 ## Para qué sirve
 
-La guía de **ronquera de la AAO-HNS** (Stachler y colaboradores, 2018) recomienda la estroboscopia, o derivar a quien la haga, cuando la disfonía **no se explica** con la laringoscopia convencional o cuando los síntomas son **desproporcionados** respecto a lo que se ve. Sus indicaciones principales son:
+La guía de **ronquera de la AAO-HNS** (Stachler y colaboradores, 2018) recomienda visualizar la laringe cuando la disfonía no se resuelve o no mejora en **4 semanas**, o antes si se sospecha una causa grave. La estroboscopia se reserva sobre todo para cuando la disfonía **no se explica** con la laringoscopia convencional o los síntomas son **desproporcionados** respecto a lo que se ve, y forma parte del protocolo de exploración instrumental de la voz propuesto por la ASHA (Patel y colaboradores, 2018). Sus indicaciones principales son:
 
 | Indicación | Qué aporta |
 |---|---|

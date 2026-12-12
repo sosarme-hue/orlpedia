@@ -136,7 +136,7 @@ El médico y la enfermera de familia detectan los signos de disfagia (tos o atra
 5. Steele CM, Peladeau-Pigeon M, Barbon CAE, et al. Reference values for healthy swallowing across the range from thin to extremely thick liquids. *J Speech Lang Hear Res*. 2019;62(5):1338-1363.
 6. Hutcheson KA, Barrow MP, Barringer DA, et al. Dynamic Imaging Grade of Swallowing Toxicity (DIGEST): scale development and validation. *Cancer*. 2017;123(1):62-70.
 7. Dziewas R, Michou E, Trapl-Grundschober M, et al. European Stroke Organisation and European Society for Swallowing Disorders guideline for the diagnosis and treatment of post-stroke dysphagia. *Eur Stroke J*. 2021;6(3):LXXXIX-CXV.
-8. Labeit B, Michou E, Trapl-Grundschober M, et al. Dysphagia after stroke: research advances in treatment interventions. *Lancet Neurol*. 2024;23(4):418-428.
+8. Labeit B, Michou E, Trapl-Grundschober M, et al. Dysphagia after stroke: research advances in treatment interventions. *Lancet Neurol*. 2024;23(4):418-428. doi:10.1016/S1474-4422(24)00053-X.
 9. National Institute for Health and Care Excellence. [Stroke rehabilitation in adults (NG236)](https://www.nice.org.uk/guidance/ng236). 2023.
 10. Giraldo-Cadavid LF, Leal-Leaño LR, Leon-Basantes GA, et al. Accuracy of endoscopic and videofluoroscopic evaluations of swallowing for oropharyngeal dysphagia. *Laryngoscope*. 2017;127(9):2002-2010.
 11. Cichero JAY, Lam P, Steele CM, et al. Development of international terminology and definitions for texture-modified foods and thickened fluids used in dysphagia management: the IDDSI framework. *Dysphagia*. 2017;32(2):293-314.

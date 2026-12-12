@@ -39,7 +39,7 @@ Los trabajos de laboratorio del grupo de **Susan Shore** (Universidad de Míchig
 
 ### TENT-A1 (Conlon y colaboradores, *Science Translational Medicine*, 2020)
 
-Ensayo abierto con **326 adultos** con acúfeno crónico moderado o grave, asignados al azar a **tres variantes** de los parámetros de estimulación (sin grupo placebo). Tras **12 semanas** de uso, la puntuación en el cuestionario *Tinnitus Handicap Inventory* (THI) bajó de media alrededor de **14 puntos**, por encima de los 7 puntos que se consideran clínicamente relevantes, y una amplia mayoría de quienes lo usaron según lo indicado declaró alguna mejoría. El beneficio se mantenía en gran parte a los **12 meses**. Los efectos adversos fueron leves (molestias en la lengua, cefalea, empeoramiento transitorio del acúfeno) y poco frecuentes.
+Ensayo abierto con **326 adultos** con acúfeno crónico moderado o grave, asignados al azar a **tres variantes** de los parámetros de estimulación (sin grupo placebo). Tras **12 semanas** de uso, la puntuación en el cuestionario *Tinnitus Handicap Inventory* (THI) bajó de media unos **14-15 puntos** (14,6 según la empresa), por encima de los 7 puntos que se consideran clínicamente relevantes, y el 86 % de quienes lo usaron según lo indicado declaró alguna mejoría. El beneficio se mantenía en gran parte a los **12 meses**. Los efectos adversos fueron leves (molestias en la lengua, cefalea, empeoramiento transitorio del acúfeno) y poco frecuentes.
 
 ### TENT-A2 (Conlon y colaboradores, *Scientific Reports*, 2022)
 

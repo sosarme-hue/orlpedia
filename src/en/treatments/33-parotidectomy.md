@@ -146,9 +146,9 @@ In the GP or practice nurse's consultation, a lump in the parotid region is asse
 3. Quer M, Guntinas-Lichius O, Marchal F, et al. Classification of parotidectomies: a proposal of the European Salivary Gland Society. *Eur Arch Otorhinolaryngol*. 2016;273:3307-12.
 4. Faquin WC, Rossi ED, et al. (eds.). *The Milan System for Reporting Salivary Gland Cytopathology*. 2nd ed. Springer; 2023.
 5. Sood S, McGurk M, Vaz F. Management of salivary gland tumours: United Kingdom National Multidisciplinary Guidelines. *J Laryngol Otol*. 2016;130(S2):S142-9.
-6. Mantsopoulos K, Koch M, Klintworth N, Zenk J, Iro H. Evolution and changing trends in surgery for benign parotid tumors. *Laryngoscope*. 2015;125:122-7.
-7. Jin H, Kim BY, Kim H, et al. Incidence of postoperative facial weakness in parotid tumor surgery: a tumor subsite analysis of 794 parotidectomies. *BMC Surg*. 2019;19:199.
-8. Guntinas-Lichius O, Silver CE, Thielker J, et al. Management of the facial nerve in parotid cancer: preservation or resection and reconstruction. *Eur Arch Otorhinolaryngol*. 2018;275:2615-26.
+6. Mantsopoulos K, Koch M, Klintworth N, Zenk J, Iro H. Evolution and changing trends in surgery for benign parotid tumors. *Laryngoscope*. 2015;125:122-7. doi:10.1002/lary.24837
+7. Jin H, et al. Incidence of postoperative facial weakness in parotid tumor surgery: a tumor subsite analysis of 794 parotidectomies. *BMC Surg*. 2019;19:199. doi:10.1186/s12893-019-0666-6
+8. Guntinas-Lichius O, Silver CE, Thielker J, et al. Management of the facial nerve in parotid cancer: preservation or resection and reconstruction. *Eur Arch Otorhinolaryngol*. 2018;275:2615-26. doi:10.1007/s00405-018-5154-6
 9. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). Current update.
 10. National Comprehensive Cancer Network. [NCCN Clinical Practice Guidelines in Oncology: Head and Neck Cancers](https://www.nccn.org/guidelines). Current 2026 version.
 11. Flint PW, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Elsevier; 2021.

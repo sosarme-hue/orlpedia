@@ -126,8 +126,8 @@ La otoscopia es **muy segura**. Puede causar molestia si el conducto está infla
 4. Takata GS, Chan LS, Morphew T, et al. Evidence assessment of the accuracy of methods of diagnosing middle ear effusion in children with otitis media with effusion. *Pediatrics*. 2003;112(6):1379-1387.
 5. Rosenfeld RM, Tunkel DE, Schwartz SR, et al. Clinical Practice Guideline: Tympanostomy Tubes in Children (Update). *Otolaryngol Head Neck Surg*. 2022;166(1 Suppl):S1-S55.
 6. Tsai Do BS, Bush ML, Weinreich HM, et al. Clinical Practice Guideline: Age-Related Hearing Loss. *Otolaryngol Head Neck Surg*. 2024;170(S2):S1-S54.
-7. Habib AR, Kajbafzadeh M, Hasan Z, et al. Artificial intelligence to classify ear disease from otoscopy: a systematic review and meta-analysis. *Clin Otolaryngol*. 2022;47(3).
-8. Lundberg T, Biagio de Jager L, Swanepoel DW, Laurent C. Diagnostic accuracy of a general practitioner with video-otoscopy collected by a health care facilitator compared to traditional otoscopy. *Int J Pediatr Otorhinolaryngol*. 2017.
+7. Habib AR, Kajbafzadeh M, Hasan Z, et al. Artificial intelligence to classify ear disease from otoscopy: a systematic review and meta-analysis. *Clin Otolaryngol*. 2022;47(3):401-413. doi:10.1111/coa.13925.
+8. Lundberg T, Biagio de Jager L, Swanepoel DW, Laurent C. Diagnostic accuracy of a general practitioner with video-otoscopy collected by a health care facilitator compared to traditional otoscopy. *Int J Pediatr Otorhinolaryngol*. 2017;99:49-55. doi:10.1016/j.ijporl.2017.04.045.
 9. NICE. [Hearing loss in adults: assessment and management (NG98)](https://www.nice.org.uk/guidance/ng98). 2018.
 10. Organización Mundial de la Salud. [World report on hearing](https://www.who.int/publications/i/item/9789240020481). Ginebra: OMS; 2021.
 11. Watkinson JC, Clarke RW, eds. *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8.ª ed. CRC Press; 2018.

@@ -55,8 +55,8 @@ El control activo es importante: así se compara el efecto de **oír mejor** con
 
 ### Resultados
 
-- **Población completa:** a los 3 años, el declive cognitivo fue **prácticamente idéntico** en los dos grupos (diferencia de 0,002 desviaciones estándar por año, sin significación estadística). Es decir, en el conjunto del ensayo **no se demostró** que los audífonos frenaran el deterioro cognitivo.
-- **Subgrupo ARIC:** estas 238 personas eran algo mayores, con más factores de riesgo de demencia (hipertensión, diabetes, menos años de estudio, vivir solas) y peores puntuaciones cognitivas iniciales. En el grupo control su rendimiento cognitivo **caía bastante más deprisa** que en los voluntarios de la población general. En ellas, la intervención auditiva **redujo el declive cognitivo un 48 %** a los 3 años.
+- **Población completa:** a los 3 años, el declive cognitivo fue **prácticamente idéntico** en los dos grupos (−0,200 frente a −0,202 desviaciones estándar en 3 años, sin significación estadística). Es decir, en el conjunto del ensayo **no se demostró** que los audífonos frenaran el deterioro cognitivo.
+- **Subgrupo ARIC:** estas 238 personas eran algo mayores, con más factores de riesgo de demencia (hipertensión, diabetes, menos años de estudio, vivir solas) y peores puntuaciones cognitivas iniciales. En el grupo control su rendimiento cognitivo **caía bastante más deprisa** que en los voluntarios de la población general. En ellas, la intervención auditiva **redujo el declive cognitivo un 48 %** a los 3 años (−0,211 frente a −0,402 desviaciones estándar), en un análisis de sensibilidad preespecificado.
 - **Audición y comunicación:** la intervención mejoró claramente la **comunicación** percibida y redujo la discapacidad auditiva autodeclarada.
 - **Seguridad:** no hubo efectos adversos graves relacionados con la intervención.
 

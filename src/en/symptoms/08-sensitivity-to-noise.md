@@ -43,7 +43,7 @@ When this regulation goes wrong, everyday sounds are perceived badly. Experts di
 ## How common it is
 
 - A Swedish population study (Paulin and colleagues, *Noise & Health*, 2016) found that about **9%** of adults reported hyperacusis; figures vary widely depending on the definition used.
-- Among people with **tinnitus**, hyperacusis is much more common: some series describe it in about **one in three or four**.
+- Among people with **tinnitus**, hyperacusis is much more common than in the general population, although figures vary widely between series.
 - **Misophonia** is more common than was thought: in a representative UK sample (Vitoratou and colleagues, *PLoS One*, 2023), about **18%** of adults described significant misophonic symptoms.
 - Sound intolerance is particularly common in **autistic people**, in people with **migraine** and after **head injury**, and a 2025 systematic review (Rodrigues and Aazh) reports very variable rates of associated anxiety and depression.
 
@@ -134,7 +134,7 @@ They will ask which sounds bother you and what emotion they cause, since when, w
 | **Treating the cause** | Migraine, Ménière's, facial palsy, dehiscence | Symptomatic dehiscence can be operated on in selected cases |
 | **Medicines** | — | No medicines are approved for hyperacusis or misophonia; anxiety, depression or migraine are treated if present |
 
-The **AAO-HNS tinnitus guideline update** (2026) and **NICE guideline NG155** (2020) include hyperacusis as an associated problem that should be asked about and managed as part of tinnitus care (see [tinnitus guidelines](../../guias/guias-de-acufenos/)). In the UK, the charities RNID and Tinnitus UK offer information on hyperacusis and misophonia.
+The major societies have no clinical practice guidelines devoted to hyperacusis; in practice it is assessed and managed within audiological tinnitus care, which does have guidelines (the AAO-HNS guideline, updated in 2026, and **NICE NG155**; see [tinnitus guidelines](../../guias/guias-de-acufenos/)). In the UK, the charities RNID and Tinnitus UK offer information on hyperacusis and misophonia.
 
 ## What you can do in the meantime
 
@@ -158,8 +158,8 @@ The **AAO-HNS tinnitus guideline update** (2026) and **NICE guideline NG155** (2
 2. Paulin J, Andersson L, Nordin S. Characteristics of hyperacusis in the general population. *Noise Health*. 2016;18:178-84.
 3. Vitoratou S, Hayes C, Uglik-Marucha N, et al. Misophonia in the UK: prevalence and norms from the S-Five in a UK representative sample. *PLoS One*. 2023;18:e0282777.
 4. Jüris L, Andersson G, Larsen HC, Ekselius L. Cognitive behaviour therapy for hyperacusis: a randomized controlled trial. *Behav Res Ther*. 2014;54:11-9.
-5. Aazh H. Cognitive behavioural therapy (CBT) for managing tinnitus, hyperacusis, and misophonia: the 2025 Tonndorf lecture. *Brain Sci*. 2025.
-6. Rodrigues M, Aazh H. Psychiatric comorbidities in hyperacusis and misophonia: a systematic review. 2025.
+5. Aazh H. Cognitive behavioural therapy (CBT) for managing tinnitus, hyperacusis, and misophonia: the 2025 Tonndorf lecture. *Brain Sci*. 2025;15(5):526.
+6. Rodrigues ALM, Aazh H. Psychiatric comorbidities in hyperacusis and misophonia: a systematic review. *Audiol Res*. 2025;15(4):101.
 7. Tyler RS, Pienkowski M, Roncancio ER, et al. A review of hyperacusis and future directions: part I. Definitions and manifestations. *Am J Audiol*. 2014;23:402-19.
 8. National Institute for Health and Care Excellence. [Tinnitus: assessment and management (NG155)](https://www.nice.org.uk/guidance/ng155). 2020.
 9. Tunkel DE, et al. Clinical practice guideline: tinnitus. *Otolaryngol Head Neck Surg*. 2014;151(2 Suppl):S1-40 (and AAO-HNSF update, 2026).

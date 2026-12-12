@@ -184,8 +184,9 @@ The GP takes the history (duration, recent infections, smoking and alcohol, oral
 3. Durante C, Hegedüs L, Czarniecka A, et al. 2023 European Thyroid Association clinical practice guidelines for thyroid nodule management. *Eur Thyroid J*. 2023;12(5):e230067.
 4. Russ G, Bonnema SJ, Erdogan MF, Durante C, Ngu R, Leenhardt L. European Thyroid Association guidelines for ultrasound malignancy risk stratification of thyroid nodules in adults: the EU-TIRADS. *Eur Thyroid J*. 2017;6(5):225-237.
 5. Tessler FN, Middleton WD, Grant EG, et al. ACR Thyroid Imaging, Reporting and Data System (TI-RADS): white paper of the ACR TI-RADS Committee. *J Am Coll Radiol*. 2017;14(5):587-595.
-6. Rossi ED, Faquin WC, et al. (eds.). *The Milan System for Reporting Salivary Gland Cytopathology*. 2nd ed. Cham: Springer; 2023.
+6. Faquin WC, Rossi ED, Baloch Z, et al. (eds.). *The Milan System for Reporting Salivary Gland Cytopathology*. 2nd ed. Cham: Springer; 2023.
 7. Schmidt RL, Hall BJ, Wilson AR, Layfield LJ. A systematic review and meta-analysis of the diagnostic accuracy of fine-needle aspiration cytology for parotid gland lesions. *Am J Clin Pathol*. 2011;136(1):45-59.
 8. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). 2015, with later updates.
 9. National Institute for Health and Care Excellence. [Cancer of the upper aerodigestive tract: assessment and management in people aged 16 and over (NG36)](https://www.nice.org.uk/guidance/ng36).
 10. Flint PW, Haughey BH, Lund VJ, et al. (eds.). *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Philadelphia: Elsevier; 2021.
+11. Rossi ED, et al. Second edition of the Milan System for Reporting Salivary Gland Cytopathology: refining the role of salivary gland FNA. *Cytopathology*. 2024;35(2):188-198. doi:10.1111/cyt.13331.

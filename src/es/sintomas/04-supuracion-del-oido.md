@@ -25,7 +25,7 @@ Desde la anatomía del oído se entiende de dónde puede venir:
 - **Del oído medio**: el moco o el pus pasa al conducto a través de una [perforación timpánica](../../enfermedades/perforacion-timpanica/) o de un tubo de ventilación. La mucosa del oído medio produce moco, por eso la secreción suele ser **mucoide o mucopurulenta** y filante.
 - **De más allá**: rara vez sale **líquido cefalorraquídeo** por una fractura del hueso temporal o una malformación.
 
-La **otitis media crónica supurativa** es una causa importante de pérdida de audición evitable en el mundo: la Organización Mundial de la Salud estimó en 2004 entre 65 y 330 millones de personas con oídos que supuran, sobre todo en países de ingresos bajos, y más de la mitad con pérdida de audición relevante. En los países como España, la causa más frecuente de consulta por otorrea es la otitis externa, con un pico en verano.
+La **otitis media crónica supurativa** es una causa importante de pérdida de audición evitable en el mundo: la Organización Mundial de la Salud estimó en 2004 entre 65 y 330 millones de personas con oídos que supuran, sobre todo en países de ingresos bajos, de los que alrededor del 60 % tienen una pérdida de audición relevante. En los países como España, la causa más frecuente de consulta por otorrea es la otitis externa, con un pico en verano.
 
 ### Cómo describirlo en consulta
 

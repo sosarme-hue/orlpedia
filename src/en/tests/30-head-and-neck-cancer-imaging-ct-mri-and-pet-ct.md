@@ -47,7 +47,7 @@ Ultrasound and needle sampling are covered in [neck ultrasound and fine-needle a
 
 ## Staging: T, N and M
 
-The AJCC and UICC **TNM** system (8th edition, in force since 2017-2018) combines examination, endoscopy, biopsy and imaging:
+The AJCC and UICC **TNM** system (8th edition, in force since 2017-2018; for the **nasopharynx** the 9th version, published in 2024 and applied from January 2025, now applies: it regroups non-metastatic disease into stages I-III and adds advanced radiological extranodal extension as an N3 criterion) combines examination, endoscopy, biopsy and imaging:
 
 - **T (tumour):** size and structures invaded. In the oral cavity, **depth of invasion** (DOI) was added; it is estimated with MRI or ultrasound before surgery and measured on the surgical specimen.
 - **N (nodes):** number, size, side and **extranodal extension** (tumour breaching the node capsule). Suspicious features include **central necrosis**, a rounded shape, loss of the fatty hilum, a short axis over about 10 mm (11 mm in the jugulodigastric region) or ill-defined margins. In the 8th edition, clinical extranodal extension requires examination findings; imaging alone is not enough.
@@ -58,7 +58,7 @@ PET-CT and chest CT also look for a synchronous **second primary tumour** (lung,
 
 ## Cancer of unknown primary
 
-When a person presents with a [lump in the neck](../../sintomas/bulto-en-el-cuello/) and needle sampling shows metastatic squamous cell carcinoma with no visible primary, this is [head and neck cancer of unknown primary](../../enfermedades/cancer-de-cabeza-y-cuello-de-origen-desconocido/). **PET-CT should be done before targeted biopsies, panendoscopy or diagnostic tonsillectomy**, because the inflammation they cause produces false positives. In the meta-analysis by Rusthoven and colleagues (2004), PET located the primary in around **a quarter** of cases where examination and CT or MRI had not found it. NICE guideline NG36 recommends offering PET-CT in this setting.
+When a person presents with a [lump in the neck](../../sintomas/bulto-en-el-cuello/) and needle sampling shows metastatic squamous cell carcinoma with no visible primary, this is [head and neck cancer of unknown primary](../../enfermedades/cancer-de-cabeza-y-cuello-de-origen-desconocido/). **PET-CT should be done before targeted biopsies, panendoscopy or diagnostic tonsillectomy**, because the inflammation they cause produces false positives. In the meta-analysis by Rusthoven and colleagues (2004), PET located the primary in around **a quarter** of cases where examination and CT or MRI had not found it. NICE guideline NG36 recommends considering PET-CT as the first investigation to find the primary in this setting.
 
 ## After treatment: PET-CT at 12 weeks
 
@@ -154,8 +154,9 @@ GPs do not request staging PET-CT or MRI, but they do **suspect cancer** and ref
 7. Machiels JP, René Leemans C, Golusinski W, et al. Squamous cell carcinoma of the oral cavity, larynx, oropharynx and hypopharynx: EHNS-ESMO-ESTRO Clinical Practice Guidelines for diagnosis, treatment and follow-up. *Ann Oncol*. 2020;31(11):1462-1475.
 8. Bossi P, Chan AT, Licitra L, et al. Nasopharyngeal carcinoma: ESMO-EURACAN Clinical Practice Guidelines for diagnosis, treatment and follow-up. *Ann Oncol*. 2021;32(4):452-465.
 9. National Comprehensive Cancer Network. [NCCN Clinical Practice Guidelines in Oncology: Head and Neck Cancers](https://www.nccn.org/guidelines/category_1). Current version, 2026.
-10. National Institute for Health and Care Excellence. [Cancer of the upper aerodigestive tract: assessment and management in people aged 16 and over (NG36)](https://www.nice.org.uk/guidance/ng36). 2016.
+10. National Institute for Health and Care Excellence. [Cancer of the upper aerodigestive tract: assessment and management in people aged 16 and over (NG36)](https://www.nice.org.uk/guidance/ng36). 2016 (updated 2018).
 11. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). 2015, with later updates.
 12. Boellaard R, Delgado-Bolton R, Oyen WJ, et al. FDG PET/CT: EANM procedure guidelines for tumour imaging: version 2.0. *Eur J Nucl Med Mol Imaging*. 2015;42(2):328-354.
 13. Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. *CA Cancer J Clin*. 2024;74(3):229-263.
 14. Lydiatt WM, Patel SG, O'Sullivan B, et al. Head and neck cancers—major changes in the American Joint Committee on Cancer eighth edition cancer staging manual. *CA Cancer J Clin*. 2017;67(2):122-137.
+15. Ninth version of the AJCC and UICC nasopharyngeal cancer TNM staging classification. *JAMA Oncol*. 2024. doi:10.1001/jamaoncol.2024.4354.

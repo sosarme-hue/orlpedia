@@ -25,7 +25,7 @@ The idea of lighting the larynx with flashes was tried from the late nineteenth 
 
 ## What it is used for
 
-The **AAO-HNS hoarseness guideline** (Stachler and colleagues, 2018) recommends stroboscopy, or referral to someone who performs it, when dysphonia is **not explained** by conventional laryngoscopy or when symptoms are **out of proportion** to what is seen. Its main indications are:
+The **AAO-HNS hoarseness guideline** (Stachler and colleagues, 2018) recommends visualising the larynx when dysphonia fails to resolve or improve within **4 weeks**, or sooner if a serious underlying cause is suspected. Stroboscopy is mainly reserved for when dysphonia is **not explained** by conventional laryngoscopy or symptoms are **out of proportion** to what is seen, and it is part of the instrumental voice assessment protocol proposed by ASHA (Patel and colleagues, 2018). Its main indications are:
 
 | Indication | What it adds |
 |---|---|

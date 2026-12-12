@@ -41,9 +41,9 @@ En un paciente de 50 años que se va a curar, estas secuelas pesan durante 30 a�
 | Estrategia | Ensayos principales | Resultado |
 |---|---|---|
 | **Cetuximab en lugar de cisplatino** | RTOG 1016 (EE. UU.), De-ESCALaTE (Reino Unido, Irlanda, Países Bajos), TROG 12.01 (Australia) | **Negativo**: peor control del tumor, sin menos toxicidad |
-| **Menos dosis de radioterapia** (60 Gy) con o sin quimioterapia | NRG-HN002; NRG-HN005 (fase II/III) | 60 Gy + cisplatino con control alto en fase II; resultados de fase III pendientes de incorporación a las guías |
+| **Menos dosis de radioterapia** (60 Gy) con o sin quimioterapia | NRG-HN002; NRG-HN005 (fase II/III) | 60 Gy + cisplatino con control alto en la fase II de HN002, pero en NRG-HN005 (2024) ninguno de los brazos de dosis reducida fue no inferior al estándar |
 | **Quimioterapia de inducción y radioterapia reducida en quien responde** | ECOG 1308, OPTIMA, Quarterback | Prometedor en fase II; falta fase III |
-| **Cirugía transoral y radioterapia adyuvante reducida** | ECOG 3311, PATHOS | Control alto con 50 Gy en riesgo intermedio (ECOG 3311); PATHOS en análisis |
+| **Cirugía transoral y radioterapia adyuvante reducida** | ECOG 3311, PATHOS | Control alto con 50 Gy en riesgo intermedio (ECOG 3311); PATHOS cerró el reclutamiento en 2024 y sus resultados están pendientes |
 | **Cirugía transoral frente a radioterapia** | ORATOR, ORATOR2 | Deglución algo mejor con radioterapia; sin superioridad de la cirugía |
 | **Inmunoterapia en lugar de cisplatino o añadida** | NRG-HN005 (brazo con nivolumab); KEYNOTE-412, JAVELIN H&N 100 (añadida a la quimiorradioterapia) | Añadirla no mejoró los resultados; sustituir el cisplatino no ha demostrado ventaja |
 | **Radioterapia guiada por biomarcadores** | 30ROC (hipoxia por PET), ADN del VPH en sangre | Exploratorio |
@@ -61,7 +61,7 @@ La lección fue importante: **«menos tóxico» no equivale a «igual de eficaz�
 ### Menos radioterapia
 
 - **NRG-HN002** (Yom y colaboradores, *Journal of Clinical Oncology*, 2021): pacientes p16 positivos, fumadores de **10 paquetes-año o menos**, tumores no muy avanzados. Con **60 Gy más cisplatino semanal**, la supervivencia libre de progresión a 2 años fue del **90,5 %**, y alcanzó el objetivo del ensayo; con **60 Gy solos** no lo alcanzó. La calidad de vida y la deglución fueron buenas.
-- **NRG-HN005**, ensayo de fase II/III, compara 70 Gy con cisplatino (estándar) frente a 60 Gy con cisplatino y 60 Gy con nivolumab. Es el ensayo llamado a decidir si la dosis reducida puede convertirse en estándar; hasta que sus resultados completos se publiquen y se incorporen a las guías, la dosis reducida sigue siendo una opción **de ensayo**.
+- **NRG-HN005** (Yom y colaboradores, presentado en el congreso ASTRO de 2024), ensayo de fase II/III en unos 380 pacientes de bajo riesgo, comparó 70 Gy con cisplatino (estándar) frente a 60 Gy con cisplatino y 60 Gy con nivolumab. La supervivencia libre de progresión a 2 años fue del **98,1 %** con el estándar, frente al **88,6 %** con 60 Gy y cisplatino y al **90,3 %** con 60 Gy y nivolumab: **ninguno de los brazos desintensificados alcanzó la no inferioridad** y el ensayo se cerró sin pasar a la fase III. Por ello, la dosis reducida sigue siendo una opción **solo de ensayo**, y 70 Gy con cisplatino, el estándar.
 - **ECOG 1308** (Marur y colaboradores, *Journal of Clinical Oncology*, 2017): quimioterapia de inducción y, en quienes respondían por completo, **54 Gy** con cetuximab. Buen control en pacientes con tumores pequeños y poco consumo de tabaco, y mejor deglución.
 
 ### Cirugía transoral y radioterapia adyuvante más baja
@@ -69,14 +69,14 @@ La lección fue importante: **«menos tóxico» no equivale a «igual de eficaz�
 La [cirugía transoral robótica o con láser](../../tratamientos/cirugia-transoral-robotica-y-laser/) permite extirpar tumores de amígdala y base de lengua **por la boca**, sin abrir la mandíbula, junto con un [vaciamiento cervical](../../tratamientos/vaciamiento-cervical/). Con la pieza extirpada, el patólogo define el riesgo y se puede ajustar la radioterapia posterior.
 
 - **ECOG 3311** (Ferris y colaboradores, *Journal of Clinical Oncology*, 2022): 495 pacientes registrados con cáncer de orofaringe p16 positivo resecable. En el grupo de **riesgo intermedio**, la radioterapia adyuvante de **50 Gy** dio una supervivencia libre de progresión a 2 años del **94,9 %**, frente al **96,0 %** con 60 Gy, con buena calidad de vida y deglución.
-- **PATHOS** (Reino Unido): aleatoriza a los pacientes operados por vía transoral a radioterapia adyuvante reducida (50 Gy frente a 60 Gy) en riesgo intermedio, y a radioterapia con o sin cisplatino en alto riesgo, con la **deglución** como objetivo principal. Sus resultados son esperados para orientar la práctica europea.
+- **PATHOS** (Reino Unido): aleatoriza a los pacientes operados por vía transoral a radioterapia adyuvante reducida (50 Gy frente a 60 Gy) en riesgo intermedio, y a radioterapia con o sin cisplatino en alto riesgo, con la **deglución** como objetivo principal. Cerró el reclutamiento en octubre de 2024 con 1.349 pacientes registrados; a fecha de redacción sus resultados están pendientes.
 - **ORATOR** (Nichols y colaboradores, *Lancet Oncology*, 2019): 68 pacientes aleatorizados a radioterapia o a cirugía transoral con vaciamiento. Al año, la deglución medida con el cuestionario MDADI fue **algo mejor con radioterapia** (86,9 frente a 80,1 puntos), aunque la diferencia no alcanzó el umbral de relevancia clínica. **ORATOR2** (Palma y colaboradores, *JAMA Oncology*, 2022), que comparaba estrategias ya desintensificadas, se cerró antes de tiempo por dos muertes relacionadas con el tratamiento en el grupo quirúrgico.
 
 Conclusión: la cirugía transoral es una **buena opción** en tumores pequeños y bien seleccionados, sobre todo si evita la quimioterapia, pero **no ha demostrado ser mejor** que la radioterapia para la deglución.
 
 ### Inmunoterapia
 
-Añadir **inmunoterapia** a la quimiorradioterapia no ha mejorado los resultados en los tumores localmente avanzados (ensayos **JAVELIN Head and Neck 100**, *Lancet Oncology*, 2021, y **KEYNOTE-412**, *Lancet Oncology*, 2024). En la enfermedad recurrente o metastásica, en cambio, el pembrolizumab es estándar desde **KEYNOTE-048** (*Lancet*, 2019), y en 2025 la FDA aprobó pembrolizumab perioperatorio en tumores de cabeza y cuello resecables localmente avanzados tras el ensayo **KEYNOTE-689** (*NEJM*, 2025). Más detalles en [inmunoterapia en el cáncer de cabeza y cuello](../inmunoterapia-en-el-cancer-de-cabeza-y-cuello/).
+Añadir **inmunoterapia** a la quimiorradioterapia no ha mejorado los resultados en los tumores localmente avanzados (ensayos **JAVELIN Head and Neck 100**, *Lancet Oncology*, 2021, y **KEYNOTE-412**, *Lancet Oncology*, 2024). En la enfermedad recurrente o metastásica, en cambio, el pembrolizumab es estándar desde **KEYNOTE-048** (*Lancet*, 2019), y en 2025 la FDA (junio) y la Comisión Europea (octubre, con CPS ≥1) aprobaron pembrolizumab perioperatorio en tumores de cabeza y cuello resecables localmente avanzados tras el ensayo **KEYNOTE-689** (*NEJM*, 2025). Más detalles en [inmunoterapia en el cáncer de cabeza y cuello](../inmunoterapia-en-el-cancer-de-cabeza-y-cuello/).
 
 ### Biomarcadores: el ADN del VPH en sangre
 
@@ -136,6 +136,7 @@ El médico de familia no trata este cáncer, pero puede **adelantar el diagnóst
 10. Machiels JP, René Leemans C, Golusinski W, et al. Squamous cell carcinoma of the oral cavity, larynx, oropharynx and hypopharynx: EHNS-ESMO-ESTRO Clinical Practice Guidelines. *Ann Oncol*. 2020;31(11):1462-1475.
 11. National Comprehensive Cancer Network (NCCN). *Clinical Practice Guidelines in Oncology: Head and Neck Cancers*. Versión vigente (2025-2026). nccn.org
 12. Machiels JP, Tao Y, Licitra L, et al. Pembrolizumab plus concurrent chemoradiotherapy versus placebo plus concurrent chemoradiotherapy in patients with locally advanced squamous cell carcinoma of the head and neck (KEYNOTE-412). *Lancet Oncol*. 2024;25(5):572-587.
-13. Uppaluri R, Haddad RI, Tao Y, et al. Neoadjuvant and adjuvant pembrolizumab in locally advanced head and neck cancer (KEYNOTE-689). *N Engl J Med*. 2025.
+13. Uppaluri R, Haddad RI, Tao Y, et al. Neoadjuvant and adjuvant pembrolizumab in locally advanced head and neck cancer (KEYNOTE-689). *N Engl J Med*. 2025;393(1):37-50. doi:10.1056/NEJMoa2415434.
 14. Chera BS, Kumar S, Shen C, et al. Plasma circulating tumor HPV DNA for the surveillance of cancer recurrence in HPV-associated oropharyngeal cancer. *J Clin Oncol*. 2020;38(10):1050-1058.
 15. Amin MB, et al (eds). *AJCC Cancer Staging Manual*. 8.ª ed. Nueva York: Springer; 2017.
+16. Yom SS, et al. NRG-HN005: reduced-dose radiation therapy with cisplatin or nivolumab for p16-positive oropharyngeal cancer. Presentación en el congreso anual de ASTRO 2024 (*Int J Radiat Oncol Biol Phys*, 2024).

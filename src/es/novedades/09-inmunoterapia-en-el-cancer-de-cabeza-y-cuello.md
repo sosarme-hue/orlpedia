@@ -12,7 +12,7 @@ rel: tratamientos/quimioterapia-e-inmunoterapia-en-cabeza-y-cuello, enfermedades
 
 - **Qué es:** Fármacos llamados **inhibidores de puntos de control inmunitario** (sobre todo anti-PD-1: **pembrolizumab** y **nivolumab**) que liberan los «frenos» de los linfocitos T para que reconozcan y ataquen el carcinoma epidermoide de cabeza y cuello.
 - **Qué ha demostrado:** En la enfermedad **recurrente o metastásica** alargan la supervivencia frente a la quimioterapia clásica: en el ensayo **KEYNOTE-048** (*Lancet*, 2019), pembrolizumab solo redujo el riesgo de muerte un 39 % en tumores con PD-L1 alto (CPS ≥20). En 2025, el ensayo **KEYNOTE-689** (*NEJM*) mostró beneficio al darlo **antes y después de la cirugía**.
-- **Estado actual:** Pembrolizumab es tratamiento de primera línea estándar en la enfermedad recurrente o metastásica con PD-L1 positivo (FDA, junio de 2019; Unión Europea, noviembre de 2019); nivolumab, en segunda línea tras platino. La FDA aprobó pembrolizumab perioperatorio en junio de 2025.
+- **Estado actual:** Pembrolizumab es tratamiento de primera línea estándar en la enfermedad recurrente o metastásica con PD-L1 positivo (FDA, junio de 2019; Unión Europea, noviembre de 2019); nivolumab, en segunda línea tras platino. Pembrolizumab perioperatorio está aprobado en tumores resecables con CPS ≥1 por la FDA (junio de 2025) y por la Comisión Europea (octubre de 2025).
 - **Qué falta por saber:** Por qué solo responde una minoría (en torno a un 15-20 % en monoterapia), cómo combinarla con radioterapia (varios ensayos han fracasado) y qué biomarcadores predicen mejor la respuesta.
 
 ## Qué es y por qué funciona
@@ -61,9 +61,9 @@ Dos matices importantes: la **tasa de respuesta** con pembrolizumab solo fue alg
 
 La gran pregunta actual es si la inmunoterapia, dada **cuando el sistema inmunitario aún está intacto y el tumor no se ha extirpado**, puede aumentar las curaciones.
 
-- **KEYNOTE-689** (Uppaluri y colaboradores, *New England Journal of Medicine*, 2025): 714 pacientes con carcinoma epidermoide resecable localmente avanzado (estadios III-IVA) de cavidad oral, laringe, hipofaringe u orofaringe VPH negativo. Recibieron **dos ciclos de pembrolizumab antes de la cirugía** y luego pembrolizumab junto con la radioterapia (con o sin cisplatino) y como mantenimiento, frente al tratamiento estándar. La **supervivencia libre de eventos** mejoró de forma significativa (HR en torno a 0,66 en CPS ≥10 y 0,73 en toda la población), sin retrasar ni impedir la cirugía en la gran mayoría. La supervivencia global aún no era madura en el primer análisis.
-- **NIVOPOSTOP** (grupo francés GORTEC, presentado en el congreso ASCO de 2025): añadir **nivolumab** a la quimiorradioterapia **posoperatoria** en pacientes de alto riesgo mejoró la supervivencia libre de enfermedad (HR en torno a 0,76).
-- La FDA aprobó pembrolizumab perioperatorio para tumores resecables con **CPS ≥1** en **junio de 2025**; la situación en Europa y en España debe comprobarse en la EMA y en [CIMA](https://cima.aemps.es).
+- **KEYNOTE-689** (Uppaluri y colaboradores, *New England Journal of Medicine*, 2025): 714 pacientes con carcinoma epidermoide resecable localmente avanzado (estadios III-IVA) de cavidad oral, laringe, hipofaringe u orofaringe VPH negativo. Recibieron **dos ciclos de pembrolizumab antes de la cirugía** y luego pembrolizumab junto con la radioterapia (con o sin cisplatino) y como mantenimiento, frente al tratamiento estándar. La **supervivencia libre de eventos** mejoró de forma significativa (HR 0,66 en CPS ≥10, 0,70 en CPS ≥1 y 0,73 en toda la población; mediana de unos 52 frente a 30 meses en toda la población), sin retrasar ni impedir la cirugía en la gran mayoría. La supervivencia global aún no era madura en el primer análisis.
+- **NIVOPOSTOP** (grupo francés GORTEC, presentado en el congreso ASCO de 2025): añadir **nivolumab** a la quimiorradioterapia **posoperatoria** en pacientes de alto riesgo mejoró la supervivencia libre de enfermedad (HR 0,76; 63,1 % frente a 52,5 % a 3 años), a costa de más toxicidad grave; a fecha de redacción no se ha publicado el artículo completo, por lo que aún no ha cambiado las guías.
+- La FDA aprobó pembrolizumab perioperatorio para tumores resecables con **CPS ≥1** en **junio de 2025**, y la Comisión Europea, con la misma condición, el **29 de octubre de 2025**; su uso en el sistema público español depende de la financiación (consúltese [CIMA](https://cima.aemps.es)).
 
 ### Los fracasos: inmunoterapia con radioterapia definitiva
 
@@ -101,8 +101,8 @@ En **atención primaria** conviene registrar el tratamiento en la historia, vigi
 
 ## Estado actual
 
-- **Unión Europea**: pembrolizumab, solo o con platino y 5-fluorouracilo, en primera línea del carcinoma epidermoide de cabeza y cuello recurrente o metastásico con **CPS ≥1** (noviembre de 2019); nivolumab en segunda línea tras platino con progresión (2017); toripalimab en el cáncer de nasofaringe (2024).
-- **Estados Unidos (FDA)**: además, pembrolizumab neoadyuvante y adyuvante en tumores resecables con CPS ≥1 (junio de 2025).
+- **Unión Europea**: pembrolizumab, solo o con platino y 5-fluorouracilo, en primera línea del carcinoma epidermoide de cabeza y cuello recurrente o metastásico con **CPS ≥1** (noviembre de 2019); nivolumab en segunda línea tras platino con progresión (2017); toripalimab en el cáncer de nasofaringe (2024); pembrolizumab neoadyuvante y adyuvante en tumores resecables con CPS ≥1 (octubre de 2025).
+- **Estados Unidos (FDA)**: pembrolizumab neoadyuvante y adyuvante en tumores resecables con CPS ≥1 (junio de 2025).
 - **España**: las indicaciones europeas son válidas, pero su uso en el sistema público depende de la **financiación** y del informe de posicionamiento terapéutico de la AEMPS; se prescriben y administran en los servicios de oncología médica de los hospitales. Consulta la situación de cada indicación en CIMA y BIFIMED. La decisión se toma en un **comité multidisciplinar** de tumores de cabeza y cuello, junto con el otorrinolaringólogo y el oncólogo radioterápico.
 
 ## Límites
@@ -127,8 +127,8 @@ Para el contexto clínico de estos tumores, ver [cáncer de laringe](../../enfer
 1. Ferris RL, Blumenschein G Jr, Fayette J, et al. Nivolumab for recurrent squamous-cell carcinoma of the head and neck (CheckMate 141). *N Engl J Med*. 2016;375:1856-1867.
 2. Cohen EEW, Soulières D, Le Tourneau C, et al. Pembrolizumab versus methotrexate, docetaxel, or cetuximab for recurrent or metastatic head-and-neck squamous cell carcinoma (KEYNOTE-040). *Lancet*. 2019;393:156-167.
 3. Burtness B, Harrington KJ, Greil R, et al. Pembrolizumab alone or with chemotherapy versus cetuximab with chemotherapy for recurrent or metastatic squamous cell carcinoma of the head and neck (KEYNOTE-048). *Lancet*. 2019;394:1915-1928.
-4. Uppaluri R, Haddad RI, Tao Y, et al. Neoadjuvant and adjuvant pembrolizumab in locally advanced head and neck cancer (KEYNOTE-689). *N Engl J Med*. 2025.
-5. Machiels JP, Tao Y, Licitra L, et al. Pembrolizumab plus concurrent chemoradiotherapy versus placebo plus concurrent chemoradiotherapy in patients with locally advanced squamous cell carcinoma of the head and neck (KEYNOTE-412). *Lancet Oncol*. 2024.
+4. Uppaluri R, Haddad RI, Tao Y, et al. Neoadjuvant and adjuvant pembrolizumab in locally advanced head and neck cancer (KEYNOTE-689). *N Engl J Med*. 2025;393(1):37-50. doi:10.1056/NEJMoa2415434.
+5. Machiels JP, Tao Y, Licitra L, et al. Pembrolizumab plus concurrent chemoradiotherapy versus placebo plus concurrent chemoradiotherapy in patients with locally advanced squamous cell carcinoma of the head and neck (KEYNOTE-412). *Lancet Oncol*. 2024;25(5):572-587.
 6. Lee NY, Ferris RL, Psyrri A, et al. Avelumab plus standard-of-care chemoradiotherapy versus chemoradiotherapy alone in patients with locally advanced squamous cell carcinoma of the head and neck (JAVELIN Head and Neck 100). *Lancet Oncol*. 2021;22:450-462.
 7. Mai HQ, Chen QY, Chen D, et al. Toripalimab or placebo plus chemotherapy as first-line treatment in advanced nasopharyngeal carcinoma (JUPITER-02). *Nat Med*. 2021;27:1536-1543.
 8. Gross ND, Miller DM, Khushalani NI, et al. Neoadjuvant cemiplimab for stage II to IV cutaneous squamous-cell carcinoma. *N Engl J Med*. 2022;387:1557-1568.

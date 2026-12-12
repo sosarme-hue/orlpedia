@@ -24,7 +24,7 @@ To understand why the ear can hurt "without being diseased", it helps to recall 
 This distinction is the clinical key:
 
 - **Primary (otogenic) otalgia:** examining the ear reveals the cause. It predominates in children.
-- **Secondary (referred) otalgia:** the ear is normal and the source lies elsewhere. It is common in adults; in some specialist series it accounts for around half of all cases of earache.
+- **Secondary (referred) otalgia:** the ear is normal and the source lies elsewhere. It is commoner in adults than in children; in hospital ENT series it accounts for between a tenth and a third of cases of earache, depending on the population studied.
 
 When describing your pain, it helps to say:
 
@@ -126,7 +126,7 @@ The **nurse** advises on pain relief, ear care and correct use of [ear drops](..
 ## What you can do in the meantime
 
 - **Relieve the pain**: paracetamol or ibuprofen (at the doses on the product information for age and weight) are the main and most effective short-term treatment. Gentle local warmth may help.
-- **Do not take antibiotics on your own initiative.** Most cases of otitis media clear up by themselves: in the Cochrane review updated in 2023 (Venekamp and colleagues), antibiotics did not change pain at 24 hours and only slightly reduced it at 2-3 days, at the cost of more diarrhoea and rashes. The paediatrician or GP will decide whether they are needed (see [do you need antibiotics for otitis?](../../preguntas-frecuentes/hacen-falta-antibioticos-para-la-otitis/) and [antibiotics in ENT infections](../../farmacos/antibioticos-en-las-infecciones-orl/)).
+- **Do not take antibiotics on your own initiative.** Most cases of otitis media clear up by themselves: in the Cochrane review updated in 2023 (Venekamp and colleagues), antibiotics did not change pain at 24 hours and reduced it only modestly at 2-3 days, at the cost of more diarrhoea and rashes. The paediatrician or GP will decide whether they are needed (see [do you need antibiotics for otitis?](../../preguntas-frecuentes/hacen-falta-antibioticos-para-la-otitis/) and [antibiotics in ENT infections](../../farmacos/antibioticos-en-las-infecciones-orl/)).
 - **Put nothing in the ear**: no cotton buds, hairgrips, oils, garlic or home remedies. **Do not use ear candles**: they do not work and can burn the canal or eardrum (see [ear care](../../oido-nariz-y-garganta/higiene-del-oido-lo-que-conviene-y-lo-que-no/)).
 - **Do not use drops if the ear is discharging or you know your eardrum is perforated**, other than those prescribed: some drops are toxic to the inner ear.
 - **Keep the ear dry** if you suspect otitis externa: avoid swimming and plug the ear with cotton wool and petroleum jelly in the shower.
@@ -146,7 +146,7 @@ The **nurse** advises on pain relief, ear care and correct use of [ear drops](..
 
 1. Lieberthal AS, et al. The diagnosis and management of acute otitis media. *Pediatrics*. 2013;131:e964-99.
 2. López Martín D, Piñeiro Pérez R, Martínez Campos L, et al. Update of the consensus document on the aetiology, diagnosis and treatment of acute otitis media and sinusitis. *An Pediatr (Barc)*. 2023;98:362-72.
-3. Venekamp RP, Sanders SL, Glasziou PP, Rovers MM. Antibiotics for acute otitis media in children. *Cochrane Database Syst Rev*. 2023 (update).
+3. Venekamp RP, Sanders SL, Glasziou PP, Rovers MM. Antibiotics for acute otitis media in children. *Cochrane Database Syst Rev*. 2023;11:CD000219.
 4. National Institute for Health and Care Excellence. [Otitis media (acute): antimicrobial prescribing (NG91)](https://www.nice.org.uk/guidance/ng91). 2018, with later updates.
 5. Rosenfeld RM, et al. Clinical practice guideline: acute otitis externa. *Otolaryngol Head Neck Surg*. 2014;150(1 Suppl):S1-24.
 6. Hodgson SH, Khan MM, Patrick-Smith M, et al. UK consensus definitions for necrotising otitis externa: a Delphi study. *BMJ Open*. 2023;13:e061349.

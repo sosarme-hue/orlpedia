@@ -84,7 +84,7 @@ Los dispositivos «termoformables» de farmacia o internet son menos eficaces, s
 
 - **Ronquido simple** molesto, una vez descartada la apnea (AASM, Ramar y colaboradores, 2015).
 - **AOS leve o moderada**, sobre todo sin obesidad importante y con apneas que empeoran boca arriba.
-- **AOS de cualquier gravedad en quien no tolera la CPAP** o prefiere una alternativa (AASM 2015; NICE NG202 recomienda ofrecerlos en la AOS leve con síntomas y considerarlos en la moderada o grave cuando la CPAP no se tolera).
+- **AOS de cualquier gravedad en quien no tolera la CPAP** o prefiere una alternativa (AASM 2015; NICE NG202 aconseja considerar un dispositivo a medida o semipersonalizado en mayores de 18 años con buena salud dental y periodontal cuando la CPAP no se tolera o se rechaza).
 
 Requisitos: suficientes **dientes sanos** en ambas arcadas para sujetar la férula, encías sanas, una articulación temporomandibular sin problemas importantes y capacidad para adelantar la mandíbula.
 

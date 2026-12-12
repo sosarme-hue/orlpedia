@@ -54,7 +54,7 @@ Existe también un sistema **bilateral** que estimula ambos hipoglosos sin senso
 | Pocas apneas centrales o mixtas | El dispositivo solo actúa sobre la obstrucción |
 | Sin anomalías anatómicas mayores (amígdalas muy grandes, retrognatia marcada) | Esas causas tienen otros tratamientos |
 
-En Estados Unidos, la FDA amplió en 2023 la indicación a IAH más altos, IMC de hasta 40 y adolescentes con **síndrome de Down** y apnea persistente tras la adenoamigdalectomía, un grupo con pocas alternativas (ver [apnea del sueño infantil](../../enfermedades/apnea-obstructiva-del-sueno-infantil/)).
+En Estados Unidos, la FDA amplió en 2023 la indicación: en marzo, a adolescentes de 13 a 18 años con **síndrome de Down** y apnea grave (IAH 10-50) que no son candidatos a adenoamigdalectomía o persiste tras ella, y en junio, a adultos con IAH de hasta 100 (antes 65) e IMC de hasta 40 (antes 32). Los adolescentes con síndrome de Down son un grupo con pocas alternativas (ver [apnea del sueño infantil](../../enfermedades/apnea-obstructiva-del-sueno-infantil/)).
 
 ### Riesgos
 
@@ -68,13 +68,13 @@ Hasta hace poco **ningún medicamento** había demostrado reducir de forma relev
 
 La **obesidad** es el principal factor de riesgo modificable: la grasa en el cuello y en la lengua estrecha la vía aérea. La **tirzepatida** es un agonista dual de los receptores de GIP y GLP-1, inyectable una vez por semana, que produce pérdidas de peso importantes.
 
-- **SURMOUNT-OSA** (Malhotra y colaboradores, *New England Journal of Medicine*, 2024): dos ensayos con 469 adultos con obesidad y apnea moderada o grave, uno en personas que no usaban CPAP y otro en usuarias de CPAP. A las 52 semanas, el IAH bajó **25,3 eventos por hora** con tirzepatida frente a 5,3 con placebo en el primero (−51 % frente a −6 %) y **29,3 frente a 5,5** en el segundo (−59 % frente a −2 %). La pérdida de peso fue cercana al 18-20 %, y en torno a un 40-50 % de quienes la recibieron alcanzó una apnea leve sin síntomas o la desaparición de la apnea. También mejoraron la somnolencia, la tensión arterial y la inflamación.
+- **SURMOUNT-OSA** (Malhotra y colaboradores, *New England Journal of Medicine*, 2024): dos ensayos con 469 adultos con obesidad y apnea moderada o grave, uno en personas que no usaban CPAP y otro en usuarias de CPAP. A las 52 semanas, el IAH bajó **25,3 eventos por hora** con tirzepatida frente a 5,3 con placebo en el primero y **29,3 frente a 5,5** en el segundo. La pérdida de peso fue cercana al 18-20 %, y un **42,2 %** (sin CPAP) y un **50,2 %** (con CPAP) de quienes la recibieron alcanzaron un IAH inferior a 5, o de 5 a 14 sin somnolencia diurna. También mejoraron la somnolencia, la tensión arterial y la inflamación.
 - La **FDA** aprobó la tirzepatida para la apnea moderada o grave en adultos con obesidad el **20 de diciembre de 2024**, el primer fármaco aprobado específicamente para esta enfermedad. En Europa y en España, comprueba la indicación vigente y la financiación en [CIMA](https://cima.aemps.es); su uso en el sistema público suele estar restringido.
 - Efectos adversos: sobre todo digestivos (náuseas, diarrea, estreñimiento, vómitos), más frecuentes al subir la dosis. No es para todas las personas con apnea: solo para quienes tienen obesidad.
 
 ### Fármacos que actúan sobre los músculos de la faringe
 
-- **Atomoxetina + aroxibutinina (AD109)**: combinación oral que se toma al acostarse. La atomoxetina (noradrenérgica) y la aroxibutinina (antimuscarínica) aumentan el tono del geniogloso durante el sueño. Tras un ensayo de fase 2 positivo, la empresa comunicó en 2025 resultados favorables de dos ensayos de fase 3 (SynAIRgy y LunAIRo), con reducciones moderadas del IAH. A fecha de redacción no conocemos su aprobación por ninguna agencia.
+- **Atomoxetina + aroxibutinina (AD109)**: combinación oral que se toma al acostarse. La atomoxetina (noradrenérgica) y la aroxibutinina (antimuscarínica) aumentan el tono del geniogloso durante el sueño. Tras un ensayo de fase 2 positivo, la empresa comunicó en 2025 resultados favorables de dos ensayos de fase 3 (SynAIRgy y LunAIRo); en LunAIRo (660 adultos), el IAH bajó un 46,8 % a las 26 semanas frente al 6,8 % con placebo. La FDA aceptó a trámite su solicitud en **julio de 2026**, con fecha prevista de decisión el 28 de febrero de 2027; a fecha de redacción **no está aprobado** por ninguna agencia.
 - **Sultiame**: un inhibidor de la anhidrasa carbónica que estabiliza el control de la respiración. En un ensayo de fase 2 (Hedner y colaboradores, *American Journal of Respiratory and Critical Care Medicine*, 2022) redujo el IAH de forma dependiente de la dosis; hay ensayos más amplios en marcha.
 - Para la **somnolencia residual** pese a una CPAP bien usada, la EMA autorizó el **solriamfetol** (2020) y el **pitolisant** (2021). No tratan la apnea; solo el síntoma.
 

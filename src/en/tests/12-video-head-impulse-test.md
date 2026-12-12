@@ -63,7 +63,7 @@ The test **does not hurt**. The turns are small and quick, somewhat abrupt; some
 
 ### Gain and saccades
 
-**Gain** is the ratio of eye velocity to head velocity. Normal values vary somewhat with the device and laboratory and fall slightly in old age (McGarvie and colleagues, 2015), but as a guide:
+**Gain** is the ratio of eye velocity to head velocity. Normal values vary somewhat with the device and laboratory; in the normative study by McGarvie and colleagues (2015), with healthy subjects aged 10 to 89, gain fell at the highest head velocities but changed little with age. As a guide:
 
 | Parameter | Approximate values |
 |---|---|
@@ -145,6 +145,6 @@ More information in [dizziness and vertigo](../../sintomas/mareo-y-vertigo/), [H
 9. Edlow JA, Carpenter C, Akhter M, et al. Guidelines for reasonable and appropriate care in the emergency department 3 (GRACE-3): acute dizziness and vertigo in the emergency department. *Acad Emerg Med*. 2023;30(5):442-486.
 10. Shah VP, Oliveira J E Silva L, Farah W, et al. Diagnostic accuracy of the physical examination in emergency department patients with acute vertigo or dizziness: a systematic review and meta-analysis for GRACE-3. *Acad Emerg Med*. 2023;30(5):552-578. doi:10.1111/acem.14630.
 11. McCaslin DL, Rivas A, Jacobson GP, Bennett ML. The dissociation of video head impulse test (vHIT) and bithermal caloric test results provide topological localization of vestibular system impairment in patients with "definite" Ménière's disease. *Am J Audiol*. 2015;24(1):1-10.
-12. Bilateral vestibulopathy: a clinical update and proposed diagnostic algorithm. *Front Neurol*. 2023;14:1308485. doi:10.3389/fneur.2023.1308485.
+12. van Stiphout L, Szmulewicz DJ, Guinand N, Pérez Fornos A, Van Rompaey V, van de Berg R. Bilateral vestibulopathy: a clinical update and proposed diagnostic algorithm. *Front Neurol*. 2023;14:1308485. doi:10.3389/fneur.2023.1308485.
 
 *Sources reviewed in December 2026.*

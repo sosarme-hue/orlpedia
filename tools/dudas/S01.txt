@@ -1,32 +1,12 @@
-Lote S01 — datos no verificados o verificados solo de forma indirecta (diciembre de 2026)
+Lote S01 — revisión de verificación 12-12-2026
 
-01 Dolor de oído / Earache
-- «En algunas series de consultas especializadas, la otalgia reflejada supone alrededor de la mitad de las otalgias del adulto»: cifra clásica de manuales, sin fuente primaria concreta comprobada.
-- Venekamp RP et al., Cochrane «Antibiotics for acute otitis media in children»: se cita como actualización de 2023 sin número de volumen ni DOI; confirmar el año exacto de la última versión y la conclusión sobre el dolor a las 24 h y a los 2-3 días.
-- Autores y paginación del consenso AEP-SEIP 2023 (An Pediatr 2023;98:362-72) confirmados en buscador; nombres de los coautores tras el primero no comprobados uno a uno.
-- Criterio de derivar la otalgia unilateral persistente de más de 3-4 semanas con otoscopia normal: práctica clínica habitual y la guía de Orlpedia; no es un criterio literal de NICE NG12 vigente.
-- Cummings 7.ª ed. (2021): editores citados como «Flint PW, et al.»; comprobar el orden de editores.
+Corregido: Venekamp Cochrane fechado (2023;11:CD000219, pub5) y matizado el efecto sobre el dolor a 2-3 días («modesto»); cifra de otalgia reflejada («la mitad») sustituida por el rango de series hospitalarias (de una décima parte a un tercio); guía de acúfenos AAO-HNSF 2026 con autor (Adams ME, et al.), 16 recomendaciones y los tres cambios confirmados en el diagrama de flujo oficial; OMS 2004 OMCS: «más de la mitad» → «alrededor del 60 %» con hipoacusia relevante.
 
-02 Oír menos / Hearing less
-- EDAD 2020 (INE): se escribe «más de un millón» de personas con discapacidad auditiva; no se comprobó la cifra exacta (se cita a menudo 1,2 millones).
-- RNID (versión inglesa): «alrededor de uno de cada tres adultos» sordos, con hipoacusia o con acúfenos en el Reino Unido (unos 18 millones); estimación de RNID no comprobada en su web.
-- Guía AAO-HNS de hipoacusia relacionada con la edad: Tsai Do BS et al. 2024;170(Suppl 2):S1-54; comprobar la paginación.
-- Lancet Commission 2024 (Livingston et al.), 7 % de fracción atribuible a la hipoacusia: confirmado en fuentes secundarias, no en el texto original; paginación 404:572-628 de memoria.
-- ACHIEVE (Lin FR et al., Lancet 2023;402:786-97): paginación de memoria.
-- Incidencia de hipoacusia súbita 5-27/100.000/año: dato de la guía AAO-HNS 2019, no releído.
-- La «regla 60/60» de los auriculares se presenta como regla práctica difundida, no como recomendación literal de la OMS.
+Comprobado sin cambios: NG98 actualizada el 2-10-2023; RNID «18 millones, uno de cada tres adultos»; consenso AEP-SEIP 2023; Lenire autorizada por la FDA (De Novo) en 2023.
 
-03 Pitidos o zumbidos / Ringing or buzzing
-- Actualización de la guía de acúfenos de la AAO-HNSF (octubre de 2026): solo verificada mediante nota de prensa y reseña (Epocrates). Los tres cambios citados (valoración del riesgo de autolesión, neuromodulación bimodal como opción, derivación para implante coclear) proceden de esa reseña; faltan autores, volumen y páginas.
-- Lenire: «autorizada por la FDA en 2023» (vía De Novo, marzo de 2023) de memoria, no verificado en esta sesión.
-- Fuller T et al., Cochrane 2020 (CD012614) y Conlon B et al., Sci Transl Med 2020 (eabb2830): datos bibliográficos de memoria.
-- Afirmación de que NICE NG155 y la guía AAO-HNS desaconsejan la imagen en el acúfeno bilateral simétrico no pulsátil: resumen de memoria.
-- Jarach 2022: cifras (14,4 %, 23,6 %, 9,8 %, 2,3 %, >740 millones) confirmadas; paginación 79:888-900 de memoria.
-
-04 Supuración del oído / Ear discharge
-- Cifra de la OMS (2004) de 65-330 millones de personas con otitis media crónica supurativa y «más de la mitad con pérdida de audición relevante»: de memoria (el documento habla de un 60 % con hipoacusia significativa); no releído.
-- Guía AAO-HNS de tubos de ventilación 2022 (Rosenfeld et al., 166(1 Suppl):S1-55): recomendaciones sobre gotas antibióticas y sobre no imponer precauciones con el agua de forma rutinaria citadas de memoria.
-- Brennan-Jones CG et al., Cochrane 2020 (CD013051): datos bibliográficos de memoria.
-- Afirmación de que NICE NG91 y el consenso AEP-SEIP valoran el antibiótico con menos reservas en la otorrea por perforación: resumen de memoria; comprobar la redacción exacta.
-
-Revisión 12-12-2026 (agente de verificación): no se pudo comprobar nada. El cupo compartido de búsquedas web del turno ya estaba agotado en la primera búsqueda, y PubMed/eutils/Crossref no son accesibles desde esta sesión (red no permitida). Sin correcciones en este pase; todo lo anterior sigue pendiente.
+Queda sin comprobar (ficha a ficha):
+01 — Criterio de 3-4 semanas de otalgia con otoscopia normal (práctica clínica, no literal de NICE NG12); orden de editores del Cummings 7.ª ed.; cifras exactas del Cochrane 2023 (no se pudo abrir el texto).
+02 — EDAD 2020: «más de un millón» con discapacidad auditiva (se cita 1,23 millones en fuentes secundarias; no visto en tablas del INE); paginaciones de Tsai Do 2024, Livingston 2024 y ACHIEVE 2023 (de memoria, coherentes); incidencia 5-27/100.000 de hipoacusia súbita no releída.
+03 — Volumen, número y páginas de la actualización AAO-HNSF 2026 (fecha dudosa: suplemento de agosto o nota de prensa de octubre de 2026); Fuller 2020 y Conlon 2020 de memoria; paginación de Jarach 2022.
+04 — Recomendaciones de Rosenfeld 2022 (tubos) y de NICE NG91/AEP-SEIP sobre otorrea, de memoria; Brennan-Jones 2020.
+Nota: WebFetch no llega a PubMed, Cochrane, entnet.org ni NICE CKS en esta sesión; solo se pudo usar WebSearch.

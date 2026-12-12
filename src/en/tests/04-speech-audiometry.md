@@ -124,7 +124,7 @@ None. It is non-invasive, uses no radiation and levels are controlled.
 1. Rodríguez-Ferreiro M, Durán-Bouza M, Marrero-Aguiar V. Design and development of a Spanish hearing test for speech in noise (PAHRE). *Audiol Res*. 2023;13(1):32-48. doi:10.3390/audiolres13010004.
 2. Rodríguez-Ferreiro M, Durán-Bouza M, Marrero-Aguiar V. Analysis of the Spanish Auditory Test of Speech in Noise (PAHRE) in a population with hearing loss. *Audiol Res*. 2024;14(5):861-874. doi:10.3390/audiolres14050073.
 3. Tsai Do BS, Bush ML, Weinreich HM, et al. Clinical Practice Guideline: Age-Related Hearing Loss. *Otolaryngol Head Neck Surg*. 2024;170(S2):S1-S54.
-4. Hochmuth S, Brand T, Zokoll MA, et al. A Spanish matrix sentence test for assessing speech reception thresholds in noise. *Int J Audiol*. 2012;51(7).
+4. Hochmuth S, Brand T, Zokoll MA, et al. A Spanish matrix sentence test for assessing speech reception thresholds in noise. *Int J Audiol*. 2012;51(7):536-544. doi:10.3109/14992027.2012.670731.
 5. Cárdenas MR, Marrero V. *Cuaderno de logoaudiometría*. Madrid: UNED; 1994.
 6. Thornton AR, Raffin MJ. Speech-discrimination scores modeled as a binomial variable. *J Speech Hear Res*. 1978;21(3):507-518.
 7. NICE. [Cochlear implants for children and adults with severe to profound deafness (TA566)](https://www.nice.org.uk/guidance/ta566). 2019.

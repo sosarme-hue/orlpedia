@@ -91,7 +91,7 @@ Para la dehiscencia, se han propuesto como orientativos un **umbral de cVEMP inf
 
 ## Sensibilidad, especificidad y limitaciones
 
-- **Dehiscencia del canal superior**: es donde mejor rinden. Varios estudios han descrito sensibilidades y especificidades superiores al 85-90 % para el oVEMP y para los umbrales del cVEMP, aunque con variaciones según el protocolo; la guía de la Academia Americana de Neurología (Fife y colaboradores, 2017) concluyó que los VEMP son útiles para distinguir la dehiscencia de los oídos sanos y de otras causas.
+- **Dehiscencia del canal superior**: es donde mejor rinden. La guía de la Academia Americana de Neurología (Fife y colaboradores, 2017) concluyó, con un nivel de evidencia bajo (estudios de clase III, recomendación de nivel C), que pueden usarse el umbral del cVEMP (sensibilidad del 86-91 % y especificidad del 90-96 % en los estudios revisados), su amplitud corregida y la amplitud y el umbral del oVEMP (sensibilidad del 77-100 % y especificidad del 98-100 %) para distinguir la dehiscencia de los oídos sanos; las cifras varían según el protocolo. Para otras enfermedades vestibulares, la misma guía consideró insuficiente la evidencia.
 - **Otras enfermedades**: el rendimiento es mucho más modesto. En Ménière o en la neuritis aportan información complementaria, pero un resultado normal no descarta la enfermedad y uno anormal no la confirma.
 - **Edad**: las amplitudes disminuyen y los umbrales suben con los años; a partir de los 60-70 años la **ausencia de oVEMP** puede ser normal, lo que limita mucho su interpretación.
 - **Técnica**: una contracción del cuello insuficiente o asimétrica, electrodos mal colocados o una mirada que no se mantiene arriba producen asimetrías falsas. Por eso la contracción se monitoriza y las respuestas se repiten.
@@ -132,7 +132,7 @@ En atención primaria no se hacen VEMP. El papel del médico de familia es recon
 6. Strupp M, Bisdorff A, Furman J, et al. Acute unilateral vestibulopathy/vestibular neuritis: diagnostic criteria. Consensus document of the committee for the classification of vestibular disorders of the Bárány Society. *J Vestib Res*. 2022;32(5):389-406.
 7. Lopez-Escamez JA, Carey J, Chung WH, et al. Diagnostic criteria for Menière's disease. Consensus document of the Bárány Society. *J Vestib Res*. 2015;25(1):1-7.
 8. Strupp M, Kim JS, Murofushi T, et al. Bilateral vestibulopathy: diagnostic criteria. Consensus document of the Classification Committee of the Bárány Society. *J Vestib Res*. 2017;27(4):177-189.
-9. Curthoys IS, Dlugaiczyk J. Physiology, clinical evidence and diagnostic relevance of sound-induced and vibration-induced vestibular stimulation. *Curr Opin Neurol*. 2020;33(1):126-135.
+9. Curthoys IS, Dlugaiczyk J. Physiology, clinical evidence and diagnostic relevance of sound-induced and vibration-induced vestibular stimulation. *Curr Opin Neurol*. 2020;33(1):126-135. doi:10.1097/WCO.0000000000000770.
 10. Flint PW, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7.ª ed. Elsevier; 2021.
 11. [Sociedad Española de Otorrinolaringología y Cirugía de Cabeza y Cuello (SEORL-CCC), Comisión de Otoneurología](https://seorl.net/).
 

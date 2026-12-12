@@ -54,7 +54,7 @@ There is also a **bilateral** system that stimulates both hypoglossal nerves wit
 | Few central or mixed apnoeas | The device only acts on obstruction |
 | No major anatomical abnormalities (very large tonsils, marked retrognathia) | Those causes have other treatments |
 
-In the United States, the FDA extended the indication in 2023 to higher AHI values, BMI up to 40 and adolescents with **Down syndrome** and persistent apnoea after adenotonsillectomy, a group with few alternatives (see [paediatric sleep apnoea](../../enfermedades/apnea-obstructiva-del-sueno-infantil/)).
+In the United States, the FDA extended the indication in 2023: in March, to adolescents aged 13 to 18 with **Down syndrome** and severe apnoea (AHI 10-50) who are not candidates for adenotonsillectomy or in whom it persists afterwards, and in June, to adults with an AHI of up to 100 (previously 65) and a BMI of up to 40 (previously 32). Adolescents with Down syndrome are a group with few alternatives (see [paediatric sleep apnoea](../../enfermedades/apnea-obstructiva-del-sueno-infantil/)).
 
 ### Risks
 
@@ -68,13 +68,13 @@ Until recently **no medicine** had been shown to reduce apnoeas meaningfully. Th
 
 **Obesity** is the main modifiable risk factor: fat in the neck and tongue narrows the airway. **Tirzepatide** is a dual GIP and GLP-1 receptor agonist, injected once a week, which produces substantial weight loss.
 
-- **SURMOUNT-OSA** (Malhotra and colleagues, *New England Journal of Medicine*, 2024): two trials in 469 adults with obesity and moderate or severe apnoea, one in people not using CPAP and the other in CPAP users. At 52 weeks, the AHI fell by **25.3 events per hour** with tirzepatide versus 5.3 with placebo in the first trial (−51% versus −6%) and by **29.3 versus 5.5** in the second (−59% versus −2%). Weight loss was close to 18-20%, and around 40-50% of those treated reached mild apnoea without symptoms or resolution of apnoea. Sleepiness, blood pressure and inflammation also improved.
+- **SURMOUNT-OSA** (Malhotra and colleagues, *New England Journal of Medicine*, 2024): two trials in 469 adults with obesity and moderate or severe apnoea, one in people not using CPAP and the other in CPAP users. At 52 weeks, the AHI fell by **25.3 events per hour** with tirzepatide versus 5.3 with placebo in the first trial and by **29.3 versus 5.5** in the second. Weight loss was close to 18-20%, and **42.2%** (without CPAP) and **50.2%** (with CPAP) of those treated reached an AHI below 5, or of 5 to 14 without daytime sleepiness. Sleepiness, blood pressure and inflammation also improved.
 - The **FDA** approved tirzepatide for moderate to severe sleep apnoea in adults with obesity on **20 December 2024**, the first drug approved specifically for the condition. In Europe and the UK, check the current licensed indication and funding with the EMA, the MHRA and NICE; NHS access to weight-loss drugs is restricted.
 - Side effects: mainly gastrointestinal (nausea, diarrhoea, constipation, vomiting), more frequent as the dose is increased. It is not for everyone with apnoea: only for people with obesity.
 
 ### Drugs that act on the throat muscles
 
-- **Atomoxetine + aroxybutynin (AD109)**: an oral combination taken at bedtime. Atomoxetine (noradrenergic) and aroxybutynin (antimuscarinic) increase genioglossus tone during sleep. After a positive phase 2 trial, the company reported favourable results from two phase 3 trials (SynAIRgy and LunAIRo) in 2025, with moderate reductions in AHI. At the time of writing we are not aware of approval by any regulator.
+- **Atomoxetine + aroxybutynin (AD109)**: an oral combination taken at bedtime. Atomoxetine (noradrenergic) and aroxybutynin (antimuscarinic) increase genioglossus tone during sleep. After a positive phase 2 trial, the company reported favourable results from two phase 3 trials (SynAIRgy and LunAIRo) in 2025; in LunAIRo (660 adults), the AHI fell by 46.8% at 26 weeks versus 6.8% with placebo. The FDA accepted its application for review in **July 2026**, with a target decision date of 28 February 2027; at the time of writing it is **not approved** by any regulator.
 - **Sulthiame**: a carbonic anhydrase inhibitor that stabilises breathing control. In a phase 2 trial (Hedner and colleagues, *American Journal of Respiratory and Critical Care Medicine*, 2022) it reduced the AHI in a dose-dependent way; larger trials are under way.
 - For **residual sleepiness** despite well-used CPAP, the EMA authorised **solriamfetol** (2020) and **pitolisant** (2021). They do not treat apnoea, only the symptom.
 

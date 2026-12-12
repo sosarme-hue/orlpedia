@@ -134,6 +134,6 @@ Ninguno. Es una exploración no invasiva y sin radiación. El único «riesgo» 
 4. Tsai Do BS, Bush ML, Weinreich HM, et al. Clinical Practice Guideline: Age-Related Hearing Loss Executive Summary. *Otolaryngol Head Neck Surg*. 2024;170(5):1209-1227.
 5. NICE. [Hearing loss in adults: assessment and management (NG98)](https://www.nice.org.uk/guidance/ng98). 2018.
 6. British Society of Audiology. [Recommended Procedure: Pure-tone air-conduction and bone-conduction threshold audiometry with and without masking](https://www.thebsa.org.uk/). 2018.
-7. Plaza G, Durio E, Herráiz C, Rivera T, García-Berrocal JR. Consenso sobre el diagnóstico y tratamiento de la sordera súbita. *Acta Otorrinolaringol Esp*. 2011;62(2):144-157.
+7. Herrera M, García Berrocal JR, García Arumí A, Lavilla MJ, Plaza G; Grupo de Trabajo de la Comisión de Audiología de la SEORL. Actualización del consenso sobre el diagnóstico y tratamiento de la sordera súbita idiopática. *Acta Otorrinolaringol Esp*. 2019;70(5):290-300.
 8. Katz J, Chasin M, English K, Hood LJ, Tillery KL, eds. *Handbook of Clinical Audiology*. 7.ª ed. Wolters Kluwer; 2015.
 9. Watkinson JC, Clarke RW, eds. *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8.ª ed. CRC Press; 2018.

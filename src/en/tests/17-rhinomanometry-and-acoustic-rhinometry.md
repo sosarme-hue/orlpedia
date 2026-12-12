@@ -99,7 +99,7 @@ Acoustic rhinometry typically shows two narrowings: the first (**MCA1**) at the 
 - **Rhinomanometry:** cannot measure a completely blocked side (no flow), and the anterior technique is not valid with a large septal perforation.
 - **Neither test alone predicts** who will improve with surgery, although a fixed obstruction that does not respond to decongestant supports a structural component.
 
-Some European societies, particularly in German-speaking countries, use them routinely before functional surgery; in the UK and much of Spain they are reserved for uncertain cases, research or medico-legal work.
+Their use varies widely between countries and centres: some perform them routinely before functional surgery, while others reserve them for uncertain cases, research or medico-legal work.
 
 ## Risks
 
@@ -131,7 +131,7 @@ More information in [CT of the paranasal sinuses](../tc-de-senos-paranasales/) a
 ## Sources
 
 1. Clement PA, Gordts F; Standardisation Committee on Objective Assessment of the Nasal Airway, IRS, and ERS. Consensus report on acoustic rhinometry and rhinomanometry. *Rhinology*. 2005;43(3):169-179.
-2. Vogt K, Bachmann-Harildstad G, Lintermann A, et al. The new agreement of the international RIGA consensus conference on nasal airway function tests. *Rhinology*. 2018;56(2):133-143.
+2. Vogt K, Bachmann-Harildstad G, Lintermann A, et al. The new agreement of the international RIGA consensus conference on nasal airway function tests. *Rhinology*. 2018;56(2):133-143. doi:10.4193/Rhin17.084.
 3. Hilberg O, Jackson AC, Swift DL, Pedersen OF. Acoustic rhinometry: evaluation of nasal cavity geometry by acoustic reflection. *J Appl Physiol*. 1989;66(1):295-303.
 4. Ottaviano G, Fokkens WJ. Measurements of nasal airflow and patency: a critical review with emphasis on the use of peak nasal inspiratory flow in daily practice. *Allergy*. 2016;71(2):162-174.
 5. Carrie S, O'Hara J, Fouweather T, et al. Clinical effectiveness of septoplasty versus medical management for nasal airways obstruction: multicentre, open label, randomised controlled trial (NAIROS). *BMJ*. 2023;383:e075445.

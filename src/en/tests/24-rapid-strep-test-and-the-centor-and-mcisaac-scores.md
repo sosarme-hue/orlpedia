@@ -31,11 +31,11 @@ The aim is twofold: **give antibiotics to those who need them** and **avoid unne
 - In a landmark meta-analysis (Shaikh and colleagues, *Pediatrics*, 2010), group A streptococcus caused about **37%** of sore throats in school-age children seeking care, and about **24%** in children under 5. In adults the proportion is much lower, usually between 5% and 15%.
 - The same meta-analysis estimated that about **12%** of healthy children **carry** strep in the throat without being ill.
 - Infection is most common between **5 and 15 years**, in late winter and spring, and rare before age 3.
-- In winter 2022-2023 several European countries, including the UK and Spain, reported an **unusual rise in scarlet fever and invasive group A streptococcal infections**, prompting the European Centre for Disease Prevention and Control (ECDC), the UK Health Security Agency and national authorities to issue alerts and remind people of warning signs.
+- In winter 2022-2023 several European countries, including the UK, France, Ireland, the Netherlands and Sweden, reported an **unusual rise in scarlet fever and invasive group A streptococcal infections**, prompting a joint alert from the WHO Regional Office for Europe and the European Centre for Disease Prevention and Control (ECDC) in December 2022, and leading the UK Health Security Agency and other national authorities to issue alerts and remind people of warning signs.
 
 ### Why treat strep
 
-Antibiotics for streptococcal pharyngotonsillitis **shorten symptoms by about a day**, reduce spread (people are generally no longer infectious 24 hours after starting treatment) and reduce some complications such as [peritonsillar abscess (quinsy)](../../enfermedades/absceso-periamigdalino/) and otitis media, according to the Cochrane review of antibiotics for sore throat. They also prevent **rheumatic fever**, now very rare in the UK and western Europe but still important in lower-resource settings, for which the WHO published a specific guideline on prevention and diagnosis in 2024. The antibiotic of choice remains **penicillin or amoxicillin**; dose and duration are decided by the prescriber (see [antibiotics in ENT infections](../../farmacos/antibioticos-en-las-infecciones-orl/)).
+Antibiotics for streptococcal pharyngotonsillitis **shorten symptoms modestly** (by about 16 hours on average across all sore throats, somewhat more when the throat swab is positive), reduce spread (people are generally no longer infectious 24 hours after starting treatment) and reduce some complications such as [peritonsillar abscess (quinsy)](../../enfermedades/absceso-periamigdalino/) and otitis media, according to the Cochrane review of antibiotics for sore throat. They also prevent **rheumatic fever**, now very rare in the UK and western Europe but still important in lower-resource settings, for which the WHO published a specific guideline on prevention and diagnosis in 2024. The antibiotic of choice remains **penicillin or amoxicillin**; dose and duration are decided by the prescriber (see [antibiotics in ENT infections](../../farmacos/antibioticos-en-las-infecciones-orl/)).
 
 ## The clinical scores
 
@@ -92,7 +92,7 @@ With 0-1 points the probability of strep is around 13-18%; with 4-5, around 62-6
 | **IDSA** (United States, Shulman and colleagues, 2012) | Clinical features to decide whom to test | Yes; in children and adolescents a negative test should be backed up by culture; not needed in adults | Only with a positive test |
 | **Spanish documents** (paediatric and primary care consensus, antimicrobial guides) | Centor in adults, McIsaac or clinical judgement in children | Yes, when suspicion is intermediate or high and there are no clearly viral features | Only with a positive rapid test (or culture) |
 
-In Spain, the paediatric consensus documents (Piñeiro Pérez and colleagues, *Anales de Pediatría*) advise against antibiotics in children without microbiological confirmation, and adult primary care guides recommend keeping the test for people with 3 or 4 Centor criteria. More detail in [guidelines on pharyngotonsillitis and tonsillectomy](../../guias/guias-de-faringoamigdalitis-y-amigdalectomia/).
+In Spain, the paediatric consensus documents (Piñeiro Pérez and colleagues, *Anales de Pediatría*) advise against antibiotics in children without microbiological confirmation, and adult primary care documents use the Centor criteria to decide whom to test and whom to treat. More detail in [guidelines on pharyngotonsillitis and tonsillectomy](../../guias/guias-de-faringoamigdalitis-y-amigdalectomia/).
 
 ## The rapid antigen detection test
 
@@ -122,7 +122,7 @@ No special preparation is needed. Ideally you should not have taken **antibiotic
 | Test | Time to result | Approximate sensitivity | Comments |
 |---|---|---|---|
 | **Rapid antigen test** | 5-10 minutes | ~86% in children; specificity ~95% (Cochrane, 2016) | Cheap, in clinic; cannot identify carriers |
-| **Rapid molecular test** (point-of-care nucleic acid amplification) | 5-20 minutes | Above 95% in studies | More expensive; increasingly available; may detect carriers more readily |
+| **Rapid molecular test** (point-of-care nucleic acid amplification) | 5-20 minutes | Higher than antigen tests in head-to-head studies, with similar specificity | More expensive; increasingly available; may detect carriers more readily |
 | **Throat culture** | 24-48 hours | 90-95% with good sampling | Reference standard; useful to confirm negatives in children, investigate outbreaks, treatment failure or macrolide susceptibility |
 | **Serology (ASO titre)** | Days | Not useful for diagnosing acute infection | Only for post-streptococcal complications (rheumatic fever, glomerulonephritis) |
 | **Blood tests (white cells, CRP)** | Variable | Poorly specific | Not recommended routinely in acute pharyngitis |
@@ -203,8 +203,8 @@ GPs, paediatricians and practice nurses **examine the throat and neck, apply the
 7. Shaikh N, Leonard E, Martin JM. Prevalence of streptococcal pharyngitis and streptococcal carriage in children: a meta-analysis. *Pediatrics*. 2010;126(3):e557-e564.
 8. Shulman ST, Bisno AL, Clegg HW, et al. Clinical practice guideline for the diagnosis and management of group A streptococcal pharyngitis: 2012 update by the Infectious Diseases Society of America. *Clin Infect Dis*. 2012;55(10):e86-e102.
 9. National Institute for Health and Care Excellence. [Sore throat (acute): antimicrobial prescribing (NG84)](https://www.nice.org.uk/guidance/ng84). 2018.
-10. Piñeiro Pérez R, Álvez González F, Baquero-Artigao F, et al. Update of the consensus document on the diagnosis and treatment of acute tonsillopharyngitis. *An Pediatr (Barc)*. 2020;93(3):206.e1-206.e8.
+10. Piñeiro Pérez R, Álvez González F, Baquero-Artigao F, et al. Update of the consensus document on the diagnosis and treatment of acute tonsillopharyngitis. *An Pediatr (Barc)*. 2020;93(3):206.e1-206.e8. doi:10.1016/j.anpedi.2020.05.004.
 11. Spinks A, Glasziou PP, Del Mar CB. Antibiotics for treatment of sore throat in children and adults. *Cochrane Database Syst Rev*. 2021;12:CD000023.
-12. European Centre for Disease Prevention and Control. [Increase in invasive group A streptococcal infections among children in Europe, including fatalities](https://www.ecdc.europa.eu/). 2022.
-13. World Health Organization. [WHO guideline on the prevention and diagnosis of rheumatic fever and rheumatic heart disease](https://www.who.int/publications). 2024.
+12. WHO Regional Office for Europe and European Centre for Disease Prevention and Control. [Increase in invasive group A streptococcal infections among children in Europe, including fatalities](https://www.who.int/europe/news/item/12-12-2022-increase-in-invasive-group-a-streptococcal-infections-among-children-in-europe--including-fatalities). 12 December 2022.
+13. World Health Organization. [WHO guideline on the prevention and diagnosis of rheumatic fever and rheumatic heart disease](https://www.who.int/publications/i/item/9789240100077). Geneva: WHO; 2024.
 14. NHS England. [Pharmacy First service](https://www.england.nhs.uk/primary-care/pharmacy/pharmacy-services/pharmacy-first/). Accessed 2026.

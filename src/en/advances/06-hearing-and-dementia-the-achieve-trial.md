@@ -55,8 +55,8 @@ The active control matters: it compares the effect of **hearing better** with th
 
 ### Results
 
-- **Whole population:** at 3 years, cognitive decline was **virtually identical** in the two groups (a difference of 0.002 standard deviations per year, not statistically significant). In other words, across the trial as a whole it was **not shown** that hearing aids slowed cognitive decline.
-- **ARIC subgroup:** these 238 people were somewhat older, with more dementia risk factors (high blood pressure, diabetes, fewer years of education, living alone) and poorer baseline cognitive scores. In the control group their cognitive performance **fell considerably faster** than that of the general-population volunteers. In them, the hearing intervention **reduced cognitive decline by 48%** at 3 years.
+- **Whole population:** at 3 years, cognitive decline was **virtually identical** in the two groups (−0.200 versus −0.202 standard deviations over 3 years, not statistically significant). In other words, across the trial as a whole it was **not shown** that hearing aids slowed cognitive decline.
+- **ARIC subgroup:** these 238 people were somewhat older, with more dementia risk factors (high blood pressure, diabetes, fewer years of education, living alone) and poorer baseline cognitive scores. In the control group their cognitive performance **fell considerably faster** than that of the general-population volunteers. In them, the hearing intervention **reduced cognitive decline by 48%** at 3 years (−0.211 versus −0.402 standard deviations), in a pre-specified sensitivity analysis.
 - **Hearing and communication:** the intervention clearly improved perceived **communication** and reduced self-reported hearing handicap.
 - **Safety:** there were no serious adverse events related to the intervention.
 

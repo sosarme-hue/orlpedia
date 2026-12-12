@@ -135,7 +135,7 @@ GPs do not perform VNG, but they do decide **who should be referred** to neuro-o
 5. Edlow JA, Carpenter C, Akhter M, et al. Guidelines for reasonable and appropriate care in the emergency department 3 (GRACE-3): acute dizziness and vertigo in the emergency department. *Acad Emerg Med*. 2023;30(5):442-486.
 6. Basura GJ, Adams ME, Monfared A, et al. Clinical Practice Guideline: Ménière's Disease. *Otolaryngol Head Neck Surg*. 2020;162(2 Suppl):S1-S55.
 7. Strupp M, Bisdorff A, Furman J, et al. Acute unilateral vestibulopathy/vestibular neuritis: diagnostic criteria. Consensus document of the Committee for the Classification of Vestibular Disorders of the Bárány Society. *J Vestib Res*. 2022;32(5):389-406.
-8. Bilateral vestibulopathy: a clinical update and proposed diagnostic algorithm. *Front Neurol*. 2023;14:1308485. doi:10.3389/fneur.2023.1308485.
+8. van Stiphout L, Szmulewicz DJ, Guinand N, Pérez Fornos A, Van Rompaey V, van de Berg R. Bilateral vestibulopathy: a clinical update and proposed diagnostic algorithm. *Front Neurol*. 2023;14:1308485. doi:10.3389/fneur.2023.1308485.
 9. McCaslin DL, Rivas A, Jacobson GP, Bennett ML. The dissociation of video head impulse test (vHIT) and bithermal caloric test results provide topological localization of vestibular system impairment in patients with "definite" Ménière's disease. *Am J Audiol*. 2015;24(1):1-10.
 10. Jacobson GP, Shepard NT, Barin K, Burkard RF, Janky K, McCaslin DL, eds. *Balance Function Assessment and Management*. 3rd ed. Plural Publishing; 2021.
 11. British Society of Audiology. [Recommended procedure: the caloric test](https://www.thebsa.org.uk/resources/).

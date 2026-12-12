@@ -44,7 +44,7 @@ Combinación de dos moléculas (un activador de Wnt y ácido valproico) inyectad
 
 ### LY3056480 y el consorcio REGAIN
 
-Inhibidor de la vía Notch desarrollado por Eli Lilly y probado por un consorcio europeo financiado por Horizonte 2020 y coordinado desde el University College London. El ensayo de fase 1/2a (Schilder y colaboradores, *Nature Communications*, 2024) incluyó adultos con hipoacusia neurosensorial leve-moderada. El fármaco fue **seguro** y se toleró bien por vía intratimpánica, pero **no mejoró los umbrales audiométricos** a los tres meses, el objetivo principal. Algunos análisis secundarios mostraron cambios en ciertas medidas, que no bastan para afirmar un beneficio. Su valor está en haber demostrado que se pueden hacer ensayos regenerativos rigurosos en el oído y en todo lo aprendido sobre cómo medir la respuesta.
+Inhibidor de la vía Notch desarrollado por Eli Lilly y probado por un consorcio europeo financiado por Horizonte 2020 y coordinado desde el University College London. El ensayo de fase 1/2a (Schilder y colaboradores, *Nature Communications*, 2024) incluyó adultos con hipoacusia neurosensorial leve-moderada (44 en la fase 2a), que recibieron tres inyecciones intratimpánicas en un oído en dos semanas. El fármaco fue **seguro** y se toleró bien, pero **no mejoró los umbrales audiométricos** (media de 2, 4 y 8 kHz) a las 6 ni a las 12 semanas, el objetivo principal. Algunos análisis secundarios mostraron cambios en ciertas medidas, que no bastan para afirmar un beneficio. Su valor está en haber demostrado que se pueden hacer ensayos regenerativos rigurosos en el oído y en todo lo aprendido sobre cómo medir la respuesta.
 
 ### Otoprotección: el único éxito ya en la clínica
 
@@ -86,6 +86,6 @@ El **tiosulfato sódico** administrado por vía intravenosa unas horas después 
 4. Kujawa SG, Liberman MC. Adding insult to injury: cochlear nerve degeneration after "temporary" noise-induced hearing loss. *J Neurosci*. 2009;29:14077-14085.
 5. Izumikawa M, Minoda R, Kawamoto K, et al. Auditory hair cell replacement and hearing improvement by Atoh1 gene therapy in deaf mammals. *Nat Med*. 2005;11:271-276.
 6. McLean WJ, Hinton AS, Herby JTJ, et al. Improved speech intelligibility in subjects with stable sensorineural hearing loss following intratympanic dosing of FX-322 in a phase 1b study. *Otol Neurotol*. 2021;42:e849-e857.
-7. Schilder AGM, Wolpert S, Saeed S, et al. A phase I/IIa safety and efficacy trial of intratympanic gamma-secretase inhibitor as a regenerative drug treatment for sensorineural hearing loss. *Nat Commun*. 2024;15:1896.
+7. Schilder AGM, Wolpert S, Saeed S, et al. A phase I/IIa safety and efficacy trial of intratympanic gamma-secretase inhibitor as a regenerative drug treatment for sensorineural hearing loss. *Nat Commun*. 2024;15:1896. doi:10.1038/s41467-024-45784-0.
 8. Brock PR, Maibach R, Childs M, et al. Sodium thiosulfate for protection from cisplatin-induced hearing loss. *N Engl J Med*. 2018;378:2376-2385.
 9. Freyer DR, Chen L, Krailo MD, et al. Effects of sodium thiosulfate versus observation on development of cisplatin-induced hearing loss in children with cancer (ACCL0431). *Lancet Oncol*. 2017;18:63-74.

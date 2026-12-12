@@ -118,7 +118,7 @@ They will ask how long it has lasted, whether it affects one or both sides, whet
 |---|---|---|
 | Canal dermatitis | **Topical corticosteroids** (low- to mid-potency drops, creams or ointments, short courses), emollients on the outer ear | Widely used in practice; avoid prolonged unsupervised courses |
 | Acute otitis externa | Antibiotic [ear drops](../../farmacos/gotas-oticas/), with or without a steroid, and canal cleaning | The AAO-HNS guideline (2014) recommends topical drops and **advises against oral antibiotics** unless infection spreads beyond the canal or there are risk factors |
-| Otomycosis | **Cleaning** of the canal and **topical antifungals** (clotrimazole and others) or acidifying solutions | Recent meta-analyses (Fan and colleagues, *Journal of Laryngology & Otology*, 2024) confirm the efficacy of topical antifungals; a 2023 review (Yassin and colleagues) compares acidifying solutions with clotrimazole |
+| Otomycosis | **Cleaning** of the canal and **topical antifungals** (clotrimazole and others) or acidifying solutions | A 2024 meta-analysis (Fan and colleagues, *Journal of Laryngology & Otology*; 7 studies, 934 patients) found more cures and fewer recurrences when the canal was filled with antifungal cream than when the cream was merely smeared on; a 2023 review (Yassin and colleagues) concludes that clotrimazole and acidifying agents both appear effective, with too little evidence to prefer one |
 | Malignant otitis externa | Prolonged systemic antibiotics, diabetes control, ENT | Hospital or specialist treatment |
 | Contact dermatitis | Avoid the allergen (nickel, neomycin, mould materials) | Patch tests guide this |
 | Itching from scratching | **Stop using cotton buds** and scratching | Breaks the vicious circle |
@@ -148,9 +148,9 @@ Antibiotic drops **do not cure itching without infection** and repeated use enco
 1. Rosenfeld RM, Schwartz SR, Cannon CR, et al. Clinical practice guideline: acute otitis externa. *Otolaryngol Head Neck Surg*. 2014;150(1 Suppl):S1-24.
 2. Schwartz SR, Magit AE, Rosenfeld RM, et al. Clinical practice guideline (update): earwax (cerumen impaction). *Otolaryngol Head Neck Surg*. 2017;156(1 Suppl):S1-29.
 3. Kaushik V, Malik T, Saeed SR. Interventions for acute otitis externa. *Cochrane Database Syst Rev*. 2010;(1):CD004740.
-4. Fan Y, et al. A meta-analysis comparing the efficacy and safety of different modes of administration of cream in the treatment of otomycosis. *J Laryngol Otol*. 2024.
-5. Wu S, Cheng Y, Lin S, Liu H. A comparison of antifungal drugs and traditional antiseptic medication for otomycosis treatment: a systematic review and meta-analysis. *Front Surg*. 2021;8:739360.
-6. Yassin Z, et al. Comparison of acidifying agents and clotrimazole for treatment of otomycosis: a comprehensive one-way mini-review. *Curr Med Mycol*. 2023.
+4. Fan L, Xu XM, Liu BY, Huang J, Yan DZ. A meta-analysis comparing the efficacy and safety of different modes of administration of cream in the treatment of otomycosis. *J Laryngol Otol*. 2024. doi:10.1017/S0022215124000732.
+5. Wu S, et al. A comparison of antifungal drugs and traditional antiseptic medication for otomycosis treatment: a systematic review and meta-analysis. *Front Surg*. 2021;8:739360.
+6. Yassin Z, et al. Comparison of acidifying agents and clotrimazole for treatment of otomycosis: a comprehensive one-way mini-review. *Curr Med Mycol*. 2023;9(2):45-51.
 7. National Institute for Health and Care Excellence. [Otitis externa: Clinical Knowledge Summary](https://cks.nice.org.uk/topics/otitis-externa/). Current revision.
 8. Carfrae MJ, Kesser BW. Malignant otitis externa. *Otolaryngol Clin North Am*. 2008;41:537-49.
 

@@ -131,7 +131,7 @@ The **nurse** and the **pharmacist** teach the technique for [nasal saline rinse
 | **Biologics** | Severe polyps uncontrolled despite steroids and surgery | Hospital-prescribed according to EPOS/EUFOREA criteria |
 | **Surgery** | [Septoplasty](../../tratamientos/septoplastia/), turbinate surgery, endoscopic sinus surgery, adenoidectomy | When the cause is structural and correctly used medical treatment is not enough |
 
-In the UK **NAIROS** trial (Carrie and colleagues, *Lancet*, 2023), in 378 adults with a deviated septum and at least moderate symptoms, septoplasty improved symptoms at 6 months clearly more than nasal steroid with saline (a difference of about 20 points on the SNOT-22 scale), with a smaller but sustained advantage at 12 months.
+In the UK **NAIROS** trial (Carrie and colleagues, *BMJ*, 2023), in 378 adults with a deviated septum and at least moderate symptoms, septoplasty improved symptoms at 6 months clearly more than nasal steroid with saline (a difference of about 20 points on the SNOT-22 scale), with a smaller but sustained advantage at 12 months.
 
 ## What you can do in the meantime
 
@@ -148,7 +148,7 @@ In the UK **NAIROS** trial (Carrie and colleagues, *Lancet*, 2023), in 378 adult
 1. Fokkens WJ, Lund VJ, Hopkins C, et al. European Position Paper on Rhinosinusitis and Nasal Polyps 2020. *Rhinology*. 2020;58(Suppl 29):1-464.
 2. Payne SC, et al. Clinical practice guideline: adult sinusitis update. *Otolaryngol Head Neck Surg*. 2025;173(Suppl 1):S1-S56.
 3. Allergic Rhinitis and its Impact on Asthma (ARIA)-EAACI 2024-2025 guidelines. Part I: intranasal treatments. *Allergy*. 2026;81(4):954-76 (published online December 2025).
-4. Carrie S, O'Hara J, et al. Septoplasty versus medical management for nasal obstruction in adults with a deviated septum (NAIROS): a multicentre, open-label, randomised controlled trial. *Lancet*. 2023 (published online November 2023).
+4. Carrie S, O'Hara J, Fouweather T, et al. Clinical effectiveness of septoplasty versus medical management for nasal airways obstruction: multicentre, open label, randomised controlled trial. *BMJ*. 2023;383:e075445.
 5. Fokkens WJ, Viskens AS, Backer V, et al. EPOS/EUFOREA update on indication and evaluation of biologics in chronic rhinosinusitis with nasal polyps 2023. *Rhinology*. 2023;61(3):194-202.
 6. Stewart MG, Witsell DL, Smith TL, et al. Development and validation of the Nasal Obstruction Symptom Evaluation (NOSE) scale. *Otolaryngol Head Neck Surg*. 2004;130:157-63.
 7. Seidman MD, et al. Clinical practice guideline: allergic rhinitis. *Otolaryngol Head Neck Surg*. 2015;152(1 Suppl):S1-43.

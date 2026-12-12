@@ -127,7 +127,7 @@ Aunque no existe un fármaco que «apague» el acúfeno, **sí hay tratamientos 
 | **Implante coclear** | Hipoacusia grave o profunda, incluida la unilateral, con acúfeno | Reduce el acúfeno en muchos casos |
 | **Fármacos y suplementos** (betahistina, ginkgo, melatonina, cinc, vitaminas) | — | **No recomendados** para tratar el acúfeno: la evidencia no muestra beneficio |
 
-La **actualización de la guía de la AAO-HNS** publicada en octubre de 2026 mantiene el enfoque no farmacológico e incorpora, según sus primeras reseñas, la valoración del riesgo de autolesión, la neuromodulación bimodal como opción en casos seleccionados y la derivación para valorar implante coclear cuando se cumplen los criterios audiológicos.
+La **actualización de la guía de la AAO-HNS** publicada en 2026 (16 recomendaciones clave) mantiene el enfoque no farmacológico, desaconseja de forma rutinaria fármacos, suplementos y estimulación magnética transcraneal, e incorpora la valoración del riesgo de autolesión, la neuromodulación bimodal como opción cuando el acúfeno se modula con estímulos somatosensoriales y la derivación para valorar implante coclear cuando se cumplen los criterios audiológicos.
 
 ## Qué puedes hacer mientras
 
@@ -150,7 +150,7 @@ La **actualización de la guía de la AAO-HNS** publicada en octubre de 2026 man
 
 1. Jarach CM, Lugo A, Scala M, et al. Global prevalence and incidence of tinnitus: a systematic review and meta-analysis. *JAMA Neurol*. 2022;79:888-900.
 2. Tunkel DE, et al. Clinical practice guideline: tinnitus. *Otolaryngol Head Neck Surg*. 2014;151(2 Suppl):S1-40.
-3. American Academy of Otolaryngology–Head and Neck Surgery Foundation. [Clinical practice guideline: tinnitus update](https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/). *Otolaryngol Head Neck Surg*. 2026.
+3. Adams ME, et al; American Academy of Otolaryngology–Head and Neck Surgery Foundation. [Clinical practice guideline: tinnitus update](https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/). *Otolaryngol Head Neck Surg*. 2026.
 4. National Institute for Health and Care Excellence. [Tinnitus: assessment and management (NG155)](https://www.nice.org.uk/guidance/ng155). 2020.
 5. Cima RFF, Mazurek B, Haider H, et al. A multidisciplinary European guideline for tinnitus: diagnostics, assessment, and treatment. *HNO*. 2019;67(Suppl 1):10-42.
 6. Fuller T, Cima R, Langguth B, et al. Cognitive behavioural therapy for tinnitus. *Cochrane Database Syst Rev*. 2020;1:CD012614.

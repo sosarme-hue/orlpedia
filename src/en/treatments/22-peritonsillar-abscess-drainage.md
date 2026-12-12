@@ -19,7 +19,7 @@ rel: enfermedades/absceso-periamigdalino, enfermedades/amigdalitis-estreptococic
 
 The palatine tonsils are wrapped in a fibrous **capsule** that separates them from the constrictor muscles of the pharynx (see [the pharynx and the tonsils](../../oido-nariz-y-garganta/la-faringe-y-las-amigdalas/)). When a tonsil infection breaks through this capsule, there is first **cellulitis** (diffuse inflammation without pus) and then a collection of pus in the **peritonsillar space**, almost always at the **upper pole**. A complementary theory attributes some cases to infection of the minor salivary glands of **Weber**, located above the tonsil, which explains why some abscesses appear without obvious preceding tonsillitis.
 
-It is a **polymicrobial** infection: the usual organisms are ***Streptococcus pyogenes*** (group A streptococcus), ***Fusobacterium necrophorum***, *Streptococcus anginosus* group and other **anaerobes**. It mainly affects people **aged 15 to 35**, is somewhat more common in **smokers** and usually follows [tonsillitis](../../enfermedades/amigdalitis-estreptococica/) or [acute pharyngitis](../../enfermedades/faringitis-aguda/), whether or not antibiotics were given. In series from the United States and northern Europe, incidence is around **30 cases per 100,000 people per year** (Galioto, *American Family Physician*, 2017; Klug and colleagues, Denmark).
+It is a **polymicrobial** infection: the usual organisms are ***Streptococcus pyogenes*** (group A streptococcus), ***Fusobacterium necrophorum***, *Streptococcus anginosus* group and other **anaerobes**. It mainly affects people **aged 15 to 35**, is somewhat more common in **smokers** and usually follows [tonsillitis](../../enfermedades/amigdalitis-estreptococica/) or [acute pharyngitis](../../enfermedades/faringitis-aguda/), whether or not antibiotics were given. In the United States incidence is around **30 cases per 100,000 people per year** (Galioto, *American Family Physician*, 2017), and about **41 per 100,000** has been reported in Denmark (Klug, 2014), peaking in adolescence and young adulthood.
 
 Typical symptoms are:
 
@@ -87,7 +87,7 @@ This is removal of the tonsils **during the acute episode**, under general anaes
 | **Hot tonsillectomy** | Near-complete resolution and no recurrence on that side | Treats the episode and prevents future abscesses under one anaesthetic | General anaesthetic, admission, tonsillectomy bleeding risk |
 | **Intravenous antibiotics without drainage** | Effective for **cellulitis** and small abscesses | Avoids the procedure | Risk of failure if there is organised pus |
 
-The Cochrane review by **Chang and colleagues (2016)**, comparing aspiration with incision in adults, found **few trials of low quality**: incision might be associated with fewer recurrences, but the difference is uncertain. The choice therefore depends mainly on the team's experience, the person's tolerance and the size and location of the abscess. With any technique, most people **improve clearly within 24-48 hours** and can go home after the procedure or a short period of observation.
+The Cochrane review by **Chang and colleagues (2016)**, comparing aspiration with incision in children aged 8 or over, adolescents and adults, found **few trials, with very low-quality evidence**: recurrence was higher after aspiration, but the difference is uncertain, and incision was associated with more pain in some studies. The choice therefore depends mainly on the team's experience, the person's tolerance and the size and location of the abscess. With any technique, most people **improve clearly within 24-48 hours** and can go home after the procedure or a short period of observation.
 
 ## Risks and complications
 
@@ -161,11 +161,12 @@ In Spain, peritonsillar abscess drainage is carried out in **hospital emergency 
 3. Chang BA, Thamboo A, Burton MJ, Diamond C, Nunez DA. Needle aspiration versus incision and drainage for the treatment of peritonsillar abscess. *Cochrane Database Syst Rev*. 2016;12:CD006287.
 4. Herzon FS. Peritonsillar abscess: incidence, current management practices, and a proposal for treatment guidelines. *Laryngoscope*. 1995;105(8 Pt 3 Suppl 74):1-17.
 5. Johnson RF, Stewart MG, Wright CC. An evidence-based review of the treatment of peritonsillar abscess. *Otolaryngol Head Neck Surg*. 2003;128:332-43.
-6. Galioto NJ. Peritonsillar abscess. *Am Fam Physician*. 2017;95:501-6.
+6. Galioto NJ. Peritonsillar abscess. *Am Fam Physician*. 2017;95(8):501-506.
 7. Klug TE, Greve T, Hentze M. Complications of peritonsillar abscess. *Ann Clin Microbiol Antimicrob*. 2020;19:32.
 8. Klug TE, Rusan M, Fuursted K, Ovesen T. Peritonsillar abscess: complication of acute tonsillitis or Weber's glands infection? *Otolaryngol Head Neck Surg*. 2016;155:199-207.
 9. Lee YJ, Jeong YM, Lee HS, Hwang SH. The efficacy of corticosteroids in the treatment of peritonsillar abscess: a meta-analysis. *Clin Exp Otorhinolaryngol*. 2016;9:89-97.
 10. Piñeiro Pérez R, Álvez González F, Baquero-Artigao F, et al. Actualización del documento de consenso sobre el diagnóstico y tratamiento de la faringoamigdalitis aguda. *An Pediatr (Barc)*. 2020;93:206.e1-206.e8.
 11. Watkinson JC, Clarke RW (eds.). *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8th ed. CRC Press; 2018.
+12. Klug TE. Incidence and microbiology of peritonsillar abscess: the influence of season, age, and gender. *Eur J Clin Microbiol Infect Dis*. 2014. doi:10.1007/s10096-014-2052-8.
 
 *Sources reviewed and updated in December 2026.*

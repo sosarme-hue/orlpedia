@@ -63,7 +63,7 @@ Las escalas más usadas son:
 | **GRBAS** (Hirano, 1981) | **G**rado global, **R**ugosidad (ronquera), **B** soplo (*breathiness*), **A**stenia (debilidad), **S** tensión (*strain*) | Cada rasgo de 0 (normal) a 3 (grave) | Rápida y muy extendida en Europa y en España; poco sensible a cambios pequeños. Variante GRBASI con **I** de inestabilidad |
 | **CAPE-V** (ASHA; Kempster y colaboradores, 2009) | Gravedad global, rugosidad, soplo, tensión, tono, intensidad, resonancia y otros rasgos | Línea analógica de 100 mm, con tareas fijas (vocales, seis frases, habla espontánea) | Más fina para detectar cambios; algo más lenta |
 
-La fiabilidad de estas escalas depende mucho del **entrenamiento** del oyente y del uso de **voces de referencia**; la concordancia entre oyentes es buena para la gravedad global y peor para rasgos como la astenia o la tensión.
+La fiabilidad de estas escalas depende mucho del **entrenamiento** del oyente y del uso de **voces de referencia**; la concordancia entre oyentes es buena para la gravedad global y peor para rasgos como la astenia o la tensión. En 2025 se publicó una versión revisada, el **CAPE-Vr**, con nuevas frases y un formulario rediseñado (Kempster, Nagle y Solomon, *Journal of Voice*).
 
 ### 2. Grabación y análisis acústico
 
@@ -99,7 +99,7 @@ La más sencilla es el **tiempo máximo de fonación**: tras una inspiración pr
 | Cuestionario | Contenido | Interpretación general |
 |---|---|---|
 | **VHI-30** (Índice de Incapacidad Vocal; Jacobson, 1997) | 30 preguntas sobre aspectos funcionales, físicos y emocionales; validado en castellano (Núñez-Batalla y colaboradores, 2007) | De 0 a 120; más alto, más impacto |
-| **VHI-10** (Rosen, 2004) | Versión abreviada de 10 preguntas | De 0 a 40; valores **por encima de 11** se consideran alterados en el estudio original |
+| **VHI-10** (Rosen, 2004) | Versión abreviada de 10 preguntas | De 0 a 40; valores **por encima de 11** se consideran alterados según los valores normativos de Arffa y colaboradores (2012) |
 | **VoiSS**, **V-RQOL** | Síntomas vocales y calidad de vida relacionada con la voz | Alternativas usadas en investigación y en el Reino Unido |
 | **Singing VHI** | Específico para cantantes | Detecta problemas que el VHI general pasa por alto |
 
@@ -131,7 +131,7 @@ El informe suele incluir la puntuación GRBAS o CAPE-V, los parámetros acústic
 - **Puntos de corte por idioma y población.** Los valores de referencia del AVQI o del CPPS varían con el idioma, el sexo, la edad y el programa; hay que usar los validados para cada contexto.
 - **Variabilidad del día a día.** La voz cambia con el cansancio, la hidratación, la hora y el estado emocional; un único registro es una foto.
 - **Subjetividad de la escucha.** Las escalas perceptivas dependen del oyente; la formación y las voces de anclaje reducen el problema, pero no lo eliminan.
-- **Precisión diagnóstica del AVQI.** En los estudios de validación, el AVQI distingue voces normales de disfónicas con un área bajo la curva ROC que suele estar por encima de 0,85-0,90, pero esa capacidad baja en las disfonías leves y fuera del idioma y el equipo en que se validó.
+- **Precisión diagnóstica del AVQI.** En los estudios de validación, el AVQI distingue voces normales de disfónicas con un área bajo la curva ROC que suele rondar o superar 0,85, pero esa capacidad baja en las disfonías leves y fuera del idioma y el equipo en que se validó.
 
 ## Qué se hace en atención primaria y cuándo derivar
 
@@ -140,7 +140,7 @@ En la consulta del médico o la enfermera de familia no se hace un análisis ac�
 | Situación | Actitud |
 |---|---|
 | Ronquera de menos de 3-4 semanas tras un catarro, sin alarma | Reposo vocal relativo, hidratación, no fumar; revisar si no mejora |
-| Ronquera de **más de 4 semanas** sin causa clara, o de **más de 3 semanas en fumador** o mayor de 45 años | Derivar a ORL para laringoscopia; en el Reino Unido, NICE NG12 indica la vía de sospecha de cáncer en mayores de 45 años con ronquera persistente sin explicar |
+| Ronquera de **más de 4 semanas** sin causa clara, o antes si hay **tabaquismo** u otras señales de alarma | Derivar a ORL para laringoscopia; en el Reino Unido, NICE NG12 indica la vía de sospecha de cáncer en mayores de 45 años con ronquera persistente sin explicar |
 | Ronquera con bulto cervical, disfagia, otalgia o sangre al toser | Vía rápida de sospecha de cáncer |
 | Ronquera tras cirugía de tiroides, de tórax o tras intubación | Derivación preferente: posible parálisis de cuerda vocal |
 | Ronquera con estridor o dificultad para respirar | **Urgencias** |
@@ -177,7 +177,7 @@ Ninguno conocido. Es una prueba **no invasiva**, sin radiación, sin contraste y
 4. Hirano M. *Clinical examination of voice*. Viena: Springer; 1981.
 5. Maryn Y, Roy N, De Bodt M, Van Cauwenberge P, Corthals P. Acoustic measurement of overall voice quality: a meta-analysis. *J Acoust Soc Am*. 2009;126(5):2619-2634.
 6. Maryn Y, Corthals P, Van Cauwenberge P, Roy N, De Bodt M. Toward improved ecological validity in the acoustic measurement of overall voice quality: combining continuous speech and sustained vowels. *J Voice*. 2010;24(5):540-555.
-7. Núñez-Batalla F, Díaz-Fresno E, Álvarez-Fernández A, Muñoz Cordero G, Llorente Pendás JL. Aplicación del índice acústico de calidad vocal (AVQI) para la medición objetiva de la gravedad de la disfonía. *Acta Otorrinolaringol Esp*. 2017;68(4):204-211.
+7. Núñez-Batalla F, et al. Aplicación del índice acústico de calidad vocal (AVQI) para la medición objetiva de la gravedad de la disfonía. *Acta Otorrinolaringol Esp*. 2017;68(4):204-211. doi:10.1016/j.otorri.2016.11.010.
 8. Núñez-Batalla F, Corte-Santos P, Señaris-González B, et al. Adaptación y validación del índice de incapacidad vocal (VHI-30) y su versión abreviada (VHI-10) al español. *Acta Otorrinolaringol Esp*. 2007;58(9):386-392.
 9. Jacobson BH, Johnson A, Grywalski C, et al. The Voice Handicap Index (VHI): development and validation. *Am J Speech Lang Pathol*. 1997;6(3):66-70.
 10. Rosen CA, Lee AS, Osborne J, Zullo T, Murry T. Development and validation of the Voice Handicap Index-10. *Laryngoscope*. 2004;114(9):1549-1556.
@@ -185,3 +185,5 @@ Ninguno conocido. Es una prueba **no invasiva**, sin radiación, sin contraste y
 12. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). Versión vigente consultada en 2026.
 13. American Speech-Language-Hearing Association. [Practice Portal: Voice Disorders](https://www.asha.org/practice-portal/clinical-topics/voice-disorders/). Consultado en 2026.
 14. Boersma P, Weenink D. [Praat: doing phonetics by computer](https://www.fon.hum.uva.nl/praat/). Universidad de Ámsterdam; versión actual consultada en 2026.
+15. Arffa RE, Krishna P, Gartner-Schmidt J, Rosen CA. Normative values for the Voice Handicap Index-10. *J Voice*. 2012;26(4):462-465.
+16. Kempster GB, Nagle KF, Solomon NP. Development and rationale for the Consensus Auditory-Perceptual Evaluation of Voice – Revised (CAPE-Vr). *J Voice*. 2025.

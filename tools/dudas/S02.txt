@@ -1,39 +1,11 @@
-Lote S02 — datos no verificados o verificados solo de forma indirecta (diciembre de 2026)
+Lote S02 — revisión de verificación 12-12-2026
 
-05 Oído taponado / Blocked ear
-- Prevalencia de disfunción tubárica del 4-5 % en adultos (Shan A et al., JAMA Otolaryngol Head Neck Surg 2019;145:974-5, NHANES): cifra y paginación de memoria, no releídas.
-- Cifras de tapón de cerumen (1/10 niños, 1/20 adultos, más de la mitad en residencias) tomadas de la guía AAO-HNS 2017 sin releer el texto.
-- «90 % de los niños tiene otitis con derrame antes de la edad escolar»: dato de la guía AAO-HNS 2016, no releído.
-- No se encontró guía de práctica clínica AAO-HNS sobre disfunción de la trompa posterior al consenso de 2019 (búsqueda dic. 2026); se cita el consenso de 2019.
-- NICE NG98 «actualizada en 2023»: tomado de la ficha hermana 02 (S01), no comprobado en la web de NICE.
-- Revisión Cochrane de autoinsuflación (Perera 2013): número y año de la última versión no comprobados.
-- Tsai Do BS et al. 2024 (hipoacusia relacionada con la edad): la frase sobre detectar la pérdida y ofrecer audífonos resume su espíritu; no se comprobó la redacción literal de las recomendaciones ni la paginación.
+Corregido: Fan 2024 (autores Fan L, Xu XM, Liu BY, Huang J, Yan DZ; DOI) y su resultado real (rellenar el conducto con la crema frente a untarla: más curación y menos recidivas; 7 estudios, 934 pacientes), antes mal resumido como «confirma la eficacia de los antifúngicos»; Yassin 2023 completado (Curr Med Mycol 9(2):45-51) y añadida su conclusión; Wu 2021 recortado a «Wu S, et al.»; Rodrigues ALM y Aazh, Audiol Res 2025;15(4):101; Aazh, Brain Sci 2025;15(5):526; quitada la cifra sin fuente «hiperacusia en una de cada tres o cuatro personas con acúfenos»; reescrita la frase que atribuía a la guía AAO-HNSF 2026 y a NICE NG155 el tratamiento de la hiperacusia; añadida fuente (Saber Tehrani et al., Stroke 2018) para el 3-5 % de ictus entre los mareos en urgencias.
 
-06 Mareo y vértigo / Dizziness and vertigo
-- GRACE-3 (Edlow JA et al., Acad Emerg Med 2023;30:442-86): volumen y páginas confirmados en buscador; lista de coautores tras el primero de memoria.
-- Prevalencias de Neuhauser 2005 (7 % vida, 5 % año) y von Brevern 2007 (2,4 %) de memoria; «casi uno de cada tres» con cualquier mareo es aproximación de la literatura epidemiológica, sin fuente primaria comprobada.
-- Mareo = 3-4 % de visitas a urgencias y 3-5 % de ictus entre ellas: cifras de series estadounidenses (Kerber, Newman-Toker) citadas de forma genérica, sin referencia concreta.
-- Revisión Cochrane de Hilton y Pinder 2014: se expresa como «multiplica varias veces» sin cifra exacta (OR aproximada 4-5 recordada, no comprobada).
-- No hay actualización de la guía AAO-HNS de VPPB posterior a 2017 (búsqueda dic. 2026).
-- Solo una fuente de 2023-2026 (GRACE-3); los criterios Bárány más recientes son de 2022. No se encontraron otras guías clave de 2023-2026 con seguridad.
-- Paginaciones de Bárány 2022 (neuritis 32:389-406; migraña vestibular 32:1-6) y de BEMED (BMJ 2016;352:h6816) de memoria.
+Comprobado sin cambios: Shan 2019 (145(10):974-5; 4,6 % en adultos según cita secundaria); NG98 actualizada en octubre de 2023; Paulin 2016 (Noise Health 18(83):178-84); Hilton y Pinder 2014 (11 ensayos, 745 pacientes).
 
-07 Picor de oído / Itchy ear
-- Incidencia de otitis externa 1/123 al año y «10 % a lo largo de la vida»: de la guía AAO-HNS 2014, no releída.
-- Fan Y et al., J Laryngol Otol 2024 (metaanálisis de cremas en otomicosis): primer autor, volumen y páginas no comprobados; solo se vio el título en buscador.
-- Yassin Z et al., Curr Med Mycol 2023: primer autor y conclusiones no comprobados (solo título en buscador); por eso no se resume su resultado.
-- Wu S et al., Front Surg 2021;8:739360: autores tras el primero de memoria.
-- NICE CKS Otitis externa: fecha de la última revisión no comprobada.
-- Carfrae y Kesser 2008 (otitis externa maligna): paginación de memoria.
-- No se encontró guía específica de 2023-2026 sobre picor del conducto auditivo; las dos fuentes recientes son de otomicosis.
-
-08 Molestia por los ruidos / Sensitivity to noise
-- Paulin J et al. 2016 (prevalencia de hiperacusia ~9 %): revista (Noise & Health) y cifra de memoria.
-- Vitoratou S et al., PLoS One 2023 (misofonía 18,4 % en Reino Unido): cifra y número de artículo de memoria.
-- Rodrigues M y Aazh H 2025, revisión sistemática de comorbilidad psiquiátrica: revista no confirmada (aparece en PMC; posiblemente Audiology Research o similar) y nombre del primer autor no verificado.
-- Aazh H, Brain Sci 2025 (Tonndorf Lecture): volumen y páginas no comprobados.
-- «Hiperacusia en una de cada tres o cuatro personas con acúfenos»: estimación aproximada de varias series, sin fuente concreta.
-- Actualización 2026 de la guía de acúfenos de la AAO-HNSF: no verificada directamente (igual que en S01); se afirma solo que trata la hiperacusia como problema asociado, lo que debe confirmarse.
-- Jüris L et al., Behav Res Ther 2014;54:11-9: paginación de memoria.
-
-[Revisión 12-12-2026] Verificación NO realizada: el cupo compartido de búsquedas web del turno estaba agotado desde la primera búsqueda y PubMed/NCBI no es accesible desde la sesión. Corregido: nada. Todo lo anterior sigue pendiente.
+Queda sin comprobar:
+05 — Cifras de tapón de cerumen y de otitis con derrame (guías AAO-HNS 2017 y 2016, de memoria); número de la última versión del Cochrane de autoinsuflación (Perera 2013).
+06 — OR del Cochrane de Epley frente a simulación (se mantiene «multiplica varias veces»); 3-4 % de visitas a urgencias por mareo (sin fuente primaria vista); coautores de GRACE-3 y paginaciones de Bárány 2022 y BEMED.
+07 — Incidencia de otitis externa 1/123 y 10 % de por vida (guía 2014, no releída); fecha de revisión de NICE CKS; paginación de Carfrae 2008.
+08 — Cifra exacta del 9 % de Paulin (coherente con 313/3.374 autodeclarados, no visto en el texto); 18,4 % de Vitoratou 2023; paginación de Jüris 2014.

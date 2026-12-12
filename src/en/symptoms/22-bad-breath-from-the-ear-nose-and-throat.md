@@ -175,6 +175,6 @@ The **dentist** and **hygienist** treat the oral cause, which is the most common
 11. Whitcroft KL, Altundag A, Balungwe P, et al. Position paper on olfactory dysfunction: 2023. *Rhinology*. 2023;61(Suppl 31):1-108.
 12. Mitchell RB, Archer SM, Ishman SL, et al. Clinical practice guideline: tonsillectomy in children (update). *Otolaryngol Head Neck Surg*. 2019;160(1 Suppl):S1-S42.
 13. National Institute for Health and Care Excellence. [Clinical Knowledge Summaries: Halitosis](https://cks.nice.org.uk/topics/halitosis/).
-14. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12).
+14. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). 2015 (last updated May 2025).
 
 *Sources reviewed in December 2026.*

@@ -12,7 +12,7 @@ rel: tratamientos/quimioterapia-e-inmunoterapia-en-cabeza-y-cuello, enfermedades
 
 - **What it is:** Medicines called **immune checkpoint inhibitors** (mainly anti-PD-1 antibodies: **pembrolizumab** and **nivolumab**) that release the "brakes" on T lymphocytes so that they recognise and attack head and neck squamous cell carcinoma.
 - **What it has shown:** In **recurrent or metastatic** disease they prolong survival compared with traditional chemotherapy: in the **KEYNOTE-048** trial (*Lancet*, 2019), pembrolizumab alone cut the risk of death by 39% in tumours with high PD-L1 expression (CPS ≥20). In 2025 the **KEYNOTE-689** trial (*NEJM*) showed benefit when it was given **before and after surgery**.
-- **Current status:** Pembrolizumab is standard first-line treatment for PD-L1-positive recurrent or metastatic disease (FDA, June 2019; European Union, November 2019); nivolumab is used second-line after platinum. The FDA approved perioperative pembrolizumab in June 2025.
+- **Current status:** Pembrolizumab is standard first-line treatment for PD-L1-positive recurrent or metastatic disease (FDA, June 2019; European Union, November 2019); nivolumab is used second-line after platinum. Perioperative pembrolizumab is approved for resectable tumours with CPS ≥1 by the FDA (June 2025) and the European Commission (October 2025).
 - **What we still need to learn:** Why only a minority respond (around 15-20% with monotherapy), how to combine it with radiotherapy (several trials have failed) and which biomarkers best predict response.
 
 ## What it is and why it works
@@ -61,9 +61,9 @@ Two important caveats: the **response rate** with pembrolizumab alone was somewh
 
 The big question now is whether immunotherapy, given **while the immune system is still intact and the tumour has not yet been removed**, can increase cure rates.
 
-- **KEYNOTE-689** (Uppaluri and colleagues, *New England Journal of Medicine*, 2025): 714 patients with resectable, locally advanced (stage III-IVA) squamous cell carcinoma of the oral cavity, larynx, hypopharynx or HPV-negative oropharynx. They received **two cycles of pembrolizumab before surgery**, then pembrolizumab alongside radiotherapy (with or without cisplatin) and as maintenance, versus standard care. **Event-free survival** improved significantly (HR around 0.66 in CPS ≥10 and 0.73 in the whole population), without delaying or preventing surgery in the vast majority. Overall survival was not yet mature at the first analysis.
-- **NIVOPOSTOP** (French GORTEC group, presented at the 2025 ASCO meeting): adding **nivolumab** to **postoperative** chemoradiotherapy in high-risk patients improved disease-free survival (HR around 0.76).
-- The FDA approved perioperative pembrolizumab for resectable tumours with **CPS ≥1** in **June 2025**; the position in Europe and the UK should be checked with the EMA, the MHRA and NICE.
+- **KEYNOTE-689** (Uppaluri and colleagues, *New England Journal of Medicine*, 2025): 714 patients with resectable, locally advanced (stage III-IVA) squamous cell carcinoma of the oral cavity, larynx, hypopharynx or HPV-negative oropharynx. They received **two cycles of pembrolizumab before surgery**, then pembrolizumab alongside radiotherapy (with or without cisplatin) and as maintenance, versus standard care. **Event-free survival** improved significantly (HR 0.66 in CPS ≥10, 0.70 in CPS ≥1 and 0.73 in the whole population; median about 52 versus 30 months in the whole population), without delaying or preventing surgery in the vast majority. Overall survival was not yet mature at the first analysis.
+- **NIVOPOSTOP** (French GORTEC group, presented at the 2025 ASCO meeting): adding **nivolumab** to **postoperative** chemoradiotherapy in high-risk patients improved disease-free survival (HR 0.76; 63.1% versus 52.5% at 3 years), at the cost of more severe toxicity; at the time of writing the full paper has not been published, so it has not yet changed guidelines.
+- The FDA approved perioperative pembrolizumab for resectable tumours with **CPS ≥1** in **June 2025**, and the European Commission, with the same condition, on **29 October 2025**; the UK position should be checked with the MHRA and NICE.
 
 ### The failures: immunotherapy with definitive radiotherapy
 
@@ -101,8 +101,8 @@ In **primary care** it helps to record the treatment in the notes, keep an eye o
 
 ## Current status
 
-- **European Union**: pembrolizumab, alone or with platinum and 5-fluorouracil, first-line for recurrent or metastatic head and neck squamous cell carcinoma with **CPS ≥1** (November 2019); nivolumab second-line after progression on platinum (2017); toripalimab for nasopharyngeal cancer (2024).
-- **United States (FDA)**: in addition, neoadjuvant and adjuvant pembrolizumab for resectable tumours with CPS ≥1 (June 2025).
+- **European Union**: pembrolizumab, alone or with platinum and 5-fluorouracil, first-line for recurrent or metastatic head and neck squamous cell carcinoma with **CPS ≥1** (November 2019); nivolumab second-line after progression on platinum (2017); toripalimab for nasopharyngeal cancer (2024); neoadjuvant and adjuvant pembrolizumab for resectable tumours with CPS ≥1 (October 2025).
+- **United States (FDA)**: neoadjuvant and adjuvant pembrolizumab for resectable tumours with CPS ≥1 (June 2025).
 - **Spain and the UK**: European authorisations apply in Spain, but use in the public system depends on **reimbursement** and the AEMPS therapeutic positioning report; in the UK, NICE technology appraisals determine NHS funding. These drugs are prescribed and given by hospital medical oncology services, and decisions are made in a **multidisciplinary head and neck tumour board** together with the ENT surgeon and the clinical oncologist.
 
 ## Limitations
@@ -127,8 +127,8 @@ For the clinical background to these tumours, see [laryngeal cancer](../../enfer
 1. Ferris RL, Blumenschein G Jr, Fayette J, et al. Nivolumab for recurrent squamous-cell carcinoma of the head and neck (CheckMate 141). *N Engl J Med*. 2016;375:1856-1867.
 2. Cohen EEW, Soulières D, Le Tourneau C, et al. Pembrolizumab versus methotrexate, docetaxel, or cetuximab for recurrent or metastatic head-and-neck squamous cell carcinoma (KEYNOTE-040). *Lancet*. 2019;393:156-167.
 3. Burtness B, Harrington KJ, Greil R, et al. Pembrolizumab alone or with chemotherapy versus cetuximab with chemotherapy for recurrent or metastatic squamous cell carcinoma of the head and neck (KEYNOTE-048). *Lancet*. 2019;394:1915-1928.
-4. Uppaluri R, Haddad RI, Tao Y, et al. Neoadjuvant and adjuvant pembrolizumab in locally advanced head and neck cancer (KEYNOTE-689). *N Engl J Med*. 2025.
-5. Machiels JP, Tao Y, Licitra L, et al. Pembrolizumab plus concurrent chemoradiotherapy versus placebo plus concurrent chemoradiotherapy in patients with locally advanced squamous cell carcinoma of the head and neck (KEYNOTE-412). *Lancet Oncol*. 2024.
+4. Uppaluri R, Haddad RI, Tao Y, et al. Neoadjuvant and adjuvant pembrolizumab in locally advanced head and neck cancer (KEYNOTE-689). *N Engl J Med*. 2025;393(1):37-50. doi:10.1056/NEJMoa2415434.
+5. Machiels JP, Tao Y, Licitra L, et al. Pembrolizumab plus concurrent chemoradiotherapy versus placebo plus concurrent chemoradiotherapy in patients with locally advanced squamous cell carcinoma of the head and neck (KEYNOTE-412). *Lancet Oncol*. 2024;25(5):572-587.
 6. Lee NY, Ferris RL, Psyrri A, et al. Avelumab plus standard-of-care chemoradiotherapy versus chemoradiotherapy alone in patients with locally advanced squamous cell carcinoma of the head and neck (JAVELIN Head and Neck 100). *Lancet Oncol*. 2021;22:450-462.
 7. Mai HQ, Chen QY, Chen D, et al. Toripalimab or placebo plus chemotherapy as first-line treatment in advanced nasopharyngeal carcinoma (JUPITER-02). *Nat Med*. 2021;27:1536-1543.
 8. Gross ND, Miller DM, Khushalani NI, et al. Neoadjuvant cemiplimab for stage II to IV cutaneous squamous-cell carcinoma. *N Engl J Med*. 2022;387:1557-1568.

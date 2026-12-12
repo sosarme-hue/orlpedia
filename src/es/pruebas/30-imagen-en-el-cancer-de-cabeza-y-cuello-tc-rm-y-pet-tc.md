@@ -47,7 +47,7 @@ Los detalles de la ecografía y la punción están en [ecografía cervical y pun
 
 ## Estadificación: T, N y M
 
-El sistema **TNM** de la AJCC y la UICC (8.ª edición, en vigor desde 2017-2018) combina la exploración, la endoscopia, la biopsia y la imagen:
+El sistema **TNM** de la AJCC y la UICC (8.ª edición, en vigor desde 2017-2018; para la **nasofaringe** ya rige la 9.ª versión, publicada en 2024 y aplicada desde enero de 2025, que reagrupa la enfermedad no metastásica en estadios I-III y añade la extensión extraganglionar radiológica avanzada como criterio de N3) combina la exploración, la endoscopia, la biopsia y la imagen:
 
 - **T (tumor):** tamaño y estructuras invadidas. En la cavidad oral se añadió la **profundidad de invasión** (DOI), que se estima con RM o ecografía antes de operar y se mide en la pieza quirúrgica.
 - **N (ganglios):** número, tamaño, lado y **extensión extranodal** (el tumor rompe la cápsula del ganglio). Son sospechosos los ganglios con **necrosis central**, forma redondeada, pérdida del hilio graso, eje corto mayor de unos 10 mm (11 mm en la región yugulodigástrica) o bordes mal definidos. En la 8.ª edición, la extensión extranodal clínica exige signos en la exploración; la imagen sola no basta.
@@ -58,7 +58,7 @@ Además, la PET-TC y la TC de tórax buscan un **segundo tumor primario** sincr�
 
 ## El cáncer de origen desconocido
 
-Cuando una persona consulta por un [bulto en el cuello](../../sintomas/bulto-en-el-cuello/) y la punción demuestra metástasis de carcinoma epidermoide sin tumor visible, hablamos de [cáncer de cabeza y cuello de origen desconocido](../../enfermedades/cancer-de-cabeza-y-cuello-de-origen-desconocido/). La **PET-TC debe hacerse antes de las biopsias dirigidas, la panendoscopia o la amigdalectomía diagnóstica**, porque la inflamación que causan da falsos positivos. En el metaanálisis de Rusthoven y colaboradores (2004), la PET localizó el primario en alrededor de **una cuarta parte** de los casos en los que la exploración y la TC o RM no lo habían encontrado. La guía NICE NG36 recomienda ofrecer PET-TC en este escenario.
+Cuando una persona consulta por un [bulto en el cuello](../../sintomas/bulto-en-el-cuello/) y la punción demuestra metástasis de carcinoma epidermoide sin tumor visible, hablamos de [cáncer de cabeza y cuello de origen desconocido](../../enfermedades/cancer-de-cabeza-y-cuello-de-origen-desconocido/). La **PET-TC debe hacerse antes de las biopsias dirigidas, la panendoscopia o la amigdalectomía diagnóstica**, porque la inflamación que causan da falsos positivos. En el metaanálisis de Rusthoven y colaboradores (2004), la PET localizó el primario en alrededor de **una cuarta parte** de los casos en los que la exploración y la TC o RM no lo habían encontrado. La guía NICE NG36 recomienda considerar la PET-TC como primera prueba para buscar el primario en este escenario.
 
 ## Después del tratamiento: la PET-TC a las 12 semanas
 
@@ -154,8 +154,9 @@ El médico de familia no pide la PET-TC ni la RM de estadificación, pero sí **
 7. Machiels JP, René Leemans C, Golusinski W, et al. Squamous cell carcinoma of the oral cavity, larynx, oropharynx and hypopharynx: EHNS-ESMO-ESTRO Clinical Practice Guidelines for diagnosis, treatment and follow-up. *Ann Oncol*. 2020;31(11):1462-1475.
 8. Bossi P, Chan AT, Licitra L, et al. Nasopharyngeal carcinoma: ESMO-EURACAN Clinical Practice Guidelines for diagnosis, treatment and follow-up. *Ann Oncol*. 2021;32(4):452-465.
 9. National Comprehensive Cancer Network. [NCCN Clinical Practice Guidelines in Oncology: Head and Neck Cancers](https://www.nccn.org/guidelines/category_1). Versión vigente, 2026.
-10. National Institute for Health and Care Excellence. [Cancer of the upper aerodigestive tract: assessment and management in people aged 16 and over (NG36)](https://www.nice.org.uk/guidance/ng36). 2016.
+10. National Institute for Health and Care Excellence. [Cancer of the upper aerodigestive tract: assessment and management in people aged 16 and over (NG36)](https://www.nice.org.uk/guidance/ng36). 2016 (actualizada en 2018).
 11. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). 2015, con actualizaciones posteriores.
 12. Boellaard R, Delgado-Bolton R, Oyen WJ, et al. FDG PET/CT: EANM procedure guidelines for tumour imaging: version 2.0. *Eur J Nucl Med Mol Imaging*. 2015;42(2):328-354.
 13. Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. *CA Cancer J Clin*. 2024;74(3):229-263.
 14. Lydiatt WM, Patel SG, O'Sullivan B, et al. Head and neck cancers—major changes in the American Joint Committee on Cancer eighth edition cancer staging manual. *CA Cancer J Clin*. 2017;67(2):122-137.
+15. Ninth version of the AJCC and UICC nasopharyngeal cancer TNM staging classification. *JAMA Oncol*. 2024. doi:10.1001/jamaoncol.2024.4354.

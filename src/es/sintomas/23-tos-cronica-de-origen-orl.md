@@ -130,7 +130,7 @@ El **logopeda** tiene un papel destacado en la tos refractaria: enseña a recono
 | **Logopedia y fisioterapia** | Primera línea en la tos refractaria; sin efectos adversos |
 | **Morfina de liberación lenta a dosis bajas** | Mejoró la tos en un ensayo cruzado (Morice, *Am J Respir Crit Care Med*, 2007); la ERS la propone en casos seleccionados, con vigilancia de efectos adversos |
 | **Gabapentina o pregabalina** | Mejoraron la calidad de vida en ensayos (Ryan, *Lancet*, 2012; Vertigan, *Chest*, 2016, con logopedia); efectos adversos frecuentes (mareo, somnolencia) |
-| **Gefapixant** (antagonista P2X3) | En los ensayos COUGH-1 y COUGH-2 (*Lancet*, 2022) redujo de forma moderada la frecuencia de la tos; altera el gusto en muchos pacientes. La Agencia Europea del Medicamento lo autorizó en 2023; su financiación y disponibilidad en España deben consultarse en CIMA |
+| **Gefapixant** (antagonista P2X3) | En los ensayos COUGH-1 y COUGH-2 (*Lancet*, 2022) redujo de forma moderada la frecuencia de la tos; altera el gusto en muchos pacientes. Se autorizó en la Unión Europea en septiembre de 2023, tras el dictamen favorable de la Agencia Europea de Medicamentos; su financiación y disponibilidad en España deben consultarse en CIMA |
 | **Antitusivos de venta libre** (dextrometorfano, jarabes) | Poca evidencia en la tos crónica; no tratan la causa (ver [fármacos para la tos y la garganta](../../farmacos/farmacos-para-la-tos-y-la-garganta-que-funciona/)) |
 
 Ninguno de estos tratamientos debe tomarse sin indicación y seguimiento médico; las dosis las fija el profesional según la ficha técnica.
@@ -161,9 +161,9 @@ Ninguno de estos tratamientos debe tomarse sin indicación y seguimiento médico
 9. McGarvey LP, Birring SS, Morice AH, et al. Efficacy and safety of gefapixant, a P2X3 receptor antagonist, in refractory chronic cough and unexplained chronic cough (COUGH-1 and COUGH-2). *Lancet*. 2022;399(10328):909-23.
 10. European Medicines Agency. [Lyfnua (gefapixant): EPAR](https://www.ema.europa.eu/en/medicines/human/EPAR/lyfnua). 2023.
 11. Payne SC, et al. Clinical practice guideline: adult sinusitis update. *Otolaryngol Head Neck Surg*. 2025;173(Suppl 1):S1-S56.
-12. Lechien JR, et al. Dubai definition and diagnostic criteria of laryngopharyngeal reflux: the IFOS consensus. *Laryngoscope*. 2024.
+12. Lechien JR, Vaezi MF, Chan WW, et al. The Dubai definition and diagnostic criteria of laryngopharyngeal reflux: the IFOS consensus. *Laryngoscope*. 2024;134(4):1614-24. doi:10.1002/lary.31134.
 13. Chang AB, Oppenheimer JJ, Weinberger MM, et al. Management of children with chronic wet cough and protracted bacterial bronchitis: CHEST guideline and expert panel report. *Chest*. 2017;151(4):884-90.
-14. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12).
+14. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). 2015 (última actualización: mayo de 2025).
 15. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: fichas técnicas](https://cima.aemps.es/).
 
 *Fuentes revisadas en diciembre de 2026.*

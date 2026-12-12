@@ -35,7 +35,7 @@ En España la referencia sigue siendo el **documento de consenso de la SEORL-CCC
 |---|---|---|
 | **Obstrucción nasal crónica** por hipertrofia adenoidea (respiración oral, ronquido, voz nasal) que no mejora con tratamiento médico | Indicación aceptada (consenso SEORL-CCC-AEP) | Antes conviene un ensayo de corticoide intranasal de varias semanas |
 | **Apnea obstructiva del sueño infantil** | AAO-HNS 2019: la adenoamigdalectomía es el tratamiento de primera línea cuando hay hipertrofia adenoamigdalar | La adenoidectomía **sola** se reserva para niños con amígdalas pequeñas o lactantes con adenoides obstructivas |
-| **Otitis media con derrame** persistente, niño de **4 años o más** | AAO-HNS 2016: puede recomendarse tubos, adenoidectomía o ambos; **no** como primera cirugía en menores de 4 años salvo otra indicación (obstrucción nasal, adenoiditis crónica) | NICE NG233 propone valorarla junto con los tubos si hay síntomas nasales o respiratorios persistentes |
+| **Otitis media con derrame** persistente, niño de **4 años o más** | AAO-HNS 2016: puede recomendarse tubos, adenoidectomía o ambos; **no** como primera cirugía en menores de 4 años salvo otra indicación (obstrucción nasal, adenoiditis crónica) | NICE NG233 propone valorar la adenoidectomía adyuvante cuando se van a colocar tubos, salvo anomalías del paladar |
 | **Recolocación de tubos** de ventilación | Reduce la probabilidad de necesitar una nueva cirugía | Indicación clásica en niños mayores |
 | **Adenoiditis crónica** o rinorrea purulenta persistente pese a tratamiento | Indicación aceptada | Descartar antes una rinosinusitis o un cuerpo extraño |
 | **Otitis media aguda recurrente** | Beneficio pequeño e incierto; no se recomienda de rutina sin otra indicación | Mejor valorar tubos si hay derrame entre episodios |
@@ -71,7 +71,7 @@ En la apnea infantil, el tratamiento de referencia es la **adenoamigdalectomía*
 
 - El metaanálisis de **datos individuales de Boonacker y colaboradores** (*Health Technology Assessment*, 2014) encontró que la adenoidectomía, sola o con tubos, reduce el tiempo con derrame y los episodios de otitis, sobre todo en **niños de 4 años o más**; en los menores de 2 años el beneficio era mínimo.
 - El metaanálisis de **Mikals y Brigger** (*JAMA Otolaryngology–Head & Neck Surgery*, 2014) concluyó que añadir la adenoidectomía a la **primera** colocación de tubos reduce la necesidad de nuevas cirugías en niños de **4 años o más**, pero no en los más pequeños.
-- La revisión Cochrane de **Mackeith y colaboradores (2023)** sobre la adenoidectomía en la otitis media con derrame concluyó que probablemente aumenta la resolución del derrame a medio plazo, con un **efecto pequeño o incierto sobre la audición**. Por eso no es una «cura» de la otitis serosa, sino una opción más en niños seleccionados.
+- La revisión Cochrane de **MacKeith y colaboradores (2023)** sobre la adenoidectomía en la otitis media con derrame concluyó que probablemente aumenta la resolución del derrame a medio plazo, con un **efecto pequeño o incierto sobre la audición**. Por eso no es una «cura» de la otitis serosa, sino una opción más en niños seleccionados.
 
 ### Infecciones respiratorias y otitis aguda de repetición
 
@@ -158,8 +158,8 @@ La adenoidectomía está incluida en la **cartera común de servicios del Sistem
 3. Rosenfeld RM, Shin JJ, Schwartz SR, et al. Clinical practice guideline: otitis media with effusion (update). *Otolaryngol Head Neck Surg*. 2016;154(1 Suppl):S1-S41.
 4. Rosenfeld RM, Tunkel DE, Schwartz SR, et al. Clinical practice guideline: tympanostomy tubes in children (update). *Otolaryngol Head Neck Surg*. 2022;166(1 Suppl):S1-S55.
 5. National Institute for Health and Care Excellence. [Otitis media with effusion in under 12s (NG233)](https://www.nice.org.uk/guidance/ng233). 2023.
-6. Redline S, Cook K, Chervin RD, et al. Adenotonsillectomy for snoring and mild sleep apnea in children: the PATS randomized clinical trial. *JAMA*. 2023;330:2084-95.
-7. Mackeith S, Mulvaney CA, Galbraith K, et al. Adenoidectomy for otitis media with effusion (OME) in children. *Cochrane Database Syst Rev*. 2023.
+6. Redline S, Cook K, Chervin RD, et al. Adenotonsillectomy for snoring and mild sleep apnea in children: the PATS randomized clinical trial. *JAMA*. 2023;330(21):2084-2095.
+7. MacKeith S, Mulvaney CA, Galbraith K, et al. Adenoidectomy for otitis media with effusion (OME) in children. *Cochrane Database Syst Rev*. 2023;10:CD015252. doi:10.1002/14651858.CD015252.pub2.
 8. Marcus CL, Moore RH, Rosen CL, et al. A randomized trial of adenotonsillectomy for childhood sleep apnea (CHAT). *N Engl J Med*. 2013;368:2366-76.
 9. Boonacker CW, Rovers MM, Browning GG, et al. Adenoidectomy with or without grommets for children with otitis media: an individual patient data meta-analysis. *Health Technol Assess*. 2014;18(5).
 10. Mikals SJ, Brigger MT. Adenoidectomy as an adjuvant to primary tympanostomy tube placement: a systematic review and meta-analysis. *JAMA Otolaryngol Head Neck Surg*. 2014;140:95-101.

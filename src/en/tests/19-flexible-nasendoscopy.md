@@ -129,7 +129,7 @@ Nurses and speech and language therapists are involved in preparation and follow
 2. Pynnonen MA, Gillespie MB, Roman B, et al. Clinical practice guideline: evaluation of the neck mass in adults. *Otolaryngol Head Neck Surg*. 2017;157(2 Suppl):S1-S30.
 3. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). Current version accessed December 2026.
 4. Lechien JR, Vaezi MF, Chan WW, et al. The Dubai definition and diagnostic criteria of laryngopharyngeal reflux: the IFOS consensus. *Laryngoscope*. 2024;134:1614-1624.
-5. Sunkaraneni VS, Jones SE. Topical anaesthetic or vasoconstrictor preparations for flexible fibre-optic nasal pharyngoscopy and laryngoscopy. *Cochrane Database Syst Rev*. 2011;(3):CD005606.
+5. Sunkaraneni VS, Jones SE. Topical anaesthetic or vasoconstrictor preparations for flexible fibre-optic nasal pharyngoscopy and laryngoscopy. *Cochrane Database Syst Rev*. 2011;(3):CD005606. doi:10.1002/14651858.CD005606.pub2.
 6. National Comprehensive Cancer Network. [NCCN Clinical Practice Guidelines in Oncology: Head and Neck Cancers](https://www.nccn.org/guidelines). Current 2026 version.
 7. Machiels JP, René Leemans C, Golusinski W, et al. Squamous cell carcinoma of the oral cavity, larynx, oropharynx and hypopharynx: EHNS-ESMO-ESTRO Clinical Practice Guidelines for diagnosis, treatment and follow-up. *Ann Oncol*. 2020;31(11):1462-1475.
 8. National Institute for Health and Care Excellence. [Cancer of the upper aerodigestive tract: assessment and management in people aged 16 and over (NG36)](https://www.nice.org.uk/guidance/ng36).

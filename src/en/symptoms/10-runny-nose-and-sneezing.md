@@ -154,7 +154,7 @@ No treatment substantially shortens a cold. The Cochrane review of **vitamin C**
 
 ## Sources
 
-1. Allergic Rhinitis and its Impact on Asthma (ARIA)-EAACI 2024-2025 guidelines. Part I: intranasal treatments. *Allergy*. 2026;81(4):954-76 (published online December 2025); and Part II: oral and ocular treatments.
+1. Allergic Rhinitis and its Impact on Asthma (ARIA)-EAACI 2024-2025 guidelines. Part I: intranasal treatments. *Allergy*. 2026;81(4):954-76 (published online December 2025); and Part II: oral and ocular treatments. *Allergy*. 2026;81(6):1947-70. doi:10.1111/all.70305.
 2. Bousquet J, Schünemann HJ, Togias A, et al. Next-generation Allergic Rhinitis and Its Impact on Asthma (ARIA) guidelines for allergic rhinitis based on GRADE and real-world evidence. *J Allergy Clin Immunol*. 2020;145:70-80.
 3. Payne SC, et al. Clinical practice guideline: adult sinusitis update. *Otolaryngol Head Neck Surg*. 2025;173(Suppl 1):S1-S56.
 4. Fokkens WJ, Lund VJ, Hopkins C, et al. European Position Paper on Rhinosinusitis and Nasal Polyps 2020. *Rhinology*. 2020;58(Suppl 29):1-464.

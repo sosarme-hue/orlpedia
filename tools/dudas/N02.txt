@@ -1,36 +1,8 @@
-NOTA 12/12/2026 (revisión): el cupo compartido del buscador web (200 búsquedas) se agotó antes de poder revisar este lote; no se ha corregido nada y sigue pendiente todo lo que figura abajo.
+REVISIÓN CIENTÍFICA 12/12/2026 (lote N02, cupo compartido: 28 búsquedas para N01-N03).
+CORREGIDO: 06 ACHIEVE: sustituida la cifra errónea «0,002 DE/año» por −0,200 frente a −0,202 DE en 3 años; ARIC −0,211 frente a −0,402 DE (análisis de sensibilidad preespecificado). 07 TENT-A1: THI −14,6 puntos (dato de la empresa) y 86 % de usuarios cumplidores con mejoría. 08: NRG-HN005 ya comunicado (ASTRO 2024): SLP a 2 años 98,1 % vs 88,6 % vs 90,3 %, sin no inferioridad (añadida referencia); PATHOS cerró reclutamiento en octubre 2024 (1.349 pacientes), resultados pendientes; KEYNOTE-689 NEJM 2025;393:37-50 y aprobación UE (octubre 2025).
 
-Lote N02 — datos no verificados (el cupo de búsquedas web estaba agotado al empezar; todo se redactó con conocimiento previo, de forma prudente)
-
-05 Audífonos sin receta e IA
-- Federal Register 87:50698 (17-08-2022) y límites de salida (111/117 dB SPL): de memoria.
-- Humes 2017: n=154 y detalles del diseño (tres aparatos preajustados).
-- De Sousa 2023 (JAMA Otolaryngol 149:522-530): n=64, 6 semanas.
-- Sabin 2020 Trends Hear 24:2331216519900589: número de artículo de memoria.
-- OMS: «solo un 17 % de quienes se beneficiarían usan audífono»: cifra del World Report on Hearing 2021, no recomprobada.
-- Disponibilidad en Europa/España/Reino Unido de la función de audífono de auriculares de consumo: no confirmada (se dejó genérico).
-- Cartera ortoprotésica del SNS: cobertura de audífonos en niños y jóvenes (creo que hasta 26 años, Orden SCB/480/2019): no citada con edad por no poder comprobarla.
-
-06 ACHIEVE
-- Diferencia 0,002 DE/año en el total y 48 % en ARIC: de memoria (Lancet 2023;402:786-797).
-- Análisis secundarios posteriores (soledad, red social): no localizados ni citados con referencia; frase prudente.
-- Yeo 2023 (>137.000 participantes, −19 %) y Jiang 2023 (+42 %): de memoria.
-- Deal 2018 (diseño ACHIEVE), referencia de memoria.
-- NICE NG98: recomendación de valoración auditiva en sospecha de demencia, de memoria.
-
-07 Neuromodulación bimodal
-- TENT-A1: reducción media del THI «unos 14 puntos» y proporción de mejoría: aproximadas.
-- TENT-A2: n≈190.
-- TENT-A3 (Nat Commun 2024;15:6806): resultados descritos solo cualitativamente; autores secundarios de la cita de memoria.
-- Jones 2023 (JAMA Netw Open 6:e2315914): n=99, doble ciego, magnitud del efecto no detallada.
-- Autorización De Novo de la FDA: marzo de 2023 (sin día).
-- Disponibilidad en clínicas privadas del Reino Unido y en España; coste «varios miles»: no verificado.
-
-08 Desintensificación VPH
-- NRG-HN005: no he podido confirmar si ya se han publicado/comunicado resultados de fase II/III; se redactó como pendiente.
-- PATHOS: no he podido confirmar sus resultados; se redactó como «en análisis/esperados».
-- ECOG 3311: 2-y PFS 94,9 % vs 96,0 % y n=495: de memoria.
-- KEYNOTE-689 (NEJM 2025) y aprobación FDA en 2025: sin volumen/páginas.
-- Proporción de tumores VPH+ en España («menor, en aumento»): sin cifra.
-- Vacuna VPH en chicos a los 12 años en España (desde 2023 aprox.): no recomprobada.
-- Protonterapia: no se cita el ensayo de fase III (MD Anderson) por no poder verificarlo.
+QUEDA SIN COMPROBAR:
+05 - Todo: Federal Register 87:50698 y límites de salida; Humes 2017 (n=154); De Sousa 2023 (n=64); número de artículo de Sabin 2020; 17 % de la OMS; disponibilidad europea de auriculares-audífono; cartera ortoprotésica del SNS.
+06 - Yeo 2023 y Jiang 2023 (cifras), Deal 2018, NICE NG98.
+07 - TENT-A2 (n≈190), TENT-A3 (detalles), Jones 2023, fecha De Novo FDA (marzo 2023), disponibilidad y coste en España/Reino Unido; la cifra 14,6 del THI procede de la empresa, no del artículo.
+08 - ECOG 3311 (94,9 % vs 96,0 %, n=495) de memoria; proporción de tumores VPH+ en España; vacunación VPH en chicos; protonterapia; referencia de NRG-HN005 citada como presentación (sin artículo completo localizado).

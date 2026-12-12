@@ -13,7 +13,7 @@ rel: enfermedades/rinitis-alergica, guias/aria-rinitis-alergica, tratamientos/in
 - **What it is for:** To find out whether rhinitis is **allergic** and **to what** (house dust mite, pollens, animal dander, moulds). This allows targeted avoidance and, above all, the decision to use and choose [allergen immunotherapy](../../tratamientos/inmunoterapia-con-alergenos/).
 - **How it is done:** The test of choice is **skin prick testing** (drops of extract on the forearm and a tiny superficial prick, read after 15-20 minutes). Alternative or complement: **specific IgE in blood**, with or without **component-resolved (molecular) diagnosis**. In doubtful cases, a **nasal allergen challenge**.
 - **What the result means:** A positive test shows **sensitisation**; it is only **allergy** if it fits the symptoms (season, place, exposure). A negative test with clear symptoms may mean non-allergic rhinitis or, sometimes, local allergic rhinitis.
-- **Limitations:** A quarter or more of people without symptoms may test positive; antihistamines distort skin prick results; no test works without a good history. "Food intolerance" IgG tests and bioresonance tests **have no validity**.
+- **Limitations:** A substantial proportion of people without symptoms test positive (sensitisation without allergy); antihistamines distort skin prick results; no test works without a good history. "Food intolerance" IgG tests and bioresonance tests **have no validity**.
 
 ## What they are
 
@@ -96,11 +96,11 @@ Skin prick testing causes a **barely noticeable prick** and, if positive, **itch
 | Negative | Symptoms with irritants, cold, food, temperature changes | **Non-allergic rhinitis** (vasomotor, gustatory, hormonal, drug-induced) |
 | Positive control negative | — | Test **not interpretable** (antihistamines, poorly reactive skin) |
 
-More than half of people with allergic rhinitis are sensitised to several allergens. Importantly, allergic rhinitis and **asthma** often coexist, and ARIA recommends asking about lower respiratory symptoms in all persistent rhinitis.
+Many people with allergic rhinitis are sensitised to several allergens (polysensitisation). Importantly, allergic rhinitis and **asthma** often coexist, and ARIA recommends asking about lower respiratory symptoms in all persistent rhinitis.
 
 ## Sensitivity, specificity and limitations
 
-- Skin prick testing and serum IgE have **good sensitivity** (usually above 80-85% against challenge) for well-standardised aeroallergens, but their **predictive value** depends on the history: many people in the general population are sensitised without symptoms.
+- Skin prick testing and serum IgE have **good sensitivity** for well-standardised aeroallergens, but their **predictive value** depends on the history: many people in the general population are sensitised without symptoms.
 - **Extracts** differ between manufacturers and allergens (moulds and some danders are less well standardised).
 - Age: wheals are smaller in infants and older people.
 - Agreement between skin prick and serum IgE is good but not complete; one may be positive and the other not.
@@ -108,7 +108,7 @@ More than half of people with allergic rhinitis are sensitised to several allerg
 
 ## Risks
 
-Skin prick testing is **very safe**: systemic reactions are **exceptional** (well under 1 in 10,000 tests with aeroallergens). Even so, it is done where anaphylaxis can be treated, with observation afterwards. A nasal challenge can trigger asthma in predisposed people, so lung function is monitored. A blood test carries only the usual minor discomfort.
+Skin prick testing is **very safe**: systemic reactions are **rare** (in published series, roughly 0.02-0.4% of patients, almost always mild) and anaphylaxis is exceptional (one case in about 55,000 patients in an Italian series). Even so, it is done where anaphylaxis can be treated, with observation afterwards. A nasal challenge can trigger asthma in predisposed people, so lung function is monitored. A blood test carries only the usual minor discomfort.
 
 ## Who does what and when to refer
 

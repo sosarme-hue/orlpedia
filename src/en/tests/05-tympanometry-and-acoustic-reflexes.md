@@ -101,7 +101,7 @@ With normal hearing, the reflex appears with tones of about **70 to 100 dB HL**.
 
 ## Sensitivity, specificity and limitations
 
-- For **middle ear effusion**, a type B tympanogram has acceptable sensitivity and specificity compared with findings at myringotomy (sensitivity of around 80-90% in the classic series, with somewhat lower specificity that varies with the study and cut-off). Well-performed **pneumatic otoscopy** is similarly or more accurate; the AAO-HNS guideline (2016) makes it the primary test and reserves tympanometry to confirm uncertain cases.
+- For **middle ear effusion**, a type B tympanogram has acceptable sensitivity and specificity compared with findings at myringotomy (in the review by Takata and colleagues, *Pediatrics*, 2003, treating a flat or type B curve as abnormal gave a sensitivity of about 81% and a specificity of about 75%, figures that change considerably with the cut-off used). Well-performed **pneumatic otoscopy** is similarly or more accurate; the AAO-HNS guideline (2016) makes it the primary test and reserves tympanometry to confirm uncertain cases.
 - A type **C** trace is not a disease: many healthy children go through phases of negative pressure with colds and return to normal without treatment.
 - It **does not measure hearing**: a type A trace is compatible with severe sensorineural loss, and a type B trace does not tell us how much a child hears. Decisions about persistent glue ear depend mainly on **audiometry** and its impact, not on the tympanogram (see [paediatric audiometry](../audiometria-infantil/)).
 - **False results**: movement, crying, swallowing or talking during the test; a poor seal or a probe pressed against the canal wall; wax. In young infants, a 226 Hz tone gives false normal results.
@@ -144,3 +144,4 @@ Many GP surgeries and paediatric clinics do not have a tympanometer; where they 
 8. Tsai Do BS, Bush ML, Weinreich HM, et al. Clinical Practice Guideline: Age-Related Hearing Loss. *Otolaryngol Head Neck Surg*. 2024;170(S2):S1-S54.
 9. Katz J, Chasin M, English K, Hood LJ, Tillery KL, eds. *Handbook of Clinical Audiology*. 7th ed. Wolters Kluwer; 2015.
 10. World Health Organization. [World report on hearing](https://www.who.int/publications/i/item/9789240020481). Geneva: WHO; 2021.
+11. Takata GS, Chan LS, Morphew T, et al. Evidence assessment of the accuracy of methods of diagnosing middle ear effusion in children with otitis media with effusion. *Pediatrics*. 2003;112(6):1379-1387.

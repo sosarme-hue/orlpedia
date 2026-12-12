@@ -118,7 +118,7 @@ Preguntará cuánto dura, si es de uno o de los dos lados, si duele o supura, qu
 |---|---|---|
 | Dermatitis del conducto | **Corticoides tópicos** (gotas, cremas o pomadas de baja-media potencia, ciclos cortos), emolientes en la oreja | Uso clínico extendido; evitar ciclos prolongados sin control |
 | Otitis externa aguda | [Gotas óticas](../../farmacos/gotas-oticas/) antibióticas, con o sin corticoide, y limpieza del conducto | La guía de la AAO-HNS (2014) recomienda gotas tópicas y **desaconseja los antibióticos orales** salvo extensión fuera del conducto o factores de riesgo |
-| Otomicosis | **Limpieza** del conducto y **antifúngicos tópicos** (clotrimazol y otros) o soluciones acidificantes | Los metaanálisis recientes (Fan y colaboradores, *Journal of Laryngology & Otology*, 2024) confirman la eficacia de los antifúngicos tópicos; una revisión de 2023 (Yassin y colaboradores) compara las soluciones acidificantes con el clotrimazol |
+| Otomicosis | **Limpieza** del conducto y **antifúngicos tópicos** (clotrimazol y otros) o soluciones acidificantes | Un metaanálisis de 2024 (Fan y colaboradores, *Journal of Laryngology & Otology*; 7 estudios, 934 pacientes) encontró más curaciones y menos recidivas al rellenar el conducto con la crema antifúngica que al solo untarla; una revisión de 2023 (Yassin y colaboradores) concluye que el clotrimazol y los acidificantes parecen eficaces, sin pruebas suficientes para preferir uno |
 | Otitis externa maligna | Antibióticos sistémicos prolongados, control de la diabetes, ORL | Tratamiento hospitalario o especializado |
 | Dermatitis de contacto | Evitar el alérgeno (níquel, neomicina, materiales del molde) | Las pruebas de parche orientan |
 | Picor por rascado | **Dejar los bastoncillos** y el rascado | Rompe el círculo vicioso |
@@ -148,9 +148,9 @@ Las gotas antibióticas **no curan el picor sin infección** y su uso repetido f
 1. Rosenfeld RM, Schwartz SR, Cannon CR, et al. Clinical practice guideline: acute otitis externa. *Otolaryngol Head Neck Surg*. 2014;150(1 Suppl):S1-24.
 2. Schwartz SR, Magit AE, Rosenfeld RM, et al. Clinical practice guideline (update): earwax (cerumen impaction). *Otolaryngol Head Neck Surg*. 2017;156(1 Suppl):S1-29.
 3. Kaushik V, Malik T, Saeed SR. Interventions for acute otitis externa. *Cochrane Database Syst Rev*. 2010;(1):CD004740.
-4. Fan Y, et al. A meta-analysis comparing the efficacy and safety of different modes of administration of cream in the treatment of otomycosis. *J Laryngol Otol*. 2024.
-5. Wu S, Cheng Y, Lin S, Liu H. A comparison of antifungal drugs and traditional antiseptic medication for otomycosis treatment: a systematic review and meta-analysis. *Front Surg*. 2021;8:739360.
-6. Yassin Z, et al. Comparison of acidifying agents and clotrimazole for treatment of otomycosis: a comprehensive one-way mini-review. *Curr Med Mycol*. 2023.
+4. Fan L, Xu XM, Liu BY, Huang J, Yan DZ. A meta-analysis comparing the efficacy and safety of different modes of administration of cream in the treatment of otomycosis. *J Laryngol Otol*. 2024. doi:10.1017/S0022215124000732.
+5. Wu S, et al. A comparison of antifungal drugs and traditional antiseptic medication for otomycosis treatment: a systematic review and meta-analysis. *Front Surg*. 2021;8:739360.
+6. Yassin Z, et al. Comparison of acidifying agents and clotrimazole for treatment of otomycosis: a comprehensive one-way mini-review. *Curr Med Mycol*. 2023;9(2):45-51.
 7. National Institute for Health and Care Excellence. [Otitis externa: Clinical Knowledge Summary](https://cks.nice.org.uk/topics/otitis-externa/). Revisión vigente.
 8. Carfrae MJ, Kesser BW. Malignant otitis externa. *Otolaryngol Clin North Am*. 2008;41:537-49.
 

@@ -34,11 +34,11 @@ The decision combines **ultrasound** (with risk systems such as the European Thy
 | Bethesda category (2023) | Meaning | Approximate risk of malignancy | Usual approach |
 |---|---|---|---|
 | I. Non-diagnostic | Insufficient sample | Variable | Repeat aspiration |
-| II. Benign | Colloid nodule, thyroiditis | Very low (around 2-7%) | Surveillance; surgery only if compressive or growing considerably |
-| III. Atypia of undetermined significance | Uncertain changes | Around 15-30% | Repeat aspiration, molecular testing or diagnostic lobectomy |
-| IV. Follicular neoplasm | Follicular pattern | Around 25-40% | Diagnostic lobectomy or molecular testing |
-| V. Suspicious for malignancy | Features of carcinoma | Around 65-80% | Surgery |
-| VI. Malignant | Carcinoma (papillary in most) | Over 95% | Surgery (or active surveillance for selected microcarcinomas) |
+| II. Benign | Colloid nodule, thyroiditis | Very low (mean 4%; 2-7%) | Surveillance; surgery only if compressive or growing considerably |
+| III. Atypia of undetermined significance | Uncertain changes | Mean 22% (13-30%) | Repeat aspiration, molecular testing or diagnostic lobectomy |
+| IV. Follicular neoplasm | Follicular pattern | Mean 30% (23-34%) | Diagnostic lobectomy or molecular testing |
+| V. Suspicious for malignancy | Features of carcinoma | Mean 74% (67-83%) | Surgery |
+| VI. Malignant | Carcinoma (papillary in most) | Mean 97% (97-100%) | Surgery (or active surveillance for selected microcarcinomas) |
 
 Other indications:
 
@@ -136,7 +136,7 @@ The GP is often the one who discovers a nodule (by palpation or, increasingly, a
 
 ## Sources
 
-1. Ringel MD, Sosa JA, Baloch Z, et al. 2025 American Thyroid Association management guidelines for adult patients with differentiated thyroid cancer. *Thyroid*. 2025.
+1. Ringel MD, Sosa JA, et al. 2025 American Thyroid Association management guidelines for adult patients with differentiated thyroid cancer. *Thyroid*. 2025;35:841-985.
 2. Haugen BR, Alexander EK, Bible KC, et al. 2015 American Thyroid Association management guidelines for adult patients with thyroid nodules and differentiated thyroid cancer. *Thyroid*. 2016;26:1-133.
 3. National Institute for Health and Care Excellence. [Thyroid cancer: assessment and management (NG230)](https://www.nice.org.uk/guidance/ng230). 2022.
 4. Ali SZ, Baloch ZW, Cochand-Priollet B, et al. The 2023 Bethesda System for Reporting Thyroid Cytopathology. *Thyroid*. 2023;33:1039-44.

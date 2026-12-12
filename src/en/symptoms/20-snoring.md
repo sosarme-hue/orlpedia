@@ -42,7 +42,7 @@ To describe snoring it helps to have the account of whoever sleeps nearby: wheth
 
 | Cause or factor | Clues | Importance |
 |---|---|---|
-| **Overweight and obesity** | Neck over 43 cm (17 in) in men or 40 cm (16 in) in women; snoring worse with weight gain | The most important modifiable factor |
+| **Overweight and obesity** | Neck over 43 cm (17 in) in men or 41 cm (16 in) in women; snoring worse with weight gain | The most important modifiable factor |
 | **Age and male sex; menopause** | More common with age; in women it increases after the menopause | Not modifiable |
 | **Alcohol, sedatives, sleeping tablets, opioids at night** | Snoring worse after wine with dinner or sleeping pills | Modifiable |
 | **Sleeping on the back** | Snores less on the side | Modifiable |
@@ -109,7 +109,7 @@ The recommendations of the different societies are summarised in [obstructive sl
 
 - **General measures** (for everyone): lose weight, avoid alcohol and sedatives at night, stop smoking, sleep on your side (positional devices are available), treat rhinitis with [saline nasal rinses](../../tratamientos/lavados-nasales-con-suero-salino/) and, where appropriate, intranasal steroids.
 - **[CPAP and mandibular advancement devices](../../tratamientos/cpap-y-dispositivos-de-avance-mandibular/)**: CPAP is the treatment of choice in symptomatic moderate or severe OSA; it abolishes snoring and apnoeas while in use. Custom-made mandibular advancement devices fitted by a dentist are an alternative for simple snoring and mild or moderate OSA, or if CPAP is not tolerated (AASM and AADSM guideline, Ramar and colleagues, 2015).
-- **Obesity medicines**: in the **SURMOUNT-OSA** trial (Malhotra and colleagues, *NEJM*, 2024), **tirzepatide** reduced the AHI by about 20 events per hour more than placebo in adults with obesity and moderate or severe OSA, in parallel with weight loss; the FDA approved it for this indication in December 2024. Its status in Europe, the UK and Spain should be checked with the EMA, MHRA and CIMA.
+- **Obesity medicines**: in the **SURMOUNT-OSA** trial (Malhotra and colleagues, *NEJM*, 2024), **tirzepatide** reduced the AHI by 20 to 24 events per hour more than placebo after one year (depending on the trial, without or with CPAP) in adults with obesity and moderate or severe OSA, in parallel with weight loss; the FDA approved it for this indication in December 2024. Its status in Europe, the UK and Spain should be checked with the EMA, MHRA and CIMA.
 - **Surgery**: in adults, nasal surgery (septoplasty, turbinates) to improve breathing and CPAP tolerance, palatal and pharyngeal surgery in selected cases, maxillomandibular advancement, and **[hypoglossal nerve stimulation](../../tratamientos/cirugia-de-la-apnea-del-sueno-y-estimulacion-del-hipogloso/)** for people with moderate or severe OSA who cannot tolerate CPAP and meet the criteria (STAR trial, *NEJM*, 2014). Palatal surgery **for snoring alone** has results that tend to fade over the years.
 - **In children**: **[tonsillectomy](../../tratamientos/amigdalectomia/)** with adenoidectomy is first-line treatment for childhood OSA with large tonsils (American Academy of Pediatrics guideline, 2012). In children with snoring and mild OSA, the **PATS** trial (Redline and colleagues, *JAMA*, 2023) found no improvement in executive function or attention at 12 months compared with watchful waiting, but did find improvements in symptoms, behaviour and quality of life, which supports deciding case by case. Nasal steroids and montelukast are options in mild cases.
 
@@ -144,6 +144,6 @@ The recommendations of the different societies are summarised in [obstructive sl
 9. Malhotra A, Grunstein RR, Fietze I, et al. Tirzepatide for the treatment of obstructive sleep apnea and obesity (SURMOUNT-OSA). *N Engl J Med*. 2024;391:1193-205.
 10. Strollo PJ Jr, Soose RJ, Maurer JT, et al. Upper-airway stimulation for obstructive sleep apnea (STAR). *N Engl J Med*. 2014;370:139-49.
 11. Marcus CL, Brooks LJ, Draper KA, et al. Diagnosis and management of childhood obstructive sleep apnea syndrome. *Pediatrics*. 2012;130:576-84.
-12. Redline S, Cook K, Chervin RD, et al. Adenotonsillectomy for snoring and mild sleep apnea in children: a randomized clinical trial (PATS). *JAMA*. 2023;330:2084-95.
+12. Redline S, Cook K, Chervin RD, et al. Adenotonsillectomy for snoring and mild sleep apnea in children: a randomized clinical trial (PATS). *JAMA*. 2023;330(21):2084-95. doi:10.1001/jama.2023.22114.
 
 *Sources reviewed in December 2026.*

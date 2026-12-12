@@ -13,7 +13,7 @@ rel: enfermedades/rinitis-alergica, guias/aria-rinitis-alergica, tratamientos/in
 - **Para qué sirve:** Para saber si una rinitis es **alérgica** y **a qué** (ácaros, pólenes, epitelios de animales, hongos), lo que permite medidas de evitación dirigidas y, sobre todo, decidir y elegir una [inmunoterapia con alérgenos](../../tratamientos/inmunoterapia-con-alergenos/).
 - **Cómo se hace:** La prueba de elección es el **prick test** (gotas de extractos en el antebrazo y una pequeña punción superficial, lectura a los 15-20 minutos). Alternativa o complemento: **IgE específica en sangre**, con o sin **diagnóstico molecular** por componentes. En casos dudosos, **provocación nasal** con el alérgeno.
 - **Qué significa el resultado:** Una prueba positiva indica **sensibilización**; solo es **alergia** si encaja con los síntomas (época, lugar, exposición). Una prueba negativa con síntomas claros puede corresponder a una rinitis no alérgica o, a veces, a una rinitis alérgica local.
-- **Limitaciones:** Hasta una cuarta parte o más de las personas sin síntomas tienen pruebas positivas; los antihistamínicos falsean el prick; ningún test sirve sin una buena historia. Las pruebas de «intolerancias» por IgG o los test de biorresonancia **no tienen validez**.
+- **Limitaciones:** Una proporción importante de las personas sin síntomas tiene pruebas positivas (sensibilización sin alergia); los antihistamínicos falsean el prick; ningún test sirve sin una buena historia. Las pruebas de «intolerancias» por IgG o los test de biorresonancia **no tienen validez**.
 
 ## Qué son
 
@@ -96,11 +96,11 @@ El prick produce un **pinchazo mínimo** y, si es positivo, **picor y un habón*
 | Negativos | Síntomas con irritantes, frío, comidas, cambios de temperatura | **Rinitis no alérgica** (vasomotora, gustativa, hormonal, medicamentosa) |
 | Control positivo negativo | — | Prueba **no valorable** (antihistamínicos, piel poco reactiva) |
 
-Más de la mitad de las personas con rinitis alérgica están sensibilizadas a varios alérgenos. Un detalle importante: la rinitis alérgica y el **asma** se asocian a menudo, y ARIA recomienda preguntar por síntomas respiratorios bajos en toda rinitis persistente.
+Muchas personas con rinitis alérgica están sensibilizadas a varios alérgenos (polisensibilización). Un detalle importante: la rinitis alérgica y el **asma** se asocian a menudo, y ARIA recomienda preguntar por síntomas respiratorios bajos en toda rinitis persistente.
 
 ## Sensibilidad, especificidad y limitaciones
 
-- El prick y la IgE sérica tienen **buena sensibilidad** (habitualmente por encima del 80-85 % frente a la provocación) para aeroalérgenos bien estandarizados, pero su **valor predictivo** depende de la historia: en población general hay muchos sensibilizados sin síntomas.
+- El prick y la IgE sérica tienen **buena sensibilidad** para aeroalérgenos bien estandarizados, pero su **valor predictivo** depende de la historia: en población general hay muchos sensibilizados sin síntomas.
 - Los **extractos** no son iguales en todos los fabricantes ni para todos los alérgenos (hongos y algunos epitelios están peor estandarizados).
 - Edad: en lactantes y ancianos las pápulas son más pequeñas.
 - La concordancia entre prick e IgE sérica es buena pero no completa; una puede ser positiva y la otra no.
@@ -108,7 +108,7 @@ Más de la mitad de las personas con rinitis alérgica están sensibilizadas a v
 
 ## Riesgos
 
-El prick es **muy seguro**: las reacciones sistémicas son **excepcionales** (muy por debajo de 1 por cada 10.000 pruebas con aeroalérgenos). Aun así, se hace en un centro con medios para tratar una anafilaxia y con observación tras la prueba. La provocación nasal puede desencadenar asma en personas predispuestas, por lo que se controla la función pulmonar. La extracción de sangre solo tiene las molestias habituales.
+El prick es **muy seguro**: las reacciones sistémicas son **raras** (en las series publicadas, del orden del 0,02-0,4 % de los pacientes, casi siempre leves) y la anafilaxia es excepcional (en una serie italiana, un caso entre unos 55.000 pacientes). Aun así, se hace en un centro con medios para tratar una anafilaxia y con observación tras la prueba. La provocación nasal puede desencadenar asma en personas predispuestas, por lo que se controla la función pulmonar. La extracción de sangre solo tiene las molestias habituales.
 
 ## Quién hace qué y cuándo derivar
 

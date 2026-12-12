@@ -31,11 +31,11 @@ El objetivo es doble: **tratar con antibiótico a quien lo necesita** y **evitar
 - En un metanálisis de referencia (Shaikh y colaboradores, *Pediatrics*, 2010), el estreptococo del grupo A causaba alrededor del **37 %** de los dolores de garganta en niños en edad escolar que consultaban, y en torno al **24 %** en menores de 5 años. En los adultos la proporción es mucho menor, habitualmente entre el 5 y el 15 %.
 - El mismo metanálisis estimó que alrededor del **12 %** de los niños sanos son **portadores** de estreptococo en la garganta sin estar enfermos.
 - La infección es más frecuente entre los **5 y los 15 años**, a finales del invierno y en primavera, y rara antes de los 3 años.
-- En el invierno 2022-2023 varios países europeos, entre ellos el Reino Unido y España, notificaron un **aumento inusual de escarlatina y de infecciones invasoras por estreptococo del grupo A**, lo que llevó al Centro Europeo para la Prevención y el Control de Enfermedades (ECDC) y a las autoridades sanitarias a emitir alertas y recordar los signos de gravedad.
+- En el invierno 2022-2023 varios países europeos, entre ellos el Reino Unido, Francia, Irlanda, los Países Bajos y Suecia, notificaron un **aumento inusual de escarlatina y de infecciones invasoras por estreptococo del grupo A**, lo que llevó a la Oficina Regional para Europa de la OMS y al Centro Europeo para la Prevención y el Control de Enfermedades (ECDC) a emitir una alerta conjunta en diciembre de 2022, y a las autoridades sanitarias nacionales a recordar los signos de gravedad.
 
 ### Por qué tratar el estreptococo
 
-El antibiótico en la faringoamigdalitis estreptocócica **acorta los síntomas en torno a un día**, reduce el contagio (en general, la persona deja de ser contagiosa a las 24 horas de empezar el tratamiento) y disminuye algunas complicaciones como el [absceso periamigdalino](../../enfermedades/absceso-periamigdalino/) y la otitis media, según la revisión Cochrane sobre antibióticos en el dolor de garganta. También previene la **fiebre reumática**, hoy muy rara en España y en Europa occidental pero todavía importante en países con menos recursos, donde la OMS publicó en 2024 una guía específica sobre su prevención y diagnóstico. El antibiótico de elección sigue siendo la **penicilina o la amoxicilina**; las dosis y la duración las decide el profesional (ver [antibióticos en las infecciones ORL](../../farmacos/antibioticos-en-las-infecciones-orl/)).
+El antibiótico en la faringoamigdalitis estreptocócica **acorta los síntomas de forma modesta** (unas 16 horas de media en el conjunto de los dolores de garganta, algo más cuando el frotis es positivo), reduce el contagio (en general, la persona deja de ser contagiosa a las 24 horas de empezar el tratamiento) y disminuye algunas complicaciones como el [absceso periamigdalino](../../enfermedades/absceso-periamigdalino/) y la otitis media, según la revisión Cochrane sobre antibióticos en el dolor de garganta. También previene la **fiebre reumática**, hoy muy rara en España y en Europa occidental pero todavía importante en países con menos recursos, donde la OMS publicó en 2024 una guía específica sobre su prevención y diagnóstico. El antibiótico de elección sigue siendo la **penicilina o la amoxicilina**; las dosis y la duración las decide el profesional (ver [antibióticos en las infecciones ORL](../../farmacos/antibioticos-en-las-infecciones-orl/)).
 
 ## Las escalas clínicas
 
@@ -92,7 +92,7 @@ Con 0-1 puntos la probabilidad de estreptococo ronda el 13-18 %; con 4-5, el 62-
 | **IDSA** (Estados Unidos, Shulman y colaboradores, 2012) | Clínica para decidir a quién hacer pruebas | Sí; en niños y adolescentes, si es negativo, confirmar con cultivo; en adultos, no hace falta | Solo con prueba positiva |
 | **Documentos españoles** (consenso de sociedades pediátricas y de atención primaria, guías de terapéutica antimicrobiana) | Centor en adultos, McIsaac o valoración clínica en niños | Sí, cuando la sospecha es intermedia o alta y no hay rasgos claramente víricos | Solo con test positivo (o cultivo positivo) |
 
-En España, los documentos de consenso pediátricos (Piñeiro Pérez y colaboradores, *Anales de Pediatría*) desaconsejan dar antibióticos sin confirmación microbiológica en niños, y las guías de atención primaria de adultos recomiendan reservar el test a quienes tienen 3 o 4 criterios de Centor. Más detalle en [guías de faringoamigdalitis y amigdalectomía](../../guias/guias-de-faringoamigdalitis-y-amigdalectomia/).
+En España, los documentos de consenso pediátricos (Piñeiro Pérez y colaboradores, *Anales de Pediatría*) desaconsejan dar antibióticos sin confirmación microbiológica en niños, y los documentos de atención primaria de adultos usan los criterios de Centor para decidir a quién hacer el test y a quién tratar. Más detalle en [guías de faringoamigdalitis y amigdalectomía](../../guias/guias-de-faringoamigdalitis-y-amigdalectomia/).
 
 ## El test rápido de detección de antígeno
 
@@ -122,7 +122,7 @@ No hace falta ninguna preparación especial. Conviene no haber tomado **antibió
 | Prueba | Tiempo hasta el resultado | Sensibilidad aproximada | Comentarios |
 |---|---|---|---|
 | **Test rápido de antígeno** | 5-10 minutos | ~86 % en niños; especificidad ~95 % (Cochrane, 2016) | Barato, en la consulta; no distingue portador |
-| **Prueba molecular rápida** (amplificación de ácidos nucleicos en el punto de atención) | 5-20 minutos | En los estudios, por encima del 95 % | Más cara; cada vez más disponible; puede detectar portadores con más facilidad |
+| **Prueba molecular rápida** (amplificación de ácidos nucleicos en el punto de atención) | 5-20 minutos | Mayor que la del test de antígeno en los estudios comparativos, con especificidad similar | Más cara; cada vez más disponible; puede detectar portadores con más facilidad |
 | **Cultivo de exudado faríngeo** | 24-48 horas | 90-95 % si la toma es buena | Patrón de referencia; útil para confirmar negativos en niños, estudiar brotes, fracasos terapéuticos o sensibilidad a macrólidos |
 | **Serología (ASLO)** | Días | No sirve para el diagnóstico de la infección aguda | Solo en complicaciones postestreptocócicas (fiebre reumática, glomerulonefritis) |
 | **Analítica (leucocitos, PCR)** | Variable | Poco específica | No recomendada de rutina en la faringitis aguda |
@@ -203,8 +203,8 @@ El médico, el pediatra o la enfermera de familia **exploran la garganta y el cu
 7. Shaikh N, Leonard E, Martin JM. Prevalence of streptococcal pharyngitis and streptococcal carriage in children: a meta-analysis. *Pediatrics*. 2010;126(3):e557-e564.
 8. Shulman ST, Bisno AL, Clegg HW, et al. Clinical practice guideline for the diagnosis and management of group A streptococcal pharyngitis: 2012 update by the Infectious Diseases Society of America. *Clin Infect Dis*. 2012;55(10):e86-e102.
 9. National Institute for Health and Care Excellence. [Sore throat (acute): antimicrobial prescribing (NG84)](https://www.nice.org.uk/guidance/ng84). 2018.
-10. Piñeiro Pérez R, Álvez González F, Baquero-Artigao F, et al. Actualización del documento de consenso sobre el diagnóstico y tratamiento de la faringoamigdalitis aguda. *An Pediatr (Barc)*. 2020;93(3):206.e1-206.e8.
+10. Piñeiro Pérez R, Álvez González F, Baquero-Artigao F, et al. Actualización del documento de consenso sobre el diagnóstico y tratamiento de la faringoamigdalitis aguda. *An Pediatr (Barc)*. 2020;93(3):206.e1-206.e8. doi:10.1016/j.anpedi.2020.05.004.
 11. Spinks A, Glasziou PP, Del Mar CB. Antibiotics for treatment of sore throat in children and adults. *Cochrane Database Syst Rev*. 2021;12:CD000023.
-12. European Centre for Disease Prevention and Control. [Increase in invasive group A streptococcal infections among children in Europe, including fatalities](https://www.ecdc.europa.eu/). 2022.
-13. World Health Organization. [WHO guideline on the prevention and diagnosis of rheumatic fever and rheumatic heart disease](https://www.who.int/publications). 2024.
+12. Oficina Regional para Europa de la OMS y European Centre for Disease Prevention and Control. [Increase in invasive group A streptococcal infections among children in Europe, including fatalities](https://www.who.int/europe/news/item/12-12-2022-increase-in-invasive-group-a-streptococcal-infections-among-children-in-europe--including-fatalities). 12 de diciembre de 2022.
+13. World Health Organization. [WHO guideline on the prevention and diagnosis of rheumatic fever and rheumatic heart disease](https://www.who.int/publications/i/item/9789240100077). Ginebra: OMS; 2024.
 14. Plan Nacional frente a la Resistencia a los Antibióticos (PRAN). [Agencia Española de Medicamentos y Productos Sanitarios](https://resistenciaantibioticos.es/). Consultado en 2026.

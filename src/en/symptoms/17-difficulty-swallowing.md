@@ -37,7 +37,7 @@ To describe it well at the appointment, think about: **where** you feel it (thro
 
 ### How common is it?
 
-In a US population survey (Adkins and colleagues, *Clinical Gastroenterology and Hepatology*, 2020), about **1 in 6 adults** reported some degree of dysphagia in the previous year. Oropharyngeal dysphagia becomes much more common with age: the white paper of the European Society for Swallowing Disorders and the European Union Geriatric Medicine Society (Baijens and colleagues, 2016) estimated it at around **15-23% of older people living at home**, **up to 40% of those in hospital** and **more than half of care-home residents**, and it affects more than a third of people in the acute phase after a **stroke**. Even so, it is **under-diagnosed**: many people put it down to age.
+In a US population survey (Adkins and colleagues, *Clinical Gastroenterology and Hepatology*, 2020), about **1 in 6 adults** reported some degree of dysphagia. Oropharyngeal dysphagia becomes much more common with age: the white paper of the European Society for Swallowing Disorders and the European Union Geriatric Medicine Society (Baijens and colleagues, 2016) describes it as a geriatric syndrome, and a 2022 meta-analysis (Doan and colleagues) estimated it at **one in three older people living at home**, **almost half of older hospital inpatients** and **more than half of care-home residents**, with figures varying widely with the screening method. It also affects more than a third of people in the acute phase after a **stroke**. Even so, it is **under-diagnosed**: many people put it down to age.
 
 ## Causes by frequency and severity
 
@@ -163,10 +163,11 @@ The **speech and language therapist** is key: they assess swallowing, teach **po
 6. Adkins C, Takakura W, Spiegel BMR, et al. Prevalence and characteristics of dysphagia based on a population-based survey. *Clin Gastroenterol Hepatol*. 2020;18:1970-9.
 7. Yadlapati R, Kahrilas PJ, Fox MR, et al. Esophageal motility disorders on high-resolution manometry: Chicago classification version 4.0. *Neurogastroenterol Motil*. 2021;33:e14058.
 8. Lucendo AJ, Molina-Infante J, Arias Á, et al. Guidelines on eosinophilic esophagitis: evidence-based statements and recommendations for diagnosis and management in children and adults. *United European Gastroenterol J*. 2017;5:335-58.
-9. Dellon ES, Muir AB, Katzka DA, et al. ACG clinical guideline: diagnosis and management of eosinophilic esophagitis. *Am J Gastroenterol*. 2025.
+9. Dellon ES, Muir AB, Katzka DA, et al. ACG clinical guideline: diagnosis and management of eosinophilic esophagitis. *Am J Gastroenterol*. 2025;120(1):31-59. doi:10.14309/ajg.0000000000003194.
 10. Dellon ES, Rothenberg ME, Collins MH, et al. Dupilumab in adults and adolescents with eosinophilic esophagitis. *N Engl J Med*. 2022;387:2317-30.
 11. Gyawali CP, Yadlapati R, Fass R, et al. Updates to the modern diagnosis of GERD: Lyon consensus 2.0. *Gut*. 2024;73:361-71.
-12. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). Current version.
-13. Flint PW, Haughey BH, Lund VJ, et al (eds). *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Elsevier; 2021. Chapters on swallowing and dysphagia.
+12. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). 2015 (last updated May 2025).
+13. Doan TN, et al. Prevalence and methods for assessment of oropharyngeal dysphagia in older adults: a systematic review and meta-analysis. *J Clin Med*. 2022;11(9):2605. doi:10.3390/jcm11092605.
+14. Flint PW, Haughey BH, Lund VJ, et al (eds). *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Elsevier; 2021. Chapters on swallowing and dysphagia.
 
 *Sources reviewed in December 2026.*

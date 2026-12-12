@@ -159,8 +159,8 @@ Guidelines (AAO-HNS 2019, SIGN 117 and the Spanish consensus; see [guidelines on
 4. Cohen JF, Bertille N, Cohen R, Chalumeau M. Rapid antigen detection test for group A streptococcus in children with pharyngitis. *Cochrane Database Syst Rev*. 2016;7:CD010502.
 5. Centor RM, Witherspoon JM, Dalton HP, et al. The diagnosis of strep throat in adults in the emergency room. *Med Decis Making*. 1981;1:239-46.
 6. Little P, Hobbs FDR, Moore M, et al. Clinical score and rapid antigen detection test to guide antibiotic use for sore throats (PRISM). *BMJ*. 2013;347:f5806.
-7. Wilson JA, O'Hara J, Fouweather T, et al. Conservative management versus tonsillectomy in adults with recurrent acute tonsillitis in the UK (NATTINA): a multicentre, open-label, randomised controlled trial. *Lancet*. 2023;401:2051-9.
-8. Guy R, Henderson KL, Coelho J, et al. Increase in invasive group A streptococcal infection notifications, England, 2022. *Euro Surveill*. 2023;28(1):2200942.
+7. Wilson JA, O'Hara J, Fouweather T, et al. Conservative management versus tonsillectomy in adults with recurrent acute tonsillitis in the UK (NATTINA): a multicentre, open-label, randomised controlled trial. *Lancet*. 2023;401(10393):2051-9. doi:10.1016/S0140-6736(23)00519-6.
+8. Guy R, Henderson KL, Coelho J, et al. Increase in invasive group A streptococcal infection notifications, England, 2022. *Euro Surveill*. 2023;28(1):2200942. doi:10.2807/1560-7917.ES.2023.28.1.2200942.
 9. Mitchell RB, Archer SM, Ishman SL, et al. Clinical practice guideline: tonsillectomy in children (update). *Otolaryngol Head Neck Surg*. 2019;160(1 Suppl):S1-S42.
 10. Sadeghirad B, Siemieniuk RAC, Brignardello-Petersen R, et al. Corticosteroids for treatment of sore throat: systematic review and meta-analysis of randomised trials. *BMJ*. 2017;358:j3887.
 11. Scottish Intercollegiate Guidelines Network. *Management of sore throat and indications for tonsillectomy (SIGN 117)*. 2010.

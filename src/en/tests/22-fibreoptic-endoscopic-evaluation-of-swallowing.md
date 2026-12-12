@@ -175,14 +175,14 @@ GPs and practice and community nurses are often the first to suspect dysphagia: 
 
 1. Langmore SE, Schatz K, Olsen N. Fiberoptic endoscopic examination of swallowing safety: a new procedure. *Dysphagia*. 1988;2(4):216-219.
 2. Dziewas R, Michou E, Trapl-Grundschober M, et al. European Stroke Organisation and European Society for Swallowing Disorders guideline for the diagnosis and treatment of post-stroke dysphagia. *Eur Stroke J*. 2021;6(3):LXXXIX-CXV.
-3. Labeit B, Michou E, Trapl-Grundschober M, et al. Dysphagia after stroke: research advances in treatment interventions. *Lancet Neurol*. 2024;23(4):418-428.
+3. Labeit B, Michou E, Trapl-Grundschober M, et al. Dysphagia after stroke: research advances in treatment interventions. *Lancet Neurol*. 2024;23(4):418-428. doi:10.1016/S1474-4422(24)00053-X.
 4. National Institute for Health and Care Excellence. [Stroke rehabilitation in adults (NG236)](https://www.nice.org.uk/guidance/ng236). 2023.
 5. Baijens LW, Clavé P, Cras P, et al. European Society for Swallowing Disorders – European Union Geriatric Medicine Society white paper: oropharyngeal dysphagia as a geriatric syndrome. *Clin Interv Aging*. 2016;11:1403-1428.
 6. Rosenbek JC, Robbins JA, Roecker EB, Coyle JL, Wood JL. A penetration-aspiration scale. *Dysphagia*. 1996;11(2):93-98.
 7. Neubauer PD, Rademaker AW, Leder SB. The Yale Pharyngeal Residue Severity Rating Scale: an anatomically defined and image-based tool. *Dysphagia*. 2015;30(5):521-528.
 8. Warnecke T, Ritter MA, Kröger B, et al. Fiberoptic endoscopic dysphagia severity scale predicts outcome after acute stroke. *Cerebrovasc Dis*. 2009;28(3):283-289.
 9. Giraldo-Cadavid LF, Leal-Leaño LR, Leon-Basantes GA, et al. Accuracy of endoscopic and videofluoroscopic evaluations of swallowing for oropharyngeal dysphagia. *Laryngoscope*. 2017;127(9):2002-2010.
-10. Aviv JE, Murry T, Zschommler A, Cohen M, Gartner C. Flexible endoscopic evaluation of swallowing with sensory testing: patient characteristics and analysis of safety in 1,340 consecutive examinations. *Ann Otol Rhinol Laryngol*. 2005;114(3):173-176.
+10. Aviv JE, Murry T, Zschommler A, Cohen M, Gartner C. Flexible endoscopic evaluation of swallowing with sensory testing: patient characteristics and analysis of safety in 1,340 consecutive examinations. *Ann Otol Rhinol Laryngol*. 2005;114(3):173-176. doi:10.1177/000348940511400301.
 11. Clavé P, Arreola V, Romea M, et al. Accuracy of the volume-viscosity swallow test for clinical screening of oropharyngeal dysphagia and aspiration. *Clin Nutr*. 2008;27(6):806-815.
 12. Cichero JAY, Lam P, Steele CM, et al. Development of international terminology and definitions for texture-modified foods and thickened fluids used in dysphagia management: the IDDSI framework. *Dysphagia*. 2017;32(2):293-314.
 13. Martino R, Foley N, Bhogal S, et al. Dysphagia after stroke: incidence, diagnosis, and pulmonary complications. *Stroke*. 2005;36(12):2756-2763.

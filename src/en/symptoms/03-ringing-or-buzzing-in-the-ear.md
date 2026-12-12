@@ -127,7 +127,7 @@ Although no drug "switches off" tinnitus, **there are effective treatments to re
 | **Cochlear implant** | Severe or profound hearing loss, including single-sided, with tinnitus | Reduces tinnitus in many cases |
 | **Drugs and supplements** (betahistine, ginkgo, melatonin, zinc, vitamins) | — | **Not recommended** for treating tinnitus: the evidence shows no benefit |
 
-The **AAO-HNS guideline update** published in October 2026 keeps the non-drug approach and, according to early summaries, adds assessment of self-harm risk, bimodal neuromodulation as an option in selected patients, and referral for cochlear implant assessment when audiological criteria are met.
+The **AAO-HNS guideline update** published in 2026 (16 key action statements) keeps the non-drug approach, recommends against routine use of medicines, supplements and repetitive transcranial magnetic stimulation, and adds assessment of self-harm risk, bimodal neuromodulation as an option when the tinnitus is modulated by somatosensory input, and referral for cochlear implant assessment when audiological criteria are met.
 
 ## What you can do in the meantime
 
@@ -150,7 +150,7 @@ The **AAO-HNS guideline update** published in October 2026 keeps the non-drug ap
 
 1. Jarach CM, Lugo A, Scala M, et al. Global prevalence and incidence of tinnitus: a systematic review and meta-analysis. *JAMA Neurol*. 2022;79:888-900.
 2. Tunkel DE, et al. Clinical practice guideline: tinnitus. *Otolaryngol Head Neck Surg*. 2014;151(2 Suppl):S1-40.
-3. American Academy of Otolaryngology–Head and Neck Surgery Foundation. [Clinical practice guideline: tinnitus update](https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/). *Otolaryngol Head Neck Surg*. 2026.
+3. Adams ME, et al; American Academy of Otolaryngology–Head and Neck Surgery Foundation. [Clinical practice guideline: tinnitus update](https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/). *Otolaryngol Head Neck Surg*. 2026.
 4. National Institute for Health and Care Excellence. [Tinnitus: assessment and management (NG155)](https://www.nice.org.uk/guidance/ng155). 2020.
 5. Cima RFF, Mazurek B, Haider H, et al. A multidisciplinary European guideline for tinnitus: diagnostics, assessment, and treatment. *HNO*. 2019;67(Suppl 1):10-42.
 6. Fuller T, Cima R, Langguth B, et al. Cognitive behavioural therapy for tinnitus. *Cochrane Database Syst Rev*. 2020;1:CD012614.

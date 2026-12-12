@@ -148,10 +148,10 @@ El **otorrinolaringólogo** diagnostica y trata la causa: supraglotoplastia en l
 
 1. Bjornson CL, Johnson DW. Croup. *Lancet*. 2008;371(9609):329-39.
 2. Gates A, Gates M, Vandermeer B, et al. Glucocorticoids for croup in children. *Cochrane Database Syst Rev*. 2018;8:CD001955.
-3. Carter J, Rahbar R, Brigger M, et al. International Pediatric ORL Group (IPOG) laryngomalacia consensus recommendations. *Int J Pediatr Otorhinolaryngol*. 2016;86:256-61.
+3. Carter J, Rahbar R, Brigger M, et al. International Pediatric ORL Group (IPOG) laryngomalacia consensus recommendations. *Int J Pediatr Otorhinolaryngol*. 2016;86:256-61. doi:10.1016/j.ijporl.2016.04.007.
 4. Halvorsen T, Walsted ES, Bucca C, et al. Inducible laryngeal obstruction: an official joint European Respiratory Society and European Laryngological Society statement. *Eur Respir J*. 2017;50(3):1602221.
 5. Ahmad I, et al. Difficult Airway Society 2025 guidelines for management of unanticipated difficult tracheal intubation in adults. *Br J Anaesth*. 2026;136(1):283-307.
-6. European Resuscitation Council. [European Resuscitation Council Guidelines 2025: paediatric life support and first aid (foreign body airway obstruction)](https://www.erc.edu/). 2025.
+6. European Resuscitation Council. European Resuscitation Council Guidelines 2025: Paediatric Life Support. *Resuscitation*. 2025;215(Suppl 1):110767. [PubMed 41117571](https://pubmed.ncbi.nlm.nih.gov/41117571/).
 7. Muraro A, Worm M, Alviani C, et al. EAACI guidelines: anaphylaxis (2021 update). *Allergy*. 2022;77(2):357-77.
 8. Westley CR, Cotton EK, Brooks JG. Nebulized racemic epinephrine by IPPB for the treatment of croup: a double-blind study. *Am J Dis Child*. 1978;132(5):484-7.
 9. National Institute for Health and Care Excellence. [Clinical Knowledge Summaries: Croup](https://cks.nice.org.uk/topics/croup/).

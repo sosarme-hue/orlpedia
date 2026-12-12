@@ -1,42 +1,11 @@
-P02 — Datos no verificados del todo (12-12-2026)
+P02 — Revisión científica 12-12-2026 (3.er turno, con búsqueda web; PubMed, NICE y NCBI no accesibles por WebFetch)
 
-Nota general: el cupo compartido de búsquedas web estaba agotado al empezar este lote (0 búsquedas posibles). Todas las referencias y cifras se han escrito de memoria, de forma prudente (rangos orientativos, sin DOI). Conviene revisarlas cuando haya búsquedas disponibles.
+Corregido: en 05, la sensibilidad «80-90 %» del timpanograma B se sustituye por las cifras de Takata 2003 (curva plana/B: sens. ~81 %, esp. ~75 %), añadido como fuente; en 07, Koors 2013 precisado (sens. 93 %, esp. 82 %, ~86 % en tumores <1 cm); en 06 y 07, Wang et al. Nat Med 2024;30(7):1898-1904 con DOI; en 08, retirado el umbral «25-30 dB HL» atribuido a NICE NG233 (no confirmado; las fuentes secundarias dan otros umbrales) y añadidas las recomendaciones CODEPEH 2023 (Núñez Batalla et al., Rev Esp Discapacidad 2024;12(1):197-211).
 
-05 Timpanometría y reflejo estapedial
-- NICE NG233 (2023) como sustituta de CG60 para la otitis media con derrame en menores de 12 años: de memoria; no verificada la fecha exacta ni el texto literal sobre timpanometría.
-- Ediciones vigentes de los Recommended Procedures de la BSA (Tympanometry; Acoustic reflex threshold): citadas sin año por no poder confirmar la edición actual.
-- Valores normativos (presión del pico, admitancia estática 0,3-1,7 ml adulto y 0,2-0,9 ml niño, volumen del conducto, anchura timpanométrica 200-250 daPa): de ASHA 1997 y manuales, de memoria; presentados como orientativos.
-- Sensibilidad del timpanograma B para derrame «80-90 %» con especificidad menor: cifra global de memoria (series clásicas, p. ej. Takata 2003), no comprobada en artículo concreto.
-- Ausencia de reflejos en un 5-10 % de oídos medios normales; umbral normal del reflejo 70-100 dB HL; decaimiento >50 % en 10 s; signo de Metz <60 dB: datos de libro de texto.
-- Tsai Do 2024 (AAO-HNS presbiacusia) citada como guía de contexto; no se apoya una afirmación concreta de la ficha en ella.
-- Rosenfeld 2022 (tubos) y Jerger 1970: volumen/páginas de memoria.
+Comprobado sin cambios: NG233 (30-8-2023, sustituye a CG60); Lv et al. Lancet 2024;403(10441):2317-2325; Koors 2013 (34(3):195-204).
 
-06 Otoemisiones acústicas
-- Wang H et al., Nat Med 2024;30:1898-1904 (terapia génica OTOF bilateral): título y páginas de memoria, no verificados.
-- Lv J et al., Lancet 2024;403(10441):2317-2325: páginas de memoria.
-- Orden SSI/2065/2014 como norma que incluye el cribado neonatal de hipoacusia en la cartera común: de memoria.
-- Protocolo del NHSP (AOAE en bebés sanos y AOAE+AABR en UCIN >48 h): de memoria; título y URL de la guía operativa de GOV.UK no verificados.
-- Tasas de derivación del cribado «por debajo del 2-4 %»: rango orientativo, sin fuente concreta.
-- OEA espontáneas «en algo más de la mitad de los oídos normales»: rango de libro de texto (los estudios dan cifras muy variables, aprox. 35-70 %).
-- Umbral de desaparición de las OEA (30-40 dB HL): orientativo.
-- No pude confirmar si la CODEPEH ha publicado recomendaciones nuevas en 2023-2026; se cita la web de la CODEPEH de forma genérica.
-
-07 Potenciales evocados auditivos de tronco
-- Latencias absolutas de las ondas I-V e intervalo I-V ~4 ms; diferencia interaural de la onda V >0,2-0,3 ms: valores de libro de texto, varían por laboratorio.
-- Koors 2013 (sensibilidad ~93 % para schwannoma, menor en tumores pequeños): cifra global de memoria; no verifiqué la sensibilidad exacta en tumores intracanaliculares (por eso no se da cifra).
-- Fortnum 2009 (HTA 13(18)): de memoria.
-- Guía de la BSA/NHSP sobre PEATC en lactantes: citada sin título exacto ni año.
-- Error de estimación del umbral 10-15 dB con tonos breves: orientativo.
-- Maduración de latencias hasta 18-24 meses: de libro de texto.
-
-08 Audiometría infantil
-- NICE NG233 (2023): criterio de «25-30 dB HL o peor en el mejor oído» para tubos/audífonos procede de CG60; no confirmé que NG233 lo mantenga con la misma redacción (se presenta como «clásicamente»).
-- Edades orientativas de ARV (desde 5-6 meses de edad corregida) y de audiometría por juego (2,5-5 años): de libro de texto.
-- Respuestas del lactante en ARV 10-20 dB por encima del adulto a los 6-12 meses: orientativo.
-- Guías de la BSA sobre ARV y audiometría por juego: citadas sin año.
-- Hitos de lenguaje de la tabla de derivación: orientativos (no tomados literalmente de una guía concreta).
-- Madell et al., Pediatric Audiology, 3.ª ed. 2019 (Thieme): de memoria.
-- Jerger y Hayes 1976 (cross-check principle): de memoria.
-- Versión inglesa: mención del McCormick Toy Discrimination Test como ejemplo británico, de memoria.
-
-REVISIÓN 12-12-2026 (agente verificador): sin verificar. El cupo compartido de WebSearch ya estaba agotado en la primera búsqueda y PubMed (pubmed.ncbi.nlm.nih.gov y eutils) no está permitido en la red de la sesión. No se ha corregido nada; todo lo anterior sigue pendiente.
+Queda sin comprobar:
+05 Texto literal de NG233 sobre timpanometría; ediciones vigentes de los procedimientos BSA; valores normativos (ASHA 1997); datos de reflejo (umbral, decaimiento, Metz); Jerger 1970 (páginas).
+06 Orden SSI/2065/2014; protocolo y URL del NHSP; tasas de derivación del cribado; prevalencia de OEA espontáneas; umbral de desaparición de las OEA.
+07 Latencias de libro de texto; Fortnum 2009 (HTA 13(18)); guía BSA/NHSP de PEATC sin título exacto; error de estimación del umbral; maduración de latencias.
+08 Edades de ARV/juego; hitos de lenguaje; guías BSA sin año; Madell 2019; Jerger y Hayes 1976; McCormick Toy Test (EN).

@@ -84,7 +84,7 @@ El informe describe cada fosa: tabique, cornetes, meatos, secreciones, mucosa, h
 
 ## Sensibilidad, especificidad y limitaciones
 
-- **Endoscopia frente a TC**: en la rinosinusitis crónica, una endoscopia claramente anormal tiene una buena concordancia con la TC, pero una endoscopia **normal no excluye** cambios en los senos, sobre todo en los senos posteriores, el frontal y el esfenoidal, que no se ven directamente. Por eso las guías (EPOS 2020; guía de sinusitis del adulto de la AAO-HNS, 2015) aceptan cualquiera de las dos como prueba objetiva y reservan la TC para casos dudosos, el fracaso del tratamiento médico, las complicaciones o la planificación quirúrgica.
+- **Endoscopia frente a TC**: en la rinosinusitis crónica, una endoscopia claramente anormal tiene una buena concordancia con la TC, pero una endoscopia **normal no excluye** cambios en los senos, sobre todo en los senos posteriores, el frontal y el esfenoidal, que no se ven directamente. Por eso las guías (EPOS 2020; guía de sinusitis del adulto de la AAO-HNS, actualizada en 2025) aceptan cualquiera de las dos como prueba objetiva y reservan la TC para casos dudosos, el fracaso del tratamiento médico, las complicaciones o la planificación quirúrgica.
 - **Síntomas y endoscopia no siempre coinciden**: una persona puede tener muchos síntomas con poca inflamación visible, o al revés; por eso se combinan con cuestionarios como el **SNOT-22**.
 - **Interobservador**: las puntuaciones como la de Lund-Kennedy tienen una variabilidad moderada entre exploradores; la grabación y la experiencia la reducen.
 - **Momento**: tras un tratamiento con corticoides, durante una infección aguda o después de una cirugía, la imagen cambia; conviene interpretarla en su contexto.
@@ -119,7 +119,7 @@ En atención primaria se hace la **rinoscopia anterior** (con espéculo u otosco
 
 1. Fokkens WJ, Lund VJ, Hopkins C, et al. European Position Paper on Rhinosinusitis and Nasal Polyps 2020. *Rhinology*. 2020;58(Suppl S29):1-464.
 2. Fokkens WJ, Viskens AS, Backer V, et al. EPOS/EUFOREA update on indication and evaluation of biologics in chronic rhinosinusitis with nasal polyps 2023. *Rhinology*. 2023;61(3):194-202.
-3. Rosenfeld RM, Piccirillo JF, Chandrasekhar SS, et al. Clinical practice guideline (update): adult sinusitis. *Otolaryngol Head Neck Surg*. 2015;152(2 Suppl):S1-S39.
+3. Payne SC, McKenna M, Buckley J, et al. Clinical practice guideline: adult sinusitis update. *Otolaryngol Head Neck Surg*. 2025;173(Suppl 1):S1-S56. doi:10.1002/ohn.1344.
 4. Orlandi RR, Kingdom TT, Smith TL, et al. International consensus statement on allergy and rhinology: rhinosinusitis 2021. *Int Forum Allergy Rhinol*. 2021;11(3):213-739.
 5. Lund VJ, Kennedy DW. Staging for rhinosinusitis. *Otolaryngol Head Neck Surg*. 1997;117(3 Pt 2):S35-S40.
 6. Psaltis AJ, Li G, Vaezeafshar R, Cho KS, Hwang PH. Modification of the Lund-Kennedy endoscopic scoring system improves its reliability and correlation with patient-reported outcome measures. *Laryngoscope*. 2014;124(10):2216-2223.

@@ -91,7 +91,7 @@ Las categorías de esta tabla son orientativas y siguen, de forma aproximada, la
 
 Además del grado, importa el **tipo**:
 
-- **De transmisión** (vía ósea normal y timpanograma plano): casi siempre por líquido en el oído medio. En la otitis con derrame bilateral persistente al menos 3 meses, NICE NG233 (2023) considera los [tubos de ventilación](../../tratamientos/tubos-de-ventilacion/) o los audífonos cuando hay pérdida de audición significativa, clásicamente en torno a 25-30 dB HL o peor en el mejor oído, o un impacto claro en el habla, el aprendizaje o la conducta.
+- **De transmisión** (vía ósea normal y timpanograma plano): casi siempre por líquido en el oído medio. En la otitis con derrame bilateral persistente al menos 3 meses, NICE NG233 (2023) considera los [tubos de ventilación](../../tratamientos/tubos-de-ventilacion/) o los audífonos cuando hay una pérdida de audición persistente y significativa en el mejor oído, comprobada en más de una audiometría (el umbral exacto varía entre guías y políticas locales), o un impacto claro en el habla, el aprendizaje o la conducta.
 - **Neurosensorial** (vía aérea y ósea igual de bajas): pide estudio etiológico (citomegalovirus, genética, imagen) y rehabilitación precoz con [audífonos](../../audiologia/audifonos-tipos-y-adaptacion/), logopedia y apoyo a la familia (ver [hipoacusia congénita](../../enfermedades/hipoacusia-congenita/)). El estudio genético ha ganado peso desde que los primeros ensayos de terapia génica para la sordera por mutaciones de OTOF (Lv y colaboradores, *Lancet*, 2024) mostraron recuperación de audición en niños ([terapia génica para la sordera](../../novedades/terapia-genica-para-la-sordera/)).
 - **Unilateral**: también tiene consecuencias en el lenguaje y la escuela, y merece seguimiento (ver [pérdida auditiva unilateral](../../audiologia/perdida-auditiva-unilateral/)).
 
@@ -142,3 +142,4 @@ El pediatra y la enfermera de pediatría revisan en el programa del niño sano q
 8. Jerger JF, Hayes D. The cross-check principle in pediatric audiometry. *Arch Otolaryngol*. 1976;102(10):614-620.
 9. Lv J, Wang H, Cheng X, et al. AAV1-hOTOF gene therapy for autosomal recessive deafness 9: a single-arm trial. *Lancet*. 2024;403(10441):2317-2325.
 10. Madell JR, Flexer C, Wolfe J, Schafer EC, eds. *Pediatric Audiology: Diagnosis, Technology, and Management*. 3.ª ed. Nueva York: Thieme; 2019.
+11. Núñez Batalla F, Jáudenes Casaubón C, Sequí Canet JM, Vivanco Allende A, Zubicaray Ugarteche J. Sorderas postnatales. Sordera infantil progresiva, de desarrollo tardío o adquirida: recomendaciones CODEPEH 2023. *Revista Española de Discapacidad*. 2024;12(1):197-211. doi:10.5569/2340-5104.12.01.10.

@@ -29,7 +29,7 @@ El aire **no se calienta, humedece ni filtra** en la nariz (las secreciones se e
 
 ## Cuánto se hace
 
-Es uno de los procedimientos más habituales en los hospitales con UCI: la revisión nacional británica del NCEPOD *On the right trach?* (2014) estimó en torno a **15.000 traqueotomías al año** en Inglaterra y Gales y documentó complicaciones evitables, muchas ligadas a la organización de los cuidados. En niños es mucho menos frecuente. No hay una cifra nacional española publicada y fiable.
+Es uno de los procedimientos más habituales en los hospitales con UCI: la revisión nacional británica del NCEPOD *On the right trach?* (2014), que analizó durante 11 semanas los casos de los hospitales del Reino Unido (salvo Escocia), documentó complicaciones evitables, muchas ligadas a la organización de los cuidados. En niños es mucho menos frecuente. No hay una cifra nacional española publicada y fiable.
 
 ## Indicaciones
 
@@ -146,7 +146,7 @@ El médico y la enfermera de familia atienden cada vez más a personas con traqu
 
 ## Situación en España
 
-La traqueotomía forma parte de la atención hospitalaria del Sistema Nacional de Salud; las cánulas y el material de cuidados los suministran los servicios de salud autonómicos, con circuitos que varían entre comunidades. La SEORL-CCC publicó con las sociedades de anestesia y medicina intensiva recomendaciones conjuntas sobre la traqueotomía durante la pandemia de COVID-19 (2020).
+La traqueotomía forma parte de la atención hospitalaria del Sistema Nacional de Salud; las cánulas y el material de cuidados los suministran los servicios de salud autonómicos, con circuitos que varían entre comunidades. La SEORL-CCC publicó con las sociedades de anestesia y medicina intensiva recomendaciones conjuntas sobre la traqueotomía durante la pandemia de COVID-19 (2020), publicadas en *Acta Otorrinolaringológica Española*.
 
 ## Fuentes
 
@@ -155,10 +155,11 @@ La traqueotomía forma parte de la atención hospitalaria del Sistema Nacional d
 3. Young D, Harrison DA, Cuthbertson BH, Rowan K; TracMan Collaborators. Effect of early vs late tracheostomy placement on survival in patients receiving mechanical ventilation: the TracMan randomized trial. *JAMA*. 2013;309:2121-9.
 4. National Confidential Enquiry into Patient Outcome and Death (NCEPOD). *On the right trach? A review of the care received by patients who underwent a tracheostomy*. Londres: NCEPOD; 2014.
 5. McGrath BA, Wallace S, Lynch J, et al. Improving tracheostomy care in the United Kingdom: results of a guided quality improvement programme in 20 diverse hospitals. *Br J Anaesth*. 2020;125:e119-e129.
-6. Brenner MJ, Pandian V, Milliren CE, et al. Global Tracheostomy Collaborative: data-driven improvements in patient safety through multidisciplinary teamwork, standardisation, education, and patient partnership. *Br J Anaesth*. 2020;125:e104-e118.
+6. Brenner MJ, Pandian V, Milliren CE, et al. Global Tracheostomy Collaborative: data-driven improvements in patient safety through multidisciplinary teamwork, standardisation, education, and patient partnership. *Br J Anaesth*. 2020;125:e104-e118. doi:10.1016/j.bja.2020.04.054
 7. Chorath K, Hoang A, Rajasekaran K, Moreira A. Association of early vs late tracheostomy placement with pneumonia and ventilator days in critically ill patients: a meta-analysis. *JAMA Otolaryngol Head Neck Surg*. 2021;147:450-9.
 8. Intensive Care Society, Faculty of Intensive Care Medicine. *Guidance for tracheostomy care*. Londres; 2020.
 9. National Tracheostomy Safety Project. [Recursos y algoritmos de emergencia](https://www.tracheostomy.org.uk/). Consultado en diciembre de 2026.
 10. Flint PW, Francis HW, Haughey BH, et al. (eds.). *Cummings Otolaryngology–Head and Neck Surgery*. 7.ª ed. Elsevier; 2021.
+11. SEMICYUC, SEORL-CCC y SEDAR. Documento de consenso sobre la traqueotomía en pacientes con COVID-19. *Acta Otorrinolaringol Esp*. 2020;71:386-92.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

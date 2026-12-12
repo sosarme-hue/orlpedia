@@ -145,7 +145,7 @@ La cirugía láser transoral de laringe con CO2 está implantada en la mayoría 
 5. Hess MM, Fleischer S, Ernstberger M. New 445 nm blue laser for laryngeal surgery combines photoangiolytic and cutting properties. *Eur Arch Otorhinolaryngol*. 2018;275:1557-67.
 6. Dennis DP, Kashima H. Carbon dioxide laser posterior cordectomy for treatment of bilateral vocal cord paralysis. *Ann Otol Rhinol Laryngol*. 1989;98:930-4.
 7. Aurora RN, Casey KR, Kristo D, et al. Practice parameters for the surgical modifications of the upper airway for obstructive sleep apnea in adults. *Sleep*. 2010;33:1408-13.
-8. American Society of Anesthesiologists. 2023 Practice advisory for the prevention and management of operating room fires. *Anesthesiology*. 2024.
+8. Apfelbaum JL, Caplan RA, Barker SJ, et al.; American Society of Anesthesiologists Task Force on Operating Room Fires. Practice advisory for the prevention and management of operating room fires: an updated report. *Anesthesiology*. 2013;118:271-90. doi:10.1097/ALN.0b013e31827773d2
 9. Machiels JP, René Leemans C, Golusinski W, et al. Squamous cell carcinoma of the oral cavity, larynx, oropharynx and hypopharynx: EHNS-ESMO-ESTRO Clinical Practice Guidelines. *Ann Oncol*. 2020;31:1462-75.
 10. National Comprehensive Cancer Network. *NCCN Clinical Practice Guidelines in Oncology: Head and Neck Cancers*. Versión vigente, consultada en 2026.
 11. American National Standards Institute. *ANSI Z136.3-2018: Safe use of lasers in health care*. 2018.

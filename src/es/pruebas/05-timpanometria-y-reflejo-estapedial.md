@@ -101,7 +101,7 @@ La **timpanometría de banda ancha** (o inmitancia de banda ancha, *wideband aco
 
 ## Sensibilidad, especificidad y limitaciones
 
-- Para el **derrame en el oído medio**, un timpanograma tipo B tiene una sensibilidad y una especificidad aceptables frente a lo que se encuentra en la miringotomía (en torno al 80-90 % de sensibilidad en las series clásicas, con especificidad algo menor y variable según el estudio y el criterio de corte). La **otoscopia neumática** bien hecha tiene una precisión similar o mejor; la guía de la AAO-HNS (2016) la sitúa como prueba principal y deja la timpanometría para confirmar los casos dudosos.
+- Para el **derrame en el oído medio**, un timpanograma tipo B tiene una sensibilidad y una especificidad aceptables frente a lo que se encuentra en la miringotomía (en la revisión de Takata y colaboradores, *Pediatrics*, 2003, considerar anormal la curva plana o tipo B dio una sensibilidad de alrededor del 81 % y una especificidad del 75 %, cifras que cambian mucho según el criterio de corte). La **otoscopia neumática** bien hecha tiene una precisión similar o mejor; la guía de la AAO-HNS (2016) la sitúa como prueba principal y deja la timpanometría para confirmar los casos dudosos.
 - Un tipo **C** no es una enfermedad: muchos niños sanos pasan por fases de presión negativa con resfriados y vuelven a la normalidad sin tratamiento.
 - **No mide la audición**: un tipo A es compatible con una pérdida neurosensorial grave, y un tipo B no dice cuánto oye el niño. La decisión de tratar una otitis con derrame persistente depende sobre todo de la **audiometría** y de su repercusión, no del timpanograma (ver [audiometría infantil](../audiometria-infantil/)).
 - **Falsos resultados**: movimientos, llanto, tragar o hablar durante la prueba; sonda mal sellada o apoyada en la pared; cerumen. En lactantes pequeños, el tono de 226 Hz da falsos normales.
@@ -144,3 +144,4 @@ En muchos centros de salud y consultas de pediatría la timpanometría no está 
 8. Tsai Do BS, Bush ML, Weinreich HM, et al. Clinical Practice Guideline: Age-Related Hearing Loss. *Otolaryngol Head Neck Surg*. 2024;170(S2):S1-S54.
 9. Katz J, Chasin M, English K, Hood LJ, Tillery KL, eds. *Handbook of Clinical Audiology*. 7.ª ed. Wolters Kluwer; 2015.
 10. Organización Mundial de la Salud. [World report on hearing](https://www.who.int/publications/i/item/9789240020481). Ginebra: OMS; 2021.
+11. Takata GS, Chan LS, Morphew T, et al. Evidence assessment of the accuracy of methods of diagnosing middle ear effusion in children with otitis media with effusion. *Pediatrics*. 2003;112(6):1379-1387.

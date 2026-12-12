@@ -39,7 +39,7 @@ Laboratory work by **Susan Shore**'s group (University of Michigan) showed that 
 
 ### TENT-A1 (Conlon and colleagues, *Science Translational Medicine*, 2020)
 
-An open-label trial of **326 adults** with moderate or severe chronic tinnitus, randomised to **three variants** of the stimulation settings (no placebo group). After **12 weeks** of use, the *Tinnitus Handicap Inventory* (THI) score fell on average by about **14 points**, above the 7 points regarded as clinically meaningful, and a large majority of those who used it as instructed reported some improvement. The benefit was largely maintained at **12 months**. Side effects were mild (tongue discomfort, headache, temporary worsening of tinnitus) and uncommon.
+An open-label trial of **326 adults** with moderate or severe chronic tinnitus, randomised to **three variants** of the stimulation settings (no placebo group). After **12 weeks** of use, the *Tinnitus Handicap Inventory* (THI) score fell on average by about **14-15 points** (14.6 according to the company), above the 7 points regarded as clinically meaningful, and 86% of those who used it as instructed reported some improvement. The benefit was largely maintained at **12 months**. Side effects were mild (tongue discomfort, headache, temporary worsening of tinnitus) and uncommon.
 
 ### TENT-A2 (Conlon and colleagues, *Scientific Reports*, 2022)
 

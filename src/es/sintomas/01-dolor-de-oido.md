@@ -24,7 +24,7 @@ Para entender por qué el oído duele «sin estar enfermo» hay que recordar su 
 Esta distinción es la clave clínica:
 
 - **Otalgia primaria (otógena):** la exploración del oído muestra la causa. Predomina en los niños.
-- **Otalgia secundaria (reflejada):** el oído es normal y el origen está en otra parte. En los adultos es frecuente; en algunas series de consultas especializadas supone alrededor de la mitad de las otalgias.
+- **Otalgia secundaria (reflejada):** el oído es normal y el origen está en otra parte. Es más frecuente en los adultos que en los niños; en series hospitalarias de consultas de ORL supone entre una décima parte y un tercio de las otalgias, según la población estudiada.
 
 Cuando describas tu dolor, ayuda precisar:
 
@@ -126,7 +126,7 @@ La **enfermera** educa sobre la analgesia, la higiene del oído y el uso correct
 ## Qué puedes hacer mientras
 
 - **Alivia el dolor**: el paracetamol o el ibuprofeno (en las dosis de la ficha técnica según la edad y el peso) son el tratamiento principal y más eficaz a corto plazo. El calor local suave puede ayudar.
-- **No des antibióticos por tu cuenta.** La mayoría de las otitis medias se curan solas: en la revisión Cochrane actualizada en 2023 (Venekamp y colaboradores), los antibióticos no cambiaron el dolor a las 24 horas y apenas lo redujeron a los 2-3 días, a cambio de más diarreas y erupciones. El pediatra o el médico decidirá si están indicados (ver [¿hacen falta antibióticos para la otitis?](../../preguntas-frecuentes/hacen-falta-antibioticos-para-la-otitis/) y [antibióticos en las infecciones ORL](../../farmacos/antibioticos-en-las-infecciones-orl/)).
+- **No des antibióticos por tu cuenta.** La mayoría de las otitis medias se curan solas: en la revisión Cochrane actualizada en 2023 (Venekamp y colaboradores), los antibióticos no cambiaron el dolor a las 24 horas y lo redujeron solo de forma modesta a los 2-3 días, a cambio de más diarreas y erupciones. El pediatra o el médico decidirá si están indicados (ver [¿hacen falta antibióticos para la otitis?](../../preguntas-frecuentes/hacen-falta-antibioticos-para-la-otitis/) y [antibióticos en las infecciones ORL](../../farmacos/antibioticos-en-las-infecciones-orl/)).
 - **No te metas nada en el oído**: ni bastoncillos, ni horquillas, ni aceites, ni ajo, ni remedios caseros. **No uses velas de oído**: no sirven y pueden quemar el conducto o el tímpano (ver [higiene del oído](../../oido-nariz-y-garganta/higiene-del-oido-lo-que-conviene-y-lo-que-no/)).
 - **No eches gotas si supura o si sabes que tienes el tímpano perforado** salvo las que te indique el médico: algunas gotas son tóxicas para el oído interno.
 - **Mantén el oído seco** si sospechas otitis externa: evita bañarte y tapa el oído con algodón y vaselina en la ducha.
@@ -146,7 +146,7 @@ La **enfermera** educa sobre la analgesia, la higiene del oído y el uso correct
 
 1. Lieberthal AS, et al. The diagnosis and management of acute otitis media. *Pediatrics*. 2013;131:e964-99.
 2. López Martín D, Piñeiro Pérez R, Martínez Campos L, et al. Actualización del documento de consenso sobre etiología, diagnóstico y tratamiento de la otitis media aguda y sinusitis. *An Pediatr (Barc)*. 2023;98:362-72.
-3. Venekamp RP, Sanders SL, Glasziou PP, Rovers MM. Antibiotics for acute otitis media in children. *Cochrane Database Syst Rev*. 2023 (actualización).
+3. Venekamp RP, Sanders SL, Glasziou PP, Rovers MM. Antibiotics for acute otitis media in children. *Cochrane Database Syst Rev*. 2023;11:CD000219.
 4. National Institute for Health and Care Excellence. [Otitis media (acute): antimicrobial prescribing (NG91)](https://www.nice.org.uk/guidance/ng91). 2018, con actualizaciones posteriores.
 5. Rosenfeld RM, et al. Clinical practice guideline: acute otitis externa. *Otolaryngol Head Neck Surg*. 2014;150(1 Suppl):S1-24.
 6. Hodgson SH, Khan MM, Patrick-Smith M, et al. UK consensus definitions for necrotising otitis externa: a Delphi study. *BMJ Open*. 2023;13:e061349.

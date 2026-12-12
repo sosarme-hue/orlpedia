@@ -91,7 +91,7 @@ The categories in this table are approximate and loosely follow the WHO classifi
 
 Besides the degree, the **type** matters:
 
-- **Conductive** (normal bone conduction and flat tympanogram): almost always due to middle ear fluid. In bilateral glue ear persisting for at least 3 months, NICE NG233 (2023) considers [grommets](../../tratamientos/tubos-de-ventilacion/) or hearing aids when there is significant hearing loss, classically around 25-30 dB HL or worse in the better ear, or a clear impact on speech, learning or behaviour.
+- **Conductive** (normal bone conduction and flat tympanogram): almost always due to middle ear fluid. In bilateral glue ear persisting for at least 3 months, NICE NG233 (2023) considers [grommets](../../tratamientos/tubos-de-ventilacion/) or hearing aids when there is persistent, significant hearing loss in the better ear confirmed on more than one hearing test (the exact threshold varies between guidelines and local policies), or a clear impact on speech, learning or behaviour.
 - **Sensorineural** (air and bone conduction equally reduced): calls for investigation of the cause (cytomegalovirus, genetics, imaging) and early rehabilitation with [hearing aids](../../audiologia/audifonos-tipos-y-adaptacion/), speech and language therapy and family support (see [congenital hearing loss](../../enfermedades/hipoacusia-congenita/)). Genetic testing has become more important since the first gene therapy trials for deafness due to OTOF mutations (Lv and colleagues, *Lancet*, 2024) showed restoration of hearing in children ([gene therapy for deafness](../../novedades/terapia-genica-para-la-sordera/)).
 - **Unilateral**: also affects language and schooling and deserves follow-up (see [single-sided deafness](../../audiologia/perdida-auditiva-unilateral/)).
 
@@ -142,3 +142,4 @@ At child health reviews, health visitors, GPs and paediatricians check that newb
 8. Jerger JF, Hayes D. The cross-check principle in pediatric audiometry. *Arch Otolaryngol*. 1976;102(10):614-620.
 9. Lv J, Wang H, Cheng X, et al. AAV1-hOTOF gene therapy for autosomal recessive deafness 9: a single-arm trial. *Lancet*. 2024;403(10441):2317-2325.
 10. Madell JR, Flexer C, Wolfe J, Schafer EC, eds. *Pediatric Audiology: Diagnosis, Technology, and Management*. 3rd ed. New York: Thieme; 2019.
+11. Núñez Batalla F, Jáudenes Casaubón C, Sequí Canet JM, Vivanco Allende A, Zubicaray Ugarteche J. Sorderas postnatales. Sordera infantil progresiva, de desarrollo tardío o adquirida: recomendaciones CODEPEH 2023. *Revista Española de Discapacidad*. 2024;12(1):197-211. doi:10.5569/2340-5104.12.01.10.

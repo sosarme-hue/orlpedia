@@ -136,13 +136,13 @@ Se ha atribuido el globo al reflujo durante décadas, pero el **reflujo laringof
 
 1. Aziz Q, Fass R, Gyawali CP, et al. Functional esophageal disorders. *Gastroenterology*. 2016;150:1368-79. (Criterios de Roma IV.)
 2. Lee BE, Kim GH. Globus pharyngeus: a review of its etiology, diagnosis and treatment. *World J Gastroenterol*. 2012;18:2462-71.
-3. Järvenpää P, Arkkila P, Aaltonen LM. Globus pharyngeus: a review of etiology, diagnostics, and treatment. *Eur Arch Otorhinolaryngol*. 2018;275:1945-53.
-4. Lechien JR, Vaezi MF, Chan WW, et al. The Dubai definition and diagnostic criteria of laryngopharyngeal reflux: the IFOS consensus. *Laryngoscope*. 2024;134:1614-24.
+3. Järvenpää P, Arkkila P, Aaltonen LM. Globus pharyngeus: a review of etiology, diagnostics, and treatment. *Eur Arch Otorhinolaryngol*. 2018;275(8):1945-53. doi:10.1007/s00405-018-5081-6.
+4. Lechien JR, Vaezi MF, Chan WW, et al. The Dubai definition and diagnostic criteria of laryngopharyngeal reflux: the IFOS consensus. *Laryngoscope*. 2024;134(4):1614-24. doi:10.1002/lary.31134.
 5. Gyawali CP, Yadlapati R, Fass R, et al. Updates to the modern diagnosis of GERD: Lyon consensus 2.0. *Gut*. 2024;73:361-71.
 6. Moloy PJ, Charter R. The globus symptom: incidence, therapeutic response, and age and sex relationships. *Arch Otolaryngol*. 1982;108:740-4.
 7. Lechien JR, Saussez S, Karkos PD. Laryngopharyngeal reflux disease: clinical presentation, diagnosis and therapeutic challenges in 2018. *Curr Opin Otolaryngol Head Neck Surg*. 2018;26:392-402.
 8. Yadlapati R, Kahrilas PJ, Fox MR, et al. Esophageal motility disorders on high-resolution manometry: Chicago classification version 4.0. *Neurogastroenterol Motil*. 2021;33:e14058.
-9. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). Versión vigente.
+9. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). 2015 (última actualización: mayo de 2025).
 10. Watkinson JC, Clarke RW (eds). *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8.ª ed. CRC Press; 2018. Capítulo de globo faríngeo.
 
 *Fuentes revisadas en diciembre de 2026.*

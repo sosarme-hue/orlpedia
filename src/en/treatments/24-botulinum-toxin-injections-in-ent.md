@@ -30,7 +30,7 @@ The effect starts to be noticed after **2-5 days** (sooner in some laryngeal mus
 |---|---|---|
 | **OnabotulinumtoxinA** | A | The most studied; many neurological indications |
 | **AbobotulinumtoxinA** | A | Units **not equivalent** to those of others |
-| **IncobotulinumtoxinA** | A | Free of complexing proteins; authorised in Europe for **chronic sialorrhoea** in adults (SIAXI trial) |
+| **IncobotulinumtoxinA** | A | Free of complexing proteins; authorised in Europe for **chronic sialorrhoea** in adults (SIAXI trial) and, since 2021, in children and adolescents aged 2-17 with neurological disorders (SIPEXI trial) |
 | **RimabotulinumtoxinB** | B | An alternative for sialorrhoea and when type A stops working |
 
 **Units are not interchangeable** between brands: each preparation has its own dosing, decided by the specialist according to the product information and their experience. This page does not give doses.
@@ -75,7 +75,7 @@ It can be done under general anaesthetic during oesophagoscopy, or in clinic wit
 
 ## How well it works
 
-- **Laryngeal dystonia:** the series by **Blitzer, Brin and Stewart** (*Laryngoscope*, 1998), with more than 900 patients over 12 years, reported an average improvement in voice function close to **90%** of normal in the adductor form, with the effect lasting on average about 3-4 months; results were poorer in the abductor form. The Cochrane review by Watts and colleagues (2004) could include only one small controlled trial, but the large case series and accumulated experience have led guidelines to regard it as **first-choice treatment**. The American Academy of Neurology assessment (Simpson and colleagues, 2008) rated it **probably effective**.
+- **Laryngeal dystonia:** the series by **Blitzer, Brin and Stewart** (*Laryngoscope*, 1998), with more than 900 patients over 12 years, reported an average improvement in voice function close to **90%** of normal in the adductor form, with the effect lasting on average about 15 weeks; results were poorer in the abductor form (around 67% of normal and about 10 weeks). The Cochrane review by Watts and colleagues (2004) could include only one small controlled trial, but the large case series and accumulated experience have led guidelines to regard it as **first-choice treatment**. The American Academy of Neurology assessment (Simpson and colleagues, 2008) rated it **probably effective**.
 - **Sialorrhoea:** in the **SIAXI** trial (Jost and colleagues, *Neurology*, 2019), with 184 adults with Parkinson's disease, ALS, stroke or other causes, incobotulinumtoxinA significantly reduced salivary flow compared with placebo at 4 weeks, and the improvement was maintained in the extension phase. Other trials with type B toxin have shown similar results.
 - **Frey syndrome:** intradermal injection controls sweating in the great majority of people treated, with effects lasting from months to over a year (review by de Bree and colleagues, 2007).
 - **Cricopharyngeal dysfunction:** the systematic review by **Kocdor and colleagues** (*Laryngoscope*, 2016) found that toxin, dilatation and myotomy improve swallowing in most cases, with somewhat higher and longer-lasting success rates for **myotomy**; toxin is a reasonable option in frail people or as a diagnostic trial.
@@ -144,7 +144,7 @@ In Spain, botulinum toxins with therapeutic indications are authorised by the **
 ## Sources
 
 1. Stachler RJ, Francis DO, Schwartz SR, et al. Clinical practice guideline: hoarseness (dysphonia) (update). *Otolaryngol Head Neck Surg*. 2018;158(1 Suppl):S1-S42.
-2. Blitzer A, Brin MF, Stewart CF. Botulinum toxin management of spasmodic dysphonia (laryngeal dystonia): a 12-year experience in more than 900 patients. *Laryngoscope*. 1998;108:1435-41.
+2. Blitzer A, Brin MF, Stewart CF. Botulinum toxin management of spasmodic dysphonia (laryngeal dystonia): a 12-year experience in more than 900 patients. *Laryngoscope*. 1998;108(10):1435-1441.
 3. Watts CC, Whurr R, Nye C. Botulinum toxin injections for the treatment of spasmodic dysphonia. *Cochrane Database Syst Rev*. 2004;(3):CD004327.
 4. Simpson DM, Blitzer A, Brashear A, et al. Assessment: botulinum neurotoxin for the treatment of movement disorders (an evidence-based review). *Neurology*. 2008;70:1699-706.
 5. Simonyan K, Barkmeier-Kraemer J, Blitzer A, et al. Laryngeal dystonia: multidisciplinary update on terminology, pathophysiology, and research priorities. *Neurology*. 2021;96:989-1001.

@@ -63,7 +63,7 @@ La prueba **no duele**. Los giros son pequeños y rápidos, algo bruscos; alguna
 
 ### Ganancia y sacadas
 
-La **ganancia** es el cociente entre la velocidad de los ojos y la de la cabeza. Los valores de normalidad varían algo según el equipo y el laboratorio y disminuyen ligeramente con la edad avanzada (McGarvie y colaboradores, 2015), pero como orientación:
+La **ganancia** es el cociente entre la velocidad de los ojos y la de la cabeza. Los valores de normalidad varían algo según el equipo y el laboratorio; en el estudio normativo de McGarvie y colaboradores (2015), con sujetos sanos de 10 a 89 años, la ganancia bajaba con las velocidades de giro más altas pero apenas cambiaba con la edad. Como orientación:
 
 | Parámetro | Valores orientativos |
 |---|---|
@@ -145,6 +145,6 @@ Más información en [mareo y vértigo](../../sintomas/mareo-y-vertigo/), [proto
 9. Edlow JA, Carpenter C, Akhter M, et al. Guidelines for reasonable and appropriate care in the emergency department 3 (GRACE-3): acute dizziness and vertigo in the emergency department. *Acad Emerg Med*. 2023;30(5):442-486.
 10. Shah VP, Oliveira J E Silva L, Farah W, et al. Diagnostic accuracy of the physical examination in emergency department patients with acute vertigo or dizziness: a systematic review and meta-analysis for GRACE-3. *Acad Emerg Med*. 2023;30(5):552-578. doi:10.1111/acem.14630.
 11. McCaslin DL, Rivas A, Jacobson GP, Bennett ML. The dissociation of video head impulse test (vHIT) and bithermal caloric test results provide topological localization of vestibular system impairment in patients with «definite» Ménière's disease. *Am J Audiol*. 2015;24(1):1-10.
-12. Bilateral vestibulopathy: a clinical update and proposed diagnostic algorithm. *Front Neurol*. 2023;14:1308485. doi:10.3389/fneur.2023.1308485.
+12. van Stiphout L, Szmulewicz DJ, Guinand N, Pérez Fornos A, Van Rompaey V, van de Berg R. Bilateral vestibulopathy: a clinical update and proposed diagnostic algorithm. *Front Neurol*. 2023;14:1308485. doi:10.3389/fneur.2023.1308485.
 
 *Fuentes revisadas en diciembre de 2026.*

@@ -43,7 +43,7 @@ Cuando esa regulación se desajusta, los sonidos de la vida diaria se perciben m
 ## Cuánto afecta
 
 - Un estudio poblacional sueco (Paulin y colaboradores, *Noise & Health*, 2016) encontró que en torno al **9 %** de los adultos refería hiperacusia; las cifras varían mucho según cómo se defina.
-- Entre las personas con **acúfenos**, la hiperacusia es mucho más frecuente: algunas series la describen en alrededor de **una de cada tres o cuatro**.
+- Entre las personas con **acúfenos**, la hiperacusia es mucho más frecuente que en la población general, aunque las cifras de las distintas series varían mucho.
 - La **misofonía** es más común de lo que se creía: en una muestra representativa del Reino Unido (Vitoratou y colaboradores, *PLoS One*, 2023), cerca del **18 %** de los adultos describió síntomas misofónicos significativos.
 - La intolerancia a los sonidos es especialmente frecuente en personas con **autismo**, con **migraña** y tras **traumatismos craneales**, y una revisión sistemática de 2025 (Rodrigues y Aazh) recoge tasas muy variables de ansiedad y depresión asociadas.
 
@@ -134,7 +134,7 @@ Preguntará qué sonidos molestan y qué emoción provocan, desde cuándo, qué 
 | **Tratar la causa** | Migraña, Ménière, parálisis facial, dehiscencia | La dehiscencia sintomática puede operarse en casos seleccionados |
 | **Fármacos** | — | No hay fármacos aprobados para la hiperacusia o la misofonía; se tratan la ansiedad, la depresión o la migraña si existen |
 
-La **actualización de la guía de acúfenos de la AAO-HNS** (2026) y la guía **NICE NG155** (2020) recogen la hiperacusia como problema asociado que debe preguntarse y tratarse dentro de la atención a los acúfenos (ver [guías de acúfenos](../../guias/guias-de-acufenos/)).
+Las grandes sociedades no tienen guías de práctica clínica dedicadas a la hiperacusia; en la práctica se valora y se trata dentro de la atención audiológica a los acúfenos, que sí cuenta con guías (la de la AAO-HNS, actualizada en 2026, y la **NICE NG155**; ver [guías de acúfenos](../../guias/guias-de-acufenos/)).
 
 ## Qué puedes hacer mientras
 
@@ -158,8 +158,8 @@ La **actualización de la guía de acúfenos de la AAO-HNS** (2026) y la guía *
 2. Paulin J, Andersson L, Nordin S. Characteristics of hyperacusis in the general population. *Noise Health*. 2016;18:178-84.
 3. Vitoratou S, Hayes C, Uglik-Marucha N, et al. Misophonia in the UK: prevalence and norms from the S-Five in a UK representative sample. *PLoS One*. 2023;18:e0282777.
 4. Jüris L, Andersson G, Larsen HC, Ekselius L. Cognitive behaviour therapy for hyperacusis: a randomized controlled trial. *Behav Res Ther*. 2014;54:11-9.
-5. Aazh H. Cognitive behavioural therapy (CBT) for managing tinnitus, hyperacusis, and misophonia: the 2025 Tonndorf lecture. *Brain Sci*. 2025.
-6. Rodrigues M, Aazh H. Psychiatric comorbidities in hyperacusis and misophonia: a systematic review. 2025.
+5. Aazh H. Cognitive behavioural therapy (CBT) for managing tinnitus, hyperacusis, and misophonia: the 2025 Tonndorf lecture. *Brain Sci*. 2025;15(5):526.
+6. Rodrigues ALM, Aazh H. Psychiatric comorbidities in hyperacusis and misophonia: a systematic review. *Audiol Res*. 2025;15(4):101.
 7. Tyler RS, Pienkowski M, Roncancio ER, et al. A review of hyperacusis and future directions: part I. Definitions and manifestations. *Am J Audiol*. 2014;23:402-19.
 8. National Institute for Health and Care Excellence. [Tinnitus: assessment and management (NG155)](https://www.nice.org.uk/guidance/ng155). 2020.
 9. Tunkel DE, et al. Clinical practice guideline: tinnitus. *Otolaryngol Head Neck Surg*. 2014;151(2 Suppl):S1-40 (y actualización de la AAO-HNSF, 2026).

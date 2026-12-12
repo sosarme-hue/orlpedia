@@ -39,7 +39,7 @@ Hoy se usan dos tipos de equipos:
 | Traumatismo facial con sospecha de fractura de senos u órbita | **Sí** | La radiografía simple es insuficiente |
 | Cefalea o dolor facial aislado, sin síntomas nasales | **Habitualmente no** | La mayoría no son de origen sinusal; ver [dolor o presión en la cara](../../sintomas/dolor-o-presion-en-la-cara/) |
 
-**La radiografía simple de senos** está prácticamente abandonada: es poco sensible y poco específica, y la guía de la AAO-HNS desaconseja la imagen en la rinosinusitis aguda no complicada.
+**La radiografía simple de senos** está prácticamente abandonada: es poco sensible y poco específica, y la guía de la AAO-HNS de 2015 ya desaconsejaba la imagen en la rinosinusitis aguda no complicada; su actualización de 2025 mantiene una recomendación específica sobre la imagen en la rinosinusitis aguda.
 
 ## Cribado o diagnóstico
 
@@ -156,7 +156,7 @@ El médico de familia diagnostica la rinosinusitis aguda por la clínica y la tr
 ## Fuentes
 
 1. Fokkens WJ, Lund VJ, Hopkins C, et al. European Position Paper on Rhinosinusitis and Nasal Polyps 2020 (EPOS 2020). *Rhinology*. 2020;58(Suppl S29):1-464.
-2. Payne SC, et al. Clinical practice guideline: adult sinusitis update. *Otolaryngol Head Neck Surg*. 2025;173(Suppl 1):S1-S56.
+2. Payne SC, et al. Clinical practice guideline: adult sinusitis update. *Otolaryngol Head Neck Surg*. 2025;173(Suppl 1):S1-S56. doi:10.1002/ohn.1344.
 3. Rosenfeld RM, Piccirillo JF, Chandrasekhar SS, et al. Clinical practice guideline (update): adult sinusitis. *Otolaryngol Head Neck Surg*. 2015;152(2 Suppl):S1-S39.
 4. Orlandi RR, Kingdom TT, Smith TL, et al. International consensus statement on allergy and rhinology: rhinosinusitis 2021. *Int Forum Allergy Rhinol*. 2021;11(3):213-739.
 5. Lund VJ, Mackay IS. Staging in rhinosinusitus. *Rhinology*. 1993;31(4):183-184.

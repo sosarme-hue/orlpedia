@@ -52,7 +52,7 @@ For decades, students were taught to classify dizziness by the word the patient 
 - In the German population study by Neuhauser and colleagues (*Neurology*, 2005), about **7%** of adults had experienced **vestibular vertigo** at some point in their lives and around **5%** in the previous year. If any type of dizziness is included, the figure rises to almost one in three people over a lifetime.
 - **BPPV** is the commonest cause of vertigo, with a lifetime prevalence of about **2.4%** (von Brevern and colleagues, *Journal of Neurology, Neurosurgery & Psychiatry*, 2007); it is more common in women and from the age of 50.
 - **Vestibular migraine** affects about **1%** of adults and is the commonest cause of spontaneous episodic vertigo.
-- In emergency departments, dizziness accounts for around **3-4%** of visits; of these, a minority (about **3-5%** in US series) turn out to be a stroke, but it is the minority that matters most, because strokes presenting as dizziness are the ones **most often missed at first assessment**.
+- In emergency departments, dizziness accounts for around **3-4%** of visits; of these, a minority (about **3-5%** in US series, according to the review by Saber Tehrani and colleagues in *Stroke*, 2018) turn out to be a stroke, but it is the minority that matters most, because strokes presenting as dizziness are the ones **most often missed at first assessment**.
 - In older people, dizziness and unsteadiness are an important cause of **falls**, fractures and loss of independence.
 
 ## Causes by frequency and severity
@@ -178,5 +178,6 @@ This is the most important part: the combination of **timing, triggers and accom
 11. Hilton MP, Pinder DK. The Epley (canalith repositioning) manoeuvre for benign paroxysmal positional vertigo. *Cochrane Database Syst Rev*. 2014;(12):CD003162.
 12. McDonnell MN, Hillier SL. Vestibular rehabilitation for unilateral peripheral vestibular dysfunction. *Cochrane Database Syst Rev*. 2015;(1):CD005397.
 13. Adrion C, Fischer CS, Wagner J, et al. Efficacy and safety of betahistine treatment in patients with Meniere's disease: primary results of a long term, multicentre, double blind, randomised, placebo controlled, dose defined trial (BEMED trial). *BMJ*. 2016;352:h6816.
+14. Saber Tehrani AS, Kattah JC, Kerber KA, et al. Diagnosing stroke in acute dizziness and vertigo: pitfalls and pearls. *Stroke*. 2018;49:788-95.
 
 *Sources reviewed in December 2026.*

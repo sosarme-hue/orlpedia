@@ -30,7 +30,7 @@ El efecto empieza a notarse a los **2-5 días** (antes en algunos músculos lar�
 |---|---|---|
 | **Onabotulinumtoxina A** | A | El más estudiado; muchas indicaciones neurológicas |
 | **Abobotulinumtoxina A** | A | Unidades **no equivalentes** a las de los demás |
-| **Incobotulinumtoxina A** | A | Sin proteínas complejantes; autorizado en la Unión Europea para la **sialorrea crónica** del adulto (ensayo SIAXI) |
+| **Incobotulinumtoxina A** | A | Sin proteínas complejantes; autorizado en la Unión Europea para la **sialorrea crónica** del adulto (ensayo SIAXI) y, desde 2021, de niños y adolescentes de 2 a 17 años con trastornos neurológicos (ensayo SIPEXI) |
 | **Rimabotulinumtoxina B** | B | Alternativa en la sialorrea y si hay falta de respuesta al tipo A |
 
 Las **unidades no son intercambiables** entre marcas: cada preparado tiene su propia dosificación, que decide el especialista según la ficha técnica y su experiencia. Esta ficha no da dosis.
@@ -75,7 +75,7 @@ Puede hacerse con anestesia general durante una esofagoscopia, o en consulta con
 
 ## Eficacia
 
-- **Distonía laríngea:** la serie de **Blitzer, Brin y Stewart** (*Laryngoscope*, 1998), con más de 900 pacientes durante 12 años, describió una mejoría media de la función vocal cercana al **90 %** de lo normal en la forma de aducción, con una duración media del efecto de unos 3-4 meses; los resultados fueron peores en la de abducción. La revisión Cochrane de Watts y colaboradores (2004) solo pudo incluir un pequeño ensayo controlado, pero las amplias series de casos y la experiencia acumulada han hecho que las guías la consideren el **tratamiento de primera elección**. La evaluación de la Academia Americana de Neurología (Simpson y colaboradores, 2008) la calificó como **probablemente eficaz**.
+- **Distonía laríngea:** la serie de **Blitzer, Brin y Stewart** (*Laryngoscope*, 1998), con más de 900 pacientes durante 12 años, describió una mejoría media de la función vocal cercana al **90 %** de lo normal en la forma de aducción, con una duración media del efecto de unas 15 semanas; los resultados fueron peores en la de abducción (en torno al 67 % de lo normal y unas 10 semanas). La revisión Cochrane de Watts y colaboradores (2004) solo pudo incluir un pequeño ensayo controlado, pero las amplias series de casos y la experiencia acumulada han hecho que las guías la consideren el **tratamiento de primera elección**. La evaluación de la Academia Americana de Neurología (Simpson y colaboradores, 2008) la calificó como **probablemente eficaz**.
 - **Sialorrea:** en el ensayo **SIAXI** (Jost y colaboradores, *Neurology*, 2019), con 184 adultos con Parkinson, ELA, ictus u otras causas, la incobotulinumtoxina A redujo de forma significativa el flujo salival frente a placebo a las 4 semanas, y la mejoría se mantuvo en la fase de extensión. Otros ensayos con toxina tipo B han mostrado resultados similares.
 - **Síndrome de Frey:** la inyección intradérmica controla la sudoración en la gran mayoría de las personas tratadas, con efectos que duran de meses a más de un año (revisión de de Bree y colaboradores, 2007).
 - **Disfunción cricofaríngea:** la revisión sistemática de **Kocdor y colaboradores** (*Laryngoscope*, 2016) encontró que la toxina, la dilatación y la miotomía mejoran la deglución en la mayoría de los casos, con tasas de éxito algo mayores y más duraderas con la **miotomía**; la toxina es una opción razonable en personas frágiles o como prueba diagnóstica.
@@ -144,7 +144,7 @@ Las toxinas botulínicas con indicaciones terapéuticas están autorizadas por l
 ## Fuentes
 
 1. Stachler RJ, Francis DO, Schwartz SR, et al. Clinical practice guideline: hoarseness (dysphonia) (update). *Otolaryngol Head Neck Surg*. 2018;158(1 Suppl):S1-S42.
-2. Blitzer A, Brin MF, Stewart CF. Botulinum toxin management of spasmodic dysphonia (laryngeal dystonia): a 12-year experience in more than 900 patients. *Laryngoscope*. 1998;108:1435-41.
+2. Blitzer A, Brin MF, Stewart CF. Botulinum toxin management of spasmodic dysphonia (laryngeal dystonia): a 12-year experience in more than 900 patients. *Laryngoscope*. 1998;108(10):1435-1441.
 3. Watts CC, Whurr R, Nye C. Botulinum toxin injections for the treatment of spasmodic dysphonia. *Cochrane Database Syst Rev*. 2004;(3):CD004327.
 4. Simpson DM, Blitzer A, Brashear A, et al. Assessment: botulinum neurotoxin for the treatment of movement disorders (an evidence-based review). *Neurology*. 2008;70:1699-706.
 5. Simonyan K, Barkmeier-Kraemer J, Blitzer A, et al. Laryngeal dystonia: multidisciplinary update on terminology, pathophysiology, and research priorities. *Neurology*. 2021;96:989-1001.

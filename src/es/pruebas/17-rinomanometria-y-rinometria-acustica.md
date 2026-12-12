@@ -99,7 +99,7 @@ En la rinometría acústica se describen dos estrechamientos típicos: el primer
 - **Rinomanometría:** no puede medir una fosa totalmente obstruida (no hay flujo) y la técnica anterior no es válida con una perforación septal grande.
 - **Ninguna de las dos predice por sí sola** quién mejorará con la cirugía, aunque una obstrucción fija sin respuesta al descongestionante apoya el componente estructural.
 
-Algunas sociedades europeas, sobre todo de habla alemana, las usan de forma rutinaria antes de la cirugía funcional; en el Reino Unido y en buena parte de España se reservan para casos dudosos, investigación o peritajes.
+Su uso varía mucho entre países y centros: en algunos se hacen de forma rutinaria antes de la cirugía funcional y en otros se reservan para casos dudosos, investigación o peritajes.
 
 ## Riesgos
 
@@ -131,7 +131,7 @@ Más información en [TC de senos paranasales](../tc-de-senos-paranasales/) y [p
 ## Fuentes
 
 1. Clement PA, Gordts F; Standardisation Committee on Objective Assessment of the Nasal Airway, IRS, and ERS. Consensus report on acoustic rhinometry and rhinomanometry. *Rhinology*. 2005;43(3):169-179.
-2. Vogt K, Bachmann-Harildstad G, Lintermann A, et al. The new agreement of the international RIGA consensus conference on nasal airway function tests. *Rhinology*. 2018;56(2):133-143.
+2. Vogt K, Bachmann-Harildstad G, Lintermann A, et al. The new agreement of the international RIGA consensus conference on nasal airway function tests. *Rhinology*. 2018;56(2):133-143. doi:10.4193/Rhin17.084.
 3. Hilberg O, Jackson AC, Swift DL, Pedersen OF. Acoustic rhinometry: evaluation of nasal cavity geometry by acoustic reflection. *J Appl Physiol*. 1989;66(1):295-303.
 4. Ottaviano G, Fokkens WJ. Measurements of nasal airflow and patency: a critical review with emphasis on the use of peak nasal inspiratory flow in daily practice. *Allergy*. 2016;71(2):162-174.
 5. Carrie S, O'Hara J, Fouweather T, et al. Clinical effectiveness of septoplasty versus medical management for nasal airways obstruction: multicentre, open label, randomised controlled trial (NAIROS). *BMJ*. 2023;383:e075445.

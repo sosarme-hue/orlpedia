@@ -35,7 +35,7 @@ In Spain the reference remains the **consensus statement of the Spanish ENT soci
 |---|---|---|
 | **Chronic nasal obstruction** from adenoid hypertrophy (mouth breathing, snoring, nasal voice) not improving with medical treatment | Accepted indication (SEORL-CCC/AEP consensus) | A trial of intranasal steroid for several weeks is advisable first |
 | **Obstructive sleep apnoea in children** | AAO-HNS 2019: adenotonsillectomy is first-line treatment when the adenoids and tonsils are enlarged | Adenoidectomy **alone** is kept for children with small tonsils or infants with obstructive adenoids |
-| Persistent **otitis media with effusion**, child aged **4 or over** | AAO-HNS 2016: tubes, adenoidectomy or both may be recommended; **not** as the first operation under 4 years unless there is another indication (nasal obstruction, chronic adenoiditis) | NICE NG233 suggests considering it together with grommets if there are persistent nasal or upper respiratory symptoms |
+| Persistent **otitis media with effusion**, child aged **4 or over** | AAO-HNS 2016: tubes, adenoidectomy or both may be recommended; **not** as the first operation under 4 years unless there is another indication (nasal obstruction, chronic adenoiditis) | NICE NG233 suggests considering adjuvant adenoidectomy when grommets are planned, unless there is a palatal abnormality |
 | **Repeat insertion of grommets** | Reduces the chance of needing further surgery | Classic indication in older children |
 | **Chronic adenoiditis** or persistent purulent rhinorrhoea despite treatment | Accepted indication | Rule out rhinosinusitis or a foreign body first |
 | **Recurrent acute otitis media** | Small, uncertain benefit; not recommended routinely without another indication | Grommets are a better option if fluid persists between episodes |
@@ -71,7 +71,7 @@ In childhood sleep apnoea the standard treatment is **adenotonsillectomy**. The 
 
 - The **individual patient data meta-analysis by Boonacker and colleagues** (*Health Technology Assessment*, 2014) found that adenoidectomy, with or without grommets, reduces time with effusion and episodes of otitis, especially in **children aged 4 or over**; in children under 2 the benefit was minimal.
 - The meta-analysis by **Mikals and Brigger** (*JAMA Otolaryngology–Head & Neck Surgery*, 2014) concluded that adding adenoidectomy to the **first** insertion of grommets reduces the need for further surgery in children aged **4 or over**, but not in younger children.
-- The Cochrane review by **Mackeith and colleagues (2023)** on adenoidectomy for otitis media with effusion concluded that it probably increases resolution of the effusion in the medium term, with a **small or uncertain effect on hearing**. It is therefore not a "cure" for glue ear, but one more option in selected children.
+- The Cochrane review by **MacKeith and colleagues (2023)** on adenoidectomy for otitis media with effusion concluded that it probably increases resolution of the effusion in the medium term, with a **small or uncertain effect on hearing**. It is therefore not a "cure" for glue ear, but one more option in selected children.
 
 ### Recurrent respiratory infections and acute otitis
 
@@ -158,8 +158,8 @@ In Spain, adenoidectomy is included in the **common portfolio of services of the
 3. Rosenfeld RM, Shin JJ, Schwartz SR, et al. Clinical practice guideline: otitis media with effusion (update). *Otolaryngol Head Neck Surg*. 2016;154(1 Suppl):S1-S41.
 4. Rosenfeld RM, Tunkel DE, Schwartz SR, et al. Clinical practice guideline: tympanostomy tubes in children (update). *Otolaryngol Head Neck Surg*. 2022;166(1 Suppl):S1-S55.
 5. National Institute for Health and Care Excellence. [Otitis media with effusion in under 12s (NG233)](https://www.nice.org.uk/guidance/ng233). 2023.
-6. Redline S, Cook K, Chervin RD, et al. Adenotonsillectomy for snoring and mild sleep apnea in children: the PATS randomized clinical trial. *JAMA*. 2023;330:2084-95.
-7. Mackeith S, Mulvaney CA, Galbraith K, et al. Adenoidectomy for otitis media with effusion (OME) in children. *Cochrane Database Syst Rev*. 2023.
+6. Redline S, Cook K, Chervin RD, et al. Adenotonsillectomy for snoring and mild sleep apnea in children: the PATS randomized clinical trial. *JAMA*. 2023;330(21):2084-2095.
+7. MacKeith S, Mulvaney CA, Galbraith K, et al. Adenoidectomy for otitis media with effusion (OME) in children. *Cochrane Database Syst Rev*. 2023;10:CD015252. doi:10.1002/14651858.CD015252.pub2.
 8. Marcus CL, Moore RH, Rosen CL, et al. A randomized trial of adenotonsillectomy for childhood sleep apnea (CHAT). *N Engl J Med*. 2013;368:2366-76.
 9. Boonacker CW, Rovers MM, Browning GG, et al. Adenoidectomy with or without grommets for children with otitis media: an individual patient data meta-analysis. *Health Technol Assess*. 2014;18(5).
 10. Mikals SJ, Brigger MT. Adenoidectomy as an adjuvant to primary tympanostomy tube placement: a systematic review and meta-analysis. *JAMA Otolaryngol Head Neck Surg*. 2014;140:95-101.

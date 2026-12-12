@@ -1,38 +1,9 @@
-Lote S05 — dudas y datos no verificados (12-12-2026)
-Nota general: el cupo de búsquedas web estaba agotado al empezar el lote; no pude hacer ninguna búsqueda. Todas las citas se han redactado de memoria con criterio prudente (sin DOI). Conviene verificar sobre todo lo marcado abajo.
+Lote S05 — revisión científica 12-12-2026 (3.er turno, con WebSearch; WebFetch bloqueado para revistas y repositorios)
 
-== 17 Dificultad para tragar ==
-- Adkins C et al., Clin Gastroenterol Hepatol 2020;18:1970-9: cifra «alrededor de 1 de cada 6 adultos» y paginación no comprobadas.
-- Prevalencias del libro blanco ESSD-EUGMS (Baijens 2016): 15-23 % mayores en domicilio, hasta 40 % hospitalizados, >50 % residencias; recordadas de memoria.
-- Belafsky EAT-10, Ann Otol Rhinol Laryngol 2008;117:919-24: paginación de memoria.
-- Dziewas R et al., Eur Stroke J 2021;6(3):LXXXIX-CXV: paginación de memoria.
-- Guía ACG de esofagitis eosinofílica (Dellon et al., Am J Gastroenterol 2025): año y autores de memoria; citada sin volumen ni páginas.
-- NICE NG12: recomendación de endoscopia urgente en 2 semanas ante disfagia a cualquier edad; no comprobé si la revisión de NG12 de 2025-2026 cambió el texto.
-- «Más de un tercio» de los ictus con disfagia en fase aguda: cifra orientativa (la literatura da 37-78 % según el método).
+CORREGIDO (ES y EN): 17 — Adkins 2020 (16,1 %, «1 de cada 6») confirmado, quitado «en el último año» (no consta); sustituidas las prevalencias atribuidas a Baijens 2016 (no confirmables) por las del metaanálisis Doan 2022 (J Clin Med 2022;11(9):2605, doi:10.3390/jcm11092605: uno de cada tres mayores en domicilio, casi la mitad de geriátricos ingresados, más de la mitad en residencias), nueva fuente añadida; Dellon ACG 2025 completada (120(1):31-59, doi). 18 — Järvenpää 2018 confirmado (275(8):1945-53, doi añadido); Lechien Dubái confirmado con doi. 20 — SURMOUNT-OSA corregido a «entre 20 y 24 eventos/h más que placebo» (ensayos 1 y 2); PATS confirmado (459 niños, sin diferencias en función ejecutiva/atención; mejoras en síntomas y conducta), doi añadido; perímetro cervical femenino corregido a 41 cm (16 pulgadas). NG12: «2015, última actualización mayo de 2025» en 17, 18 y 19.
 
-== 18 Sensación de nudo en la garganta ==
-- No pude confirmar si la Fundación Roma ha publicado ya los criterios Roma V (previstos para 2026); se citan los de Roma IV (2016) como vigentes.
-- «Alrededor del 4 % de las consultas nuevas de ORL» y «casi la mitad de las personas sanas lo han notado» (Moloy y Charter 1982): cifras clásicas de memoria.
-- Järvenpää P et al., Eur Arch Otorhinolaryngol 2018;275:1945-53: autores y paginación de memoria.
-- Lechien JR et al., consenso IFOS de Dubái, Laryngoscope 2024;134:1614-24: volumen y páginas no comprobados.
-- Lechien JR, Saussez S, Karkos PD, Curr Opin Otolaryngol Head Neck Surg 2018;26:392-402: referencia de memoria.
-- No he citado ningún ensayo concreto de logopedia ni de amitriptilina en el globo (evidencia descrita genéricamente como «estudios pequeños»).
-
-== 19 Bulto en el cuello ==
-- «Unos 300 de los 800 ganglios del cuerpo están en el cuello»: dato de libro de texto, no verificado.
-- «Menos del 1-2 % de las adenopatías inexplicadas en atención primaria son malignas»: basado en series clásicas (p. ej. Fijten y Blijham 1988), no citado expresamente.
-- «Cerca de 900.000 casos nuevos/año de cáncer de cabeza y cuello» con GLOBOCAN 2022 (Bray 2024): la suma exacta depende de las localizaciones incluidas; verificar.
-- Nódulos tiroideos malignos «5-15 %»: rango orientativo.
-- NICE NG12: umbral de 45 años para bulto cervical inexplicado; no comprobé cambios en la revisión más reciente.
-- SEOM «Las cifras del cáncer en España»: citada sin año ni cifras concretas para España (no pude comprobar la edición 2026).
-- Vacuna VPH en chicos en el calendario español: incorporada en 2023 según recuerdo; no verificado el año exacto.
-
-== 20 Ronquido ==
-- SURMOUNT-OSA (Malhotra 2024): diferencia de IAH frente a placebo «unos 20 eventos/h» redondeada de memoria (ensayos 1 y 2: aprox. -20 y -24); aprobación FDA en diciembre de 2024. Situación EMA/España no comprobada (remitido a EMA y CIMA).
-- PATS (Redline et al., JAMA 2023;330:2084-95): resultados resumidos de memoria (sin diferencia en función ejecutiva/atención; mejoría de síntomas, conducta y calidad de vida); paginación no comprobada.
-- Prevalencia infantil de ronquido habitual (~10 %) y AOS (1-5 %): rangos orientativos de la literatura.
-- HypnoLaus: proporciones «casi la mitad de los hombres, casi una cuarta parte de las mujeres» con IAH ≥15 (49,7 % y 23,4 % según recuerdo).
-- Documento internacional de consenso (Mediano 2022): no verifiqué la lista de sociedades participantes; redactado de forma genérica.
-- Umbrales de perímetro cervical 43/40 cm (STOP-Bang): de memoria.
-
-REVISIÓN 12-12-2026 (agente verificador): sin verificar. El cupo compartido de WebSearch ya estaba agotado en la primera búsqueda y PubMed (pubmed.ncbi.nlm.nih.gov y eutils) no está permitido en la red de la sesión. No se ha corregido nada; todo lo anterior sigue pendiente.
+QUEDA SIN COMPROBAR:
+- 17: paginación de EAT-10 y Dziewas 2021; si la revisión de NG12 de 2025 cambió el texto de disfagia (se mantiene «endoscopia urgente en 2 semanas»); «más de un tercio» de ictus con disfagia (orientativo).
+- 18: Roma V no localizado como publicado (se mantienen los criterios de Roma IV); cifras de Moloy y Charter 1982; Lechien, Saussez, Karkos 2018 (Curr Opin).
+- 19: «300 de 800 ganglios»; <1-2 % de malignidad en adenopatías inexplicadas; nódulos tiroideos 5-15 %; edición de SEOM; año de inclusión de la vacuna VPH en chicos (la ficha no da año).
+- 20: HypnoLaus (49,7 % y 23,4 %, de memoria pero coherente); situación EMA/España de la tirzepatida para AOS; prevalencias infantiles; sociedades del consenso Mediano 2022.
