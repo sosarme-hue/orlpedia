@@ -114,7 +114,7 @@ The choice depends on **which valve** is failing and **why**. It is usually part
 | **Alar rim grafts and lateral crural strut grafts** | Support and reposition the ala | More complex tip surgery |
 | **Suspension or flaring sutures** | Open the valve without a graft or as an adjunct | Limited, variable long-term effect |
 | **Absorbable polylactic acid implant** (Latera) | Supports the lateral cartilage; inserted under local anaesthetic in clinic | Sham-controlled trial (Stolovitzky and colleagues, 2019): greater improvement in NOSE than sham; absorbed over time (around 18 months, according to the manufacturer) |
-| **Temperature-controlled radiofrequency** (VivAer) | Remodels the lining and submucosa of the internal valve without incisions | VATRAC sham-controlled trial (Silvers and colleagues, 2021): NOSE improvement versus sham at 3 months; sponsored studies, follow-up still limited |
+| **Temperature-controlled radiofrequency** (VivAer) | Remodels the lining and submucosa of the internal valve without incisions | VATRAC sham-controlled trial (Silvers and colleagues, 2021): at 3 months 88% responded versus 43% with sham (NOSE improvement ≥20% or one severity category); sponsored studies, follow-up still limited |
 
 **What the evidence says:** most studies of grafting are case series without a control group, but they consistently show improvement in NOSE scores and quality of life, as the 2010 AAO-HNS consensus concluded. In-clinic techniques (implants, radiofrequency) have sham-controlled trials sponsored by the manufacturers, and their availability in Spain and on the NHS is limited. Septoplasty alone may not resolve obstruction if valve collapse is left uncorrected, one of the reasons for dissatisfaction in trials such as NAIROS (*BMJ*, 2023), in which improvement with septal surgery was clear but not universal.
 
@@ -170,10 +170,10 @@ Valve collapse is not dangerous, but it can greatly affect sleep, exercise and q
 
 ## Sources
 
-1. Rhee JS, Weaver EM, Park SS, et al. Clinical consensus statement: diagnosis and management of nasal valve compromise. *Otolaryngol Head Neck Surg*. 2010;143:48-59.
+1. Rhee JS, Weaver EM, Park SS, et al. Clinical consensus statement: diagnosis and management of nasal valve compromise. *Otolaryngol Head Neck Surg*. 2010;143(1):48-59.
 2. Ishii LE, Tollefson TT, Basura GJ, et al. Clinical practice guideline: improving nasal form and function after rhinoplasty. *Otolaryngol Head Neck Surg*. 2017;156(2 Suppl):S1-30.
-3. Stolovitzky P, Senior B, Ow RA, et al. Assessment of bioabsorbable implant treatment for nasal valve collapse compared to a sham group: a randomized control trial. *Int Forum Allergy Rhinol*. 2019.
-4. Silvers SL, Rosenthal JN, McDuffie CM, et al. Temperature-controlled radiofrequency device treatment of the nasal valve for nasal airway obstruction: a randomized controlled trial. *Int Forum Allergy Rhinol*. 2021.
+3. Stolovitzky P, Senior B, Ow RA, et al. Assessment of bioabsorbable implant treatment for nasal valve collapse compared to a sham group: a randomized control trial. *Int Forum Allergy Rhinol*. 2019;9(8):850-6. doi:10.1002/alr.22362
+4. Silvers SL, Rosenthal JN, McDuffie CM, et al. Temperature-controlled radiofrequency device treatment of the nasal valve for nasal airway obstruction: a randomized controlled trial. *Int Forum Allergy Rhinol*. 2021;11(12):1676-84. doi:10.1002/alr.22861
 5. Carrie S, O'Hara J, Fouweather T, et al. Clinical effectiveness of septoplasty versus medical management for nasal airways obstruction (NAIROS). *BMJ*. 2023;383:e075445.
 6. Wise SK, Damask C, Roland LT, et al. International consensus statement on allergy and rhinology: allergic rhinitis – 2023. *Int Forum Allergy Rhinol*. 2023;13:293-859.
 7. Stewart MG, Witsell DL, Smith TL, et al. Development and validation of the Nasal Obstruction Symptom Evaluation (NOSE) scale. *Otolaryngol Head Neck Surg*. 2004;130:157-63.

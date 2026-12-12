@@ -11,7 +11,7 @@ rel: enfermedades/disfonia, enfermedades/nodulos-de-cuerdas-vocales, oido-nariz-
 **En resumen**
 
 - **Qué es:** Se llama profesional de la voz a toda persona cuyo trabajo depende de forma directa de la calidad, la resistencia o la potencia de su voz: docentes, cantantes, actores, locutores, teleoperadores, comerciales, sacerdotes, monitores deportivos, abogados o guías turísticos, entre otros.
-- **Por qué importa:** En un estudio poblacional clásico de Estados Unidos (Roy y colaboradores, 2004), el 11 % de los docentes tenía un trastorno de la voz en el momento de la encuesta frente al 6,2 % del resto de la población, y el 57,7 % lo había tenido alguna vez en su vida frente al 28,8 %. En España, los nódulos de las cuerdas vocales por esfuerzo vocal sostenido figuran en el cuadro oficial de enfermedades profesionales (Real Decreto 1299/2006).
+- **Por qué importa:** En un estudio poblacional clásico de Estados Unidos (Roy y colaboradores, 2004), el 11 % de los docentes tenía un trastorno de la voz en el momento de la encuesta frente al 6,2 % de las personas que no eran docentes, y el 57,7 % lo había tenido alguna vez en su vida frente al 28,8 %. En España, los nódulos de las cuerdas vocales por esfuerzo vocal sostenido figuran en el cuadro oficial de enfermedades profesionales (Real Decreto 1299/2006).
 - **Qué recomiendan las guías:** La guía de ronquera de la AAO-HNS (2018) pide laringoscopia si la disfonía dura más de 4 semanas o antes si hay sospecha de algo grave, exige ver la laringe antes de indicar terapia de voz, desaconseja antibióticos, antirreflujo o corticoides «a ciegas» y recomienda la terapia de voz con logopeda cuando la causa lo permite.
 - **Cuándo consultar:** Si la ronquera, la fatiga vocal o la pérdida de agudos duran más de 2-3 semanas, si la voz se va de golpe tras un esfuerzo (posible hemorragia de la cuerda vocal) o si hay dolor al hablar, dificultad para tragar o un bulto en el cuello. Si cuesta respirar o hay ruido al respirar, a urgencias.
 
@@ -32,7 +32,7 @@ Una clasificación muy usada en laringología (Koufman e Isaacson, 1991) ordena 
 | **III. Profesional no vocal** | Abogados, médicos, comerciales, directivos | Molesta y limita, pero se puede seguir trabajando |
 | **IV. No profesional de la voz** | Trabajos en los que la voz no es esencial | Afecta a la comunicación, pero no al empleo |
 
-Un trabajo clásico (Titze y colaboradores, 1997) calculó que alrededor de una cuarta parte de la población activa de Estados Unidos dependía de la voz como herramienta principal de trabajo, y que docentes y cantantes estaban sobrerrepresentados en las consultas de voz.
+Un trabajo clásico (Titze y colaboradores, 1997) estimó, con datos laborales de Estados Unidos, qué parte de la población activa depende de la voz como herramienta principal de trabajo (los grupos más numerosos eran las ventas y la docencia, que suponía el 4,2 % de los trabajadores) y señaló a los docentes como el grupo con más trastornos de la voz.
 
 ## Por qué enferma la voz en el trabajo
 
@@ -154,9 +154,9 @@ El **Real Decreto 1299/2006**, que aprueba el cuadro de enfermedades profesional
 ## Fuentes
 
 1. Stachler RJ, et al. Clinical practice guideline: hoarseness (dysphonia) (update). *Otolaryngol Head Neck Surg*. 2018;158(1 Suppl):S1-S42.
-2. Roy N, Merrill RM, Thibeault S, et al. Prevalence of voice disorders in teachers and the general population. *J Speech Lang Hear Res*. 2004;47:281-93.
-3. Titze IR, Lemke J, Montequin D. Populations in the U.S. workforce who rely on voice as a primary tool of trade: a preliminary report. *J Voice*. 1997;11:254-9.
-4. Koufman JA, Isaacson G. The spectrum of vocal dysfunction. *Otolaryngol Clin North Am*. 1991;24:985-8.
+2. Roy N, Merrill RM, Thibeault S, et al. Prevalence of voice disorders in teachers and the general population. *J Speech Lang Hear Res*. 2004;47(2):281-93. doi:10.1044/1092-4388(2004/023)
+3. Titze IR, Lemke J, Montequin D. Populations in the U.S. workforce who rely on voice as a primary tool of trade: a preliminary report. *J Voice*. 1997;11(3):254-9. doi:10.1016/S0892-1997(97)80002-1
+4. Koufman JA, Isaacson G. The spectrum of vocal dysfunction. *Otolaryngol Clin North Am*. 1991;24(5):985-8.
 5. Roy N, Weinrich B, Gray SD, et al. Voice amplification versus vocal hygiene instruction for teachers with voice disorders: a treatment outcomes study. *J Speech Lang Hear Res*. 2002;45:625-38.
 6. Titze IR. Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *J Speech Lang Hear Res*. 2006;49:448-59.
 7. Jacobson BH, et al. The Voice Handicap Index (VHI): development and validation. *Am J Speech Lang Pathol*. 1997;6:66-70.

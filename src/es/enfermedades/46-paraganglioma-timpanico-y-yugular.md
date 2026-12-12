@@ -128,7 +128,7 @@ Muchos paragangliomas crecen **muy despacio**: en el estudio de Jansen y colabor
 
 ### Enfermedad metastásica o progresiva sin otras opciones
 
-Se usan terapias con radionúclidos dirigidas a receptores de somatostatina (lutecio-177-DOTATATE), quimioterapia, inhibidores de tirosina cinasa y, más recientemente, inhibidores del HIF-2α como el **belzutifán**, aprobado por la FDA en 2025 para feocromocitomas y paragangliomas avanzados. Su disponibilidad en España debe consultarse en CIMA.
+Se usan terapias con radionúclidos dirigidas a receptores de somatostatina (lutecio-177-DOTATATE), quimioterapia, inhibidores de tirosina cinasa y, más recientemente, inhibidores del HIF-2α como el **belzutifán**, aprobado por la FDA en mayo de 2025 para feocromocitomas y paragangliomas avanzados (respuestas en torno al 26 % en el ensayo de fase 2 LITESPARK-015). Su disponibilidad en España debe consultarse en CIMA.
 
 | Opción | Mejor para | Ventajas | Inconvenientes |
 |---|---|---|---|
@@ -188,6 +188,6 @@ La **supervivencia es excelente**: la mayoría de las personas viven una vida no
 10. Suárez C, et al. Jugular and vagal paragangliomas: systematic study of management with surgery and radiotherapy. *Head Neck*. 2013;35(8):1195-204.
 11. Fisch U, Mattox D. *Microsurgery of the Skull Base*. Thieme; 1988 (clasificación de Fisch).
 12. Flint PW, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7.ª ed. Elsevier; 2021 (capítulo de tumores del hueso temporal).
-13. U.S. Food and Drug Administration. Aprobación de belzutifán para feocromocitoma y paraganglioma avanzados (2025).
+13. U.S. Food and Drug Administration. [FDA approves belzutifan for pheochromocytoma or paraganglioma](https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-belzutifan-pheochromocytoma-or-paraganglioma). 14 de mayo de 2025.
 
 *Fuentes revisadas en diciembre de 2026.*

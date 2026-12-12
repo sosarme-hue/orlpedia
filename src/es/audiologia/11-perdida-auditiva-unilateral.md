@@ -39,7 +39,7 @@ Estas definiciones siguen la propuesta de un grupo internacional para unificar l
 
 ## Cuánto afecta
 
-- En **recién nacidos**, los programas de cribado detectan una hipoacusia permanente unilateral en torno a **0,5-1 de cada 1.000** nacimientos; la cifra aumenta en la edad escolar por las pérdidas de inicio tardío y las adquiridas.
+- En **recién nacidos**, los programas de cribado detectan una hipoacusia permanente unilateral en torno a **1 de cada 1.000** nacimientos (CODEPEH, 2020); la cifra aumenta en la edad escolar por las pérdidas de inicio tardío y las adquiridas.
 - En **escolares**, distintos estudios poblacionales sitúan la pérdida unilateral de cualquier grado entre el **1 y el 3 %**, según la definición y el método.
 - En **adultos**, la sordera unilateral adquirida aparece sobre todo tras una [hipoacusia súbita](../../enfermedades/hipoacusia-subita/), cuya incidencia se estima entre 5 y 27 casos por 100.000 personas y año (guía de la AAO-HNS, 2019), y tras cirugía de tumores del ángulo pontocerebeloso.
 
@@ -84,7 +84,7 @@ Si la causa es tratable (cerumen, otitis, colesteatoma, otosclerosis, sordera s�
 
 ### Situación de las indicaciones
 
-La **FDA** autorizó en 2019 el implante coclear para la sordera unilateral y la hipoacusia asimétrica a partir de los 5 años. En **Europa**, numerosos centros lo ofrecen desde hace más de una década. En el **Reino Unido**, la guía NICE TA566 exige pérdida en ambos oídos y el NHS no financia de forma rutinaria el implante en la sordera unilateral. En **España**, la guía de la SEORL-CCC (2019) contempla la sordera unilateral como posible indicación en casos seleccionados y su aplicación depende de los protocolos de cada comunidad y centro. Ver [implantes cocleares: nuevas indicaciones](../../novedades/implantes-cocleares-nuevas-indicaciones/).
+La **FDA** autorizó en 2019 el implante coclear para la sordera unilateral y la hipoacusia asimétrica a partir de los 5 años. En **Europa**, numerosos centros lo ofrecen desde hace más de una década. En el **Reino Unido**, la guía NICE TA566 exige pérdida en ambos oídos y el NHS no financia de forma rutinaria el implante en la sordera unilateral. En **España**, la guía de la SEORL-CCC (2019) se centra en la hipoacusia bilateral; el implante en la sordera unilateral se ofrece en casos seleccionados según los protocolos de cada comunidad y centro, y en niños la CODEPEH publicó en 2020 recomendaciones específicas sobre la hipoacusia unilateral y asimétrica. Ver [implantes cocleares: nuevas indicaciones](../../novedades/implantes-cocleares-nuevas-indicaciones/).
 
 ## La pérdida unilateral en los niños
 
@@ -143,8 +143,9 @@ La sordera unilateral profunda rara vez se recupera cuando es antigua, pero la m
 8. Lieu JEC, Tye-Murray N, Karzon RK, Piccirillo JF. Unilateral hearing loss is associated with worse speech-language scores in children. *Pediatrics*. 2010;125(6):e1348-55.
 9. Bess FH, Tharpe AM. Case history data on unilaterally hearing-impaired children. *Ear Hear*. 1986;7(1):14-9.
 10. Van de Heyning P, Vermeire K, Diebl M, et al. Incapacitating unilateral tinnitus in single-sided deafness treated by cochlear implantation. *Ann Otol Rhinol Laryngol*. 2008;117(9):645-52.
-11. Manrique M, Ramos Á, de Paula Vernetta C, et al. Guideline on cochlear implants. *Acta Otorrinolaringol Esp*. 2019;70(1):47-54.
+11. Manrique M, Ramos Á, de Paula Vernetta C, et al. Guideline on cochlear implants. *Acta Otorrinolaringol Esp*. 2019;70(1):47-54. doi:10.1016/j.otorri.2017.10.007
 12. National Institute for Health and Care Excellence. [Cochlear implants for children and adults with severe to profound deafness (TA566)](https://www.nice.org.uk/guidance/ta566). 2019.
 13. Organización Mundial de la Salud. [World report on hearing](https://www.who.int/publications/i/item/9789240020481). Ginebra: OMS; 2021.
+14. Núñez-Batalla F, Jáudenes-Casaubón C, Sequí-Canet JM, Vivanco-Allende A, Zubicaray-Ugarteche J. Diagnóstico y tratamiento precoz de la hipoacusia unilateral o asimétrica en la infancia: recomendaciones CODEPEH. *Acta Otorrinolaringol Esp*. 2020;71(1):45-55. doi:10.1016/j.otorri.2018.09.004
 
 *Fuentes revisadas en diciembre de 2026.*

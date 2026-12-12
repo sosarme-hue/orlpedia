@@ -1,47 +1,9 @@
-Lote E13 — datos no verificados del todo (revisar antes de publicar)
-Fecha: 12-12-2026
+Lote E13 — revisión científica (12/12/2026)
 
-GENERAL
-- ARIA-EAACI 2024-2025, partes I (doi 10.1111/all.70131) y II (doi 10.1111/all.70305): confirmada su existencia y DOI en la búsqueda; no pude leer las recomendaciones concretas ni su fuerza. En el texto solo se dice que actualizan el tratamiento intranasal/oral/ocular; la lista de autores de la parte I (Vieira RJ, Bognanni A) se tomó de resultados de búsqueda y conviene confirmarla, igual que el volumen y las páginas (no puestos).
-- ICAR-Allergic Rhinitis 2023 (Wise SK, Int Forum Allergy Rhinol 2023;13:293-859): cita de memoria, no comprobada.
-- PubMed no era accesible desde la sesión (dominio bloqueado); ningún DOI se comprobó directamente en PubMed.
+Corregido: ARIA-EAACI 2024-2025 parte I (Allergy 2026;81(4):954-76) y parte II (primer autor Vieira RJ; Allergy 2026;81(6):1947-70) con volumen y páginas confirmados; ISAAC fase III (año 2009 y cifra exacta 14,6 % en 13-14 años); asma en la rinitis alérgica «hasta el 40 %» (se quita «40 % a la mitad»); umbral de eosinófilos de la NARES expresado como variable (5-25 %); metaanálisis de capsaicina 2024 con revista (Clin Rev Allergy Immunol, PMID 39422806); Graf 2005 (revista corregida en el texto y DOI); se añade Prather 2015 (Sleep) para la afirmación sobre el sueño; ELVIS-Kids confirmado (407 niños hasta 6 años, 6 frente a 8 días, contagio en casa 41 % frente a 58 %), sigue sin publicación revisada por pares.
 
-49 RINITIS ALÉRGICA
-- ARIA «10-30 % de adultos y hasta 40 % de niños»: cifra clásica de ARIA, de memoria.
-- España 20-25 %: estimación de una nota de la SEAIC (2010) vista en búsqueda; Alergológica 2015 = 62 % de consultas de adultos (confirmado); rinoconjuntivitis principal motivo en niños (53,8 %, confirmado en búsqueda).
-- ISAAC fase III (Aït-Khaled, Allergy 2009;64:123-48) y cifra 14-15 % en 13-14 años: de memoria.
-- «40 % a la mitad de los pacientes con RA tienen asma»: rango aproximado de la literatura (ICAR 2023), no comprobado.
-- Reino Unido «1 de cada 5» (NHS) en la versión inglesa: de memoria.
-- GRASS (Scadding, JAMA 2017;317:615-25) y GAP (Valovirta, JACI 2018;141:529-38): citas de memoria; resultado del GAP (sin reducción significativa del diagnóstico de asma, menos síntomas y medicación) de memoria.
-- Head K et al. Cochrane 2018 CD012597 (lavados en RA): de memoria.
-- Alerta FDA 2020 montelukast (boxed warning): de memoria.
-- AAO-HNS 2015 (Seidman) sigue vigente: confirmado que no hay actualización publicada encontrada.
-
-50 RINITIS NO ALÉRGICA
-- Hellings PW, Allergy 2017;72:1657-65 (posición EAACI): volumen/páginas de memoria; definición (≥1 h/día, ≥12 semanas/año) de memoria.
-- Settipane 2007 (43 % alérgica / 23 % no alérgica / 34 % mixta) y «>200 millones» (EAACI): de memoria.
-- Rinitis del embarazo «1 de cada 5» (Ellegård 2006): aproximado, de memoria.
-- Proporción de rinitis alérgica local entre las «no alérgicas» (series de Rondón): se dejó sin cifra a propósito.
-- Metaanálisis de capsaicina 2024 (PubMed 39422806): no conozco autores ni revista; se cita solo por título y PMID.
-- Criterio de NARES (>20 % eosinófilos): varía según autores (5-25 %).
-- Azelastina aprobada por la FDA para rinitis vasomotora; ipratropio nasal: comercialización en España no comprobada (se remite a CIMA). Capsaicina «no comercializada como medicamento en España»: no comprobado en CIMA.
-- Crioablación/radiofrecuencia del nervio nasal posterior (dispositivos autorizados en EE. UU.): de memoria, sin cita concreta.
-
-51 RINITIS MEDICAMENTOSA
-- Prevalencia 1-7 % en consultas de ORL (Graf): de memoria; la referencia Graf P, Treat Respir Med 2005;4:21-9 no comprobada.
-- Rebote a partir de 3-10 días: rango de la literatura, sin estudio concreto citado.
-- Zucker SM, OHNS 2019;160:429-38: confirmada en búsqueda la revisión (9 artículos, evidencia insuficiente); páginas de memoria.
-- EMA/PRAC pseudoefedrina (dic. 2023; CMDh 2024): de memoria, URL genérica de la EMA. Mención MHRA (versión inglesa) genérica.
-- FDA fenilefrina oral: comité asesor sept. 2023 y propuesta nov. 2024 confirmados; no encontré orden final (2025-2026).
-- StatPearls (Wahid, Shermetaro): autores de memoria.
-
-52 RESFRIADO COMÚN
-- Heikkinen & Järvinen, Lancet 2003;361:51-9 y cifras 2-4/año adultos y 6-8 niños; reparto de virus por porcentajes: de memoria.
-- Nault D, Cochrane 2024 CD014914 (zinc, ~2 días, baja certeza): confirmado; coautores (Machingo, Shipper) de memoria.
-- ELVIS-Kids: resultados confirmados solo como comunicación en el ERS 2024 (6 vs 8 días; 407 niños hasta 6 años; menos contagio en el hogar). No encontré publicación revisada por pares. En el texto puse «menores de 7 años» (= hasta 6 años).
-- Jefferson T, Cochrane 2023 CD006207: efecto «modesto» de la higiene de manos (no puse cifra).
-- Cochrane: Kenealy 2013, Hemilä 2013 (8 %/14 %), Deckx 2016, King 2015, Oduwole 2018, Singh 2017, ipratropio 2013 (AlBalawi, no citado en la lista), combinaciones antihistamínico-descongestionante-analgésico (De Sutter, sin año): de memoria.
-- Rinosinusitis bacteriana en 0,5-2 % de resfriados (EPOS 2020): de memoria.
-- Codeína contraindicada en <12 años (AEMPS 2015) y MHRA 2009 (<6 años): de memoria.
-- España «entre los países con mayor consumo de antibióticos» (ECDC): afirmación general, sin cifra ni año concreto.
-- «Dormir <6-7 h, más resfriados» (estudios de inoculación, Prather 2015): sin cita en la lista.
+Pendiente (PubMed, Crossref y webs oficiales bloqueados; solo buscador):
+- 49: cifras ARIA 10-30 % / 40 %, SEAIC 20-25 %, Head 2018 Cochrane, GRASS, GAP: de memoria, consideradas correctas.
+- 50: Hellings 2017, Settipane 2007, Ellegård 2006: de memoria; comercialización de ipratropio y capsaicina nasal en España no comprobada en CIMA.
+- 51: cifra 1-7 % (Graf) no localizada en el texto original; FDA fenilefrina oral: no se encontró orden final (solo propuesta de noviembre de 2024).
+- 52: Cochrane Kenealy 2013, Hemilä 2013, Deckx 2016, King 2015, Oduwole 2018, Singh 2017: de memoria.

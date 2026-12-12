@@ -51,6 +51,7 @@ En la sordera **adquirida** (tras una meningitis, por ejemplo) o **progresiva** 
 | **NICE TA566** (Reino Unido, 2019) | Umbrales de 80 dB HL o peores en al menos dos frecuencias entre 500 y 4.000 Hz, en ambos oídos, sin audífonos | El niño no desarrolla, o no se espera que desarrolle, habilidades de habla, lenguaje y escucha adecuadas con audífonos bien adaptados, tras un periodo de prueba |
 | **FDA** (EE. UU.) | Sordera profunda bilateral desde los **9 meses** en algunos dispositivos (desde 2020); grave a profunda a partir de los 2 años | Beneficio limitado con audífonos en pruebas adaptadas a la edad |
 | **SEORL-CCC** (España, guía de 2019) | Hipoacusia neurosensorial bilateral grave o profunda | Beneficio insuficiente con audífonos y familia comprometida con la rehabilitación |
+| **ACIA** (EE. UU., grupo de trabajo de 2022) | Criterios ampliados: valorar también la hipoacusia grave con audición residual, sin esperar a que sea profunda | Acceso insuficiente a la palabra con audífonos, medido con pruebas y escalas adaptadas a la edad |
 
 En la práctica, los equipos implantan hoy también a niños con **hipoacusia grave con algo de audición residual** si con audífonos no alcanzan el acceso esperado a la palabra, y estudian caso a caso la **pérdida asimétrica o unilateral** (ver [pérdida auditiva unilateral](../perdida-auditiva-unilateral/)). La evolución de los criterios se sigue en [implantes cocleares: nuevas indicaciones](../../novedades/implantes-cocleares-nuevas-indicaciones/).
 
@@ -158,8 +159,8 @@ La **terapia génica** para la sordera por variantes del gen *OTOF* ha devuelto 
 
 1. National Institute for Health and Care Excellence. [Cochlear implants for children and adults with severe to profound deafness (TA566)](https://www.nice.org.uk/guidance/ta566). 2019.
 2. Joint Committee on Infant Hearing. Year 2019 position statement: principles and guidelines for early hearing detection and intervention programs. *J Early Hear Detect Interv*. 2019;4(2):1-44.
-3. Manrique M, Ramos Á, de Paula Vernetta C, et al. Guideline on cochlear implants. *Acta Otorrinolaringol Esp*. 2019;70(1):47-54.
-4. Comisión para la Detección Precoz de la Hipoacusia (CODEPEH). [Recomendaciones y documentos](https://www.codepeh.es/). Consultado en diciembre de 2026.
+3. Manrique M, Ramos Á, de Paula Vernetta C, et al. Guideline on cochlear implants. *Acta Otorrinolaringol Esp*. 2019;70(1):47-54. doi:10.1016/j.otorri.2017.10.007
+4. Núñez-Batalla F, Jáudenes-Casaubón C, Sequí-Canet JM, Vivanco-Allende A, Zubicaray-Ugarteche J. Sordera infantil con discapacidad asociada (DA+): recomendaciones CODEPEH. *Acta Otorrinolaringol Esp*. 2023;74:386-96. Véase también [codepeh.es](https://www.codepeh.es/).
 5. Niparko JK, Tobey EA, Thal DJ, et al. Spoken language development in children following cochlear implantation. *JAMA*. 2010;303(15):1498-506.
 6. Ching TYC, Dillon H, Button L, et al. Age at intervention for permanent hearing loss and 5-year language outcomes. *Pediatrics*. 2017;140(3):e20164274.
 7. Dettman SJ, Dowell RC, Choo D, et al. Long-term communication outcomes for children receiving cochlear implants younger than 12 months: a multicenter study. *Otol Neurotol*. 2016;37(2):e82-95.
@@ -169,5 +170,6 @@ La **terapia génica** para la sordera por variantes del gen *OTOF* ha devuelto 
 11. Lv J, Wang H, Cheng X, et al. AAV1-hOTOF gene therapy for autosomal recessive deafness 9: a single-arm trial. *Lancet*. 2024;403:2317-25.
 12. Wang H, Chen Y, Lv J, et al. Bilateral gene therapy in children with autosomal recessive deafness 9: single-arm trial results. *Nat Med*. 2024;30(7):1898-904.
 13. Organización Mundial de la Salud. [World report on hearing](https://www.who.int/publications/i/item/9789240020481). Ginebra: OMS; 2021.
+14. Warner-Czyz AD, Roland JT Jr, Thomas D, Uhler K, Zombek L. American Cochlear Implant Alliance Task Force guidelines for determining cochlear implant candidacy in children. *Ear Hear*. 2022;43(2):268-82.
 
 *Fuentes revisadas en diciembre de 2026.*

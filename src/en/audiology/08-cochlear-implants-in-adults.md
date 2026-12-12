@@ -153,11 +153,11 @@ In the UK, the NHS funds cochlear implants according to **NICE TA566**, in speci
 ## Sources
 
 1. National Institute for Health and Care Excellence. [Cochlear implants for children and adults with severe to profound deafness (TA566)](https://www.nice.org.uk/guidance/ta566). 2019.
-2. American Cochlear Implant Alliance Task Force. Guidelines for determining cochlear implant candidacy in adults. *Laryngoscope*. 2024 (supplement).
-3. Zwolan TA, Schvartz-Leyzac KC, Pleasant T. Development of a 60/60 guideline for referring adults for a traditional cochlear implant candidacy evaluation. *Otol Neurotol*. 2020;41(7):895-900.
+2. Zeitler DM, Prentiss SM, Sydlowski SA, Dunn CC. American Cochlear Implant Alliance Task Force: recommendations for determining cochlear implant candidacy in adults. *Laryngoscope*. 2024;134(Suppl 3):S1-14.
+3. Zwolan TA, Schvartz-Leyzac KC, Pleasant T. Development of a 60/60 guideline for referring adults for a traditional cochlear implant candidacy evaluation. *Otol Neurotol*. 2020;41(7):895-900. doi:10.1097/MAO.0000000000002664
 4. Manrique M, Ramos Á, de Paula Vernetta C, et al. Guideline on cochlear implants. *Acta Otorrinolaringol Esp*. 2019;70(1):47-54.
 5. Buchman CA, Gifford RH, Haynes DS, et al. Unilateral cochlear implants for severe, profound, or moderate sloping to profound bilateral sensorineural hearing loss: a systematic review and consensus statements. *JAMA Otolaryngol Head Neck Surg*. 2020;146(10):942-53.
-6. Yeo BSY, Song HJJMD, Toh EMS, et al. Association of hearing aids and cochlear implants with cognitive decline and dementia: a systematic review and meta-analysis. *JAMA Neurol*. 2023;80(2):134-41.
+6. Yeo BSY, Song HJJMD, Toh EMS, et al. Association of hearing aids and cochlear implants with cognitive decline and dementia: a systematic review and meta-analysis. *JAMA Neurol*. 2023;80(2):134-41. doi:10.1001/jamaneurol.2022.4427
 7. Livingston G, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. *Lancet*. 2024;404:572-628.
 8. Sorkin DL. Cochlear implantation in the world's largest medical device market: utilization and awareness of cochlear implants in the United States. *Cochlear Implants Int*. 2013;14 Suppl 1:S4-12.
 9. Mosnier I, Bebear JP, Marx M, et al. Improvement of cognitive function after cochlear implantation in elderly patients. *JAMA Otolaryngol Head Neck Surg*. 2015;141(5):442-50.

@@ -92,7 +92,7 @@ Most BPPV is diagnosed and treated in general practice, where GPs also recognise
 | PPPD | Vestibular physiotherapy, plus psychology or psychiatry as needed |
 | Older people with falls and dizziness | Falls-prevention service with vestibular assessment |
 
-In Spain vestibular physiotherapy is available in some rehabilitation departments and neuro-otology units, with uneven access between regions; in the UK it is provided by NHS physiotherapists and audiologists, usually after GP or ENT referral.
+In Spain vestibular physiotherapy is available in some rehabilitation departments and neuro-otology units, with availability that varies from centre to centre; in the UK it is provided by NHS physiotherapists and audiologists, usually after GP or ENT referral.
 
 ## What not to do
 

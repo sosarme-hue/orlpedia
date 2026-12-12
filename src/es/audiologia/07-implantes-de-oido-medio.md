@@ -86,7 +86,7 @@ En la hipoacusia mixta, una de las ventajas frente a los [implantes de conducci�
 ## Resultados
 
 - **Ganancia funcional:** en una revisión sistemática del sistema semiimplantable en la hipoacusia de transmisión y mixta (Ernst y colaboradores, *Laryngoscope*, 2016), la ganancia funcional a los tres meses osciló entre unos 12 y 43 dB según los estudios, sin cambios significativos de la vía ósea.
-- **Hipoacusia neurosensorial:** otra revisión sistemática (Bruchhage y colaboradores, *European Archives of Oto-Rhino-Laryngology*, 2017) concluyó que, en manos expertas, la cirugía es rápida, segura y estandarizada, con buena satisfacción y resultados al menos comparables a los de los audífonos. Un metaanálisis reciente en *Otology & Neurotology* sobre la implantación activa de oído medio en la hipoacusia neurosensorial confirma una ganancia funcional significativa y un perfil de seguridad favorable.
+- **Hipoacusia neurosensorial:** otra revisión sistemática (Bruchhage y colaboradores, *European Archives of Oto-Rhino-Laryngology*, 2017) concluyó que, en manos expertas, la cirugía es rápida, segura y estandarizada, con buena satisfacción y resultados al menos comparables a los de los audífonos. Una revisión sistemática anterior de 14 estudios comparativos (Butler y colaboradores, *Journal of Laryngology & Otology*, 2013) encontró que el implante activo de oído medio es al menos tan eficaz como el audífono externo, aunque en general sin diferencias clínicamente relevantes (de 10 dB o más) en la ganancia funcional.
 - **Frente al audífono:** las comparaciones muestran beneficios parecidos o algo mejores en reconocimiento de habla y, sobre todo, mayor satisfacción en quienes no toleraban el audífono; la ventaja principal es la **comodidad y la ausencia de oclusión** más que una «audición superior».
 - **Totalmente implantables:** una revisión de 2014 (Pulcherio y colaboradores) encontró mejoras de umbrales en todos los estudios, pero con evidencia de calidad limitada y beneficio variable en frecuencias muy agudas.
 - **Audición residual:** en la mayoría de las series no empeora de media; puede haber pequeñas pérdidas en algunos casos.
@@ -137,7 +137,7 @@ Enfermería de atención primaria puede ayudar con la higiene de la cicatriz y l
 
 ## Situación en España y en el Reino Unido
 
-En España, los implantes de oído medio se colocan en un número limitado de servicios de ORL con unidades de otología y de implantes; su financiación pública depende de la indicación y de cada servicio de salud, y conviene consultarlo con el equipo. En el Reino Unido se usan en centros especializados del NHS en indicaciones seleccionadas; NICE publicó en su momento una guía de procedimiento intervencionista sobre implantes de oído medio parcialmente implantables.
+En España, los implantes de oído medio se colocan en un número limitado de servicios de ORL con unidades de otología y de implantes; su financiación pública depende de la indicación y de cada servicio de salud, y conviene consultarlo con el equipo. En el Reino Unido se usan en centros especializados del NHS en indicaciones seleccionadas; en Inglaterra, NHS England los financia según su política de implantes auditivos de conducción ósea y de oído medio de 2016.
 
 ## Mitos y realidades
 
@@ -156,13 +156,13 @@ En España, los implantes de oído medio se colocan en un número limitado de se
 
 ## Fuentes
 
-1. Implantable hearing devices in clinical practice. Systematic review and consensus statements. *Acta Otorhinolaryngol Ital*. 2024;44(1):52-67.
-2. [Implantación activa de oído medio en la hipoacusia neurosensorial: revisión sistemática y metaanálisis]. *Otol Neurotol*. 2026.
+1. Bruschini L, Canzi P, Canale A, et al. Implantable hearing devices in clinical practice. Systematic review and consensus statements. *Acta Otorhinolaryngol Ital*. 2024;44(1):52-67. doi:10.14639/0392-100X-N2651
+2. Butler CL, Thavaneswaran P, Lee IH. Efficacy of the active middle-ear implant in patients with sensorineural hearing loss. *J Laryngol Otol*. 2013;127(Suppl 2):S8-16.
 3. Ernst A, Todt I, Wagner J. Safety and effectiveness of the Vibrant Soundbridge in treating conductive and mixed hearing loss: a systematic review. *Laryngoscope*. 2016;126(6):1451-7.
 4. Bruchhage KL, Leichtle A, Schönweiler R, et al. Systematic review to evaluate the safety, efficacy and economical outcomes of the Vibrant Soundbridge for the treatment of sensorineural hearing loss. *Eur Arch Otorhinolaryngol*. 2017;274(4):1797-806.
 5. Pulcherio JOB, Bittencourt AG, Burke PR, et al. Carina and Esteem: a systematic review of fully implantable hearing devices. *PLoS One*. 2014;9(10):e110636.
 6. Colletti V, Soli SD, Carner M, Colletti L. Treatment of mixed hearing losses via implantation of a vibratory transducer on the round window. *Int J Audiol*. 2006;45(10):600-8.
-7. National Institute for Health and Care Excellence. Partially implantable middle ear hearing devices (guía de procedimiento intervencionista). NICE.
+7. NHS England. [Clinical commissioning policy: bone conducting hearing implants (BCHIs) for hearing loss (all ages)](https://www.england.nhs.uk/wp-content/uploads/2018/07/BCHI.pdf). Ref. 16041/P. 2016.
 8. National Institute for Health and Care Excellence. [Hearing loss in adults: assessment and management (NG98)](https://www.nice.org.uk/guidance/ng98). 2018.
 9. Food and Drug Administration. Aprobación previa a la comercialización del Vibrant Soundbridge para la hipoacusia neurosensorial en adultos. 2000.
 10. Flint PW, et al., eds. *Cummings Otolaryngology–Head and Neck Surgery*. 7.ª ed. Filadelfia: Elsevier; 2021.

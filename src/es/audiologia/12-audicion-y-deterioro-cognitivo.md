@@ -68,7 +68,7 @@ La interpretación más prudente es que **tratar la pérdida auditiva no es una 
 ## Cuánto afecta
 
 - Según el **Global Burden of Disease** (Lancet, 2021), en 2019 unos **1.570 millones de personas** tenían algún grado de pérdida auditiva en el mundo; la OMS prevé que lleguen a 2.500 millones en 2050.
-- La pérdida auditiva afecta aproximadamente a **un tercio de los mayores de 65 años** (OMS, 2021), y la mayoría no usa audífono (ver [la pérdida auditiva en el mundo](../../oido-nariz-y-garganta/la-perdida-auditiva-en-el-mundo/)).
+- Según la OMS, **más del 25 % de las personas mayores de 60 años** tienen una pérdida auditiva discapacitante (World Report on Hearing, 2021), y la mayoría no usa audífono (ver [la pérdida auditiva en el mundo](../../oido-nariz-y-garganta/la-perdida-auditiva-en-el-mundo/)).
 - La demencia afecta a decenas de millones de personas en el mundo, y la Comisión *Lancet* insiste en que una parte relevante podría retrasarse o evitarse actuando sobre los factores de riesgo durante toda la vida.
 
 ## Qué hacer: recomendaciones prácticas

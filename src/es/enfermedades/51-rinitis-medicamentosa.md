@@ -32,7 +32,7 @@ La rinitis medicamentosa es un tipo de **rinitis inducida por fármacos**, que s
 
 ## Cuánto afecta
 
-- No hay estudios poblacionales recientes. Las series clásicas (Graf, *Clin Exp Allergy*) estimaron que entre el **1 y el 7 %** de los pacientes vistos en consultas de ORL tenían rinitis medicamentosa.
+- No hay estudios poblacionales recientes. Las series clásicas (revisión de Graf, 2005) estimaron que entre el **1 y el 7 %** de los pacientes vistos en consultas de ORL tenían rinitis medicamentosa.
 - En España los descongestionantes nasales tópicos se dispensan **sin receta** en las farmacias, lo que facilita el uso prolongado sin supervisión; el farmacéutico tiene un papel clave para detectarlo.
 - El tiempo de uso necesario para que aparezca es **variable**: con oximetazolina o xilometazolina, los estudios de exposición describen rebote a partir de unos **3 a 10 días** de uso continuado, y por eso las fichas técnicas limitan su uso a un máximo de 5-7 días según el producto.
 - Es frecuente que las personas afectadas tengan una causa subyacente de obstrucción: [rinitis alérgica](../rinitis-alergica/), desviación del tabique, [hipertrofia de cornetes](../hipertrofia-de-cornetes/) o una rinitis del embarazo.
@@ -154,9 +154,9 @@ El pronóstico es **bueno**: la mayoría de las personas dejan el descongestiona
 
 1. Zucker SM, Barton BM, McCoul ED. Management of rhinitis medicamentosa: a systematic review. *Otolaryngol Head Neck Surg*. 2019;160(3):429-38.
 2. Wahid NWB, Shermetaro C. Rhinitis medicamentosa. En: *StatPearls*. Treasure Island (FL): StatPearls Publishing; actualización vigente.
-3. Graf P. Rhinitis medicamentosa: a review of causes and treatment. *Treat Respir Med*. 2005;4(1):21-9.
+3. Graf P. Rhinitis medicamentosa: a review of causes and treatment. *Treat Respir Med*. 2005;4(1):21-9. doi:10.2165/00151829-200504010-00003
 4. Wise SK, Damask C, Roland LT, et al. International consensus statement on allergy and rhinology: allergic rhinitis – 2023. *Int Forum Allergy Rhinol*. 2023;13(4):293-859.
-5. Sousa-Pinto B, Vieira RJ, Bognanni A, et al. Allergic Rhinitis and its Impact on Asthma (ARIA)-EAACI Guidelines 2024-2025 Revision: Part I — Guidelines on intranasal treatments. *Allergy*. 2025. doi:10.1111/all.70131.
+5. Sousa-Pinto B, Vieira RJ, Bognanni A, et al. Allergic Rhinitis and its Impact on Asthma (ARIA)-EAACI Guidelines 2024-2025 Revision: Part I — Guidelines on intranasal treatments. *Allergy*. 2026;81(4):954-76. doi:10.1111/all.70131.
 6. Hellings PW, Klimek L, Cingi C, et al. Non-allergic rhinitis: position paper of the European Academy of Allergy and Clinical Immunology. *Allergy*. 2017;72(11):1657-65.
 7. European Medicines Agency. [PRAC recommends new measures to minimise risks of PRES and RCVS with pseudoephedrine-containing medicines](https://www.ema.europa.eu/). Diciembre de 2023 (confirmado por el CMDh en 2024).
 8. U.S. Food and Drug Administration. [FDA proposes ending use of oral phenylephrine as OTC monograph nasal decongestant active ingredient after extensive review](https://www.fda.gov/news-events/press-announcements/fda-proposes-ending-use-oral-phenylephrine-otc-monograph-nasal-decongestant-active-ingredient-after). Noviembre de 2024.

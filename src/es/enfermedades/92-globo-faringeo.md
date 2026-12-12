@@ -41,7 +41,7 @@ En la práctica de ORL se usa un concepto más amplio: se habla de **globo** ant
 ## Cuánto afecta
 
 - En la población general, el clásico estudio de Thompson y Heaton (1982) encontró que alrededor del **45 %** de las personas sanas encuestadas habían notado alguna vez la sensación de nudo en la garganta.
-- Moloy y Charter (1982) describieron que el globo suponía alrededor del **4 % de las derivaciones nuevas** a consultas de ORL.
+- Moloy y Charter (1982) describieron que el globo suponía alrededor del **4 % de las derivaciones nuevas** a consultas de ORL, una proporción que sigue citándose en revisiones recientes para atención primaria (Chen y Park, 2024); en la serie de una consulta de ORL de Rasmussen y colaboradores (2018) fue el motivo del 3,8 % de las visitas.
 - Es más frecuente entre los **30 y los 60 años**. En la población general la distribución entre sexos es similar, pero las **mujeres consultan más**.
 - El riesgo de que un globo **típico**, sin signos de alarma y con exploración endoscópica normal, oculte un cáncer es **muy bajo**. En una serie de 699 pacientes con globo de Harar y colaboradores (*Journal of Laryngology and Otology*, 2004), la exploración ORL con endoscopia flexible resultó suficiente en la gran mayoría y el esofagograma con bario aportó poco.
 - No hay datos poblacionales específicos para España ni para el Reino Unido más allá de las series clínicas.
@@ -195,8 +195,9 @@ El globo es **benigno**, pero tiende a ser **fluctuante**: en las series de segu
 7. Deary IJ, Wilson JA, Harris MB, MacDougall G. Globus pharyngis: development of a symptom assessment scale. *J Psychosom Res*. 1995;39(2):203-13.
 8. Khalil HS, Bridger MW, Hilton-Pierce M, Vincent J. The use of speech therapy in the treatment of globus pharyngeus patients: a randomised controlled trial. *Rev Laryngol Otol Rhinol (Bord)*. 2003;124(3):187-90.
 9. You LQ, Liu J, Jia L, Jiang SM, Wang GQ. Effect of low-dose amitriptyline on globus pharyngeus and its side effects. *World J Gastroenterol*. 2013;19(42):7455-60.
-10. Rasmussen ER, Schnack DT, Ravn AT. A prospective cohort study of 122 adult patients presenting to an otolaryngologist's office with globus pharyngeus. *Clin Otolaryngol*. 2018.
+10. Rasmussen ER, Schnack DT, Ravn AT. A prospective cohort study of 122 adult patients presenting to an otolaryngologist's office with globus pharyngeus. *Clin Otolaryngol*. 2018;43(3):854-60. doi:10.1111/coa.13065.
 11. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). Versión vigente consultada en 2026.
 12. Lechien JR, Akst LM, Hamdan AL, et al. Evaluation and management of laryngopharyngeal reflux disease: state of the art review. *Otolaryngol Head Neck Surg*. 2019;160(5):762-82.
+13. Chen FJ, Park JH. An approach to globus pharyngeus. *Aust J Gen Pract*. 2024;53(8):567-70. doi:10.31128/AJGP-04-23-6819.
 
 *Fuentes revisadas en diciembre de 2026.*

@@ -65,7 +65,7 @@ Stammering usually starts between the ages of 2 and 5; it affects about 5% of ch
 
 ### Voice
 
-Voice therapy is the first-line treatment for vocal fold nodules and muscle tension dysphonia, and it complements surgery for polyps, cysts or paralysis. The AAO-HNS hoarseness guideline (Stachler and colleagues, 2018) recommends **laryngoscopy** before voice therapy and offering voice therapy to people whose dysphonia reduces their quality of life. The usual pathway is therefore **ENT** (diagnosis with [laryngoscopy or stroboscopy](../../pruebas/videolaringoestroboscopia/)) → **SLT** (vocal hygiene, breathing technique, resonance exercises and semi-occluded vocal tract work). The [professional voice](../la-voz-profesional-docentes-cantantes-y-locutores/) of teachers, singers and call-centre workers deserves particular attention, and in Parkinson's disease intensive programmes such as **LSVT LOUD** improve vocal loudness.
+Voice therapy is the first-line treatment for vocal fold nodules and muscle tension dysphonia, and it complements surgery for polyps, cysts or paralysis. The AAO-HNS hoarseness guideline (Stachler and colleagues, 2018) recommends **laryngoscopy** before voice therapy and offering voice therapy to people whose dysphonia reduces their quality of life. The usual pathway is therefore **ENT** (diagnosis with [laryngoscopy or stroboscopy](../../pruebas/videolaringoestroboscopia/)) → **SLT** (vocal hygiene, breathing technique, resonance exercises and semi-occluded vocal tract work). The [professional voice](../la-voz-profesional-docentes-cantantes-y-locutores/) of teachers, singers and call-centre workers deserves particular attention, and in Parkinson's disease intensive programmes such as **LSVT LOUD** improve vocal loudness: in the UK PD COMM trial (Sackley and colleagues, *BMJ*, 2024) LSVT LOUD reduced the everyday impact of dysarthria compared with no therapy, whereas standard NHS speech and language therapy showed no difference.
 
 ### Swallowing
 
@@ -149,7 +149,7 @@ In the **UK**, SLTs must be registered with the **HCPC**, and the **Royal Colleg
 3. Stachler RJ, et al. Clinical practice guideline: hoarseness (dysphonia) (update). *Otolaryngol Head Neck Surg*. 2018;158(1 Suppl):S1-S42.
 4. Brady MC, et al. Speech and language therapy for aphasia following stroke. *Cochrane Database Syst Rev*. 2016;6:CD000425.
 5. Palmer R, et al. Self-managed, computerised speech and language therapy for patients with chronic aphasia post-stroke compared with usual care or attention control (Big CACTUS): a multicentre, single-blinded, randomised controlled trial. *Lancet Neurol*. 2019;18:821-33.
-6. Dziewas R, et al. European Stroke Organisation and European Society for Swallowing Disorders guideline for the diagnosis and treatment of post-stroke dysphagia. *Eur Stroke J*. 2021;6.
+6. Dziewas R, et al. European Stroke Organisation and European Society for Swallowing Disorders guideline for the diagnosis and treatment of post-stroke dysphagia. *Eur Stroke J*. 2021;6(3):LXXXIX-CXV. doi:10.1177/23969873211039721.
 7. National Institute for Health and Care Excellence. [Stroke rehabilitation in adults (NG236)](https://www.nice.org.uk/guidance/ng236). 2023.
 8. National Institute for Health and Care Excellence. [Parkinson's disease in adults (NG71)](https://www.nice.org.uk/guidance/ng71). 2017.
 9. Yairi E, Ambrose N. Epidemiology of stuttering: 21st century advances. *J Fluency Disord*. 2013;38:66-87.
@@ -158,5 +158,6 @@ In the **UK**, SLTs must be registered with the **HCPC**, and the **Royal Colleg
 12. American Speech-Language-Hearing Association. [Practice portal](https://www.asha.org/practice-portal/). ASHA.
 13. Spain. Royal Decree 1030/2006 of 15 September establishing the common services portfolio of the National Health System. BOE; 2006.
 14. Health and Care Professions Council. Standards of proficiency: speech and language therapists. HCPC.
+15. Sackley CM, et al. Lee Silverman voice treatment versus NHS speech and language therapy versus control for dysarthria in people with Parkinson's disease (PD COMM): pragmatic, UK based, multicentre, three arm, parallel group, unblinded, randomised controlled trial. *BMJ*. 2024;386:e078341. doi:10.1136/bmj-2023-078341.
 
 *Sources reviewed in December 2026.*

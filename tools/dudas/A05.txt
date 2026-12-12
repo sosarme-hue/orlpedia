@@ -1,37 +1,10 @@
-Lote A05 — datos no verificados del todo (12/12/2026)
+Lote A05 — revisión científica (12/12/2026)
 
-AVISO GENERAL: el cupo de búsquedas web estaba agotado al empezar el lote (límite compartido de la sesión), así que no se pudo hacer ninguna búsqueda. Todo se redactó de memoria con referencias que considero sólidas, pero no se confirmaron ediciones vigentes ni se añadieron estudios de 2023-2026 salvo NICE NG236 (2023) en la ficha 19. Las cuatro fichas cumplen solo en parte el requisito de «al menos dos fuentes de 2023-2026»: conviene añadir fuentes recientes cuando se pueda buscar.
+Corregido: Roy 2004 (cifras confirmadas; «no docentes» en vez de «resto de la población»; vol./n.º y DOI), Titze 1997 (se quita «una cuarta parte de la población activa», no respaldada por el resumen; se dan las cifras reales: docentes 4,2 %; DOI), Koufman 1991 (n.º 5 confirmado), Lorenz 2017 (DOI), Dziewas 2021 ESO-ESSD (paginación confirmada; DOI), NICE NG128 cribado en 4 h (confirmado por el indicador NICE IND36, rec. 1.6.1), acceso a fisioterapia vestibular formulado sin juicio no respaldado.
 
-17 La voz profesional
-- Roy 2004 (11 % frente a 6,2 % actual; 57,7 % frente a 28,8 % a lo largo de la vida): cifras de memoria.
-- Titze, Lemke y Montequin 1997 («una cuarta parte de la población activa de EE. UU.»): cifra y páginas de memoria.
-- Koufman e Isaacson 1991, Otolaryngol Clin North Am 24:985-8: páginas de memoria.
-- Roy 2002 (amplificación frente a higiene vocal) y Ruotsalainen 2007 Cochrane CD006373: datos bibliográficos de memoria.
-- RD 1299/2006: inclusión de los nódulos (grupo 2, agente L) y lista de actividades de ejemplo de memoria.
-- Solo EN: los trastornos de la voz no están en la lista de prescribed diseases del Reino Unido (IIDB): de memoria.
-- Falta una fuente de 2023-2026 (p. ej., una revisión sistemática reciente de prevalencia en docentes).
-
-18 Voz tras la laringectomía
-- Duración habitual de la prótesis («cada pocos meses») y «menos de la mitad logra voz esofágica fluida»: formulación prudente de memoria, sin cifra concreta.
-- Hilgers 1990 Clin Otolaryngol 15:421-5 y Hilgers 2000 Arch Otolaryngol 126:726-32: páginas de memoria.
-- Clarke 2016 J Laryngol Otol 130(S2):S176-80 y Lorenz 2017 Front Med 4:81: de memoria.
-- Cobertura en España de prótesis fonatorias, filtros HME y laringófonos (cartera ortoprotésica del SNS): no verificada; se dejó en términos genéricos.
-- Solo EN: National Association of Laryngectomee Clubs (Reino Unido) y suministro por el NHS: de memoria.
-- Faltan fuentes de 2023-2026 (solo NCCN, versión vigente sin número de versión).
-
-19 Rehabilitación de la deglución
-- Martino 2005 (cifras de cribado frente a pruebas instrumentales) y libro blanco ESSD-EUGMS 2016 (prevalencias en mayores y residencias): expresadas de forma aproximada.
-- NICE NG128: cribado en 4 horas de memoria. NICE NG236 (octubre de 2023): existencia segura; contenido concreto sobre deglución no comprobado.
-- PHAST-TRAC (Dziewas, Lancet Neurol 2018;17:849-59) y STEPS (Bath, Stroke 2016;47:1562-70): datos bibliográficos de memoria; no se dan cifras de resultado.
-- Dziewas 2021 Eur Stroke J 6(3):LXXXIX-CXV: paginación de memoria.
-- Troche 2010, Shaker 2002, Carnaby-Mann 2012, FOOD 2005, Clavé 2008, Belafsky 2008, Cichero 2017: páginas de memoria.
-- Ensayo PRO-ACTIVE (ejercicios preventivos en cáncer de cabeza y cuello): no se citó por no poder confirmar resultados.
-- Acceso a logopedia de la deglución en el SNS: no verificado; no se menciona.
-
-20 Rehabilitación vestibular
-- Hall 2022 J Neurol Phys Ther 46:118-77: paginación de memoria; las dosis de ejercicio se dejaron genéricas a propósito («varias veces al día», «varias semanas»).
-- Cochrane McDonnell y Hillier 2015 (calidad «moderada a alta»): de memoria.
-- Strupp 2022 J Vestib Res 32:389-406, Staab 2017, Strupp 2017, Yardley 2012, van Vugt 2019, Jacobson y Newman 1990: datos bibliográficos de memoria.
-- Acceso a fisioterapia vestibular en España («desigual entre comunidades»): impresión general, sin fuente.
-- Solo EN: guía de la DVLA sobre mareo y conducción: mención genérica.
-- Faltan fuentes de 2023-2026 (comprobar si hay actualización de la Cochrane o nuevos criterios de la Bárány Society).
+Pendiente (no comprobado en línea; PubMed, NICE y Crossref bloqueados en la sesión, solo buscador):
+- 17: Roy 2002, Ruotsalainen 2007 Cochrane, Titze 2006, VHI y VHI-10: citas de memoria que considero correctas; RD 1299/2006 (nódulos, grupo 2, agente L) no releído en el BOE.
+- 18: Hilgers 1990 y 2000, Clarke 2016: páginas de memoria; duración de la prótesis y éxito de la voz esofágica en términos cualitativos.
+- 19: PHAST-TRAC, STEPS, Troche 2010, Shaker 2002, Carnaby-Mann 2012, FOOD 2005, Clavé 2008, Belafsky 2008, Cichero 2017, Baijens 2016: páginas de memoria; contenido sobre deglución de NICE NG236 no leído.
+- 20: Hall 2022, Strupp 2017/2022, Staab 2017, Yardley 2012, van Vugt 2019: de memoria; no se buscó actualización de la Cochrane 2015.
+- Ninguna ficha añade fuentes nuevas de 2023-2026 (salvo NG236 en la 19).

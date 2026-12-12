@@ -11,7 +11,7 @@ rel: enfermedades/disfonia, enfermedades/nodulos-de-cuerdas-vocales, oido-nariz-
 **In brief**
 
 - **What it is:** A professional voice user is anyone whose work depends directly on the quality, stamina or power of their voice: teachers, singers, actors, broadcasters, call-centre staff, sales staff, clergy, fitness instructors, barristers and tour guides, among others.
-- **Why it matters:** In a classic population study from the United States (Roy and colleagues, 2004), 11% of teachers had a voice disorder at the time of the survey compared with 6.2% of the general population, and 57.7% had had one at some point in their lives compared with 28.8%. In Spain, vocal fold nodules caused by sustained occupational voice use are on the official list of occupational diseases (Royal Decree 1299/2006).
+- **Why it matters:** In a classic population study from the United States (Roy and colleagues, 2004), 11% of teachers had a voice disorder at the time of the survey compared with 6.2% of non-teachers, and 57.7% had had one at some point in their lives compared with 28.8%. In Spain, vocal fold nodules caused by sustained occupational voice use are on the official list of occupational diseases (Royal Decree 1299/2006).
 - **What the guidelines recommend:** The AAO-HNS hoarseness guideline (2018) calls for laryngoscopy if dysphonia lasts more than 4 weeks, or sooner if something serious is suspected; requires the larynx to be examined before voice therapy; advises against "blind" antibiotics, anti-reflux drugs or steroids; and strongly recommends voice therapy with a speech and language therapist when the cause is amenable to it.
 - **When to get help:** If hoarseness, vocal fatigue or loss of high notes lasts more than 2-3 weeks, if the voice goes suddenly during strenuous use (possible vocal fold haemorrhage), or if there is pain on speaking, difficulty swallowing or a lump in the neck. If breathing is difficult or noisy, go to A&E.
 
@@ -32,7 +32,7 @@ A classification widely used in laryngology (Koufman and Isaacson, 1991) ranks p
 | **III. Non-vocal professional** | Lawyers, doctors, sales staff, managers | Bothersome and limiting, but work can continue |
 | **IV. Non-vocal non-professional** | Jobs in which the voice is not essential | Affects communication but not employment |
 
-A classic paper (Titze and colleagues, 1997) estimated that about a quarter of the US workforce relied on their voice as their main tool of trade, and that teachers and singers were over-represented in voice clinics.
+A classic paper (Titze and colleagues, 1997) used US labour statistics to estimate what share of the workforce relies on the voice as its main tool of trade (the largest groups were sales and teaching, with teachers making up 4.2% of workers) and identified teachers as the group with the most voice disorders.
 
 ## Why the voice breaks down at work
 
@@ -154,9 +154,9 @@ In Spain, **Royal Decree 1299/2006**, which sets out the list of occupational di
 ## Sources
 
 1. Stachler RJ, et al. Clinical practice guideline: hoarseness (dysphonia) (update). *Otolaryngol Head Neck Surg*. 2018;158(1 Suppl):S1-S42.
-2. Roy N, Merrill RM, Thibeault S, et al. Prevalence of voice disorders in teachers and the general population. *J Speech Lang Hear Res*. 2004;47:281-93.
-3. Titze IR, Lemke J, Montequin D. Populations in the U.S. workforce who rely on voice as a primary tool of trade: a preliminary report. *J Voice*. 1997;11:254-9.
-4. Koufman JA, Isaacson G. The spectrum of vocal dysfunction. *Otolaryngol Clin North Am*. 1991;24:985-8.
+2. Roy N, Merrill RM, Thibeault S, et al. Prevalence of voice disorders in teachers and the general population. *J Speech Lang Hear Res*. 2004;47(2):281-93. doi:10.1044/1092-4388(2004/023)
+3. Titze IR, Lemke J, Montequin D. Populations in the U.S. workforce who rely on voice as a primary tool of trade: a preliminary report. *J Voice*. 1997;11(3):254-9. doi:10.1016/S0892-1997(97)80002-1
+4. Koufman JA, Isaacson G. The spectrum of vocal dysfunction. *Otolaryngol Clin North Am*. 1991;24(5):985-8.
 5. Roy N, Weinrich B, Gray SD, et al. Voice amplification versus vocal hygiene instruction for teachers with voice disorders: a treatment outcomes study. *J Speech Lang Hear Res*. 2002;45:625-38.
 6. Titze IR. Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *J Speech Lang Hear Res*. 2006;49:448-59.
 7. Jacobson BH, et al. The Voice Handicap Index (VHI): development and validation. *Am J Speech Lang Pathol*. 1997;6:66-70.

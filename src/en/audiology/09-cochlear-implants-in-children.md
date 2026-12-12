@@ -51,6 +51,7 @@ In **acquired** deafness (after meningitis, for example) or **progressive** deaf
 | **NICE TA566** (UK, 2019) | Thresholds of 80 dB HL or worse at two or more frequencies between 500 and 4,000 Hz, in both ears, unaided | The child does not develop, or is not expected to develop, adequate speech, language and listening skills with well-fitted hearing aids after a trial period |
 | **FDA** (USA) | Bilateral profound deafness from **9 months** for some devices (since 2020); severe to profound from age 2 | Limited benefit from hearing aids on age-appropriate tests |
 | **SEORL-CCC** (Spain, 2019 guideline) | Bilateral severe or profound sensorineural hearing loss | Insufficient benefit from hearing aids and a family committed to rehabilitation |
+| **ACIA** (USA, 2022 task force) | Broadened criteria: also consider severe loss with residual hearing, without waiting for it to become profound | Insufficient access to speech with hearing aids, measured with age-appropriate tests and scales |
 
 In practice, teams now also implant children with **severe loss and some residual hearing** if hearing aids do not give them the expected access to speech, and they assess **asymmetric or unilateral loss** case by case (see [single-sided deafness](../perdida-auditiva-unilateral/)). The widening of criteria is followed in [cochlear implants: new indications](../../novedades/implantes-cocleares-nuevas-indicaciones/).
 
@@ -158,8 +159,8 @@ In **Spain**, the cochlear implant and the replacement of its external parts are
 
 1. National Institute for Health and Care Excellence. [Cochlear implants for children and adults with severe to profound deafness (TA566)](https://www.nice.org.uk/guidance/ta566). 2019.
 2. Joint Committee on Infant Hearing. Year 2019 position statement: principles and guidelines for early hearing detection and intervention programs. *J Early Hear Detect Interv*. 2019;4(2):1-44.
-3. Manrique M, Ramos Á, de Paula Vernetta C, et al. Guideline on cochlear implants. *Acta Otorrinolaringol Esp*. 2019;70(1):47-54.
-4. Comisión para la Detección Precoz de la Hipoacusia (CODEPEH). [Recommendations and documents](https://www.codepeh.es/). Accessed December 2026.
+3. Manrique M, Ramos Á, de Paula Vernetta C, et al. Guideline on cochlear implants. *Acta Otorrinolaringol Esp*. 2019;70(1):47-54. doi:10.1016/j.otorri.2017.10.007
+4. Núñez-Batalla F, Jáudenes-Casaubón C, Sequí-Canet JM, Vivanco-Allende A, Zubicaray-Ugarteche J. Sordera infantil con discapacidad asociada (DA+): recomendaciones CODEPEH [Childhood deafness with associated disabilities: CODEPEH recommendations]. *Acta Otorrinolaringol Esp*. 2023;74:386-96. See also [codepeh.es](https://www.codepeh.es/).
 5. Niparko JK, Tobey EA, Thal DJ, et al. Spoken language development in children following cochlear implantation. *JAMA*. 2010;303(15):1498-506.
 6. Ching TYC, Dillon H, Button L, et al. Age at intervention for permanent hearing loss and 5-year language outcomes. *Pediatrics*. 2017;140(3):e20164274.
 7. Dettman SJ, Dowell RC, Choo D, et al. Long-term communication outcomes for children receiving cochlear implants younger than 12 months: a multicenter study. *Otol Neurotol*. 2016;37(2):e82-95.
@@ -169,5 +170,6 @@ In **Spain**, the cochlear implant and the replacement of its external parts are
 11. Lv J, Wang H, Cheng X, et al. AAV1-hOTOF gene therapy for autosomal recessive deafness 9: a single-arm trial. *Lancet*. 2024;403:2317-25.
 12. Wang H, Chen Y, Lv J, et al. Bilateral gene therapy in children with autosomal recessive deafness 9: single-arm trial results. *Nat Med*. 2024;30(7):1898-904.
 13. World Health Organization. [World report on hearing](https://www.who.int/publications/i/item/9789240020481). Geneva: WHO; 2021.
+14. Warner-Czyz AD, Roland JT Jr, Thomas D, Uhler K, Zombek L. American Cochlear Implant Alliance Task Force guidelines for determining cochlear implant candidacy in children. *Ear Hear*. 2022;43(2):268-82.
 
 *Sources reviewed in December 2026.*

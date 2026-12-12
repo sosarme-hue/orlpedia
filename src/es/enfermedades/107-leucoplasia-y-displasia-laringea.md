@@ -37,7 +37,7 @@ La **Organización Mundial de la Salud** (OMS) simplificó en su 4.ª edición (
 |---|---|---|---|
 | **Sin displasia** (hiperplasia, queratosis) | Queratosis simple | Engrosamiento reactivo sin células atípicas | Bajo (en torno al 4 % en la revisión de Isenberg, 2008) |
 | **Displasia de bajo grado** | Displasia leve y parte de la moderada | Alteraciones limitadas a la parte baja del epitelio | Intermedio (en torno al 10 %) |
-| **Displasia de alto grado** | Displasia moderada-grave y **carcinoma in situ** | Atipia en gran parte o en todo el espesor del epitelio, sin invasión | Alto (en torno al 18-30 % según las series) |
+| **Displasia de alto grado** | Displasia moderada-grave y **carcinoma in situ** | Atipia en gran parte o en todo el espesor del epitelio, sin invasión | Alto (18 % en la revisión de Isenberg, 2008, y 30 % para la displasia grave y el carcinoma in situ en el metaanálisis de Weller, 2010) |
 | **Carcinoma invasivo** | — | Rotura de la membrana basal | Es ya cáncer |
 
 Las cifras de riesgo varían mucho entre estudios por las diferencias en el seguimiento, el tratamiento y los criterios del patólogo, y siempre deben interpretarse con prudencia.
@@ -170,7 +170,7 @@ La mayoría de las personas tratadas conserva una **voz útil**. Cuando la displ
 ## Fuentes
 
 1. Weller MD, Nankivell PC, McConkey C, Paleri V, Mehanna HM. The risk and interval to malignancy of patients with laryngeal dysplasia; a systematic review of case series and meta-analysis. *Clin Otolaryngol*. 2010;35:364-72.
-2. Isenberg JS, Crozier DL, Dailey SH. Institutional and comprehensive review of laryngeal leukoplakia. *Ann Otol Rhinol Laryngol*. 2008;117:74-9.
+2. Isenberg JS, Crozier DL, Dailey SH. Institutional and comprehensive review of laryngeal leukoplakia. *Ann Otol Rhinol Laryngol*. 2008;117(1):74-9. doi:10.1177/000348940811700114
 3. Gale N, Poljak M, Zidar N. Update from the 4th edition of the World Health Organization classification of head and neck tumours: what is new in the 2017 WHO blue book for tumours of the hypopharynx, larynx, trachea and parapharyngeal space. *Head Neck Pathol*. 2017;11:23-32.
 4. WHO Classification of Tumours Editorial Board. *Head and neck tumours*. 5.ª ed. Lyon: International Agency for Research on Cancer; 2022-2024.
 5. Arens C, Piazza C, Andrea M, et al. Proposal for a descriptive guideline of vascular changes in lesions of the vocal folds by the committee on endoscopic laryngeal imaging of the European Laryngological Society. *Eur Arch Otorhinolaryngol*. 2016;273:1207-14.

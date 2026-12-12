@@ -83,7 +83,7 @@ La 8.ª edición del TNM de la AJCC/UICC no tiene un apartado propio para el hue
 | **T3** | Erosión de todo el espesor del conducto óseo con extensión limitada a partes blandas (menor de 0,5 cm), o afectación del oído medio o la mastoides |
 | **T4** | Erosión de cóclea, ápex petroso, pared interna del oído medio, canal carotídeo, agujero yugular o duramadre; extensión a partes blandas mayor de 0,5 cm (articulación temporomandibular, apófisis estiloides); o **parálisis facial** |
 
-Cualquier **ganglio afectado** sube el estadio (T1N1 pasa a estadio III; T2-T4 con N1, a estadio IV). Un estudio de 2022 que comparó el sistema de Pittsburgh con el TNM de la AJCC en pacientes operados encontró una capacidad pronóstica similar, y varios autores piden un sistema mejor.
+Cualquier **ganglio afectado** sube el estadio (T1N1 pasa a estadio III; T2-T4 con N1, a estadio IV). Un estudio italiano de 2022 (Zanoletti y colaboradores, 43 pacientes operados) que comparó el sistema de Pittsburgh revisado con el TNM de la AJCC encontró una capacidad pronóstica similar, solo aceptable en ambos casos, y varios autores piden un sistema mejor.
 
 ### Diagnóstico diferencial
 
@@ -105,7 +105,7 @@ Por su rareza, **no hay ensayos clínicos aleatorizados**; las recomendaciones p
 
 - **Extirpación quirúrgica** con márgenes adecuados o **cirugía de Mohs** (control microscópico de los márgenes) para carcinomas basocelulares y epidermoides; puede requerir resección parcial o total del pabellón y reconstrucción.
 - **Radioterapia** como alternativa en personas que no pueden operarse o como complemento en tumores de alto riesgo.
-- En carcinomas epidermoides cutáneos avanzados o irresecables, la **inmunoterapia** con inhibidores de PD-1 (cemiplimab, autorizado en la Unión Europea desde 2019) consigue respuestas en aproximadamente la mitad de los pacientes. El ensayo **C-POST** (*N Engl J Med*, 2025) mostró que el cemiplimab adyuvante tras cirugía y radioterapia reduce las recaídas en el carcinoma epidermoide cutáneo de alto riesgo.
+- En carcinomas epidermoides cutáneos avanzados o irresecables, la **inmunoterapia** con inhibidores de PD-1 (cemiplimab, autorizado en la Unión Europea desde 2019) consigue respuestas en aproximadamente la mitad de los pacientes. El ensayo **C-POST** (*N Engl J Med*, 2025) mostró que el cemiplimab adyuvante tras cirugía y radioterapia reduce las recaídas en el carcinoma epidermoide cutáneo de alto riesgo (415 pacientes; riesgo de recaída o muerte un 68 % menor, *hazard ratio* 0,32).
 - Melanoma: según las guías específicas (ganglio centinela, inmunoterapia adyuvante en estadios seleccionados).
 
 ### Carcinoma del conducto y del hueso temporal
@@ -118,7 +118,7 @@ Por su rareza, **no hay ensayos clínicos aleatorizados**; las recomendaciones p
 | **T4 irresecable o paciente no operable** | **Quimiorradioterapia** definitiva; [inmunoterapia o quimioterapia](../../tratamientos/quimioterapia-e-inmunoterapia-en-cabeza-y-cuello/) en enfermedad recurrente o metastásica |
 
 - El factor más importante es conseguir **márgenes libres**: los márgenes afectados se asocian a recidiva y muerte.
-- En Japón se han publicado series de **quimiorradioterapia** con o sin cirugía en tumores T3-T4, con resultados prometedores en pacientes seleccionados, pero sin comparaciones aleatorizadas. Una revisión de 2026 de un grupo de Nagoya recuerda que la resección subtotal o total con radioterapia posoperatoria se considera el estándar en tumores resecables, a costa de una cirugía muy agresiva.
+- En Japón se han publicado series de **quimiorradioterapia** con o sin cirugía en tumores T3-T4, con resultados prometedores en pacientes seleccionados, pero sin comparaciones aleatorizadas. En los tumores resecables, la resección subtotal o total con radioterapia posoperatoria sigue considerándose el estándar, a costa de una cirugía muy agresiva (Lechner y colaboradores, 2021).
 - Las secuelas posibles incluyen **sordera** del lado operado (rehabilitable a veces con [implantes de conducción ósea](../../audiologia/implantes-de-conduccion-osea/) o sistemas CROS), **parálisis facial** (que requiere protección ocular y cirugía de reanimación), alteraciones de pares bajos, trismo y efectos de la radioterapia (osteorradionecrosis, otitis crónica).
 
 ## Qué se hace en atención primaria y cuándo derivar
@@ -172,13 +172,12 @@ El seguimiento se hace en consulta de ORL y oncología, con exploración cada 1-
 4. Seligman KL, et al. Temporal bone carcinoma: treatment patterns and survival. *Laryngoscope*. 2020;130(1):E11-20.
 5. Saijo K, et al. Treatment outcome of external auditory canal carcinoma: the utility of lateral temporal bone resection. *Front Surg*. 2021;8:708245.
 6. Lechner M, et al. Squamous cell cancer of the temporal bone: a review of the literature. *Eur Arch Otorhinolaryngol*. 2021;278(7):2225-8.
-7. Estudio comparativo del sistema de Pittsburgh revisado y la 8.ª edición del TNM de la AJCC en el carcinoma del hueso temporal operado (43 pacientes), 2022.
-8. Imai T, et al. Radioterapia en el carcinoma del conducto auditivo externo y del hueso temporal: revisión. *Oncol Lett*. 2026.
-9. National Comprehensive Cancer Network. NCCN Clinical Practice Guidelines in Oncology: Head and Neck Cancers; y Squamous Cell Skin Cancer (versiones vigentes).
-10. Stratigos AJ, et al. European consensus-based interdisciplinary guideline for invasive cutaneous squamous cell carcinoma: part 2, treatment. *Eur J Cancer*. 2023 (actualización EADO-EORTC).
-11. Rischin D, et al. Adjuvant cemiplimab or placebo in high-risk cutaneous squamous-cell carcinoma (C-POST). *N Engl J Med*. 2025.
-12. Migden MR, et al. PD-1 blockade with cemiplimab in advanced cutaneous squamous-cell carcinoma. *N Engl J Med*. 2018;379:341-51.
-13. National Institute for Health and Care Excellence. Suspected cancer: recognition and referral (NG12), versión vigente.
-14. Flint PW, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7.ª ed. Elsevier; 2021 (capítulo de neoplasias del hueso temporal).
+7. Zanoletti E, et al. Primary temporal bone squamous cell carcinoma: comparing the prognostic value of the American Joint Committee on Cancer TNM classification (8th edition) with the revised Pittsburgh staging system. *Head Neck*. 2022;44(4):889-96.
+8. National Comprehensive Cancer Network. NCCN Clinical Practice Guidelines in Oncology: Head and Neck Cancers; y Squamous Cell Skin Cancer (versiones vigentes).
+9. Stratigos AJ, et al. European consensus-based interdisciplinary guideline for invasive cutaneous squamous cell carcinoma: part 2, treatment. Update 2023. *Eur J Cancer*. 2023;193:113252 (actualización EADO-EORTC).
+10. Rischin D, et al. Adjuvant cemiplimab or placebo in high-risk cutaneous squamous-cell carcinoma (C-POST). *N Engl J Med*. 2025;393(8):774-85. doi:10.1056/NEJMoa2502449.
+11. Migden MR, et al. PD-1 blockade with cemiplimab in advanced cutaneous squamous-cell carcinoma. *N Engl J Med*. 2018;379:341-51.
+12. National Institute for Health and Care Excellence. Suspected cancer: recognition and referral (NG12), versión vigente.
+13. Flint PW, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7.ª ed. Elsevier; 2021 (capítulo de neoplasias del hueso temporal).
 
 *Fuentes revisadas en diciembre de 2026.*

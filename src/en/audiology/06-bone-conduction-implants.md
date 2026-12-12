@@ -73,7 +73,7 @@ After surgery, the audiologist programmes the processor, verifies the gain and t
 ## Results
 
 - In **conductive or mixed hearing loss**, improvement in thresholds and speech understanding is generally **large and stable**, with high satisfaction, especially compared with no aid or with hearing aids that were not tolerated.
-- For the most recent active transcutaneous implant, a systematic review and meta-analysis (Key and colleagues, *Laryngoscope*, 2024) estimated a **mean functional gain of about 35 dB** over unaided hearing (about 37.7 dB in conductive or mixed loss), with an **implant removal rate of around 0.1%** and **wound infection of around 2%**, although the authors themselves describe the evidence as limited and of low quality. Another review the same year (Jukic and colleagues, *Annals of Otology, Rhinology & Laryngology*, 2024) pooled 18 studies and 336 patients, most with conductive or mixed loss, with consistent findings.
+- For the most recent active transcutaneous implant, a systematic review and meta-analysis (Key and colleagues, *Laryngoscope*, 2024) estimated a **mean functional gain of about 35 dB** over unaided hearing (about 37.7 dB in conductive or mixed loss), with an **implant removal rate of around 0.1%** and **wound infection of around 2%**, although the authors themselves describe the evidence as limited and of low quality. Another review the same year (Jukic and colleagues, *Annals of Otology, Rhinology & Laryngology*, 2024) pooled 18 studies and 336 patients, most with conductive or mixed loss, with a mean gain of about 35 dB, adverse events of any kind in 20% of cases and postoperative infection in around 5%.
 - **Percutaneous** systems still provide the most efficient transmission, because the skin does not dampen the vibration; **passive transcutaneous** systems lose signal mainly at high frequencies, and **active** systems make up for this with the implanted vibrator.
 - In **single-sided deafness**, the benefit is felt mostly when the speaker is on the deaf side; improvement in noise and localisation is modest and variable, and some people stop using the device over time.
 
@@ -143,15 +143,15 @@ In the UK, NHS England has a specific commissioning policy for bone conducting h
 
 ## Sources
 
-1. Key S, et al. Systematic review and meta-analysis of a new active transcutaneous bone conduction implant. *Laryngoscope*. 2024.
-2. Jukic A, Munhall CC, Stevens SM. [Systematic review of early outcomes of the Osia active transcutaneous bone conduction implant]. *Ann Otol Rhinol Laryngol*. 2024.
+1. Key S, Mohamed N, Da Cruz M, Kong K, Hasan Z. Systematic review and meta-analysis of a new active transcutaneous bone conduction implant. *Laryngoscope*. 2024;134(4):1531-9.
+2. Jukic A, Munhall CC, Stevens SM. [Systematic review of early outcomes of the Osia active transcutaneous bone conduction implant]. *Ann Otol Rhinol Laryngol*. 2024;133(11):956-66. doi:10.1177/00034894241283269
 3. Ellsperman SE, Nairn EM, Stucken EZ. Review of bone conduction hearing devices. *Audiol Res*. 2021;11(2):207-19.
 4. Kiringoda R, Lustig LR. A meta-analysis of the complications associated with osseointegrated hearing aids. *Otol Neurotol*. 2013;34(5):790-4.
 5. Sprinzl GM, Wolf-Magele A. The Bonebridge bone conduction hearing implant: indication criteria, surgery and a systematic review of the literature. *Clin Otolaryngol*. 2016;41(2):131-43.
 6. Reinfeldt S, Håkansson B, Taghavi H, Eeg-Olofsson M. New developments in bone-conduction hearing implants: a review. *Med Devices (Auckl)*. 2015;8:79-93.
 7. Tjellström A, Håkansson B, Granström G. Bone-anchored hearing aids: current status in adults and children. *Otolaryngol Clin North Am*. 2001;34(2):337-64.
 8. Holgers KM, Tjellström A, Bjursten LM, Erlandsson BE. Soft tissue reactions around percutaneous implants: a clinical study of soft tissue conditions around skin-penetrating titanium implants for bone-anchored hearing aids. *Am J Otol*. 1988;9(1):56-9.
-9. NHS England. Clinical commissioning policy: bone conducting hearing implants (BCHIs) for hearing loss (all ages). 2016.
+9. NHS England. [Clinical commissioning policy: bone conducting hearing implants (BCHIs) for hearing loss (all ages)](https://www.england.nhs.uk/wp-content/uploads/2018/07/BCHI.pdf). Reference 16041/P. July 2016.
 10. National Institute for Health and Care Excellence. [Hearing loss in adults: assessment and management (NG98)](https://www.nice.org.uk/guidance/ng98). 2018.
 11. World Health Organization. [World report on hearing](https://www.who.int/publications/i/item/9789240020481). Geneva: WHO; 2021.
 12. Flint PW, et al., eds. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Philadelphia: Elsevier; 2021.

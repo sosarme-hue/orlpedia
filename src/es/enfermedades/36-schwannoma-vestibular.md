@@ -163,12 +163,12 @@ El pronóstico vital es **excelente**: es un tumor benigno. Lo que se juega es l
 
 1. Goldbrunner R, Weller M, Regis J, et al. EANO guideline on the diagnosis and treatment of vestibular schwannoma. *Neuro Oncol*. 2020;22:31-45.
 2. Carlson ML, Link MJ. Vestibular schwannomas. *N Engl J Med*. 2021;384:1335-48.
-3. Dhayalan D, et al. Upfront radiosurgery vs a wait-and-scan approach for small- or medium-sized vestibular schwannoma: the V-REX randomized clinical trial. *JAMA*. 2023. doi:10.1001/jama.2023.12222.
-4. Global incidence of sporadic vestibular schwannoma: a systematic review. *Otolaryngol Head Neck Surg*. 2022.
+3. Dhayalan D, Tveiten ØV, Finnkirk M, et al. Upfront radiosurgery vs a wait-and-scan approach for small- or medium-sized vestibular schwannoma: the V-REX randomized clinical trial. *JAMA*. 2023;330(5):421-31. doi:10.1001/jama.2023.12222.
+4. Marinelli JP, Beeler CJ, Carlson ML, Caye-Thomasen P, Spear SA, Erbele ID. Global incidence of sporadic vestibular schwannoma: a systematic review. *Otolaryngol Head Neck Surg*. 2022;167(2):209-14. doi:10.1177/01945998211042006.
 5. Plotkin SR, Messiaen L, Legius E, et al. Updated diagnostic criteria and nomenclature for neurofibromatosis type 2 and schwannomatosis: an international consensus recommendation. *Genet Med*. 2022;24:1967-77.
 6. Chandrasekhar SS, Tsai Do BS, Schwartz SR, et al. Clinical practice guideline: sudden hearing loss (update). *Otolaryngol Head Neck Surg*. 2019;161(1 Suppl):S1-45.
 7. National Institute for Health and Care Excellence. [Hearing loss in adults: assessment and management (NG98)](https://www.nice.org.uk/guidance/ng98). 2018.
-8. Congress of Neurological Surgeons. Systematic review and evidence-based guidelines on the management of patients with vestibular schwannomas. *Neurosurgery*. 2018;82(2).
+8. Congress of Neurological Surgeons. Systematic review and evidence-based guidelines on the management of patients with vestibular schwannomas. *Neurosurgery*. 2018;82(2):E32-4.
 9. Koos WT, Day JD, Matula C, Levy DI. Neurotopographic considerations in the microsurgical treatment of small acoustic neurinomas. *J Neurosurg*. 1998;88:506-12.
 10. Committee on Hearing and Equilibrium. Guidelines for the evaluation of hearing preservation in acoustic neuroma (vestibular schwannoma). *Otolaryngol Head Neck Surg*. 1995;113:179-80.
 11. Stangerup SE, Caye-Thomasen P. Epidemiology and natural history of vestibular schwannomas. *Otolaryngol Clin North Am*. 2012;45:257-68.

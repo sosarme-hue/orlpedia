@@ -60,8 +60,8 @@ Behind this lay a public health concern too: untreated hearing loss is associate
 
 | Study | Design and population | Main result |
 |---|---|---|
-| **Humes and colleagues** (*Am J Audiol*, 2017) | Randomised, double-blind, placebo-controlled trial; around 150 older adults with mild-moderate loss; audiologist fitting versus an "over-the-counter-style" model versus placebo | The over-the-counter model gave benefits close to, though slightly below, professional fitting, and more people in that group decided not to keep the hearing aid |
-| **Sabin and colleagues** (*Trends Hear*, 2020) | Trial of a self-fitting hearing aid versus the same device fitted by an audiologist | Comparable benefit on questionnaires and speech in noise; many users preferred their own settings |
+| **Humes and colleagues** (*Am J Audiol*, 2017) | Randomised, double-blind, placebo-controlled trial; around 160 adults aged 55-79 with mild-moderate loss; audiologist fitting versus an "over-the-counter-style" model versus placebo | The over-the-counter model gave benefits close to, though slightly below, professional fitting, and fewer people in that group chose to buy the hearing aid at the end (55% versus 81%) |
+| **Sabin and colleagues** (*Trends Hear*, 2020) | Trial of a self-fitting hearing aid versus the same device fitted by an audiologist | Gain chosen by users very close to the audiologist's, with no differences in benefit or satisfaction; the self-fit group rated sound quality slightly better |
 | **De Sousa and colleagues** (*JAMA Otolaryngol Head Neck Surg*, 2023) | Randomised trial of 64 adults with mild-moderate loss | At 6 weeks, self-reported benefit and speech recognition in noise were equivalent between self-fitting and audiologist fitting |
 | Cochrane review (Ferguson, 2017) | Hearing aids versus nothing in mild-moderate loss | Hearing aids improve listening ability and hearing-related quality of life |
 
@@ -156,9 +156,9 @@ The GP or practice nurse is often the first person asked "should I buy one of th
 1. Food and Drug Administration. Medical devices; ear, nose, and throat devices; establishing over-the-counter hearing aids. Final rule. *Federal Register*. 2022;87(158):50698-762.
 2. Food and Drug Administration. [OTC hearing aids: what you should know](https://www.fda.gov/medical-devices/hearing-aids/otc-hearing-aids-what-you-should-know). FDA; accessed December 2026.
 3. World Health Organization. [World report on hearing](https://www.who.int/publications/i/item/9789240020481). Geneva: WHO; 2021.
-4. De Sousa KC, Manchaiah V, Moore DR, Graham MA, Swanepoel DW. Effectiveness of an over-the-counter self-fitting hearing aid compared with an audiologist-fitted hearing aid: a randomized clinical trial. *JAMA Otolaryngol Head Neck Surg*. 2023;149(6):522-30.
-5. Humes LE, Rogers SE, Quigley TM, Main AK, Kinney DL, Herring C. The effects of service-delivery model and purchase price on hearing-aid outcomes in older adults: a randomized double-blind placebo-controlled clinical trial. *Am J Audiol*. 2017;26(1):53-79.
-6. Sabin AT, Van Tasell DJ, Rabinowitz B, Dhar S. Validation of a self-fitting method for over-the-counter hearing aids. *Trends Hear*. 2020;24:2331216519900589.
+4. De Sousa KC, Manchaiah V, Moore DR, Graham MA, Swanepoel DW. Effectiveness of an over-the-counter self-fitting hearing aid compared with an audiologist-fitted hearing aid: a randomized clinical trial. *JAMA Otolaryngol Head Neck Surg*. 2023;149(6):522-30. doi:10.1001/jamaoto.2023.0376
+5. Humes LE, Rogers SE, Quigley TM, Main AK, Kinney DL, Herring C. The effects of service-delivery model and purchase price on hearing-aid outcomes in older adults: a randomized double-blind placebo-controlled clinical trial. *Am J Audiol*. 2017;26(1):53-79. doi:10.1044/2017_AJA-16-0111
+6. Sabin AT, Van Tasell DJ, Rabinowitz B, Dhar S. Validation of a self-fitting method for over-the-counter hearing aids. *Trends Hear*. 2020;24:2331216519900589. doi:10.1177/2331216519900589
 7. Ferguson MA, Kitterick PT, Chong LY, Edmondson-Jones M, Barker F, Hoare DJ. Hearing aids for mild to moderate hearing loss in adults. *Cochrane Database Syst Rev*. 2017;9:CD012023.
 8. Lin FR, et al. Hearing intervention versus health education control to reduce cognitive decline in older adults with hearing loss in the USA (ACHIEVE): a multicentre, randomised controlled trial. *Lancet*. 2023;402:786-97.
 9. Livingston G, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. *Lancet*. 2024;404:572-628.

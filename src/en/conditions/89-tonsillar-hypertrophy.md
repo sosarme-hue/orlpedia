@@ -132,7 +132,7 @@ The **PATS** trial (Redline and colleagues, *JAMA*, 2023), with 459 children age
 | **Tonsillotomy (intracapsular, partial)** | The tonsil is reduced, leaving a thin layer over the capsule (microdebrider, coblation/radiofrequency or laser) | Less pain, less secondary haemorrhage, quicker return to normal diet | Possible regrowth needing further surgery in a minority; not suitable if a tumour is suspected |
 | **Combined adenoidectomy** | Nearly always added in a child with apnoea | Treats both levels of obstruction | Its own, minor, risks |
 
-A Cochrane review (Blackshaw and colleagues, 2020) concluded, on low-certainty evidence, that tonsillotomy and tonsillectomy have similar short-term effects on apnoea, with less pain and quicker recovery after tonsillotomy. In Sweden, which has a national tonsil surgery register, tonsillotomy has become the most widely used technique in children with obstruction. Indications and differences between societies are summarised in [sore throat and tonsillectomy guidelines](../../guias/guias-de-faringoamigdalitis-y-amigdalectomia/).
+A Cochrane review (Blackshaw and colleagues, 2020) concluded, on low-certainty evidence, that tonsillotomy and tonsillectomy have similar short-term effects on apnoea, with less pain and quicker recovery after tonsillotomy. Indications and differences between societies are summarised in [sore throat and tonsillectomy guidelines](../../guias/guias-de-faringoamigdalitis-y-amigdalectomia/).
 
 **Adenotonsillectomy resolves or greatly improves apnoea** in most healthy children, but apnoea **persists** more often in children with obesity, Down syndrome or severe apnoea, who need a follow-up sleep study and sometimes CPAP or other options.
 
@@ -190,7 +190,7 @@ Physiological growth cannot be prevented, but these help: a **smoke-free home**,
 5. Marcus CL, Moore RH, Rosen CL, et al. A randomized trial of adenotonsillectomy for childhood sleep apnea (CHAT). *N Engl J Med*. 2013;368(25):2366-76.
 6. Redline S, Cook K, Chervin RD, et al. Adenotonsillectomy for snoring and mild sleep apnea in children: a randomized clinical trial (PATS). *JAMA*. 2023;330(21):2084-95.
 7. Wilson JA, O'Hara J, Fouweather T, et al. Conservative management versus tonsillectomy in adults with recurrent acute tonsillitis in the UK (NATTINA): a multicentre, open-label, randomised controlled trial. *Lancet*. 2023;401(10393):2051-9.
-8. Blackshaw H, Springford LR, Zhang LY, et al. Tonsillectomy versus tonsillotomy for obstructive sleep-disordered breathing in children. *Cochrane Database Syst Rev*. 2020;(4):CD011365.
+8. Blackshaw H, Springford LR, Zhang LY, Wang B, Venekamp RP, Schilder AGM. Tonsillectomy versus tonsillotomy for obstructive sleep-disordered breathing in children. *Cochrane Database Syst Rev*. 2020;4:CD011365. doi:10.1002/14651858.CD011365.pub2.
 9. Kaditis AG, Alonso Alvarez ML, Boudewyns A, et al. Obstructive sleep disordered breathing in 2- to 18-year-old children: diagnosis and management (ERS statement). *Eur Respir J*. 2016;47(1):69-94.
 10. Cervera Escario J, del Castillo Martín F, Gómez Campderá JA, et al. Indicaciones de amigdalectomía y adenoidectomía: documento de consenso entre la SEORL-CCC y la Asociación Española de Pediatría. *Acta Otorrinolaringol Esp*. 2006;57(2):59-65.
 11. Royal College of Surgeons of England. National Prospective Tonsillectomy Audit: final report. London; 2005.

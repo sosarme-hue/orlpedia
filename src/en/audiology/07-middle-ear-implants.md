@@ -86,7 +86,7 @@ In mixed hearing loss, one advantage over [bone conduction implants](../implante
 ## Results
 
 - **Functional gain:** in a systematic review of the semi-implantable system in conductive and mixed hearing loss (Ernst and colleagues, *Laryngoscope*, 2016), functional gain at three months ranged from about 12 to 43 dB across studies, with no significant change in bone conduction.
-- **Sensorineural loss:** another systematic review (Bruchhage and colleagues, *European Archives of Oto-Rhino-Laryngology*, 2017) concluded that, in experienced hands, surgery is quick, safe and standardised, with good satisfaction and results at least comparable to hearing aids. A recent meta-analysis in *Otology & Neurotology* on active middle ear implantation in sensorineural hearing loss confirms significant functional gain and a favourable safety profile.
+- **Sensorineural loss:** another systematic review (Bruchhage and colleagues, *European Archives of Oto-Rhino-Laryngology*, 2017) concluded that, in experienced hands, surgery is quick, safe and standardised, with good satisfaction and results at least comparable to hearing aids. An earlier systematic review of 14 comparative studies (Butler and colleagues, *Journal of Laryngology & Otology*, 2013) found active middle ear implants to be at least as effective as external hearing aids, though generally without a clinically significant difference (10 dB or more) in functional gain.
 - **Versus hearing aids:** comparisons show similar or slightly better speech recognition and, above all, greater satisfaction in people who could not tolerate hearing aids; the main advantage is **comfort and no occlusion** rather than "superior hearing".
 - **Fully implantable devices:** a 2014 review (Pulcherio and colleagues) found threshold improvements in every study, but the evidence was of limited quality and benefit at very high frequencies was variable.
 - **Residual hearing:** on average it does not worsen in most series; small losses may occur in some cases.
@@ -137,7 +137,7 @@ Practice nurses can help with scar care and early detection of skin problems, an
 
 ## The position in the UK and Spain
 
-In the UK, middle ear implants are used in specialist NHS centres for selected indications; NICE has issued interventional procedures guidance on partially implantable middle ear hearing devices. In Spain, they are fitted in a limited number of ENT departments with otology and implant units; public funding depends on the indication and on each regional health service.
+In the UK, middle ear implants are used in specialist NHS centres for selected indications; in England, NHS England funds them under its 2016 commissioning policy on bone conducting and middle ear hearing implants. In Spain, they are fitted in a limited number of ENT departments with otology and implant units; public funding depends on the indication and on each regional health service.
 
 ## Myths and facts
 
@@ -156,13 +156,13 @@ In the UK, middle ear implants are used in specialist NHS centres for selected i
 
 ## Sources
 
-1. Implantable hearing devices in clinical practice. Systematic review and consensus statements. *Acta Otorhinolaryngol Ital*. 2024;44(1):52-67.
-2. Active middle ear implantation for sensorineural hearing loss: a systematic review and meta-analysis. *Otol Neurotol*. 2026.
+1. Bruschini L, Canzi P, Canale A, et al. Implantable hearing devices in clinical practice. Systematic review and consensus statements. *Acta Otorhinolaryngol Ital*. 2024;44(1):52-67. doi:10.14639/0392-100X-N2651
+2. Butler CL, Thavaneswaran P, Lee IH. Efficacy of the active middle-ear implant in patients with sensorineural hearing loss. *J Laryngol Otol*. 2013;127(Suppl 2):S8-16.
 3. Ernst A, Todt I, Wagner J. Safety and effectiveness of the Vibrant Soundbridge in treating conductive and mixed hearing loss: a systematic review. *Laryngoscope*. 2016;126(6):1451-7.
 4. Bruchhage KL, Leichtle A, Schönweiler R, et al. Systematic review to evaluate the safety, efficacy and economical outcomes of the Vibrant Soundbridge for the treatment of sensorineural hearing loss. *Eur Arch Otorhinolaryngol*. 2017;274(4):1797-806.
 5. Pulcherio JOB, Bittencourt AG, Burke PR, et al. Carina and Esteem: a systematic review of fully implantable hearing devices. *PLoS One*. 2014;9(10):e110636.
 6. Colletti V, Soli SD, Carner M, Colletti L. Treatment of mixed hearing losses via implantation of a vibratory transducer on the round window. *Int J Audiol*. 2006;45(10):600-8.
-7. National Institute for Health and Care Excellence. Partially implantable middle ear hearing devices (interventional procedures guidance). NICE.
+7. NHS England. [Clinical commissioning policy: bone conducting hearing implants (BCHIs) for hearing loss (all ages)](https://www.england.nhs.uk/wp-content/uploads/2018/07/BCHI.pdf). Ref. 16041/P. 2016.
 8. National Institute for Health and Care Excellence. [Hearing loss in adults: assessment and management (NG98)](https://www.nice.org.uk/guidance/ng98). 2018.
 9. Food and Drug Administration. Premarket approval of the Vibrant Soundbridge for sensorineural hearing loss in adults. 2000.
 10. Flint PW, et al., eds. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Philadelphia: Elsevier; 2021.

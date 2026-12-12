@@ -176,7 +176,7 @@ Factors associated with a worse outlook are **complete** palsy, age over 60, hig
 
 1. Baugh RF, et al. Clinical practice guideline: Bell's palsy. *Otolaryngol Head Neck Surg*. 2013;149(3 Suppl):S1-27.
 2. Martínez Pascual P, et al. Facial paralysis: clinical practice guideline of the Spanish Society of Otolaryngology. *Acta Otorrinolaringol Esp*. 2020;71(2):99-118.
-3. Summary of Japanese clinical practice guidelines for Bell's palsy (idiopathic facial palsy), 2023 update, edited by the Japan Society of Facial Nerve Research. *Auris Nasus Larynx*. 2024.
+3. Fujiwara T, Hato N, Kasahara T, et al. Summary of Japanese clinical practice guidelines for Bell's palsy (idiopathic facial palsy), 2023 update, edited by the Japan Society of Facial Nerve Research. *Auris Nasus Larynx*. 2024;51(5):840-5. doi:10.1016/j.anl.2024.07.003
 4. Fieux M, et al. French Society of ENT (SFORL) guidelines (short version): management of primary facial palsy. *Eur Ann Otorhinolaryngol Head Neck Dis*. 2020;137(6):483-8.
 5. Sullivan FM, et al. Early treatment with prednisolone or acyclovir in Bell's palsy. *N Engl J Med*. 2007;357(16):1598-607.
 6. Engström M, et al. Prednisolone and valaciclovir in Bell's palsy: a randomised, double-blind, placebo-controlled, multicentre trial. *Lancet Neurol*. 2008;7(11):993-1000.

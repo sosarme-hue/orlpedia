@@ -1,40 +1,14 @@
-Lote E14 — datos no verificados del todo (12/12/2026)
+Lote E14 — revisión con búsqueda web (12-12-2026). WebFetch bloqueado para PubMed/NICE/Cochrane; comprobación vía WebSearch.
 
-53 Desviación del tabique nasal
-- Gray 1978 (~80 % de adultos con algún grado de desviación): cifra clásica citada de memoria; no comprobé paginación exacta del suplemento.
-- Van Egmond (Lancet 2019;394:314-21): no verifiqué en la web el tamaño muestral exacto (203) ni las cifras de NOSE; cito el resultado de forma cualitativa.
-- NAIROS (BMJ 2023;383:e075445): cifras comprobadas por búsqueda (378 participantes, SNOT-22 -20 puntos a 6 meses, MCID 9, coste-efectividad a 24-36 meses). Lista de autores tomada de memoria.
-- Han JK et al. 2015 (consenso AAO-HNS septoplastia): existencia confirmada; volumen/páginas (153:708-20) de memoria.
-- Lipan & Most 2013 (categorías NOSE) y Clement & Gordts 2005: referencias de memoria.
-- "El NHS realiza varios miles de septoplastias al año": orden de magnitud, sin cifra exacta verificada.
-- No encontré datos poblacionales españoles; se dice así en la ficha.
-- Enlace SEORL (seorl.net) genérico; no comprobé la URL concreta del capítulo del Libro virtual.
+Corregido:
+- 53: Gray 1978 precisado (≈80 % de 2.112 cráneos adultos; 58 % de 2.380 recién nacidos); NHS «varios miles» sustituido por 16.700 septoplastias en Inglaterra 2019-20 (autores de NAIROS); Van Egmond: resultado principal a 12 meses (GHSI 72,2 frente a 63,9; diferencia 8,3; mantenido a 24 meses) + vol./DOI; Clement 2005 (comité IRS/ERS).
+- 54: Cochrane Jose 2010: título correcto («after failed medical treatment») y conclusión corregida (no halló ensayos aleatorizados; evidencia insuficiente); retirada la frase sobre el metaanálisis de Rhinology 2020 (resultados no verificables); Passàli 1999: orden de autores y número; Alergológica 2015 (62 % de primeras consultas); «dos tercios de la resistencia» retirado; EN: «1 de cada 5» atribuido a información del NHS sobre fiebre del heno.
+- 55: Stolovitzky 2019 (IFAR 9(8):850-6, DOI) y Silvers 2021 (IFAR 11(12):1676-84, DOI; respondedores 88 % frente a 43 %); Rhee 2010 n.º.
+- 56: NICE CG60 sustituida por NG233 (agosto 2023) y texto actualizado sobre adenoidectomía; advertencias de montelukast (FDA 2020, MHRA 2024); Chohan 2015 y MacKeith 2023 (DOI).
+Comprobado: NAIROS (autores), Han 2015 (153(5):708-20), Lipan y Most 2013 (15(5):358-61), Pereira 2018, PATS 2023, CHAT (79 % frente a 46 %), Hellings 2017.
 
-54 Hipertrofia de cornetes
-- Prevalencia de rinitis alérgica 10-40 % (ICAR-AR 2023 / ARIA): rango habitual, no verificado en el texto original.
-- Alergológica: "rinitis primer motivo de consulta en alergología" de memoria. Versión inglesa: "around one in five people in the UK" (Allergy UK/NHS), no verificado.
-- Cochrane Jose & Coatesworth 2010 (CD005235): referencia de memoria.
-- Passali 1999 (Ann Otol Rhinol Laryngol 108:569-75): de memoria.
-- Metaanálisis Rhinology 2020 (58:530-7) microdesbridador vs radiofrecuencia: localizado en la búsqueda pero sin autores; citado solo en el texto, no en Fuentes.
-- No encontré una fuente de 2023-2026 específica de cornetes; las fuentes recientes usadas son ICAR-AR 2023 y NAIROS 2023 (contexto).
-- Afirmación de que el cornete inferior explica "hasta dos tercios" de la resistencia nasal: dato de libros de texto, no verificado.
-- Crioablación/radiofrecuencia del nervio nasal posterior: autorización en EE. UU. de memoria, sin fechas.
-
-55 Colapso de la válvula nasal
-- Rhee 2010 y Ishii 2017 (AAO-HNS): existencia confirmada; páginas de memoria.
-- Latera (Stolovitzky, IFAR 2019) y VivAer/VATRAC (Silvers, IFAR 2021): revista y año confirmados en búsqueda; volumen/páginas omitidos por no verificarlos. Lista de autores de VATRAC de memoria. Tiempo de reabsorción del implante (~18 meses) atribuido al fabricante, no verificado.
-- Ángulo valvular 10-15° y "la nariz aporta cerca de la mitad de la resistencia total": datos de libros de texto.
-- No existe (o no encontré) un consenso o guía de 2023-2026 específico de válvula nasal; fuentes recientes usadas: NAIROS 2023 e ICAR-AR 2023.
-- Bloching 2007 (GMS Curr Top Otorhinolaryngol) de memoria.
-
-56 Hipertrofia adenoidea
-- Pereira 2018 (34,46 % en muestras aleatorias; 42-70 % en muestras de conveniencia): verificado por búsqueda.
-- PATS (Redline, JAMA 2023;330:2084-95): verificado por búsqueda.
-- CHAT (normalización 79 % frente a 46 %): de memoria.
-- Cochrane MacKeith 2023 (CD015252) adenoidectomía en OME: de memoria; conviene confirmar número y conclusión.
-- Chohan 2015 (Int J Pediatr Otorhinolaryngol 79:1599-608): existencia confirmada (PMID 26235732); revista/páginas de memoria.
-- Cassano 2003 (grados endoscópicos) y Zhang 2008 (Cochrane CD006286): de memoria.
-- Prevalencia de AOS infantil 1-5 % (ERS 2016): rango habitual, no verificado literalmente.
-- Sangrado tras adenoidectomía "<1 %": orden de magnitud de series, no verificado.
-- Advertencias sobre montelukast: FDA 2020 (recuadro) seguro; AEMPS/EMA (y MHRA en la versión inglesa) de memoria, sin fecha concreta.
-- Revisión 2024 sobre montelukast (Alanazi y cols.) vista en la búsqueda sin revista; mencionada solo como "revisiones recientes", no citada.
+Queda sin comprobar:
+- 53: URL concreta del Libro virtual SEORL-CCC (enlace genérico).
+- 54: rango de prevalencia de rinitis alérgica 10-40 % (ICAR 2023/ARIA) no leído en el original; fechas de autorización de dispositivos sobre el nervio nasal posterior.
+- 55: ángulo valvular 10-15° y «la nariz aporta la mitad de la resistencia» (manual); reabsorción del implante en ~18 meses (fabricante).
+- 56: conclusión literal de MacKeith 2023 (existencia y DOI confirmados; «probablemente aumenta la resolución» no leído en el resumen); prevalencia de AOS infantil 1-5 % y sangrado <1 %; Cassano 2003 y Zhang 2008 sin comprobar.

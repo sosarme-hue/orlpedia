@@ -136,7 +136,7 @@ There is no known way to prevent PFAPA. What can be prevented are its **avoidabl
 
 ## Follow-up and outlook
 
-PFAPA is **benign**: it leaves no lasting effects, does not affect growth or development and is not linked to other serious diseases. Episodes usually **become less frequent and milder** over the years and stop in most children after **4-8 years**, often before adolescence. In a minority, episodes continue into adolescence or adulthood, usually milder. If the pattern changes over time (irregular episodes, new symptoms, abnormal blood tests between episodes), the diagnosis should be reconsidered.
+PFAPA is **benign**: it leaves no lasting effects, does not affect growth or development and is not linked to other serious diseases. Episodes usually **become less frequent and milder** over the years and stop in most children **by adolescence** (Vanoni and colleagues, 2016; review by Michailou and Perdikogianni, 2025). In a minority, episodes continue into adolescence or adulthood, usually milder. If the pattern changes over time (irregular episodes, new symptoms, abnormal blood tests between episodes), the diagnosis should be reconsidered.
 
 ## Myths and facts
 
@@ -169,5 +169,6 @@ PFAPA is **benign**: it leaves no lasting effects, does not affect growth or dev
 10. Butbul Aviel Y, Tatour S, Gershoni Baruch R, Brik R. Colchicine as a therapeutic option in periodic fever, aphthous stomatitis, pharyngitis, cervical adenitis (PFAPA) syndrome. *Semin Arthritis Rheum*. 2016;45(4):471-4.
 11. Mitchell RB, Archer SM, Ishman SL, et al. Clinical practice guideline: tonsillectomy in children (update). *Otolaryngol Head Neck Surg*. 2019;160(1 Suppl):S1-S42.
 12. Vanoni F, Theodoropoulou K, Hofer M. PFAPA syndrome: a review on treatment and outcome. *Pediatr Rheumatol Online J*. 2016;14(1):38.
+13. Michailou M, Perdikogianni C. Periodic fever, aphthous stomatitis, pharyngitis and adenitis syndrome: an update. *Children (Basel)*. 2025;12(4):446. doi:10.3390/children12040446.
 
 *Sources reviewed in December 2026.*

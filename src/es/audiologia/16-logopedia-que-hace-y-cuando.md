@@ -65,7 +65,7 @@ La tartamudez empieza normalmente entre los 2 y los 5 años; afecta en algún mo
 
 ### Voz
 
-La terapia de voz es el tratamiento de primera línea de los nódulos vocales y de la disfonía por tensión muscular, y complementa la cirugía de pólipos, quistes o parálisis. La guía de disfonía de la AAO-HNS (Stachler y colaboradores, 2018) recomienda **laringoscopia** antes de la terapia de voz y ofrecer terapia de voz a las personas con disfonía que reduce su calidad de vida. Por eso el circuito habitual es: **ORL** (diagnóstico con [laringoscopia o estroboscopia](../../pruebas/videolaringoestroboscopia/)) → **logopeda** (higiene vocal, técnica respiratoria, ejercicios de resonancia y de función vocal semiocluida). La [voz profesional](../la-voz-profesional-docentes-cantantes-y-locutores/) de docentes, cantantes y teleoperadores merece especial atención, y en la enfermedad de Parkinson programas intensivos como el **LSVT LOUD** mejoran el volumen de la voz.
+La terapia de voz es el tratamiento de primera línea de los nódulos vocales y de la disfonía por tensión muscular, y complementa la cirugía de pólipos, quistes o parálisis. La guía de disfonía de la AAO-HNS (Stachler y colaboradores, 2018) recomienda **laringoscopia** antes de la terapia de voz y ofrecer terapia de voz a las personas con disfonía que reduce su calidad de vida. Por eso el circuito habitual es: **ORL** (diagnóstico con [laringoscopia o estroboscopia](../../pruebas/videolaringoestroboscopia/)) → **logopeda** (higiene vocal, técnica respiratoria, ejercicios de resonancia y de función vocal semiocluida). La [voz profesional](../la-voz-profesional-docentes-cantantes-y-locutores/) de docentes, cantantes y teleoperadores merece especial atención, y en la enfermedad de Parkinson programas intensivos como el **LSVT LOUD** mejoran el volumen de la voz: en el ensayo británico PD COMM (Sackley y colaboradores, *BMJ*, 2024) el LSVT LOUD redujo el impacto de la disartria en la vida diaria frente a no tratar, mientras que la logopedia convencional del NHS no mostró diferencias.
 
 ### Deglución
 
@@ -149,7 +149,7 @@ La logopedia es una **profesión sanitaria regulada**: se accede con el **grado 
 3. Stachler RJ, et al. Clinical practice guideline: hoarseness (dysphonia) (update). *Otolaryngol Head Neck Surg*. 2018;158(1 Suppl):S1-S42.
 4. Brady MC, et al. Speech and language therapy for aphasia following stroke. *Cochrane Database Syst Rev*. 2016;6:CD000425.
 5. Palmer R, et al. Self-managed, computerised speech and language therapy for patients with chronic aphasia post-stroke compared with usual care or attention control (Big CACTUS): a multicentre, single-blinded, randomised controlled trial. *Lancet Neurol*. 2019;18:821-33.
-6. Dziewas R, et al. European Stroke Organisation and European Society for Swallowing Disorders guideline for the diagnosis and treatment of post-stroke dysphagia. *Eur Stroke J*. 2021;6.
+6. Dziewas R, et al. European Stroke Organisation and European Society for Swallowing Disorders guideline for the diagnosis and treatment of post-stroke dysphagia. *Eur Stroke J*. 2021;6(3):LXXXIX-CXV. doi:10.1177/23969873211039721.
 7. National Institute for Health and Care Excellence. [Stroke rehabilitation in adults (NG236)](https://www.nice.org.uk/guidance/ng236). 2023.
 8. National Institute for Health and Care Excellence. [Parkinson's disease in adults (NG71)](https://www.nice.org.uk/guidance/ng71). 2017.
 9. Yairi E, Ambrose N. Epidemiology of stuttering: 21st century advances. *J Fluency Disord*. 2013;38:66-87.
@@ -158,5 +158,6 @@ La logopedia es una **profesión sanitaria regulada**: se accede con el **grado 
 12. American Speech-Language-Hearing Association. [Practice portal](https://www.asha.org/practice-portal/). ASHA.
 13. España. Real Decreto 1030/2006, de 15 de septiembre, por el que se establece la cartera de servicios comunes del Sistema Nacional de Salud. BOE; 2006.
 14. Consejo General de Colegios de Logopedas de España. Información sobre la profesión de logopeda.
+15. Sackley CM, et al. Lee Silverman voice treatment versus NHS speech and language therapy versus control for dysarthria in people with Parkinson's disease (PD COMM): pragmatic, UK based, multicentre, three arm, parallel group, unblinded, randomised controlled trial. *BMJ*. 2024;386:e078341. doi:10.1136/bmj-2023-078341.
 
 *Fuentes revisadas en diciembre de 2026.*

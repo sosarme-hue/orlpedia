@@ -49,9 +49,9 @@ The criteria include **probable** (when the vestibulo-ocular reflex deficit has 
 ## How common it is
 
 - After [benign paroxysmal positional vertigo](../vertigo-posicional-paroxistico-benigno/) and [Ménière’s disease](../enfermedad-de-meniere/), it is the commonest cause of **peripheral vertigo**.
-- A classic Japanese study (Sekitani and colleagues, 1993) estimated an incidence of about **3.5 cases per 100,000 people per year**; more recent European series give higher figures, up to about **15 per 100,000**. The differences depend on how cases are defined and confirmed.
+- A classic Japanese study (Sekitani and colleagues, 1993) estimated an incidence of about **3.5 cases per 100,000 people per year**; a prospective population study in Croatia (Adamec and colleagues, 2015), with confirmation by vestibular testing, found **11.7 to 15.5 per 100,000** depending on the year. The differences depend on how cases are defined and confirmed.
 - It mainly affects **adults aged 30 to 60**, with no clear difference between the sexes; it is rare in children.
-- **Recurrence in the same or the other ear** is uncommon (around 2-11% depending on the series).
+- **Recurrence in the same or the other ear** is uncommon (around 2% in the long-term series of Strupp and colleagues and up to 11% in others, depending on how recurrence is defined).
 - In **Spain** and the **UK** there are no specific population registers. Emergency departments see people with acute vestibular syndrome every day: dizziness and vertigo account for about 2-4% of emergency department visits in the USA, according to the GRACE-3 guideline (2023).
 
 ## Causes and risk factors
@@ -121,7 +121,7 @@ Gait (including the **degree of ataxia**), Romberg's test, cranial nerves, dysme
 
 ### Steroids
 
-The trial by **Strupp and colleagues** (*N Engl J Med*, 2004; 141 patients) showed that oral **methylprednisolone** started within the first few days improved recovery of vestibular function measured by caloric testing at 12 months, whereas the antiviral **valaciclovir** brought no benefit alone or in combination. However, subsequent systematic reviews disagree: some confirm better caloric recovery, but a Cochrane review (Fishman and colleagues, 2011) and a 2021 meta-analysis in *Otolaryngology–Head and Neck Surgery* found insufficient evidence of improvement in **symptoms** or clinical recovery. For this reason [systemic corticosteroids](../../farmacos/corticoides-sistemicos-en-orl/) are regarded as an option to be weighed individually, preferably within the first three days and in people without contraindications, rather than a mandatory treatment. Antivirals are not indicated.
+The trial by **Strupp and colleagues** (*N Engl J Med*, 2004; 141 patients) showed that oral **methylprednisolone** started within the first few days improved recovery of vestibular function measured by caloric testing at 12 months, whereas the antiviral **valaciclovir** brought no benefit alone or in combination. However, subsequent systematic reviews disagree: some confirm better caloric recovery, but a Cochrane review (Fishman and colleagues, 2011) and a 2021 meta-analysis (Leong and colleagues, *Otolaryngology–Head and Neck Surgery*; 8 studies) found insufficient evidence of improvement in **symptoms** or clinical recovery. For this reason [systemic corticosteroids](../../farmacos/corticoides-sistemicos-en-orl/) are regarded as an option to be weighed individually, preferably within the first three days and in people without contraindications, rather than a mandatory treatment. Antivirals are not indicated.
 
 ### Vestibular rehabilitation
 
@@ -186,10 +186,11 @@ There are no specific measures to prevent vestibular neuritis. The risk of **lon
 3. Strupp M, Zingler VC, Arbusow V, et al. Methylprednisolone, valacyclovir, or the combination for vestibular neuritis. *N Engl J Med.* 2004;351(4):354-361.
 4. Kattah JC, Talkad AV, Wang DZ, et al. HINTS to diagnose stroke in the acute vestibular syndrome: three-step bedside oculomotor examination more sensitive than early MRI diffusion-weighted imaging. *Stroke.* 2009;40(11):3504-3510.
 5. Fishman JM, Burgess C, Waddell A. Corticosteroids for the treatment of idiopathic acute vestibular dysfunction (vestibular neuritis). *Cochrane Database Syst Rev.* 2011;(5):CD008607.
-6. Systematic review and meta-analysis: effectiveness of corticosteroids in treating adults with acute vestibular neuritis. *Otolaryngol Head Neck Surg.* 2021.
+6. Leong KJ, Lau T, Stewart V, Canetti EFD. Systematic review and meta-analysis: effectiveness of corticosteroids in treating adults with acute vestibular neuritis. *Otolaryngol Head Neck Surg.* 2021;165(2):255-266.
 7. McDonnell MN, Hillier SL. Vestibular rehabilitation for unilateral peripheral vestibular dysfunction. *Cochrane Database Syst Rev.* 2015;(1):CD005397.
 8. Hall CD, Herdman SJ, Whitney SL, et al. Vestibular rehabilitation for peripheral vestibular hypofunction: an updated clinical practice guideline from the Academy of Neurologic Physical Therapy of the APTA. *J Neurol Phys Ther.* 2022;46(2):118-177.
 9. Sekitani T, Imate Y, Noguchi T, Inokuma T. Vestibular neuronitis: epidemiological survey by questionnaire in Japan. *Acta Otolaryngol Suppl.* 1993;503:9-12.
 10. Tarnutzer AA, Berkowitz AL, Robinson KA, et al. Does my dizzy patient have a stroke? A systematic review of bedside diagnosis in acute vestibular syndrome. *CMAJ.* 2011;183(9):E571-E592.
 11. Strupp M, Brandt T. Vestibular neuritis. *Semin Neurol.* 2009;29(5):509-519.
 12. Flint PW, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Elsevier; 2021.
+13. Adamec I, Krbot Skorić M, Handžić J, Habek M. Incidence, seasonality and comorbidity in vestibular neuritis. *Neurol Sci.* 2015;36(1):91-95. doi:10.1007/s10072-014-1912-4

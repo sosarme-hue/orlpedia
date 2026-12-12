@@ -136,7 +136,7 @@ No se conoce ninguna forma de prevenir el PFAPA. Sí se pueden prevenir sus **co
 
 ## Seguimiento y pronóstico
 
-El PFAPA es **benigno**: no deja secuelas, no afecta al crecimiento ni al desarrollo y no se asocia a otras enfermedades graves. Los episodios suelen **espaciarse y hacerse más leves** con los años y desaparecen en la mayoría de los niños tras **4-8 años** de evolución, a menudo antes de la adolescencia. En una minoría persisten episodios en la adolescencia o la edad adulta, generalmente más leves. Si con el tiempo el patrón cambia (episodios irregulares, nuevos síntomas, analítica alterada entre crisis), hay que replantear el diagnóstico.
+El PFAPA es **benigno**: no deja secuelas, no afecta al crecimiento ni al desarrollo y no se asocia a otras enfermedades graves. Los episodios suelen **espaciarse y hacerse más leves** con los años y desaparecen en la mayoría de los niños **hacia la adolescencia** (Vanoni y colaboradores, 2016; revisión de Michailou y Perdikogianni, 2025). En una minoría persisten episodios en la adolescencia o la edad adulta, generalmente más leves. Si con el tiempo el patrón cambia (episodios irregulares, nuevos síntomas, analítica alterada entre crisis), hay que replantear el diagnóstico.
 
 ## Mitos y realidades
 
@@ -169,5 +169,6 @@ El PFAPA es **benigno**: no deja secuelas, no afecta al crecimiento ni al desarr
 10. Butbul Aviel Y, Tatour S, Gershoni Baruch R, Brik R. Colchicine as a therapeutic option in periodic fever, aphthous stomatitis, pharyngitis, cervical adenitis (PFAPA) syndrome. *Semin Arthritis Rheum*. 2016;45(4):471-4.
 11. Mitchell RB, Archer SM, Ishman SL, et al. Clinical practice guideline: tonsillectomy in children (update). *Otolaryngol Head Neck Surg*. 2019;160(1 Suppl):S1-S42.
 12. Vanoni F, Theodoropoulou K, Hofer M. PFAPA syndrome: a review on treatment and outcome. *Pediatr Rheumatol Online J*. 2016;14(1):38.
+13. Michailou M, Perdikogianni C. Periodic fever, aphthous stomatitis, pharyngitis and adenitis syndrome: an update. *Children (Basel)*. 2025;12(4):446. doi:10.3390/children12040446.
 
 *Fuentes revisadas en diciembre de 2026.*

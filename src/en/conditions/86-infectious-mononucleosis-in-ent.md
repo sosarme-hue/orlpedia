@@ -31,7 +31,7 @@ For ENT surgeons and GPs, glandular fever matters because it **is mistaken for b
 - **EBV seroprevalence** exceeds 90% in adults worldwide (Dunmire and colleagues, *Journal of Clinical Virology*, 2018).
 - In low-income countries almost all children are infected in the first years of life, with mild or no symptoms, and typical glandular fever is rare.
 - In high-income countries such as Spain or the UK, a substantial part of the population reaches adolescence uninfected; when primary infection occurs between **15 and 24 years**, between a quarter and more than half of cases develop the full clinical picture.
-- It is a common cause of prolonged absence from school and university; about **1 in 10 people** still has significant fatigue at 6 months (Dubbo cohort study, Hickie and colleagues, *BMJ*, 2006).
+- It is a common cause of prolonged absence from school and university; in an Australian cohort study after glandular fever, Q fever or Ross River virus, about **1 in 10 people** (12%) still had disabling fatigue at 6 months (Hickie and colleagues, *BMJ*, 2006).
 - Neither Spain nor the UK has national registers of glandular fever incidence, because it is not a notifiable disease.
 
 ## Causes and risk factors
@@ -115,7 +115,7 @@ There is no treatment that clearly shortens the infection. Treatment is **suppor
 - **Avoid alcohol** while liver tests are raised.
 - **Antivirals** (aciclovir, valaciclovir): reduce viral shedding in saliva but do not meaningfully improve symptoms; not recommended routinely.
 - **Systemic corticosteroids**: the Cochrane review (Rezk and colleagues, 2015) found insufficient evidence to use them for symptom control in uncomplicated cases. They are kept for **impending airway obstruction**, severe haemolytic anaemia or thrombocytopenia and some neurological complications. See [systemic corticosteroids in ENT](../../farmacos/corticoides-sistemicos-en-orl/).
-- **Antibiotics**: only if there is proven or highly likely bacterial infection (for example, a positive strep test with a compatible picture, or an abscess). **Amoxicillin and ampicillin** are avoided because of the rash: in older series it appeared in almost every patient; in more recent studies, such as Chovel-Sella and colleagues (*Pediatrics*, 2013) in children, in about a third, little more than without antibiotics. This rash is **not** a true penicillin allergy, but a clinician should assess it before labelling it. See [antibiotics in ENT infections](../../farmacos/antibioticos-en-las-infecciones-orl/).
+- **Antibiotics**: only if there is proven or highly likely bacterial infection (for example, a positive strep test with a compatible picture, or an abscess). **Amoxicillin and ampicillin** are avoided because of the rash: in older series it appeared in almost every patient; in more recent studies, such as Chovel-Sella and colleagues (*Pediatrics*, 2013) in children, far less often than in the older series (recent reviews put it at between 15% and 33%). This rash is **not** a true penicillin allergy, but a clinician should assess it before labelling it. See [antibiotics in ENT infections](../../farmacos/antibioticos-en-las-infecciones-orl/).
 - **Airway management in hospital**: steroids, a nasopharyngeal airway and, exceptionally, intubation or tracheostomy. **Acute tonsillectomy** is kept for highly selected cases of severe obstruction not responding to treatment or with an associated abscess.
 
 ### Sport and the spleen
@@ -174,11 +174,11 @@ Most people improve within **2-4 weeks**: fever and sore throat settle first, th
 
 1. Ebell MH, et al. Does this patient have infectious mononucleosis? The Rational Clinical Examination systematic review. *JAMA*. 2016;315:1502-9.
 2. Dunmire SK, Verghese PS, Balfour HH Jr. Primary Epstein-Barr virus infection. *J Clin Virol*. 2018;102:84-92.
-3. Sylvester JE, Buchanan BK, Silva TW. Infectious mononucleosis: rapid evidence review. *Am Fam Physician*. 2023;107(1):71-8.
-4. Damania B, Kenney SC, Raab-Traub N. Epstein-Barr virus: biology and clinical disease. *Cell*. 2022;185:3652-70.
+3. Sylvester JE, Buchanan BK, Silva TW. Infectious mononucleosis: rapid evidence review. *Am Fam Physician*. 2023;107(1):71-78.
+4. Damania B, Kenney SC, Raab-Traub N. Epstein-Barr virus: biology and clinical disease. *Cell*. 2022;185(20):3652-3670. doi:10.1016/j.cell.2022.08.026
 5. Rezk E, et al. Steroids for symptom control in infectious mononucleosis. *Cochrane Database Syst Rev*. 2015;(11):CD004402.
 6. Bjornevik K, et al. Longitudinal analysis reveals high prevalence of Epstein-Barr virus associated with multiple sclerosis. *Science*. 2022;375:296-301.
-7. Chovel-Sella A, et al. Incidence of rash after amoxicillin treatment in children with infectious mononucleosis. *Pediatrics*. 2013;131:e1424-7.
+7. Chovel-Sella A, et al. Incidence of rash after amoxicillin treatment in children with infectious mononucleosis. *Pediatrics*. 2013;131(5):e1424-e1427.
 8. Becker JA, Smith JA. Return to play after infectious mononucleosis. *Sports Health*. 2014;6:232-8.
 9. Hickie I, et al. Post-infective and chronic fatigue syndromes precipitated by viral and non-viral pathogens: prospective cohort study. *BMJ*. 2006;333:575.
 10. Womack J, Jimenez M. Common questions about infectious mononucleosis. *Am Fam Physician*. 2015;91:372-6.

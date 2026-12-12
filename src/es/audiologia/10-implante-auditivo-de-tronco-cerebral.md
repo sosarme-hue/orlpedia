@@ -12,7 +12,7 @@ rel: audiologia/implante-coclear-en-adultos, audiologia/implante-coclear-en-nino
 
 - **Qué es:** Una prótesis auditiva que **salta el oído interno y el nervio auditivo** y estimula eléctricamente el **núcleo coclear**, la primera estación de la vía auditiva en el tronco del encéfalo. Tiene una parte externa igual a la de un implante coclear y una lámina de electrodos que el neurocirujano y el otólogo colocan sobre el tronco cerebral.
 - **Por qué importa:** Es la única forma de dar sensación auditiva a personas sordas cuyo **nervio coclear no existe o no funciona**: sobre todo personas con **schwannomatosis relacionada con NF2** (antes llamada neurofibromatosis tipo 2) y niños con **ausencia del nervio coclear o malformaciones graves** del oído interno. Sus resultados son más modestos y variables que los del implante coclear.
-- **Qué recomiendan las guías:** Reservarlo para casos en los que el implante coclear no es posible o ha fracasado, y realizarlo solo en **centros con experiencia** en cirugía de la base del cráneo, con evaluación por un equipo multidisciplinar (consenso internacional de Sennaroglu y colaboradores, 2011). En la NF2, valorar antes si el nervio puede conservarse para un implante coclear.
+- **Qué recomiendan las guías:** Reservarlo para casos en los que el implante coclear no es posible o ha fracasado, y realizarlo solo en **centros con experiencia** en cirugía de la base del cráneo, con evaluación por un equipo multidisciplinar (consenso internacional de Sennaroglu y colaboradores, 2011, actualizado para niños con malformaciones del oído interno en 2024). En la NF2, valorar antes si el nervio puede conservarse para un implante coclear.
 - **Cuándo consultar:** Si tienes NF2 y tu audición empeora, antes de cualquier cirugía de los tumores; si un niño sordo tiene ausencia del nervio coclear o una malformación grave en la resonancia; si un implante coclear no ha dado resultado por problemas del nervio.
 
 ## Qué es y cómo funciona
@@ -134,5 +134,6 @@ El ABI es un procedimiento **poco frecuente** que solo se realiza en un número 
 9. National Institute for Health and Care Excellence. [Hearing loss in adults: assessment and management (NG98)](https://www.nice.org.uk/guidance/ng98). 2018.
 10. National Institute on Deafness and Other Communication Disorders. [Cochlear implants](https://www.nidcd.nih.gov/health/cochlear-implants). NIH; consultado en diciembre de 2026.
 11. Organización Mundial de la Salud. [World report on hearing](https://www.who.int/publications/i/item/9789240020481). Ginebra: OMS; 2021.
+12. Sennaroglu L, Lenarz T, Roland JT Jr, et al. Current status of pediatric auditory brainstem implantation in inner ear malformations; consensus statement of the Third International Pediatric ABI Meeting. *Cochlear Implants Int*. 2024;25(4):316-33.
 
 *Fuentes revisadas en diciembre de 2026.*

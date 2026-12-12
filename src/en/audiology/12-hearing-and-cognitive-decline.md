@@ -68,7 +68,7 @@ The most cautious reading is that **treating hearing loss is no guarantee agains
 ## How common it is
 
 - According to the **Global Burden of Disease** study (*Lancet*, 2021), about **1.57 billion people** worldwide had some degree of hearing loss in 2019; the WHO expects this to reach 2.5 billion by 2050.
-- Hearing loss affects roughly **a third of people over 65** (WHO, 2021), and most of them do not use hearing aids (see [hearing loss worldwide](../../oido-nariz-y-garganta/la-perdida-auditiva-en-el-mundo/)).
+- According to the WHO, **more than 25% of people over 60** have disabling hearing loss (World Report on Hearing, 2021), and most of them do not use hearing aids (see [hearing loss worldwide](../../oido-nariz-y-garganta/la-perdida-auditiva-en-el-mundo/)).
 - Dementia affects tens of millions of people worldwide, and the *Lancet* Commission stresses that a meaningful proportion could be delayed or prevented by acting on risk factors throughout life.
 
 ## What to do: practical advice

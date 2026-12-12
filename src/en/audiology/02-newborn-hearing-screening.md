@@ -21,7 +21,7 @@ A baby's inner ear is fully formed at birth, and the first months of life are a 
 
 Testing **only** babies with risk factors picks up barely half of cases: many children with [congenital hearing loss](../../enfermedades/hipoacusia-congenita/) have no risk factor at all. That is why Spanish and international recommendations call for **universal screening**, offered to every newborn.
 
-In Spain, the Interterritorial Council of the National Health System approved the early detection programme for hearing loss in newborns in **2003**, and it is part of the common portfolio of services. All regions run it, and coverage generally exceeds 95% of births. **CODEPEH** (the Spanish Commission for the Early Detection of Hearing Loss, which brings together ENT surgeons, paediatricians, audiologists and families through FIAPAS) publishes regular recommendations; its **2020** recommendations (published in *Acta Otorrinolaringológica Española* in 2021) updated the programme with a decade of learning, including congenital cytomegalovirus and genetics. In the UK, the NHS Newborn Hearing Screening Programme has run nationally since the mid-2000s.
+In Spain, the Interterritorial Council of the National Health System approved the early detection programme for hearing loss in newborns in **2003**, and it is part of the common portfolio of services. It has been in place in every region since 2010 and is offered to all newborns, usually before discharge from the maternity unit; in 2023-2024 the Ministry of Health approved a document of requirements and recommendations to standardise the programme and its evaluation. **CODEPEH** (the Spanish Commission for the Early Detection of Hearing Loss, which brings together ENT surgeons, paediatricians, audiologists and families through FIAPAS) publishes regular recommendations; its **2020** recommendations (published in *Acta Otorrinolaringológica Española* in 2021) updated the programme with a decade of learning, including congenital cytomegalovirus and genetics. In the UK, the NHS Newborn Hearing Screening Programme has run nationally since the mid-2000s.
 
 ## How the test is done
 
@@ -40,7 +40,7 @@ In practice, the test is done on the maternity ward before discharge (or in the 
 - **Babies in neonatal care** for more than 5 days or with risk factors: always **AABR**, because of the higher risk of auditory neuropathy (JCIH 2019, CODEPEH).
 - **No clear response after the second attempt**: referral to the **paediatric diagnostic audiology** service, ideally before 3 months.
 
-In the NHS programme in England, well babies first have an automated OAE test; if there is no clear response, it is repeated and then followed by AABR. Babies in intensive care have both tests.
+In the NHS programme in England, well babies first have an automated OAE test; if there is no clear response, it is repeated and then followed by AABR. Babies who have spent more than 48 hours in neonatal intensive or special care have both tests.
 
 ## The 1-3-6 timetable
 
@@ -112,16 +112,16 @@ If permanent hearing loss is confirmed:
 
 ## Sources
 
-1. Núñez-Batalla F, et al. New-born hearing screening programmes in 2020: CODEPEH recommendations. *Acta Otorrinolaringol Esp (Engl Ed)*. 2021;72:312-23.
-2. CODEPEH. Progressive, late-onset or acquired childhood hearing loss: CODEPEH 2023 recommendations. *Revista Española de Discapacidad*. 2023.
+1. Núñez-Batalla F, et al. New-born hearing screening programmes in 2020: CODEPEH recommendations. *Acta Otorrinolaringol Esp (Engl Ed)*. 2021;72(5):312-23. doi:10.1016/j.otoeng.2020.06.009.
+2. Núñez Batalla F, Jáudenes Casaubón C, Sequí Canet JM, Vivanco Allende A, Zubicaray Ugarteche J. Postnatal deafness. Progressive, late-onset or acquired childhood hearing loss: CODEPEH 2023 recommendations [in Spanish]. *Revista Española de Discapacidad*. 2024;12(1):197-211. doi:10.5569/2340-5104.12.01.10.
 3. Joint Committee on Infant Hearing. Year 2019 position statement: principles and guidelines for early hearing detection and intervention programs. *J Early Hear Detect Interv*. 2019;4(2):1-44.
-4. Spanish Ministry of Health. Early detection programme for hearing loss in newborns. Agreement of the Interterritorial Council of the National Health System. Madrid; 2003.
+4. Spanish Ministry of Health. [Requirements and recommendations for the newborn hearing screening programme](https://sanidad.gob.es/areas/promocionPrevencion/cribado/cribadoNeonatal/hipoacusia/docs/Requisitos_RecomendacionesProgramaCribadoHipoacusia.pdf) [in Spanish]. Approved by the Population Screening Committee (October 2023) and the Public Health Commission (January 2024). Madrid; 2024.
 5. World Health Organization. [World report on hearing](https://www.who.int/publications/i/item/9789240020481). Geneva: WHO; 2021.
 6. Yoshinaga-Itano C, et al. Language of early- and later-identified children with hearing loss. *Pediatrics*. 1998;102:1161-71.
 7. Ching TYC, et al. Age at intervention for permanent hearing loss and 5-year language outcomes. *Pediatrics*. 2017;140:e20164274.
 8. NHS England. [NHS newborn hearing screening programme: operational guidance](https://www.gov.uk/government/collections/newborn-hearing-screening-programme-nhsp-operational-guidance).
-9. Rawlinson WD, et al. Congenital cytomegalovirus infection in pregnancy and the neonate: consensus recommendations for prevention, diagnosis, and therapy. *Lancet Infect Dis*. 2017;17:e177-88.
-10. Lv J, et al. AAV1-hOTOF gene therapy for autosomal recessive deafness 9: a single-arm trial. *Lancet*. 2024;403:2317-25.
+9. Rawlinson WD, et al. Congenital cytomegalovirus infection in pregnancy and the neonate: consensus recommendations for prevention, diagnosis, and therapy. *Lancet Infect Dis*. 2017;17(6):e177-88. doi:10.1016/S1473-3099(17)30143-3.
+10. Lv J, et al. AAV1-hOTOF gene therapy for autosomal recessive deafness 9: a single-arm trial. *Lancet*. 2024;403(10441):2317-25. doi:10.1016/S0140-6736(23)02874-X.
 11. PrevInfad (AEPap). Screening for childhood hearing loss. PrevInfad recommendations.
 
 *Sources reviewed in December 2026.*

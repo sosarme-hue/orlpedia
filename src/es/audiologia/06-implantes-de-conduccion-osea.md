@@ -73,7 +73,7 @@ Tras la cirugía, el audioprotesista o el audiólogo programa el procesador, ver
 ## Resultados
 
 - En la **hipoacusia de transmisión o mixta**, la mejora de los umbrales y de la comprensión del habla es en general **grande y estable**, con alta satisfacción, sobre todo cuando se compara con no usar nada o con audífonos que no se toleraban.
-- En el implante activo transcutáneo más reciente, una revisión sistemática con metaanálisis (Key y colaboradores, *Laryngoscope*, 2024) estimó una **ganancia funcional media de unos 35 dB** sobre la audición sin ayuda (unos 37,7 dB en la pérdida de transmisión o mixta), con una tasa de **extracción del implante en torno al 0,1 %** e **infección de la herida en torno al 2 %**, aunque los propios autores califican la evidencia de limitada y de baja calidad. Otra revisión del mismo año (Jukic y colaboradores, *Annals of Otology, Rhinology & Laryngology*, 2024) reunió 18 estudios y 336 pacientes, la mayoría con pérdida de transmisión o mixta, con resultados coherentes.
+- En el implante activo transcutáneo más reciente, una revisión sistemática con metaanálisis (Key y colaboradores, *Laryngoscope*, 2024) estimó una **ganancia funcional media de unos 35 dB** sobre la audición sin ayuda (unos 37,7 dB en la pérdida de transmisión o mixta), con una tasa de **extracción del implante en torno al 0,1 %** e **infección de la herida en torno al 2 %**, aunque los propios autores califican la evidencia de limitada y de baja calidad. Otra revisión del mismo año (Jukic y colaboradores, *Annals of Otology, Rhinology & Laryngology*, 2024) reunió 18 estudios y 336 pacientes, la mayoría con pérdida de transmisión o mixta, con una ganancia media de unos 35 dB, efectos adversos de cualquier tipo en un 20 % de los casos e infección postoperatoria en torno al 5 %.
 - Los sistemas **percutáneos** siguen ofreciendo la transmisión más eficiente, porque la piel no amortigua la vibración; los **transcutáneos pasivos** pierden señal sobre todo en agudos, y los **activos** compensan esa pérdida con el vibrador implantado.
 - En la **pérdida unilateral**, el beneficio se nota sobre todo cuando quien habla está en el lado sordo; la mejora en ruido y en localización es modesta y variable, y una parte de las personas deja de usarlo con el tiempo.
 
@@ -143,15 +143,15 @@ En España, los implantes de conducción ósea se colocan en servicios de ORL ho
 
 ## Fuentes
 
-1. Key S, et al. Systematic review and meta-analysis of a new active transcutaneous bone conduction implant. *Laryngoscope*. 2024.
-2. Jukic A, Munhall CC, Stevens SM. [Revisión sistemática de los resultados iniciales del implante de conducción ósea activo transcutáneo Osia]. *Ann Otol Rhinol Laryngol*. 2024.
+1. Key S, Mohamed N, Da Cruz M, Kong K, Hasan Z. Systematic review and meta-analysis of a new active transcutaneous bone conduction implant. *Laryngoscope*. 2024;134(4):1531-9.
+2. Jukic A, Munhall CC, Stevens SM. [Revisión sistemática de los resultados iniciales del implante de conducción ósea activo transcutáneo Osia]. *Ann Otol Rhinol Laryngol*. 2024;133(11):956-66. doi:10.1177/00034894241283269
 3. Ellsperman SE, Nairn EM, Stucken EZ. Review of bone conduction hearing devices. *Audiol Res*. 2021;11(2):207-19.
 4. Kiringoda R, Lustig LR. A meta-analysis of the complications associated with osseointegrated hearing aids. *Otol Neurotol*. 2013;34(5):790-4.
 5. Sprinzl GM, Wolf-Magele A. The Bonebridge bone conduction hearing implant: indication criteria, surgery and a systematic review of the literature. *Clin Otolaryngol*. 2016;41(2):131-43.
 6. Reinfeldt S, Håkansson B, Taghavi H, Eeg-Olofsson M. New developments in bone-conduction hearing implants: a review. *Med Devices (Auckl)*. 2015;8:79-93.
 7. Tjellström A, Håkansson B, Granström G. Bone-anchored hearing aids: current status in adults and children. *Otolaryngol Clin North Am*. 2001;34(2):337-64.
 8. Holgers KM, Tjellström A, Bjursten LM, Erlandsson BE. Soft tissue reactions around percutaneous implants: a clinical study of soft tissue conditions around skin-penetrating titanium implants for bone-anchored hearing aids. *Am J Otol*. 1988;9(1):56-9.
-9. NHS England. Clinical commissioning policy: bone conducting hearing implants (BCHIs) for hearing loss (all ages). 2016.
+9. NHS England. [Clinical commissioning policy: bone conducting hearing implants (BCHIs) for hearing loss (all ages)](https://www.england.nhs.uk/wp-content/uploads/2018/07/BCHI.pdf). Referencia 16041/P. Julio de 2016.
 10. National Institute for Health and Care Excellence. [Hearing loss in adults: assessment and management (NG98)](https://www.nice.org.uk/guidance/ng98). 2018.
 11. Organización Mundial de la Salud. [World report on hearing](https://www.who.int/publications/i/item/9789240020481). Ginebra: OMS; 2021.
 12. Flint PW, et al., eds. *Cummings Otolaryngology–Head and Neck Surgery*. 7.ª ed. Filadelfia: Elsevier; 2021.

@@ -101,7 +101,7 @@ Los criterios advierten de que la migraña vestibular probable es una categoría
 
 ## Tratamiento
 
-El tratamiento se apoya sobre todo en la experiencia con la migraña, porque los ensayos específicos son pocos y pequeños. La revisión **Cochrane de 2023** sobre prevención farmacológica (Webster y colaboradores) concluyó que la **evidencia es muy incierta** para todos los fármacos evaluados y que se necesitan ensayos de calidad. Esto no significa que no funcionen, sino que la decisión debe individualizarse y revisarse.
+El tratamiento se apoya sobre todo en la experiencia con la migraña, porque los ensayos específicos son pocos y pequeños. La revisión **Cochrane de 2023** sobre prevención farmacológica (Webster y colaboradores) solo encontró ensayos de **betabloqueantes** y **antagonistas del calcio**, con evidencia de **certeza baja o muy baja**, y concluyó que se necesitan ensayos de calidad. Esto no significa que no funcionen, sino que la decisión debe individualizarse y revisarse.
 
 ### Medidas generales
 

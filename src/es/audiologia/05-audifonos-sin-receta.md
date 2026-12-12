@@ -60,8 +60,8 @@ Detrás estaba además una preocupación de salud pública: la pérdida auditiva
 
 | Estudio | Diseño y población | Resultado principal |
 |---|---|---|
-| **Humes y colaboradores** (*Am J Audiol*, 2017) | Ensayo aleatorizado, doble ciego y con placebo; unos 150 mayores con pérdida leve-moderada; adaptación por audiólogo frente a un modelo tipo «venta libre» y frente a placebo | El modelo de venta libre dio beneficios cercanos a los de la adaptación profesional, aunque algo menores, y más personas del grupo de venta libre decidieron no quedarse el audífono |
-| **Sabin y colaboradores** (*Trends Hear*, 2020) | Ensayo con un audífono autoajustable frente al mismo aparato ajustado por un audiólogo | Beneficio comparable en cuestionarios y en habla en ruido; muchos usuarios preferían su propio ajuste |
+| **Humes y colaboradores** (*Am J Audiol*, 2017) | Ensayo aleatorizado, doble ciego y con placebo; unos 160 adultos de 55 a 79 años con pérdida leve-moderada; adaptación por audiólogo frente a un modelo tipo «venta libre» y frente a placebo | El modelo de venta libre dio beneficios cercanos a los de la adaptación profesional, aunque algo menores, y menos personas del grupo de venta libre decidieron comprar el audífono al final (55 % frente a 81 %) |
+| **Sabin y colaboradores** (*Trends Hear*, 2020) | Ensayo con un audífono autoajustable frente al mismo aparato ajustado por un audiólogo | Ganancia elegida por los usuarios muy cercana a la del audiólogo, sin diferencias en beneficio ni satisfacción; el grupo de autoajuste valoró algo mejor la calidad del sonido |
 | **De Sousa y colaboradores** (*JAMA Otolaryngol Head Neck Surg*, 2023) | Ensayo aleatorizado de 64 adultos con pérdida leve-moderada | A las 6 semanas, beneficio autopercibido y reconocimiento de habla en ruido equivalentes entre autoajuste y adaptación por audiólogo |
 | Revisión Cochrane (Ferguson, 2017) | Audífonos frente a nada en pérdida leve-moderada | Los audífonos mejoran la escucha y la calidad de vida relacionada con la audición |
 
@@ -156,9 +156,9 @@ El médico o la enfermera de familia es a menudo la primera persona a quien se p
 1. Food and Drug Administration. Medical devices; ear, nose, and throat devices; establishing over-the-counter hearing aids. Final rule. *Federal Register*. 2022;87(158):50698-762.
 2. Food and Drug Administration. [OTC hearing aids: what you should know](https://www.fda.gov/medical-devices/hearing-aids/otc-hearing-aids-what-you-should-know). FDA; consultado en diciembre de 2026.
 3. Organización Mundial de la Salud. [World report on hearing](https://www.who.int/publications/i/item/9789240020481). Ginebra: OMS; 2021.
-4. De Sousa KC, Manchaiah V, Moore DR, Graham MA, Swanepoel DW. Effectiveness of an over-the-counter self-fitting hearing aid compared with an audiologist-fitted hearing aid: a randomized clinical trial. *JAMA Otolaryngol Head Neck Surg*. 2023;149(6):522-30.
-5. Humes LE, Rogers SE, Quigley TM, Main AK, Kinney DL, Herring C. The effects of service-delivery model and purchase price on hearing-aid outcomes in older adults: a randomized double-blind placebo-controlled clinical trial. *Am J Audiol*. 2017;26(1):53-79.
-6. Sabin AT, Van Tasell DJ, Rabinowitz B, Dhar S. Validation of a self-fitting method for over-the-counter hearing aids. *Trends Hear*. 2020;24:2331216519900589.
+4. De Sousa KC, Manchaiah V, Moore DR, Graham MA, Swanepoel DW. Effectiveness of an over-the-counter self-fitting hearing aid compared with an audiologist-fitted hearing aid: a randomized clinical trial. *JAMA Otolaryngol Head Neck Surg*. 2023;149(6):522-30. doi:10.1001/jamaoto.2023.0376
+5. Humes LE, Rogers SE, Quigley TM, Main AK, Kinney DL, Herring C. The effects of service-delivery model and purchase price on hearing-aid outcomes in older adults: a randomized double-blind placebo-controlled clinical trial. *Am J Audiol*. 2017;26(1):53-79. doi:10.1044/2017_AJA-16-0111
+6. Sabin AT, Van Tasell DJ, Rabinowitz B, Dhar S. Validation of a self-fitting method for over-the-counter hearing aids. *Trends Hear*. 2020;24:2331216519900589. doi:10.1177/2331216519900589
 7. Ferguson MA, Kitterick PT, Chong LY, Edmondson-Jones M, Barker F, Hoare DJ. Hearing aids for mild to moderate hearing loss in adults. *Cochrane Database Syst Rev*. 2017;9:CD012023.
 8. Lin FR, et al. Hearing intervention versus health education control to reduce cognitive decline in older adults with hearing loss in the USA (ACHIEVE): a multicentre, randomised controlled trial. *Lancet*. 2023;402:786-97.
 9. Livingston G, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. *Lancet*. 2024;404:572-628.

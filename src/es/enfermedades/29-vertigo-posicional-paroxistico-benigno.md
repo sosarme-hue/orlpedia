@@ -37,7 +37,7 @@ El canal afectado con más frecuencia es el **posterior** (alrededor del 80-90 %
 - **Es la causa más frecuente de vértigo** en las consultas de atención primaria, urgencias, otorrinolaringología y neurología.
 - En el estudio poblacional de **von Brevern y colaboradores** (*Journal of Neurology, Neurosurgery & Psychiatry*, 2007), basado en entrevistas a adultos alemanes con confirmación clínica, la **prevalencia a lo largo de la vida fue del 2,4 %**, la **prevalencia en un año del 1,6 %** y la incidencia anual de alrededor del 0,6 %. Fue unas **dos veces más frecuente en mujeres** y siete veces más frecuente en mayores de 60 años que en menores de 40.
 - En las **personas mayores** está infradiagnosticado: en una clínica geriátrica estadounidense (Oghalai y colaboradores, 2000) cerca de **uno de cada diez** pacientes tenía un VPPB no conocido, asociado a más caídas y a peor funcionamiento diario.
-- **Recidiva** a menudo: las series de seguimiento describen recidivas en torno al **15 % anual** y en hasta la **mitad** de los pacientes a lo largo de varios años, más en mujeres, personas mayores, tras un traumatismo y en quienes tienen osteoporosis o déficit de vitamina D.
+- **Recidiva** a menudo: en la serie de Nunez y colaboradores (2000) la estimación fue de un **15 % anual**, con recidiva en la **mitad** de los pacientes a los 40 meses, y la revisión Cochrane de 2014 recoge recidivas en torno a un **tercio** (36 %) tras el tratamiento; otras series las describen más en mujeres, personas mayores, tras un traumatismo y en quienes tienen osteoporosis o déficit de vitamina D.
 - En **España** y en el **Reino Unido** no hay estudios poblacionales recientes comparables, pero las guías y las series hospitalarias coinciden en que el VPPB supone una parte muy importante de las consultas por [mareo y vértigo](../../sintomas/mareo-y-vertigo/).
 
 ## Causas y factores de riesgo
@@ -46,8 +46,8 @@ El canal afectado con más frecuencia es el **posterior** (alrededor del 80-90 %
 - **Traumatismo craneal**, incluso leve: es la causa secundaria identificable más frecuente; a menudo afecta a los dos oídos o a varios canales.
 - **Otras enfermedades del oído interno**: [neuritis vestibular](../neuritis-vestibular/) (el VPPB del canal posterior aparece en una parte de los pacientes en las semanas o meses siguientes), [enfermedad de Ménière](../enfermedad-de-meniere/), [hipoacusia súbita](../hipoacusia-subita/) y [migraña vestibular](../migrana-vestibular/).
 - **Reposo prolongado en cama**, cirugía (incluida la cirugía dental u ORL con la cabeza en extensión) y posturas mantenidas.
-- **Osteoporosis, osteopenia y déficit de vitamina D**: se asocian a más VPPB y a más recidivas. En un ensayo clínico coreano (Jeong y colaboradores, *Neurology*, 2020), dar vitamina D y calcio a personas con niveles bajos redujo las recidivas en alrededor de una cuarta parte.
-- **Edad y sexo femenino**, y factores vasculares (hipertensión, diabetes), señalados en revisiones recientes sobre comorbilidades (Alolayet y Murdin, *Frontiers in Neurology*, 2025).
+- **Osteoporosis, osteopenia y déficit de vitamina D**: se asocian a más VPPB y a más recidivas. En un ensayo clínico coreano (Jeong y colaboradores, *Neurology*, 2020), dar vitamina D y calcio a personas con niveles bajos redujo la tasa anual de recidivas en alrededor de una cuarta parte (razón de tasas 0,76; 1.050 pacientes).
+- **Edad y sexo femenino**, factores clásicos, y comorbilidades vasculares y metabólicas (hipertensión, diabetes, hiperlipidemia, hipotiroidismo) y la migraña, que una revisión sistemática de 50 estudios (Alolayet y Murdin, *Frontiers in Neurology*, 2025) relaciona con la aparición del VPPB y con que falle la primera maniobra; el traumatismo craneal fue el factor más citado y el de peor respuesta.
 
 ## Síntomas
 
@@ -106,7 +106,7 @@ Las [maniobras de reposicionamiento de partículas](../../tratamientos/maniobras
 | **Gufoni** | Canal lateral, geotrópico o apogeotrópico | Rápida y bien tolerada |
 | **Yacovino** y otras | Canal anterior | Evidencia más limitada |
 
-**Eficacia**: la revisión Cochrane de Hilton y Pinder (2014) mostró que la maniobra de Epley resuelve el vértigo con una probabilidad varias veces mayor que una maniobra simulada (odds ratio de alrededor de 4,4 para la resolución completa), y la guía de la AAO-HNS de 2017 recoge que la mayoría de los pacientes se curan con una a tres maniobras. La revisión de la Bárány y la guía estadounidense consideran que la eficacia de Epley y Semont es similar en el canal posterior. Sin tratamiento, muchos VPPB también se resuelven solos en semanas o meses, pero tras más días de vértigo y riesgo de caídas.
+**Eficacia**: la revisión Cochrane de Hilton y Pinder (2014) mostró que la maniobra de Epley resuelve el vértigo con una probabilidad varias veces mayor que una maniobra simulada (odds ratio de 4,4 para la resolución completa: del 21 % al 56 % aproximadamente; 5 ensayos, 273 pacientes), y la guía de la AAO-HNS de 2017 recoge que la mayoría de los pacientes se curan con una a tres maniobras. La revisión de la Bárány y la guía estadounidense consideran que la eficacia de Epley y Semont es similar en el canal posterior. Sin tratamiento, muchos VPPB también se resuelven solos en semanas o meses, pero tras más días de vértigo y riesgo de caídas.
 
 Tras la maniobra, la guía de la AAO-HNS **no recomienda restricciones posturales** (dormir sentado, collarín): no aportan beneficio claro. Algunas personas notan inestabilidad durante unos días.
 
@@ -170,10 +170,11 @@ El pronóstico es **excelente**: la mayoría de los pacientes quedan sin vértig
 3. von Brevern M, Radtke A, Lezius F, et al. Epidemiology of benign paroxysmal positional vertigo: a population based study. *J Neurol Neurosurg Psychiatry.* 2007;78(7):710-715.
 4. Hilton MP, Pinder DK. The Epley (canalith repositioning) manoeuvre for benign paroxysmal positional vertigo. *Cochrane Database Syst Rev.* 2014;(12):CD003162.
 5. Edlow JA, Carpenter C, Akhter M, et al. Guidelines for reasonable and appropriate care in the emergency department 3 (GRACE-3): Acute dizziness and vertigo in the emergency department. *Acad Emerg Med.* 2023;30(5):442-486.
-6. Alolayet R, Murdin L. Revisión sistemática (2019-2024) sobre las comorbilidades del VPPB y su influencia en el éxito de las maniobras de reposicionamiento. *Front Neurol.* 2025.
-7. Jeong SH, Kim JS, Kim HJ, et al. Prevention of benign paroxysmal positional vertigo with vitamin D supplementation: a randomized trial. *Neurology.* 2020.
+6. Alolayet H, Murdin L. Benign paroxysmal positional vertigo: a systematic review of the effects of comorbidities. *Front Neurol.* 2025;16:1595693. doi:10.3389/fneur.2025.1595693
+7. Jeong SH, Kim JS, Kim HJ, et al. Prevention of benign paroxysmal positional vertigo with vitamin D supplementation: a randomized trial. *Neurology.* 2020;95(9):e1117-e1125.
 8. Oghalai JS, Manolidis S, Barth JL, et al. Unrecognized benign paroxysmal positional vertigo in elderly patients. *Otolaryngol Head Neck Surg.* 2000;122(5):630-634.
 9. Epley JM. The canalith repositioning procedure: for treatment of benign paroxysmal positional vertigo. *Otolaryngol Head Neck Surg.* 1992;107(3):399-404.
 10. Hall CD, Herdman SJ, Whitney SL, et al. Vestibular rehabilitation for peripheral vestibular hypofunction: an updated clinical practice guideline from the Academy of Neurologic Physical Therapy of the APTA. *J Neurol Phys Ther.* 2022;46(2):118-177.
 11. Kim JS, Zee DS. Benign paroxysmal positional vertigo. *N Engl J Med.* 2014;370(12):1138-1147.
 12. Flint PW, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7.ª ed. Elsevier; 2021.
+13. Nunez RA, Cass SP, Furman JM. Short- and long-term outcomes of canalith repositioning for benign paroxysmal positional vertigo. *Otolaryngol Head Neck Surg.* 2000;122(5):647-653.

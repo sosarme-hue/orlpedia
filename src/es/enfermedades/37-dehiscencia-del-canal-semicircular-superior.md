@@ -135,7 +135,7 @@ Se plantea cuando los síntomas son **incapacitantes** y la enfermedad está bie
 | **Recubrimiento simple** | Casos seleccionados | Más fracasos que el *plugging* | Recidiva |
 | **Refuerzo de la ventana redonda** | Quien no desea o no puede operarse por otra vía | Datos escasos y heterogéneos | Hipoacusia, recidiva |
 
-En una revisión de 2015 (Gioacchini y colaboradores), que reunió 150 procedimientos, el éxito global fue del 94 %, sin diferencias claras entre vías, aunque con estudios pequeños y heterogéneos. Otras revisiones han encontrado peores resultados con el recubrimiento simple que con el taponamiento. El metaanálisis de Michailidou y colaboradores (*Audiology Research*, 2023), con 159 oídos operados por vía transmastoidea, no encontró cambios significativos en la vía aérea y sí un **ligero empeoramiento medio de la vía ósea**.
+En una revisión sistemática publicada en 2016 (Gioacchini y colaboradores), que reunió 150 procedimientos, el éxito global fue del 94 %, sin diferencias claras entre vías, aunque con estudios pequeños y heterogéneos. Otras revisiones han encontrado peores resultados con el recubrimiento simple que con el taponamiento. El metaanálisis de Michailidou y colaboradores (*Audiology Research*, 2023), con 159 oídos operados por vía transmastoidea, no encontró cambios significativos en la vía aérea y sí un **ligero empeoramiento medio de la vía ósea**.
 
 Tras la cirugía es habitual una **inestabilidad de días o semanas**, porque se anula un canal; la rehabilitación vestibular ayuda. Cuando la dehiscencia es **bilateral**, se opera primero el lado más sintomático: taponar los dos canales superiores puede producir oscilopsia por pérdida vestibular bilateral (ver [vestibulopatía bilateral](../vestibulopatia-bilateral/)). La autofonía y el Tullio suelen mejorar más que la inestabilidad crónica o el cansancio, y la migraña asociada empeora el pronóstico.
 
@@ -185,11 +185,11 @@ La enfermedad no es peligrosa para la vida y **no suele empeorar de forma progre
 2. Minor LB, Solomon D, Zinreich JS, Zee DS. Sound- and/or pressure-induced vertigo due to bone dehiscence of the superior semicircular canal. *Arch Otolaryngol Head Neck Surg.* 1998;124(3):249-258.
 3. Carey JP, Minor LB, Nager GT. Dehiscence or thinning of bone overlying the superior semicircular canal in a temporal bone survey. *Arch Otolaryngol Head Neck Surg.* 2000;126(2):137-147.
 4. Michailidou E, et al. Hearing results after transmastoid superior semicircular canal plugging for superior semicircular canal dehiscence: a meta-analysis. *Audiol Res.* 2023;13(5):65. [PMC10604912](https://pmc.ncbi.nlm.nih.gov/articles/PMC10604912/).
-5. Gioacchini FM, Alicandri-Ciufelli M, Kaleci S, et al. Outcomes and complications in superior semicircular canal dehiscence surgery: a systematic review. *Laryngoscope.* 2016;126(5):1218-1224.
+5. Gioacchini FM, Alicandri-Ciufelli M, Kaleci S, et al. Outcomes and complications in superior semicircular canal dehiscence surgery: a systematic review. *Laryngoscope.* 2016;126(5):1218-1224. doi:10.1002/lary.25662
 6. Ziylan F, Kinaci A, Beynon AJ, Kunst HP. A comparison of surgical treatments for superior semicircular canal dehiscence: a systematic review. *Otol Neurotol.* 2017;38(1):1-10.
 7. Ward BK, Carey JP, Minor LB. Superior canal dehiscence syndrome: lessons from the first 20 years. *Front Neurol.* 2017;8:177.
 8. Bárány Society. [Vestibular Medicine Curriculum: Third window syndromes](https://novel.utah.edu/barany-society-vestibular-medicine-curriculum/).
-9. Suzuki et al. Superior canal dehiscence syndrome: a review. *Auris Nasus Larynx.* 2024.
+9. Suzuki M, et al. Superior canal dehiscence syndrome: a review. *Auris Nasus Larynx.* 2024;51(1):113-119.
 10. Flint PW, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7.ª ed. Elsevier; 2021.
 
 *Fuentes revisadas en diciembre de 2026.*

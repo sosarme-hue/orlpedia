@@ -135,7 +135,7 @@ Surgery is considered when symptoms are **disabling** and the condition is well 
 | **Simple resurfacing** | Selected cases | More failures than plugging | Recurrence |
 | **Round window reinforcement** | People who do not want or cannot have another approach | Scarce, heterogeneous data | Hearing loss, recurrence |
 
-In a 2015 review (Gioacchini and colleagues) pooling 150 procedures, overall success was 94%, with no clear difference between approaches, although the studies were small and heterogeneous. Other reviews have found worse results with simple resurfacing than with plugging. The meta-analysis by Michailidou and colleagues (*Audiology Research*, 2023), covering 159 ears operated on through the mastoid, found no significant change in air conduction but a **slight mean worsening of bone conduction**.
+In a systematic review published in 2016 (Gioacchini and colleagues) pooling 150 procedures, overall success was 94%, with no clear difference between approaches, although the studies were small and heterogeneous. Other reviews have found worse results with simple resurfacing than with plugging. The meta-analysis by Michailidou and colleagues (*Audiology Research*, 2023), covering 159 ears operated on through the mastoid, found no significant change in air conduction but a **slight mean worsening of bone conduction**.
 
 After surgery, **unsteadiness lasting days or weeks** is common because one canal is switched off; vestibular rehabilitation helps. When the dehiscence is **bilateral**, the more symptomatic side is operated on first: plugging both superior canals can cause oscillopsia from bilateral vestibular loss (see [bilateral vestibulopathy](../vestibulopatia-bilateral/)). Autophony and Tullio usually improve more than chronic unsteadiness or fatigue, and associated migraine worsens the outlook.
 
@@ -185,11 +185,11 @@ The condition is not life-threatening and **does not usually worsen progressivel
 2. Minor LB, Solomon D, Zinreich JS, Zee DS. Sound- and/or pressure-induced vertigo due to bone dehiscence of the superior semicircular canal. *Arch Otolaryngol Head Neck Surg.* 1998;124(3):249-258.
 3. Carey JP, Minor LB, Nager GT. Dehiscence or thinning of bone overlying the superior semicircular canal in a temporal bone survey. *Arch Otolaryngol Head Neck Surg.* 2000;126(2):137-147.
 4. Michailidou E, et al. Hearing results after transmastoid superior semicircular canal plugging for superior semicircular canal dehiscence: a meta-analysis. *Audiol Res.* 2023;13(5):65. [PMC10604912](https://pmc.ncbi.nlm.nih.gov/articles/PMC10604912/).
-5. Gioacchini FM, Alicandri-Ciufelli M, Kaleci S, et al. Outcomes and complications in superior semicircular canal dehiscence surgery: a systematic review. *Laryngoscope.* 2016;126(5):1218-1224.
+5. Gioacchini FM, Alicandri-Ciufelli M, Kaleci S, et al. Outcomes and complications in superior semicircular canal dehiscence surgery: a systematic review. *Laryngoscope.* 2016;126(5):1218-1224. doi:10.1002/lary.25662
 6. Ziylan F, Kinaci A, Beynon AJ, Kunst HP. A comparison of surgical treatments for superior semicircular canal dehiscence: a systematic review. *Otol Neurotol.* 2017;38(1):1-10.
 7. Ward BK, Carey JP, Minor LB. Superior canal dehiscence syndrome: lessons from the first 20 years. *Front Neurol.* 2017;8:177.
 8. Bárány Society. [Vestibular Medicine Curriculum: Third window syndromes](https://novel.utah.edu/barany-society-vestibular-medicine-curriculum/).
-9. Suzuki et al. Superior canal dehiscence syndrome: a review. *Auris Nasus Larynx.* 2024.
+9. Suzuki M, et al. Superior canal dehiscence syndrome: a review. *Auris Nasus Larynx.* 2024;51(1):113-119.
 10. Flint PW, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Elsevier; 2021.
 
 *Sources reviewed in December 2026.*

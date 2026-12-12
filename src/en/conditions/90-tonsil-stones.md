@@ -11,7 +11,7 @@ rel: sintomas/mal-aliento-de-origen-orl, enfermedades/amigdalitis-recurrente, tr
 **In brief**
 
 - **What it is:** Small soft or hard white or yellowish masses made of shed cells, food debris and bacteria trapped in the crypts of the palatine tonsils. The soft ones are called caseum; calcified ones are tonsilloliths or tonsil stones.
-- **How common it is:** Very common: in a series of 150 consecutive CT scans (Fauroux and colleagues, 2013), calcified tonsil stones were found in about one in four people; most cause no symptoms.
+- **How common it is:** Very common: in a Japanese series of 2,873 consecutive CT scans (Takahashi and colleagues, 2014), calcified tonsil stones were found in 40% of patients; most cause no symptoms.
 - **Symptoms or how it is found:** Bad breath, an unpleasant taste, a feeling of something stuck in the throat, sometimes discomfort or earache; they are seen as white spots on the tonsils or come out when coughing.
 - **Treatment and follow-up:** Careful oral hygiene, tongue cleaning, gargling and, if wished, gentle water irrigation; for troublesome persistent cases, laser or radiofrequency cryptolysis and, as a last resort, tonsillectomy.
 - **When to get help:** See a doctor if a tonsil grows, is hard or ulcerated, bleeds, hurts persistently on one side or a neck lump appears. Stones on their own are not an emergency.
@@ -28,7 +28,7 @@ Tonsil stones are a **benign condition**: they are not contagious, do not turn i
 
 ## How common it is
 
-- **On imaging**: CT often detects tonsillar calcifications. In the series by Fauroux and colleagues (*Dentomaxillofacial Radiology*, 2013), with 150 consecutive CT scans, about **25%** of patients had tonsil stones; other radiological series, using different techniques and populations, give lower figures. Dental cone-beam CT often shows them as an incidental finding.
+- **On imaging**: CT often detects tonsillar calcifications. In the series by Takahashi and colleagues (*The Scientific World Journal*, 2014), with 2,873 consecutive CT scans, **39.9%** of patients had tonsil stones, more often from the age of 50; dental panoramic X-rays detect far fewer, and figures vary with technique and population. Dental cone-beam CT often shows them as an incidental finding.
 - **Non-calcified caseum**: there are no good population data, but it is a common reason for consultation in primary care and ENT; many people discover it when they see white "balls" come out when coughing or when looking at their throat.
 - **Age**: they appear mainly in **teenagers and adults** rather than young children, and are associated with tonsils that have wide crypts after repeated infections.
 - **Halitosis**: an estimated **80-90%** of bad breath originates in the mouth itself (coated tongue, gum disease); tonsil stones are part of the remaining 5-10%, together with other ENT causes.
@@ -159,7 +159,7 @@ The outlook is **excellent**: stones do not harm general health. In many people 
 ## Sources
 
 1. Stoodley P, deBeer D, Longwell M, et al. Tonsillolith: not just a stone but a living biofilm. *Otolaryngol Head Neck Surg*. 2009;141(3):316-21.
-2. Fauroux MA, Mas C, Tramini P, Torres JH. Prevalence of palatine tonsilloliths: a retrospective study on 150 consecutive CT examinations. *Dentomaxillofac Radiol*. 2013;42(9):20120429.
+2. Takahashi A, et al. Prevalence and imaging characteristics of palatine tonsilloliths detected by CT in 2,873 consecutive patients. *ScientificWorldJournal*. 2014;2014:940960.
 3. Ferguson M, Aydin M, Mickel J. Halitosis and the tonsils: a review of management. *Otolaryngol Head Neck Surg*. 2014;151(4):567-74.
 4. Tsuneishi M, Yamamoto T, Kokeguchi S, et al. Composition of the bacterial flora in tonsilloliths. *Microbes Infect*. 2006;8(9-10):2384-9.
 5. Mitchell RB, Archer SM, Ishman SL, et al. Clinical practice guideline: tonsillectomy in children (update). *Otolaryngol Head Neck Surg*. 2019;160(1 Suppl):S1-S42.

@@ -37,7 +37,7 @@ The canal most often affected is the **posterior** canal (around 80-90% of cases
 - **It is the commonest cause of vertigo** in primary care, emergency departments, ENT and neurology clinics.
 - In the population study by **von Brevern and colleagues** (*Journal of Neurology, Neurosurgery & Psychiatry*, 2007), based on interviews with German adults followed by clinical confirmation, **lifetime prevalence was 2.4%**, **one-year prevalence 1.6%** and annual incidence around 0.6%. It was about **twice as common in women** and seven times more common in people over 60 than in those under 40.
 - In **older people** it is underdiagnosed: in a US geriatric clinic (Oghalai and colleagues, 2000) almost **one in ten** patients had unrecognised BPPV, which was associated with more falls and poorer daily functioning.
-- **It often recurs**: follow-up series describe recurrence of around **15% a year** and in up to **half** of patients over several years, more often in women, older people, after head injury and in those with osteoporosis or vitamin D deficiency.
+- **It often recurs**: in the series by Nunez and colleagues (2000) the estimate was around **15% a year**, with recurrence in **half** of patients by 40 months, and the 2014 Cochrane review reports recurrence in about a **third** (36%) after treatment; other series describe it more often in women, older people, after head injury and in those with osteoporosis or vitamin D deficiency.
 - In **Spain** and the **UK** there are no comparable recent population studies, but guidelines and hospital series agree that BPPV accounts for a very large share of consultations for [dizziness and vertigo](../../sintomas/mareo-y-vertigo/).
 
 ## Causes and risk factors
@@ -46,8 +46,8 @@ The canal most often affected is the **posterior** canal (around 80-90% of cases
 - **Head injury**, even mild: the commonest identifiable secondary cause; it often affects both ears or several canals.
 - **Other inner-ear diseases**: [vestibular neuritis](../neuritis-vestibular/) (posterior-canal BPPV appears in some patients in the following weeks or months), [Ménière's disease](../enfermedad-de-meniere/), [sudden hearing loss](../hipoacusia-subita/) and [vestibular migraine](../migrana-vestibular/).
 - **Prolonged bed rest**, surgery (including dental or ENT surgery with the head extended) and sustained postures.
-- **Osteoporosis, osteopenia and vitamin D deficiency**: these are associated with more BPPV and more recurrences. In a Korean clinical trial (Jeong and colleagues, *Neurology*, 2020), giving vitamin D and calcium to people with low levels reduced recurrences by about a quarter.
-- **Age and female sex**, and vascular factors (high blood pressure, diabetes), highlighted in recent reviews of comorbidities (Alolayet and Murdin, *Frontiers in Neurology*, 2025).
+- **Osteoporosis, osteopenia and vitamin D deficiency**: these are associated with more BPPV and more recurrences. In a Korean clinical trial (Jeong and colleagues, *Neurology*, 2020), giving vitamin D and calcium to people with low levels reduced the annual recurrence rate by about a quarter (rate ratio 0.76; 1,050 patients).
+- **Age and female sex**, the classic factors, and vascular and metabolic comorbidities (high blood pressure, diabetes, high cholesterol, underactive thyroid) and migraine, which a systematic review of 50 studies (Alolayet and Murdin, *Frontiers in Neurology*, 2025) links to developing BPPV and to failure of the first manoeuvre; head injury was the most often reported factor and the one with the poorest response.
 
 ## Symptoms
 
@@ -106,7 +106,7 @@ The **AAO-HNS** guideline (2017 update, Bhattacharyya and colleagues) recommends
 | **Gufoni** | Lateral canal, geotropic or apogeotropic | Quick and well tolerated |
 | **Yacovino** and others | Anterior canal | More limited evidence |
 
-**Efficacy**: the Cochrane review by Hilton and Pinder (2014) showed that the Epley manoeuvre resolves vertigo several times more often than a sham manoeuvre (odds ratio of around 4.4 for complete resolution), and the 2017 AAO-HNS guideline notes that most patients are cured with one to three manoeuvres. The Bárány Society and the US guideline consider Epley and Semont to be similarly effective for the posterior canal. Without treatment, many cases of BPPV also settle on their own over weeks or months, but only after more days of vertigo and a higher risk of falls.
+**Efficacy**: the Cochrane review by Hilton and Pinder (2014) showed that the Epley manoeuvre resolves vertigo several times more often than a sham manoeuvre (odds ratio 4.4 for complete resolution: from about 21% to 56%; 5 trials, 273 patients), and the 2017 AAO-HNS guideline notes that most patients are cured with one to three manoeuvres. The Bárány Society and the US guideline consider Epley and Semont to be similarly effective for the posterior canal. Without treatment, many cases of BPPV also settle on their own over weeks or months, but only after more days of vertigo and a higher risk of falls.
 
 After the manoeuvre, the AAO-HNS guideline **does not recommend postural restrictions** (sleeping upright, a neck collar): they bring no clear benefit. Some people feel unsteady for a few days.
 
@@ -170,10 +170,11 @@ The outlook is **excellent**: most patients are free of vertigo after one to thr
 3. von Brevern M, Radtke A, Lezius F, et al. Epidemiology of benign paroxysmal positional vertigo: a population based study. *J Neurol Neurosurg Psychiatry.* 2007;78(7):710-715.
 4. Hilton MP, Pinder DK. The Epley (canalith repositioning) manoeuvre for benign paroxysmal positional vertigo. *Cochrane Database Syst Rev.* 2014;(12):CD003162.
 5. Edlow JA, Carpenter C, Akhter M, et al. Guidelines for reasonable and appropriate care in the emergency department 3 (GRACE-3): Acute dizziness and vertigo in the emergency department. *Acad Emerg Med.* 2023;30(5):442-486.
-6. Alolayet R, Murdin L. Systematic review (2019-2024) of comorbidities in BPPV and their influence on the success of repositioning manoeuvres. *Front Neurol.* 2025.
-7. Jeong SH, Kim JS, Kim HJ, et al. Prevention of benign paroxysmal positional vertigo with vitamin D supplementation: a randomized trial. *Neurology.* 2020.
+6. Alolayet H, Murdin L. Benign paroxysmal positional vertigo: a systematic review of the effects of comorbidities. *Front Neurol.* 2025;16:1595693. doi:10.3389/fneur.2025.1595693
+7. Jeong SH, Kim JS, Kim HJ, et al. Prevention of benign paroxysmal positional vertigo with vitamin D supplementation: a randomized trial. *Neurology.* 2020;95(9):e1117-e1125.
 8. Oghalai JS, Manolidis S, Barth JL, et al. Unrecognized benign paroxysmal positional vertigo in elderly patients. *Otolaryngol Head Neck Surg.* 2000;122(5):630-634.
 9. Epley JM. The canalith repositioning procedure: for treatment of benign paroxysmal positional vertigo. *Otolaryngol Head Neck Surg.* 1992;107(3):399-404.
 10. Hall CD, Herdman SJ, Whitney SL, et al. Vestibular rehabilitation for peripheral vestibular hypofunction: an updated clinical practice guideline from the Academy of Neurologic Physical Therapy of the APTA. *J Neurol Phys Ther.* 2022;46(2):118-177.
 11. Kim JS, Zee DS. Benign paroxysmal positional vertigo. *N Engl J Med.* 2014;370(12):1138-1147.
 12. Flint PW, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Elsevier; 2021.
+13. Nunez RA, Cass SP, Furman JM. Short- and long-term outcomes of canalith repositioning for benign paroxysmal positional vertigo. *Otolaryngol Head Neck Surg.* 2000;122(5):647-653.

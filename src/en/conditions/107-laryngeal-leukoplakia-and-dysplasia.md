@@ -37,7 +37,7 @@ In its 4th edition (2017), maintained in the 5th, the **World Health Organizatio
 |---|---|---|---|
 | **No dysplasia** (hyperplasia, keratosis) | Simple keratosis | Reactive thickening without atypical cells | Low (around 4% in Isenberg's 2008 review) |
 | **Low-grade dysplasia** | Mild and some moderate dysplasia | Changes confined to the lower epithelium | Intermediate (around 10%) |
-| **High-grade dysplasia** | Moderate-severe dysplasia and **carcinoma in situ** | Atypia through most or all of the epithelium, without invasion | High (around 18-30% depending on series) |
+| **High-grade dysplasia** | Moderate-severe dysplasia and **carcinoma in situ** | Atypia through most or all of the epithelium, without invasion | High (18% in Isenberg's 2008 review and 30% for severe dysplasia and carcinoma in situ in Weller's 2010 meta-analysis) |
 | **Invasive carcinoma** | — | Basement membrane breached | Already cancer |
 
 Risk figures vary widely between studies because of differences in follow-up, treatment and pathology criteria, and should always be interpreted with caution.
@@ -170,7 +170,7 @@ Most treated people keep a **usable voice**. When dysplasia does progress to can
 ## Sources
 
 1. Weller MD, Nankivell PC, McConkey C, Paleri V, Mehanna HM. The risk and interval to malignancy of patients with laryngeal dysplasia; a systematic review of case series and meta-analysis. *Clin Otolaryngol*. 2010;35:364-72.
-2. Isenberg JS, Crozier DL, Dailey SH. Institutional and comprehensive review of laryngeal leukoplakia. *Ann Otol Rhinol Laryngol*. 2008;117:74-9.
+2. Isenberg JS, Crozier DL, Dailey SH. Institutional and comprehensive review of laryngeal leukoplakia. *Ann Otol Rhinol Laryngol*. 2008;117(1):74-9. doi:10.1177/000348940811700114
 3. Gale N, Poljak M, Zidar N. Update from the 4th edition of the World Health Organization classification of head and neck tumours: what is new in the 2017 WHO blue book for tumours of the hypopharynx, larynx, trachea and parapharyngeal space. *Head Neck Pathol*. 2017;11:23-32.
 4. WHO Classification of Tumours Editorial Board. *Head and neck tumours*. 5th ed. Lyon: International Agency for Research on Cancer; 2022-2024.
 5. Arens C, Piazza C, Andrea M, et al. Proposal for a descriptive guideline of vascular changes in lesions of the vocal folds by the committee on endoscopic laryngeal imaging of the European Laryngological Society. *Eur Arch Otorhinolaryngol*. 2016;273:1207-14.

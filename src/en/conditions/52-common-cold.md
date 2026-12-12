@@ -190,5 +190,6 @@ The cold is **benign**: it clears on its own within 7-10 days in the great major
 12. National Institute for Health and Care Excellence. [Clinical Knowledge Summaries: common cold](https://cks.nice.org.uk/). Accessed December 2026.
 13. U.S. Food and Drug Administration. [FDA proposes ending use of oral phenylephrine as OTC monograph nasal decongestant active ingredient](https://www.fda.gov/news-events/press-announcements/fda-proposes-ending-use-oral-phenylephrine-otc-monograph-nasal-decongestant-active-ingredient-after). November 2024.
 14. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: medicines information centre](https://cima.aemps.es/). Accessed December 2026.
+15. Prather AA, Janicki-Deverts D, Hall MH, Cohen S. Behaviorally assessed sleep and susceptibility to the common cold. *Sleep*. 2015;38(9):1353-9.
 
 *Sources reviewed and updated in December 2026.*

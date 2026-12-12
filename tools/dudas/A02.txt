@@ -1,41 +1,9 @@
-Lote A02 — datos no verificados del todo (12/12/2026)
-(pubmed.ncbi.nlm.nih.gov y pmc.ncbi.nlm.nih.gov no eran accesibles desde la sesión; las referencias se confirmaron solo a través de resúmenes de búsqueda o de memoria.)
+Lote A02 — revisión científica (12/12/2026)
+Corregido: Humes 2017 (n ≈ 160, 55 % frente a 81 % de compra; DOI), Sabin 2020 (resultado y DOI), De Sousa 2023 (DOI); Key 2024 (autores, 134(4):1531-9), Jukic 2024 (133(11):956-66, DOI y cifras), política NHS England 16041/P con URL; consenso italiano 2024 (Bruschini et al., DOI); metaanálisis «Otol Neurotol 2026» no confirmado sustituido por Butler 2013 (J Laryngol Otol); guía NICE de procedimiento sobre implantes de oído medio no encontrada, sustituida por la política de NHS England 2016; ACIA 2024 (Zeitler et al., título correcto «Recommendations»), DOI de Zwolan 2020 y Yeo 2023.
+Comprobado: regla FDA 87 FR 50698-762 (17/08/2022, vigor 17/10/2022); RD 192/2023 art. 26 (autorización autonómica y profesional cualificado); Kiringoda 2013; Ernst 2016; Manrique 2019; Claes 2018.
 
-05 Audífonos sin receta (OTC)
-- Regla final de la FDA: Federal Register 2022;87(158):50698-762 (número y páginas de memoria). Límites de salida 111/117 dB SPL y fecha de entrada en vigor (17/10/2022): de memoria, coherentes con lo publicado.
-- Lista de «banderas rojas» del etiquetado: resumida de memoria, no literal.
-- Autorización de la FDA de septiembre de 2024 del software que convierte auriculares en audífono OTC: de memoria; disponibilidad por país (Reino Unido, UE, España) no comprobada, por eso el texto dice que varía.
-- Humes 2017 (Am J Audiol 26:53-79; «unos 150» participantes; más abandonos en el grupo OTC): de memoria.
-- Sabin 2020: revista confirmada de memoria como Trends in Hearing (24:2331216519900589); diseño «mismo aparato, autoajuste frente a audiólogo» de memoria.
-- De Sousa 2023 (JAMA Otolaryngol 149(6):522-30, 64 adultos, 6 semanas): resultados confirmados por la búsqueda; páginas de memoria.
-- Real Decreto 192/2023 de productos sanitarios: que mantiene la exigencia de profesional cualificado y autorización para establecimientos de productos con adaptación individualizada: de memoria, sin leer el texto del BOE.
-- Reino Unido: «no hay categoría OTC en la regulación británica» y acceso directo a audiología del NHS en algunas zonas: conocimiento general.
-
-06 Implantes de conducción ósea
-- Key S et al., Laryngoscope 2024 (ganancia 35,0 dB; 37,7 dB en transmisión/mixta; explantación 0,11 %; infección 1,92 %): cifras confirmadas por el resumen de búsqueda; volumen y páginas no confirmados (citado sin ellos); nombre y año del primer autor según la búsqueda.
-- Jukic, Munhall, Stevens, Ann Otol Rhinol Laryngol 2024 (18 estudios, 336 pacientes): confirmado por la búsqueda, pero el título exacto no; se cita con título traducido entre corchetes.
-- Criterios audiológicos (vía ósea ≤45 dB estándar, 55-65 dB potencia; SSD ≤20 dB) y edad de implantación (FDA desde 5 años): de memoria, orientativos.
-- Primer audífono anclado al hueso en 1977 en Gotemburgo: de memoria.
-- Kiringoda y Lustig 2013, Holgers 1988, Sprinzl 2016, Reinfeldt 2015, Ellsperman 2021, Tjellström 2001: datos bibliográficos de memoria.
-- Situación en España (cartera común e implantes auditivos, renovación de procesadores): general, sin verificar la norma concreta. Política NHS England 2016: título de memoria.
-
-07 Implantes de oído medio
-- Consenso italiano «Implantable hearing devices in clinical practice. Systematic review and consensus statements», Acta Otorhinolaryngol Ital 2024;44(1):52-67: confirmado por la búsqueda; autores no comprobados (citado sin autores). Afirmación de que el VSB era el único implante activo de oído medio disponible: según ese consenso (mercado italiano).
-- Metaanálisis «Active middle ear implantation for sensorineural hearing loss: a systematic review and meta-analysis», Otol Neurotol: existencia confirmada por la búsqueda, pero NO el año (se puso 2026 por el PMID reciente) ni los autores ni las cifras.
-- Ernst 2016 (ganancia 12,5-43,4 dB a 3 meses, sin cambio de vía ósea): confirmado por la búsqueda; páginas de memoria.
-- Bruchhage 2017 Eur Arch Otorhinolaryngol 274:1797-806: de memoria.
-- Aprobación FDA del VSB en 2000: de memoria. Guía NICE de procedimiento intervencionista sobre implantes de oído medio parcialmente implantables: existe según recuerdo; número y año no comprobados.
-- Disponibilidad actual de sistemas totalmente implantables y de estimulación acústica directa de la cóclea: no comprobada (texto prudente).
-
-08 Implante coclear en adultos
-- NICE TA566 (80 dB HL en ≥2 frecuencias; ≤50 % fonemas AB a 70 dB SPL; bilateral en niños y adultos ciegos o con otras discapacidades): de memoria, coherente con la guía.
-- ACIA Task Force, Laryngoscope 2024 (suplemento), regla 60/60: confirmada la existencia por la búsqueda; autores, volumen y páginas no confirmados.
-- Zwolan 2020 Otol Neurotol 41(7):895-900: de memoria.
-- Criterio de Medicare ampliado en 2022 (≤60 %) y aprobación FDA para SSD en 2019: de memoria.
-- NIDCD: ~736.900 dispositivos registrados a diciembre de 2019: de memoria.
-- Sorkin 2013 (<10 % de candidatos adultos implantados en EE. UU.): de memoria.
-- Yeo 2023 (reducción del 19 % del riesgo de deterioro cognitivo a largo plazo): de memoria.
-- Manrique 2019 «Guideline on cochlear implants», Acta Otorrinolaringol Esp 70(1):47-54: de memoria. Criterios españoles concretos (umbrales y porcentajes) no comprobados; el texto los describe de forma general.
-- Claes 2018 como revisión sistemática en Cochlear Implants Int 19(5):239-54: de memoria.
-- Frecuencia de parálisis facial «<1 %»: de memoria, coherente con la literatura.
-- Cobertura española (cartera común, renovación de componentes externos): conocimiento general sin la orden concreta.
+Queda sin comprobar (de memoria, verosímil):
+- 05: límites 111/117 dB SPL; lista de banderas rojas del etiquetado (resumida); situación británica.
+- 06: criterios audiológicos de los fabricantes (vía ósea ≤45/55/65 dB; SSD ≤20 dB) y FDA desde 5 años; Sprinzl 2016, Reinfeldt 2015, Tjellström 2001, Holgers 1988, Ellsperman 2021 (datos bibliográficos); título original de Jukic 2024 (se cita traducido entre corchetes).
+- 07: Bruchhage 2017 (páginas); aprobación FDA del VSB en 2000; Pulcherio 2014; Colletti 2006.
+- 08: número del suplemento de Laryngoscope (Suppl 3); NIDCD ~736.900 dispositivos (2019); Sorkin 2013 (<10 %); Medicare 2022; FDA SSD 2019; Mosnier 2015; referencia CDC sin URL.

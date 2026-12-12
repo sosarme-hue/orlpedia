@@ -114,7 +114,7 @@ La elección depende de **qué válvula** falla y de **por qué**. Suele hacerse
 | **Injertos del borde alar (*alar rim*) y *lateral crural strut*** | Sostener y reposicionar el ala | Cirugía de punta más compleja |
 | **Suturas de suspensión o de apertura (*flaring sutures*)** | Abrir la válvula sin injerto o como complemento | Efecto limitado y variable a largo plazo |
 | **Implante reabsorbible de ácido poliláctico** (Latera) | Sostener el cartílago lateral; se coloca con anestesia local en consulta | Ensayo controlado con simulación (Stolovitzky y colaboradores, 2019): mejoría de la escala NOSE superior a la simulación; se reabsorbe con el tiempo (en torno a año y medio, según el fabricante) |
-| **Radiofrecuencia de temperatura controlada** (VivAer) | Remodelar la mucosa y submucosa de la válvula interna sin incisiones | Ensayo con simulación VATRAC (Silvers y colaboradores, 2021): mejoría de NOSE frente a simulación a los 3 meses; estudios patrocinados y seguimiento aún limitado |
+| **Radiofrecuencia de temperatura controlada** (VivAer) | Remodelar la mucosa y submucosa de la válvula interna sin incisiones | Ensayo con simulación VATRAC (Silvers y colaboradores, 2021): a los 3 meses respondió el 88 % frente al 43 % con simulación (mejoría de NOSE ≥20 % o de una categoría de gravedad); estudios patrocinados y seguimiento aún limitado |
 
 **Qué dice la evidencia:** la mayoría de los estudios sobre injertos son series de casos sin grupo control, pero muestran de forma consistente una mejoría de la puntuación NOSE y de la calidad de vida, como ya concluyó el consenso de la AAO-HNS de 2010. Las técnicas en consulta (implantes, radiofrecuencia) tienen ensayos controlados con simulación, patrocinados por los fabricantes, y su disponibilidad en España es limitada. La septoplastia sola puede no resolver la obstrucción si existe un colapso valvular no corregido, uno de los motivos de insatisfacción en ensayos como NAIROS (*BMJ*, 2023), en el que la mejoría con cirugía septal fue clara pero no universal.
 
@@ -170,10 +170,10 @@ El colapso valvular no es peligroso, pero puede afectar mucho al sueño, al ejer
 
 ## Fuentes
 
-1. Rhee JS, Weaver EM, Park SS, et al. Clinical consensus statement: diagnosis and management of nasal valve compromise. *Otolaryngol Head Neck Surg*. 2010;143:48-59.
+1. Rhee JS, Weaver EM, Park SS, et al. Clinical consensus statement: diagnosis and management of nasal valve compromise. *Otolaryngol Head Neck Surg*. 2010;143(1):48-59.
 2. Ishii LE, Tollefson TT, Basura GJ, et al. Clinical practice guideline: improving nasal form and function after rhinoplasty. *Otolaryngol Head Neck Surg*. 2017;156(2 Suppl):S1-30.
-3. Stolovitzky P, Senior B, Ow RA, et al. Assessment of bioabsorbable implant treatment for nasal valve collapse compared to a sham group: a randomized control trial. *Int Forum Allergy Rhinol*. 2019.
-4. Silvers SL, Rosenthal JN, McDuffie CM, et al. Temperature-controlled radiofrequency device treatment of the nasal valve for nasal airway obstruction: a randomized controlled trial. *Int Forum Allergy Rhinol*. 2021.
+3. Stolovitzky P, Senior B, Ow RA, et al. Assessment of bioabsorbable implant treatment for nasal valve collapse compared to a sham group: a randomized control trial. *Int Forum Allergy Rhinol*. 2019;9(8):850-6. doi:10.1002/alr.22362
+4. Silvers SL, Rosenthal JN, McDuffie CM, et al. Temperature-controlled radiofrequency device treatment of the nasal valve for nasal airway obstruction: a randomized controlled trial. *Int Forum Allergy Rhinol*. 2021;11(12):1676-84. doi:10.1002/alr.22861
 5. Carrie S, O'Hara J, Fouweather T, et al. Clinical effectiveness of septoplasty versus medical management for nasal airways obstruction (NAIROS). *BMJ*. 2023;383:e075445.
 6. Wise SK, Damask C, Roland LT, et al. International consensus statement on allergy and rhinology: allergic rhinitis – 2023. *Int Forum Allergy Rhinol*. 2023;13:293-859.
 7. Stewart MG, Witsell DL, Smith TL, et al. Development and validation of the Nasal Obstruction Symptom Evaluation (NOSE) scale. *Otolaryngol Head Neck Surg*. 2004;130:157-63.

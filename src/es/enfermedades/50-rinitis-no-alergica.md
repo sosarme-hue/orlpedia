@@ -80,7 +80,7 @@ La **rinoscopia anterior** y, si los síntomas son atípicos o no responden, la 
 
 - **[Pruebas de alergia](../../pruebas/pruebas-de-alergia-en-rinitis/)** (prick test o IgE específica frente a los alérgenos de la zona): negativas por definición.
 - **Provocación nasal con alérgeno**: en centros especializados, si se sospecha rinitis alérgica local; una provocación positiva cambia el tratamiento (puede haber indicación de inmunoterapia).
-- **Citología nasal**: muestra eosinófilos en la NARES (más del 20 % de las células en muchos criterios); no está disponible en todos los centros.
+- **Citología nasal**: muestra eosinófilos en la NARES (el umbral varía según los autores, entre el 5 y el 25 % de las células); no está disponible en todos los centros.
 - **Analítica** dirigida: hormonas tiroideas, ANCA o enzima convertidora si se sospecha una enfermedad sistémica.
 - **Pruebas de imagen** solo si se sospechan sinusitis crónica, tumor o fístula de líquido cefalorraquídeo.
 
@@ -170,11 +170,11 @@ Es una enfermedad **benigna y crónica**, con altibajos. Muchas personas logran 
 
 1. Hellings PW, Klimek L, Cingi C, et al. Non-allergic rhinitis: position paper of the European Academy of Allergy and Clinical Immunology. *Allergy*. 2017;72(11):1657-65.
 2. Wise SK, Damask C, Roland LT, et al. International consensus statement on allergy and rhinology: allergic rhinitis – 2023. *Int Forum Allergy Rhinol*. 2023;13(4):293-859.
-3. Sousa-Pinto B, Vieira RJ, Bognanni A, et al. Allergic Rhinitis and its Impact on Asthma (ARIA)-EAACI Guidelines 2024-2025 Revision: Part I — Guidelines on intranasal treatments. *Allergy*. 2025. doi:10.1111/all.70131.
+3. Sousa-Pinto B, Vieira RJ, Bognanni A, et al. Allergic Rhinitis and its Impact on Asthma (ARIA)-EAACI Guidelines 2024-2025 Revision: Part I — Guidelines on intranasal treatments. *Allergy*. 2026;81(4):954-76. doi:10.1111/all.70131.
 4. Van Gerven L, Steelant B, Hellings PW. Nasal hyperreactivity in rhinitis: a diagnostic and therapeutic challenge. *Allergy*. 2018;73(9):1784-91.
 5. Rondón C, Campo P, Togias A, et al. Local allergic rhinitis: concept, pathophysiology, and management. *J Allergy Clin Immunol*. 2012;129(6):1460-7.
 6. Gevorgyan A, Segboer C, Gorissen R, van Drunen CM, Fokkens W. Capsaicin for non-allergic rhinitis. *Cochrane Database Syst Rev*. 2015;(7):CD010591.
-7. Efficacy of capsaicin for non-allergic rhinitis: an updated systematic review and meta-analysis. 2024 (PubMed 39422806).
+7. Efficacy of capsaicin for non-allergic rhinitis: an updated systematic review and meta-analysis. *Clin Rev Allergy Immunol*. 2024 (PMID 39422806).
 8. Settipane RA, Charnock DR. Epidemiology of rhinitis: allergic and nonallergic. *Clin Allergy Immunol*. 2007;19:23-34.
 9. Ellegård EK. Pregnancy rhinitis. *Immunol Allergy Clin North Am*. 2006;26(1):119-35.
 10. Ojeda P, Sastre J, Olaguibel JM, Chivato T. Alergológica 2015: a national survey on allergic diseases in the adult Spanish population. *J Investig Allergol Clin Immunol*. 2018;28(3):151-64.

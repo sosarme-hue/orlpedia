@@ -1,38 +1,8 @@
-Lote E09 — datos no verificados del todo (12/12/2026)
+Lote E09 — revisión científica (12/12/2026)
 
-33 Migraña vestibular
-- Neuhauser 2006 (0,98 % vida, 0,89 % año) y Formeister 2018 (2,7 %): de memoria; páginas de las referencias sin comprobar.
-- «7-10 % de pacientes de unidades de vértigo» y proporción por sexo 1,5-5:1: rango aproximado de memoria.
-- Reparto de duración de crisis (~30 % minutos / horas / días): de memoria (documento de criterios de 2012).
-- Radtke 2012 Neurology 79:1607-14 (seguimiento ~9 años) y Dieterich 2016 J Neurol suppl: citas de memoria.
-- Lempert 2022 J Vestib Res 32:1-6 y DOI 10.3233/VES-201644: DOI de memoria.
-- Cochrane 2023 (Webster, CD015187.pub2): confirmada por búsqueda; conclusión «evidencia muy incierta» de memoria (solo vi el resumen del alcance).
-- Ensayo pequeño con zolmitriptán no concluyente: de memoria (Neuhauser 2003).
-- Prevalencia de migraña: 12 % España (SEN), 14-15 % mundial (GBD), «1 de cada 7» Reino Unido (solo EN): de memoria.
-- Flunarizina no comercializada en el Reino Unido (solo EN): de memoria.
+Corregido: conclusión de la Cochrane 2023 de profilaxis de la migraña vestibular (solo betabloqueantes y antagonistas del calcio, certeza baja o muy baja); referencias completadas con autores, volumen y DOI: revisión de Front Neurol 2023 (van Stiphout et al.), estudio multicéntrico de Front Neurol 2026 (Lorente-Piera, Manrique-Huarte et al.), Cochrane MPPP 2023 (CD015333), Suica et al. 2024, Zheng et al. 2025, V-REX (JAMA 2023;330:421-31), revisión de incidencia (Marinelli et al. OHNS 2022;167:209-14), CNS 2018 (E32-4); volumen de Brandt y Dieterich 1986 (128).
 
-34 Vestibulopatía bilateral
-- Ward 2013 (28/100 000) de memoria; rango 28-81/100 000 confirmado en revisión de Front Neurol 2023 (autores no comprobados, citada sin autores).
-- Estudio multicéntrico de Front Neurol 2026 (doi 10.3389/fneur.2026.1745221): visto en búsqueda; autores no comprobados, citado sin autores.
-- «4-7 % de pacientes de unidades de vértigo»: de memoria.
-- Zingler 2007 Ann Neurol 61:524-32: de memoria.
-- Umbrales de los criterios Bárány 2017 (ganancia <0,6; calóricas <6 °/s; silla <0,1 a 0,1 Hz): de memoria.
-- Referencias Lucieer 2016, Porciuncula 2012, Hall 2022, Guinand 2015, Chow 2021 NEJM: datos bibliográficos de memoria.
-- Comentario sobre DVLA (solo EN): genérico, sin verificar requisito concreto.
-
-35 Mareo postural perceptivo persistente
-- «15-20 % de pacientes en centros especializados» y reparto de desencadenantes (~25 % periféricos, 15-20 % migraña, 15 % pánico): de memoria (Staab 2017).
-- «Entre un cuarto y la mitad siguen con síntomas tras neuritis vestibular»: aproximado, de memoria.
-- Cochrane 2023 de intervenciones no farmacológicas (Webster): existencia confirmada; número CD y resultados no comprobados, citada sin número.
-- Revisiones de Front Neurol 2024 (13 ECA, 618 pacientes) y Front Psychiatry 2025 (22 estudios, 1764 pacientes): cifras vistas en resúmenes de búsqueda; autores no comprobados (citadas sin autores).
-- Brandt y Dieterich 1986 (Münch Med Wochenschr), Staab y Ruckenstein 2007, Popkirov 2018, Yagi 2019, Staab 2020 Semin Neurol: datos bibliográficos de memoria.
-- Código CIE-11 AB32.0: de memoria.
-
-36 Schwannoma vestibular
-- V-REX (JAMA 2023): cocientes 0,87 frente a 1,51 confirmados en búsqueda; no pude comprobar resultados de audición ni síntomas (se redacta con prudencia); volumen y páginas omitidos.
-- Revisión sistemática de incidencia (3,0-5,2/100 000; 20,6 en ≥70 años; Otolaryngol Head Neck Surg 2022): cifras confirmadas en búsqueda; autores y año exactos no comprobados (citada sin autores).
-- Frecuencias de síntomas (acúfeno 60-70 %, sordera súbita 5-10 %, inestabilidad ~50 %), «8 % de tumores intracraneales», «80-90 % del ángulo», prevalencia en autopsias/RM 2-7 por 10 000, NF2 1/25 000-33 000: de memoria.
-- Control tumoral con radiocirugía 90-95 % a 10 años y «mitad a dos tercios no crecen»: rangos aproximados de memoria.
-- Criterio NICE NG98 de asimetría (15 dB en dos frecuencias contiguas): de memoria, comprobar redacción exacta.
-- Referencias EANO 2020, Carlson y Link NEJM 2021, Plotkin 2022, Koos 1998, AAO-HNS 1995, CNS 2018 (Neurosurgery 82(2)), Stangerup 2012, Louis 2021: datos bibliográficos de memoria.
-- Servicio nacional NF2 de Inglaterra y British Acoustic Neuroma Association (solo EN): de memoria.
+Queda sin comprobar (redactado con prudencia, cifras habituales en la literatura):
+- Porcentajes aproximados de frecuencia en unidades de vértigo (migraña vestibular 7-10 %, VB 4-7 %, MPPP 15-20 %) y reparto de desencadenantes del MPPP.
+- Frecuencias de síntomas del schwannoma y control con radiocirugía a 10 años (rangos de revisiones, sin una fuente única).
+- Comentario sobre la DVLA (genérico).

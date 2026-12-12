@@ -11,7 +11,7 @@ rel: tratamientos/amigdalectomia, enfermedades/amigdalitis-estreptococica, guias
 **En resumen**
 
 - **Qué es:** La repetición de episodios de amigdalitis aguda (dolor de garganta con fiebre, amígdalas inflamadas o con exudado, ganglios del cuello dolorosos) varias veces al año, con días de colegio o de trabajo perdidos.
-- **Cuánto afecta:** El dolor de garganta es uno de los motivos de consulta más frecuentes en atención primaria; solo una minoría de personas cumple los criterios de «amigdalitis recurrente» que justifican operar. En un estudio británico de historias clínicas de primaria (Šumilo y colaboradores, *British Journal of General Practice*, 2019), apenas alrededor del 12 % de los niños a los que se quitaron las amígdalas cumplía esos criterios.
+- **Cuánto afecta:** El dolor de garganta es uno de los motivos de consulta más frecuentes en atención primaria; solo una minoría de personas cumple los criterios de «amigdalitis recurrente» que justifican operar. En un estudio británico de historias clínicas de primaria (Šumilo y colaboradores, *British Journal of General Practice*, 2019), apenas el 11,7 % de los niños a los que se quitaron las amígdalas cumplía esos criterios.
 - **Síntomas o cómo se detecta:** Se basa en un registro fiable de los episodios: cuántos, cuándo, con qué signos (fiebre de 38,3 °C o más, exudado, adenopatías dolorosas o estreptococo confirmado) y si se trataron con antibiótico. Un diario de episodios es la mejor herramienta.
 - **Tratamiento y seguimiento:** Cada episodio se trata según su causa (la mayoría son víricos; antibiótico solo si es bacteriano probable o confirmado). Si los episodios son muy frecuentes (7 o más en un año, 5 o más al año durante dos años o 3 o más al año durante tres años), la **amigdalectomía** reduce los episodios y los días de dolor, aunque el beneficio es moderado y tiene riesgos; la vigilancia también es una opción válida, porque muchos casos mejoran solos.
 - **Cuándo consultar o ir a urgencias:** Consulta si las anginas se repiten a menudo o te hacen perder muchos días. Ve a urgencias si no puedes tragar ni la saliva, babeas, tienes la voz «de patata caliente», no puedes abrir la boca, notas el cuello hinchado o te cuesta respirar.
@@ -121,8 +121,8 @@ La [amigdalectomía](../../tratamientos/amigdalectomia/) extirpa las dos amígda
 | **Paradise 1984** (*N Engl J Med*) | Niños gravemente afectados (criterios estrictos) | Menos episodios en los dos primeros años tras la cirugía; parte de los no operados mejoró también |
 | **Paradise 2002** (*Pediatrics*) | Niños moderadamente afectados | Beneficio pequeño, que no compensaba los riesgos y molestias |
 | **NESSTAC** (Lock y colaboradores, *Health Technol Assess*, 2010) | Niños británicos con criterios más laxos | Algo menos de dolor de garganta en el primer año; diferencia pequeña después |
-| **Cochrane** (Burton y colaboradores, 2014) | Niños y adultos | Alrededor de 3 episodios menos de dolor de garganta en el primer año en niños gravemente afectados (uno de ellos, el del posoperatorio); evidencia de calidad moderada a baja |
-| **NATTINA** (Wilson y colaboradores, *Lancet*, 2023) | 453 adultos de 16 a 65 años con amigdalitis recurrente en el Reino Unido | En 24 meses, mediana de 23 días de dolor de garganta con cirugía inmediata frente a 30 con tratamiento conservador; casi la mitad de días de dolor una vez superado el posoperatorio |
+| **Cochrane** (Burton y colaboradores, 2014) | Niños y adultos | En niños, una media de 3 episodios de dolor de garganta en el primer año tras la cirugía (uno de ellos, el del posoperatorio) frente a 3,6 sin operar: 0,6 episodios menos (calidad moderada); sin diferencia clara en los episodios moderados o graves; datos insuficientes en adultos |
+| **NATTINA** (Wilson y colaboradores, *Lancet*, 2023) | 453 adultos de 16 a 65 años con amigdalitis recurrente en el Reino Unido | En 24 meses, mediana de 23 días de dolor de garganta con cirugía inmediata frente a 30 con tratamiento conservador; razón de tasas de días de dolor de 0,53 (casi la mitad); la complicación más frecuente fue la hemorragia (19 % de los operados) |
 
 En resumen, la cirugía **reduce de forma moderada** los episodios y los días de dolor en personas **muy afectadas**, sobre todo durante el primer o segundo año; en las poco afectadas, la diferencia es pequeña. Contra esto pesan los riesgos:
 
@@ -188,16 +188,16 @@ La evolución natural es **favorable**: la frecuencia de episodios tiende a dism
 ## Fuentes
 
 1. Mitchell RB, et al. Clinical Practice Guideline: Tonsillectomy in Children (Update). *Otolaryngol Head Neck Surg*. 2019;160(1 Suppl):S1-S42.
-2. Wilson JA, et al. Tonsillectomy versus conservative management for adults with recurrent acute tonsillitis in the UK (NATTINA): a multicentre, open-label, randomised controlled trial. *Lancet*. 2023;401:2051-9.
+2. Wilson JA, et al. Tonsillectomy versus conservative management for adults with recurrent acute tonsillitis in the UK (NATTINA): a multicentre, open-label, randomised controlled trial. *Lancet*. 2023;401:2051-2059. doi:10.1016/S0140-6736(23)00519-6
 3. Paradise JL, et al. Efficacy of tonsillectomy for recurrent throat infection in severely affected children. *N Engl J Med*. 1984;310:674-83.
 4. Paradise JL, et al. Tonsillectomy and adenotonsillectomy for recurrent throat infection in moderately affected children. *Pediatrics*. 2002;110:7-15.
 5. Lock C, et al. North of England and Scotland Study of Tonsillectomy and Adeno-tonsillectomy in Children (NESSTAC). *Health Technol Assess*. 2010;14(13).
 6. Burton MJ, et al. Tonsillectomy or adenotonsillectomy versus non-surgical treatment for chronic/recurrent acute tonsillitis. *Cochrane Database Syst Rev*. 2014;(11):CD001802.
 7. Šumilo D, et al. Incidence of indications for tonsillectomy and frequency of evidence-based surgery: a 12-year retrospective cohort study of primary care electronic records. *Br J Gen Pract*. 2019;69:e33-e41.
 8. National Institute for Health and Care Excellence. [Sore throat (acute): antimicrobial prescribing (NG84)](https://www.nice.org.uk/guidance/ng84). 2018.
-9. Scottish Intercollegiate Guidelines Network. Management of sore throat and indications for tonsillectomy (SIGN 117). 2010.
+9. Scottish Intercollegiate Guidelines Network. Management of sore throat and indications for tonsillectomy (SIGN 117). 2010 (la web del SIGN la marca hoy como desactualizada, con más de 10 años).
 10. Cervera J, et al. Indicaciones de amigdalectomía y adenoidectomía: documento de consenso entre la Sociedad Española de Otorrinolaringología y Patología Cérvicofacial y la Asociación Española de Pediatría. *Acta Otorrinolaringol Esp*. 2006;57:59-65.
-11. Piñeiro Pérez R, et al. Recomendaciones sobre el diagnóstico y tratamiento de la faringoamigdalitis aguda. *An Pediatr (Barc)*. 2020;93:206.e1-206.e8.
+11. Piñeiro Pérez R, et al. Actualización del documento de consenso sobre el diagnóstico y tratamiento de la faringoamigdalitis aguda (SEIP, SEUP, AEPap, SEPEAP). *An Pediatr (Barc)*. 2020;93(3):206.e1-206.e8. doi:10.1016/j.anpedi.2020.05.004
 12. Sociedad Española de Otorrinolaringología y Cirugía de Cabeza y Cuello. [SEORL-CCC](https://seorl.net/).
 
 *Fuentes revisadas en diciembre de 2026.*

@@ -31,7 +31,7 @@ Para el otorrinolaringólogo y el médico de familia, la mononucleosis importa p
 - La **seroprevalencia del VEB** supera el 90 % en adultos de todo el mundo (Dunmire y colaboradores, *Journal of Clinical Virology*, 2018).
 - En los países de ingresos bajos, casi todos los niños se infectan en los primeros años de vida, con síntomas leves o sin ellos, y la mononucleosis típica es rara.
 - En los países de ingresos altos, como España o el Reino Unido, una parte importante de la población llega a la adolescencia sin haberse infectado; cuando la primoinfección ocurre entre los **15 y los 24 años**, entre una cuarta parte y más de la mitad de los casos da el cuadro clínico completo.
-- Es una causa frecuente de baja escolar y universitaria prolongada; alrededor de **1 de cada 10 personas** sigue con cansancio importante a los 6 meses (estudio de cohortes de Dubbo, Hickie y colaboradores, *BMJ*, 2006).
+- Es una causa frecuente de baja escolar y universitaria prolongada; en un estudio de cohortes australiano tras la mononucleosis, la fiebre Q o el virus del río Ross, alrededor de **1 de cada 10 personas** (12 %) seguía con cansancio incapacitante a los 6 meses (Hickie y colaboradores, *BMJ*, 2006).
 - En España no hay registros nacionales de la incidencia de mononucleosis, porque no es una enfermedad de declaración obligatoria.
 
 ## Causas y factores de riesgo
@@ -115,7 +115,7 @@ No existe un tratamiento que acorte de forma clara la infección. El tratamiento
 - **Evitar el alcohol** mientras las transaminasas estén elevadas.
 - **Antivirales** (aciclovir, valaciclovir): reducen la eliminación del virus en la saliva, pero no mejoran de forma relevante los síntomas; no se recomiendan de rutina.
 - **Corticoides sistémicos**: la revisión Cochrane (Rezk y colaboradores, 2015) no encontró pruebas suficientes para usarlos en el control de los síntomas en casos no complicados. Se reservan para **obstrucción inminente de la vía aérea**, anemia hemolítica o trombocitopenia graves y algunas complicaciones neurológicas. Ver [corticoides sistémicos en ORL](../../farmacos/corticoides-sistemicos-en-orl/).
-- **Antibióticos**: solo si hay una infección bacteriana demostrada o muy probable (por ejemplo, estreptococo positivo con clínica compatible o absceso). Se evitan la **amoxicilina y la ampicilina** por el exantema: en series antiguas aparecía en casi todos los pacientes; en estudios más recientes, como el de Chovel-Sella y colaboradores (*Pediatrics*, 2013) en niños, en alrededor de un tercio, poco más que sin antibiótico. Este exantema **no** es una alergia verdadera a la penicilina, pero conviene que lo valore un profesional antes de etiquetarlo. Ver [antibióticos en las infecciones ORL](../../farmacos/antibioticos-en-las-infecciones-orl/).
+- **Antibióticos**: solo si hay una infección bacteriana demostrada o muy probable (por ejemplo, estreptococo positivo con clínica compatible o absceso). Se evitan la **amoxicilina y la ampicilina** por el exantema: en series antiguas aparecía en casi todos los pacientes; en estudios más recientes, como el de Chovel-Sella y colaboradores (*Pediatrics*, 2013) en niños, con una frecuencia mucho menor que la de las series antiguas (las revisiones recientes la sitúan entre un 15 y un 33 %). Este exantema **no** es una alergia verdadera a la penicilina, pero conviene que lo valore un profesional antes de etiquetarlo. Ver [antibióticos en las infecciones ORL](../../farmacos/antibioticos-en-las-infecciones-orl/).
 - **Manejo de la vía aérea en el hospital**: corticoides, cánula nasofaríngea y, en casos excepcionales, intubación o traqueotomía. La **amigdalectomía en fase aguda** se reserva para casos muy seleccionados de obstrucción grave que no responde o con absceso asociado.
 
 ### Deporte y bazo
@@ -174,11 +174,11 @@ La mayoría de las personas mejora en **2-4 semanas**: la fiebre y el dolor de g
 
 1. Ebell MH, et al. Does this patient have infectious mononucleosis? The Rational Clinical Examination systematic review. *JAMA*. 2016;315:1502-9.
 2. Dunmire SK, Verghese PS, Balfour HH Jr. Primary Epstein-Barr virus infection. *J Clin Virol*. 2018;102:84-92.
-3. Sylvester JE, Buchanan BK, Silva TW. Infectious mononucleosis: rapid evidence review. *Am Fam Physician*. 2023;107(1):71-8.
-4. Damania B, Kenney SC, Raab-Traub N. Epstein-Barr virus: biology and clinical disease. *Cell*. 2022;185:3652-70.
+3. Sylvester JE, Buchanan BK, Silva TW. Infectious mononucleosis: rapid evidence review. *Am Fam Physician*. 2023;107(1):71-78.
+4. Damania B, Kenney SC, Raab-Traub N. Epstein-Barr virus: biology and clinical disease. *Cell*. 2022;185(20):3652-3670. doi:10.1016/j.cell.2022.08.026
 5. Rezk E, et al. Steroids for symptom control in infectious mononucleosis. *Cochrane Database Syst Rev*. 2015;(11):CD004402.
 6. Bjornevik K, et al. Longitudinal analysis reveals high prevalence of Epstein-Barr virus associated with multiple sclerosis. *Science*. 2022;375:296-301.
-7. Chovel-Sella A, et al. Incidence of rash after amoxicillin treatment in children with infectious mononucleosis. *Pediatrics*. 2013;131:e1424-7.
+7. Chovel-Sella A, et al. Incidence of rash after amoxicillin treatment in children with infectious mononucleosis. *Pediatrics*. 2013;131(5):e1424-e1427.
 8. Becker JA, Smith JA. Return to play after infectious mononucleosis. *Sports Health*. 2014;6:232-8.
 9. Hickie I, et al. Post-infective and chronic fatigue syndromes precipitated by viral and non-viral pathogens: prospective cohort study. *BMJ*. 2006;333:575.
 10. Womack J, Jimenez M. Common questions about infectious mononucleosis. *Am Fam Physician*. 2015;91:372-6.

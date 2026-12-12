@@ -1,51 +1,7 @@
-Lote A04 — datos no verificados del todo (12/12/2026)
-Nota general: el cupo de búsquedas web de la sesión ya estaba agotado al empezar este lote (0 búsquedas posibles). Todo se redactó con conocimiento propio y comprobando la coherencia con fichas ya escritas por otros (enfermedades 21 y 24, dudas E*). Conviene una revisión con fuentes.
-
-13 Hipoacusia laboral y legislación / Occupational hearing loss and regulations
-- RD 286/2006: valores 80/85/87 dB(A) y 135/137/140 dB(C) seguros; la periodicidad de las audiometrías («cada 5 años» por encima de 80 y «cada 3» por encima de 85) es de memoria y se presenta como orientativa.
-- Nelson DI et al. Am J Ind Med 2005;48:446-58 (16 % de la hipoacusia discapacitante atribuible al ruido laboral): cifra y paginación de memoria.
-- «Alrededor de uno de cada cuatro trabajadores europeos expuestos a ruido fuerte al menos un cuarto de la jornada» (encuestas europeas de condiciones de trabajo, EWCS/Eurofound): de memoria, sin edición concreta.
-- Hipoacusia por ruido «una de las enfermedades profesionales más comunicadas» del grupo 2 en España: sin cifra de CEPROSS (no se pudo consultar).
-- Clasificación tipo Klockhoff: tabla simplificada sin umbrales; comprobar con el Protocolo de vigilancia sanitaria específica de ruido (año de edición no confirmado, se cita sin año).
-- Directiva 2003/10/CE, DOUE L42, p. 38-44: paginación de memoria.
-- Se quitó el enlace al BOE del RD 1299/2006 (no pude confirmar el identificador BOE-A-2006-22169).
-- OSHA 29 CFR 1910.95 (90 dBA, intercambio de 5 dB, programa desde 85 dBA, audiometría anual) y NIOSH 1998 (85 dBA, 3 dB): de memoria, bien establecidos.
-- Solo EN: periodicidad de la HSE (inicial, anual dos años y luego cada tres), guía L108 (3.ª ed.), «Sound Advice», Industrial Injuries Disablement Benefit (sordera laboral como enfermedad prescrita) y obligación de declarar por RIDDOR tras diagnóstico escrito: de memoria.
-- ACOEM (rara vez >75 dB en agudos y >40 dB en graves; estabilización a 10-15 años): de memoria (ya señalado en E-dudas de la ficha 21).
-- Fuentes 2023-2026: Natarajan 2023 (cita de memoria), nota de la OMS 2026 y Lancet Commission 2024; faltan fuentes recientes específicas de hipoacusia laboral.
-
-14 Lengua de signos, comunidad sorda y accesibilidad / Sign language, the Deaf community and accessibility
-- WFD: «unos 70 millones de personas sordas y más de 300 lenguas de signos»: cifras de la WFD de memoria.
-- «Más del 90 % de los niños sordos nacen de padres oyentes»: dato clásico (Mitchell y Karchmer 2004), de memoria.
-- Juegos Sordolímpicos desde 1924 y retractación de Milán 1880 en Vancouver 2010 (ICED): de memoria.
-- 14 de junio, Día Nacional de las Lenguas de Signos Españolas; 23 de septiembre, Día Internacional (ONU): de memoria.
-- Ley 11/2023 como trasposición del Acta Europea de Accesibilidad (incluido el acceso al 112): de memoria; título de la ley abreviado.
-- Ley 13/2022 de Comunicación Audiovisual: obligaciones de subtitulado e interpretación sin cifras; no verificado al detalle.
-- Ley 17/2010 de la lengua de signos catalana: de memoria.
-- CNLSE dependiente del Real Patronato sobre Discapacidad: de memoria.
-- Solo EN: BSL (Scotland) Act 2015, BSL Act 2022, Accessible Information Standard (DCB1605), emergencySMS y servicio 999 BSL: de memoria. Estimación de la BDA de usuarios de BSL dejada sin cifra («decenas de miles») porque no pude confirmar los 87.000.
-- Joint Committee on Infant Hearing 2019, J Early Hear Detect Interv 4(2):1-44; Humphries 2012 Harm Reduct J 9:16; Hall 2017 Matern Child Health J 21:961-5: de memoria.
-- Solo hay fuentes 2023-2026 normativas (Ley 11/2023, nota OMS 2026); no pude buscar estudios recientes sobre salud de personas sordas signantes.
-
-15 Terapia sonora y tratamiento de los acúfenos / Sound therapy and tinnitus management
-- Actualización 2026 de la guía de acúfenos de la AAO-HNSF: no verificada directamente (igual que en las dudas de la ficha 24); se cita sin autores, volumen ni páginas y se le atribuyen solo ideas generales.
-- Fuller 2020 Cochrane: «28 ensayos», de memoria.
-- Grados del THI (McCombe 2001, Clin Otolaryngol 26:388-93) y Newman 1996 (Arch Otolaryngol 122:143-8): de memoria.
-- Lenire autorizado por la FDA en 2023 (De Novo): de memoria.
-- NICE NG155: recomendación de audífonos si la pérdida afecta a la comunicación y EMTr solo en investigación: resumen de memoria.
-- Línea 024 (España) y Samaritans 116 123 (Reino Unido): de memoria.
-- Solo EN: cambio de nombre de la British Tinnitus Association a «Tinnitus UK» (2023) y oferta de TCC en NHS Talking Therapies: de memoria.
-- Situación en España (unidades de acúfenos en algunos hospitales, acceso limitado a TCC, generadores no financiados en adultos): valoración general, sin fuente concreta.
-- Fuente 2023-2026: solo la actualización AAO-HNS 2026 (no verificada).
-
-16 Logopedia: qué hace y cuándo / Speech and language therapy: what it does and when
-- Norbury 2016 (7,58 % de trastorno del desarrollo del lenguaje), J Child Psychol Psychiatry 57:1247-57: cifra y paginación de memoria.
-- Tartamudez: ~5 % de los niños en algún momento y ~1 % de los adultos (Yairi y Ambrose 2013, J Fluency Disord 38:66-87): de memoria.
-- Brady 2016 Cochrane (57 ensayos) y Big CACTUS (Palmer 2019 Lancet Neurol 18:821-33): de memoria.
-- Dziewas 2021 Eur Stroke J (guía ESO/ESSD de disfagia en el ictus): se quitaron las páginas por no estar seguro.
-- NICE NG236 (rehabilitación del ictus, 2023): de memoria.
-- Hitos de alerta del lenguaje por edad: orientativos, de manuales y consensos (sin una fuente única).
-- Inclusión de la logopedia en la cartera común (RD 1030/2006, anexo III, rehabilitación): de memoria.
-- Se quitó el enlace a la web del Consejo General de Colegios de Logopedas (URL no confirmada).
-- Solo EN: autoderivación en muchas zonas del NHS, planes EHC en Inglaterra, marco IDDSI: de memoria.
-- No se citó el ensayo PD COMM (LSVT LOUD frente a logopedia del NHS) porque no pude confirmar revista ni año; solo hay una fuente de 2023-2026 (NICE NG236).
+Lote A04 — revisión con buscador (12/12/2026)
+Corregido: periodicidad de audiometrías del RD 286/2006 (art. 11: como mínimo cada 5/3 años, confirmada en el BOE) en ES y EN; cifra de Eurofound (28 % en la 6.ª EWCS, 2015); enlace BOE del RD 1299/2006 restaurado (BOE-A-2006-22169); guía AAO-HNSF de acúfenos 2026 confirmada (suplemento de agosto de 2026) y enlazada; páginas y DOI de Dziewas 2021 (Eur Stroke J 6(3):LXXXIX-CXV); añadido el ensayo PD COMM (Sackley, BMJ 2024;386:e078341) en ES y EN. Confirmados: Nelson 2005 (Am J Ind Med 48:446-58, 16 %), valores 80/85/87 dB(A) y 135/137/140 dB(C).
+Queda sin comprobar del todo:
+- 13: periodicidad HSE (inicial, anual dos años y luego cada tres) solo confirmada de forma indirecta; año de edición del Protocolo de vigilancia sanitaria de ruido; falta una fuente reciente específica de hipoacusia laboral.
+- 14: cifra de la BDA de usuarios de BSL (se deja sin cifra).
+- 15: primer autor y paginación de la guía AAO-HNSF 2026 (se cita como institucional).
+- 16: hitos del lenguaje por edad (orientativos, sin fuente única).

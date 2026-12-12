@@ -21,7 +21,7 @@ El oído interno de un bebé está completamente formado al nacer, y los primero
 
 Hacer la prueba **solo** a los bebés con factores de riesgo detecta apenas la mitad de los casos: muchos niños con [hipoacusia congénita](../../enfermedades/hipoacusia-congenita/) no tienen ningún antecedente. Por eso las recomendaciones españolas e internacionales piden un **cribado universal**, es decir, ofrecido a todos los recién nacidos.
 
-En España, el Consejo Interterritorial del Sistema Nacional de Salud aprobó en **2003** el programa de detección precoz de la hipoacusia en recién nacidos, que forma parte de la cartera común de servicios. Todas las comunidades autónomas lo aplican y la cobertura supera de forma general el 95 % de los nacidos. La **CODEPEH** (Comisión para la Detección Precoz de la Hipoacusia, que agrupa a ORL, pediatras, audiólogos y familias a través de FIAPAS) publica recomendaciones periódicas; las de **2020** (publicadas en *Acta Otorrinolaringológica Española* en 2021) actualizaron el programa con lo aprendido en la última década, incluido el citomegalovirus congénito y la genética. En el Reino Unido, el NHS Newborn Hearing Screening Programme funciona desde mediados de la década de 2000.
+En España, el Consejo Interterritorial del Sistema Nacional de Salud aprobó en **2003** el programa de detección precoz de la hipoacusia en recién nacidos, que forma parte de la cartera común de servicios. Está implantado en todas las comunidades autónomas desde 2010 y se ofrece a todos los recién nacidos, por lo general antes del alta de la maternidad; en 2023-2024 el Ministerio de Sanidad aprobó un documento de requisitos y recomendaciones para homogeneizar el programa y su evaluación. La **CODEPEH** (Comisión para la Detección Precoz de la Hipoacusia, que agrupa a ORL, pediatras, audiólogos y familias a través de FIAPAS) publica recomendaciones periódicas; las de **2020** (publicadas en *Acta Otorrinolaringológica Española* en 2021) actualizaron el programa con lo aprendido en la última década, incluido el citomegalovirus congénito y la genética. En el Reino Unido, el NHS Newborn Hearing Screening Programme funciona desde mediados de la década de 2000.
 
 ## Cómo se hace la prueba
 
@@ -112,16 +112,16 @@ Si se confirma una hipoacusia permanente:
 
 ## Fuentes
 
-1. Núñez-Batalla F, et al. New-born hearing screening programmes in 2020: CODEPEH recommendations. *Acta Otorrinolaringol Esp (Engl Ed)*. 2021;72:312-23.
-2. CODEPEH. Hipoacusia infantil progresiva, de aparición tardía o adquirida: recomendaciones CODEPEH 2023. *Revista Española de Discapacidad*. 2023.
+1. Núñez-Batalla F, et al. New-born hearing screening programmes in 2020: CODEPEH recommendations. *Acta Otorrinolaringol Esp (Engl Ed)*. 2021;72(5):312-23. doi:10.1016/j.otoeng.2020.06.009.
+2. Núñez Batalla F, Jáudenes Casaubón C, Sequí Canet JM, Vivanco Allende A, Zubicaray Ugarteche J. Sorderas postnatales. Sordera infantil progresiva, de desarrollo tardío o adquirida: recomendaciones CODEPEH 2023. *Revista Española de Discapacidad*. 2024;12(1):197-211. doi:10.5569/2340-5104.12.01.10.
 3. Joint Committee on Infant Hearing. Year 2019 position statement: principles and guidelines for early hearing detection and intervention programs. *J Early Hear Detect Interv*. 2019;4(2):1-44.
-4. Ministerio de Sanidad y Consumo. Programa de detección precoz de la hipoacusia en recién nacidos. Acuerdo del Consejo Interterritorial del Sistema Nacional de Salud. Madrid; 2003.
+4. Ministerio de Sanidad. [Requisitos y recomendaciones para el desarrollo del programa de cribado neonatal de hipoacusia](https://sanidad.gob.es/areas/promocionPrevencion/cribado/cribadoNeonatal/hipoacusia/docs/Requisitos_RecomendacionesProgramaCribadoHipoacusia.pdf). Ponencia de Cribado Poblacional (octubre de 2023) y Comisión de Salud Pública (enero de 2024). Madrid; 2024.
 5. Organización Mundial de la Salud. [World report on hearing](https://www.who.int/publications/i/item/9789240020481). Ginebra: OMS; 2021.
 6. Yoshinaga-Itano C, et al. Language of early- and later-identified children with hearing loss. *Pediatrics*. 1998;102:1161-71.
 7. Ching TYC, et al. Age at intervention for permanent hearing loss and 5-year language outcomes. *Pediatrics*. 2017;140:e20164274.
 8. NHS England. [NHS newborn hearing screening programme](https://www.gov.uk/government/collections/newborn-hearing-screening-programme-nhsp-operational-guidance). Operational guidance.
-9. Rawlinson WD, et al. Congenital cytomegalovirus infection in pregnancy and the neonate: consensus recommendations for prevention, diagnosis, and therapy. *Lancet Infect Dis*. 2017;17:e177-88.
-10. Lv J, et al. AAV1-hOTOF gene therapy for autosomal recessive deafness 9: a single-arm trial. *Lancet*. 2024;403:2317-25.
+9. Rawlinson WD, et al. Congenital cytomegalovirus infection in pregnancy and the neonate: consensus recommendations for prevention, diagnosis, and therapy. *Lancet Infect Dis*. 2017;17(6):e177-88. doi:10.1016/S1473-3099(17)30143-3.
+10. Lv J, et al. AAV1-hOTOF gene therapy for autosomal recessive deafness 9: a single-arm trial. *Lancet*. 2024;403(10441):2317-25. doi:10.1016/S0140-6736(23)02874-X.
 11. PrevInfad (AEPap). Cribado de la hipoacusia infantil. Recomendaciones PrevInfad.
 
 *Fuentes revisadas en diciembre de 2026.*

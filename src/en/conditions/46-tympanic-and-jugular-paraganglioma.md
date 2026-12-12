@@ -128,7 +128,7 @@ Many paragangliomas grow **very slowly**: in the study by Jansen and colleagues 
 
 ### Metastatic or progressive disease with no other options
 
-Options include radionuclide therapy targeting somatostatin receptors (lutetium-177-DOTATATE), chemotherapy, tyrosine kinase inhibitors and, more recently, HIF-2α inhibitors such as **belzutifan**, approved by the FDA in 2025 for advanced phaeochromocytoma and paraganglioma. Availability in Spain should be checked in CIMA, and in the UK with the MHRA and NICE.
+Options include radionuclide therapy targeting somatostatin receptors (lutetium-177-DOTATATE), chemotherapy, tyrosine kinase inhibitors and, more recently, HIF-2α inhibitors such as **belzutifan**, approved by the FDA in May 2025 for advanced phaeochromocytoma and paraganglioma (responses in about 26% in the phase 2 LITESPARK-015 trial). Availability in Spain should be checked in CIMA, and in the UK with the MHRA and NICE.
 
 | Option | Best for | Advantages | Drawbacks |
 |---|---|---|---|
@@ -188,6 +188,6 @@ Sporadic cases cannot be prevented. In **carriers of genetic variants**, prevent
 10. Suárez C, et al. Jugular and vagal paragangliomas: systematic study of management with surgery and radiotherapy. *Head Neck*. 2013;35(8):1195-204.
 11. Fisch U, Mattox D. *Microsurgery of the Skull Base*. Thieme; 1988 (Fisch classification).
 12. Flint PW, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Elsevier; 2021 (chapter on temporal bone tumours).
-13. U.S. Food and Drug Administration. Approval of belzutifan for advanced phaeochromocytoma and paraganglioma (2025).
+13. U.S. Food and Drug Administration. [FDA approves belzutifan for pheochromocytoma or paraganglioma](https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-belzutifan-pheochromocytoma-or-paraganglioma). 14 May 2025.
 
 *Sources reviewed in December 2026.*

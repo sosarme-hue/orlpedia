@@ -38,7 +38,7 @@ La gravedad de la parálisis se suele graduar con la **escala de House-Brackmann
 - **Incidencia:** la referencia clásica (Sweeney y Gilden, *J Neurol Neurosurg Psychiatry*, 2001) estima unos **5 casos por 100.000 habitantes y año** en Estados Unidos y sitúa el síndrome como causa de hasta un **12 %** de las parálisis faciales periféricas. No hay registros específicos en España; las cifras europeas disponibles son de series hospitalarias.
 - **Contexto del zóster:** el herpes zóster afecta a alrededor de **1 de cada 3 personas a lo largo de la vida**, con una incidencia que en Europa ronda los **3-5 casos por 1.000 personas y año**, y que crece claramente a partir de los 50 años. Solo una pequeña fracción de los zósteres afecta al oído.
 - **Edad:** es más frecuente en mayores de 60 años; en niños es raro y suele tener mejor pronóstico.
-- **Complicaciones neurológicas:** un estudio nacional danés publicado en 2023 sobre el síndrome de Ramsay Hunt con **meningitis por VVZ concomitante** estimó una incidencia media de **1,6 casos por millón de adultos y año**, lo que recuerda que la meningitis asociada es rara pero real.
+- **Complicaciones neurológicas:** un estudio nacional danés publicado en 2023 (Petersen y colaboradores, 37 pacientes entre 2015 y 2020) sobre el síndrome de Ramsay Hunt con **meningitis por VVZ concomitante** estimó una incidencia media de **1,6 casos por millón de adultos y año**, lo que recuerda que la meningitis asociada es rara pero real.
 
 ## Causas y factores de riesgo
 
@@ -186,9 +186,9 @@ El pronóstico es **peor que el de la parálisis de Bell**: mientras que con tra
 3. Uscategui T, Dorée C, Chamberlain IJ, Burton MJ. Corticosteroids as adjuvant to antiviral treatment in Ramsay Hunt syndrome (herpes zoster oticus with facial palsy) in adults. *Cochrane Database Syst Rev*. 2008;(3):CD006852.
 4. Uscategui T, Dorée C, Chamberlain IJ, Burton MJ. Antiviral therapy for Ramsay Hunt syndrome (herpes zoster oticus with facial palsy) in adults. *Cochrane Database Syst Rev*. 2008;(4):CD006851.
 5. de Ru JA, van Benthem PP. Combination therapy is preferable for patients with Ramsay Hunt syndrome. *Otol Neurotol*. 2011;32(5):852-5.
-6. Monsanto RDC, et al. Treatment and prognosis of facial palsy on Ramsay Hunt syndrome: results based on a review of the literature. *Int Arch Otorhinolaryngol*. 2016;20(4):394-400.
+6. Monsanto RC, et al. Treatment and prognosis of facial palsy on Ramsay Hunt syndrome: results based on a review of the literature. *Int Arch Otorhinolaryngol*. 2016;20(4):394-400. doi:10.1055/s-0036-1584267.
 7. Baugh RF, et al. Clinical practice guideline: Bell's palsy. *Otolaryngol Head Neck Surg*. 2013;149(3 Suppl):S1-27 (AAO-HNS; excluye el Ramsay Hunt, útil para la valoración de la parálisis facial).
-8. Estudio nacional danés sobre síndrome de Ramsay Hunt con meningitis por virus varicela-zóster concomitante (Universidad de Aalborg), 2023.
+8. Petersen PT, Bodilsen J, et al. Ramsay Hunt syndrome and concurrent varicella-zoster virus meningitis in Denmark: a nationwide cohort study. *J Med Virol*. 2023;95(12):e29291.
 9. Lal H, et al. Efficacy of an adjuvanted herpes zoster subunit vaccine in older adults (ZOE-50). *N Engl J Med*. 2015;372:2087-96.
 10. Cunningham AL, et al. Efficacy of the herpes zoster subunit vaccine in adults 70 years of age or older (ZOE-70). *N Engl J Med*. 2016;375:1019-32.
 11. Ministerio de Sanidad. [Recomendaciones de vacunación frente a herpes zóster](https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/) (2021 y actualizaciones posteriores).

@@ -72,7 +72,7 @@ In the United States, about 7-8% of adults reported a voice problem in the past 
 
 ### How many people, and why it matters
 
-In the 2021 Census of England and Wales (Office for National Statistics, published January 2023), about **0.5% of people aged 16 and over** (around 262,000) reported a gender identity different from their sex registered at birth. In the United States, the Williams Institute (2022) estimated that 0.5-0.6% of adults are trans. Spain has no reliable population data. Spain's **Law 4/2023** of 28 February, on the real and effective equality of trans people, recognises the right to appropriate healthcare without discrimination; how services are organised depends on each autonomous region. In the UK, NHS gender dysphoria clinics include speech and language therapy, although waiting times are long.
+In the 2021 Census of England and Wales (Office for National Statistics, published January 2023), about **0.5% of people aged 16 and over** (around 262,000) reported a gender identity different from their sex registered at birth. In the United States, the Williams Institute estimated in 2022 that 0.5% of adults are trans (about 1.3 million), and about 0.8% in a 2025 update based on 2021-2023 data. Spain has no reliable population data. Spain's **Law 4/2023** of 28 February, on the real and effective equality of trans people, recognises the right to appropriate healthcare without discrimination; how services are organised depends on each autonomous region. In the UK, NHS gender dysphoria clinics include speech and language therapy, although waiting times are long.
 
 For many trans people the voice is **what most "gives away"** their assigned sex, on the phone or in the street, and it is linked to anxiety, isolation and risk of harassment. But not everyone wants to change it: some are comfortable with their voice, others seek an androgynous voice or a clearly feminine or masculine one. **The person sets the goal**, not a number of hertz. **Non-binary** people may want a neutral or flexible voice they can adjust to the setting; WPATH (2022) stresses an individual approach.
 
@@ -151,7 +151,7 @@ See also the [dysphonia and hoarseness guidelines](../../guias/guias-de-disfonia
 4. Leung Y, Oates J, Chan SP. Voice, articulation, and prosody contribute to listener perceptions of speaker gender: a systematic review and meta-analysis. *J Speech Lang Hear Res*. 2018;61(2):266-97.
 5. Abitbol J, Abitbol P, Abitbol B. Sex hormones and the female voice. *J Voice*. 1999;13(3):424-46.
 6. Leyns C, et al. Effects of speech therapy for transgender women: a systematic review. *Int J Transgend Health*. 2021;22(4):360-80.
-7. Oates J, et al. Gender-affirming voice training for trans women: effectiveness of training on patient-reported outcomes and listener perceptions of voice. *J Speech Lang Hear Res*. 2023.
+7. Oates J, et al. Gender-affirming voice training for trans women: effectiveness of training on patient-reported outcomes and listener perceptions of voice. *J Speech Lang Hear Res*. 2023;66(11):4206-35. doi:10.1044/2023_JSLHR-23-00258
 8. Song TE, Jiang N. Transgender phonosurgery: a systematic review and meta-analysis. *Otolaryngol Head Neck Surg*. 2017;156(5):803-8.
 9. Kelly V, et al. Effects of gender-confirming pitch-raising surgery in transgender women: a long-term follow-up study of acoustic and patient-reported data. *J Voice*. 2019;33(5):781-91.
 10. Ziegler A, Henke T, Wiedrick J, Helou LB. Effectiveness of testosterone therapy for masculinizing voice in transgender patients: a meta-analytic review. *Int J Transgend*. 2018;19(1):25-45.
@@ -159,9 +159,10 @@ See also the [dysphonia and hoarseness guidelines](../../guias/guias-de-disfonia
 12. Dacakis G, et al. Development and preliminary evaluation of the Transsexual Voice Questionnaire for male-to-female transsexuals. *J Voice*. 2013;27(3):312-20.
 13. Roy N, Merrill RM, Gray SD, Smith EM. Voice disorders in the general population: prevalence, risk factors, and occupational impact. *Laryngoscope*. 2005;115(11):1988-95.
 14. Bhattacharyya N. The prevalence of voice problems among adults in the United States. *Laryngoscope*. 2014;124(10):2359-62.
-15. Office for National Statistics. [Gender identity, England and Wales: Census 2021](https://www.ons.gov.uk/). January 2023.
+15. Office for National Statistics. [Gender identity, England and Wales: Census 2021](https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/genderidentity/bulletins/genderidentityenglandandwales/census2021). January 2023.
 16. Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI. *Boletín Oficial del Estado*, no. 51, 1 March 2023.
 17. Cass H. Independent review of gender identity services for children and young people: final report. NHS England; April 2024.
-18. American Speech-Language-Hearing Association (ASHA). [Gender-affirming voice and communication: Practice Portal](https://www.asha.org/).
+18. American Speech-Language-Hearing Association (ASHA). [Gender-affirming voice and communication: Practice Portal](https://www.asha.org/practice-portal/professional-issues/gender-affirming-voice-and-communication/).
+19. Herman JL, Flores AR, O'Neill KK. [How many adults and youth identify as transgender in the United States?](https://williamsinstitute.law.ucla.edu/publications/trans-adults-united-states/) Williams Institute, UCLA School of Law; June 2022.
 
 *Sources reviewed in December 2026.*

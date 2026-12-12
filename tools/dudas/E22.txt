@@ -1,26 +1,17 @@
-Lote E22 — datos no verificados del todo (revisar antes de publicar)
+Lote E22 — revisión científica del 12-12-2026 (PARCIAL: se agotó el cupo de búsqueda web compartido, 200 por turno, al empezar la ficha 87)
 
-AVISO GENERAL: el cupo de búsqueda web estaba agotado cuando se redactó este lote (0 búsquedas posibles). Todas las cifras y referencias se han escrito de memoria, de forma prudente; conviene contrastarlas. Ninguna ficha lleva DOI.
+Corregido: 85 Amigdalitis recurrente (NATTINA confirmado: 453 adultos, mediana 23 frente a 30 días, IRR 0,53, hemorragia en el 19 %; DOI añadido; Šumilo 11,7 % y 1,6 millones confirmados; Cochrane Burton 2014 corregido: 3 frente a 3,6 episodios en el primer año, 0,6 menos, no «3 menos»; SIGN 117 marcada como desactualizada por el propio SIGN; Piñeiro Pérez 2020 corregido: título real «Actualización del documento de consenso...», sociedades SEIP/SEUP/AEPap/SEPEAP, DOI). 86 Mononucleosis (Sylvester 2023 AFP 107(1):71-78 confirmado; Damania 2022 Cell 185(20):3652-70 con DOI; Chovel-Sella 131(5):e1424-7 y cifra de exantema reformulada a 15-33 % de revisiones recientes; Hickie 2006: el 12 % es de la cohorte mixta VEB/fiebre Q/río Ross, reformulado).
 
-85 Amigdalitis recurrente
-- NATTINA (Wilson JA et al., Lancet 2023;401:2051-9): 453 adultos de 16-65 años, mediana 23 frente a 30 días de dolor de garganta en 24 meses; «casi la mitad de días de dolor» tras el posoperatorio (IRR ≈ 0,53). Cifras de memoria; comprobar volumen y páginas.
-- Šumilo D et al., Br J Gen Pract 2019;69:e33-e41: «alrededor del 12 %» de niños operados cumplía criterios (recuerdo 11,6-11,7 %) y «1,6 millones de niños»: de memoria.
-- Cochrane Burton 2014 (CD001802): «unos 3 episodios menos en el primer año, uno de ellos el del posoperatorio»: de memoria.
-- Porcentajes de estreptococo (20-30 % en niños, 5-15 % en adultos) y hemorragia posamigdalectomía (2-5 %): rangos clásicos, sin fuente única citada.
-- Piñeiro Pérez R et al., An Pediatr 2020;93:206.e1-e8: referencia de memoria (documento de consenso AEP/SEIP/SEORL sobre faringoamigdalitis); confirmar páginas.
-- No se ha comprobado si existe una actualización de SIGN 117 o de NICE NG84 posterior a 2018.
-- Solo una fuente de 2023-2026 (NATTINA).
+Queda sin comprobar:
+85
+- Porcentajes de estreptococo (20-30 % niños, 5-15 % adultos) y hemorragia posamigdalectomía (2-5 %): rangos clásicos sin fuente única.
+- NICE NG84: no comprobado si hay actualización posterior a 2018.
+86
+- Bjornevik 2022 «unas 32 veces» (no recontrastado en esta sesión, cifra habitual del artículo).
+- Obstrucción de vía aérea 1-3 %, rotura esplénica 0,1-0,5 %, esplenomegalia en la mitad, proporción sintomática en adolescentes: rangos de revisiones.
+- URL de NICE CKS y CDC: no se han podido abrir (dominios no accesibles desde la sesión); la de CDC podría haber cambiado.
 
-86 Mononucleosis infecciosa en ORL
-- Sylvester JE, Buchanan BK, Silva TW. Am Fam Physician 2023;107(1):71-8: existencia y título recordados («rapid evidence review»), páginas no comprobadas.
-- Damania B et al., Cell 2022;185:3652-70: de memoria.
-- Bjornevik 2022: «unas 32 veces» el riesgo de esclerosis múltiple, de memoria (cifra habitual del artículo).
-- Obstrucción de vía aérea 1-3 %, rotura esplénica 0,1-0,5 %, esplenomegalia en la mitad, sintomáticos entre «una cuarta parte y más de la mitad» de las primoinfecciones en adolescentes: rangos de revisiones.
-- Chovel-Sella 2013: «alrededor de un tercio» con amoxicilina frente a algo menos sin antibiótico (recuerdo ~30 % frente a ~23 %).
-- Hickie 2006 (Dubbo): «1 de cada 10» con fatiga a los 6 meses, de memoria (~12 %).
-- URL de NICE CKS y CDC escritas según el patrón habitual; comprobar que funcionan.
-- Solo una fuente de 2023-2026 (Sylvester 2023, no verificada).
-
+(Sin revisar: cupo de búsqueda agotado)
 87 Absceso periamigdalino
 - Incidencia «30-40/100 000/año» y «45 000 casos anuales en EE. UU.» (Herzon 1995): de memoria.
 - Recidiva 10-15 % y «en torno a 1 de cada 10» punciones que hay que repetir: rangos de series, sin fuente única.

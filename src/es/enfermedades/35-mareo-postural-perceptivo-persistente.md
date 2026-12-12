@@ -175,11 +175,11 @@ Sin tratamiento tiende a ser **crónico y fluctuante**. Con un tratamiento adecu
 
 1. Staab JP, Eckhardt-Henn A, Horii A, et al. Diagnostic criteria for persistent postural-perceptual dizziness (PPPD): consensus document of the committee for the Classification of Vestibular Disorders of the Bárány Society. *J Vestib Res*. 2017;27:191-208.
 2. Staab JP. Persistent postural-perceptual dizziness. *Semin Neurol*. 2020;40:130-7.
-3. Webster KE, et al. Non-pharmacological interventions for persistent postural-perceptual dizziness (PPPD). *Cochrane Database Syst Rev*. 2023.
-4. Comparative effectiveness of non-pharmacological treatments in patients with persistent postural-perceptual dizziness: a systematic review and effect sizes analyses. *Front Neurol*. 2024;15:1426566. doi:10.3389/fneur.2024.1426566.
-5. Effect of conservative therapy for persistent postural-perceptual dizziness: a systematic review and meta-analysis. *Front Psychiatry*. 2025.
+3. Webster KE, et al. Non-pharmacological interventions for persistent postural-perceptual dizziness (PPPD). *Cochrane Database Syst Rev*. 2023;3:CD015333. doi:10.1002/14651858.CD015333.pub2.
+4. Suica Z, Behrendt F, Ziller C, et al. Comparative effectiveness of non-pharmacological treatments in patients with persistent postural-perceptual dizziness: a systematic review and effect sizes analyses. *Front Neurol*. 2024;15:1426566. doi:10.3389/fneur.2024.1426566.
+5. Zheng et al. Effect of conservative therapy for persistent postural-perceptual dizziness: a systematic review and meta-analysis. *Front Psychiatry*. 2025;16:1676218. doi:10.3389/fpsyt.2025.1676218.
 6. Staab JP, Ruckenstein MJ. Expanding the differential diagnosis of chronic dizziness. *Arch Otolaryngol Head Neck Surg*. 2007;133:170-6.
-7. Brandt T, Dieterich M. Phobischer Attacken-Schwankschwindel, ein neues Syndrom? *Münch Med Wochenschr*. 1986;28:247-50.
+7. Brandt T, Dieterich M. Phobischer Attacken-Schwankschwindel, ein neues Syndrom? *Münch Med Wochenschr*. 1986;128:247-50.
 8. Popkirov S, Staab JP, Stone J. Persistent postural-perceptual dizziness (PPPD): a common, characteristic and treatable cause of chronic dizziness. *Pract Neurol*. 2018;18:5-13.
 9. Yagi C, Morita Y, Kitazawa M, et al. A validated questionnaire to assess the severity of persistent postural-perceptual dizziness (PPPD): the Niigata PPPD Questionnaire (NPQ). *Otol Neurotol*. 2019;40:e747-52.
 10. Organización Mundial de la Salud. [CIE-11: AB32.0 Mareo postural-perceptual persistente](https://icd.who.int/).

@@ -132,7 +132,7 @@ El ensayo **PATS** (Redline y colaboradores, *JAMA*, 2023), con 459 niños de 3 
 | **Amigdalotomía (intracapsular, parcial)** | Se reduce la amígdala dejando una fina capa sobre la cápsula (microdesbridador, radiofrecuencia o láser) | Menos dolor, menos hemorragia secundaria, vuelta más rápida a la dieta normal | Posible recrecimiento con necesidad de reintervención en una minoría; no indicada si hay sospecha de tumor |
 | **Adenoidectomía asociada** | Casi siempre se combina en el niño con apnea | Trata los dos niveles de obstrucción | Riesgos propios, menores |
 
-Una revisión Cochrane (Blackshaw y colaboradores, 2020) concluyó, con evidencia de baja certeza, que la amigdalotomía y la amigdalectomía tienen efectos parecidos sobre la apnea a corto plazo, con menos dolor y recuperación más rápida tras la amigdalotomía. En Suecia, donde existe un registro nacional de cirugía amigdalar, la amigdalotomía se ha convertido en la técnica más usada en niños con obstrucción. Las indicaciones y los matices entre sociedades se resumen en [guías de faringoamigdalitis y amigdalectomía](../../guias/guias-de-faringoamigdalitis-y-amigdalectomia/).
+Una revisión Cochrane (Blackshaw y colaboradores, 2020) concluyó, con evidencia de baja certeza, que la amigdalotomía y la amigdalectomía tienen efectos parecidos sobre la apnea a corto plazo, con menos dolor y recuperación más rápida tras la amigdalotomía. Las indicaciones y los matices entre sociedades se resumen en [guías de faringoamigdalitis y amigdalectomía](../../guias/guias-de-faringoamigdalitis-y-amigdalectomia/).
 
 La **adenoamigdalectomía resuelve o mejora mucho la apnea** en la mayoría de los niños sanos, pero la apnea **persiste** con más frecuencia en niños con obesidad, síndrome de Down o apnea grave, que necesitan estudio del sueño posterior y, a veces, CPAP u otras opciones.
 
@@ -190,7 +190,7 @@ No se puede evitar el crecimiento fisiológico, pero ayudan: **ambiente sin humo
 5. Marcus CL, Moore RH, Rosen CL, et al. A randomized trial of adenotonsillectomy for childhood sleep apnea (CHAT). *N Engl J Med*. 2013;368(25):2366-76.
 6. Redline S, Cook K, Chervin RD, et al. Adenotonsillectomy for snoring and mild sleep apnea in children: a randomized clinical trial (PATS). *JAMA*. 2023;330(21):2084-95.
 7. Wilson JA, O'Hara J, Fouweather T, et al. Conservative management versus tonsillectomy in adults with recurrent acute tonsillitis in the UK (NATTINA): a multicentre, open-label, randomised controlled trial. *Lancet*. 2023;401(10393):2051-9.
-8. Blackshaw H, Springford LR, Zhang LY, et al. Tonsillectomy versus tonsillotomy for obstructive sleep-disordered breathing in children. *Cochrane Database Syst Rev*. 2020;(4):CD011365.
+8. Blackshaw H, Springford LR, Zhang LY, Wang B, Venekamp RP, Schilder AGM. Tonsillectomy versus tonsillotomy for obstructive sleep-disordered breathing in children. *Cochrane Database Syst Rev*. 2020;4:CD011365. doi:10.1002/14651858.CD011365.pub2.
 9. Kaditis AG, Alonso Alvarez ML, Boudewyns A, et al. Obstructive sleep disordered breathing in 2- to 18-year-old children: diagnosis and management (ERS statement). *Eur Respir J*. 2016;47(1):69-94.
 10. Cervera Escario J, del Castillo Martín F, Gómez Campderá JA, et al. Indicaciones de amigdalectomía y adenoidectomía: documento de consenso entre la SEORL-CCC y la Asociación Española de Pediatría. *Acta Otorrinolaringol Esp*. 2006;57(2):59-65.
 11. Royal College of Surgeons of England. National Prospective Tonsillectomy Audit: final report. Londres; 2005.

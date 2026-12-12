@@ -92,7 +92,7 @@ En la consulta de familia se diagnostican y tratan la mayoría de los VPPB, se r
 | PPPD | Fisioterapia vestibular, y psicología o psiquiatría según el caso |
 | Mayores con caídas y mareo | Programa de prevención de caídas con valoración vestibular |
 
-En España la fisioterapia vestibular está disponible en algunos servicios de rehabilitación y unidades de otoneurología, con un acceso desigual entre comunidades; en el Reino Unido la ofrecen fisioterapeutas y audiólogos del NHS.
+En España la fisioterapia vestibular está disponible en algunos servicios de rehabilitación y unidades de otoneurología, con una disponibilidad que varía según el centro; en el Reino Unido la ofrecen fisioterapeutas y audiólogos del NHS.
 
 ## Qué no hacer
 

@@ -37,9 +37,9 @@ Several classifications exist; none correlates perfectly with symptoms, but they
 
 ## How common it is
 
-- **Worldwide:** in Gray's classic anatomical study (1978), around **80%** of adults had some degree of deviation, and a notable proportion was already present in newborns. CT and endoscopic series confirm that deviation is very common, but **most people have no symptoms**.
+- **Worldwide:** in Gray's classic anatomical study (1978), around **80%** of 2,112 adult skulls had a deviated or kinked septum, as did 58% of 2,380 newborns. CT and endoscopic series confirm that deviation is very common, but **most people have no symptoms**.
 - **Chronic nasal obstruction** is one of the most frequent reasons for referral to ENT, and septal deviation is its commonest structural cause in adults, alone or together with turbinate hypertrophy.
-- **Surgery:** [septoplasty](../../tratamientos/septoplastia/) is among the most frequent ENT operations in Europe and the United States. In the UK the NHS performs several thousand a year, and the NAIROS trial (2023) was designed precisely to clarify whether it is justified.
+- **Surgery:** [septoplasty](../../tratamientos/septoplastia/) is among the most frequent ENT operations in Europe and the United States. In England alone around 16,700 septoplasties were performed in 2019-20, according to the authors of the NAIROS trial (2023), which was designed precisely to clarify whether it is justified.
 - **Spain:** there are no reliable population data on the prevalence of symptomatic deviation; septoplasty is included in the Spanish National Health System's services when there is a functional (not cosmetic) indication. In the UK it is funded by the NHS for functional obstruction, subject to local commissioning criteria.
 
 ## Causes and risk factors
@@ -116,7 +116,7 @@ Endonasal **septoplasty** straightens the septum by removing or repositioning th
 
 | Study | Design | Main result |
 |---|---|---|
-| **Van Egmond and colleagues** (*Lancet*, 2019), Netherlands | 203 adults with obstruction and deviation; septoplasty (with or without turbinate surgery) versus non-surgical management | At 24 months, obstruction-related quality of life was clearly better in the surgical group |
+| **Van Egmond and colleagues** (*Lancet*, 2019), Netherlands | 203 adults with obstruction and deviation; septoplasty (with or without turbinate surgery) versus non-surgical management | At 12 months (primary outcome), quality of life (Glasgow Health Status Inventory) was better with surgery: 72.2 versus 63.9 points (difference 8.3); the effect was sustained up to 24 months |
 | **NAIROS, Carrie and colleagues** (*BMJ*, 2023), UK | 378 adults with at least moderate symptoms; septoplasty (188) versus defined medical management with nasal steroid and saline spray for 6 months (190) | At 6 months, SNOT-22 was 20 points better with surgery (clinically important threshold: 9 points); at 12 months the difference persisted but was smaller; greater benefit the more severe the initial symptoms |
 | **AAO-HNS consensus** (Han and colleagues, 2015) | Expert Delphi panel | Septoplasty is indicated for symptomatic obstruction with deviation that does not respond to medical treatment; CT is not needed for diagnosis |
 
@@ -178,14 +178,14 @@ A deviation without symptoms **needs no treatment or follow-up**. After surgery,
 ## Sources
 
 1. Carrie S, O'Hara J, Fouweather T, et al. Clinical effectiveness of septoplasty versus medical management for nasal airways obstruction: multicentre, open label, randomised controlled trial (NAIROS). *BMJ*. 2023;383:e075445.
-2. van Egmond MMHT, Rovers MM, Hannink G, et al. Septoplasty with or without concurrent turbinate surgery versus non-surgical management for nasal obstruction in adults with a deviated septum: a pragmatic, randomised controlled trial. *Lancet*. 2019;394:314-21.
+2. van Egmond MMHT, Rovers MM, Hannink G, et al. Septoplasty with or without concurrent turbinate surgery versus non-surgical management for nasal obstruction in adults with a deviated septum: a pragmatic, randomised controlled trial. *Lancet*. 2019;394(10195):314-21. doi:10.1016/S0140-6736(19)30354-X
 3. Han JK, Stringer SP, Rosenfeld RM, et al. Clinical consensus statement: septoplasty with or without inferior turbinate reduction. *Otolaryngol Head Neck Surg*. 2015;153:708-20.
 4. Stewart MG, Witsell DL, Smith TL, et al. Development and validation of the Nasal Obstruction Symptom Evaluation (NOSE) scale. *Otolaryngol Head Neck Surg*. 2004;130:157-63.
 5. Lipan MJ, Most SP. Development of a severity classification system for subjective nasal obstruction. *JAMA Facial Plast Surg*. 2013;15:358-61.
 6. Gray LP. Deviated nasal septum: incidence and etiology. *Ann Otol Rhinol Laryngol Suppl*. 1978;87(3 Pt 3 Suppl 50):3-20.
 7. Wise SK, Damask C, Roland LT, et al. International consensus statement on allergy and rhinology: allergic rhinitis – 2023. *Int Forum Allergy Rhinol*. 2023;13:293-859.
 8. NIHR Evidence. [Surgery for a deviated nasal septum improves quality of life more than non-surgical approaches](https://evidence.nihr.ac.uk/alert/surgery-for-a-deviated-nasal-septum-improves-quality-of-life-more-than-non-surgical-approaches). 2024.
-9. Clement PA, Gordts F; Standardisation Committee on Objective Assessment of the Nasal Airway, ERS. Consensus report on acoustic rhinometry and rhinomanometry. *Rhinology*. 2005;43:169-79.
+9. Clement PA, Gordts F; Standardisation Committee on Objective Assessment of the Nasal Airway, IRS, ERS. Consensus report on acoustic rhinometry and rhinomanometry. *Rhinology*. 2005;43:169-79.
 10. Flint PW, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Elsevier; 2021.
 11. ENT UK. [Patient information: septoplasty](https://www.entuk.org/).
 

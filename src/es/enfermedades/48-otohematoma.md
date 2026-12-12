@@ -158,12 +158,12 @@ Revisión habitual: a las **24-48 horas** (comprobar que no se ha rellenado y qu
 
 ## Fuentes
 
-1. Jones SEM, Mahendran S. Interventions for acute auricular haematoma. *Cochrane Database Syst Rev*. 2004;(2):CD004166 (actualizada en 2009; búsqueda bibliográfica hasta 2011).
+1. Jones SEM, Mahendran S. Interventions for acute auricular haematoma. *Cochrane Database Syst Rev*. 2004;(2):CD004166 (actualizada en 2011, número 3, sin cambios en las conclusiones; búsqueda bibliográfica hasta enero de 2011). doi:10.1002/14651858.CD004166.pub2.
 2. Greywoode JD, Pribitkin EA, Krein H. Management of auricular hematoma and the cauliflower ear. *Facial Plast Surg*. 2010;26(6):451-5.
 3. Giles WC, et al. Incision and drainage followed by mattress suture repair of auricular hematoma. *Laryngoscope*. 2007;117(12):2097-9.
 4. Roy S, Smith LP. A novel technique for treating auricular hematomas in mixed martial artists (ultimate fighters). *Am J Otolaryngol*. 2010;31(1):21-4.
-5. Ingvaldsen CA, Tønseth KA. Auricular haematoma. *Tidsskr Nor Laegeforen*. 2017;137.
-6. Revisión narrativa sobre el hematoma auricular en deportistas y las nuevas opciones de tratamiento. *Quality in Sport* (Universidad Nicolás Copérnico, Toruń). 2025.
+5. Ingvaldsen CA, Tønseth KA. Auricular haematoma. *Tidsskr Nor Laegeforen*. 2017;137(2):105-7. doi:10.4045/tidsskr.15.1279.
+6. Kiełbratowska B, et al. Auricular hematoma in athletes: treatment and risks of neglect. *Quality in Sport*. 2025;41:59993. doi:10.12775/QS.2025.41.59993.
 7. Pierce MC, et al. Validation of a clinical decision rule to predict abuse in young children based on bruising characteristics (TEN-4-FACESp). *JAMA Netw Open*. 2021;4(4):e215832.
 8. Flint PW, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7.ª ed. Elsevier; 2021 (capítulo de traumatismos y enfermedades del oído externo).
 9. Gleeson M, et al. *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8.ª ed. CRC Press; 2018 (capítulo de oído externo).

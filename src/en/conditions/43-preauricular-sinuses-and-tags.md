@@ -152,6 +152,6 @@ The outlook is **excellent**. Most sinuses never become infected, and those that
 7. Deshpande SA, Watson H. Renal ultrasonography not required in babies with isolated minor ear anomalies. *Arch Dis Child Fetal Neonatal Ed*. 2006;91(1):F29-30.
 8. Bahrani B, Khachemoune A. Review of accessory tragus with highlights of its associated syndromes. *Int J Dermatol*. 2014;53(12):1442-6.
 9. Joint Committee on Infant Hearing. Year 2019 position statement: principles and guidelines for early hearing detection and intervention programs. *J Early Hear Detect Interv*. 2019;4(2):1-44.
-10. Núñez-Batalla F, et al. Progressive, late-onset or acquired hearing loss in children: CODEPEH recommendations 2023. *Acta Otorrinolaringol Esp*. 2023.
+10. Núñez-Batalla F, Jáudenes-Casaubón C, Sequí-Canet JM, Vivanco-Allende A, Zubicaray-Ugarteche J. Sordera infantil progresiva, de desarrollo tardío o adquirida: recomendaciones CODEPEH 2023 [Progressive, late-onset or acquired hearing loss in children: CODEPEH recommendations 2023]. *Rev Esp Discapac*. 2024;12(1):197-211. doi:10.5569/2340-5104.12.01.10
 
 *Sources reviewed in December 2026.*

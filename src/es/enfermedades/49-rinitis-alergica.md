@@ -42,9 +42,9 @@ ARIA propone además medir el **control** con una escala visual analógica (EVA)
 
 ## Cuánto afecta
 
-- En el **mundo**, ARIA estima que la rinitis alérgica afecta a entre el **10 y el 30 % de los adultos** y hasta al **40 % de los niños**, con un aumento sostenido en las últimas décadas, sobre todo en entornos urbanos. El estudio internacional ISAAC (fase III, publicada en 2008) halló síntomas de rinoconjuntivitis en torno al 14-15 % de los adolescentes de 13-14 años, con grandes diferencias entre países.
+- En el **mundo**, ARIA estima que la rinitis alérgica afecta a entre el **10 y el 30 % de los adultos** y hasta al **40 % de los niños**, con un aumento sostenido en las últimas décadas, sobre todo en entornos urbanos. El estudio internacional ISAAC (fase III, publicada en 2009) halló síntomas actuales de rinoconjuntivitis en el 14,6 % de los adolescentes de 13-14 años, con grandes diferencias entre países.
 - En **España**, la Sociedad Española de Alergología e Inmunología Clínica (SEAIC) calcula que la padece alrededor del **20-25 % de la población**. En el estudio **Alergológica 2015**, la rinitis fue el motivo del **62 %** de las consultas de adultos a alergología (sola o con otras enfermedades) y la rinoconjuntivitis el principal motivo de consulta en los niños.
-- Entre el **40 % y la mitad** de las personas con rinitis alérgica tienen también asma, y la gran mayoría de las personas con asma alérgica tienen rinitis (ICAR 2023).
+- **Hasta el 40 %** de las personas con rinitis alérgica tienen también asma, y la gran mayoría de las personas con asma alérgica tienen rinitis (ARIA; ICAR 2023).
 - Su impacto se subestima: empeora el sueño, la concentración y el rendimiento escolar y laboral, y los costes indirectos (absentismo y, sobre todo, «presentismo») superan a los del propio tratamiento.
 
 ## Causas y factores de riesgo
@@ -198,8 +198,8 @@ La rinitis alérgica suele empezar en la infancia o la adolescencia y tiende a *
 
 ## Fuentes
 
-1. Sousa-Pinto B, Vieira RJ, Bognanni A, et al. Allergic Rhinitis and its Impact on Asthma (ARIA)-EAACI Guidelines 2024-2025 Revision: Part I — Guidelines on intranasal treatments. *Allergy*. 2025. doi:10.1111/all.70131.
-2. Sousa-Pinto B, et al. Allergic Rhinitis and its Impact on Asthma (ARIA)-EAACI Guidelines 2024-2025 Revision: Part II — Guidelines on oral and ocular treatments. *Allergy*. 2026. doi:10.1111/all.70305.
+1. Sousa-Pinto B, Vieira RJ, Bognanni A, et al. Allergic Rhinitis and its Impact on Asthma (ARIA)-EAACI Guidelines 2024-2025 Revision: Part I — Guidelines on intranasal treatments. *Allergy*. 2026;81(4):954-76. doi:10.1111/all.70131.
+2. Vieira RJ, Sousa-Pinto B, et al. Allergic Rhinitis and its Impact on Asthma (ARIA)-EAACI Guidelines 2024-2025 Revision: Part II — Guidelines on oral and ocular treatments. *Allergy*. 2026;81(6):1947-70. doi:10.1111/all.70305.
 3. Wise SK, Damask C, Roland LT, et al. International consensus statement on allergy and rhinology: allergic rhinitis – 2023. *Int Forum Allergy Rhinol*. 2023;13(4):293-859.
 4. Seidman MD, Gurgel RK, Lin SY, et al. Clinical practice guideline: allergic rhinitis. *Otolaryngol Head Neck Surg*. 2015;152(1 Suppl):S1-S43. doi:10.1177/0194599814561600.
 5. Bousquet J, Anto JM, Bachert C, et al. Allergic rhinitis. *Nat Rev Dis Primers*. 2020;6(1):95.

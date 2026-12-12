@@ -154,7 +154,7 @@ More information in [ringing or buzzing in the ear](../../sintomas/pitidos-o-zum
 
 1. National Institute for Health and Care Excellence. [Tinnitus: assessment and management (NG155)](https://www.nice.org.uk/guidance/ng155). 2020.
 2. Cima RFF, et al. A multidisciplinary European guideline for tinnitus: diagnostics, assessment, and treatment. *HNO*. 2019;67(Suppl 1):10-42.
-3. American Academy of Otolaryngology–Head and Neck Surgery Foundation. Clinical practice guideline: tinnitus (update). *Otolaryngol Head Neck Surg*. 2026.
+3. American Academy of Otolaryngology–Head and Neck Surgery Foundation. [Clinical practice guideline: tinnitus (update)](https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/cpg-tinnitus-update/). *Otolaryngol Head Neck Surg*. 2026 (August supplement).
 4. Tunkel DE, et al. Clinical practice guideline: tinnitus. *Otolaryngol Head Neck Surg*. 2014;151(2 Suppl):S1-S40.
 5. Jarach CM, et al. Global prevalence and incidence of tinnitus: a systematic review and meta-analysis. *JAMA Neurol*. 2022;79:888-900.
 6. De Ridder D, et al. Tinnitus and tinnitus disorder: theoretical and operational definitions (an international multidisciplinary proposal). *Prog Brain Res*. 2021;260:1-25.

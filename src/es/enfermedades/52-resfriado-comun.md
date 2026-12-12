@@ -190,5 +190,6 @@ El resfriado es **benigno**: se cura solo en 7-10 días en la gran mayoría de p
 12. National Institute for Health and Care Excellence. [Clinical Knowledge Summaries: common cold](https://cks.nice.org.uk/). Consultado en diciembre de 2026.
 13. U.S. Food and Drug Administration. [FDA proposes ending use of oral phenylephrine as OTC monograph nasal decongestant active ingredient](https://www.fda.gov/news-events/press-announcements/fda-proposes-ending-use-oral-phenylephrine-otc-monograph-nasal-decongestant-active-ingredient-after). Noviembre de 2024.
 14. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: centro de información de medicamentos](https://cima.aemps.es/). Consultado en diciembre de 2026.
+15. Prather AA, Janicki-Deverts D, Hall MH, Cohen S. Behaviorally assessed sleep and susceptibility to the common cold. *Sleep*. 2015;38(9):1353-9.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

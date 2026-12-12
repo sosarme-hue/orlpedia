@@ -1,5 +1,8 @@
-Lote E27: datos que no se verificaron del todo (revisar antes de publicar)
-Fecha: 12-12-2026
+Lote E27 — revisión científica (12/12/2026), PARCIAL: el cupo de búsquedas web (200 por turno, compartido) se agotó durante la revisión de la ficha 107; la 108 no se pudo comprobar.
+
+Corregido: 106 — PRGN-2012/Papzimeos: aprobación completa de la FDA en agosto de 2025 confirmada (nota de prensa de la FDA con URL); respuesta completa exacta 18/35 (51 %) en adultos con ≥3 cirugías/año; referencia del ensayo completada (Norberg SM, Valdez J, Napier S, et al. Lancet Respir Med 2025, doi:10.1016/S2213-2600(24)00368-0); situación en la UE precisada (designación huérfana EMA 2024, sin autorización). 107 — Isenberg 2008 confirmado (3,7 %, 10,1 %, 18,1 %; n.º y DOI); el «18-30 %» de alto grado se desglosa por fuente (Isenberg 18 %, Weller 30 %).
+
+Pendiente de la lista original (sin cambios salvo lo indicado):
 
 AVISO GENERAL: el cupo de búsquedas web compartido ya estaba agotado al empezar el lote (la primera búsqueda fue rechazada). Las cuatro fichas se han escrito de memoria, con fuentes que conozco bien, pero no se ha comprobado nada en línea. Ninguna ficha tiene dos fuentes de 2023-2026 verificadas; las que se citan de esos años están marcadas abajo.
 

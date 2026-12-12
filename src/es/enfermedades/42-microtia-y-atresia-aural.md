@@ -142,14 +142,14 @@ La mayoría de los niños con microtia unilateral y buena audición en el otro o
 ## Fuentes
 
 1. Zhang TY, et al. International consensus recommendations on microtia, aural atresia and functional ear reconstruction. *J Int Adv Otol*. 2019;15(2):204-8.
-2. Integrated microtia and aural atresia management (national working group recommendations). *Front Surg*. 2022;9:944223.
+2. Truong MT, Liu YC, Kohn J, et al. Integrated microtia and aural atresia management. *Front Surg*. 2022;9:944223. doi:10.3389/fsurg.2022.944223
 3. Luquetti DV, Leoncini E, Mastroiacovo P. Microtia-anotia: a global review of prevalence rates. *Birth Defects Res A Clin Mol Teratol*. 2011;91(9):813-22.
 4. Luquetti DV, et al. Microtia: epidemiology and genetics. *Am J Med Genet A*. 2012;158A(1):124-39.
 5. Jahrsdoerfer RA, et al. Grading system for the selection of patients with congenital aural atresia. *Am J Otol*. 1992;13(1):6-12.
 6. Cole RR, Jahrsdoerfer RA. The risk of cholesteatoma in congenital aural stenosis. *Laryngoscope*. 1990;100(6):576-8.
 7. Brent B. Microtia repair with rib cartilage grafts: a review of personal experience with 1000 cases. *Clin Plast Surg*. 2002;29(2):257-71.
 8. Joint Committee on Infant Hearing. Year 2019 position statement: principles and guidelines for early hearing detection and intervention programs. *J Early Hear Detect Interv*. 2019;4(2):1-44.
-9. Núñez-Batalla F, et al. Hipoacusia progresiva, de desarrollo tardío o adquirida en la infancia: recomendaciones CODEPEH 2023. *Acta Otorrinolaringol Esp*. 2023.
+9. Núñez-Batalla F, Jáudenes-Casaubón C, Sequí-Canet JM, Vivanco-Allende A, Zubicaray-Ugarteche J. Sordera infantil progresiva, de desarrollo tardío o adquirida: recomendaciones CODEPEH 2023. *Rev Esp Discapac*. 2024;12(1):197-211. doi:10.5569/2340-5104.12.01.10
 10. Lieu JEC, et al. Unilateral hearing loss in children: speech-language and school performance. *B-ENT*. 2013;Suppl 21:107-15.
 
 *Fuentes revisadas en diciembre de 2026.*

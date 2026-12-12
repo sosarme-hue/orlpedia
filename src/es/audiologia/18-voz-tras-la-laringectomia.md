@@ -141,7 +141,7 @@ En España, el acceso a prótesis de voz, filtros y laringófonos depende de la 
 5. Forastiere AA, et al. Concurrent chemotherapy and radiotherapy for organ preservation in advanced laryngeal cancer. *N Engl J Med*. 2003;349:2091-8.
 6. Hilgers FJM, Ackerstaff AH, et al. Physical and psychosocial consequences of total laryngectomy. *Clin Otolaryngol*. 1990;15:421-5.
 7. Hilgers FJM, van Dam FS, Keyzers S, et al. Rehabilitation of olfaction after laryngectomy by means of a nasal airflow-inducing maneuver: the "polite yawning" technique. *Arch Otolaryngol Head Neck Surg*. 2000;126:726-32.
-8. Lorenz KJ. Rehabilitation after total laryngectomy: a tribute to the pioneers of voice restoration in the last two centuries. *Front Med (Lausanne)*. 2017;4:81.
+8. Lorenz KJ. Rehabilitation after total laryngectomy: a tribute to the pioneers of voice restoration in the last two centuries. *Front Med (Lausanne)*. 2017;4:81. doi:10.3389/fmed.2017.00081
 9. American Speech-Language-Hearing Association. [Head and neck cancer (Practice Portal)](https://www.asha.org/practice-portal/clinical-topics/head-and-neck-cancer/). Consultado en diciembre de 2026.
 10. Watkinson JC, Clarke RW (eds.). *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8.ª ed. Boca Ratón: CRC Press; 2018.
 

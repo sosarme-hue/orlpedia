@@ -156,8 +156,8 @@ La pérdida suele ser **estable o lentamente progresiva**; la recuperación espo
 1. Strupp M, Kim JS, Murofushi T, et al. Bilateral vestibulopathy: diagnostic criteria. Consensus document of the Classification Committee of the Bárány Society. *J Vestib Res*. 2017;27:177-89.
 2. Ward BK, Agrawal Y, Hoffman HJ, Carey JP, Della Santina CC. Prevalence and impact of bilateral vestibular hypofunction: results from the 2008 US National Health Interview Survey. *JAMA Otolaryngol Head Neck Surg*. 2013;139:803-10.
 3. Zingler VC, Cnyrim C, Jahn K, et al. Causative factors and epidemiology of bilateral vestibulopathy in 255 patients. *Ann Neurol*. 2007;61:524-32.
-4. Bilateral vestibulopathy: a clinical update and proposed diagnostic algorithm. *Front Neurol*. 2023;14:1308485. doi:10.3389/fneur.2023.1308485.
-5. Decoding the bilateral vestibulopathy spectrum: etiology-based phenotypes, clinical profiles and pathways to implant candidacy. *Front Neurol*. 2026. doi:10.3389/fneur.2026.1745221.
+4. van Stiphout L, Szmulewicz DJ, Guinand N, Pérez Fornos A, Van Rompaey V, van de Berg R. Bilateral vestibulopathy: a clinical update and proposed diagnostic algorithm. *Front Neurol*. 2023;14:1308485. doi:10.3389/fneur.2023.1308485.
+5. Lorente-Piera J, Manrique-Huarte R, et al. Decoding the bilateral vestibulopathy spectrum: etiology-based phenotypes, clinical profiles and pathways to implant candidacy. *Front Neurol*. 2026;17:1745221. doi:10.3389/fneur.2026.1745221.
 6. Lucieer F, Vonk P, Guinand N, et al. Bilateral vestibular hypofunction: insights in etiologies, clinical subtypes, and diagnostics. *Front Neurol*. 2016;7:26.
 7. Cortese A, Simone R, Sullivan R, et al. Biallelic expansion of an intronic repeat in *RFC1* is a common cause of late-onset ataxia. *Nat Genet*. 2019;51:649-58.
 8. Porciuncula F, Johnson CC, Glickman LB. The effect of vestibular rehabilitation on adults with bilateral vestibular hypofunction: a systematic review. *J Vestib Res*. 2012;22:283-98.

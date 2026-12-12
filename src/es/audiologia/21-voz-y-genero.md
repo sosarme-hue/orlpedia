@@ -72,7 +72,7 @@ En Estados Unidos, alrededor del 7-8 % de los adultos refirió un problema de vo
 
 ### Cuántas personas y por qué importa
 
-En el censo de Inglaterra y Gales de 2021 (Oficina Nacional de Estadística, publicado en enero de 2023), alrededor del **0,5 % de las personas de 16 años o más** (unas 262.000) declaró una identidad de género distinta del sexo registrado al nacer. En Estados Unidos, el Williams Institute (2022) estimó un 0,5-0,6 % de adultos trans. En España no hay datos poblacionales fiables. La **Ley 4/2023**, de 28 de febrero, para la igualdad real y efectiva de las personas trans, reconoce el derecho a una atención sanitaria adecuada y sin discriminación; la organización de los servicios depende de cada comunidad autónoma.
+En el censo de Inglaterra y Gales de 2021 (Oficina Nacional de Estadística, publicado en enero de 2023), alrededor del **0,5 % de las personas de 16 años o más** (unas 262.000) declaró una identidad de género distinta del sexo registrado al nacer. En Estados Unidos, el Williams Institute estimó en 2022 un 0,5 % de adultos trans (unos 1,3 millones) y en una actualización de 2025, con datos de 2021-2023, alrededor del 0,8 %. En España no hay datos poblacionales fiables. La **Ley 4/2023**, de 28 de febrero, para la igualdad real y efectiva de las personas trans, reconoce el derecho a una atención sanitaria adecuada y sin discriminación; la organización de los servicios depende de cada comunidad autónoma.
 
 Para muchas personas trans la voz es **lo que más «delata»** su sexo asignado, al teléfono o en la calle, y se asocia con ansiedad, aislamiento y riesgo de acoso. Pero no todas quieren cambiarla: unas están cómodas con su voz, otras buscan una voz andrógina o claramente femenina o masculina. **El objetivo lo marca la persona**, no un número de hercios. Las personas **no binarias** pueden buscar una voz neutra o flexible, que modulen según el contexto; la WPATH (2022) insiste en el enfoque individual.
 
@@ -151,7 +151,7 @@ Ver también la [guía de disfonía y ronquera](../../guias/guias-de-disfonia-y-
 4. Leung Y, Oates J, Chan SP. Voice, articulation, and prosody contribute to listener perceptions of speaker gender: a systematic review and meta-analysis. *J Speech Lang Hear Res*. 2018;61(2):266-97.
 5. Abitbol J, Abitbol P, Abitbol B. Sex hormones and the female voice. *J Voice*. 1999;13(3):424-46.
 6. Leyns C, et al. Effects of speech therapy for transgender women: a systematic review. *Int J Transgend Health*. 2021;22(4):360-80.
-7. Oates J, et al. Gender-affirming voice training for trans women: effectiveness of training on patient-reported outcomes and listener perceptions of voice. *J Speech Lang Hear Res*. 2023.
+7. Oates J, et al. Gender-affirming voice training for trans women: effectiveness of training on patient-reported outcomes and listener perceptions of voice. *J Speech Lang Hear Res*. 2023;66(11):4206-35. doi:10.1044/2023_JSLHR-23-00258
 8. Song TE, Jiang N. Transgender phonosurgery: a systematic review and meta-analysis. *Otolaryngol Head Neck Surg*. 2017;156(5):803-8.
 9. Kelly V, et al. Effects of gender-confirming pitch-raising surgery in transgender women: a long-term follow-up study of acoustic and patient-reported data. *J Voice*. 2019;33(5):781-91.
 10. Ziegler A, Henke T, Wiedrick J, Helou LB. Effectiveness of testosterone therapy for masculinizing voice in transgender patients: a meta-analytic review. *Int J Transgend*. 2018;19(1):25-45.
@@ -159,9 +159,10 @@ Ver también la [guía de disfonía y ronquera](../../guias/guias-de-disfonia-y-
 12. Dacakis G, et al. Development and preliminary evaluation of the Transsexual Voice Questionnaire for male-to-female transsexuals. *J Voice*. 2013;27(3):312-20.
 13. Roy N, Merrill RM, Gray SD, Smith EM. Voice disorders in the general population: prevalence, risk factors, and occupational impact. *Laryngoscope*. 2005;115(11):1988-95.
 14. Bhattacharyya N. The prevalence of voice problems among adults in the United States. *Laryngoscope*. 2014;124(10):2359-62.
-15. Office for National Statistics. [Gender identity, England and Wales: Census 2021](https://www.ons.gov.uk/). Enero de 2023.
+15. Office for National Statistics. [Gender identity, England and Wales: Census 2021](https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/genderidentity/bulletins/genderidentityenglandandwales/census2021). Enero de 2023.
 16. Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI. *Boletín Oficial del Estado*, n.º 51, 1 de marzo de 2023.
 17. Cass H. Independent review of gender identity services for children and young people: final report. NHS England; abril de 2024.
-18. American Speech-Language-Hearing Association (ASHA). [Gender-affirming voice and communication: Practice Portal](https://www.asha.org/).
+18. American Speech-Language-Hearing Association (ASHA). [Gender-affirming voice and communication: Practice Portal](https://www.asha.org/practice-portal/professional-issues/gender-affirming-voice-and-communication/).
+19. Herman JL, Flores AR, O'Neill KK. [How many adults and youth identify as transgender in the United States?](https://williamsinstitute.law.ucla.edu/publications/trans-adults-united-states/) Williams Institute, UCLA School of Law; junio de 2022.
 
 *Fuentes revisadas en diciembre de 2026.*

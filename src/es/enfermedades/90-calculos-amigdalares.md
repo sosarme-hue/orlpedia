@@ -11,7 +11,7 @@ rel: sintomas/mal-aliento-de-origen-orl, enfermedades/amigdalitis-recurrente, tr
 **En resumen**
 
 - **Qué es:** Pequeñas masas blandas o duras, de color blanco o amarillento, formadas por células descamadas, restos de alimentos y bacterias que se quedan atrapados en las criptas de las amígdalas palatinas. Las blandas se llaman caseum; las calcificadas, tonsilolitos o cálculos amigdalares.
-- **Cuánto afecta:** Son muy frecuentes: en una serie de 150 TC consecutivas (Fauroux y colaboradores, 2013) se encontraron tonsilolitos calcificados en alrededor de una de cada cuatro personas; la mayoría no da síntomas.
+- **Cuánto afecta:** Son muy frecuentes: en una serie japonesa de 2.873 TC consecutivas (Takahashi y colaboradores, 2014) se encontraron tonsilolitos calcificados en el 40 % de los pacientes; la mayoría no da síntomas.
 - **Síntomas o cómo se detecta:** Mal aliento, sabor desagradable, sensación de algo atrapado en la garganta, a veces molestia o dolor de oído; se ven como puntos blancos en las amígdalas o salen al toser.
 - **Tratamiento y seguimiento:** Higiene bucal cuidadosa, limpieza de la lengua, gárgaras y, si se desea, irrigación suave con agua; en casos molestos y persistentes, criptólisis con láser o radiofrecuencia y, como último recurso, amigdalectomía.
 - **Cuándo consultar o ir a urgencias:** Consulta si una amígdala crece, está dura o ulcerada, sangra, duele de forma persistente en un solo lado o aparece un bulto en el cuello. Los cálculos por sí solos no son una urgencia.
@@ -28,7 +28,7 @@ Los cálculos amigdalares son una **condición benigna**: no son contagiosos, no
 
 ## Cuánto afecta
 
-- **En estudios de imagen**: la TC detecta calcificaciones amigdalares con frecuencia. En la serie de Fauroux y colaboradores (*Dentomaxillofacial Radiology*, 2013), con 150 TC consecutivas, aproximadamente el **25 %** de los pacientes tenía tonsilolitos; otras series radiológicas, con distintas técnicas y poblaciones, dan cifras menores. Las tomografías dentales de haz cónico los muestran a menudo como hallazgo casual.
+- **En estudios de imagen**: la TC detecta calcificaciones amigdalares con frecuencia. En la serie de Takahashi y colaboradores (*The Scientific World Journal*, 2014), con 2.873 TC consecutivas, el **39,9 %** de los pacientes tenía tonsilolitos, más a partir de los 50 años; la radiografía panorámica dental detecta muchos menos, y las cifras varían según la técnica y la población. Las tomografías dentales de haz cónico los muestran a menudo como hallazgo casual.
 - **Caseum no calcificado**: no hay buenos datos poblacionales, pero es una consulta habitual en atención primaria y en ORL; muchas personas lo descubren al ver salir «bolitas» blancas al toser o al mirarse la garganta.
 - **Edad**: aparecen sobre todo en **adolescentes y adultos**, más que en niños pequeños, y se asocian a amígdalas con criptas amplias tras infecciones repetidas.
 - **Halitosis**: se calcula que entre el **80 y el 90 %** del mal aliento tiene origen en la propia boca (lengua saburral, enfermedad periodontal); los cálculos amigdalares forman parte del 5-10 % restante, junto con otras causas ORL.
@@ -159,7 +159,7 @@ El pronóstico es **excelente**: los cálculos no dañan la salud general. En mu
 ## Fuentes
 
 1. Stoodley P, deBeer D, Longwell M, et al. Tonsillolith: not just a stone but a living biofilm. *Otolaryngol Head Neck Surg*. 2009;141(3):316-21.
-2. Fauroux MA, Mas C, Tramini P, Torres JH. Prevalence of palatine tonsilloliths: a retrospective study on 150 consecutive CT examinations. *Dentomaxillofac Radiol*. 2013;42(9):20120429.
+2. Takahashi A, et al. Prevalence and imaging characteristics of palatine tonsilloliths detected by CT in 2,873 consecutive patients. *ScientificWorldJournal*. 2014;2014:940960.
 3. Ferguson M, Aydin M, Mickel J. Halitosis and the tonsils: a review of management. *Otolaryngol Head Neck Surg*. 2014;151(4):567-74.
 4. Tsuneishi M, Yamamoto T, Kokeguchi S, et al. Composition of the bacterial flora in tonsilloliths. *Microbes Infect*. 2006;8(9-10):2384-9.
 5. Mitchell RB, Archer SM, Ishman SL, et al. Clinical practice guideline: tonsillectomy in children (update). *Otolaryngol Head Neck Surg*. 2019;160(1 Suppl):S1-S42.

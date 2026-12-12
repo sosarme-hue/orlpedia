@@ -11,7 +11,7 @@ rel: enfermedades/neuritis-vestibular, enfermedades/hipoacusia-subita, urgencias
 **En resumen**
 
 - **Qué es:** La inflamación del laberinto, el oído interno, que afecta a la vez al equilibrio y a la audición: produce vértigo continuo con náuseas y, en el mismo oído, pérdida de audición y acúfenos. La más frecuente es la vírica; la bacteriana, mucho más rara y grave, complica una otitis media, un colesteatoma o una meningitis.
-- **Cuánto afecta:** No hay cifras fiables de incidencia, porque la palabra «laberintitis» se usa a menudo, de forma imprecisa, para cualquier vértigo. La forma bacteriana se ha vuelto rara con los antibióticos y las vacunas, pero tras una meningitis bacteriana entre el 10 y el 30 % de los supervivientes, según el germen, queda con hipoacusia neurosensorial.
+- **Cuánto afecta:** No hay cifras fiables de incidencia, porque la palabra «laberintitis» se usa a menudo, de forma imprecisa, para cualquier vértigo. La forma bacteriana se ha vuelto rara con los antibióticos y las vacunas, pero la meningitis bacteriana sigue dejando hipoacusia neurosensorial en una parte importante de los supervivientes: alrededor de uno de cada cinco tras la meningitis neumocócica en países de renta alta (Jit, 2010).
 - **Síntomas o cómo se detecta:** Vértigo intenso de días, nistagmo, inestabilidad, oído taponado, acúfeno y pérdida de audición en un oído. Se confirma con otoscopia, audiometría y, a menudo, resonancia; hay que descartar siempre un ictus, porque un ictus del territorio de la arteria cerebelosa anteroinferior puede dar el mismo cuadro.
 - **Tratamiento y seguimiento:** Fármacos para el vértigo solo unos días, tratamiento de la pérdida de audición como una hipoacusia súbita (corticoides, valorados por ORL), antibióticos y a veces cirugía en las formas bacterianas, y rehabilitación vestibular. Audífonos o implante coclear si queda una pérdida importante.
 - **Cuándo consultar o ir a urgencias:** Un vértigo con pérdida brusca de audición debe valorarse **el mismo día**. Llama al 112 si hay fiebre alta con rigidez de nuca, confusión, dolor de cabeza intenso, dificultad para hablar, visión doble, debilidad o imposibilidad de caminar.
@@ -40,7 +40,7 @@ Tras una laberintitis bacteriana, sobre todo por **meningitis neumocócica**, el
 
 - La **laberintitis vírica** es relativamente frecuente en la práctica, pero no hay estudios poblacionales fiables de incidencia; muchas series agrupan «neuritis vestibular y laberintitis» o usan criterios distintos. En el Reino Unido, los registros de atención primaria también suelen agruparlas.
 - La **laberintitis supurada** es hoy **rara** en los países con acceso a antibióticos y vacunas, aunque sigue siendo una complicación conocida de las otitis medias complicadas y del colesteatoma (ver mastoiditis).
-- La **meningitis bacteriana** sigue siendo una causa importante de sordera adquirida en la infancia: entre el 10 y el 30 % de los supervivientes, según el germen y la serie, queda con hipoacusia neurosensorial, con las cifras más altas tras la meningitis neumocócica.
+- La **meningitis bacteriana** sigue siendo una causa importante de sordera adquirida en la infancia: la hipoacusia es la secuela grave más frecuente, y las cifras más altas se dan tras la meningitis neumocócica: un metaanálisis de 63 estudios en países de renta alta la encontró en alrededor del **21 %** de los supervivientes (Jit, *Journal of Infection*, 2010).
 - La **parotiditis** (paperas) era una causa clásica de sordera unilateral en niños no vacunados, y el **citomegalovirus congénito** es hoy la principal causa no genética de hipoacusia congénita.
 
 ## Causas y factores de riesgo
@@ -179,7 +179,7 @@ El médico de familia o el pediatra pregunta por los síntomas auditivos, la fie
 1. Chandrasekhar SS, Tsai Do BS, Schwartz SR, et al. Clinical Practice Guideline: Sudden Hearing Loss (Update). *Otolaryngol Head Neck Surg.* 2019;161(1 Suppl):S1-S45.
 2. Edlow JA, Carpenter C, Akhter M, et al. Guidelines for reasonable and appropriate care in the emergency department 3 (GRACE-3): Acute dizziness and vertigo in the emergency department. *Acad Emerg Med.* 2023;30(5):442-486.
 3. National Institute for Health and Care Excellence. Meningitis (bacterial) and meningococcal disease: recognition, diagnosis and management (NG240). Londres: NICE; 2024. [NICE](https://www.nice.org.uk/guidance/ng240)
-4. Comisión para la Detección Precoz de la Hipoacusia (CODEPEH). Recomendaciones sobre detección precoz, diagnóstico y seguimiento de la hipoacusia infantil (indicadores de riesgo, incluida la meningitis bacteriana). [CODEPEH](https://codepeh.es)
+4. Comisión para la Detección Precoz de la Hipoacusia (CODEPEH). Recomendaciones CODEPEH 2023: hipoacusia progresiva, de aparición tardía o adquirida en la infancia (vigilancia de los niños con factores de riesgo). [CODEPEH](https://codepeh.es)
 5. Strupp M, Bisdorff A, Furman J, et al. Acute unilateral vestibulopathy/vestibular neuritis: diagnostic criteria. *J Vestib Res.* 2022;32(5):389-406.
 6. Kattah JC, Talkad AV, Wang DZ, et al. HINTS to diagnose stroke in the acute vestibular syndrome. *Stroke.* 2009;40(11):3504-3510.
 7. Lee H, Sohn SI, Jung DK, et al. Sudden deafness and anterior inferior cerebellar artery infarction. *Stroke.* 2002;33(12):2807-2812.
@@ -189,3 +189,4 @@ El médico de familia o el pediatra pregunta por los síntomas auditivos, la fie
 11. Ministerio de Sanidad. Calendario común de vacunación a lo largo de toda la vida. Consejo Interterritorial del Sistema Nacional de Salud (edición vigente). [Ministerio de Sanidad](https://www.sanidad.gob.es)
 12. Flint PW, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7.ª ed. Elsevier; 2021.
 13. Watkinson JC, Clarke RW, eds. *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8.ª ed. CRC Press; 2018.
+14. Jit M. The risk of sequelae due to pneumococcal meningitis in high-income countries: a systematic review and meta-analysis. *J Infect.* 2010;61(2):114-124. doi:10.1016/j.jinf.2010.04.008

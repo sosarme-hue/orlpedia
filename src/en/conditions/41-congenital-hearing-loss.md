@@ -122,7 +122,7 @@ Treatment is **audiological, educational and family-centred**, and should start 
 | **[Bone conduction implants](../../audiologia/implantes-de-conduccion-osea/)** | Conductive loss due to malformations | Initially on a headband or softband; implantable devices later |
 | **Early intervention and [speech and language therapy](../../audiologia/logopedia-que-hace-y-cuando/)** | Everyone | Working with the family on auditory and language stimulation |
 | **Sign language** | According to the family's choice | The natural language of the Deaf community, legally recognised in Spain (Law 27/2007) and, as British Sign Language, in the UK (BSL Act 2022); bilingualism does not harm spoken language (see [sign language, the Deaf community and accessibility](../../audiologia/lengua-de-signos-comunidad-sorda-y-accesibilidad/)) |
-| **Valganciclovir** | Symptomatic congenital CMV, started within the first month | In one trial (Kimberlin, *NEJM* 2015), 6 months of treatment modestly improved hearing and neurodevelopment compared with 6 weeks; its use in isolated hearing loss without other symptoms is debated, and when started late (1 month to 3 years) it showed no benefit (Kimberlin, *J Pediatr* 2024); neutropenia must be monitored |
+| **Valganciclovir** | Symptomatic congenital CMV, started within the first month | In one trial (Kimberlin, *NEJM* 2015), 6 months of treatment modestly improved hearing and neurodevelopment compared with 6 weeks; its use in isolated hearing loss without other symptoms is debated, and when started after the first month of life it did not improve hearing in a small trial (35 children) (Kimberlin, *J Pediatr* 2024); neutropenia must be monitored |
 | **Gene therapy** | Hearing loss due to *OTOF* variants | Trials in *Lancet* (2024) and *NEJM* (2025) showed hearing recovery in most children; the FDA granted accelerated approval to the first therapy in April 2026; outside trials it is not available in Spain or the UK (see [gene therapy for deafness](../../novedades/terapia-genica-para-la-sordera/)) |
 
 **Unilateral hearing loss** is managed individually: audiological monitoring, classroom support, a hearing aid or remote microphone systems and, for profound single-sided deafness, a cochlear implant may be considered in specialist centres. It is covered in [unilateral hearing loss](../../audiologia/perdida-auditiva-unilateral/).
@@ -178,14 +178,14 @@ Outlook depends mainly on **the age at which the child starts to hear** and the 
 
 1. Joint Committee on Infant Hearing. Year 2019 position statement: principles and guidelines for early hearing detection and intervention programs. *J Early Hear Detect Interv*. 2019;4(2):1-44.
 2. Núñez-Batalla F, et al. Newborn hearing screening programmes in 2020: CODEPEH recommendations. *Acta Otorrinolaringol Esp*. 2021;72(5):312-23.
-3. Núñez-Batalla F, et al. Progressive, late-onset or acquired hearing loss in children: CODEPEH recommendations 2023. *Acta Otorrinolaringol Esp*. 2023.
+3. Núñez-Batalla F, Jáudenes-Casaubón C, Sequí-Canet JM, Vivanco-Allende A, Zubicaray-Ugarteche J. Sordera infantil progresiva, de desarrollo tardío o adquirida: recomendaciones CODEPEH 2023 [Progressive, late-onset or acquired hearing loss in children: CODEPEH recommendations 2023]. *Rev Esp Discapac*. 2024;12(1):197-211. doi:10.5569/2340-5104.12.01.10
 4. World Health Organization. [World report on hearing](https://www.who.int/publications/i/item/9789240020481). Geneva: WHO; 2021.
 5. Li MM, et al. Clinical evaluation and etiologic diagnosis of hearing loss: a clinical practice resource of the American College of Medical Genetics and Genomics (ACMG). *Genet Med*. 2022;24(7):1392-406.
 6. Kimberlin DW, et al. Valganciclovir for symptomatic congenital cytomegalovirus disease. *N Engl J Med*. 2015;372(10):933-43.
-7. Kimberlin DW, et al. Oral valganciclovir initiated beyond 1 month of age as treatment of sensorineural hearing loss caused by congenital cytomegalovirus infection: a randomized clinical trial. *J Pediatr*. 2024.
+7. Kimberlin DW, et al. Oral valganciclovir initiated beyond 1 month of age as treatment of sensorineural hearing loss caused by congenital cytomegalovirus infection: a randomized clinical trial. *J Pediatr*. 2024;268:113934. doi:10.1016/j.jpeds.2024.113934
 8. Rawlinson WD, et al. Congenital cytomegalovirus infection in pregnancy and the neonate: consensus recommendations for prevention, diagnosis, and therapy. *Lancet Infect Dis*. 2017;17(6):e177-88.
 9. Lv J, et al. AAV1-hOTOF gene therapy for autosomal recessive deafness 9: a single-arm trial. *Lancet*. 2024;403:2317-25.
-10. CHORD trial (DB-OTO) of gene therapy for *OTOF*-related hearing loss. *N Engl J Med*. 2025.
+10. Valayannopoulos V, et al.; CHORD Study Group. DB-OTO gene therapy for inherited deafness. *N Engl J Med*. 2026;394:1074-83 (published online October 2025).
 11. Yoshinaga-Itano C, et al. Language of early- and later-identified children with hearing loss. *Pediatrics*. 1998;102(5):1161-71.
 12. Korver AMH, et al. Congenital hearing loss. *Nat Rev Dis Primers*. 2017;3:16094.
 13. NHS England. [Newborn hearing screening programme (NHSP)](https://www.gov.uk/government/collections/newborn-hearing-screening-programme-nhsp-operational-guidance).

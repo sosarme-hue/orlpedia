@@ -60,7 +60,7 @@ The WHO defines **disabling hearing loss** as **moderate or worse (≥ 35 dB) in
 | Profound | 80-94 dB | 91-119 dB | > 90 dB |
 | Total (anacusis) | ≥ 95 dB | ≥ 120 dB | — |
 
-The **BIAP** scale averages 500, 1,000, 2,000 and 4,000 Hz (assigning 120 dB if a threshold cannot be obtained) and calculates each ear separately. In the UK, the **British Society of Audiology** uses a similar banding (mild 20-40, moderate 41-70, severe 71-95, profound over 95 dB HL). In **children**, many clinicians apply stricter limits (a 15-20 dB loss may already affect learning), because children do not yet have the language to "fill in" what they miss. Disability assessments for benefits use their own criteria, which differ from these clinical scales (in Spain, Royal Decree 888/2022).
+The **BIAP** scale averages 500, 1,000, 2,000 and 4,000 Hz (assigning 120 dB if a threshold cannot be obtained) and calculates each ear separately. In the UK, the **British Society of Audiology** uses a similar banding based on the average of 250, 500, 1,000, 2,000 and 4,000 Hz (mild 21-40, moderate 41-70, severe 71-95, profound over 95 dB HL). In **children**, many clinicians apply stricter limits (a 15-20 dB loss may already affect learning), because children do not yet have the language to "fill in" what they miss. Disability assessments for benefits use their own criteria, which differ from these clinical scales (in Spain, Royal Decree 888/2022).
 
 ## Beyond the number: what pure-tone audiometry does not tell you
 
@@ -75,7 +75,7 @@ The **BIAP** scale averages 500, 1,000, 2,000 and 4,000 Hz (assigning 120 dB if 
 - **Worldwide**: the WHO estimates (2021) that **more than 1.5 billion people** live with some degree of hearing loss and **about 430 million** with disabling loss; it expects around **2.5 billion** with hearing loss and **700 million** needing rehabilitation by 2050. The Global Burden of Disease study (GBD 2019 Hearing Loss Collaborators, *Lancet* 2021) places hearing loss among the leading causes of years lived with disability and shows that most people affected have **mild or moderate** loss, often undiagnosed.
 - **Age**: prevalence rises steeply with age; according to the WHO, more than 25% of people over 60 have disabling hearing loss.
 - **Spain**: the 2008 National Statistics Institute disability survey counted just over one million people with hearing disability, and in the EDAD 2020 survey hearing remains among the most common limitations, especially after 65. These surveys record self-reported disability, not audiograms, and underestimate mild loss.
-- **United Kingdom**: the charity RNID estimates that around one in three adults is deaf, has hearing loss or has tinnitus.
+- **United Kingdom**: the charity RNID estimates (2024 re-analysis) that more than 18 million people, around one in three adults, are deaf, have hearing loss or have tinnitus; counting only hearing loss in both ears, the figure is about 12 million.
 - **Dementia**: the *Lancet Commission* on dementia (2024) considers untreated hearing loss in midlife one of the main modifiable risk factors, with about 7% of cases potentially attributable to it. See [hearing and cognitive decline](../audicion-y-deterioro-cognitivo/).
 
 ## Which support usually fits each grade
@@ -90,7 +90,7 @@ There is no fixed rule: the decision depends on speech understanding, the type o
 | **Profound and complete** | Cochlear implant (in children, as early as possible); sign language, subtitles, light or vibrating alerting devices |
 | **Unilateral** | Monitoring and strategies; a hearing aid if the affected ear benefits from amplification; CROS systems, bone conduction or a cochlear implant for profound single-sided deafness |
 
-Cochlear implant criteria have widened over the last decade: profound bilateral deafness is no longer required, but rather insufficient benefit from hearing aids for understanding speech. In England, NICE (TA566, 2019) defines severe to profound deafness for implant candidacy as thresholds of 80 dB HL or more at two or more frequencies, with poor speech recognition.
+Cochlear implant criteria have widened over the last decade: profound bilateral deafness is no longer required, but rather insufficient benefit from hearing aids for understanding speech. In England, NICE (TA566, 2019) defines severe to profound deafness for implant candidacy as thresholds of 80 dB HL or worse at two or more frequencies (500 to 4,000 Hz) in both ears without hearing aids, and inadequate benefit from hearing aids in adults as a phoneme score below 50% on the Arthur Boothroyd word test at 70 dBA.
 
 ## What happens in primary care and when to refer
 
@@ -140,6 +140,7 @@ In age-related hearing loss, repeat audiometry is advised if symptoms change or 
 10. National Institute for Health and Care Excellence. [Cochlear implants for children and adults with severe to profound deafness (TA566)](https://www.nice.org.uk/guidance/ta566). 2019.
 11. Livingston G, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. *Lancet*. 2024;404:572-628.
 12. Lin FR, et al. Hearing intervention versus health education control to reduce cognitive decline in older adults with hearing loss in the USA (ACHIEVE): a multicentre, randomised controlled trial. *Lancet*. 2023;402:786-97.
-13. Instituto Nacional de Estadística. Survey on Disability, Personal Autonomy and Dependency (EDAD) 2020. Madrid: INE; 2022.
+13. RNID. [Prevalence of deafness and hearing loss](https://rnid.org.uk/what-we-do/data-and-evidence/deafness-and-hearing-loss-prevalence/). 2024.
+14. Instituto Nacional de Estadística. Survey on Disability, Personal Autonomy and Dependency (EDAD) 2020. Madrid: INE; 2022.
 
 *Sources reviewed in December 2026.*

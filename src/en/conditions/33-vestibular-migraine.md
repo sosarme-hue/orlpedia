@@ -101,7 +101,7 @@ The criteria warn that probable vestibular migraine is a less certain category a
 
 ## Treatment
 
-Treatment draws mainly on experience with migraine, because specific trials are few and small. The **2023 Cochrane review** of preventive drug treatment (Webster and colleagues) concluded that the **evidence is very uncertain** for all the drugs assessed and that high-quality trials are needed. This does not mean the drugs do not work, but that decisions should be individualised and reviewed.
+Treatment draws mainly on experience with migraine, because specific trials are few and small. The **2023 Cochrane review** of preventive drug treatment (Webster and colleagues) found trials only of **beta-blockers** and **calcium channel blockers**, with **low or very low certainty** evidence, and concluded that high-quality trials are needed. This does not mean the drugs do not work, but that decisions should be individualised and reviewed.
 
 ### General measures
 

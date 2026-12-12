@@ -30,7 +30,7 @@ There are important exceptions: **shooting** with a rifle damages the ear nearer
 ## Why it matters: figures and sectors
 
 - **Worldwide:** the WHO *World Report on Hearing* (2021) lists occupational noise among the main preventable causes of hearing loss. The estimate by Nelson and colleagues (*American Journal of Industrial Medicine*, 2005) put the share of adult disabling hearing loss attributable to occupational noise at about 16%, with large regional differences.
-- **Europe:** European working conditions surveys have shown for years that a sizeable proportion of workers, around one in four depending on the edition, are exposed to loud noise for at least a quarter of their working time.
+- **Europe:** European working conditions surveys have shown for years that a sizeable proportion of workers, more than one in four (28% in the sixth Eurofound survey, 2015), are exposed to loud noise for at least a quarter of their working time.
 - **Spain and the UK:** noise-induced hearing loss is one of the most frequently notified occupational diseases in the physical-agents group in Spain, and in the UK occupational deafness remains a recognised cause of disablement benefit claims and civil compensation; in both countries experts agree it is **under-reported**, because many losses are discovered at retirement or blamed on age.
 - **Consequences:** beyond communication, occupational hearing loss is linked to more accidents (alarms and vehicles go unheard), isolation, persistent tinnitus and, in the long term, a higher risk of [cognitive decline](../audicion-y-deterioro-cognitivo/).
 
@@ -59,7 +59,7 @@ In the European Union the basic standard is **Directive 2003/10/EC** on exposure
 Key points:
 
 - **Hierarchy of control**: first eliminate or reduce noise at source (quieter machines, maintenance, enclosures, silencers, absorbent materials), then organisational measures (refuges, distance, job rotation, limiting time) and only last **personal protection**.
-- **Noise assessment** by a competent person with sound level meters or dosimeters, repeated periodically and whenever conditions change. In Spain, audiometry is offered roughly every 5 years above the lower action value and every 3 years above the upper one; in Great Britain HSE guidance advises a baseline test followed by checks annually for two years and then usually every three years.
+- **Noise assessment** by a competent person with sound level meters or dosimeters, repeated periodically and whenever conditions change. In Spain, Royal Decree 286/2006 (art. 11) requires audiometry at least every 5 years above the lower action value and at least every 3 years above the upper one; in Great Britain HSE guidance advises a baseline test followed by checks annually for two years and then usually every three years.
 - **Interactions**: the assessment must consider ototoxic substances, vibration and the effect of noise on hearing warning signals.
 - **Particularly sensitive workers**: anyone with existing hearing loss or ear disease needs individual assessment.
 - **Music and entertainment**: the directive also covers these sectors, with tailored guidance (in Great Britain, the "Sound Advice" guidance).

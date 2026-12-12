@@ -1,34 +1,9 @@
-Lote E10: datos sin verificar del todo (revisar antes de publicar)
+Lote E10 — revisión científica (12/12/2026). REVISIÓN PARCIAL: el cupo de búsquedas web se agotó durante la ficha 40.
+Corregido: 37 Gioacchini (publicado en 2016, no 2015; DOI), Suzuki M et al. Auris Nasus Larynx 2024;51(1):113-119 completada; 39 revisión de alcance 2023 (Kinkhabwala et al., Otol Neurotol 2023;44(4):e197-e203), revisión de alcance 2025 sobre EMT (J Vestib Res 2025;35(4):155-171), DOI de Mucci 2018.
+Comprobado sin cambios: 37 Ward 2021, Michailidou 2023, Gioacchini (150 procedimientos, 94 %), Ziylan 2017, Carey 2000 (0,5 % y 1,4 %); 38 clasificación japonesa en 4 categorías (coincide con Matsuda 2025 y Sarna 2020), definición de diagnóstico definitivo (fístula visible y/o CTP), Ikezono 2010 (especificidad 98,2 %, 168-74), Ikezono 2018 PLoS One, Deveze 2018 (Adv Otorhinolaryngol 81:133-145), Sarna 2020; 39 Mucci 2018 (370 pacientes, J Neurol 265(3):486-499), Cha 2020.
 
-37 Dehiscencia del canal semicircular superior
-- Confirmado en el buscador: criterios Bárány (Ward et al., J Vestib Res 2021;31(3):131-141, doi 10.3233/VES-200004) y metaanálisis de Michailidou et al., Audiol Res 2023 (159 oídos, transmastoideo). La cifra de «unos 3-4 dB» de empeoramiento de la vía ósea sale del resumen (diferencia media −3,53 dB); el valor p del resumen era incoherente, así que no se cita.
-- Gioacchini et al.: éxito global del 94 % en 150 procedimientos visto en el buscador; volumen y páginas (Laryngoscope 2016;126(5):1218-24) citados de memoria.
-- Ziylan et al., Otol Neurotol 2017;38(1):1-10, y Ward, Carey, Minor, Front Neurol 2017;8:177: datos bibliográficos de memoria.
-- Suzuki et al., Auris Nasus Larynx 2024 («Superior canal dehiscence syndrome: a review»): visto en el buscador sin nombre completo del primer autor, volumen ni páginas.
-- Carey 2000 (0,5 % y 1,4 %): cifras clásicas de memoria, coherentes con la literatura; no releído el texto original.
-- Asociación con hipertensión intracraneal idiopática, obesidad y apnea del sueño, utilidad del tubo de ventilación y proporción de casos bilaterales: de revisiones generales, sin fuente única comprobada.
-- No hay datos de prevalencia en España ni en el Reino Unido; el texto lo dice así.
-
-38 Fístula perilinfática
-- Confirmado: Matsuda et al., Front Neurol 2025;16:1571379 (769 casos, 70 hospitales, 204 sin antecedentes); la prueba de la CTP la cubre el seguro público japonés desde 2022.
-- Clasificación japonesa en 4 categorías (traumatismo/enfermedad/cirugía; barotrauma externo; barotrauma interno; idiopática): de memoria, reconstruida a partir de Ikezono/Matsuda. Hay que comprobar la redacción exacta de los criterios revisados (2016-2017).
-- Ikezono et al., Audiol Neurootol 2010 (especificidad del 98,2 %) y la ELISA de PLoS One 2018 (AUC 0,918): vistos en el buscador; la lista de coautores y las páginas son de memoria.
-- Sarna et al., Front Neurol 2020;11:1046, Deveze et al., Adv Otorhinolaryngol 2018;81:133-145, y Goodhill 1971: datos bibliográficos de memoria.
-- Duración del reposo (de días a unas 2 semanas, cabecera a 30°) y resultados de la cirugía (el vértigo mejora más que la audición): práctica habitual descrita en revisiones, sin cifras concretas.
-- Parche de sangre intratimpánico: se menciona como opción en investigación, sin una referencia concreta.
-
-39 Síndrome de mal de desembarco
-- Confirmado: criterios Bárány (Cha et al., J Vestib Res 2020;30(5):285-293, PMC9249277) con los subtipos «en evolución», transitorio y persistente; revisión de alcance de 2023 (32 estudios, PubMed 36791362) y revisión de alcance de 2025 sobre EMT (PubMed 40228811). En las dos revisiones de alcance no se han comprobado los autores; se citan por título.
-- Encuesta de Mucci et al. (370 pacientes): vista en el buscador; revista y paginación (J Neurol 2018;265(3):486-499) de memoria.
-- Dai et al. 2014 (Front Neurol 5:124) y seguimiento a un año de 2017 (Front Neurol 8:175): la proporción de mejoría no se cuantifica en el texto por no haberla comprobado.
-- Predominio femenino y rango de edad de 30-60 años: de revisiones generales, sin cifra concreta.
-- Cha YH, Ann N Y Acad Sci 2015;1343:63-68: datos bibliográficos de memoria.
-
-40 Vértigo de origen central
-- Confirmado: GRACE-3 (Edlow et al., Acad Emerg Med 2023), metaanálisis de Shah et al. (Acad Emerg Med 2023;30(5):552-578, doi 10.1111/acem.14630) y criterios Bárány de vértigo vascular (Kim et al., J Vestib Res 2022;32(3):205-222).
-- «Mareo en el 3-4 % de las visitas a urgencias», «ictus en el 3-5 % de los mareos (menos del 1 % sin signos neurológicos)» y «la mitad de los SVA vasculares sin signos focales»: rangos de varias series (Kerber 2006, Newman-Toker y otros) vistos de forma secundaria; no se da una única cifra para la proporción de ictus en el SVA porque las series difieren mucho.
-- Kattah 2009 (sensibilidad del 100 % y especificidad del 96 %): cifras clásicas de memoria.
-- RM con difusión normal en las primeras 24-48 h en una parte de los ictus pequeños: se dice sin cifra concreta.
-- Prevalencia de la migraña vestibular «en torno al 1 %» (Neuhauser y colaboradores, estudios alemanes): de memoria; no se cita como fuente.
-- TiTrATE (Neurol Clin 2015;33(3):577-599), Kerber 2006 (Stroke 37:2484-7), Lempert 2022 (J Vestib Res 32(1):1-6), Bisdorff 2009 y Strupp 2014: datos bibliográficos de memoria.
-- Ficha inglesa: frase sobre FAST y las unidades de ictus hiperagudo del NHS añadida como contexto británico, sin una fuente concreta.
+Queda sin comprobar:
+- 37: asociación con hipertensión intracraneal idiopática/obesidad/apnea; Ward, Carey, Minor 2017 (Front Neurol 8:177); proporción bilateral.
+- 38: AUC 0,918 de la ELISA (la revisión del grupo habla de AUC >0,90); autores de Deveze 2018; Goodhill 1971; duración del reposo y resultados quirúrgicos; parche de sangre intratimpánico sin referencia concreta.
+- 39: Dai 2014 y 2017 (sin cifras en el texto); predominio femenino y edad 30-60 años; Cha 2015 (Ann N Y Acad Sci).
+- 40 (NO revisada por agotamiento del cupo): «la mitad de los SVA vasculares sin signos focales»; 3-4 % de visitas a urgencias; ictus 3-5 % (<1 % sin signos) — coherente con Kerber 2006 (3,2 % y 0,7 %), de memoria; Kattah 2009 (100 % y 96 %, de memoria, coherente); prevalencia de migraña vestibular ~1 % (Neuhauser); datos bibliográficos de TiTrATE 2015, Kerber 2006, Lempert 2022, Bisdorff 2009, Strupp 2014; frase sobre FAST/NHS en la versión inglesa.

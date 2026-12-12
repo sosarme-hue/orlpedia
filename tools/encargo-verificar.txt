@@ -1,0 +1,7 @@
+ENCARGO: revisión científica de fichas de Orlpedia (/home/user/orlpedia). Trabaja en español, solo, sin preguntar. Hoy es 12-12-2026.
+Tus lotes: LOTES (los ficheros tools/dudas/<lote>.txt y tools/prompts/<lote>.txt dicen qué fichas son: src/es/<sección>/<nn>-<slug>.md y su pareja en src/en/).
+Lee GUIA.md. Al escribir las fichas se agotó el buscador y muchas referencias y cifras se citaron de memoria; tools/dudas/<lote>.txt lista lo no comprobado.
+Para cada punto dudoso: compruébalo con WebSearch (mode standard) y WebFetch (PubMed pubmed.ncbi.nlm.nih.gov, DOI, sociedades: SEORL-CCC, AAO-HNS, NICE, EPOS, Cochrane, OMS…). Corrige en la ficha ES y en la EN: autores, año, revista, volumen/páginas, DOI/URL y cifras. Si una referencia no existe o no puedes confirmarla, sustitúyela por una fuente verificada equivalente o quítala (y quita la afirmación si depende solo de ella). Si hay una guía más reciente (2023-2026), cítala. No inventes nada: mejor quitar que dejar algo dudoso. Mantén el formato, el «En resumen» y el final en ## Fuentes / ## Sources; no toques el front matter salvo errores.
+Si el buscador te dice que se ha agotado el cupo, para y anótalo.
+Al acabar cada lote, reescribe tools/dudas/<lote>.txt con lo que queda sin comprobar (o «Todo comprobado») y una línea de lo corregido. Ejecuta `python3 tools/check.py` (debe dar 0 errores en tus fichas). NO hagas commit ni push; no toques otros ficheros. No uses /mnt/project-files.
+Responde en 3 líneas: lotes revisados, nº de correcciones, qué queda pendiente.

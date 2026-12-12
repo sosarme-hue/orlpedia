@@ -95,7 +95,7 @@ Hearing aid users tend to build up more earwax: it is worth having it checked re
 
 - **Communication and quality of life**: the Cochrane review by Ferguson and colleagues (2017) found a large benefit in listening ability and hearing-related quality of life in adults with mild to moderate loss.
 - **Cognition**: the **ACHIEVE** trial (Lin and colleagues, *Lancet* 2023), in 977 adults aged 70 to 84 with hearing loss, found no overall difference in 3-year cognitive decline between a hearing intervention (hearing aids and rehabilitation) and health education; in the subgroup at higher risk of decline (participants from the ARIC study) the intervention slowed cognitive decline by about 48%. A meta-analysis (Yeo and colleagues, *JAMA Neurology* 2023) linked hearing aid use with 19% less long-term cognitive decline in observational studies. The *Lancet Commission* (2024) recommends making hearing aids accessible as a dementia prevention measure. See [hearing and cognitive decline](../audicion-y-deterioro-cognitivo/) and [the ACHIEVE trial](../../novedades/audicion-y-demencia-el-ensayo-achieve/).
-- **Other associations**: observational studies link regular hearing aid use with less social isolation, fewer depressive symptoms, fewer falls and lower mortality (Choi and colleagues, *Lancet Healthy Longevity* 2024), although these associations do not prove cause and effect.
+- **Other associations**: observational studies link regular hearing aid use with less social isolation, fewer depressive symptoms, fewer falls and lower mortality (Choi and colleagues, *Lancet Healthy Longevity* 2024: in almost 9,900 adults from the US NHANES survey followed for a median of 10 years, regular hearing aid use among those with hearing loss was associated with 24% lower mortality), although these associations do not prove cause and effect.
 - **Real-world use**: a significant share of hearing aids end up in a drawer. The most common reasons are less benefit than expected in noise, discomfort, handling problems and lack of follow-up, most of which can be fixed with good fitting.
 
 ## Who does what
@@ -142,12 +142,12 @@ In the **UK**, the NHS provides hearing aids free of charge to people who need t
 2. World Health Organization. [World report on hearing](https://www.who.int/publications/i/item/9789240020481). Geneva: WHO; 2021.
 3. Ferguson MA, et al. Hearing aids for mild to moderate hearing loss in adults. *Cochrane Database Syst Rev*. 2017;9:CD012023.
 4. Lin FR, et al. Hearing intervention versus health education control to reduce cognitive decline in older adults with hearing loss in the USA (ACHIEVE): a multicentre, randomised controlled trial. *Lancet*. 2023;402:786-97.
-5. Yeo BSY, et al. Association of hearing aids and cochlear implants with cognitive decline and dementia: a systematic review and meta-analysis. *JAMA Neurol*. 2023;80:134-41.
+5. Yeo BSY, et al. Association of hearing aids and cochlear implants with cognitive decline and dementia: a systematic review and meta-analysis. *JAMA Neurol*. 2023;80(2):134-41.
 6. Livingston G, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. *Lancet*. 2024;404:572-628.
-7. Choi JS, et al. Association of hearing aid use and all-cause and cardiovascular mortality among US adults with hearing loss. *Lancet Healthy Longev*. 2024;5:e66-75.
+7. Choi JS, Adams ME, Crimmins EM, Lin FR, Ailshire JA. Association between hearing aid use and mortality in adults with hearing loss in the USA: a mortality follow-up study of a cross-sectional cohort. *Lancet Healthy Longev*. 2024;5(1):e66-75.
 8. Food and Drug Administration. Medical devices; ear, nose, and throat devices; establishing over-the-counter hearing aids. Final rule. *Federal Register*. 2022;87:50698-762.
 9. Keidser G, Dillon H, Flax M, Ching T, Brewer S. The NAL-NL2 prescription procedure. *Audiol Res*. 2011;1:e24.
-10. British Society of Audiology. Practice guidance: guidance on the verification of hearing devices using probe microphone measurements. BSA.
+10. British Society of Audiology. Practice guidance: guidance on the verification of hearing devices using probe microphone measurements. BSA; 2018.
 11. Order SCB/480/2019 amending annexes I, III and VI of Royal Decree 1030/2006 (common portfolio of services of the Spanish National Health System). *BOE*. 2019.
 12. Dillon H. *Hearing aids*. 2nd ed. Sydney: Boomerang Press; 2012.
 

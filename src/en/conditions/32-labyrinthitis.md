@@ -11,7 +11,7 @@ rel: enfermedades/neuritis-vestibular, enfermedades/hipoacusia-subita, urgencias
 **In brief**
 
 - **What it is:** Inflammation of the labyrinth, the inner ear, affecting both balance and hearing: it causes continuous vertigo with nausea and, in the same ear, hearing loss and tinnitus. The commonest form is viral; the bacterial form, much rarer and more serious, complicates otitis media, cholesteatoma or meningitis.
-- **How common it is:** There are no reliable incidence figures, because the word "labyrinthitis" is often used loosely for any vertigo. The bacterial form has become rare thanks to antibiotics and vaccines, but after bacterial meningitis between 10% and 30% of survivors, depending on the organism, are left with sensorineural hearing loss.
+- **How common it is:** There are no reliable incidence figures, because the word "labyrinthitis" is often used loosely for any vertigo. The bacterial form has become rare thanks to antibiotics and vaccines, but bacterial meningitis still leaves sensorineural hearing loss in a substantial share of survivors: around one in five after pneumococcal meningitis in high-income countries (Jit, 2010).
 - **Symptoms or how it is found:** Severe vertigo lasting days, nystagmus, unsteadiness, a blocked ear, tinnitus and hearing loss in one ear. It is confirmed with otoscopy, audiometry and often MRI; stroke must always be excluded, because a stroke in the territory of the anterior inferior cerebellar artery can produce the same picture.
 - **Treatment and follow-up:** Vertigo medicines for a few days only, treatment of the hearing loss as sudden hearing loss (steroids, assessed by ENT), antibiotics and sometimes surgery in bacterial forms, and vestibular rehabilitation. Hearing aids or a cochlear implant if significant loss remains.
 - **When to get help:** Vertigo with sudden hearing loss should be assessed **the same day**. Call 112 in Europe, 999 in the UK, or your local emergency number if there is high fever with a stiff neck, confusion, severe headache, difficulty speaking, double vision, weakness or inability to walk.
@@ -40,7 +40,7 @@ After bacterial labyrinthitis, especially from **pneumococcal meningitis**, the 
 
 - **Viral labyrinthitis** is relatively common in practice, but there are no reliable population incidence studies; many series group "vestibular neuritis and labyrinthitis" together or use different criteria. In the UK, primary care records also tend to lump them together.
 - **Suppurative labyrinthitis** is now **rare** in countries with access to antibiotics and vaccines, although it remains a recognised complication of complicated otitis media and cholesteatoma (see mastoiditis).
-- **Bacterial meningitis** remains an important cause of acquired deafness in childhood: between 10% and 30% of survivors, depending on the organism and the series, are left with sensorineural hearing loss, with the highest figures after pneumococcal meningitis.
+- **Bacterial meningitis** remains an important cause of acquired deafness in childhood: hearing loss is the commonest serious sequela, and the highest figures follow pneumococcal meningitis: a meta-analysis of 63 studies in high-income countries found it in around **21%** of survivors (Jit, *Journal of Infection*, 2010).
 - **Mumps** was a classic cause of single-sided deafness in unvaccinated children, and **congenital cytomegalovirus** is now the leading non-genetic cause of congenital hearing loss.
 
 ## Causes and risk factors
@@ -179,7 +179,7 @@ The GP or paediatrician asks about hearing symptoms, fever and headache; perform
 1. Chandrasekhar SS, Tsai Do BS, Schwartz SR, et al. Clinical Practice Guideline: Sudden Hearing Loss (Update). *Otolaryngol Head Neck Surg.* 2019;161(1 Suppl):S1-S45.
 2. Edlow JA, Carpenter C, Akhter M, et al. Guidelines for reasonable and appropriate care in the emergency department 3 (GRACE-3): Acute dizziness and vertigo in the emergency department. *Acad Emerg Med.* 2023;30(5):442-486.
 3. National Institute for Health and Care Excellence. Meningitis (bacterial) and meningococcal disease: recognition, diagnosis and management (NG240). London: NICE; 2024. [NICE](https://www.nice.org.uk/guidance/ng240)
-4. Comisión para la Detección Precoz de la Hipoacusia (CODEPEH). Recommendations on early detection, diagnosis and follow-up of childhood hearing loss (risk indicators, including bacterial meningitis). [CODEPEH](https://codepeh.es)
+4. Comisión para la Detección Precoz de la Hipoacusia (CODEPEH). CODEPEH 2023 recommendations: progressive, late-onset or acquired hearing loss in childhood (surveillance of children with risk factors). [CODEPEH](https://codepeh.es)
 5. Strupp M, Bisdorff A, Furman J, et al. Acute unilateral vestibulopathy/vestibular neuritis: diagnostic criteria. *J Vestib Res.* 2022;32(5):389-406.
 6. Kattah JC, Talkad AV, Wang DZ, et al. HINTS to diagnose stroke in the acute vestibular syndrome. *Stroke.* 2009;40(11):3504-3510.
 7. Lee H, Sohn SI, Jung DK, et al. Sudden deafness and anterior inferior cerebellar artery infarction. *Stroke.* 2002;33(12):2807-2812.
@@ -189,3 +189,4 @@ The GP or paediatrician asks about hearing symptoms, fever and headache; perform
 11. Spanish Ministry of Health. Common lifetime vaccination schedule. Interterritorial Council of the National Health System (current edition). [Ministerio de Sanidad](https://www.sanidad.gob.es)
 12. Flint PW, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Elsevier; 2021.
 13. Watkinson JC, Clarke RW, eds. *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8th ed. CRC Press; 2018.
+14. Jit M. The risk of sequelae due to pneumococcal meningitis in high-income countries: a systematic review and meta-analysis. *J Infect.* 2010;61(2):114-124. doi:10.1016/j.jinf.2010.04.008

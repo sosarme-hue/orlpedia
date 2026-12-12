@@ -1,3 +1,5 @@
+NOTA 12/12/2026 (revisión): el cupo compartido del buscador web (200 búsquedas) se agotó antes de poder revisar este lote; no se ha corregido nada y sigue pendiente todo lo que figura abajo.
+
 Lote T04: datos que no se pudieron verificar del todo (12/12/2026)
 Nota general: el cupo de búsquedas web compartido estaba agotado (ninguna búsqueda se pudo hacer en este lote). Se reutilizaron solo datos que otros lotes ya marcaron como comprobados (NAIROS: BMJ 2023;383:e075445, 378 pacientes, SNOT-22 19,9 frente a 39,5 a 6 meses y 21,2 frente a 30,4 a 12 meses [E14, S03]; Payne 2025 AAO-HNS sinusitis del adulto [E15, S03]; EPOS/EUFOREA 2023 [S03]; ARIA-EAACI 2024-2025 parte I, Allergy 2026;81(4):954-76 [S03]). Todo lo demás se cita de memoria. Ojo: S03 duda entre BMJ y Lancet para NAIROS; E14 lo comprobó como BMJ 2023.
 

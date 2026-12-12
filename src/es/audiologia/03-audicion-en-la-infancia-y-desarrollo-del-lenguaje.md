@@ -124,16 +124,16 @@ El pediatra y la enfermera de pediatría comprueban el resultado del cribado neo
 ## Fuentes
 
 1. Organización Mundial de la Salud. [World report on hearing](https://www.who.int/publications/i/item/9789240020481). Ginebra: OMS; 2021.
-2. Núñez-Batalla F, et al. New-born hearing screening programmes in 2020: CODEPEH recommendations. *Acta Otorrinolaringol Esp (Engl Ed)*. 2021;72:312-23.
-3. CODEPEH. Hipoacusia infantil progresiva, de aparición tardía o adquirida: recomendaciones CODEPEH 2023. *Revista Española de Discapacidad*. 2023.
+2. Núñez-Batalla F, et al. New-born hearing screening programmes in 2020: CODEPEH recommendations. *Acta Otorrinolaringol Esp (Engl Ed)*. 2021;72(5):312-23. doi:10.1016/j.otoeng.2020.06.009.
+3. Núñez Batalla F, Jáudenes Casaubón C, Sequí Canet JM, Vivanco Allende A, Zubicaray Ugarteche J. Sorderas postnatales. Sordera infantil progresiva, de desarrollo tardío o adquirida: recomendaciones CODEPEH 2023. *Revista Española de Discapacidad*. 2024;12(1):197-211. doi:10.5569/2340-5104.12.01.10.
 4. Joint Committee on Infant Hearing. Year 2019 position statement: principles and guidelines for early hearing detection and intervention programs. *J Early Hear Detect Interv*. 2019;4(2):1-44.
 5. Rosenfeld RM, et al. Clinical practice guideline: otitis media with effusion (update). *Otolaryngol Head Neck Surg*. 2016;154(1 Suppl):S1-41.
 6. National Institute for Health and Care Excellence. [Otitis media with effusion in under 12s: surgery (CG60)](https://www.nice.org.uk/guidance/cg60).
-7. Ching TYC, et al. Age at intervention for permanent hearing loss and 5-year language outcomes. *Pediatrics*. 2017;140:e20164274.
+7. Ching TYC, et al. Age at intervention for permanent hearing loss and 5-year language outcomes. *Pediatrics*. 2017;140(3):e20164274.
 8. Tomblin JB, et al. Language outcomes in young children with mild to severe hearing loss. *Ear Hear*. 2015;36(Suppl 1):76S-91S.
 9. Moeller MP. Early intervention and language development in children who are deaf and hard of hearing. *Pediatrics*. 2000;106:e43.
-10. Sharma A, Dorman MF, Spahr AJ. A sensitive period for the development of the central auditory system in children with cochlear implants. *Ear Hear*. 2002;23:532-9.
-11. Carew P, et al. Estudio de base poblacional australiano sobre el lenguaje de niños con hipoacusia leve bilateral y unilateral. 2023.
+10. Sharma A, Dorman MF, Spahr AJ. A sensitive period for the development of the central auditory system in children with cochlear implants. *Ear Hear*. 2002;23(6):532-9.
+11. Carew P, et al. Language and health-related quality of life outcomes of children early-detected with unilateral and mild bilateral hearing loss. *Front Pediatr*. 2023;11:1210282. doi:10.3389/fped.2023.1210282.
 12. PrevInfad (AEPap). Cribado de la hipoacusia infantil. Recomendaciones PrevInfad.
 13. Orden SCB/480/2019, de 26 de abril, por la que se modifican los anexos I, III y VI del Real Decreto 1030/2006 (cartera común de servicios del SNS). *BOE*. 2019.
 

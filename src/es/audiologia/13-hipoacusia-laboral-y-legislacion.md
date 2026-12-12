@@ -30,7 +30,7 @@ Hay excepciones importantes: el **disparo** con arma larga daña más el oído m
 ## Por qué importa: cifras y sectores
 
 - **Mundo:** el *World Report on Hearing* de la OMS (2021) incluye el ruido laboral entre las principales causas evitables de pérdida auditiva. La estimación de Nelson y colaboradores (*American Journal of Industrial Medicine*, 2005) situó en torno al 16 % la fracción de hipoacusia discapacitante del adulto atribuible al ruido laboral, con grandes diferencias entre regiones.
-- **Europa:** las encuestas europeas de condiciones de trabajo muestran desde hace años que una parte considerable de los trabajadores, alrededor de uno de cada cuatro según la edición, está expuesta a ruido fuerte al menos una cuarta parte de su jornada.
+- **Europa:** las encuestas europeas de condiciones de trabajo muestran desde hace años que una parte considerable de los trabajadores, más de uno de cada cuatro (28 % en la 6.ª encuesta de Eurofound, de 2015), está expuesta a ruido fuerte al menos una cuarta parte de su jornada.
 - **España:** la hipoacusia por ruido es una de las enfermedades profesionales más comunicadas dentro del grupo de agentes físicos, pero los expertos coinciden en que está **infradeclarada**: muchas pérdidas se descubren al jubilarse o se atribuyen a la edad.
 - **Consecuencias:** además de la comunicación, la pérdida auditiva laboral se asocia a más accidentes (no se oyen alarmas ni vehículos), aislamiento, acúfenos persistentes y, a largo plazo, a mayor riesgo de [deterioro cognitivo](../audicion-y-deterioro-cognitivo/).
 
@@ -52,8 +52,8 @@ La norma básica es el **[Real Decreto 286/2006](https://www.boe.es/buscar/act.p
 
 | Valor | Exposición diaria | Pico | Qué obliga a hacer |
 |---|---|---|---|
-| **Valor inferior de exposición que da lugar a una acción** | 80 dB(A) | 135 dB(C) | Poner protectores auditivos a disposición, informar y formar al trabajador, ofrecer vigilancia de la salud con audiometría (orientativamente cada 5 años) |
-| **Valor superior de exposición que da lugar a una acción** | 85 dB(A) | 137 dB(C) | Programa de medidas técnicas y organizativas, señalizar y delimitar las zonas, **uso obligatorio** de protectores, audiometrías más frecuentes (orientativamente cada 3 años) |
+| **Valor inferior de exposición que da lugar a una acción** | 80 dB(A) | 135 dB(C) | Poner protectores auditivos a disposición, informar y formar al trabajador, ofrecer vigilancia de la salud con audiometría (como mínimo cada 5 años, art. 11 del RD 286/2006) |
+| **Valor superior de exposición que da lugar a una acción** | 85 dB(A) | 137 dB(C) | Programa de medidas técnicas y organizativas, señalizar y delimitar las zonas, **uso obligatorio** de protectores, audiometrías más frecuentes (como mínimo cada 3 años) |
 | **Valor límite de exposición** | 87 dB(A) | 140 dB(C) | No debe superarse **en el oído del trabajador**, teniendo en cuenta la atenuación del protector; si se supera, medidas inmediatas |
 
 Puntos clave de la norma:
@@ -174,7 +174,7 @@ La pérdida establecida **no se recupera**: ningún fármaco ni suplemento ha de
 ## Fuentes
 
 1. España. [Real Decreto 286/2006, de 10 de marzo, sobre la protección de la salud y la seguridad de los trabajadores contra los riesgos relacionados con la exposición al ruido](https://www.boe.es/buscar/act.php?id=BOE-A-2006-4414). BOE; 2006.
-2. España. Real Decreto 1299/2006, de 10 de noviembre, por el que se aprueba el cuadro de enfermedades profesionales en el sistema de la Seguridad Social. BOE; 2006.
+2. España. [Real Decreto 1299/2006, de 10 de noviembre, por el que se aprueba el cuadro de enfermedades profesionales en el sistema de la Seguridad Social](https://www.boe.es/buscar/act.php?id=BOE-A-2006-22169). BOE; 2006.
 3. Parlamento Europeo y Consejo. Directiva 2003/10/CE sobre las disposiciones mínimas de seguridad y de salud relativas a la exposición de los trabajadores a los riesgos derivados del ruido. *DOUE*. 2003;L42:38-44.
 4. Instituto Nacional de Seguridad y Salud en el Trabajo (INSST). Guía técnica para la evaluación y prevención de los riesgos relacionados con la exposición de los trabajadores al ruido. Madrid: INSST.
 5. Ministerio de Sanidad, Consejo Interterritorial del SNS. Protocolo de vigilancia sanitaria específica: ruido. Madrid: Ministerio de Sanidad.

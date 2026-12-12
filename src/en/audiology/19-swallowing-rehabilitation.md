@@ -157,7 +157,7 @@ GPs and practice or community nurses are often the first to suspect dysphagia: t
 
 ## Sources
 
-1. Dziewas R, et al. European Stroke Organisation and European Society for Swallowing Disorders guideline for the diagnosis and treatment of post-stroke dysphagia. *Eur Stroke J*. 2021;6(3):LXXXIX-CXV.
+1. Dziewas R, et al. European Stroke Organisation and European Society for Swallowing Disorders guideline for the diagnosis and treatment of post-stroke dysphagia. *Eur Stroke J*. 2021;6(3):LXXXIX-CXV. doi:10.1177/23969873211039721
 2. National Institute for Health and Care Excellence. [Stroke rehabilitation in adults (NG236)](https://www.nice.org.uk/guidance/ng236). 2023.
 3. National Institute for Health and Care Excellence. [Stroke and transient ischaemic attack in over 16s: diagnosis and initial management (NG128)](https://www.nice.org.uk/guidance/ng128). 2019, with later updates.
 4. Baijens LW, et al. European Society for Swallowing Disorders – European Union Geriatric Medicine Society white paper: oropharyngeal dysphagia as a geriatric syndrome. *Clin Interv Aging*. 2016;11:1403-28.

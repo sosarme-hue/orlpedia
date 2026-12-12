@@ -180,11 +180,11 @@ Muchos episodios **mejoran en semanas o pocos meses**. En otros casos el síndro
 ## Fuentes
 
 1. Cha YH, Baloh RW, Cho C, et al. Mal de débarquement syndrome diagnostic criteria: consensus document of the Classification Committee of the Bárány Society. *J Vestib Res.* 2020;30(5):285-293. [PMC9249277](https://pmc.ncbi.nlm.nih.gov/articles/PMC9249277/).
-2. Treatment options in mal de débarquement syndrome: a scoping review. 2023. [PubMed 36791362](https://pubmed.ncbi.nlm.nih.gov/36791362/).
-3. Transcranial magnetic stimulation use with chronic vestibular disorders: a scoping review. 2025. [PubMed 40228811](https://pubmed.ncbi.nlm.nih.gov/40228811/).
+2. Kinkhabwala CM, Yuen E, Brennan E, Cadena A, Rizk HG. Treatment options in mal de débarquement syndrome: a scoping review. *Otol Neurotol.* 2023;44(4):e197-e203. [PubMed 36791362](https://pubmed.ncbi.nlm.nih.gov/36791362/).
+3. Transcranial magnetic stimulation use with chronic vestibular disorders: a scoping review. *J Vestib Res.* 2025;35(4):155-171. [PubMed 40228811](https://pubmed.ncbi.nlm.nih.gov/40228811/).
 4. Dai M, Cohen B, Smouha E, Cho C. Readaptation of the vestibulo-ocular reflex relieves the mal de debarquement syndrome. *Front Neurol.* 2014;5:124.
 5. Dai M, Cohen B, Cho C, et al. Treatment of the mal de debarquement syndrome: a 1-year follow-up. *Front Neurol.* 2017;8:175.
-6. Mucci V, Canceri JM, Brown R, et al. Mal de debarquement syndrome: a survey on subtypes, misdiagnoses, onset and associated psychological features. *J Neurol.* 2018;265(3):486-499.
+6. Mucci V, Canceri JM, Brown R, et al. Mal de debarquement syndrome: a survey on subtypes, misdiagnoses, onset and associated psychological features. *J Neurol.* 2018;265(3):486-499. doi:10.1007/s00415-017-8725-3
 7. Cha YH. Mal de debarquement syndrome: new insights. *Ann N Y Acad Sci.* 2015;1343:63-68.
 8. Bárány Society. [Vestibular Medicine Curriculum: Functional vestibular disorders](https://novel.utah.edu/barany-society-vestibular-medicine-curriculum/).
 

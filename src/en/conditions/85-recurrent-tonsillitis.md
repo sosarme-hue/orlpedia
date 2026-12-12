@@ -11,7 +11,7 @@ rel: tratamientos/amigdalectomia, enfermedades/amigdalitis-estreptococica, guias
 **In brief**
 
 - **What it is:** Repeated episodes of acute tonsillitis (sore throat with fever, swollen or exudative tonsils and tender neck glands) several times a year, with days lost from school or work.
-- **How common it is:** Sore throat is one of the commonest reasons for consulting in primary care; only a minority of people meet the criteria for "recurrent tonsillitis" that justify surgery. In a British study of primary care records (Šumilo and colleagues, *British Journal of General Practice*, 2019), only about 12% of children who had their tonsils removed met those criteria.
+- **How common it is:** Sore throat is one of the commonest reasons for consulting in primary care; only a minority of people meet the criteria for "recurrent tonsillitis" that justify surgery. In a British study of primary care records (Šumilo and colleagues, *British Journal of General Practice*, 2019), only 11.7% of children who had their tonsils removed met those criteria.
 - **Symptoms or how it is found:** It rests on a reliable record of episodes: how many, when, with which signs (temperature of 38.3 °C or more, exudate, tender lymph nodes or confirmed streptococcus) and whether antibiotics were used. A symptom diary is the best tool.
 - **Treatment and follow-up:** Each episode is treated according to its cause (most are viral; antibiotics only if a bacterial cause is likely or confirmed). If episodes are very frequent (7 or more in one year, 5 or more a year for two years, or 3 or more a year for three years), **tonsillectomy** reduces episodes and days of sore throat, although the benefit is moderate and there are risks; watchful waiting is also valid, because many cases improve on their own.
 - **When to get help:** See your GP if tonsillitis keeps returning or makes you lose many days. Go to A&E if you cannot swallow even your saliva, are drooling, have a muffled "hot potato" voice, cannot open your mouth, notice a swollen neck or find it hard to breathe.
@@ -121,8 +121,8 @@ This is the starting option when the frequency criteria are not met, and a reaso
 | **Paradise 1984** (*N Engl J Med*) | Severely affected children (strict criteria) | Fewer episodes in the first two years after surgery; some of those not operated on also improved |
 | **Paradise 2002** (*Pediatrics*) | Moderately affected children | Small benefit, not outweighing the risks and discomfort |
 | **NESSTAC** (Lock and colleagues, *Health Technol Assess*, 2010) | British children with less strict criteria | Slightly fewer sore throats in the first year; small difference thereafter |
-| **Cochrane** (Burton and colleagues, 2014) | Children and adults | About 3 fewer episodes of sore throat in the first year in severely affected children (one of them being the post-operative sore throat); moderate to low quality evidence |
-| **NATTINA** (Wilson and colleagues, *Lancet*, 2023) | 453 adults aged 16 to 65 with recurrent tonsillitis in the UK | Over 24 months, median 23 days of sore throat with immediate surgery versus 30 with conservative management; roughly half the days of sore throat once past the post-operative period |
+| **Cochrane** (Burton and colleagues, 2014) | Children and adults | In children, an average of 3 episodes of sore throat in the first year after surgery (one of them being the post-operative sore throat) versus 3.6 without surgery: 0.6 fewer episodes (moderate quality); no clear difference in moderate or severe episodes; insufficient data in adults |
+| **NATTINA** (Wilson and colleagues, *Lancet*, 2023) | 453 adults aged 16 to 65 with recurrent tonsillitis in the UK | Over 24 months, median 23 days of sore throat with immediate surgery versus 30 with conservative management; rate ratio for sore-throat days 0.53 (roughly half); the commonest complication was bleeding (19% of those operated on) |
 
 In short, surgery **moderately reduces** episodes and days of pain in **severely affected** people, mainly in the first year or two; in mildly affected people, the difference is small. Against this are the risks:
 
@@ -188,16 +188,16 @@ The natural course is **favourable**: the frequency of episodes tends to fall wi
 ## Sources
 
 1. Mitchell RB, et al. Clinical Practice Guideline: Tonsillectomy in Children (Update). *Otolaryngol Head Neck Surg*. 2019;160(1 Suppl):S1-S42.
-2. Wilson JA, et al. Tonsillectomy versus conservative management for adults with recurrent acute tonsillitis in the UK (NATTINA): a multicentre, open-label, randomised controlled trial. *Lancet*. 2023;401:2051-9.
+2. Wilson JA, et al. Tonsillectomy versus conservative management for adults with recurrent acute tonsillitis in the UK (NATTINA): a multicentre, open-label, randomised controlled trial. *Lancet*. 2023;401:2051-2059. doi:10.1016/S0140-6736(23)00519-6
 3. Paradise JL, et al. Efficacy of tonsillectomy for recurrent throat infection in severely affected children. *N Engl J Med*. 1984;310:674-83.
 4. Paradise JL, et al. Tonsillectomy and adenotonsillectomy for recurrent throat infection in moderately affected children. *Pediatrics*. 2002;110:7-15.
 5. Lock C, et al. North of England and Scotland Study of Tonsillectomy and Adeno-tonsillectomy in Children (NESSTAC). *Health Technol Assess*. 2010;14(13).
 6. Burton MJ, et al. Tonsillectomy or adenotonsillectomy versus non-surgical treatment for chronic/recurrent acute tonsillitis. *Cochrane Database Syst Rev*. 2014;(11):CD001802.
 7. Šumilo D, et al. Incidence of indications for tonsillectomy and frequency of evidence-based surgery: a 12-year retrospective cohort study of primary care electronic records. *Br J Gen Pract*. 2019;69:e33-e41.
 8. National Institute for Health and Care Excellence. [Sore throat (acute): antimicrobial prescribing (NG84)](https://www.nice.org.uk/guidance/ng84). 2018.
-9. Scottish Intercollegiate Guidelines Network. Management of sore throat and indications for tonsillectomy (SIGN 117). 2010.
+9. Scottish Intercollegiate Guidelines Network. Management of sore throat and indications for tonsillectomy (SIGN 117). 2010 (now marked on the SIGN website as out of date, being over 10 years old).
 10. Cervera J, et al. Indicaciones de amigdalectomía y adenoidectomía: documento de consenso entre la Sociedad Española de Otorrinolaringología y Patología Cérvicofacial y la Asociación Española de Pediatría. *Acta Otorrinolaringol Esp*. 2006;57:59-65.
-11. Piñeiro Pérez R, et al. Recomendaciones sobre el diagnóstico y tratamiento de la faringoamigdalitis aguda. *An Pediatr (Barc)*. 2020;93:206.e1-206.e8.
+11. Piñeiro Pérez R, et al. Actualización del documento de consenso sobre el diagnóstico y tratamiento de la faringoamigdalitis aguda (SEIP, SEUP, AEPap, SEPEAP). *An Pediatr (Barc)*. 2020;93(3):206.e1-206.e8. doi:10.1016/j.anpedi.2020.05.004
 12. ENT UK. [Patient information and position statements](https://www.entuk.org/).
 
 *Sources reviewed in December 2026.*

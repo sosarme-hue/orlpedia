@@ -95,7 +95,7 @@ Los usuarios de audífonos tienen más tendencia a acumular cerumen: conviene re
 
 - **Comunicación y calidad de vida**: la revisión Cochrane de Ferguson y colaboradores (2017) encontró un beneficio grande en la capacidad de escucha y en la calidad de vida relacionada con la audición en adultos con pérdida leve-moderada.
 - **Cognición**: el ensayo **ACHIEVE** (Lin y colaboradores, *Lancet* 2023), en 977 adultos de 70 a 84 años con pérdida auditiva, no encontró diferencias globales en el declive cognitivo a 3 años entre una intervención auditiva (audífonos y rehabilitación) y educación para la salud; en el subgrupo con más riesgo de deterioro (participantes del estudio ARIC) la intervención redujo el declive cognitivo en torno a un 48 %. Un metanálisis (Yeo y colaboradores, *JAMA Neurology* 2023) asoció el uso de audífonos con un 19 % menos de declive cognitivo a largo plazo en estudios observacionales. La *Lancet Commission* (2024) recomienda hacer accesibles los audífonos como medida de prevención de la demencia. Ver [audición y deterioro cognitivo](../audicion-y-deterioro-cognitivo/) y [el ensayo ACHIEVE](../../novedades/audicion-y-demencia-el-ensayo-achieve/).
-- **Otras asociaciones**: estudios observacionales relacionan el uso regular de audífonos con menos aislamiento social, menos síntomas depresivos, menos caídas y menor mortalidad (Choi y colaboradores, *Lancet Healthy Longevity* 2024), aunque estas asociaciones no prueban causalidad.
+- **Otras asociaciones**: estudios observacionales relacionan el uso regular de audífonos con menos aislamiento social, menos síntomas depresivos, menos caídas y menor mortalidad (Choi y colaboradores, *Lancet Healthy Longevity* 2024: en casi 9.900 adultos de la encuesta NHANES seguidos una mediana de 10 años, el uso regular de audífonos en quienes tenían pérdida auditiva se asoció a un 24 % menos de mortalidad), aunque estas asociaciones no prueban causalidad.
 - **Uso real**: una parte importante de los audífonos acaba en un cajón. Las razones más citadas son un beneficio menor del esperado en ruido, incomodidad, problemas de manejo y falta de seguimiento, la mayoría corregibles con una buena adaptación.
 
 ## Quién hace qué
@@ -142,12 +142,12 @@ En España, la cartera común del Sistema Nacional de Salud incluye la prestaci�
 2. Organización Mundial de la Salud. [World report on hearing](https://www.who.int/publications/i/item/9789240020481). Ginebra: OMS; 2021.
 3. Ferguson MA, et al. Hearing aids for mild to moderate hearing loss in adults. *Cochrane Database Syst Rev*. 2017;9:CD012023.
 4. Lin FR, et al. Hearing intervention versus health education control to reduce cognitive decline in older adults with hearing loss in the USA (ACHIEVE): a multicentre, randomised controlled trial. *Lancet*. 2023;402:786-97.
-5. Yeo BSY, et al. Association of hearing aids and cochlear implants with cognitive decline and dementia: a systematic review and meta-analysis. *JAMA Neurol*. 2023;80:134-41.
+5. Yeo BSY, et al. Association of hearing aids and cochlear implants with cognitive decline and dementia: a systematic review and meta-analysis. *JAMA Neurol*. 2023;80(2):134-41.
 6. Livingston G, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. *Lancet*. 2024;404:572-628.
-7. Choi JS, et al. Association of hearing aid use and all-cause and cardiovascular mortality among US adults with hearing loss. *Lancet Healthy Longev*. 2024;5:e66-75.
+7. Choi JS, Adams ME, Crimmins EM, Lin FR, Ailshire JA. Association between hearing aid use and mortality in adults with hearing loss in the USA: a mortality follow-up study of a cross-sectional cohort. *Lancet Healthy Longev*. 2024;5(1):e66-75.
 8. Food and Drug Administration. Medical devices; ear, nose, and throat devices; establishing over-the-counter hearing aids. Final rule. *Federal Register*. 2022;87:50698-762.
 9. Keidser G, Dillon H, Flax M, Ching T, Brewer S. The NAL-NL2 prescription procedure. *Audiol Res*. 2011;1:e24.
-10. British Society of Audiology. Practice guidance: guidance on the verification of hearing devices using probe microphone measurements. BSA.
+10. British Society of Audiology. Practice guidance: guidance on the verification of hearing devices using probe microphone measurements. BSA; 2018.
 11. Orden SCB/480/2019, de 26 de abril, por la que se modifican los anexos I, III y VI del Real Decreto 1030/2006 (cartera común de servicios del SNS). *BOE*. 2019.
 12. Dillon H. *Hearing aids*. 2.ª ed. Sídney: Boomerang Press; 2012.
 

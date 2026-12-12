@@ -39,7 +39,7 @@ These definitions follow the proposal of an international group to standardise s
 
 ## How common it is
 
-- In **newborns**, screening programmes detect permanent unilateral hearing loss in around **0.5-1 in every 1,000** births; the figure rises by school age because of late-onset and acquired losses.
+- In **newborns**, screening programmes detect permanent unilateral hearing loss in around **1 in every 1,000** births (CODEPEH, 2020); the figure rises by school age because of late-onset and acquired losses.
 - In **schoolchildren**, population studies put unilateral loss of any degree at between **1% and 3%**, depending on the definition and method.
 - In **adults**, acquired single-sided deafness most often follows [sudden sensorineural hearing loss](../../enfermedades/hipoacusia-subita/), estimated at 5 to 27 cases per 100,000 people per year (AAO-HNS guideline, 2019), and surgery for cerebellopontine angle tumours.
 
@@ -84,7 +84,7 @@ If the cause is treatable (wax, otitis, cholesteatoma, otosclerosis, sudden deaf
 
 ### Where indications stand
 
-The **FDA** approved cochlear implants for single-sided deafness and asymmetric hearing loss from age 5 in 2019. In **Europe**, many centres have offered them for over a decade. In the **UK**, NICE TA566 requires loss in both ears and the NHS does not routinely fund implants for single-sided deafness. In **Spain**, the SEORL-CCC guideline (2019) considers single-sided deafness a possible indication in selected cases, and practice depends on regional and hospital protocols. See [cochlear implants: new indications](../../novedades/implantes-cocleares-nuevas-indicaciones/).
+The **FDA** approved cochlear implants for single-sided deafness and asymmetric hearing loss from age 5 in 2019. In **Europe**, many centres have offered them for over a decade. In the **UK**, NICE TA566 requires loss in both ears and the NHS does not routinely fund implants for single-sided deafness. In **Spain**, the SEORL-CCC guideline (2019) focuses on bilateral hearing loss; implantation for single-sided deafness is offered in selected cases according to regional and hospital protocols, and for children CODEPEH published specific recommendations on unilateral and asymmetric hearing loss in 2020. See [cochlear implants: new indications](../../novedades/implantes-cocleares-nuevas-indicaciones/).
 
 ## Unilateral hearing loss in children
 
@@ -143,8 +143,9 @@ Long-standing profound unilateral deafness rarely recovers, but most people **ad
 8. Lieu JEC, Tye-Murray N, Karzon RK, Piccirillo JF. Unilateral hearing loss is associated with worse speech-language scores in children. *Pediatrics*. 2010;125(6):e1348-55.
 9. Bess FH, Tharpe AM. Case history data on unilaterally hearing-impaired children. *Ear Hear*. 1986;7(1):14-9.
 10. Van de Heyning P, Vermeire K, Diebl M, et al. Incapacitating unilateral tinnitus in single-sided deafness treated by cochlear implantation. *Ann Otol Rhinol Laryngol*. 2008;117(9):645-52.
-11. Manrique M, Ramos Á, de Paula Vernetta C, et al. Guideline on cochlear implants. *Acta Otorrinolaringol Esp*. 2019;70(1):47-54.
+11. Manrique M, Ramos Á, de Paula Vernetta C, et al. Guideline on cochlear implants. *Acta Otorrinolaringol Esp*. 2019;70(1):47-54. doi:10.1016/j.otorri.2017.10.007
 12. National Institute for Health and Care Excellence. [Cochlear implants for children and adults with severe to profound deafness (TA566)](https://www.nice.org.uk/guidance/ta566). 2019.
 13. World Health Organization. [World report on hearing](https://www.who.int/publications/i/item/9789240020481). Geneva: WHO; 2021.
+14. Núñez-Batalla F, Jáudenes-Casaubón C, Sequí-Canet JM, Vivanco-Allende A, Zubicaray-Ugarteche J. Early diagnosis and treatment of unilateral or asymmetrical hearing loss in children: CODEPEH recommendations. *Acta Otorrinolaringol Esp*. 2020;71(1):45-55. doi:10.1016/j.otorri.2018.09.004
 
 *Sources reviewed in December 2026.*

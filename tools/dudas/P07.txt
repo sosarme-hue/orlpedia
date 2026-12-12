@@ -1,3 +1,5 @@
+NOTA 12/12/2026 (revisión): el cupo compartido del buscador web (200 búsquedas) se agotó antes de poder revisar este lote; no se ha corregido nada y sigue pendiente todo lo que figura abajo.
+
 P07 — Datos no verificados del todo (12-12-2026)
 
 Nota general: el cupo de búsquedas web de la sesión estaba agotado al empezar este lote (límite compartido), así que no se pudo hacer ninguna búsqueda. Las referencias se tomaron de la literatura conocida y, cuando fue posible, se hicieron coincidir con las que ya citan las fichas hermanas del proyecto (enfermedades 125, 135, apnea del adulto; guías de sinusitis), que se supone verificadas. Conviene revisar con PubMed lo que sigue.
