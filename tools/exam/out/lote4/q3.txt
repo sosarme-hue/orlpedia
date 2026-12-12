@@ -180,19 +180,19 @@ q: What role does vestibular rehabilitation play in BPPV?
 - It is only used before the Dix-Hallpike manoeuvre
 x: Vestibular rehabilitation does not replace the repositioning manoeuvre, but it helps residual dizziness, unsteadiness in older people and cases that fail to respond or recur.
 
-@nariz|est|enfermedades/rinitis-alergica/|4 semanas seguidas o más
-Q: Según la clasificación ARIA, ¿cuándo se considera persistente una rinitis alérgica?
-= Síntomas 4 días o más por semana y durante 4 semanas seguidas o más
-- Síntomas solo en primavera durante la polinización de gramíneas
-- Síntomas que alteran el sueño o el trabajo
-- Síntomas menos de 4 días por semana durante más de un año
-X: ARIA define la rinitis persistente por la duración (4 días o más por semana y 4 semanas seguidas o más); la alteración del sueño o del trabajo define la gravedad moderada-grave, no la duración.
-q: According to the ARIA classification, when is allergic rhinitis considered persistent?
-= Symptoms on 4 or more days a week and for 4 or more consecutive weeks
-- Symptoms only in spring during grass pollen season
-- Symptoms that disturb sleep or work
-- Symptoms on fewer than 4 days a week for over a year
-x: ARIA defines persistent rhinitis by duration (4 or more days a week and 4 or more consecutive weeks); disturbance of sleep or work defines moderate-severe severity, not duration.
+@nariz|est|enfermedades/rinitis-alergica/|fase tardía
+Q: En la rinitis alérgica, ¿qué explica sobre todo la obstrucción nasal que aparece horas después del contacto con el alérgeno?
+= La llegada de eosinófilos y linfocitos Th2 a la mucosa en la fase tardía
+- La liberación inmediata de histamina por los mastocitos en los primeros minutos
+- La producción de IgE específica durante la fase de sensibilización
+- La desviación del tabique nasal provocada por los estornudos repetidos
+X: En la fase inmediata los mastocitos liberan histamina y causan estornudos, picor y moqueo en minutos; horas después llegan eosinófilos y linfocitos Th2, que mantienen la inflamación y causan sobre todo obstrucción nasal (fase tardía). La sensibilización no produce síntomas.
+q: In allergic rhinitis, what mainly explains the nasal blockage that appears hours after contact with the allergen?
+= The arrival of eosinophils and Th2 lymphocytes in the mucosa during the late phase
+- The immediate release of histamine by mast cells in the first minutes
+- The production of specific IgE during the sensitisation phase
+- Deviation of the nasal septum caused by repeated sneezing
+x: In the immediate phase mast cells release histamine and cause sneezing, itching and runny nose within minutes; hours later eosinophils and Th2 lymphocytes arrive, sustain the inflammation and mainly cause nasal blockage (late phase). Sensitisation itself causes no symptoms.
 
 @nariz|est|enfermedades/rinitis-alergica/|sobre todo para la obstrucción
 Q: ¿Qué grupo farmacológico es el tratamiento en monoterapia más eficaz de la rinitis alérgica, sobre todo para la obstrucción nasal?
