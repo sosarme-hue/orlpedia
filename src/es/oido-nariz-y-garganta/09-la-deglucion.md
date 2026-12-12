@@ -97,9 +97,9 @@ La sensación de tener «algo en la garganta» **sin dificultad real para tragar
 
 ### Cuánta gente la tiene
 
-- La revisión con metaanálisis de Rivelsrud y colaboradores (*Dysphagia*, 2023) muestra que la prevalencia en adultos varía mucho según el entorno y el método, y es máxima en residencias, unidades de ictus y enfermedades neurodegenerativas.
+- La revisión con metaanálisis de Rivelsrud y colaboradores (*Dysphagia*, 2023) muestra que la prevalencia en adultos varía mucho según el entorno asistencial (hospital, rehabilitación, residencias y cuidados paliativos) y según cómo se defina y se mida, con gran heterogeneidad entre estudios.
 - En personas mayores, el metaanálisis de *Journal of Clinical Medicine* (2022) estimó que afecta a **alrededor de un tercio de quienes viven en la comunidad**, a casi la **mitad de los pacientes geriátricos hospitalizados** y a **más de la mitad de los residentes en centros**, y advirtió de que las herramientas no validadas la infraestiman.
-- Tras un **ictus**, la disfagia aparece en más de la mitad de los pacientes en la fase aguda según la guía de la European Stroke Organisation y la ESSD (Dziewas y colaboradores, 2021); muchos mejoran en las primeras semanas. La guía británica de ictus pide un cribado de deglución por un profesional formado en las primeras 4 horas tras la llegada al hospital, antes de dar alimentos, bebida o fármacos por boca.
+- Tras un **ictus**, la disfagia es muy frecuente en la fase aguda (las cifras publicadas varían mucho según el método de detección), como recoge la guía de la European Stroke Organisation y la ESSD (Dziewas y colaboradores, 2021); muchos mejoran en las primeras semanas. La guía británica de ictus pide un cribado de deglución por un profesional formado en las primeras 4 horas tras la llegada al hospital, antes de dar alimentos, bebida o fármacos por boca.
 
 ## Cómo se explora la deglución
 
@@ -154,8 +154,8 @@ El tratamiento depende de la causa, pero comparte unos pilares que dirige el equ
 ## Fuentes
 
 1. Matsuo K, Palmer JB. Anatomy and physiology of feeding and swallowing: normal and abnormal. *Physical Medicine and Rehabilitation Clinics of North America*. 2008;19(4):691-707.
-2. Rivelsrud MC, Hartelius L, Bergström L, Løvstad M, Speyer R. Prevalence of oropharyngeal dysphagia in adults in different healthcare settings: a systematic review and meta-analyses. *Dysphagia*. 2023;38:76-121.
-3. Prevalence and methods for assessment of oropharyngeal dysphagia in older adults: a systematic review and meta-analysis. *Journal of Clinical Medicine*. 2022. [PubMed 35566731](https://pubmed.ncbi.nlm.nih.gov/35566731/)
+2. Rivelsrud MC, Hartelius L, Bergström L, Løvstad M, Speyer R. Prevalence of oropharyngeal dysphagia in adults in different healthcare settings: a systematic review and meta-analyses. *Dysphagia*. 2023;38(1):76-121. doi:10.1007/s00455-022-10465-x.
+3. Doan TN, Ho WC, Wang LH, Chang FC, Nhu NT, Chou LW. Prevalence and methods for assessment of oropharyngeal dysphagia in older adults: a systematic review and meta-analysis. *Journal of Clinical Medicine*. 2022;11(9):2605. doi:10.3390/jcm11092605. [PubMed 35566731](https://pubmed.ncbi.nlm.nih.gov/35566731/)
 4. Dziewas R, Michou E, Trapl-Grundschober M, et al. European Stroke Organisation and European Society for Swallowing Disorders guideline for the diagnosis and treatment of post-stroke dysphagia. *European Stroke Journal*. 2021;6(3):LXXXIX-CXV.
 5. Intercollegiate Stroke Working Party. *National Clinical Guideline for Stroke for the UK and Ireland*. Londres: Intercollegiate Stroke Working Party; 2023.
 6. Baijens LW, Clavé P, Cras P, et al. European Society for Swallowing Disorders – European Union Geriatric Medicine Society white paper: oropharyngeal dysphagia as a geriatric syndrome. *Clinical Interventions in Aging*. 2016;11:1403-1428.

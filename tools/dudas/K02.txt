@@ -1,38 +1,11 @@
-NOTA 12-12-2026: lote NO revisado en la verificación científica: el cupo de búsqueda web compartido (200 por turno) se agotó antes de llegar a él. Todo lo de abajo sigue pendiente.
+K02 — Revisión científica 12-12-2026 (agente verificador K01-K04; PubMed/PMC/Crossref no accesibles: solo WebSearch y Wikipedia)
 
-K02 — Datos no verificados (el cupo de búsqueda web estaba agotado: todo se redactó sin poder contrastar en línea)
+Corregido: Corti (años 1845 y 1847 confirmados y fijados, tesis sobre un reptil, «al menos» 200 cócleas; Kley 1986 confirmado con DOI 10.1159/000275847; quitada la referencia vaga de Hawkins; título completo de Mudry y Mills 2013). Békésy (autores de Ashmore 2010 ampliados). Killian (Kollofrath 1897;44(38):1038-1039; paciente: campesino de 63 años; Killian 1898, Zöllner 1965 y Becker 1995 confirmados). Jackson (Boyd 1994 confirmado, DOI añadido). Lempert (nacimiento 1890 o 1891; muerte 1968 confirmada; quitado «en la ciudad» de sus estudios; referencia endaural confirmada como 27(5):555 con título completo; Shea 1998 con enlace PubMed 9455948).
 
-07 Alfonso Corti
-- Fecha de doctorado en Viena (c. 1847) y años exactos con Hyrtl (c. 1845).
-- Número de cócleas examinadas (~200) y que fuera "de los primeros" en usar carmín.
-- Trabajo sobre la retina del elefante (año y revista no citados).
-- Que Kölliker acuñara "órgano de Corti" en 1854 (Handbuch der Gewebelehre).
-- Referencias: Hawkins "Sketches of otohistory" (no confirmado qué entrega trata de Corti); Kley 1986 ORL 48(2):61-67 (páginas sin confirmar); páginas 109-169 del artículo de 1851.
-
-08 Hermann von Helmholtz
-- Cifra de velocidad nerviosa (25-30 m/s) y paso de los pilares de Corti a las fibras basilares tras Hensen (edición exacta).
-- Anécdota de Planck sobre sus clases (procede de la autobiografía científica de Planck; no comprobada la cita).
-
-09 Georg von Békésy
-- Año de titulación en Berna; año de su primer artículo sobre la onda viajera (1928).
-- Año exacto del audiómetro automático (1947) y estancia en Karolinska (1946-1947).
-- Páginas de Jerger 1960 y de Rhode 1971; Ashmore et al. 2010 (autores completos).
-
-10 Gustav Killian
-- Fecha exacta (30 de marzo de 1897) y datos del paciente (se citan habitualmente 63 años, campesino; se omitieron).
-- Referencias Kollofrath 1897, Zöllner 1965 y Becker 1995: volumen y páginas sin confirmar.
-- Años de la operación del seno frontal (1903), resección submucosa (1904), pólipo antrocoanal (1906), dehiscencia (1907-1908) y libro de laringoscopia en suspensión (1920).
-- Causa de su muerte (no se menciona).
-
-11 Chevalier Jackson
-- Año del esofagoscopio con luz distal (c. 1904); páginas de los artículos de 1909 y 1921.
-- Cifra de 2.374 objetos y año de donación al Mütter (1924).
-- Que promoviera la posición de la cabeza para la laringoscopia directa (formulado de forma genérica).
-- Boyd 1994 Ann Thorac Surg: datos bibliográficos sin confirmar.
-
-12 Julius Lempert
-- Lugar de nacimiento (Europa del Este; las fuentes difieren) y año (1890 o 1891); año de muerte (1968).
-- Universidad y año de licenciatura (no se dan).
-- Datos bibliográficos del artículo sobre el abordaje endoaural (Arch Otolaryngol 1938;27:555-587) y de Shea 1958/1998, Mudry 2000, Häusler 2007.
-- Que Howard House y Samuel Rosen se formaran con Lempert.
-- Cifras de resultado de la fenestración (diferencia aéreo-ósea residual de 20-25 dB) y riesgo de cofosis en estapedectomía (~1 %).
+Queda sin comprobar:
+07 Corti: trabajo sobre la retina del elefante; que Kölliker acuñara «órgano de Corti» en 1854; uso pionero del carmín.
+08 Helmholtz: velocidad nerviosa 25-30 m/s, pilares de Corti/fibras basilares tras Hensen, anécdota de Planck.
+09 Békésy: audiómetro de 1947 (fecha coherente con Wikipedia: Karolinska 1946, Harvard 1947); páginas de Jerger 1960 y Rhode 1971 (citadas de memoria, no buscadas).
+10 Killian: años de las aportaciones (1903, 1904, 1906, 1907-1908, 1920 —este último confirmado en Wikipedia—).
+11 Jackson: año del esofagoscopio (c. 1904), páginas de 1909 y 1921, cifra 2.374 (Wikipedia: «más de 2.300») y año 1924 de donación.
+12 Lempert: lugar de nacimiento, universidad; formación de H. House y S. Rosen con él; cifras de resultados (20-25 dB, ~1 %); Shea 1958, Mudry 2000, Häusler 2007; página final de la referencia endaural.

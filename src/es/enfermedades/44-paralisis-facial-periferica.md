@@ -99,11 +99,11 @@ Son el único tratamiento con beneficio demostrado. En el ensayo escocés de Sul
 
 - La AAO-HNS recomienda con fuerza **corticoides orales en las primeras 72 horas** en pacientes de 16 años o más, salvo contraindicación. La guía japonesa de 2023 y la de la SEORL-CCC también los recomiendan. La pauta y la dosis las decide el médico (ver [corticoides sistémicos en ORL](../../farmacos/corticoides-sistemicos-en-orl/)).
 - En personas con diabetes hay que vigilar la glucemia; en el embarazo, la decisión se individualiza con el obstetra.
-- **En niños** la evidencia es menor y la recuperación espontánea es muy alta: el ensayo australiano BellPedia (Babl y colaboradores, *Neurology*, 2022), con 187 niños, no encontró diferencias significativas con prednisolona frente a placebo (recuperación a los 6 meses del 99 % y del 93 %), aunque reclutó menos niños de los previstos. La decisión se individualiza.
+- **En niños** la evidencia es menor y la recuperación espontánea es muy alta: el ensayo australiano BellPedia (Babl y colaboradores, *Neurology*, 2022), con 187 niños, no encontró diferencias significativas con prednisolona frente a placebo (recuperación completa al mes, objetivo principal, del 49 % frente al 57 %; a los 6 meses, del 99 % y del 93 %), aunque reclutó menos niños de los previstos. La decisión se individualiza.
 
 ### Antivirales
 
-En monoterapia **no son eficaces** (ensayos de Sullivan y de Engström) y no se recomiendan solos. Añadidos al corticoide, la revisión Cochrane de Gagyor y colaboradores (2019) encontró un beneficio pequeño con evidencia de calidad baja o muy baja, quizá mayor en las parálisis graves. La AAO-HNS los considera una **opción** asociada al corticoide; la guía francesa (2020) los reserva para las formas graves de inicio reciente y el Ramsay Hunt. Ver [antivirales en la parálisis facial y el herpes zóster ótico](../../farmacos/antivirales-en-la-paralisis-facial-y-el-herpes-zoster-otico/).
+En monoterapia **no son eficaces** (ensayos de Sullivan y de Engström) y no se recomiendan solos. Añadidos al corticoide, la revisión Cochrane de Gagyor y colaboradores (2019) encontró un beneficio pequeño con evidencia de calidad baja o muy baja, quizá mayor en las parálisis graves. La AAO-HNS los considera una **opción** asociada al corticoide; la guía francesa (2020) insiste sobre todo en el corticoide precoz (1 mg/kg/día durante 7-10 días, idealmente en las primeras 72 horas). Ver [antivirales en la parálisis facial y el herpes zóster ótico](../../farmacos/antivirales-en-la-paralisis-facial-y-el-herpes-zoster-otico/).
 
 ### Cuidado del ojo: imprescindible
 
@@ -177,7 +177,7 @@ Son factores de peor pronóstico la parálisis **completa**, la edad mayor de 60
 1. Baugh RF, et al. Clinical practice guideline: Bell's palsy. *Otolaryngol Head Neck Surg*. 2013;149(3 Suppl):S1-27.
 2. Lassaletta L, Morales-Puebla JM, Altuna X, et al. Parálisis facial: guía de práctica clínica de la Sociedad Española de ORL. *Acta Otorrinolaringol Esp*. 2020;71(2):99-118. doi:10.1016/j.otorri.2018.12.004.
 3. Fujiwara T, Hato N, Kasahara T, et al. Summary of Japanese clinical practice guidelines for Bell's palsy (idiopathic facial palsy), 2023 update, edited by the Japan Society of Facial Nerve Research. *Auris Nasus Larynx*. 2024;51(5):840-5. doi:10.1016/j.anl.2024.07.003
-4. Fieux M, et al. French Society of ENT (SFORL) guidelines (short version): management of primary facial palsy. *Eur Ann Otorhinolaryngol Head Neck Dis*. 2020;137(6):483-8.
+4. Fieux M, et al. French Society of ENT (SFORL) guidelines. Management of acute Bell's palsy. *Eur Ann Otorhinolaryngol Head Neck Dis*. 2020;137(6):483-8. doi:10.1016/j.anorl.2020.06.004
 5. Sullivan FM, et al. Early treatment with prednisolone or acyclovir in Bell's palsy. *N Engl J Med*. 2007;357(16):1598-607.
 6. Engström M, et al. Prednisolone and valaciclovir in Bell's palsy: a randomised, double-blind, placebo-controlled, multicentre trial. *Lancet Neurol*. 2008;7(11):993-1000.
 7. Madhok VB, et al. Corticosteroids for Bell's palsy (idiopathic facial paralysis). *Cochrane Database Syst Rev*. 2016;7:CD001942.

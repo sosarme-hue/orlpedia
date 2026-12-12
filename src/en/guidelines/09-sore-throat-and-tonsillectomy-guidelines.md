@@ -25,7 +25,7 @@ rel: enfermedades/amigdalitis-estreptococica, enfermedades/amigdalitis-recurrent
 | Guideline | Publisher | Year (current edition) | Scope |
 |---|---|---|---|
 | Sore throat (acute): antimicrobial prescribing (NG84) | NICE (UK) | 2018 | Children and adults, antibiotic use |
-| Management of sore throat and indications for tonsillectomy (SIGN 117) | SIGN (Scotland) | 2010 | Children and adults; SIGN itself flags it as out of date (over 10 years old), though its criteria are still cited |
+| Management of sore throat and indications for tonsillectomy (SIGN 117) | SIGN (Scotland) | 2010 | Children and adults; SIGN itself flags it as out of date (over 10 years old) and advises against using it, though its criteria are still cited |
 | Diagnosis and management of group A streptococcal pharyngitis | IDSA (USA) | 2012 | Children and adults |
 | Guideline for the management of acute sore throat | ESCMID (Europe) | 2012 | Children and adults |
 | Clinical practice guideline: tonsillectomy in children (update) | AAO-HNS (USA) | 2019 | Children aged 1 to 18 |
@@ -83,7 +83,7 @@ The benchmark for [recurrent tonsillitis](../../enfermedades/amigdalitis-recurre
 | ≥ 7 in one year, ≥ 5 a year for two years or ≥ 3 a year for three years | Tonsillectomy **is an option** to discuss with the family |
 | Below the criteria but with modifying factors: allergy or intolerance to several antibiotics, [PFAPA syndrome](../../enfermedades/sindrome-pfapa/), more than one peritonsillar abscess | Consider surgery case by case |
 
-In children, episode frequency **falls naturally with time**: in the Paradise trial the control group also improved, and in the UK **NESSTAC** trial (2010), in moderately affected children, the benefit was small. NHS England's Evidence-Based Interventions programme uses SIGN-style criteria to limit low-value surgery. In adults, the **NATTINA** trial (Wilson et al., *Lancet* 2023; 453 adults with recurrent tonsillitis) found that immediate tonsillectomy roughly **halved** sore-throat days over two years (median 6 versus 30 days) compared with conservative management, at the cost of postoperative pain and the risk of bleeding.
+In children, episode frequency **falls naturally with time**: in the Paradise trial the control group also improved, and in the UK **NESSTAC** trial (2010), in moderately affected children, the benefit was small. NHS England's Evidence-Based Interventions programme uses SIGN-style criteria to limit low-value surgery. In adults, the **NATTINA** trial (Wilson et al., *Lancet* 2023; 453 adults with recurrent tonsillitis) found that immediate tonsillectomy roughly **halved** sore-throat days over two years (median 23 versus 30 days, including those after surgery; adjusted rate ratio 0.53) compared with conservative management, at the cost of postoperative pain and the risk of bleeding (19% of operated patients had some bleeding).
 
 ### Sleep-disordered breathing
 
@@ -155,8 +155,8 @@ For a short answer, see [when should tonsils be removed?](../../preguntas-frecue
 6. Piñeiro Pérez R, Álvez González F, Baquero-Artigao F, et al. Actualización del documento de consenso sobre el diagnóstico y tratamiento de la faringoamigdalitis aguda. *An Pediatr (Barc)*. 2020;93:206.e1-206.e8.
 7. Mitchell RB, Archer SM, Ishman SL, et al. Clinical practice guideline: tonsillectomy in children (update). *Otolaryngol Head Neck Surg*. 2019;160(1 Suppl):S1-S42.
 8. Cervera Escario J, del Castillo Martín F, Gómez Campderá JA, et al. Indicaciones de amigdalectomía y adenoidectomía: documento de consenso entre la SEORL y la AEP. *Acta Otorrinolaringol Esp*. 2006;57:59-65.
-9. Wilson JA, O'Hara J, Fouweather T, et al. Conservative management versus tonsillectomy in adults with recurrent acute tonsillitis in the UK (NATTINA): a multicentre, open-label, randomised controlled trial. *Lancet*. 2023;401:2051-9.
-10. Redline S, Cook K, Chervin RD, et al. Adenotonsillectomy for snoring and mild sleep apnea in children: the PATS randomized clinical trial. *JAMA*. 2023;330:2084-95.
+9. Wilson JA, O'Hara J, Fouweather T, et al. Conservative management versus tonsillectomy in adults with recurrent acute tonsillitis in the UK (NATTINA): a multicentre, open-label, randomised controlled trial. *Lancet*. 2023;401(10393):2051-9. doi:10.1016/S0140-6736(23)00519-6.
+10. Redline S, Cook K, Chervin RD, et al. Adenotonsillectomy for snoring and mild sleep apnea in children: the PATS randomized clinical trial. *JAMA*. 2023;330(21):2084-95. doi:10.1001/jama.2023.22114.
 11. Marcus CL, Moore RH, Rosen CL, et al. A randomized trial of adenotonsillectomy for childhood sleep apnea (CHAT). *N Engl J Med*. 2013;368:2366-76.
 12. Paradise JL, Bluestone CD, Bachman RZ, et al. Efficacy of tonsillectomy for recurrent throat infection in severely affected children. *N Engl J Med*. 1984;310:674-83.
 13. Lock C, Wilson J, Steen N, et al. North of England and Scotland Study of Tonsillectomy and Adeno-tonsillectomy in Children (NESSTAC). *Health Technol Assess*. 2010;14(13).

@@ -2,7 +2,7 @@ REVISIÓN CIENTÍFICA 12/12/2026 (lote N02, cupo compartido: 28 búsquedas para 
 CORREGIDO: 06 ACHIEVE: sustituida la cifra errónea «0,002 DE/año» por −0,200 frente a −0,202 DE en 3 años; ARIC −0,211 frente a −0,402 DE (análisis de sensibilidad preespecificado). 07 TENT-A1: THI −14,6 puntos (dato de la empresa) y 86 % de usuarios cumplidores con mejoría. 08: NRG-HN005 ya comunicado (ASTRO 2024): SLP a 2 años 98,1 % vs 88,6 % vs 90,3 %, sin no inferioridad (añadida referencia); PATHOS cerró reclutamiento en octubre 2024 (1.349 pacientes), resultados pendientes; KEYNOTE-689 NEJM 2025;393:37-50 y aprobación UE (octubre 2025).
 
 QUEDA SIN COMPROBAR:
-05 - Todo: Federal Register 87:50698 y límites de salida; Humes 2017 (n=154); De Sousa 2023 (n=64); número de artículo de Sabin 2020; 17 % de la OMS; disponibilidad europea de auriculares-audífono; cartera ortoprotésica del SNS.
+05 - Revisada el 12-12-2026 (lote Q02/Q03): De Sousa 2023 confirmada (64 adultos analizados, 6 semanas, 149(6):522-530; añadido DOI 10.1001/jamaoto.2023.0376). Queda: Federal Register 87:50698 y límites de salida (111/117 dB SPL, de memoria), Humes 2017 (n=154), número de artículo de Sabin 2020, 17 % de la OMS, disponibilidad europea de auriculares-audífono, cartera ortoprotésica del SNS.
 06 - Yeo 2023 y Jiang 2023 (cifras), Deal 2018, NICE NG98.
 07 - TENT-A2 (n≈190), TENT-A3 (detalles), Jones 2023, fecha De Novo FDA (marzo 2023), disponibilidad y coste en España/Reino Unido; la cifra 14,6 del THI procede de la empresa, no del artículo.
 08 - ECOG 3311 (94,9 % vs 96,0 %, n=495) de memoria; proporción de tumores VPH+ en España; vacunación VPH en chicos; protonterapia; referencia de NRG-HN005 citada como presentación (sin artículo completo localizado).

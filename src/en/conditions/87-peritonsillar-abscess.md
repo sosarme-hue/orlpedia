@@ -35,6 +35,7 @@ The peritonsillar space is very close to the **parapharyngeal space**, through w
 - In **Denmark**, population-based studies by Klug and colleagues found an incidence of the same order, highest between **15 and 25 years** (Klug, *Danish Medical Journal*, 2017).
 - It is **rare in young children** (in whom retropharyngeal abscesses are commoner) and uncommon over 60.
 - **Recurrence** after a first abscess is about **10-15%** in most series, and higher if there was recurrent tonsillitis before the abscess.
+- In **children**, a 2024 systematic review (12 retrospective studies, 2,211 cases; Galluzzi and Garavello) concluded that antibiotics with incision and drainage are the mainstay of treatment, with needle aspiration or antibiotics alone as alternatives; recurrence ranged from 2% to 16% depending on the series.
 - **Spain** has no published national registers; it is one of the commonest ENT emergencies in hospitals. In the UK it is likewise one of the most frequent reasons for emergency ENT admission.
 
 ## Causes and risk factors
@@ -131,7 +132,7 @@ The Cochrane review (Chang and colleagues, 2016) found that aspiration and incis
 
 ### Steroids and pain relief
 
-- A single dose of systemic **steroid** at diagnosis reduces pain, fever and trismus in the first 24 hours, according to a meta-analysis of small trials (Lee and colleagues, *Clinical and Experimental Otorhinolaryngology*, 2016); its use is not universal. See [systemic corticosteroids in ENT](../../farmacos/corticoides-sistemicos-en-orl/).
+- A single dose of systemic **steroid** at diagnosis reduces pain, fever and trismus in the first 24 hours, according to a meta-analysis of three small trials with 153 patients (Lee and colleagues, *Clinical and Experimental Otorhinolaryngology*, 2016); its use is not universal. See [systemic corticosteroids in ENT](../../farmacos/corticoides-sistemicos-en-orl/).
 - Regular **pain relief** (paracetamol, anti-inflammatories if not contraindicated) and **fluids**, intravenously if swallowing is impossible.
 
 ### Tonsillectomy after the abscess
@@ -203,10 +204,11 @@ With drainage and antibiotics, **most improve clearly within 24-48 hours** and r
 4. Chang BA, et al. Needle aspiration versus incision and drainage for the treatment of peritonsillar abscess. *Cochrane Database Syst Rev*. 2016;(12):CD006287.
 5. Herzon FS. Harris P. Mosher Award thesis. Peritonsillar abscess: incidence, current management practices, and a proposal for treatment guidelines. *Laryngoscope*. 1995;105(8 Pt 3 Suppl 74):1-17.
 6. Powell EL, et al. A review of the pathogenesis of adult peritonsillar abscess: time for a re-evaluation. *J Antimicrob Chemother*. 2013;68:1941-50.
-7. Lee YJ, et al. The efficacy of corticosteroids in the treatment of peritonsillar abscess: a meta-analysis. *Clin Exp Otorhinolaryngol*. 2016;9:89-97.
+7. Lee YJ, Jeong YM, Lee HS, Hwang SH. The efficacy of corticosteroids in the treatment of peritonsillar abscess: a meta-analysis. *Clin Exp Otorhinolaryngol*. 2016;9(2):89-97.
 8. Mitchell RB, et al. Clinical Practice Guideline: Tonsillectomy in Children (Update). *Otolaryngol Head Neck Surg*. 2019;160(1 Suppl):S1-S42.
 9. National Institute for Health and Care Excellence. [Sore throat (acute): antimicrobial prescribing (NG84)](https://www.nice.org.uk/guidance/ng84). 2018.
-10. Wilson JA, et al. Tonsillectomy versus conservative management for adults with recurrent acute tonsillitis in the UK (NATTINA). *Lancet*. 2023;401:2051-9.
+10. Wilson JA, O'Hara J, Fouweather T, et al. Conservative management versus tonsillectomy in adults with recurrent acute tonsillitis in the UK (NATTINA): a multicentre, open-label, randomised controlled trial. *Lancet*. 2023;401(10393):2051-9.
 11. Gupta G, McDowell RH. Peritonsillar abscess. In: *StatPearls*. Treasure Island (FL): StatPearls Publishing; continuously updated (accessed 2026).
+12. Galluzzi F, Garavello W. Treatment of peritonsillar abscess in children: a systematic review. *J Clin Med*. 2024;13(23):7361. doi:10.3390/jcm13237361
 
 *Sources reviewed in December 2026.*

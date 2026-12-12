@@ -102,7 +102,7 @@ The GP asks about onset and duration, occupational voice use, smoking and alcoho
 |---|---|
 | Hoarseness with **stridor or difficulty breathing** | **Emergency: 999 or 112, or A&E** |
 | Sudden loss of voice with pain after strain (possible vocal fold haemorrhage) | ENT, soon; voice rest meanwhile |
-| Hoarseness for **more than 3 weeks in a smoker or someone aged 45 or over**, or with difficulty swallowing, one-sided earache, a neck lump or coughing up blood | **Suspected cancer pathway** (NICE NG12) |
+| **Persistent unexplained** hoarseness **in people aged 45 or over**, or hoarseness with difficulty swallowing, one-sided earache, a neck lump or coughing up blood | **Suspected cancer pathway** (NICE NG12) |
 | Hoarseness for more than 4 weeks without a clear cause | ENT for [flexible nasendoscopy](../../pruebas/nasofibrolaringoscopia/) |
 | Hoarseness after thyroid, neck or chest surgery | ENT, soon (possible vocal fold palsy) |
 | Professional voice user with recurrent problems | Voice clinic (ENT and speech and language therapy); [videolaryngostroboscopy](../../pruebas/videolaringoestroboscopia/) |
@@ -137,8 +137,8 @@ The GP asks about onset and duration, occupational voice use, smoking and alcoho
 6. Ruotsalainen JH, et al. Interventions for preventing voice disorders in adults. *Cochrane Database Syst Rev*. 2007;(4):CD006372.
 7. Titze IR, Lemke J, Montequin D. Populations in the U.S. workforce who rely on voice as a primary tool of trade: a preliminary report. *J Voice*. 1997;11(3):254-9.
 8. Titze IR. Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *J Speech Lang Hear Res*. 2006;49(2):448-59.
-9. Global Initiative for Asthma. [Global strategy for asthma management and prevention](https://ginasthma.org/reports/). Current edition (2025).
-10. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). Latest update.
+9. Global Initiative for Asthma. [Global strategy for asthma management and prevention](https://ginasthma.org/reports/). 2026 edition.
+10. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). 2015; last updated May 2025.
 11. Spain. Royal Decree 1299/2006 of 10 November approving the list of occupational diseases in the Social Security system. BOE; 2006.
 
 *Sources reviewed in December 2026.*

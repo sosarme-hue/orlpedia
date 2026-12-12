@@ -11,7 +11,7 @@ rel: sintomas/bulto-en-el-cuello, enfermedades/quiste-del-conducto-tirogloso, en
 **En resumen**
 
 - **Qué es:** Un quiste, un seno (orificio ciego) o una fístula (trayecto completo entre la piel y la faringe o el conducto auditivo) que procede de restos de los **arcos y hendiduras faríngeas (branquiales)** del embrión. Son benignos.
-- **Cuánto afecta:** Son la **segunda causa de masa congénita del cuello** tras el quiste tirogloso, con alrededor del 20-30 % de estas anomalías en las series pediátricas. Las del **segundo arco** suponen la gran mayoría (en torno al 90-95 %).
+- **Cuánto afecta:** Son la **segunda causa de masa congénita del cuello** tras el quiste tirogloso, con alrededor del 20-30 % de estas anomalías en las series pediátricas. Las del **segundo arco** suponen la gran mayoría (en torno al 90 % en las revisiones clásicas, algo menos en algunas series pediátricas, como el 69 % de Schroeder y colaboradores, 2007).
 - **Síntomas o cómo se detecta:** Bulto blando en el lateral del cuello, delante del músculo esternocleidomastoideo, que crece o se infecta con los catarros; o un **orificio diminuto** en la parte baja del cuello que supura moco desde el nacimiento. Las del primer arco aparecen junto a la oreja o en el conducto auditivo; las del tercer y cuarto arco, como abscesos o tiroiditis repetidas en el lado izquierdo.
 - **Tratamiento y seguimiento:** Tratar las infecciones y después **extirpar completamente** el quiste o el trayecto, fuera de la fase infecciosa. En las del cuarto arco se puede cauterizar por endoscopia el orificio interno en el seno piriforme.
 - **Cuándo consultar o ir a urgencias:** Consulta por cualquier bulto o orificio que supure en el cuello. Ve a urgencias si se hincha deprisa con fiebre, dolor intenso, dificultad para tragar o respirar. En un **adulto**, sobre todo mayor de 40 años, un bulto quístico lateral que persiste más de 2-3 semanas debe estudiarse para descartar un cáncer.
@@ -32,8 +32,8 @@ El recorrido de cada anomalía es previsible porque pasa entre las estructuras d
 
 | Tipo | Frecuencia | Dónde aparece | Trayecto y relaciones |
 |---|---|---|---|
-| **Primera hendidura** | 1-8 % | Junto a la oreja, delante o debajo del lóbulo, en el ángulo de la mandíbula, o en el conducto auditivo | Atraviesa la parótida, en estrecha relación con el **nervio facial**; puede abrirse en el conducto auditivo |
-| **Segunda hendidura** | Alrededor del 90-95 % | Borde anterior del esternocleidomastoideo, tercio medio-superior (quiste) o tercio inferior (orificio de fístula) | Asciende entre las carótidas interna y externa, por encima del hipogloso, hasta la **fosa amigdalina** |
+| **Primera hendidura** | 1-8 % (hasta el 18 % en alguna serie pediátrica) | Junto a la oreja, delante o debajo del lóbulo, en el ángulo de la mandíbula, o en el conducto auditivo | Atraviesa la parótida, en estrecha relación con el **nervio facial**; puede abrirse en el conducto auditivo |
+| **Segunda hendidura** | Alrededor del 70-90 % | Borde anterior del esternocleidomastoideo, tercio medio-superior (quiste) o tercio inferior (orificio de fístula) | Asciende entre las carótidas interna y externa, por encima del hipogloso, hasta la **fosa amigdalina** |
 | **Tercera bolsa** | Rara (2-3 %) | Parte baja del cuello o espacio posterior, más a menudo izquierda | Por detrás de la carótida interna, atraviesa la membrana tirohioidea y termina en el **seno piriforme** |
 | **Cuarta bolsa** | Muy rara (1-2 %), 80-90 % en el **lado izquierdo** | Cerca del lóbulo izquierdo del tiroides | Desde el vértice del **seno piriforme**, discurre junto al nervio laríngeo recurrente; se manifiesta como **tiroiditis aguda supurada** o abscesos cervicales recurrentes |
 
@@ -174,5 +174,6 @@ El pronóstico es **excelente** tras una extirpación completa. La revisión se 
 9. Smith RJH. Branchiootorenal spectrum disorder. En: Adam MP, et al., eds. *GeneReviews*. Seattle: University of Washington; actualización vigente.
 10. Flint PW, et al., eds. *Cummings Otolaryngology–Head and Neck Surgery*. 7.ª ed. Elsevier; 2021.
 11. Watkinson JC, Clarke RW, eds. *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8.ª ed. CRC Press; 2018.
+12. Schroeder JW Jr, Mohyuddin N, Maddalozzo J. Branchial anomalies in the pediatric population. *Otolaryngol Head Neck Surg*. 2007;137(2):289-95.
 
 *Fuentes revisadas en diciembre de 2026.*

@@ -10,7 +10,7 @@ rel: enfermedades/otitis-media-aguda, farmacos/antibioticos-en-las-infecciones-o
 ---
 **In brief**
 
-- **Short answer:** It depends on the type of infection. In [acute otitis media](../../enfermedades/otitis-media-aguda/) antibiotics are often unnecessary: about 8 in 10 children get better on their own within 2-3 days. [Otitis externa](../../enfermedades/otitis-externa/) is treated with drops, not tablets, and antibiotics are not indicated for [glue ear (otitis media with effusion)](../../enfermedades/otitis-media-con-derrame/).
+- **Short answer:** It depends on the type of infection. In [acute otitis media](../../enfermedades/otitis-media-aguda/) antibiotics are often unnecessary: most children get better on their own within 2-3 days. [Otitis externa](../../enfermedades/otitis-externa/) is treated with drops, not tablets, and antibiotics are not indicated for [glue ear (otitis media with effusion)](../../enfermedades/otitis-media-con-derrame/).
 - **How common it is:** Acute otitis media is one of the leading reasons for antibiotic prescribing in childhood; most children have at least one episode before the age of 3.
 - **Symptoms or how it is found:** By otoscopy: a bulging, red eardrum or recent discharge, together with acute symptoms.
 - **Treatment and follow-up:** Pain relief always; immediate antibiotics for babies under 6 months, severe cases and some under-2s; for the rest, watch for 48-72 hours.
@@ -18,7 +18,7 @@ rel: enfermedades/otitis-media-aguda, farmacos/antibioticos-en-las-infecciones-o
 
 ## The short answer
 
-In general practice the request "give him something strong, he's got an ear infection" is common and understandable: a child's earache in the middle of the night upsets anyone. But the evidence is clear: in acute otitis media without signs of severity, **antibiotics shorten the pain only slightly and frequently cause side effects**. The Cochrane review by Venekamp and colleagues (2015) calculated that about **20 children** need to be treated to spare one child pain at 2-3 days, while **1 in 14** treated children has vomiting, diarrhoea or a rash from the antibiotic. That is why the American Academy of Pediatrics (AAP, 2013), NICE (NG91, 2018, updated 2022) and the Spanish paediatric infectious diseases consensus all accept **watchful waiting** in many cases.
+In general practice the request "give him something strong, he's got an ear infection" is common and understandable: a child's earache in the middle of the night upsets anyone. But the evidence is clear: in acute otitis media without signs of severity, **antibiotics shorten the pain only slightly and frequently cause side effects**. The Cochrane review by Venekamp and colleagues (updated in 2023) shows that antibiotics do not reduce pain at 24 hours and reduce it only slightly at 2-3 days (in the 2015 version, about **20 children** needed to be treated to spare one child pain at 2-3 days), while **1 in 14** treated children has vomiting, diarrhoea or a rash from the antibiotic. That is why the American Academy of Pediatrics (AAP, 2013), NICE (NG91, 2018, updated 2022) and the Spanish paediatric consensus (SEIP and other societies, updated 2023) all accept **watchful waiting** in many cases.
 
 ## Every ear infection is different
 
@@ -48,7 +48,7 @@ When used, **amoxicillin** is first choice in most guidelines; the dose and dura
 
 ## The delayed prescription
 
-A useful strategy is the **delayed (back-up) prescription**: the prescription is given but only used if the child is not better in 2-3 days or gets worse. The Cochrane review by Spurling and colleagues (2017) showed that it greatly reduces antibiotic use, with similar parental satisfaction and no more complications. NICE NG91 recommends it as an option in the UK.
+A useful strategy is the **delayed (back-up) prescription**: the prescription is given but only used if the child is not better in 2-3 days or gets worse. The Cochrane review by Spurling and colleagues (2017, updated 2023) showed that it greatly reduces antibiotic use, with similar parental satisfaction and no more complications. NICE NG91 recommends it as an option in the UK.
 
 ## What always helps
 
@@ -88,9 +88,9 @@ The GP or paediatrician examines the ear with an [otoscope](../../pruebas/otosco
 
 1. Lieberthal AS, et al. The diagnosis and management of acute otitis media. *Pediatrics*. 2013;131:e964-99.
 2. National Institute for Health and Care Excellence (NICE). [Otitis media (acute): antimicrobial prescribing (NG91)](https://www.nice.org.uk/guidance/ng91). 2018, updated 2022.
-3. Venekamp RP, et al. Antibiotics for acute otitis media in children. *Cochrane Database Syst Rev*. 2015;6:CD000219.
-4. Del Castillo Martín F, et al. Documento de consenso sobre etiología, diagnóstico y tratamiento de la otitis media aguda. *An Pediatr (Barc)*. 2012;77:345.e1-8.
-5. Spurling GKP, et al. Delayed antibiotic prescriptions for respiratory infections. *Cochrane Database Syst Rev*. 2017;9:CD004417.
+3. Venekamp RP, Sanders SL, Glasziou PP, Rovers MM. Antibiotics for acute otitis media in children. *Cochrane Database Syst Rev*. 2023;11:CD000219 (previous version: 2015).
+4. López Martín D, et al. Actualización del documento de consenso sobre etiología, diagnóstico y tratamiento de la otitis media aguda y sinusitis. *An Pediatr (Barc)*. 2023;98(5):362-72.
+5. Spurling GKP, Dooley L, Clark J, Askew DA. Immediate versus delayed versus no antibiotics for respiratory infections. *Cochrane Database Syst Rev*. 2023;10:CD004417.
 6. Rosenfeld RM, et al. Clinical practice guideline: otitis media with effusion (update). *Otolaryngol Head Neck Surg*. 2016;154(1 Suppl):S1-S41.
 7. Rosenfeld RM, et al. Clinical practice guideline: acute otitis externa. *Otolaryngol Head Neck Surg*. 2014;150(1 Suppl):S1-S24.
 8. Hoberman A, et al. Treatment of acute otitis media in children under 2 years of age. *N Engl J Med*. 2011;364:105-15.

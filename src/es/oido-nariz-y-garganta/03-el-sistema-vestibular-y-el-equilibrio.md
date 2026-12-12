@@ -125,10 +125,10 @@ La **[rehabilitación vestibular](../../audiologia/rehabilitacion-vestibular/)**
 2. Kaski D, Tarnutzer AA, et al. The International Classification of Vestibular Disorders (ICVD): achievements and challenges. *J Vestib Res*. 2025;35(3):105-12.
 3. Neuhauser HK, et al. Epidemiology of vestibular vertigo: a neurotologic survey of the general population. *Neurology*. 2005;65:898-904.
 4. von Brevern M, et al. Epidemiology of benign paroxysmal positional vertigo: a population based study. *J Neurol Neurosurg Psychiatry*. 2007;78:710-5.
-5. Agrawal Y, et al. Disorders of balance and vestibular function in US adults (NHANES 2001-2004). *Arch Intern Med*. 2009;169:938-44.
+5. Agrawal Y, et al. Disorders of balance and vestibular function in US adults (NHANES 2001-2004). *Arch Intern Med*. 2009;169(10):938-44.
 6. Bhattacharyya N, et al. Clinical practice guideline: benign paroxysmal positional vertigo (update). *Otolaryngol Head Neck Surg*. 2017;156(3 Suppl):S1-S47.
 7. Kattah JC, et al. HINTS to diagnose stroke in the acute vestibular syndrome. *Stroke*. 2009;40:3504-10.
-8. Edlow JA, et al. Guidelines for reasonable and appropriate care in the emergency department 3 (GRACE-3): acute dizziness and vertigo in the emergency department. *Acad Emerg Med*. 2023;30:442-86.
+8. Edlow JA, et al. Guidelines for reasonable and appropriate care in the emergency department 3 (GRACE-3): acute dizziness and vertigo in the emergency department. *Acad Emerg Med*. 2023;30(5):442-86. doi:10.1111/acem.14728.
 9. Strupp M, et al. Acute unilateral vestibulopathy/vestibular neuritis: diagnostic criteria. *J Vestib Res*. 2022;32:389-406.
 10. Agrawal Y, et al. Presbyvestibulopathy: diagnostic criteria. *J Vestib Res*. 2019;29:161-70.
 11. Hall CD, et al. Vestibular rehabilitation for peripheral vestibular hypofunction: an updated clinical practice guideline. *J Neurol Phys Ther*. 2022;46:118-77.

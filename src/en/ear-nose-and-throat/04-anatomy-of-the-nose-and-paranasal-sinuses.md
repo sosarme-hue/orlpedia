@@ -12,7 +12,7 @@ rel: sintomas/nariz-tapada, pruebas/endoscopia-nasal, pruebas/tc-de-senos-parana
 
 - **What it is:** The nose is the entrance to the airway. Inside, it is divided by the **septum**, and on each side wall there are three **turbinates** that increase the surface of the lining. Around it, within the facial bones, lie four pairs of **paranasal sinuses** (maxillary, ethmoid, frontal and sphenoid), air-filled cavities that drain into the nose through small openings.
 - **Why it matters:** The nose conditions the more than 10,000 litres of air we breathe each day, filters particles and microbes, houses the sense of smell and provides about half of the resistance to airflow of the whole airway. Chronic rhinosinusitis affects nearly 11% of European adults (GA2LEN, 2011), and about 60% of people will have a nosebleed at some point (AAO-HNS, 2020).
-- **What the guidelines recommend:** Do not use topical decongestants for more than 5-7 days; do not request X-rays or CT for uncomplicated acute rhinosinusitis; reserve CT for chronic rhinosinusitis that does not respond to treatment, complications or surgical planning (EPOS 2020; AAO-HNS 2025).
+- **What the guidelines recommend:** Do not use topical decongestants for more than 5-7 days; do not request X-rays or CT for acute rhinosinusitis unless a complication or an alternative diagnosis is suspected; reserve CT for chronic rhinosinusitis that does not respond to treatment, complications or surgical planning (EPOS 2020; AAO-HNS 2025).
 - **When to get help:** If one side of your nose is persistently blocked, especially with blood or a foul smell; if loss of smell does not recover; or if nasal symptoms last more than 12 weeks. **Go to A&E** if sinusitis comes with swelling around the eye, double vision or a severe headache with a stiff neck, or if a nosebleed does not stop after 20 minutes of pressure.
 
 ## The external nose
@@ -132,7 +132,7 @@ Plain sinus X-rays have been all but abandoned.
 
 1. Fokkens WJ, et al. European Position Paper on Rhinosinusitis and Nasal Polyps 2020 (EPOS 2020). *Rhinology*. 2020;58(Suppl S29):1-464.
 2. Fokkens WJ, et al. EPOS/EUFOREA update on indication and evaluation of biologics in chronic rhinosinusitis with nasal polyps 2023. *Rhinology*. 2023;61:194-202.
-3. American Academy of Otolaryngology–Head and Neck Surgery Foundation. Clinical practice guideline: adult sinusitis update. *Otolaryngol Head Neck Surg*. 2025;173(Suppl 1):S1-S56. doi:10.1002/ohn.1344.
+3. Payne SC, et al. Clinical practice guideline: adult sinusitis update (AAO-HNSF). *Otolaryngol Head Neck Surg*. 2025;173(Suppl 1):S1-S56. doi:10.1002/ohn.1344.
 4. Hastan D, et al. Chronic rhinosinusitis in Europe: an underestimated disease. A GA2LEN study. *Allergy*. 2011;66:1216-23.
 5. Tunkel DE, et al. Clinical practice guideline: nosebleed (epistaxis). *Otolaryngol Head Neck Surg*. 2020;162(1 Suppl):S1-S38.
 6. Orlandi RR, et al. International consensus statement on allergy and rhinology: rhinosinusitis 2021. *Int Forum Allergy Rhinol*. 2021;11:213-739.

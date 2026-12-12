@@ -1,7 +1,7 @@
 ---
 title: John Epley
 desc: Otolaryngologist from Portland, Oregon, who devised the particle repositioning manoeuvre for benign paroxysmal positional vertigo. Met with scepticism in the 1980s, it is now the first-line treatment recommended by guidelines.
-vida: c. 1930–2019
+vida: 1930–2019
 pais: United States
 campo: Otology, neurotology
 aporte: Devised the canalith repositioning procedure (Epley manoeuvre) for positional vertigo
@@ -12,14 +12,14 @@ rel: enfermedades/vertigo-posicional-paroxistico-benigno, tratamientos/maniobras
 ---
 **In brief**
 
-- **Who he was:** John M. Epley (died 2019), an otolaryngologist who practised in Portland (Oregon, United States).
+- **Who he was:** John M. Epley (1930–2019), an otolaryngologist born in Eugene who practised in Portland (Oregon, United States).
 - **What he contributed:** He argued that [benign paroxysmal positional vertigo (BPPV)](../../enfermedades/vertigo-posicional-paroxistico-benigno/) is caused by loose particles (otoconia) floating in a semicircular canal, and designed a sequence of head movements to return them to where they belong: the **canalith repositioning procedure**, published in 1992.
 - **What changed for patients:** A vertigo that could last weeks or months, treated with drugs of little use, can now often be cured in a single session lasting a few minutes in the clinic.
 - **His legacy today:** The Epley manoeuvre is the treatment recommended by the AAO-HNS and the basis of the other [particle repositioning manoeuvres](../../tratamientos/maniobras-de-reposicionamiento-de-particulas/).
 
 ## Who he was
 
-**John M. Epley** qualified in medicine in **1957** from the University of Oregon Medical School (now Oregon Health & Science University). He did his residency at **Stanford University**, where he took part in early research on a multichannel cochlear implant, and then spent his whole career as an otolaryngologist in private practice in **Portland**. He was neither a professor nor the head of a large university department: he was a clinician who saw many dizzy patients and refused to accept that there was nothing effective to offer them. He died on **31 July 2019**.
+**John M. Epley** was born in 1930 in Eugene, Oregon. He qualified in medicine in **1957** from the University of Oregon Medical School (now Oregon Health & Science University). He did his residency at **Stanford University**, where he took part in early research on a multichannel cochlear implant, and then spent his whole career as an otolaryngologist in private practice in **Portland**. He was neither a professor nor the head of a large university department: he was a clinician who saw many dizzy patients and refused to accept that there was nothing effective to offer them. He died on **31 July 2019**.
 
 ## The problem: a common vertigo with no useful treatment
 

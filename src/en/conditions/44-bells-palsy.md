@@ -99,11 +99,11 @@ These are the only treatment with proven benefit. In the Scottish trial by Sulli
 
 - The AAO-HNS strongly recommends **oral steroids within the first 72 hours** in patients aged 16 or over, unless contraindicated. The 2023 Japanese guideline, the SEORL-CCC guideline and NICE Clinical Knowledge Summaries also recommend them. The regimen and dose are decided by the clinician (see [systemic steroids in ENT](../../farmacos/corticoides-sistemicos-en-orl/)).
 - In people with diabetes blood glucose must be monitored; in pregnancy, the decision is individualised with the obstetric team.
-- **In children** the evidence is weaker and spontaneous recovery is very high: the Australian BellPedia trial (Babl and colleagues, *Neurology*, 2022), with 187 children, found no significant difference with prednisolone versus placebo (recovery at 6 months 99% and 93%), although it recruited fewer children than planned. The decision is individualised.
+- **In children** the evidence is weaker and spontaneous recovery is very high: the Australian BellPedia trial (Babl and colleagues, *Neurology*, 2022), with 187 children, found no significant difference with prednisolone versus placebo (complete recovery at 1 month, the primary outcome, 49% versus 57%; at 6 months 99% and 93%), although it recruited fewer children than planned. The decision is individualised.
 
 ### Antivirals
 
-On their own they **are not effective** (Sullivan and Engström trials) and are not recommended alone. Added to steroids, the Cochrane review by Gagyor and colleagues (2019) found a small benefit with low- or very-low-certainty evidence, perhaps greater in severe palsies. The AAO-HNS regards them as an **option** alongside steroids; the French guideline (2020) reserves them for severe, recent-onset forms and Ramsay Hunt syndrome; NICE CKS does not recommend them routinely. See [antivirals in facial palsy and herpes zoster oticus](../../farmacos/antivirales-en-la-paralisis-facial-y-el-herpes-zoster-otico/).
+On their own they **are not effective** (Sullivan and Engström trials) and are not recommended alone. Added to steroids, the Cochrane review by Gagyor and colleagues (2019) found a small benefit with low- or very-low-certainty evidence, perhaps greater in severe palsies. The AAO-HNS regards them as an **option** alongside steroids; the French guideline (2020) focuses above all on early steroids (1 mg/kg/day for 7–10 days, ideally within 72 hours); NICE CKS does not recommend them routinely. See [antivirals in facial palsy and herpes zoster oticus](../../farmacos/antivirales-en-la-paralisis-facial-y-el-herpes-zoster-otico/).
 
 ### Eye care: essential
 
@@ -177,7 +177,7 @@ Factors associated with a worse outlook are **complete** palsy, age over 60, hig
 1. Baugh RF, et al. Clinical practice guideline: Bell's palsy. *Otolaryngol Head Neck Surg*. 2013;149(3 Suppl):S1-27.
 2. Lassaletta L, Morales-Puebla JM, Altuna X, et al. Parálisis facial: guía de práctica clínica de la Sociedad Española de ORL. *Acta Otorrinolaringol Esp*. 2020;71(2):99-118. doi:10.1016/j.otorri.2018.12.004.
 3. Fujiwara T, Hato N, Kasahara T, et al. Summary of Japanese clinical practice guidelines for Bell's palsy (idiopathic facial palsy), 2023 update, edited by the Japan Society of Facial Nerve Research. *Auris Nasus Larynx*. 2024;51(5):840-5. doi:10.1016/j.anl.2024.07.003
-4. Fieux M, et al. French Society of ENT (SFORL) guidelines (short version): management of primary facial palsy. *Eur Ann Otorhinolaryngol Head Neck Dis*. 2020;137(6):483-8.
+4. Fieux M, et al. French Society of ENT (SFORL) guidelines. Management of acute Bell's palsy. *Eur Ann Otorhinolaryngol Head Neck Dis*. 2020;137(6):483-8. doi:10.1016/j.anorl.2020.06.004
 5. Sullivan FM, et al. Early treatment with prednisolone or acyclovir in Bell's palsy. *N Engl J Med*. 2007;357(16):1598-607.
 6. Engström M, et al. Prednisolone and valaciclovir in Bell's palsy: a randomised, double-blind, placebo-controlled, multicentre trial. *Lancet Neurol*. 2008;7(11):993-1000.
 7. Madhok VB, et al. Corticosteroids for Bell's palsy (idiopathic facial paralysis). *Cochrane Database Syst Rev*. 2016;7:CD001942.

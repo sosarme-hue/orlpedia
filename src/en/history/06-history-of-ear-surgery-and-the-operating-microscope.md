@@ -37,7 +37,7 @@ For centuries, suppurative otitis was a common and dangerous disease. Middle-ear
 | 1940s | Sulphonamides and penicillin sharply reduce mastoiditis and its complications | — |
 | 1952-1956 | Tympanoplasty and its classification into types | Horst Wullstein and Fritz Zöllner (Germany) |
 | 1953 | First commercial Zeiss operating microscope (OPMI 1) | Hans Littmann, with input from Wullstein |
-| 1953 | Rediscovery of stapes mobilisation | Samuel Rosen (New York) |
+| 1952-1953 | Rediscovery of stapes mobilisation (published 1953) | Samuel Rosen (New York) |
 | 1954 | Ventilation tubes (grommets) | Beverly Armstrong (USA) |
 | 1 May 1956 | First stapedectomy with a prosthesis | John Shea (Memphis) |
 | 1960s | Translabyrinthine and middle fossa approaches for acoustic neuroma | William House and William Hitselberger (Los Angeles) |
@@ -62,7 +62,7 @@ In the late 19th century, surgeons such as **Johannes Kessel** (Germany) and **C
 
 The alternative was to **create a new window**. The Swede **Gunnar Holmgren** performed fenestrations of the lateral semicircular canal in the 1920s, and the Frenchman **Maurice Sourdille** refined them in several stages. In **1938**, [Julius Lempert](../../personajes/julius-lempert/) in New York described a **one-stage fenestration** via the endaural route, using a dental drill and a powerful light. For fifteen years it was the standard treatment for deafness from otosclerosis, with useful though incomplete improvements, and his school trained a generation of otologists.
 
-In **1953** **Samuel Rosen**, also in New York, noticed by chance, while palpating the stapes before a fenestration, that the patient's hearing improved: he had **mobilised** the stapes. The technique spread rapidly, but in many patients the stapes became fixed again.
+In **1952** **Samuel Rosen**, also in New York, noticed by chance, while palpating the stapes before a fenestration, that the patient's hearing improved: he had **mobilised** the stapes; he published it in 1953. The technique spread rapidly, but in many patients the stapes became fixed again.
 
 The definitive solution came on **1 May 1956**. [John Shea](../../personajes/john-shea/), in Memphis, removed a patient's stapes, covered the oval window with a vein graft and placed a **polyethylene prosthesis** linking the incus to the inner ear. This was **stapedectomy**. Over the years the technique evolved into **stapedotomy** (a small opening in the footplate instead of removing it entirely), with prostheses of Teflon, platinum or titanium and, from **1980**, with the help of the laser. Today it closes the air-bone gap in the great majority of patients operated on by experienced surgeons (see [stapedectomy and stapedotomy](../../tratamientos/estapedectomia-y-estapedotomia/)).
 
@@ -122,9 +122,9 @@ Modern otology combines the **microscope** with the **endoscope**, which since t
 2. Mudry A. The history of the microscope for use in ear surgery. *Am J Otol*. 2000;21(6):877-886.
 3. Nylén CO. The microscope in aural surgery, its first use and later development. *Acta Otolaryngol Suppl*. 1954;116.
 4. Lempert J. Improvement of hearing in cases of otosclerosis: new one stage surgical technic. *Arch Otolaryngol*. 1938;28:42-97.
-5. Rosen S. Mobilization of the stapes to restore hearing in otosclerosis. *N Y State J Med*. 1953;53.
+5. Rosen S. Mobilization of the stapes to restore hearing in otosclerosis. *N Y State J Med*. 1953;53(22):2650-2653.
 6. Shea JJ. Fenestration of the oval window. *Ann Otol Rhinol Laryngol*. 1958;67(4):932-951.
-7. Shea JJ Jr. Forty years of stapes surgery. *Am J Otol*. 1998;19.
+7. Shea JJ Jr. Forty years of stapes surgery. *Am J Otol*. 1998;19(1):52-55.
 8. Wullstein H. Theory and practice of tympanoplasty. *Laryngoscope*. 1956;66(8):1076-1093.
 9. Armstrong BW. A new treatment for chronic secretory otitis media. *AMA Arch Otolaryngol*. 1954;59(6):653-654.
 10. Perkins RC. Laser stapedotomy for otosclerosis. *Laryngoscope*. 1980;90(2):228-240.

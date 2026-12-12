@@ -10,7 +10,7 @@ rel: enfermedades/acufenos, sintomas/pitidos-o-zumbidos-en-el-oido, audiologia/t
 ---
 **En resumen**
 
-- **Guías de referencia:** La **guía de práctica clínica de la AAO-HNS** (2014), la guía **NICE NG155** del Reino Unido (2020), la **guía europea multidisciplinar** (Cima y colaboradores, 2019) y la guía alemana S3 de acúfeno crónico (2021).
+- **Guías de referencia:** La **guía de práctica clínica de la AAO-HNS** (2014, actualizada en 2026), la guía **NICE NG155** del Reino Unido (2020), la **guía europea multidisciplinar** (Cima y colaboradores, 2019) y la guía alemana S3 de acúfeno crónico (2021).
 - **Primer paso:** Historia clínica, otoscopia y **audiometría**; distinguir el acúfeno **molesto** del que no lo es, el **reciente** del **persistente** (más de 6 meses) y el **pulsátil** o **unilateral**, que necesitan más estudio.
 - **Tratamiento:** La **terapia cognitivo-conductual** es la intervención con mejor evidencia para reducir la molestia; los **audífonos** ayudan si hay pérdida auditiva; la terapia sonora es una opción. **Ningún fármaco ni suplemento** está recomendado para tratar el acúfeno en sí.
 - **Cuándo derivar o ir a urgencias:** Derivar en el día si se acompaña de **pérdida brusca de audición**, y con preferencia si es **pulsátil**, **unilateral** o con síntomas neurológicos. **Llama al 112** si hay debilidad, habla torpe o visión doble, y busca ayuda inmediata si el acúfeno produce **ideas de suicidio**.
@@ -23,10 +23,12 @@ Los [acúfenos](../../enfermedades/acufenos/) (tinnitus) son la percepción de u
 
 | Documento | Quién lo publica | Edición vigente | Ámbito |
 |---|---|---|---|
-| Clinical Practice Guideline: Tinnitus | Fundación de la AAO-HNS (Tunkel y colaboradores) | 2014 | Adultos con acúfeno primario persistente y molesto |
+| Clinical Practice Guideline: Tinnitus | Fundación de la AAO-HNS (Tunkel y colaboradores) | 2014; actualización publicada en 2026 | Adultos con acúfeno primario persistente y molesto |
 | Tinnitus: assessment and management (NG155) | NICE | Marzo de 2020 | Niños y adultos, Reino Unido; vías de derivación y apoyo psicológico escalonado |
 | A multidisciplinary European guideline for tinnitus | Grupo europeo (Cima, Mazurek, Haider y colaboradores) | 2019, revista *HNO* | Recomendaciones de diagnóstico y tratamiento con niveles GRADE |
-| Leitlinie chronischer Tinnitus (S3) | Sociedad Alemana de ORL (AWMF) | 2021 | La más reciente basada en revisión sistemática |
+| Leitlinie chronischer Tinnitus (S3) | Sociedad Alemana de ORL (AWMF) | 2021 (publicada en *HNO* en 2022) | Basada en revisión sistemática |
+
+En 2026 la Fundación de la AAO-HNS publicó en *Otolaryngology–Head and Neck Surgery* la **actualización** de su guía, con 16 recomendaciones clave para adultos con acúfeno persistente (6 meses o más) y molesto. Mantiene la línea de 2014: evaluación audiológica completa, preguntar por el malestar emocional y las ideas de autolesión, **terapia cognitivo-conductual** como intervención recomendada y recomendación en contra del uso rutinario de antidepresivos, anticonvulsivos, ansiolíticos, fármacos intratimpánicos, suplementos y estimulación magnética transcraneal. Las tablas siguientes recogen la redacción de 2014, que en lo esencial no cambia.
 
 En España no existe una guía nacional específica de acúfenos de rango comparable; las comisiones de Otología y Audiología de la [SEORL-CCC](../seorl-ccc-la-sociedad-espanola/) siguen en la práctica estas referencias internacionales.
 
@@ -71,7 +73,7 @@ Los antidepresivos o ansiolíticos sí pueden estar indicados cuando hay **depre
 - La revisión Cochrane de **TCC** (Fuller y colaboradores, 2020) concluye que reduce el impacto del acúfeno en la calidad de vida y probablemente la ansiedad y la depresión asociadas, aunque no cambia la intensidad del sonido. Hay versiones por internet guiadas, incluidas en la vía de NICE.
 - Los **audífonos** mejoran la comunicación y, al amplificar el sonido ambiental, hacen que el acúfeno destaque menos; la evidencia específica sobre el acúfeno es de baja calidad, pero el beneficio auditivo es claro. En sorderas profundas, el [implante coclear](../../audiologia/implante-coclear-en-adultos/) reduce el acúfeno en muchos pacientes.
 - La [terapia sonora](../../audiologia/terapia-sonora-y-tratamiento-de-los-acufenos/) es segura y útil para algunos, sobre todo para dormir, pero los ensayos no demuestran que supere a la educación sola.
-- La **neuromodulación bimodal** (sonido combinado con estimulación eléctrica de la lengua, dispositivo Lenire) obtuvo en 2023 una autorización *De Novo* de la FDA tras los ensayos TENT-A1 y TENT-A2; todavía no figura en las guías como recomendación y faltan comparaciones con un control activo. Ver [neuromodulación bimodal para los acúfenos](../../novedades/neuromodulacion-bimodal-para-los-acufenos/).
+- La **neuromodulación bimodal** (sonido combinado con estimulación eléctrica de la lengua, dispositivo Lenire) obtuvo en 2023 una autorización *De Novo* de la FDA basada sobre todo en el ensayo TENT-A3 (112 pacientes, frente a terapia sonora sola), tras los ensayos TENT-A1 y TENT-A2; todavía no figura en las guías como recomendación y faltan ensayos con control simulado. Ver [neuromodulación bimodal para los acúfenos](../../novedades/neuromodulacion-bimodal-para-los-acufenos/).
 
 ## Criterios de derivación (adaptados de NICE NG155 y AAO-HNS)
 
@@ -113,7 +115,7 @@ Los antidepresivos o ansiolíticos sí pueden estar indicados cuando hay **depre
 1. Tunkel DE, Bauer CA, Sun GH, et al. Clinical practice guideline: tinnitus. *Otolaryngol Head Neck Surg*. 2014;151(2 Suppl):S1-S40.
 2. National Institute for Health and Care Excellence. [Tinnitus: assessment and management (NG155)](https://www.nice.org.uk/guidance/ng155). Londres: NICE; 2020.
 3. Cima RFF, Mazurek B, Haider H, et al. A multidisciplinary European guideline for tinnitus: diagnostics, assessment, and treatment. *HNO*. 2019;67(Suppl 1):10-42.
-4. Mazurek B, Hesse G, Sattel H, Kratzsch V, Lahmann C, Dobel C. S3 Guideline: Chronic Tinnitus. *HNO*. 2022;70(11):795-827.
+4. Mazurek B, Hesse G, Sattel H, Kratzsch V, Lahmann C, Dobel C. S3 Guideline: Chronic Tinnitus. *HNO*. 2022;70(11):795-827. doi:10.1007/s00106-022-01207-4.
 5. Jarach CM, Lugo A, Scala M, et al. Global prevalence and incidence of tinnitus: a systematic review and meta-analysis. *JAMA Neurol*. 2022;79(9):888-900.
 6. Fuller T, Cima R, Langguth B, Mazurek B, Vlaeyen JW, Hoare DJ. Cognitive behavioural therapy for tinnitus. *Cochrane Database Syst Rev*. 2020;1:CD012614.
 7. Sereda M, Xia J, El Refaie A, Hall DA, Hoare DJ. Sound therapy (using amplification devices and/or sound generators) for tinnitus. *Cochrane Database Syst Rev*. 2018;12:CD013094.
@@ -124,5 +126,6 @@ Los antidepresivos o ansiolíticos sí pueden estar indicados cuando hay **depre
 **Guías y documentos recientes (2023-2026)**
 
 11. Autorización De Novo de la FDA para la neuromodulación bimodal (2023), citada arriba.
+12. American Academy of Otolaryngology–Head and Neck Surgery Foundation. Clinical practice guideline: tinnitus (update). *Otolaryngol Head Neck Surg*. 2026 (suplemento).
 
 *Fuentes revisadas en diciembre de 2026.*

@@ -26,7 +26,7 @@ Idiopathic [sudden sensorineural hearing loss](../../enfermedades/hipoacusia-sub
 | Clinical Practice Guideline: Sudden Hearing Loss (Update) | American Academy of Otolaryngology–Head and Neck Surgery Foundation (AAO-HNS) | 2019 (replaces 2012) | Adults (18 and over), any care setting |
 | Updated consensus on the diagnosis and treatment of idiopathic sudden sensorineural hearing loss | Audiology Committee of the [SEORL-CCC](../seorl-ccc-la-sociedad-espanola/) | 2019, *Acta Otorrinolaringológica Española* | Adults, Spain |
 | Hearing loss in adults: assessment and management (NG98) | NICE | 2018 (with later revisions) | Adults, UK; referral timescales |
-| S1 guideline "Hörsturz" of the German ENT Society | AWMF / DGHNO-KHC | Revised after the HODOKORT trial (2024) | Germany; useful for its critical reading of the evidence |
+| S1 guideline "Hörsturz" of the German ENT Society | AWMF / DGHNO-KHC | S1 version of 2014, under revision after the HODOKORT trial | Germany; useful for its critical reading of the evidence |
 
 All four share the same core message: **confirm early with audiometry, exclude treatable causes and cerebellopontine angle tumours, offer steroids after explaining their limits, and avoid drugs with no proven benefit**.
 
@@ -72,7 +72,7 @@ The AAO-HNS makes a **strong recommendation** to distinguish conductive from sen
 
 ### What recent studies show
 
-The efficacy of systemic steroids against placebo has never been shown in large trials, and the Cochrane review concludes that the evidence is of low quality. That is why the AAO-HNS keeps them as an **option** rather than a recommendation. The German **HODOKORT** trial (Plontke and colleagues, *NEJM Evidence*, 2024), with around 300 patients, compared **high-dose** prednisolone or dexamethasone with standard-dose prednisolone and **found no advantage** for high doses at 30 days, with more adverse effects. The Cochrane review of **intratympanic steroids** (Plontke and colleagues, 2022) concludes that as initial treatment they probably have a similar effect to the systemic route and that **as salvage** they may give a small improvement in hearing, with uncertainty. The exact regimen is decided by the specialist; no doses are given here.
+The efficacy of systemic steroids against placebo has never been shown in large trials, and the Cochrane review concludes that the evidence is of low quality. That is why the AAO-HNS keeps them as an **option** rather than a recommendation. The German **HODOKORT** trial (Plontke and colleagues, *NEJM Evidence*, 2024), with 325 patients with losses of at least 50 dB treated within 7 days, compared **high-dose** intravenous prednisolone or oral dexamethasone with standard-dose prednisolone and **found no advantage** for high doses at 30 days, with more adverse effects. The Cochrane review of **intratympanic steroids** (Plontke and colleagues, 2022) concludes that as initial treatment they probably have a similar effect to the systemic route and that **as salvage** they may give a small improvement in hearing, with uncertainty. The exact regimen is decided by the specialist; no doses are given here.
 
 ### Practice in Spain and the UK
 
@@ -116,17 +116,17 @@ The SEORL-CCC consensus proposes systemic steroids as early as possible, intraty
 
 1. Chandrasekhar SS, Tsai Do BS, Schwartz SR, et al. Clinical Practice Guideline: Sudden Hearing Loss (Update). *Otolaryngol Head Neck Surg*. 2019;161(1_suppl):S1-S45. [doi:10.1177/0194599819859885](https://doi.org/10.1177/0194599819859885).
 2. Stachler RJ, Chandrasekhar SS, Archer SM, et al. Clinical practice guideline: sudden hearing loss. *Otolaryngol Head Neck Surg*. 2012;146(3 Suppl):S1-35.
-3. Herrera M, García Berrocal JR, García Arumí A, Lavilla MJ, Plaza G; Working Group of the SEORL-CCC Audiology Committee. Update of the consensus on diagnosis and treatment of idiopathic sudden sensorineural hearing loss. *Acta Otorrinolaringol Esp*. 2019;70(5):290-300.
+3. Herrera M, García Berrocal JR, García Arumí A, Lavilla MJ, Plaza G; Working Group of the SEORL-CCC Audiology Committee. Update of the consensus on diagnosis and treatment of idiopathic sudden sensorineural hearing loss. *Acta Otorrinolaringol Esp*. 2019;70(5):290-300. doi:10.1016/j.otorri.2018.04.010.
 4. National Institute for Health and Care Excellence. [Hearing loss in adults: assessment and management (NG98)](https://www.nice.org.uk/guidance/ng98). 2018.
-5. Plontke SK, Girndt M, Meisner C, et al. High-dose glucocorticoids for the treatment of sudden hearing loss (HODOKORT). *NEJM Evidence*. 2024;3(1).
+5. Plontke SK, Girndt M, Meisner C, et al. High-dose glucocorticoids for the treatment of sudden hearing loss (HODOKORT). *NEJM Evidence*. 2024;3(1). Published online in December 2023.
 6. Plontke SK, Meisner C, Agrawal S, et al. Intratympanic corticosteroids for sudden sensorineural hearing loss. *Cochrane Database Syst Rev*. 2022;7:CD008080.
 7. Wei BP, Stathopoulos D, O'Leary S. Steroids for idiopathic sudden sensorineural hearing loss. *Cochrane Database Syst Rev*. 2013;(7):CD003998.
 8. Bennett MH, Kertesz T, Perleth M, Yeung P, Lehm JP. Hyperbaric oxygen for idiopathic sudden sensorineural hearing loss and tinnitus. *Cochrane Database Syst Rev*. 2012;10:CD004739.
-9. German Society of Oto-Rhino-Laryngology, Head and Neck Surgery. Guideline on sudden hearing loss (Hörsturz), AWMF register 017-010. [awmf.org](https://register.awmf.org/).
+9. German Society of Oto-Rhino-Laryngology, Head and Neck Surgery. Guideline on sudden hearing loss (Hörsturz), AWMF register 017-010. S1 version of 2014 (under revision). [awmf.org](https://register.awmf.org/).
 10. World Health Organization. [World report on hearing](https://www.who.int/publications/i/item/9789240020481). Geneva: WHO; 2021.
 
 **Recent guidelines and documents (2023-2026)**
 
-11. The HODOKORT trial (2024) and the revision of the German guideline after its results, cited above.
+11. The HODOKORT trial (2024), cited above.
 
 *Sources reviewed in December 2026.*

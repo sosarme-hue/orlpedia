@@ -155,7 +155,7 @@ The outlook is **good**: it is a benign lesion that **does not turn into cancer*
 3. Devaney KO, Rinaldo A, Ferlito A. Vocal process granuloma of the larynx: recognition, differential diagnosis and treatment. *Oral Oncol*. 2005;41:666-9.
 4. Ylitalo R, Lindestad PA. A retrospective study of contact granuloma. *Laryngoscope*. 1999;109:433-6.
 5. Stachler RJ, et al. Clinical practice guideline: hoarseness (dysphonia) (update). *Otolaryngol Head Neck Surg*. 2018;158(1 Suppl):S1-S42.
-6. Lechien JR, et al. Dubai definition and diagnostic criteria of laryngopharyngeal reflux: the IFOS consensus. *Laryngoscope*. 2024;134:1614-24.
+6. Lechien JR, et al. The Dubai definition and diagnostic criteria of laryngopharyngeal reflux: the IFOS consensus. *Laryngoscope*. 2024;134(4):1614-24. doi:10.1002/lary.31134
 7. Piazza C, Filauro M, Dikkers FG, et al. Long-term intubation and high rate of tracheostomy in COVID-19 patients might determine an unprecedented increase of airway stenoses: a call to action from the European Laryngological Society. *Eur Arch Otorhinolaryngol*. 2021;278:1-7.
 8. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). Latest update consulted: 2025.
 9. Flint PW, et al., eds. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Elsevier; 2021. Chapter on benign vocal fold lesions.

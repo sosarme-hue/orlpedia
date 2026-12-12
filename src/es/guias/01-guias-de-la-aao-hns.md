@@ -71,7 +71,7 @@ Además existen guías sobre los opioides tras la cirugía ORL (2021), la voz tr
 
 - **Son un buen punto de partida, no un protocolo cerrado.** Están pensadas para el sistema estadounidense: los plazos de acceso a la audiometría, los fármacos disponibles o la organización de la atención primaria son distintos. En España conviene contrastarlas con los documentos de la [SEORL-CCC](../seorl-ccc-la-sociedad-espanola/), la CODEPEH y las sociedades de primaria (semFYC, SEMERGEN).
 - **Su gran mérito es el «no hacer».** Muchas declaraciones son recomendaciones **en contra**: TC en el VPPB, antibióticos en la otitis media con derrame, antirreflujo empírico en la ronquera, antivirales solos en la parálisis de Bell, velas de oído. Encajan con iniciativas de «no hacer» como el proyecto Compromiso por la Calidad de las Sociedades Científicas del Ministerio de Sanidad o la campaña estadounidense *Choosing Wisely*.
-- **Fechas.** Una guía de 2013 o 2014 puede estar desfasada en algún punto (por ejemplo, la de acúfenos se ha renovado en 2026 para incluir la neuromodulación bimodal y la valoración del riesgo de autolesión); conviene mirar siempre la fecha y si hay actualización.
+- **Fechas.** Una guía de 2013 o 2014 puede estar desfasada en algún punto (por ejemplo, la de acúfenos se ha renovado en 2026, con 16 recomendaciones clave y una pregunta explícita por el malestar emocional y las ideas de autolesión); conviene mirar siempre la fecha y si hay actualización.
 - **Para pacientes**: la web ENT Health traduce cada guía a lenguaje sencillo (en inglés).
 
 ## Diferencias con otras sociedades

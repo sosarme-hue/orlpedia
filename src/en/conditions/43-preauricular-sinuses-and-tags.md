@@ -143,7 +143,7 @@ The outlook is **excellent**. Most sinuses never become infected, and those that
 
 ## Sources
 
-1. Bruijnzeel H, et al. A systematic review on the surgical outcome of preauricular sinus excision techniques. *Laryngoscope*. 2016;126(7):1535-44.
+1. Bruijnzeel H, et al. A systematic review on the surgical outcome of preauricular sinus excision techniques. *Laryngoscope*. 2016;126(7):1535-44. doi:10.1002/lary.25829
 2. Lam HC, Soo G, Wormald PJ, van Hasselt CA. Excision of the preauricular sinus: a comparison of two surgical techniques. *Laryngoscope*. 2001;111(2):317-9.
 3. Prasad S, Grundfast K, Milmoe G. Management of congenital preauricular pit and sinus tract in children. *Laryngoscope*. 1990;100(3):320-1.
 4. Tan T, Constantinides H, Mitchell TE. The preauricular sinus: a review of its aetiology, clinical presentation and management. *Int J Pediatr Otorhinolaryngol*. 2005;69(11):1469-74.

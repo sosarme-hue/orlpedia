@@ -11,7 +11,7 @@ rel: enfermedades/disfuncion-de-la-trompa-de-eustaquio, enfermedades/trompa-de-e
 **En resumen**
 
 - **Qué es:** Un conducto de unos 3,5 cm en el adulto que comunica el **oído medio** con la **nasofaringe** (la parte de la garganta que está detrás de la nariz). Está cerrado casi todo el tiempo y **se abre una fracción de segundo** al tragar, bostezar o masticar gracias a los músculos del paladar. Así **iguala la presión** a ambos lados del tímpano, **drena** las secreciones del oído medio y lo **protege** de los gérmenes y de los ruidos de la propia garganta.
-- **Por qué importa:** Cuando no se abre bien aparece la **disfunción tubárica**, con sensación de oído taponado, chasquidos y dolor con los cambios de presión; en los niños está detrás de la mayoría de las otitis medias. En una muestra representativa de adultos de Estados Unidos, alrededor del 4-5 % refería síntomas compatibles (Shan y colaboradores, *JAMA Otolaryngology*, 2019). El problema contrario, una trompa que se queda abierta, hace oír la propia voz y la respiración «dentro de la cabeza».
+- **Por qué importa:** Cuando no se abre bien aparece la **disfunción tubárica**, con sensación de oído taponado, chasquidos y dolor con los cambios de presión; en los niños está detrás de la mayoría de las otitis medias. En una muestra representativa de adultos de Estados Unidos, alrededor del 4,6 % tenía en la timpanometría una presión negativa en el oído medio compatible con disfunción tubárica, sin catarro reciente (Shan y colaboradores, *JAMA Otolaryngology*, 2019; datos NHANES). El problema contrario, una trompa que se queda abierta, hace oír la propia voz y la respiración «dentro de la cabeza».
 - **Qué recomiendan las guías:** Diagnosticar con la clínica, la otoscopia, la [timpanometría](../../pruebas/timpanometria-y-reflejo-estapedial/) y la exploración de la nasofaringe (consenso internacional de Schilder y colaboradores, 2015); tratar primero las causas (rinitis, adenoides), usar la autoinsuflación y reservar la [dilatación con balón](../../tratamientos/dilatacion-con-balon-de-la-trompa-de-eustaquio/) para adultos con disfunción obstructiva persistente y bien estudiada (consenso AAO-HNS 2019; NICE IPG665; revisión Cochrane 2025).
 - **Cuándo consultar:** Si el oído taponado dura más de unas semanas, si es solo de un lado en un adulto, si oye menos o tiene dolor o supuración. **En horas**: pérdida brusca de audición en un oído (no es un «tapón de presión» hasta que se demuestre).
 
@@ -91,13 +91,13 @@ Una disfunción obstructiva mantenida durante meses o años puede llevar a **ret
 
 | Opción | Para quién | Qué sabemos |
 |---|---|---|
-| **Esperar y vigilar** | Disfunción tras un catarro; otitis serosa en niños | La mayoría se resuelve sola en semanas; en la otitis con derrame infantil se vigila unos 3 meses (NICE CG60; AAO-HNS 2016) |
+| **Esperar y vigilar** | Disfunción tras un catarro; otitis serosa en niños | La mayoría se resuelve sola en semanas; en la otitis con derrame infantil se vigila unos 3 meses (NICE NG233; AAO-HNS 2016) |
 | **Tratar la causa nasal** | Rinitis alérgica o crónica, sinusitis | Los [corticoides intranasales](../../farmacos/corticoides-intranasales/) mejoran la rinitis; su beneficio directo sobre la trompa es modesto y poco demostrado |
 | **Autoinsuflación** (globo nasal, Valsalva suave) | Niños de más de 4 años con otitis con derrame; adultos | En el ensayo de Williamson (*CMAJ*, 2015) en atención primaria, más niños normalizaron el timpanograma con autoinsuflación que sin ella |
 | **Descongestionantes nasales** | Solo puntualmente, por ejemplo antes de aterrizar | No usar más de 5-7 días (riesgo de efecto rebote); no eficaces en la otitis serosa infantil |
 | **[Tubos de ventilación](../../tratamientos/tubos-de-ventilacion/)** | Otitis con derrame persistente con hipoacusia, retracciones, otitis de repetición | Sustituyen la ventilación de la trompa mientras madura o se resuelve la causa |
 | **Adenoidectomía** | Niños con adenoides grandes y otitis recurrentes, sobre todo si necesitan un segundo juego de tubos | Reduce la necesidad de nuevas cirugías en niños seleccionados |
-| **Dilatación con balón de la trompa** | Adultos con disfunción obstructiva de más de 3 meses, sin mejoría con tratamiento médico | Mejora los síntomas y la timpanometría en muchos pacientes; la revisión Cochrane de 2025 (9 ensayos, 684 participantes) considera la evidencia de baja certeza |
+| **Dilatación con balón de la trompa** | Adultos con disfunción obstructiva de más de 3 meses, sin mejoría con tratamiento médico | Mejora los síntomas y la timpanometría en muchos pacientes; la revisión Cochrane de 2025 (9 ensayos, 684 participantes) concluye que la evidencia sobre su eficacia y seguridad sigue siendo incierta |
 | **Trompa abierta** | Autofonía molesta | Explicar, recuperar peso si se perdió, gotas de suero en la nariz; en casos graves, técnicas de cierre parcial o de relleno de la trompa |
 
 **Importante**: la disfunción de la trompa casi nunca necesita antibióticos, salvo que se complique con una otitis media aguda que los requiera.
@@ -128,13 +128,13 @@ El médico de familia o el pediatra hacen la otoscopia, la exploración nasal y,
 
 1. Schilder AG, Bhutta MF, Butler CC, et al. Eustachian tube dysfunction: consensus statement on definition, types, clinical presentation and diagnosis. *Clinical Otolaryngology*. 2015;40(5):407-411.
 2. Tucci DL, McCoul ED, Rosenfeld RM, et al. Clinical consensus statement: balloon dilation of the Eustachian tube. *Otolaryngology–Head and Neck Surgery*. 2019;161(1):6-17.
-3. Balloon dilatation of the Eustachian tube for obstructive Eustachian tube dysfunction in adults. *Cochrane Database of Systematic Reviews*. 2025. [PubMed 40008607](https://pubmed.ncbi.nlm.nih.gov/40008607/)
+3. Balloon dilatation of the Eustachian tube for obstructive Eustachian tube dysfunction in adults. *Cochrane Database of Systematic Reviews*. 2025;(2):CD013429. doi:10.1002/14651858.CD013429.pub2. [PubMed 40008607](https://pubmed.ncbi.nlm.nih.gov/40008607/)
 4. National Institute for Health and Care Excellence. *Balloon dilation for chronic Eustachian tube dysfunction* (IPG665). Londres: NICE; 2019.
-5. Consensus statement on postoperative management after balloon dilation of the Eustachian tube (estudio Delphi). *Clinical and Experimental Otorhinolaryngology*. 2024.
+5. Kwak MY, Lee HY, Kong SK, et al. Consensus statement: postoperative management after balloon dilation of the Eustachian tube (estudio Delphi). *Clinical and Experimental Otorhinolaryngology*. 2024;17(4):273-281. doi:10.21053/ceo.2024.00121.
 6. McCoul ED, Anand VK, Christos PJ. Validating the clinical assessment of Eustachian tube dysfunction: the Eustachian Tube Dysfunction Questionnaire (ETDQ-7). *Laryngoscope*. 2012;122(5):1137-1141.
 7. Shan A, Ward BK, Goman AM, et al. Prevalence of Eustachian tube dysfunction in adults in the United States. *JAMA Otolaryngology–Head & Neck Surgery*. 2019;145(10):974-975.
 8. Williamson I, Vennik J, Harnden A, et al. Effect of nasal balloon autoinflation in children with otitis media with effusion in primary care: an open randomized controlled trial. *CMAJ*. 2015;187(13):961-969.
 9. Rosenfeld RM, Shin JJ, Schwartz SR, et al. Clinical practice guideline: otitis media with effusion (update). *Otolaryngology–Head and Neck Surgery*. 2016;154(1 Suppl):S1-S41.
-10. National Institute for Health and Care Excellence. *Otitis media with effusion in under 12s: surgery* (CG60). Londres: NICE; 2008.
+10. National Institute for Health and Care Excellence. *Otitis media with effusion in under 12s* (NG233; sustituye a CG60). Londres: NICE; 2023. [nice.org.uk/guidance/ng233](https://www.nice.org.uk/guidance/ng233)
 11. Bluestone CD, Bluestone MB. *Eustachian Tube: Structure, Function, Role in Otitis Media*. Hamilton: BC Decker; 2005.
 12. Flint PW, Francis HW, Haughey BH, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7.ª ed. Elsevier; 2021.

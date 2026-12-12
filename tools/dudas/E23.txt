@@ -1,3 +1,8 @@
+ACTUALIZACIÓN 12-12-2026 (2.º turno de verificación, fichas a medias; 28 búsquedas)
+89: PATS confirmado (459 niños; sin diferencias en función ejecutiva; mejoría de conducta, síntomas, calidad de vida y presión arterial; 2,7 % de eventos adversos graves). Retirada la frase no verificada «menos niños progresaron a apnea moderada».
+Resto de puntos pendientes de 90-92 (abajo) sin cambios: no se gastaron más búsquedas en ellos.
+
+--- Estado anterior ---
 Lote E23 — revisión científica (12/12/2026)
 
 Corregido: prevalencia de tonsilolitos (Fauroux 2013 no confirmada; sustituida por Takahashi et al. 2014, 2.873 TC, 39,9 %); eliminada la afirmación no verificada sobre el registro sueco de amigdalotomía; «4-8 años» de resolución del PFAPA sustituido por «hacia la adolescencia» (Vanoni 2016) y añadida revisión de 2025 (Michailou y Perdikogianni, Children 12:446); añadida revisión de 2024 sobre el globo (Chen y Park, Aust J Gen Pract 53:567-70) y dato del 3,8 % de Rasmussen 2018 (volumen y páginas completados: 43:854-60); autores y DOI de Blackshaw 2020 completados. Confirmados: auditoría NPTA 2005 (3,5 % de hemorragias), consenso SEORL-CCC/AEP 2006 (no hay actualización localizada).

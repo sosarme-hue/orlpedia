@@ -26,7 +26,7 @@ rel: enfermedades/rinitis-alergica, farmacos/corticoides-intranasales, farmacos/
 | 2010 | First revision using **GRADE** methodology |
 | 2016-2017 | GRADE revision of drug treatments (combinations, leukotriene antagonists) |
 | 2019-2020 | **Integrated care pathways** based on the visual analogue scale and real-world data collected with the **MASK-air** app |
-| 2024-2026 | **ARIA-EAACI 2024-2025** revision (published in *Allergy* in two parts, the second on intranasal, oral and ocular drug treatment) and the ARIA 2024-2025 revision in *J Allergy Clin Immunol* |
+| 2024-2026 | **ARIA-EAACI 2024-2025** revision (published in *Allergy* in 2026 in two parts: the first on intranasal treatment and the second on oral and ocular treatment) and the ARIA 2024-2025 revision in *J Allergy Clin Immunol* |
 
 ARIA is not a society but a network of experts (allergists, ENT surgeons, respiratory physicians, GPs, pharmacists and patients) from dozens of countries. Its guidelines increasingly draw on **real-world data**: millions of daily symptom and medication records from people using the MASK-air app.
 
@@ -132,8 +132,8 @@ See also [AAO-HNS guidelines](../guias-de-la-aao-hns/).
 2. Bousquet J, et al. Allergic Rhinitis and its Impact on Asthma (ARIA) 2008 update (in collaboration with the World Health Organization, GA2LEN and AllerGen). *Allergy*. 2008;63(Suppl 86):8-160.
 3. Brożek JL, et al. Allergic Rhinitis and its Impact on Asthma (ARIA) guidelines – 2016 revision. *J Allergy Clin Immunol*. 2017;140(4):950-8.
 4. Bousquet J, et al. Next-generation Allergic Rhinitis and its Impact on Asthma (ARIA) guidelines for allergic rhinitis based on GRADE and real-world evidence. *J Allergy Clin Immunol*. 2020;145(1):70-80.
-5. ARIA-EAACI 2024-2025 guidelines on allergic rhinitis, part I. *Allergy*. 2026;81(4):954-76. doi:10.1111/all.70131.
-6. ARIA-EAACI 2024-2025 guidelines on allergic rhinitis, part II: intranasal, oral and ocular pharmacological treatment. *Allergy*. doi:10.1111/all.70305.
+5. Sousa-Pinto B, et al. Allergic Rhinitis and its Impact on Asthma (ARIA)-EAACI guidelines 2024-2025 revision. Part I: guidelines on intranasal treatments. *Allergy*. 2026;81(4):954-76. doi:10.1111/all.70131.
+6. Vieira RJ, Sousa-Pinto B, et al. Allergic Rhinitis and its Impact on Asthma (ARIA)-EAACI guidelines 2024-2025 revision. Part II: guidelines on oral and ocular treatments. *Allergy*. 2026;81(6):1947-70. doi:10.1111/all.70305.
 7. Seidman MD, et al. Clinical practice guideline: allergic rhinitis. *Otolaryngol Head Neck Surg*. 2015;152(1 Suppl):S1-43.
 8. Scadding GK, et al. BSACI guideline for the diagnosis and management of allergic and non-allergic rhinitis (revised edition 2017). *Clin Exp Allergy*. 2017;47(7):856-89.
 9. Wise SK, et al. International consensus statement on allergy and rhinology: allergic rhinitis – 2023. *Int Forum Allergy Rhinol*. 2023;13(4):293-859.

@@ -1,47 +1,8 @@
-REVISIÓN 12-12-2026 (verificación): NO REALIZADA. El cupo compartido de búsquedas web (200/turno) ya estaba agotado al empezar (0 búsquedas posibles) y pubmed.ncbi.nlm.nih.gov no es accesible en la sesión (DNS bloqueado). Corregido: nada. Todo lo de abajo sigue pendiente de comprobar.
+Revisión 12-12-2026 (3.er turno, agente de verificación): 28 búsquedas web. PubMed, eutils, Crossref y Europe PMC siguen bloqueados en la red de la sesión, así que todo se ha comprobado con WebSearch.
+Corregido: nada que cambiar en las referencias comprobadas (todas coincidían).
+Comprobado: NATTINA, Lancet 2023;401(10393):2051-2059 (doi 10.1016/S0140-6736(23)00519-6); PATS, JAMA 2023;330(21):2084-2095 (sin mejoría de la función ejecutiva a 12 meses; mejoría de conducta, síntomas y calidad de vida); Govindaraj, Adappa, Kennedy, J Laryngol Otol (publicado en línea en noviembre de 2009; volumen 124 de 2010 no cotejado); Linder, Simmen, Stool 1997, Arch Otolaryngol HNS 123(11):1161-1163 (Hopkins, lentes de varilla 1959; Storz, fibra óptica 1960); Draf 1991, Oper Tech Otolaryngol HNS 2:234-240; Alonso 1947, Trans Am Acad Ophthalmol Otolaryngol 51:633-642; Stell 1975, J Laryngol Otol 89:353-358.
 
-Lote H03 — datos no verificados del todo (la búsqueda web no estuvo disponible: cupo de búsquedas de la sesión agotado; todo se ha redactado de memoria y con prudencia, sin cifras dudosas ni DOI)
-
-07 Historia de la amigdalectomía / History of tonsillectomy
-- NATTINA (Wilson JA et al., Lancet 2023;401:2051-2059): resultado expresado solo en términos cualitativos («menos días de dolor de garganta en dos años»); volumen y páginas de memoria.
-- PATS (Redline S et al., JAMA 2023;330(21):2084-2095): título, paginación y resultados (sin mejoría de la función ejecutiva; sí de conducta, síntomas y calidad de vida) de memoria.
-- CHAT (Marcus 2013, NEJM 368:2366-76): datos de memoria.
-- Fechas de Physick (1828), Fahnestock (1832), Waugh (1909), Sluder (1910-1911), Crowe (1917, mil casos): de memoria, coinciden con revisiones históricas habituales.
-- Detalles de la técnica de Celso, Aecio, Pablo de Egina y Albucasis: de memoria (fuentes secundarias: McNeill 1960, Feldmann 1997, Koempel 2002; datos bibliográficos de estas tres sin comprobar).
-- Glover 1938 (Proc R Soc Med 31:1219-36) y Bakwin 1945 (NEJM 232:691-7): paginación de memoria; el texto describe el experimento de Bakwin sin cifras concretas a propósito.
-- Instrumental desechable del Reino Unido en 2001 (aumento de hemorragias, muertes y retirada en meses): de memoria.
-- NPTAP 2005 (Royal College of Surgeons of England): conclusión resumida de memoria.
-- Restricción de la codeína por FDA y EMA en 2013: confirmado de memoria; referencia de la EMA sin URL.
-- Burton MJ et al., Cochrane 2014 CD001802: año y número de memoria.
-- Guía AAO-HNS 2019 (Mitchell RB, OHNS 160(1 Suppl):S1-S42): no se comprobó si hay actualización posterior a 2019.
-- SIGN 117: no se comprobó si sigue vigente; se menciona solo como origen de criterios.
-
-08 Historia de la cirugía endoscópica nasosinusal / History of endoscopic sinus surgery
-- Hirschmann 1901, Maltz (años veinte, «sinuscopia»), frase de Mosher 1929, patente de Hopkins (hacia 1960), Storz años sesenta, Wigand 1978-1981, Schlöndorff y Mösges finales de los ochenta: fechas de memoria.
-- Draf 1991 (Oper Tech Otolaryngol Head Neck Surg 2:234-40): paginación de memoria.
-- Govindaraj, Adappa, Kennedy, J Laryngol Otol 2010;124:242-50: existencia y paginación sin comprobar.
-- Linder, Simmen, Stool 1997 (Arch Otolaryngol HNS 123:1161-3): sin comprobar.
-- Hopkins C et al. auditoría nacional (Clin Otolaryngol 2006;31:390-8) y seguimiento a 5 años (Laryngoscope 2009;119:2459-65): datos bibliográficos de memoria.
-- Kassam 2005 Neurosurg Focus 19(1):E3; Hadad 2006 Laryngoscope 116:1882-6: de memoria.
-- Jankowski 1992 y Jho y Carrau 1997 (cirugía endoscópica hipofisaria): fechas de memoria.
-- Aprobación FDA y EMA de dupilumab para RSCcPN en 2019: de memoria.
-- Autorización de balones de senos por la FDA en 2005: de memoria.
-- No se comprobó la actualización 2025 de la guía AAO-HNS de sinusitis del adulto (no se cita).
-- No se han dado tasas de complicaciones mayores con cifras por no poder verificarlas.
-
-09 Historia de la laringectomía y la voz sin laringe / History of laryngectomy and alaryngeal voice
-- Paciente de Billroth (36 años, profesor de religión) y muerte «meses después» por recidiva: de memoria; no se da la cifra exacta de meses.
-- Watson 1866 (estenosis sifilítica) y Bottini 1875 (supervivencia de más de diez años): de memoria.
-- Atribución y fecha exacta de la técnica de Gluck-Sørensen («finales del siglo XIX»): sin año concreto a propósito.
-- Federico III: traqueotomía en San Remo en febrero de 1888, 99 días de reinado, muerte en junio de 1888: de memoria.
-- Alonso 1947 (Trans Am Acad Ophthalmol Otolaryngol 51:633-42): referencia de memoria. Majer y Rieder 1959: de memoria.
-- Strong y Jako 1972 (Ann Otol 81:791-8), Singer y Blom 1980 (Ann Otol 89:529-33), Hilgers y Schouwenburg 1990 (Laryngoscope 100:1202-7): de memoria.
-- VA 1991 (NEJM 324:1685-90): «alrededor de dos tercios» de laringes conservadas (cifra original 64 %) de memoria.
-- RTOG 91-11: 88 % / 75 % / 70 % de conservación laríngea a dos años y seguimiento JCO 2013;31:845-52: de memoria.
-- Hoffman 2006 (Laryngoscope 116 Suppl 111:1-13): de memoria.
-- Gussenbauer 1874 (Arch Klin Chir 17:343-56), Stell 1975 (J Laryngol Otol 89:353-8), Weir 1973 (J Laryngol Otol 87:1161-70): datos bibliográficos sin comprobar.
-- Asai 1965 y Staffieri: fechas de memoria; electrolaringe de Western Electric/Bell Labs: sin año concreto a propósito.
-- Trasplante de laringe: no se mencionan los casos posteriores (UC Davis 2010, Mayo Clinic 2024) por no poder verificarlos.
-- Guía ESMO (Machiels 2020) y NCCN: no se comprobó si hay edición más reciente de la guía europea.
-- No se han dado cifras de incidencia del cáncer de laringe en España ni en el Reino Unido por no poder verificarlas.
-- Nombre de la asociación británica (National Association of Laryngectomee Clubs) citado de memoria.
+Queda sin comprobar:
+- 07: CHAT (de memoria, aunque es una cita muy conocida); fechas de Physick, Fahnestock, Waugh, Sluder, Crowe; Celso, Aecio, Pablo de Egina, Albucasis; McNeill 1960, Feldmann 1997, Koempel 2002; Glover 1938 y Bakwin 1945 (paginación); instrumental desechable del Reino Unido 2001; NPTAP 2005; codeína FDA/EMA 2013; Burton 2014; si hay actualización de la guía AAO-HNS 2019; vigencia de SIGN 117.
+- 08: Hirschmann 1901, Maltz, Mosher 1929, Wigand, Schlöndorff y Mösges; Hopkins 2006 y 2009; Kassam 2005, Hadad 2006; Jankowski 1992, Jho y Carrau 1997; dupilumab 2019; balones 2005.
+- 09: paciente de Billroth; Watson 1866, Bottini 1875; Gluck-Sørensen; Federico III; Majer y Rieder 1959; Strong-Jako, Singer-Blom, Hilgers 1990; VA 1991 (64 %); RTOG 91-11 y Forastiere 2013; Hoffman 2006; Gussenbauer 1874; Weir 1973; Asai, Staffieri; ESMO 2020 (posible actualización); asociación británica de laringectomizados.

@@ -66,6 +66,6 @@ Beyond the eponym, his work is a reminder that the [history of otolaryngology](.
 2. Eustachi B. *Tabulae anatomicae*. Ed. GM Lancisi. Rome: Francesco Gonzaga; 1714.
 3. Politzer A. *Geschichte der Ohrenheilkunde*. Vol. 1. Stuttgart: Enke; 1907.
 4. Stevenson RS, Guthrie D. *A History of Oto-Laryngology*. Edinburgh: E. & S. Livingstone; 1949.
-5. Schilder AGM, Bhutta MF, Butler CC, et al. Eustachian tube dysfunction: consensus statement on definition, types, clinical presentation and diagnosis. *Clin Otolaryngol*. 2015;40(5):407-411.
+5. Schilder AGM, Bhutta MF, Butler CC, et al. Eustachian tube dysfunction: consensus statement on definition, types, clinical presentation and diagnosis. *Clin Otolaryngol*. 2015;40(5):407-411. [doi:10.1111/coa.12475](https://doi.org/10.1111/coa.12475).
 6. National Institute for Health and Care Excellence. [Balloon dilation for chronic Eustachian tube dysfunction (IPG665)](https://www.nice.org.uk/guidance/ipg665). London: NICE; 2019.
 7. Encyclopaedia Britannica. Entry "Bartolomeo Eustachius" (online edition).

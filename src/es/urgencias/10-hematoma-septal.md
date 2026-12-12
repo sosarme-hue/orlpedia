@@ -44,7 +44,7 @@ El absceso septal tiene además un riesgo, poco frecuente pero grave, de **exten
 
 ## Cuánto afecta
 
-- El hematoma septal es **poco frecuente**, pero casi siempre aparece en el contexto de la [fractura nasal](../../enfermedades/fractura-nasal/), una de las fracturas faciales más comunes. En las series publicadas se describe en una pequeña minoría de los traumatismos nasales, del orden del 1-2 %, con una frecuencia algo mayor en la infancia.
+- El hematoma septal es **poco frecuente**, pero casi siempre aparece en el contexto de la [fractura nasal](../../enfermedades/fractura-nasal/), una de las fracturas faciales más comunes. Su frecuencia exacta se desconoce porque muchos casos pasan inadvertidos; una revisión sistemática de 2024 (Nanu y colaboradores: 30 estudios, 598 pacientes) la sitúa en torno al 0,8-1,6 % de las personas con un traumatismo nasal y señala un retraso medio de unos 8 días entre el golpe y el diagnóstico.
 - En los **niños**, el tabique es más elástico y flexible, la mucosa se despega con facilidad y la fractura puede no verse por fuera; por eso el hematoma pasa desapercibido con más frecuencia. La revisión de Alshaikh y Lo (2011) sobre el absceso septal infantil subrayaba que la mayoría de los casos derivaban de un hematoma no diagnosticado tras un traumatismo menor.
 - Una parte de los abscesos septales aparece **sin traumatismo claro**: tras una forunculosis nasal, una sinusitis, una infección dental o en personas inmunodeprimidas o con diabetes.
 - No hay datos poblacionales específicos en España ni en el Reino Unido.
@@ -178,5 +178,6 @@ El papel del médico y la enfermera de familia, y del pediatra, es decisivo: **p
 7. Flint PW, Francis HW, Haughey BH, et al., eds. *Cummings Otolaryngology–Head and Neck Surgery*. 7.ª ed. Filadelfia: Elsevier; 2021.
 8. Watkinson JC, Clarke RW, eds. *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8.ª ed. Boca Ratón: CRC Press; 2018.
 9. ENT UK. [Información para pacientes: lesiones nasales y fractura nasal](https://www.entuk.org/).
+10. Nanu DP, Adelsberg D, Nguyen SA, Radulovich NP, Carr MM. Unmasking nasal septal hematoma/abscess: a systematic review and meta-analysis. *OTO Open*. 2024;8(4):e174. doi:10.1002/oto2.174
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

@@ -19,7 +19,7 @@ rel: enfermedades/ronquido-simple, enfermedades/apnea-obstructiva-del-sueno-en-e
 
 During sleep the throat muscles relax. If the airway is narrow (long soft palate, large uvula, big tonsils, bulky tongue, small jaw, blocked nose or fat around the neck), air makes the **soft tissues vibrate**, producing the noise. Snoring is made worse by **excess weight**, **alcohol** and **sedatives** at night, sleeping **on your back**, **smoking** and a [blocked nose](../../sintomas/nariz-tapada/). It is more common in men, increases with age and, in women, after the menopause.
 
-If the throat does not just vibrate but **collapses** partly or completely, airflow stops for 10 seconds or more (hypopnoeas and apnoeas): oxygen levels fall, the brain briefly wakes to reopen the airway and sleep becomes fragmented. That is obstructive sleep apnoea (OSA). In the Swiss HypnoLaus study (Heinzer and colleagues, 2015), which used home sleep testing in the general population, moderate or severe OSA was found in about 49% of men and 23% of women aged 40 or over, although only some had symptoms.
+If the throat does not just vibrate but **collapses** partly or completely, airflow stops for 10 seconds or more (hypopnoeas and apnoeas): oxygen levels fall, the brain briefly wakes to reopen the airway and sleep becomes fragmented. That is obstructive sleep apnoea (OSA). In the Swiss HypnoLaus study (Heinzer and colleagues, 2015), which used home polysomnography in a general population aged 40 to 85, moderate or severe OSA was found in about 49% of men and 23% of women, although only some had symptoms.
 
 ## Simple snoring or apnoea: telling them apart
 

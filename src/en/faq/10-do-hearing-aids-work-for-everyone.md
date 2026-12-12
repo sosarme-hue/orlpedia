@@ -30,7 +30,7 @@ The Cochrane review by Ferguson and colleagues (2017), in adults with mild to mo
 | [Auditory neuropathy](../../enfermedades/neuropatia-auditiva/) | Variable, unpredictable benefit | Cochlear implant in selected cases |
 | Earwax or ear infection | No hearing aid needed | Treat the cause ([earwax impaction](../../enfermedades/tapon-de-cerumen/)) |
 
-In the UK, NICE (TA566, 2019) considers adults candidates for a cochlear implant if their thresholds are **80 dB HL or worse** at two or more frequencies between 500 and 4,000 Hz and their sentence understanding with hearing aids is **50% or less**. In Spain, criteria are set by the public-sector implant teams.
+In the UK, NICE (TA566, 2019) considers adults candidates for a cochlear implant if their thresholds are **worse than 80 dB HL** at two or more frequencies between 500 and 4,000 Hz in both ears and their word recognition with hearing aids is **below 50%** (Arthur Boothroyd word test presented at 70 dBA). In Spain, criteria are set by the public-sector implant teams.
 
 ## What success depends on
 
@@ -86,7 +86,7 @@ In the UK, the NHS provides hearing aids free of charge to those who need them. 
 6. Livingston G, Huntley J, Liu KY, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. *Lancet*. 2024;404:572-628.
 7. Yeo BSY, Song HJJMD, Toh EMS, et al. Association of hearing aids and cochlear implants with cognitive decline and dementia: a systematic review and meta-analysis. *JAMA Neurol*. 2023;80:134-41.
 8. Food and Drug Administration. Medical devices; ear, nose, and throat devices; establishing over-the-counter hearing aids. Final rule. *Federal Register*. 2022;87:50698-762.
-9. Orden SCB/480/2019, de 26 de abril, por la que se modifican los anexos I, III y VI del Real Decreto 1030/2006 (cartera común de servicios del SNS). *BOE*. 2019.
+9. Orden SCB/480/2019, de 26 de abril, por la que se modifican los anexos I, III y VI del Real Decreto 1030/2006 (cartera común de servicios del SNS). *BOE*, 27 April 2019 ([BOE-A-2019-6277](https://www.boe.es/boe/dias/2019/04/27/pdfs/BOE-A-2019-6277.pdf)).
 10. Dillon H. *Hearing aids*. 2nd ed. Sydney: Boomerang Press; 2012.
 
 *Sources reviewed in December 2026.*

@@ -99,13 +99,13 @@ Antifúngicos tópicos u orales, antibióticos de rutina en la rinosinusitis cr�
 
 | Criterio | Umbral EPOS 2020 |
 |---|---|
-| Inflamación de tipo 2 | Eosinófilos en tejido ≥ 10 por campo, o en sangre ≥ 250/µL, o IgE total ≥ 100 UI/mL |
+| Inflamación de tipo 2 | Eosinófilos en tejido ≥ 10 por campo, o en sangre ≥ 250/µL (≥ 150/µL desde la actualización de 2023), o IgE total ≥ 100 UI/mL |
 | Necesidad de corticoide sistémico | ≥ 2 tandas al año o uso prolongado (> 3 meses), o contraindicación |
 | Calidad de vida muy afectada | SNOT-22 ≥ 40 |
 | Pérdida de olfato importante | Anosmia en la prueba de olfato |
 | Asma asociada | Que necesita corticoide inhalado de forma regular |
 
-Con **cirugía previa** bastan **3 criterios**; sin cirugía previa, solo en casos excepcionales y con 4 criterios. La actualización EPOS/EUFOREA de 2023 revisa estos umbrales y precisa cómo valorar la **respuesta a los 6 y a los 12 meses** en cinco dominios: tamaño de los pólipos, necesidad de corticoide sistémico, calidad de vida, olfato y repercusión de las comorbilidades; si no hay respuesta, se aconseja cambiar de estrategia. En Europa están aprobados para esta indicación **dupilumab**, **omalizumab** y **mepolizumab**. Más información en [biológicos en la rinosinusitis crónica con pólipos](../../farmacos/biologicos-en-la-rinosinusitis-cronica-con-polipos/).
+Con **cirugía previa** bastan **3 criterios**; sin cirugía previa, solo en casos excepcionales y con 4 criterios. La actualización EPOS/EUFOREA de 2023 **baja el umbral de eosinófilos en sangre de 250 a 150/µL** y simplifica la valoración de la respuesta: se evalúa a los **6 meses** y después cada año, y se clasifica en tres niveles según el tamaño de los pólipos, la calidad de vida y el olfato (además de la necesidad de corticoide sistémico); si no hay respuesta, se aconseja cambiar de estrategia o suspender el biológico. En Europa están aprobados para esta indicación **dupilumab**, **omalizumab** y **mepolizumab**, y desde finales de 2025 también **tezepelumab** (ensayo WAYPOINT). Más información en [biológicos en la rinosinusitis crónica con pólipos](../../farmacos/biologicos-en-la-rinosinusitis-cronica-con-polipos/).
 
 ## Cuándo derivar desde atención primaria
 

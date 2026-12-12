@@ -120,7 +120,7 @@ It is calculated from the average of 500, 1,000, 2,000 and 4,000 Hz. Criteria fo
 ## Why good hearing matters beyond the ear
 
 - **Communication and mental health**: untreated hearing loss is associated with isolation, depression and poorer quality of life.
-- **Cognition**: the [2024 Lancet Commission](../../audiologia/audicion-y-deterioro-cognitivo/) estimates that untreated hearing loss in midlife accounts for about 7% of potentially preventable dementia cases. In the **ACHIEVE** trial (Lancet, 2023), hearing intervention did not slow cognitive decline over 3 years across all participants, but reduced it by around 48% in the higher-risk subgroup drawn from the ARIC study; the link is plausible, not a guarantee.
+- **Cognition**: the [2024 Lancet Commission](../../audiologia/audicion-y-deterioro-cognitivo/) attributes about 7% of all dementia cases to midlife hearing loss, one of the highest shares among the 14 modifiable risk factors it identifies. In the **ACHIEVE** trial (Lancet, 2023; 977 participants), hearing intervention did not slow cognitive decline over 3 years across all participants, but in a pre-specified analysis of the higher-risk subgroup drawn from the ARIC study (238 people) decline was 48% lower; this is a subgroup result that needs confirmation. The link between hearing and cognition is plausible, but treating hearing loss does not guarantee that dementia will be avoided.
 
 Hearing aids amplify sound for a cochlea that still works; a cochlear implant bypasses the hair cells and stimulates the nerve directly when the cochlea no longer responds (see [hearing aids](../../audiologia/audifonos-tipos-y-adaptacion/) and [cochlear implants in adults](../../audiologia/implante-coclear-en-adultos/)).
 
@@ -140,12 +140,12 @@ Hearing aids amplify sound for a cochlea that still works; a cochlear implant by
 1. World Health Organization. [World report on hearing](https://www.who.int/publications/i/item/9789240020481). Geneva: WHO; 2021.
 2. Chadha S, Kamenov K, Cieza A. The world report on hearing, 2021. *Bull World Health Organ*. 2021;99:242-242A.
 3. GBD 2019 Hearing Loss Collaborators. Hearing loss prevalence and years lived with disability, 1990-2019. *Lancet*. 2021;397:996-1009.
-4. World Health Organization, International Telecommunication Union. Global standard for safe listening devices and systems (ITU-T H.870). Geneva: WHO/ITU; 2019 (revised 2022).
+4. World Health Organization, International Telecommunication Union. Global standard for safe listening devices and systems (ITU-T H.870). Geneva: WHO/ITU; 2019 (revised version: Recommendation ITU-T H.870, 03/2022).
 5. Real Decreto 286/2006, de 10 de marzo, sobre la protección de la salud y la seguridad de los trabajadores contra los riesgos relacionados con la exposición al ruido. *BOE* no. 60, 11 March 2006.
 6. Kujawa SG, Liberman MC. Adding insult to injury: cochlear nerve degeneration after "temporary" noise-induced hearing loss. *J Neurosci*. 2009;29:14077-85.
 7. Kemp DT. Stimulated acoustic emissions from within the human auditory system. *J Acoust Soc Am*. 1978;64:1386-91.
 8. Zheng J, et al. Prestin is the motor protein of cochlear outer hair cells. *Nature*. 2000;405:149-55.
-9. Lin FR, et al. Hearing intervention versus health education control to reduce cognitive decline in older adults with hearing loss in the USA (ACHIEVE). *Lancet*. 2023;402:786-97.
+9. Lin FR, et al. Hearing intervention versus health education control to reduce cognitive decline in older adults with hearing loss in the USA (ACHIEVE). *Lancet*. 2023;402(10404):786-97.
 10. Livingston G, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. *Lancet*. 2024;404:572-628.
 11. Joint Committee on Infant Hearing. Year 2019 position statement. *J Early Hear Detect Interv*. 2019;4(2):1-44.
 12. Katz J, et al., eds. *Handbook of Clinical Audiology*. 7th ed. Philadelphia: Wolters Kluwer; 2015.

@@ -1,3 +1,7 @@
+ACTUALIZACIÓN 12-12-2026 (2.º turno de verificación, fichas a medias; 28 búsquedas)
+10: Corregido: frecuencia «1-2 %» sustituida por la de la revisión sistemática de 2024 (Nanu et al., OTO Open 2024;8(4):e174, doi 10.1002/oto2.174: 0,8-1,6 % de los traumatismos nasales, 30 estudios, 598 pacientes, retraso diagnóstico medio ~8 días), añadida a Fuentes. Pendiente: Sanyaolu 2014, Alshaikh 2011, Canty 1996, Kühnel 2015 (de memoria, probablemente correctos), año de actualización de NICE CG89, enlace ENT UK genérico.
+
+--- Estado anterior ---
 Lote U03 — revisión científica 12-12-2026 (agente verificador, búsqueda web limitada; PubMed/NCBI bloqueados).
 
 CORREGIDO: 09 Little y Kesser 2006 con las cifras del resumen (≈5× parálisis facial, 8× otolicuorrea, 25× hipoacusia neurosensorial); 11 incidencia del absceso periamigdalino: 41/100.000/año (Aarhus 2001-2006) y referencia sustituida por Klug TE, Eur J Clin Microbiol Infect Dis 2014;33(7):1163-7, doi 10.1007/s10096-014-2052-8 (se retiró Klug 2016, que no daba esa cifra) y retirado el pico «15-30 años»; 12 Saber Tehrani 2014: falsos negativos en ~1 de cada 7 (15/105) y en la mitad de los infartos ≤ 10 mm (8/15), no «1 de cada 8»; 12 Tarnutzer 2017: 9 % de episodios cerebrovasculares, falsos negativos 39 % con mareo frente a 4 % con síntomas motores; 12 SEN: ~90.000 ictus nuevos al año y > 23.000 muertes (2024), en lugar de 100.000-120.000.

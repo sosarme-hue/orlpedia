@@ -31,7 +31,7 @@ El [dolor de garganta](../../sintomas/dolor-de-garganta/) es uno de los motivos 
 | Guideline for the management of acute sore throat | ESCMID (Europa) | 2012 | Niños y adultos |
 | Clinical practice guideline: tonsillectomy in children (update) | AAO-HNS (Estados Unidos) | 2019 | Niños de 1 a 18 años |
 | Indicaciones de amigdalectomía y adenoidectomía | SEORL y AEP | 2006 | Niños y adultos |
-| Management of sore throat and indications for tonsillectomy (SIGN 117) | SIGN (Escocia) | 2010 | Niños y adultos; la propia SIGN la considera desfasada (más de 10 años), aunque sus criterios aún se citan |
+| Management of sore throat and indications for tonsillectomy (SIGN 117) | SIGN (Escocia) | 2010 | Niños y adultos; la propia SIGN la marca como desfasada (más de 10 años) y advierte que no debe usarse, aunque sus criterios aún se citan |
 
 Todas comparten tres ideas: **la mayoría de los dolores de garganta son víricos y se curan solos en una semana**, el antibiótico aporta un **beneficio modesto** incluso cuando hay estreptococo, y la **amigdalectomía** solo compensa en pacientes muy seleccionados.
 
@@ -83,7 +83,7 @@ La referencia para la [amigdalitis recurrente](../../enfermedades/amigdalitis-re
 | ≥ 7 en un año, ≥ 5 al año en dos años o ≥ 3 al año en tres años | La amigdalectomía **es una opción** a valorar con la familia |
 | Por debajo de los criterios con factores modificadores: alergia o intolerancia a varios antibióticos, [síndrome PFAPA](../../enfermedades/sindrome-pfapa/), más de un absceso periamigdalino | Valorar la cirugía caso a caso |
 
-En los niños, la frecuencia de episodios **disminuye sola con el tiempo**: en el ensayo de Paradise el grupo control también mejoró, y en el británico **NESSTAC** (2010), con niños moderadamente afectados, el beneficio fue pequeño. En adultos, el ensayo **NATTINA** (Wilson y cols., *Lancet* 2023; 453 adultos con amigdalitis recurrente) encontró que la amigdalectomía inmediata redujo a aproximadamente **la mitad** los días de dolor de garganta en dos años (mediana de 6 frente a 30 días) frente a la actitud conservadora, a cambio del dolor posoperatorio y del riesgo de hemorragia.
+En los niños, la frecuencia de episodios **disminuye sola con el tiempo**: en el ensayo de Paradise el grupo control también mejoró, y en el británico **NESSTAC** (2010), con niños moderadamente afectados, el beneficio fue pequeño. En adultos, el ensayo **NATTINA** (Wilson y cols., *Lancet* 2023; 453 adultos con amigdalitis recurrente) encontró que la amigdalectomía inmediata redujo a aproximadamente **la mitad** los días de dolor de garganta en dos años (mediana de 23 frente a 30 días, incluidos los del posoperatorio; razón de tasas ajustada 0,53) frente a la actitud conservadora, a cambio del dolor posoperatorio y del riesgo de hemorragia (19 % de los operados tuvo algún sangrado).
 
 ### Obstrucción respiratoria durante el sueño
 
@@ -155,8 +155,8 @@ Si buscas una respuesta breve, mira [¿cuándo hay que operar las amígdalas?](.
 6. Mitchell RB, Archer SM, Ishman SL, et al. Clinical practice guideline: tonsillectomy in children (update). *Otolaryngol Head Neck Surg*. 2019;160(1 Suppl):S1-S42.
 7. Cervera Escario J, del Castillo Martín F, Gómez Campderá JA, et al. Indicaciones de amigdalectomía y adenoidectomía: documento de consenso entre la SEORL y la AEP. *Acta Otorrinolaringol Esp*. 2006;57:59-65.
 8. Scottish Intercollegiate Guidelines Network. Management of sore throat and indications for tonsillectomy (SIGN 117). Edimburgo: SIGN; 2010.
-9. Wilson JA, O'Hara J, Fouweather T, et al. Conservative management versus tonsillectomy in adults with recurrent acute tonsillitis in the UK (NATTINA): a multicentre, open-label, randomised controlled trial. *Lancet*. 2023;401:2051-9.
-10. Redline S, Cook K, Chervin RD, et al. Adenotonsillectomy for snoring and mild sleep apnea in children: the PATS randomized clinical trial. *JAMA*. 2023;330:2084-95.
+9. Wilson JA, O'Hara J, Fouweather T, et al. Conservative management versus tonsillectomy in adults with recurrent acute tonsillitis in the UK (NATTINA): a multicentre, open-label, randomised controlled trial. *Lancet*. 2023;401(10393):2051-9. doi:10.1016/S0140-6736(23)00519-6.
+10. Redline S, Cook K, Chervin RD, et al. Adenotonsillectomy for snoring and mild sleep apnea in children: the PATS randomized clinical trial. *JAMA*. 2023;330(21):2084-95. doi:10.1001/jama.2023.22114.
 11. Marcus CL, Moore RH, Rosen CL, et al. A randomized trial of adenotonsillectomy for childhood sleep apnea (CHAT). *N Engl J Med*. 2013;368:2366-76.
 12. Paradise JL, Bluestone CD, Bachman RZ, et al. Efficacy of tonsillectomy for recurrent throat infection in severely affected children. *N Engl J Med*. 1984;310:674-83.
 13. Lock C, Wilson J, Steen N, et al. North of England and Scotland Study of Tonsillectomy and Adeno-tonsillectomy in Children (NESSTAC). *Health Technol Assess*. 2010;14(13).

@@ -88,7 +88,7 @@ In the second half of the 20th century the specialty took on the treatment of ca
 | Otitis complicated by mastoiditis or meningitis was a common cause of death in children | Complications are rare and treated with antibiotics and standardised surgery |
 | Diphtheria forced emergency tracheostomy in many children | Universal vaccination; tracheostomy is mainly a planned procedure |
 | Deafness was accepted as irreversible | Hearing aids, cochlear, middle ear and bone conduction implants; newborn screening |
-| Otosclerosis led to progressive deafness | Stapedotomy with good hearing results in over 90% of cases in expert hands |
+| Otosclerosis led to progressive deafness | Stapes surgery closing the air-bone gap to 10 dB or less in over 90% of ears in expert hands |
 | Laryngeal cancer meant permanent loss of the voice | Conservation surgery, laser, organ preservation protocols and voice prostheses |
 | Chronic sinusitis treated with aggressive operations through the mouth or face | Endoscopic surgery, intranasal steroids and biologic drugs |
 
@@ -108,7 +108,7 @@ But the founding gesture remains the same: **light it up and look**. The GP who 
 2. Stevenson RS, Guthrie D. *A History of Oto-Laryngology*. Edinburgh: E. & S. Livingstone; 1949.
 3. Politzer A. *Geschichte der Ohrenheilkunde*. 2 vols. Stuttgart: Enke; 1907-1913.
 4. Feldmann H. Die Geschichte der Hals-Nasen-Ohren-Heilkunde (series of historical articles). *Laryngo-Rhino-Otologie*.
-5. Mudry A. History of otology: a tribute to Adam Politzer. *Otology & Neurotology*. 2000;21(5):753-756.
+5. Mudry A. The role of Adam Politzer (1835-1920) in the history of otology. *American Journal of Otology*. 2000;21:753-763.
 6. Zeitels SM. Universal modular glottiscope system: the evolution of a century of design and technique for direct laryngoscopy. *Annals of Otology, Rhinology and Laryngology*. 1999;108(9 Suppl 179):2-24.
 7. Mudry A, Mills M. The early history of the cochlear implant: a retrospective. *JAMA Otolaryngology–Head & Neck Surgery*. 2013;139(5):446-453.
 8. Shea JJ Jr. Fenestration of the oval window. *Annals of Otology, Rhinology and Laryngology*. 1958;67(4):932-951.
@@ -116,3 +116,4 @@ But the founding gesture remains the same: **light it up and look**. The GP who 
 10. World Health Organization. [World Report on Hearing](https://www.who.int/publications/i/item/9789240020481). Geneva: WHO; 2021.
 11. Watkinson JC, Clarke RW (eds.). *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8th ed. CRC Press; 2018 (chapters on the history of the specialty).
 12. Wellcome Collection. Collections of 19th-century otology and laryngology instruments. London.
+13. Shea JJ Jr. Forty years of stapes surgery. *American Journal of Otology*. 1998;19(1):52-55.

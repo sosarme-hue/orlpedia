@@ -10,7 +10,7 @@ rel: enfermedades/otitis-media-aguda, farmacos/antibioticos-en-las-infecciones-o
 ---
 **En resumen**
 
-- **Respuesta corta:** Depende del tipo de otitis. En la [otitis media aguda](../../enfermedades/otitis-media-aguda/) muchas veces no hacen falta: unos 8 de cada 10 niños mejoran solos en 2-3 días. En la [otitis externa](../../enfermedades/otitis-externa/) se usan gotas, no pastillas, y en la [otitis media con derrame](../../enfermedades/otitis-media-con-derrame/) el antibiótico no está indicado.
+- **Respuesta corta:** Depende del tipo de otitis. En la [otitis media aguda](../../enfermedades/otitis-media-aguda/) muchas veces no hacen falta: la mayoría de los niños mejoran solos en 2-3 días. En la [otitis externa](../../enfermedades/otitis-externa/) se usan gotas, no pastillas, y en la [otitis media con derrame](../../enfermedades/otitis-media-con-derrame/) el antibiótico no está indicado.
 - **Cuánto afecta:** La otitis media aguda es una de las primeras causas de prescripción de antibióticos en la infancia; la mayoría de los niños tiene al menos un episodio antes de los 3 años.
 - **Cómo se diagnostica:** Con la otoscopia: tímpano abombado y enrojecido, o supuración reciente, junto a síntomas agudos.
 - **Tratamiento:** Analgesia siempre; antibiótico inmediato en menores de 6 meses, casos graves y algunos menores de 2 años; en el resto, vigilar 48-72 horas.
@@ -18,7 +18,7 @@ rel: enfermedades/otitis-media-aguda, farmacos/antibioticos-en-las-infecciones-o
 
 ## La respuesta corta
 
-En la consulta, la petición «dele algo fuerte, que tiene otitis» es frecuente, y entendible: el dolor de oído de un niño a medianoche angustia a cualquiera. Pero la evidencia es clara: en la otitis media aguda sin signos de gravedad, **el antibiótico acorta poco el dolor y produce efectos adversos con frecuencia**. La revisión Cochrane de Venekamp y colaboradores (2015) calculó que hay que tratar a unos **20 niños** para evitar que uno tenga dolor a los 2-3 días, mientras que **1 de cada 14** tratados sufre vómitos, diarrea o exantema por el antibiótico. Por eso la Academia Americana de Pediatría (AAP, 2013), NICE (NG91, 2018, actualizada en 2022) y el consenso español de la AEP y la SEIP aceptan la **observación vigilada** en muchos casos.
+En la consulta, la petición «dele algo fuerte, que tiene otitis» es frecuente, y entendible: el dolor de oído de un niño a medianoche angustia a cualquiera. Pero la evidencia es clara: en la otitis media aguda sin signos de gravedad, **el antibiótico acorta poco el dolor y produce efectos adversos con frecuencia**. La revisión Cochrane de Venekamp y colaboradores (actualizada en 2023) muestra que el antibiótico no reduce el dolor a las 24 horas y lo reduce poco a los 2-3 días (en la versión de 2015, había que tratar a unos **20 niños** para evitar que uno tuviera dolor a los 2-3 días), mientras que **1 de cada 14** tratados sufre vómitos, diarrea o exantema por el antibiótico. Por eso la Academia Americana de Pediatría (AAP, 2013), NICE (NG91, 2018, actualizada en 2022) y el consenso español de pediatría (SEIP y otras sociedades, actualizado en 2023) aceptan la **observación vigilada** en muchos casos.
 
 ## Cada otitis es distinta
 
@@ -48,7 +48,7 @@ Cuando se usa, la **amoxicilina** es la primera elección en la mayoría de las 
 
 ## La receta diferida
 
-Una estrategia útil es la **prescripción diferida**: se entrega la receta, pero solo se usa si el niño no mejora en 2-3 días o empeora. La revisión Cochrane de Spurling y colaboradores (2017) mostró que reduce mucho el consumo de antibióticos con una satisfacción similar de las familias y sin más complicaciones.
+Una estrategia útil es la **prescripción diferida**: se entrega la receta, pero solo se usa si el niño no mejora en 2-3 días o empeora. La revisión Cochrane de Spurling y colaboradores (2017, actualizada en 2023) mostró que reduce mucho el consumo de antibióticos con una satisfacción similar de las familias y sin más complicaciones.
 
 ## Lo que siempre ayuda
 
@@ -88,9 +88,9 @@ El pediatra o el médico de familia exploran con el [otoscopio](../../pruebas/ot
 
 1. Lieberthal AS, et al. The diagnosis and management of acute otitis media. *Pediatrics*. 2013;131:e964-99.
 2. National Institute for Health and Care Excellence (NICE). [Otitis media (acute): antimicrobial prescribing (NG91)](https://www.nice.org.uk/guidance/ng91). 2018, actualizada en 2022.
-3. Venekamp RP, et al. Antibiotics for acute otitis media in children. *Cochrane Database Syst Rev*. 2015;6:CD000219.
-4. Del Castillo Martín F, et al. Documento de consenso sobre etiología, diagnóstico y tratamiento de la otitis media aguda. *An Pediatr (Barc)*. 2012;77:345.e1-8.
-5. Spurling GKP, et al. Delayed antibiotic prescriptions for respiratory infections. *Cochrane Database Syst Rev*. 2017;9:CD004417.
+3. Venekamp RP, Sanders SL, Glasziou PP, Rovers MM. Antibiotics for acute otitis media in children. *Cochrane Database Syst Rev*. 2023;11:CD000219 (versión previa: 2015).
+4. López Martín D, et al. Actualización del documento de consenso sobre etiología, diagnóstico y tratamiento de la otitis media aguda y sinusitis. *An Pediatr (Barc)*. 2023;98(5):362-72.
+5. Spurling GKP, Dooley L, Clark J, Askew DA. Immediate versus delayed versus no antibiotics for respiratory infections. *Cochrane Database Syst Rev*. 2023;10:CD004417.
 6. Rosenfeld RM, et al. Clinical practice guideline: otitis media with effusion (update). *Otolaryngol Head Neck Surg*. 2016;154(1 Suppl):S1-S41.
 7. Rosenfeld RM, et al. Clinical practice guideline: acute otitis externa. *Otolaryngol Head Neck Surg*. 2014;150(1 Suppl):S1-S24.
 8. Hoberman A, et al. Treatment of acute otitis media in children under 2 years of age. *N Engl J Med*. 2011;364:105-15.

@@ -21,7 +21,7 @@ rel: oido-nariz-y-garganta/anatomia-del-oido, oido-nariz-y-garganta/como-oimos-d
 
 **Alfonso Giacomo Gaspare Corti** nació el **22 de junio de 1822** en **Gambarana**, en la Lomellina (provincia de Pavía), en una familia aristocrática lombarda. La ciencia le venía de familia: su abuelo **Bonaventura Corti**, naturalista, había observado en el siglo XVIII el movimiento del citoplasma en las células del alga *Chara*, uno de los primeros registros de la llamada corriente citoplasmática.
 
-Estudió medicina en la **Universidad de Pavía**, donde le atrajo la anatomía, y se trasladó a **Viena** para trabajar con **Joseph Hyrtl**, uno de los anatomistas más famosos de Europa, preparador minucioso de piezas del oído. En Viena se doctoró hacia 1847. Las revoluciones de **1848** desordenaron la vida académica vienesa y, tras unos años de viajes por laboratorios europeos, en **1850** llegó a **Wurzburgo**, donde **Albert von Kölliker**, uno de los fundadores de la histología moderna, le acogió en su laboratorio.
+Estudió medicina en la **Universidad de Pavía**, donde le atrajo la anatomía, y se trasladó en 1845 a **Viena** para trabajar con **Joseph Hyrtl**, uno de los anatomistas más famosos de Europa, preparador minucioso de piezas del oído. En Viena se doctoró en 1847, con una tesis sobre el sistema circulatorio de un reptil. Las revoluciones de **1848** desordenaron la vida académica vienesa y, tras unos años de viajes por laboratorios europeos, en **1850** llegó a **Wurzburgo**, donde **Albert von Kölliker**, uno de los fundadores de la histología moderna, le acogió en su laboratorio.
 
 ## Su gran aportación: el órgano de Corti
 
@@ -29,7 +29,7 @@ Estudió medicina en la **Universidad de Pavía**, donde le atrajo la anatomía,
 
 A mediados del siglo XIX la cóclea era un territorio casi inexplorado. Está escondida en el hueso más duro del cuerpo, la porción petrosa del temporal, y su contenido es diminuto y blando: en cuanto se abre el hueso, el tejido se deforma o se pudre. Los microscopios habían mejorado mucho (lentes acromáticas), pero faltaba método para preparar el tejido.
 
-Corti trabajó con **cócleas frescas de muchos mamíferos** (perro, gato, cerdo, buey, conejo, entre otros; las crónicas hablan de unos doscientos especímenes), las abría con paciencia, observaba los tejidos húmedos y frescos y fue de los primeros en utilizar **colorantes**, como el **carmín**, para distinguir mejor las estructuras.
+Corti trabajó con **cócleas frescas de muchos mamíferos** (perro, gato, cerdo, buey, conejo, entre otros; las crónicas hablan de al menos doscientos especímenes), las abría con paciencia, observaba los tejidos húmedos y frescos y fue de los primeros en utilizar **colorantes**, como el **carmín**, para distinguir mejor las estructuras.
 
 ### El artículo de 1851
 
@@ -65,8 +65,8 @@ En **1851**, poco después de publicar, murió su padre. Corti heredó el títul
 | Año | Hecho |
 |---|---|
 | 1822 | Nace en Gambarana (Pavía) |
-| c. 1845 | Se traslada a Viena con Joseph Hyrtl |
-| c. 1847 | Doctorado en medicina en Viena |
+| 1845 | Se traslada a Viena con Joseph Hyrtl |
+| 1847 | Doctorado en medicina en Viena |
 | 1850 | Llega a Wurzburgo, al laboratorio de Kölliker |
 | 1851 | Publica *Recherches sur l'organe de l'ouïe des mammifères*; muere su padre y deja la ciencia |
 | 1854 | Kölliker populariza el término «órgano de Corti» |
@@ -83,9 +83,8 @@ Un marqués que dedicó a la ciencia apenas seis años dejó, con un solo artíc
 ## Fuentes
 
 1. Corti A. Recherches sur l'organe de l'ouïe des mammifères. *Zeitschrift für wissenschaftliche Zoologie*. 1851;3:109-169.
-2. Hawkins JE. Sketches of otohistory (serie de artículos sobre la historia de la anatomía del oído interno). *Audiology and Neurotology*. 2004-2005.
-3. Kley W. Alfonso Corti (1822-1876): discoverer of the sensory end organ of hearing in Würzburg. *ORL J Otorhinolaryngol Relat Spec*. 1986;48(2):61-67.
-4. Politzer A. *Geschichte der Ohrenheilkunde*. Vol. 2. Stuttgart: Enke; 1913 (trad. inglesa: *History of Otology*, Columella Press; 1981).
-5. Mudry A, Mills M. The early history of the cochlear implant. *JAMA Otolaryngol Head Neck Surg*. 2013;139(5):446-453.
-6. Standring S (ed.). *Gray's Anatomy: The Anatomical Basis of Clinical Practice*. 42.ª ed. Elsevier; 2020 (capítulo de oído interno).
-7. Encyclopaedia Britannica. [Alfonso Corti](https://www.britannica.com/biography/Alfonso-Corti).
+2. Kley W. Alfonso Corti (1822-1876): discoverer of the sensory end organ of hearing in Würzburg. *ORL J Otorhinolaryngol Relat Spec*. 1986;48(2):61-67. [doi:10.1159/000275847](https://doi.org/10.1159/000275847).
+3. Politzer A. *Geschichte der Ohrenheilkunde*. Vol. 2. Stuttgart: Enke; 1913 (trad. inglesa: *History of Otology*, Columella Press; 1981).
+4. Mudry A, Mills M. The early history of the cochlear implant: a retrospective. *JAMA Otolaryngol Head Neck Surg*. 2013;139(5):446-453.
+5. Standring S (ed.). *Gray's Anatomy: The Anatomical Basis of Clinical Practice*. 42.ª ed. Elsevier; 2020 (capítulo de oído interno).
+6. Encyclopaedia Britannica. [Alfonso Corti](https://www.britannica.com/biography/Alfonso-Corti).

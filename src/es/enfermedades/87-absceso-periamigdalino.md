@@ -35,6 +35,7 @@ El espacio periamigdalino está muy cerca del **espacio parafaríngeo**, por don
 - En **Dinamarca**, los estudios de Klug y colaboradores, con datos de base poblacional, encontraron una incidencia del mismo orden, más alta entre los **15 y los 25 años** (Klug, *Danish Medical Journal*, 2017).
 - Es **raro en niños pequeños** (en ellos son más frecuentes los abscesos retrofaríngeos) y poco habitual en mayores de 60 años.
 - La **recidiva** tras un primer absceso es de alrededor del **10-15 %** en la mayoría de las series, y mayor si había anginas de repetición antes del absceso.
+- En **niños**, una revisión sistemática de 2024 (12 estudios retrospectivos, 2.211 casos; Galluzzi y Garavello) concluye que el pilar del tratamiento es el antibiótico con incisión y drenaje, con la punción o el antibiótico solo como alternativas; la recidiva varió entre el 2 % y el 16 % según la serie.
 - En **España** no hay registros nacionales publicados; es uno de los motivos más frecuentes de urgencia otorrinolaringológica en los hospitales.
 
 ## Causas y factores de riesgo
@@ -131,7 +132,7 @@ La revisión Cochrane (Chang y colaboradores, 2016) encontró que la punción y 
 
 ### Corticoides y analgesia
 
-- Una dosis de **corticoide** sistémico al diagnóstico reduce el dolor, la fiebre y el trismo en las primeras 24 horas, según un metaanálisis de ensayos pequeños (Lee y colaboradores, *Clinical and Experimental Otorhinolaryngology*, 2016); su uso no es universal. Ver [corticoides sistémicos en ORL](../../farmacos/corticoides-sistemicos-en-orl/).
+- Una dosis de **corticoide** sistémico al diagnóstico reduce el dolor, la fiebre y el trismo en las primeras 24 horas, según un metaanálisis de tres ensayos pequeños con 153 pacientes (Lee y colaboradores, *Clinical and Experimental Otorhinolaryngology*, 2016); su uso no es universal. Ver [corticoides sistémicos en ORL](../../farmacos/corticoides-sistemicos-en-orl/).
 - **Analgesia** pautada (paracetamol, antiinflamatorios si no hay contraindicación) y **líquidos**, por vía intravenosa si no se puede tragar.
 
 ### Amigdalectomía después del absceso
@@ -203,10 +204,11 @@ Con drenaje y antibiótico, la **mayoría mejora claramente en 24-48 horas** y s
 4. Chang BA, et al. Needle aspiration versus incision and drainage for the treatment of peritonsillar abscess. *Cochrane Database Syst Rev*. 2016;(12):CD006287.
 5. Herzon FS. Harris P. Mosher Award thesis. Peritonsillar abscess: incidence, current management practices, and a proposal for treatment guidelines. *Laryngoscope*. 1995;105(8 Pt 3 Suppl 74):1-17.
 6. Powell EL, et al. A review of the pathogenesis of adult peritonsillar abscess: time for a re-evaluation. *J Antimicrob Chemother*. 2013;68:1941-50.
-7. Lee YJ, et al. The efficacy of corticosteroids in the treatment of peritonsillar abscess: a meta-analysis. *Clin Exp Otorhinolaryngol*. 2016;9:89-97.
+7. Lee YJ, Jeong YM, Lee HS, Hwang SH. The efficacy of corticosteroids in the treatment of peritonsillar abscess: a meta-analysis. *Clin Exp Otorhinolaryngol*. 2016;9(2):89-97.
 8. Mitchell RB, et al. Clinical Practice Guideline: Tonsillectomy in Children (Update). *Otolaryngol Head Neck Surg*. 2019;160(1 Suppl):S1-S42.
 9. National Institute for Health and Care Excellence. [Sore throat (acute): antimicrobial prescribing (NG84)](https://www.nice.org.uk/guidance/ng84). 2018.
-10. Wilson JA, et al. Tonsillectomy versus conservative management for adults with recurrent acute tonsillitis in the UK (NATTINA). *Lancet*. 2023;401:2051-9.
+10. Wilson JA, O'Hara J, Fouweather T, et al. Conservative management versus tonsillectomy in adults with recurrent acute tonsillitis in the UK (NATTINA): a multicentre, open-label, randomised controlled trial. *Lancet*. 2023;401(10393):2051-9.
 11. Gupta G, McDowell RH. Peritonsillar abscess. En: *StatPearls*. Treasure Island (FL): StatPearls Publishing; actualización continua (consultado en 2026).
+12. Galluzzi F, Garavello W. Treatment of peritonsillar abscess in children: a systematic review. *J Clin Med*. 2024;13(23):7361. doi:10.3390/jcm13237361
 
 *Fuentes revisadas en diciembre de 2026.*

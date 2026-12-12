@@ -11,7 +11,7 @@ rel: tratamientos/amigdalectomia, enfermedades/amigdalitis-recurrente, enfermeda
 **In brief**
 
 - **Short answer:** Only in selected cases. The two main reasons are **sleep apnoea or snoring with pauses** caused by large tonsils, especially in children, and **very frequent, well-documented recurrent tonsillitis**.
-- **How common it is:** [Tonsillectomy](../../tratamientos/amigdalectomia/) is still one of the most common childhood operations; around 500,000 are performed each year in children under 15 in the United States (AAO-HNS, 2019).
+- **How common it is:** [Tonsillectomy](../../tratamientos/amigdalectomia/) is still one of the most common childhood operations; around 289,000 ambulatory tonsillectomies are performed each year in children under 15 in the United States (AAO-HNS, 2019).
 - **Symptoms or how it is found:** By counting and documenting episodes (Paradise criteria) or confirming sleep-disordered breathing from the history and, sometimes, [polysomnography](../../pruebas/polisomnografia-y-poligrafia-respiratoria/).
 - **Treatment and follow-up:** Surgery reduces tonsillitis and improves sleep apnoea, but means 1-2 weeks of pain and a real risk of bleeding.
 - **When to get help:** Snoring with breathing pauses, very frequent tonsillitis, abscesses, or one tonsil clearly larger than the other in an adult.

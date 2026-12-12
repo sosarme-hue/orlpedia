@@ -44,7 +44,7 @@ A septal abscess also carries a rare but serious risk of **intracranial spread**
 
 ## How common it is
 
-- Septal haematoma is **uncommon**, but almost always occurs in the context of a [nasal fracture](../../enfermedades/fractura-nasal/), one of the commonest facial fractures. Published series describe it in a small minority of nasal injuries, of the order of 1-2%, somewhat more often in children.
+- Septal haematoma is **uncommon**, but almost always occurs in the context of a [nasal fracture](../../enfermedades/fractura-nasal/), one of the commonest facial fractures. Its exact frequency is unknown because many cases go unnoticed; a 2024 systematic review (Nanu and colleagues: 30 studies, 598 patients) puts it at around 0.8-1.6% of people with a nasal injury and reports a mean delay of about 8 days between injury and diagnosis.
 - In **children**, the septum is more elastic and flexible, the lining lifts off easily and the fracture may not be visible from outside; that is why the haematoma is more often missed. The review by Alshaikh and Lo (2011) on septal abscess in children stressed that most cases arose from an undiagnosed haematoma after minor trauma.
 - Some septal abscesses occur **without obvious trauma**: after nasal furunculosis, sinusitis, a dental infection, or in people who are immunosuppressed or have diabetes.
 - There are no specific population data for Spain or the UK.
@@ -178,5 +178,6 @@ The role of the GP, practice nurse and paediatrician is decisive: **think of it 
 7. Flint PW, Francis HW, Haughey BH, et al., eds. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Philadelphia: Elsevier; 2021.
 8. Watkinson JC, Clarke RW, eds. *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8th ed. Boca Raton: CRC Press; 2018.
 9. ENT UK. [Patient information: nasal injuries and broken nose](https://www.entuk.org/).
+10. Nanu DP, Adelsberg D, Nguyen SA, Radulovich NP, Carr MM. Unmasking nasal septal hematoma/abscess: a systematic review and meta-analysis. *OTO Open*. 2024;8(4):e174. doi:10.1002/oto2.174
 
 *Sources reviewed and updated in December 2026.*

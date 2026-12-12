@@ -1,7 +1,7 @@
 ---
 title: John Epley
 desc: Otorrinolaringólogo de Portland (Oregón) que ideó la maniobra de reposicionamiento de partículas para el vértigo posicional paroxístico benigno. Recibida con escepticismo en los años ochenta, hoy es el tratamiento de elección recomendado por las guías.
-vida: c. 1930–2019
+vida: 1930–2019
 pais: Estados Unidos
 campo: Otología, otoneurología
 aporte: Ideó la maniobra de reposicionamiento canalicular (maniobra de Epley) para el vértigo posicional
@@ -12,14 +12,14 @@ rel: enfermedades/vertigo-posicional-paroxistico-benigno, tratamientos/maniobras
 ---
 **En resumen**
 
-- **Quién fue:** John M. Epley (fallecido en 2019), otorrinolaringólogo que ejerció en Portland (Oregón, Estados Unidos).
+- **Quién fue:** John M. Epley (1930–2019), otorrinolaringólogo nacido en Eugene que ejerció en Portland (Oregón, Estados Unidos).
 - **Qué aportó:** Defendió que el [vértigo posicional paroxístico benigno (VPPB)](../../enfermedades/vertigo-posicional-paroxistico-benigno/) se debe a partículas sueltas (otoconias) que flotan en un canal semicircular, y diseñó una secuencia de movimientos de la cabeza para devolverlas a su sitio: la **maniobra de reposicionamiento canalicular**, publicada en 1992.
 - **Qué cambió para los pacientes:** Un vértigo que podía durar semanas o meses, tratado con fármacos poco útiles, pasó a curarse a menudo en una sola sesión de pocos minutos en la consulta.
 - **Su legado hoy:** La maniobra de Epley es el tratamiento recomendado por la AAO-HNS y la base de las demás [maniobras de reposicionamiento de partículas](../../tratamientos/maniobras-de-reposicionamiento-de-particulas/).
 
 ## Quién fue
 
-**John M. Epley** se licenció en medicina en **1957** por la Facultad de Medicina de la Universidad de Oregón (hoy Oregon Health & Science University). Hizo la residencia en la **Universidad de Stanford**, donde participó en las primeras investigaciones sobre un implante coclear multicanal, y desarrolló después toda su carrera como otorrinolaringólogo en consulta privada en **Portland**. No era un catedrático ni dirigía un gran departamento universitario: era un clínico que veía muchos pacientes con mareo y se negó a aceptar que no hubiera nada eficaz que ofrecerles. Murió el **31 de julio de 2019**.
+**John M. Epley** nació en 1930 en Eugene (Oregón). Se licenció en medicina en **1957** por la Facultad de Medicina de la Universidad de Oregón (hoy Oregon Health & Science University). Hizo la residencia en la **Universidad de Stanford**, donde participó en las primeras investigaciones sobre un implante coclear multicanal, y desarrolló después toda su carrera como otorrinolaringólogo en consulta privada en **Portland**. No era un catedrático ni dirigía un gran departamento universitario: era un clínico que veía muchos pacientes con mareo y se negó a aceptar que no hubiera nada eficaz que ofrecerles. Murió el **31 de julio de 2019**.
 
 ## El problema: un vértigo frecuente sin tratamiento útil
 

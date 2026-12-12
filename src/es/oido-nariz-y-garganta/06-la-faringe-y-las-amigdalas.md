@@ -112,14 +112,14 @@ En los adultos, el estreptococo del grupo A causa solo alrededor del 5-15 % de l
 
 ## La amigdalectomía y la adenoidectomía
 
-La [amigdalectomía](../../tratamientos/amigdalectomia/) sigue siendo una de las intervenciones más frecuentes en la infancia. La guía de la AAO-HNS (actualización de 2019) y la guía escocesa SIGN establecen dos grandes indicaciones:
+La [amigdalectomía](../../tratamientos/amigdalectomia/) sigue siendo una de las intervenciones más frecuentes en la infancia. La guía de la AAO-HNS (actualización de 2019) establece dos grandes indicaciones (la antigua guía escocesa SIGN 117, de 2010, ya no se considera vigente):
 
 1. **Trastornos respiratorios del sueño** con amígdalas grandes, sobre todo si hay apnea demostrada o problemas de crecimiento, conducta o enuresis asociados.
 2. **Infecciones de garganta de repetición** que cumplan los **criterios de Paradise**: al menos **7 episodios en el último año, 5 al año en los dos últimos o 3 al año en los tres últimos**, cada uno documentado con fiebre, exudado, adenopatías o estreptococo positivo. Por debajo de esos umbrales se recomienda **esperar y vigilar**, porque muchos niños mejoran solos.
 
 En adultos, el ensayo británico **NATTINA** (Wilson y colaboradores, *Lancet*, 2023), con 453 adultos con amigdalitis recurrente, mostró que la amigdalectomía inmediata redujo los días con dolor de garganta en dos años (mediana de 23 frente a 30; razón de tasas ajustada 0,53), con un coste razonable; el 39 % de los operados tuvo algún efecto adverso relacionado, sobre todo sangrado.
 
-La guía de la AAO-HNS recomienda una dosis de dexametasona durante la intervención, desaconseja los antibióticos perioperatorios rutinarios, considera el ibuprofeno y el paracetamol como analgésicos seguros y contraindica la codeína en menores de 12 años. La complicación más temida es la [hemorragia tras la amigdalectomía](../../urgencias/hemorragia-tras-amigdalectomia/): primaria (primeras 24 h) en torno al 0,2-2,2 % y secundaria (sobre todo entre los días 5 y 10) en torno al 0,1-3 %. La [adenoidectomía](../../tratamientos/adenoidectomia/) se indica en la obstrucción nasal por vegetaciones, en la apnea infantil y en algunas otitis media con derrame persistentes. Las indicaciones detalladas están en [guías de faringoamigdalitis y amigdalectomía](../../guias/guias-de-faringoamigdalitis-y-amigdalectomia/) y en [¿cuándo hay que operar las amígdalas?](../../preguntas-frecuentes/cuando-hay-que-operar-las-amigdalas/).
+La guía de la AAO-HNS recomienda una dosis de dexametasona durante la intervención, desaconseja los antibióticos perioperatorios rutinarios, considera el ibuprofeno y el paracetamol como analgésicos seguros y contraindica la codeína en menores de 12 años. La complicación más temida es la [hemorragia tras la amigdalectomía](../../urgencias/hemorragia-tras-amigdalectomia/): primaria (primeras 24 h) en torno al 0,2-2 % y secundaria (sobre todo entre los días 5 y 10) en torno al 0,1-3 %. La [adenoidectomía](../../tratamientos/adenoidectomia/) se indica en la obstrucción nasal por vegetaciones, en la apnea infantil y en algunas otitis media con derrame persistentes. Las indicaciones detalladas están en [guías de faringoamigdalitis y amigdalectomía](../../guias/guias-de-faringoamigdalitis-y-amigdalectomia/) y en [¿cuándo hay que operar las amígdalas?](../../preguntas-frecuentes/cuando-hay-que-operar-las-amigdalas/).
 
 ## Qué se hace en atención primaria y cuándo derivar
 
@@ -150,13 +150,12 @@ En la consulta se explora la orofaringe y el cuello, se aplica una escala (Cento
 1. Mitchell RB, Archer SM, Ishman SL, et al. Clinical practice guideline: tonsillectomy in children (update). *Otolaryngol Head Neck Surg*. 2019;160(1 Suppl):S1-S42.
 2. National Institute for Health and Care Excellence. Sore throat (acute): antimicrobial prescribing. NICE guideline NG84. Londres: NICE; 2018.
 3. Wilson JA, O'Hara J, Fouweather T, et al. Conservative management versus tonsillectomy in adults with recurrent acute tonsillitis in the UK (NATTINA): a multicentre, open-label, randomised controlled trial. *Lancet*. 2023;401(10393):2051-9.
-4. Scottish Intercollegiate Guidelines Network. Management of sore throat and indications for tonsillectomy. SIGN 117. Edimburgo: SIGN; 2010.
-5. Paradise JL, Bluestone CD, Bachman RZ, et al. Efficacy of tonsillectomy for recurrent throat infection in severely affected children. *N Engl J Med*. 1984;310(11):674-83.
-6. Shulman ST, Bisno AL, Clegg HW, et al. Clinical practice guideline for the diagnosis and management of group A streptococcal pharyngitis: 2012 update by the Infectious Diseases Society of America. *Clin Infect Dis*. 2012;55(10):e86-102.
-7. Piñeiro Pérez R, Hijano Bandera F, Álvez González F, et al. Documento de consenso sobre el diagnóstico y tratamiento de la faringoamigdalitis aguda. *An Pediatr (Barc)*. 2011;75(5):342.e1-13.
-8. Brodsky L. Modern assessment of tonsils and adenoids. *Pediatr Clin North Am*. 1989;36(6):1551-69.
-9. Marcus CL, Moore RH, Rosen CL, et al. A randomized trial of adenotonsillectomy for childhood sleep apnea (CHAT). *N Engl J Med*. 2013;368(25):2366-76.
-10. Lechner M, Liu J, Masterson L, Fenton TR. HPV-associated oropharyngeal cancer: epidemiology, molecular biology and clinical management. *Nat Rev Clin Oncol*. 2022;19(5):306-27.
-11. Watkinson JC, Clarke RW, eds. *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8.ª ed. Boca Ratón: CRC Press; 2018.
+4. Paradise JL, Bluestone CD, Bachman RZ, et al. Efficacy of tonsillectomy for recurrent throat infection in severely affected children. *N Engl J Med*. 1984;310(11):674-83.
+5. Shulman ST, Bisno AL, Clegg HW, et al. Clinical practice guideline for the diagnosis and management of group A streptococcal pharyngitis: 2012 update by the Infectious Diseases Society of America. *Clin Infect Dis*. 2012;55(10):e86-102.
+6. Piñeiro Pérez R, et al. Actualización del documento de consenso sobre el diagnóstico y tratamiento de la faringoamigdalitis aguda (SEIP, SEUP, AEPap, SEPEAP y Comité de Medicamentos de la AEP). *An Pediatr (Barc)*. 2020;93(3):206.e1-206.e8. doi:10.1016/j.anpedi.2020.05.004.
+7. Brodsky L. Modern assessment of tonsils and adenoids. *Pediatr Clin North Am*. 1989;36(6):1551-69.
+8. Marcus CL, Moore RH, Rosen CL, et al. A randomized trial of adenotonsillectomy for childhood sleep apnea (CHAT). *N Engl J Med*. 2013;368(25):2366-76.
+9. Lechner M, Liu J, Masterson L, Fenton TR. HPV-associated oropharyngeal cancer: epidemiology, molecular biology and clinical management. *Nat Rev Clin Oncol*. 2022;19(5):306-27.
+10. Watkinson JC, Clarke RW, eds. *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8.ª ed. Boca Ratón: CRC Press; 2018.
 
 *Fuentes revisadas en diciembre de 2026.*

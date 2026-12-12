@@ -94,5 +94,5 @@ The travelling wave explains why a [pure-tone audiogram](../../pruebas/audiometr
 3. Jerger J. Békésy audiometry in analysis of auditory disorders. *J Speech Hear Res*. 1960;3:275-287.
 4. Rhode WS. Observations of the vibration of the basilar membrane in squirrel monkeys using the Mössbauer technique. *J Acoust Soc Am*. 1971;49(4):1218-1231.
 5. Kemp DT. Stimulated acoustic emissions from within the human auditory system. *J Acoust Soc Am*. 1978;64(5):1386-1391.
-6. Ashmore J, et al. The remarkable cochlear amplifier. *Hear Res*. 2010;266(1-2):1-17.
+6. Ashmore J, Avan P, Brownell WE, Dallos P, Dierkes K, Fettiplace R, et al. The remarkable cochlear amplifier. *Hear Res*. 2010;266(1-2):1-17.
 7. Békésy G von. *Sensory Inhibition*. Princeton: Princeton University Press; 1967.

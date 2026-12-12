@@ -115,7 +115,7 @@ Questions cover snoring, pauses, sleep, behaviour, school performance, feeding a
 
 In a child **without symptoms**, or with mild snoring and no apnoea or impact, the right approach is **watchful waiting**: tonsils tend to shrink with age. The **CHAT** trial (Marcus and colleagues, *N Engl J Med*, 2013), with 464 children aged 5 to 9 with non-severe apnoea, compared early adenotonsillectomy with watchful waiting for seven months: surgery did not improve attention or executive function, but it did improve behaviour, quality of life and symptoms, and normalised polysomnography in **79%** compared with **46%** in the watchful waiting group. In other words, almost half of the children with mild to moderate apnoea improved without surgery.
 
-The **PATS** trial (Redline and colleagues, *JAMA*, 2023), with 459 children aged 3 to 12 with **snoring and mild apnoea** (apnoea-hypopnoea index below 3), also found no difference at 12 months in executive function or attention, but surgery improved symptoms, sleepiness, quality of life and blood pressure, and fewer children progressed to moderate apnoea. In these cases the decision is shared and depends on how much the symptoms affect the child and family.
+The **PATS** trial (Redline and colleagues, *JAMA*, 2023), with 459 children aged 3 to 12 with **snoring and mild apnoea** (apnoea-hypopnoea index below 3), also found no difference at 12 months in executive function or attention, but surgery improved symptoms, sleepiness, quality of life and blood pressure; 2.7% of operated children had a serious adverse event. In these cases the decision is shared and depends on how much the symptoms affect the child and family.
 
 ### Medical treatment
 

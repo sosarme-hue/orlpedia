@@ -120,7 +120,7 @@ Se calcula con la media de 500, 1.000, 2.000 y 4.000 Hz. Los criterios de audíf
 ## Por qué oír bien importa más allá del oído
 
 - **Comunicación y salud mental**: la hipoacusia no tratada se asocia a aislamiento, depresión y peor calidad de vida.
-- **Cognición**: la [Comisión Lancet de 2024](../../audiologia/audicion-y-deterioro-cognitivo/) estima que la pérdida auditiva no tratada en la edad media explica alrededor del 7 % de los casos de demencia potencialmente evitables. En el ensayo **ACHIEVE** (Lancet, 2023), la intervención auditiva no frenó el declive cognitivo a 3 años en el conjunto de participantes, pero lo redujo en torno a un 48 % en el subgrupo de mayor riesgo procedente del estudio ARIC; es una asociación plausible, no una garantía.
+- **Cognición**: la [Comisión Lancet de 2024](../../audiologia/audicion-y-deterioro-cognitivo/) atribuye a la pérdida auditiva en la edad media alrededor del 7 % de todos los casos de demencia, una de las fracciones más altas entre los 14 factores de riesgo modificables que identifica. En el ensayo **ACHIEVE** (Lancet, 2023; 977 participantes), la intervención auditiva no frenó el declive cognitivo a 3 años en el conjunto de participantes, pero en un análisis preespecificado del subgrupo de mayor riesgo procedente del estudio ARIC (238 personas) el declive fue un 48 % menor; es un resultado de subgrupo que hay que confirmar. El vínculo entre audición y cognición es plausible, pero tratar la hipoacusia no garantiza evitar la demencia.
 
 Los audífonos amplifican el sonido para una cóclea que aún funciona; el implante coclear se salta las células ciliadas y estimula directamente el nervio cuando la cóclea ya no responde (ver [audífonos](../../audiologia/audifonos-tipos-y-adaptacion/) e [implante coclear en adultos](../../audiologia/implante-coclear-en-adultos/)).
 
@@ -140,12 +140,12 @@ Los **[acúfenos](../../enfermedades/acufenos/)** (pitidos, zumbidos) suelen apa
 1. World Health Organization. [World report on hearing](https://www.who.int/publications/i/item/9789240020481). Ginebra: OMS; 2021.
 2. Chadha S, Kamenov K, Cieza A. The world report on hearing, 2021. *Bull World Health Organ*. 2021;99:242-242A.
 3. GBD 2019 Hearing Loss Collaborators. Hearing loss prevalence and years lived with disability, 1990-2019. *Lancet*. 2021;397:996-1009.
-4. World Health Organization, International Telecommunication Union. Global standard for safe listening devices and systems (ITU-T H.870). Ginebra: OMS/UIT; 2019 (revisado en 2022).
+4. World Health Organization, International Telecommunication Union. Global standard for safe listening devices and systems (ITU-T H.870). Ginebra: OMS/UIT; 2019 (versión revisada: Recomendación ITU-T H.870, 03/2022).
 5. Real Decreto 286/2006, de 10 de marzo, sobre la protección de la salud y la seguridad de los trabajadores contra los riesgos relacionados con la exposición al ruido. *BOE* n.º 60, 11 de marzo de 2006.
 6. Kujawa SG, Liberman MC. Adding insult to injury: cochlear nerve degeneration after "temporary" noise-induced hearing loss. *J Neurosci*. 2009;29:14077-85.
 7. Kemp DT. Stimulated acoustic emissions from within the human auditory system. *J Acoust Soc Am*. 1978;64:1386-91.
 8. Zheng J, et al. Prestin is the motor protein of cochlear outer hair cells. *Nature*. 2000;405:149-55.
-9. Lin FR, et al. Hearing intervention versus health education control to reduce cognitive decline in older adults with hearing loss in the USA (ACHIEVE). *Lancet*. 2023;402:786-97.
+9. Lin FR, et al. Hearing intervention versus health education control to reduce cognitive decline in older adults with hearing loss in the USA (ACHIEVE). *Lancet*. 2023;402(10404):786-97.
 10. Livingston G, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. *Lancet*. 2024;404:572-628.
 11. Joint Committee on Infant Hearing. Year 2019 position statement. *J Early Hear Detect Interv*. 2019;4(2):1-44.
 12. Katz J, et al., eds. *Handbook of Clinical Audiology*. 7.ª ed. Filadelfia: Wolters Kluwer; 2015.

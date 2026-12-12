@@ -63,7 +63,7 @@ La **Bárány Society**, fundada en Uppsala, es hoy la sociedad científica inte
 
 1. Bárány R. Some new methods for functional testing of the vestibular apparatus and the cerebellum. Conferencia Nobel (Nobel Lecture), Estocolmo, 1916.
 2. NobelPrize.org. [The Nobel Prize in Physiology or Medicine 1914: Robert Bárány](https://www.nobelprize.org/prizes/medicine/1914/barany/facts/).
-3. Bárány R. Untersuchungen über den vom Vestibularapparat des Ohres reflektorisch ausgelösten rhythmischen Nystagmus und seine Begleiterscheinungen. *Monatsschrift für Ohrenheilkunde*. 1906;40.
+3. Bárány R. Untersuchungen über den vom Vestibularapparat des Ohres reflektorisch ausgelösten rhythmischen Nystagmus und seine Begleiterscheinungen. *Monatsschrift für Ohrenheilkunde*. 1906;40:193-297.
 4. Bárány R. Diagnose von Krankheitserscheinungen im Bereiche des Otolithenapparates. *Acta Otolaryngol*. 1921;2:434-437.
 5. Von Brevern M, Bertholon P, Brandt T, et al. Benign paroxysmal positional vertigo: diagnostic criteria. *J Vestib Res*. 2015;25(3-4):105-117.
 6. Strupp M, Bisdorff A, Furman J, et al. Acute unilateral vestibulopathy/vestibular neuritis: diagnostic criteria. *J Vestib Res*. 2022;32(5):389-406.

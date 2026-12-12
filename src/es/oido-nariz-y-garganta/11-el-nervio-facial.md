@@ -100,7 +100,7 @@ La escala de **Sunnybrook** (1996) y la herramienta digital **eFACE** valoran po
 
 | Opción | Qué dicen los estudios | Comentario |
 |---|---|---|
-| **Corticoides orales** (en las primeras 72 horas) | En el ensayo escocés de Sullivan (*NEJM*, 2007), la recuperación completa a los 9 meses fue del 94 % con prednisolona frente al 82 % sin ella; el ensayo escandinavo de Engström (*Lancet Neurology*, 2008) obtuvo resultados concordantes | Recomendación fuerte en adultos en todas las guías. En niños, el ensayo BellPedi (*Lancet Child & Adolescent Health*, 2022) no demostró beneficio claro, porque los niños se recuperan muy bien de forma espontánea |
+| **Corticoides orales** (en las primeras 72 horas) | En el ensayo escocés de Sullivan (*NEJM*, 2007), la recuperación completa a los 9 meses fue del 94 % con prednisolona frente al 82 % sin ella; el ensayo escandinavo de Engström (*Lancet Neurology*, 2008) obtuvo resultados concordantes | Recomendación fuerte en adultos en todas las guías. En niños, el ensayo BellPedi (Babl y colaboradores, *Neurology*, 2022; 187 niños) no demostró que la prednisolona mejore la recuperación completa al mes (49 % frente a 57 % con placebo), aunque tenía poca potencia estadística; los niños se recuperan muy bien de forma espontánea (99 % frente a 93 % a los 6 meses) |
 | **Antivirales** (aciclovir, valaciclovir) | Solos no son eficaces. Asociados a corticoides, la revisión Cochrane (Gagyor, 2019) encontró, con evidencia de baja calidad, un posible beneficio pequeño | Opción en parálisis graves o completas; no sustituyen al corticoide. Véase [antivirales en la parálisis facial](../../farmacos/antivirales-en-la-paralisis-facial-y-el-herpes-zoster-otico/) |
 | **Protección ocular** | Imprescindible si el ojo no cierra | Lágrimas artificiales de día, pomada y oclusión nocturna, gafas; consultar si hay dolor ocular o enrojecimiento |
 | **Fisioterapia y reeducación neuromuscular** | Evidencia limitada en la fase aguda; útil para controlar las sinquinesias | Evitar la electroestimulación intensa en la fase aguda |
@@ -145,13 +145,13 @@ El médico de familia confirma que la parálisis es periférica, descarta signos
 ## Fuentes
 
 1. Baugh RF, Basura GJ, Ishii LE, et al. Clinical practice guideline: Bell's palsy. *Otolaryngology–Head and Neck Surgery*. 2013;149(3 Suppl):S1-S27.
-2. Sociedad Española de Otorrinolaringología y Cirugía de Cabeza y Cuello. Facial paralysis: clinical practice guideline of the Spanish Society of Otolaryngology. *Acta Otorrinolaringológica Española*. 2020;71(2):99-118. [PubMed 31097197](https://pubmed.ncbi.nlm.nih.gov/31097197/)
+2. Lassaletta L, Morales-Puebla JM, Altuna X, et al. Facial paralysis: clinical practice guideline of the Spanish Society of Otolaryngology. *Acta Otorrinolaringológica Española*. 2020;71(2):99-118. doi:10.1016/j.otorri.2018.12.004. [PubMed 31097197](https://pubmed.ncbi.nlm.nih.gov/31097197/)
 3. Japan Society of Facial Nerve Research. Summary of Japanese clinical practice guidelines for Bell's palsy (idiopathic facial palsy) – 2023 update. *Auris Nasus Larynx*. 2024;51(5):840-845.
 4. Sullivan FM, Swan IR, Donnan PT, et al. Early treatment with prednisolone or acyclovir in Bell's palsy. *New England Journal of Medicine*. 2007;357(16):1598-1607.
 5. Engström M, Berg T, Stjernquist-Desatnik A, et al. Prednisolone and valaciclovir in Bell's palsy: a randomised, double-blind, placebo-controlled, multicentre trial. *Lancet Neurology*. 2008;7(11):993-1000.
 6. Gagyor I, Madhok VB, Daly F, Sullivan F. Antiviral treatment for Bell's palsy (idiopathic facial paralysis). *Cochrane Database of Systematic Reviews*. 2019;(9):CD001869.
 7. Madhok VB, Gagyor I, Daly F, et al. Corticosteroids for Bell's palsy (idiopathic facial paralysis). *Cochrane Database of Systematic Reviews*. 2016;(7):CD001942.
-8. Babl FE, Herd D, Borland ML, et al. Efficacy of prednisolone for Bell palsy in children (BellPedi): a randomised, double-blind, placebo-controlled, multicentre trial. *Lancet Child & Adolescent Health*. 2022.
+8. Babl FE, Herd D, Borland ML, et al. Efficacy of prednisolone for Bell palsy in children: a randomized, double-blind, placebo-controlled, multicenter trial. *Neurology*. 2022. [PubMed 36008143](https://pubmed.ncbi.nlm.nih.gov/36008143/)
 9. Peitersen E. Bell's palsy: the spontaneous course of 2,500 peripheral facial nerve palsies of different etiologies. *Acta Oto-Laryngologica Supplementum*. 2002;(549):4-30.
 10. Gronseth GS, Paduga R. Evidence-based guideline update: steroids and antivirals for Bell palsy. Report of the Guideline Development Subcommittee of the American Academy of Neurology. *Neurology*. 2012;79(22):2209-2213 (reafirmada por la AAN).
 11. House JW, Brackmann DE. Facial nerve grading system. *Otolaryngology–Head and Neck Surgery*. 1985;93(2):146-147.

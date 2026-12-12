@@ -71,7 +71,7 @@ There are also guidelines on opioid prescribing after ENT surgery (2021), voice 
 
 - **A good starting point, not a rigid protocol.** They are written for the US system: waiting times for audiometry, available drugs and the organisation of primary care differ. In Spain they should be read alongside the documents of the [SEORL-CCC](../seorl-ccc-la-sociedad-espanola/), CODEPEH and primary care societies (semFYC, SEMERGEN); in the UK, alongside NICE guidance (NG98 hearing loss, NG155 tinnitus, NG84 sore throat, NG12 suspected cancer) and ENT UK.
 - **Their great strength is "what not to do".** Many statements are recommendations **against**: CT in BPPV, antibiotics in glue ear, empirical anti-reflux treatment for hoarseness, antivirals alone in Bell's palsy, ear candles. They fit "do not do" initiatives such as the Spanish Ministry of Health's Commitment to Quality of Scientific Societies project and the US *Choosing Wisely* campaign.
-- **Check the date.** A 2013 or 2014 guideline may be out of date on some points (the tinnitus guideline, for instance, was renewed in 2026 to include bimodal neuromodulation and assessment of self-harm risk); always check whether an update exists.
+- **Check the date.** A 2013 or 2014 guideline may be out of date on some points (the tinnitus guideline, for instance, was renewed in 2026, with 16 key action statements and an explicit question about emotional distress and thoughts of self-harm); always check whether an update exists.
 - **For patients**: the ENT Health website translates each guideline into plain English.
 
 ## Differences from other societies

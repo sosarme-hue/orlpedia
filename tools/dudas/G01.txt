@@ -1,58 +1,9 @@
-REVISIÓN CIENTÍFICA (12/12/2026): NO REALIZADA. El cupo de búsquedas web (200 por turno, compartido entre agentes) se agotó antes de llegar a este lote; PubMed, NICE y Crossref además están bloqueados en la red de la sesión. No se ha cambiado nada en las fichas; todo lo de abajo sigue pendiente.
+Lote G01 — revisión científica del 12-12-2026 (cupo propio: 28 búsquedas, agotado; PubMed, NICE, entnet.org y otras webs no resuelven con WebFetch en esta sesión, solo se pudo usar WebSearch).
 
-Lote G01 — datos no verificados del todo
-AVISO GENERAL: el cupo de búsquedas web compartido estaba agotado al empezar el lote (la primera búsqueda fue rechazada: límite de 200 por turno). No se pudo hacer ninguna búsqueda. Se han reutilizado referencias que otros redactores dicen haber confirmado en sus dudas (Payne 2025 con DOI 10.1002/ohn.1344; ARIA-EAACI 2024-2025 partes I y II con DOI; Allergy 2026;81(4):954-76 para la parte I; Tsai Do 2024; actualización 2026 de la guía de acúfenos AAO-HNSF; POLINA 2.0 2023; CODEPEH 2023; EPOS/EUFOREA 2023). Todo lo demás procede de memoria.
+CORREGIDO: 01 actualización 2026 de la guía de acúfenos AAO-HNSF (16 recomendaciones; se quita que «incluya la neuromodulación bimodal», no confirmado); Tsai Do 2024 confirmada (cribado ≥50 años, KAS 1). 03 EPOS/EUFOREA 2023: umbral de eosinófilos en sangre 250→150/µL, valoración a los 6 meses y luego anual en tres niveles de respuesta; tezepelumab aprobado en la UE para RSCcPN (finales de 2025, WAYPOINT). 04 ARIA-EAACI 2024-2025: parte I = intranasal (Sousa-Pinto, Allergy 2026;81(4):954-76) y parte II = oral y ocular (Vieira, Allergy 2026;81(6):1947-70); estaba mal descrita. 02 Herrera 2019 con DOI; Plaza 2011 (62(2):144-57) y POLINA 2.0 (33(5):317-31) confirmados.
 
-01 Guías de la AAO-HNS / AAO-HNS clinical practice guidelines
-- Origen de la AAO-HNS en 1896, primera guía en 2004 (OME con la AAP) y colección propia desde 2006 (otitis externa): de memoria.
-- «Más de veinte guías» y revisión «cada cinco años»: de memoria, formulado de forma aproximada.
-- Volúmenes y páginas de todas las guías (Chandrasekhar 2019, Bhattacharyya 2017, Schwartz 2017, Rosenfeld 2014/2016/2022, Mitchell 2019, Stachler 2018, Tunkel 2014/2020, Baugh 2013, Pynnonen 2017, Seidman 2015, Basura 2020, Rosenfeld 2013 manual): de memoria; cotejar.
-- Que no haya actualizaciones posteriores de VPPB (2017), sordera súbita (2019), Bell (2013), otitis externa (2014), cerumen (2017), masa cervical (2017), rinitis alérgica (2015): otros redactores confirmaron VPPB, Bell y rinitis alérgica; el resto no comprobado.
-- Actualización 2026 de la guía de acúfenos: solo confirmada por otros redactores mediante reseña; sin autores, volumen ni páginas.
-- Guía de hipoacusia relacionada con la edad 2024: que recomiende cribado desde los 50 años, de memoria.
-- Guía de Ménière 2020: que desaconseje la presión positiva (Meniett) y ofrezca betahistina/diuréticos como opción: de memoria.
-- Guías menores citadas sin referencia: opioides 2021 (Anne S et al.), voz tras tiroidectomía 2013, rinoplastia 2017 (Ishii), PSG antes de amigdalectomía 2011 (Roland); consensos de trompa de Eustaquio 2019 (Tucci) y septoplastia 2015 (Han).
-- Ejemplos de grados de fuerza (velas = recomendación fuerte en contra; acupuntura en Bell = sin recomendación; oxígeno hiperbárico = opción): de memoria.
-- Proyecto Compromiso por la Calidad de las Sociedades Científicas (Ministerio de Sanidad): no comprobé si la SEORL-CCC ha publicado recomendaciones «no hacer» dentro de él; se menciona de forma genérica.
-- URL entnet.org de las guías: de memoria.
-- Fuentes 2023-2026: Payne 2025 (confirmada por otros), Tsai Do 2024, actualización acúfenos 2026 (no verificada).
-
-02 SEORL-CCC / SEORL-CCC: the Spanish society
-- Año de fundación de la sociedad (asociado aquí a 1949, igual que el nacimiento de Acta Otorrinolaringológica Española): no verificado; en el texto se dice «mediados del siglo XX» y 1949 para la revista. Confirmar.
-- Nombre anterior SEORL-PCF y fecha del cambio a SEORL-CCC («década de 2010»): de memoria.
-- Participación en la fundación de la CODEPEH en 1995: de memoria.
-- Lista de comisiones: aproximada (basada en la GUIA y en memoria); su denominación exacta actual no se comprobó en seorl.net.
-- Edición inglesa de Acta e indexación: de memoria.
-- Relación con CEORL-HNS, IFOS y UEMS ORL (examen europeo): de memoria.
-- Participación de la SEORL-CCC en el Día Mundial de la Voz y en campañas europeas de cáncer de cabeza y cuello (Make Sense): no comprobado; formulado de forma genérica.
-- Referencias: Plaza 2011 (62(2):144-57), Herrera 2019 (70(5):290-300, citado así por otro redactor), Manrique 2019 (70(1):47-54), Martínez Pascual 2020 (71(2):99-118), Cervera Escario 2006 (57(2):59-65), Mediano 2022 (Arch Bronconeumol 58(1):52-68), Alobid 2023 POLINA 2.0 (33(5):317-31): volúmenes y páginas de memoria; autoría societaria (qué sociedades firman POLINA 2.0 y el consenso de apnea) no comprobada.
-- Que ENT UK publique en Clinical Otolaryngology / J Laryngol Otol como revistas asociadas: de memoria, formulado de forma laxa.
-- Libro virtual de formación en ORL de la SEORL: existe (citado por otros), URL concreta no comprobada.
-- Fuentes 2023-2026: POLINA 2.0 (2023), CODEPEH 2023 (sin volumen ni páginas), GEMA 5.5 (2025).
-
-03 EPOS 2020 / EPOS 2020
-- Que no haya una edición completa posterior a EPOS 2020 a diciembre de 2026: no comprobado.
-- Criterios de biológicos EPOS 2020 (eos tejido ≥10/campo, sangre ≥250, IgE ≥100; ≥2 tandas/año o >3 meses; SNOT-22 ≥40; anosmia; asma; 3 criterios con cirugía previa, 4 sin ella en casos excepcionales): de memoria. La actualización 2023 «revisa los umbrales»: no se detallan cambios porque no los recuerdo con seguridad (otro redactor anota eos ≥150).
-- Valoración de la respuesta a los 6 y 12 meses en cinco dominios (EUFOREA 2023): según dudas de otros redactores, de memoria.
-- Criterios de control (tabla) y de gravedad por EVA (0-3, >3-7, >7): de memoria, simplificados.
-- 0,5-2 % de catarros con sobreinfección bacteriana: cifra clásica de EPOS, de memoria.
-- Prevalencia 10,9 % (Hastan 2011, Allergy 66(9):1216-23) y 5-12 % (EPOS 2020): de memoria.
-- Lista de lo que EPOS no recomienda (antifúngicos, IBP, probióticos, homeopatía, antibióticos de rutina): de memoria; macrólidos a largo plazo en no tipo 2 «en casos seleccionados»: formulación prudente.
-- Duración de 6-12 semanas de tratamiento en primaria antes de derivar: de memoria (vías integradas EPOS).
-- Tabla comparativa NICE NG79 y AAO-HNS 2025: contenido de NG79 de memoria; el de Payne 2025 por continuidad con 2015.
-- Bachert 2019 (Lancet 394:1638-50) y Orlandi 2021 ICAR-RS (11(3):213-739): de memoria.
-- Biológicos aprobados en Europa para RSCcPN (dupilumab, omalizumab, mepolizumab): de memoria; no se menciona tezepelumab por no estar seguro de su aprobación en la UE.
-- Versión inglesa: «acceso a biológicos en el Reino Unido según evaluaciones de NICE»: genérico.
-- Fuentes 2023-2026: EPOS/EUFOREA 2023, POLINA 2.0 2023, Payne 2025.
-
-04 ARIA: rinitis alérgica / ARIA: allergic rhinitis
-- Cronología ARIA (2001, 2008, 2010, 2016-2017, 2019-2020, 2024-2026) y referencias 1-4 con volúmenes/páginas: de memoria.
-- Revisión ARIA 2024-2025 en J Allergy Clin Immunol (Sousa-Pinto B et al., 2025): otro redactor la recuerda sin volumen; se menciona en el texto sin cita numerada.
-- Prevalencia 10-30 % adultos y hasta 40 % niños: cifra clásica de ARIA, de memoria. Reino Unido «uno de cada cinco»: aproximado.
-- España: rinoconjuntivitis como primer motivo de consulta en Alergológica (SEAIC): de memoria, sin año concreto.
-- Umbral de EVA ≥5/10 para «no controlada» en las vías ARIA 2019-2020: de memoria.
-- Recomendaciones ARIA-EAACI 2024-2025: solo está confirmada (por otro redactor, en PubMed) la de no añadir antileucotrienos a los antihistamínicos; el resto (corticoide nasal preferente, combinación fija si no hay control, no corticoides depot) procede de ARIA 2016-2020.
-- Inmunoterapia: «al menos 3 años» y posible prevención de asma en niños: de memoria.
-- Advertencia FDA sobre montelukast (marzo de 2020): de memoria.
-- Tabla comparativa (AAO-HNS 2015, BSACI 2017, ICAR-AR 2023): resumen propio de memoria; Scadding 2017 (47(7):856-89) y Wise 2023 (13(4):293-859): páginas de memoria.
-- Fuentes 2023-2026: ARIA-EAACI 2024-2025 partes I y II (DOI confirmados por otros redactores), ICAR-AR 2023, GEMA 5.5 2025.
+QUEDA SIN COMPROBAR:
+01: historia de la AAO-HNS (1896, 2004, 2006), «más de veinte guías», revisión quinquenal; volúmenes y páginas de las demás guías (Chandrasekhar 2019, Bhattacharyya 2017, Schwartz 2017, Rosenfeld 2013/2014/2016/2022, Mitchell 2019, Stachler 2018, Tunkel 2014/2020, Baugh 2013, Pynnonen 2017, Seidman 2015, Basura 2020); que no haya actualizaciones de sordera súbita, otitis externa, cerumen y masa cervical (VPPB: no se encontró actualización posterior a 2017); autores, volumen y páginas de la actualización 2026 de acúfenos; Ménière 2020 (Meniett en contra, betahistina/diuréticos opción: de memoria, aunque con confianza); guías menores; ejemplos de grados; URL entnet.org.
+02: año de fundación de la SEORL-CCC, nombre anterior y fecha del cambio, CODEPEH 1995, comisiones, edición inglesa de Acta, CEORL-HNS/IFOS/UEMS, campañas; Manrique 2019, Lassaletta 2020, Cervera 2006, Mediano 2022 (volumen/páginas); CODEPEH 2023 sin volumen.
+03: que no haya edición completa posterior a EPOS 2020; resto de criterios de biológicos y de control; 0,5-2 %; Hastan 2011; Bachert 2019; Orlandi 2021; NG79.
+04: cronología y refs 1-4; prevalencias; Alergológica; EVA ≥5; inmunoterapia ≥3 años; FDA montelukast 2020; Scadding 2017 y Wise 2023 (páginas).

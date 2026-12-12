@@ -17,11 +17,11 @@ rel: enfermedades/barotrauma-otico, oido-nariz-y-garganta/viajar-en-avion-bucear
 
 ## Why flying affects the ears
 
-Commercial aircraft cabins are pressurised, but not to sea level: by regulation, cabin pressure is equivalent to an altitude of up to about **2,400 metres (8,000 feet)**. According to Boyle's law, gas trapped in a cavity expands by roughly 25-30% at that altitude. On **take-off** the excess air in the middle ear escapes easily through the tube. The problem comes on **descent**: outside pressure increases, the middle ear is left at negative pressure, and the tube, which tends to stay shut like a valve, has to be opened actively (by swallowing or yawning) to let air in.
+Commercial aircraft cabins are pressurised, but not to sea level: by regulation, cabin pressure is equivalent to an altitude of up to about **2,400 metres (8,000 feet)**. According to Boyle's law, gas trapped in a cavity expands by roughly a third at that altitude (cabin pressure at 8,000 feet is about three quarters of sea-level pressure). On **take-off** the excess air in the middle ear escapes easily through the tube. The problem comes on **descent**: outside pressure increases, the middle ear is left at negative pressure, and the tube, which tends to stay shut like a valve, has to be opened actively (by swallowing or yawning) to let air in.
 
 If the nose and nasopharynx are swollen from a [cold](../../enfermedades/resfriado-comun/), [allergic rhinitis](../../enfermedades/rinitis-alergica/) or an ear infection, the tube opens less well. The eardrum retracts and hurts, sounds become muffled and, if the pressure difference is large, fluid or blood can collect in the middle ear, or the eardrum may even tear: this is [ear barotrauma](../../enfermedades/barotrauma-otico/). The sinuses can suffer the same (sinus barotrauma), with severe pain in the forehead or cheek.
 
-In a prospective Danish study (Stangerup and colleagues, *Otology & Neurotology*, 2004), about 1 in 5 adults and almost half of children had negative middle ear pressure after a flight, and a smaller proportion had signs of barotrauma on otoscopy. Children are more vulnerable because their Eustachian tube is shorter, more horizontal and less efficient (see [Eustachian tube dysfunction](../../enfermedades/disfuncion-de-la-trompa-de-eustaquio/)).
+In a Danish study of passengers on landing (Stangerup and colleagues, *Aviation, Space, and Environmental Medicine*, 1998), 20% of adults and 40% of children had negative middle ear pressure (more than 10 hPa), and 10% of adults and 22% of children had signs of barotrauma on otoscopy. Children are more vulnerable because their Eustachian tube is shorter, more horizontal and less efficient (see [Eustachian tube dysfunction](../../enfermedades/disfuncion-de-la-trompa-de-eustaquio/)).
 
 ## Situation by situation
 
@@ -76,7 +76,7 @@ More details in [flying, diving and your ears](../../oido-nariz-y-garganta/viaja
 
 1. Aerospace Medical Association, Medical Guidelines Task Force. Medical considerations for airline travel. [AsMA](https://www.asma.org/).
 2. Mirza S, Richardson H. Otic barotrauma from air travel. *J Laryngol Otol*. 2005;119:366-70.
-3. Stangerup SE, Klokker M, Vesterhauge S, et al. Point prevalence of barotitis and its prevention and treatment with nasal balloon inflation: a prospective, controlled study. *Otol Neurotol*. 2004;25:89-94.
+3. Stangerup SE, Tjernström O, Klokker M, Harcourt J, Stokholm J. Point prevalence of barotitis in children and adults after flight, and effect of autoinflation. *Aviat Space Environ Med*. 1998;69:45-9.
 4. Csortan E, Jones J, Haan M, Brown M. Efficacy of pseudoephedrine for the prevention of barotrauma during air travel. *Ann Emerg Med*. 1994;23:1324-7.
 5. Buchanan BJ, Hoagland J, Fischer PR. Pseudoephedrine and air travel-associated ear pain in children. *Arch Pediatr Adolesc Med*. 1999;153:466-8.
 6. Rosenfeld RM, Tunkel DE, Schwartz SR, et al. Clinical practice guideline: tympanostomy tubes in children (update). *Otolaryngol Head Neck Surg*. 2022;166(1 Suppl):S1-S55.

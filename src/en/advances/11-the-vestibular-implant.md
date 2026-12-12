@@ -50,7 +50,7 @@ There are two main approaches:
 
 ## The key studies
 
-- **First human tests (Geneva, from 2007)**: the group of Guyot, Guinand, Pérez Fornos, Kingma and van de Berg showed that electrical stimulation of the ampullary nerves produces compensatory eye movements and that the signal can be "modulated" by head movement. Their review of eight years of experience (Guinand and colleagues, *Frontiers in Neurology*, 2015) described partial recovery of the vestibulo-ocular reflex.
+- **First human tests (Geneva, from 2007)**: the group of Guyot, Guinand, Pérez Fornos, Kingma and van de Berg showed that electrical stimulation of the ampullary nerves produces compensatory eye movements and that the signal can be "modulated" by head movement. Their review of eight years of experience (Guinand and colleagues, *ORL*, 2015), covering 11 patients implanted between 2007 and 2013, showed that stimulation produced controlled eye movements in all of them, although the strength of the response varied from patient to patient.
 - **Dynamic visual acuity**: the same group (Starkov and colleagues, *Audiology and Neurotology*, 2020) showed that with the implant switched on, patients read letter charts better while walking on a treadmill, a direct measure of oscillopsia.
 - **Johns Hopkins trial** (Chow and colleagues, *New England Journal of Medicine*, 2021): **eight** adults with severe bilateral vestibulopathy received the MVI in one ear. At six months **posturography**, walking speed and dizziness handicap (DHI) and quality-of-life scores had improved. The vestibulo-ocular reflex recovered only partly. The main drawback: in several participants **hearing worsened** in the operated ear, so for now surgery is reserved for the worse ear or for people who accept that risk.
 - **Later follow-up**: both groups have expanded their series and follow-up, with benefit that tends to be maintained in the medium term; the data still come from a few dozen patients worldwide.
@@ -103,7 +103,7 @@ For more on the diagnostic criteria, see the [positional vertigo guidelines and 
 
 1. Strupp M, Kim JS, Murofushi T, et al. Bilateral vestibulopathy: diagnostic criteria. Consensus document of the Classification Committee of the Bárány Society. *J Vestib Res*. 2017;27:177-189.
 2. Chow MR, Ayiotis AI, Schoo DP, et al. Posture, gait, quality of life, and hearing with a vestibular implant. *N Engl J Med*. 2021;384:521-532.
-3. Guinand N, van de Berg R, Cavuscens S, et al. Vestibular implants: 8 years of experience with electrical stimulation of the vestibular nerve in 11 patients with bilateral vestibular loss. *Front Neurol*. 2015;6:177.
+3. Guinand N, van de Berg R, Cavuscens S, et al. Vestibular implants: 8 years of experience with electrical stimulation of the vestibular nerve in 11 patients with bilateral vestibular loss. *ORL J Otorhinolaryngol Relat Spec*. 2015;77:227-240. doi:10.1159/000433554.
 4. Starkov D, Guinand N, Lucieer F, et al. Restoring the high-frequency dynamic visual acuity with a vestibular implant prototype in humans. *Audiol Neurootol*. 2020;25:91-95.
 5. Ward BK, Agrawal Y, Hoffman HJ, Carey JP, Della Santina CC. Prevalence and impact of bilateral vestibular hypofunction: results from the 2008 US National Health Interview Survey. *JAMA Otolaryngol Head Neck Surg*. 2013;139:803-810.
 6. Iwasaki S, Yamamoto Y, Togo F, et al. Noisy vestibular stimulation improves body balance in bilateral vestibulopathy. *Neurology*. 2014;82:969-975.

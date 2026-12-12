@@ -47,7 +47,7 @@ Casi siempre hay detrás una lesión de la vía auditiva, aunque sea leve. Cuand
 | **[Terapia sonora](../../audiologia/terapia-sonora-y-tratamiento-de-los-acufenos/)** (generadores de ruido, sonidos de fondo, TRT) | Reduce el contraste entre silencio y acúfeno | Útil como apoyo; evidencia moderada o baja como tratamiento aislado |
 | **Implante coclear** | En sordera profunda, a menudo atenúa el acúfeno | Beneficio frecuente en candidatos; ver [implante coclear en adultos](../../audiologia/implante-coclear-en-adultos/) |
 | **[Neuromodulación bimodal](../../novedades/neuromodulacion-bimodal-para-los-acufenos/)** (sonido más estimulación de la lengua) | Busca «reentrenar» la vía auditiva | Ensayos TENT-A1 (2020) y TENT-A2 (2022) con mejoría en muchos participantes, sin grupo placebo; autorizada por la FDA en 2023; faltan ensayos controlados independientes |
-| **Fármacos y suplementos** (ginkgo, zinc, melatonina, vitaminas, antiepilépticos) | — | **No recomendados** para el acúfeno: no han demostrado eficacia (AAO-HNS 2014; NICE 2020) |
+| **Fármacos y suplementos** (ginkgo, zinc, melatonina, vitaminas, antiepilépticos) | — | **No recomendados** para el acúfeno: no han demostrado eficacia (AAO-HNS 2014 y su actualización de 2026; NICE 2020) |
 | **Estimulación magnética transcraneal** | — | Experimental; no se recomienda de forma rutinaria |
 
 El tratamiento de la ansiedad, la depresión y el insomnio asociados sí es importante y puede incluir fármacos para esos problemas, no para el acúfeno en sí.
@@ -89,5 +89,6 @@ El médico de familia pregunta por el inicio, el oído afectado, si es pulsátil
 7. Conlon B, et al. Bimodal neuromodulation combining sound and tongue stimulation reduces tinnitus symptoms in a large randomized clinical study. *Sci Transl Med*. 2020;12:eabb2830.
 8. Conlon B, et al. Different bimodal neuromodulation settings reduce tinnitus symptoms in a large randomized trial. *Sci Rep*. 2022;12:10845.
 9. Sereda M, et al. Sound therapy (using amplification devices and/or sound generators) for tinnitus. *Cochrane Database Syst Rev*. 2018;12:CD013094.
+10. American Academy of Otolaryngology–Head and Neck Surgery Foundation. [Clinical practice guideline: tinnitus (update)](https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/cpg-tinnitus-update/). *Otolaryngol Head Neck Surg*. 2026.
 
 *Fuentes revisadas en diciembre de 2026.*

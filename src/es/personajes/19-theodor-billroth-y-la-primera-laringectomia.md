@@ -83,6 +83,6 @@ El [cáncer de laringe](../../enfermedades/cancer-de-laringe/) sigue ligado sobr
 1. Gussenbauer C. Ueber die erste durch Th. Billroth am Menschen ausgeführte Kehlkopf-Exstirpation und die Anwendung eines künstlichen Kehlkopfes. *Archiv für klinische Chirurgie*. 1874;17:343-356.
 2. Absolon KB. *The Surgeon's Surgeon: Theodor Billroth, 1829-1894*. Lawrence (Kansas): Coronado Press; 1979-1987 (4 vols.).
 3. Stell PM. The first laryngectomy. *J Laryngol Otol*. 1975;89(4):353-358.
-4. Weir NF. Theodore Billroth: the first laryngectomy for cancer. *J Laryngol Otol*. 1973;87(12):1161-1169.
+4. Weir NF. Theodore Billroth: the first laryngectomy for cancer. *J Laryngol Otol*. 1973;87(12):1161-1169. [doi:10.1017/S0022215100078130](https://doi.org/10.1017/S0022215100078130).
 5. Weir N. *Otorhinolaryngology: An Illustrated History*. Londres: Butterworths; 1990.
 6. Encyclopaedia Britannica. [Theodor Billroth](https://www.britannica.com/biography/Theodor-Billroth).

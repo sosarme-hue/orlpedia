@@ -47,7 +47,7 @@ There is almost always some damage to the hearing pathway, even if mild. When th
 | **[Sound therapy](../../audiologia/terapia-sonora-y-tratamiento-de-los-acufenos/)** (sound generators, background sound, TRT) | Reduces the contrast between silence and tinnitus | Useful as support; moderate to low evidence as a stand-alone treatment |
 | **Cochlear implant** | In profound deafness, often reduces tinnitus | Frequent benefit in candidates; see [cochlear implants in adults](../../audiologia/implante-coclear-en-adultos/) |
 | **[Bimodal neuromodulation](../../novedades/neuromodulacion-bimodal-para-los-acufenos/)** (sound plus tongue stimulation) | Aims to "retrain" the auditory pathway | TENT-A1 (2020) and TENT-A2 (2022) trials showed improvement in many participants, without a placebo arm; cleared by the FDA in 2023; independent controlled trials are still needed |
-| **Medicines and supplements** (ginkgo, zinc, melatonin, vitamins, anti-epileptics) | — | **Not recommended** for tinnitus: no proven benefit (AAO-HNS 2014; NICE 2020) |
+| **Medicines and supplements** (ginkgo, zinc, melatonin, vitamins, anti-epileptics) | — | **Not recommended** for tinnitus: no proven benefit (AAO-HNS 2014 and its 2026 update; NICE 2020) |
 | **Transcranial magnetic stimulation** | — | Experimental; not recommended routinely |
 
 Treating the anxiety, depression and insomnia that may come with tinnitus does matter, and may include medicines for those problems, not for the tinnitus itself.
@@ -89,5 +89,6 @@ The GP asks about onset, which ear, whether it is pulsatile, noise exposure and 
 7. Conlon B, et al. Bimodal neuromodulation combining sound and tongue stimulation reduces tinnitus symptoms in a large randomized clinical study. *Sci Transl Med*. 2020;12:eabb2830.
 8. Conlon B, et al. Different bimodal neuromodulation settings reduce tinnitus symptoms in a large randomized trial. *Sci Rep*. 2022;12:10845.
 9. Sereda M, et al. Sound therapy (using amplification devices and/or sound generators) for tinnitus. *Cochrane Database Syst Rev*. 2018;12:CD013094.
+10. American Academy of Otolaryngology–Head and Neck Surgery Foundation. [Clinical practice guideline: tinnitus (update)](https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/cpg-tinnitus-update/). *Otolaryngol Head Neck Surg*. 2026.
 
 *Sources reviewed in December 2026.*

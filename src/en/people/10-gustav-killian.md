@@ -29,7 +29,7 @@ In **1911** he was called to the Berlin chair, succeeding Bernhard Fränkel, and
 
 ### March 1897
 
-In the spring of **1897** an adult man came to the Freiburg clinic who, while eating, had **inhaled a piece of pork bone**; he had a cough, breathing difficulty and blood in his sputum. After anaesthetising the airway with topical **cocaine**, Killian passed a **rigid tube** of the kind used for oesophagoscopy through the mouth and the glottis, lit by an external light source, advanced it down the trachea into the **right main bronchus**, found the bone and removed it with forceps. The patient recovered.
+In the spring of **1897** a 63-year-old farmer came to the Freiburg clinic who, while eating, had **inhaled a piece of pork bone**; he had a cough, breathing difficulty and blood in his sputum. After anaesthetising the airway with topical **cocaine**, Killian passed a **rigid tube** of the kind used for oesophagoscopy through the mouth and the glottis, lit by an external light source, advanced it down the trachea into the **right main bronchus**, found the bone and removed it with forceps. The patient recovered.
 
 He published it in **1898** in the *Münchener Medizinische Wochenschrift* under the title *Über directe Bronchoscopie*. Until then, a bronchial foreign body meant a tracheotomy, an extremely risky thoracotomy or, very often, pneumonia, abscess and death.
 
@@ -80,7 +80,7 @@ Rigid bronchoscopy remains the technique of choice for removing an airway foreig
 
 1. Killian G. Über directe Bronchoscopie. *Münchener Medizinische Wochenschrift*. 1898;45:844-847.
 2. Zöllner F. Gustav Killian, father of bronchoscopy. *Arch Otolaryngol*. 1965;82:656-659.
-3. Kollofrath O. Entfernung eines Knochenstücks aus dem rechten Bronchus auf natürlichem Wege und unter Anwendung der directen Laryngoscopie. *Münchener Medizinische Wochenschrift*. 1897;44:1038-1039.
+3. Kollofrath O. Entfernung eines Knochenstücks aus dem rechten Bronchus auf natürlichem Wege und unter Anwendung der directen Laryngoscopie. *Münchener Medizinische Wochenschrift*. 1897;44(38):1038-1039.
 4. Becker HD. Gustav Killian: a biographical sketch. *J Bronchol*. 1995;2:77-83.
 5. Panchabhai TS, Mehta AC. Historical perspectives of bronchoscopy: connecting the dots. *Ann Am Thorac Soc*. 2015;12(5):631-641.
 6. Jackson C. *Bronchoscopy and Esophagoscopy: A Manual of Peroral Endoscopy and Laryngeal Surgery*. Philadelphia: WB Saunders; 1922.

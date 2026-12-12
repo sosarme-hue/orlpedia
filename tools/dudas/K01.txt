@@ -52,4 +52,7 @@ Nota general: el cupo de búsquedas web de la sesión estaba agotado; solo se pu
 - Bárány Society «fundada en Uppsala» (1960 según la memoria, año omitido).
 - Von Brevern 2015, Strupp 2022 (J Vestib Res 32(5):389-406) y Bhattacharyya 2017: de memoria.
 
-REVISIÓN 12-12-2026 (agente verificador): sin verificar. El cupo compartido de WebSearch ya estaba agotado en la primera búsqueda y PubMed (pubmed.ncbi.nlm.nih.gov y eutils) no está permitido en la red de la sesión. No se ha corregido nada; todo lo anterior sigue pendiente.
+
+REVISIÓN 12-12-2026 (segunda pasada, agente verificador K01-K04; PubMed/PMC/Crossref no accesibles desde la sesión, solo WebSearch y Wikipedia):
+Comprobado y corregido: Schilder 2015 (Clin Otolaryngol 40(5):407-411, DOI 10.1111/coa.12475 añadido); Yale 2005 (Clin Med Res 3:35-38); Baloh 2001 (Arch Neurol 58(7):1151-1156); Bárány 1906 (Monatsschr Ohrenheilkd 40:193-297, páginas añadidas).
+Sigue pendiente todo lo demás de la lista anterior (datos biográficos de memoria, NICE IPG665, Ménière 1861, Hallpike-Cairns, Mackinlay, Politzer 1894, Bárány 1921, Strupp 2022, etc.).

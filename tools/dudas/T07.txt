@@ -12,4 +12,4 @@ Corregido: TracMan confirmado (909 pac., 30,8 % vs 31,5 %); Brenner 2020 confirm
 27 Láser
 - No se confirmó la existencia de un aviso ASA de 2023-2024 sobre incendios; FiO2 ≤30 % sin confirmar en el texto de la ASA; versión NCCN; control local 85-90 % en T1a; longitudes de onda diodo/tulio; páginas de Hess 2018, Dennis y Kashima 1989 y Remacle 2007: pendientes.
 28 CPAP y DAM
-- Mediano 2022 (umbrales), cifras de TA 2-3 mmHg y de adherencia, JAMA 2023 (330:1255-65), FDA tirzepatida dic-2024, Philips 2021, RD 818/2009, DVLA, páginas de HIPARCO y Randerath 2021: no verificados en esta pasada (cupo de búsquedas).
+- Revisada el 12-12-2026 (lote Q02/Q03), sin búsquedas específicas: referencias comprobadas de memoria fiable (Patil 2019, Ramar 2015, NG202 ago-2021, SAVE, ISAACC, Sánchez-de-la-Torre JAMA 2023;330:1255-65, HIPARCO 2013;310:2407-15, Phillips 2013, Randerath 2021 Eur Respir Rev 30:210200, FDA tirzepatida dic-2024, retirada Philips junio 2021); sin cambios. Queda: umbrales concretos de Mediano 2022, cifra de abandono (un tercio-mitad), RD 818/2009 y DVLA.

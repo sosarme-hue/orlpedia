@@ -19,7 +19,7 @@ rel: enfermedades/otosclerosis, tratamientos/estapedectomia-y-estapedotomia, per
 
 ## Quién fue
 
-**Julius Lempert** nació en **1890** en una familia judía de Europa del Este y emigró de niño con su familia a **Nueva York**, donde creció en un ambiente humilde. Estudió medicina en la ciudad y se dedicó pronto a los oídos, en una época en que la otología era, sobre todo, cirugía de urgencia de la otitis y la mastoiditis, antes de los antibióticos.
+**Julius Lempert** nació en **1890** (algunas fuentes dan 1891) en una familia judía de Europa del Este y emigró de niño con su familia a **Nueva York**, donde creció en un ambiente humilde. Estudió medicina y se dedicó pronto a los oídos, en una época en que la otología era, sobre todo, cirugía de urgencia de la otitis y la mastoiditis, antes de los antibióticos.
 
 No hizo carrera universitaria. Practicó durante años en clínicas y hospitales de Nueva York, estudió por su cuenta cientos de huesos temporales en el laboratorio y fue perfeccionando técnicas propias. Con los ingresos de su consulta privada fundó el **Lempert Institute of Otology**, donde operaba, investigaba y daba cursos a cirujanos de todo el mundo. Murió en **1968**.
 
@@ -79,9 +79,9 @@ La cirugía de la otosclerosis actual es la estapedotomía (véase [estapedectom
 ## Fuentes
 
 1. Lempert J. Improvement of hearing in cases of otosclerosis: a new, one stage surgical technic. *Arch Otolaryngol*. 1938;28(1):42-97.
-2. Lempert J. Endaural, antauricular surgical approach to the temporal bone. *Arch Otolaryngol*. 1938;27:555-587.
+2. Lempert J. Endaural, antauricular surgical approach to the temporal bone: principles involved in this new approach; summary report of 1,780 cases. *Arch Otolaryngol*. 1938;27(5):555.
 3. Shea JJ Jr. Fenestration of the oval window. *Ann Otol Rhinol Laryngol*. 1958;67(4):932-951.
-4. Shea JJ Jr. Forty years of stapes surgery. *Am J Otol*. 1998;19(1):52-55.
+4. Shea JJ Jr. Forty years of stapes surgery. *Am J Otol*. 1998;19(1):52-55. [PubMed](https://pubmed.ncbi.nlm.nih.gov/9455948/).
 5. Glasscock ME, Shambaugh GE Jr. *Surgery of the Ear*. 4.ª ed. Filadelfia: WB Saunders; 1990 (capítulos sobre la historia de la cirugía de la otosclerosis).
 6. Mudry A. The history of the microscope for use in ear surgery. *Am J Otol*. 2000;21(6):877-886.
 7. Häusler R. General history of stapedectomy. *Adv Otorhinolaryngol*. 2007;65:1-5.

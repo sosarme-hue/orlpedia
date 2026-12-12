@@ -19,7 +19,7 @@ rel: historia/historia-del-implante-coclear, audiologia/implante-coclear-en-adul
 
 ## Who they are
 
-**Erwin Hochmair** trained as an electrical engineer and physicist at the **Vienna University of Technology**, where he was working in microelectronics in the early 1970s. **Ingeborg Desoyer**, born in Vienna in 1953, studied electrical engineering at the same university and joined his group as a student. They married, and the cochlear implant became their joint project: she earned a doctorate in engineering with work on electrical stimulation of the ear and was one of the first women in Austria to hold a doctorate in that discipline.
+**Erwin Hochmair** trained as an electrical engineer and physicist at the **Vienna University of Technology**, where he was working in microelectronics in the early 1970s. **Ingeborg Desoyer**, born in Vienna in 1953, studied electrical engineering at the same university and joined his group as a student. They married, and the cochlear implant became their joint project: she earned her doctorate in 1975 with a thesis on chronic multichannel stimulation of the auditory nerve and is regarded as the first woman in Austria to obtain a doctorate in electrical engineering.
 
 Their approach was an engineer's: miniaturise, integrate and make the device safe inside the body for decades.
 
@@ -41,7 +41,7 @@ In the early 1980s the Vienna group described a user who, with a **wearable proc
 | 1977 | First microelectronic multichannel implant (Vienna, surgeon Kurt Burian) |
 | Early 1980s | Speech understanding without lip-reading with a wearable processor |
 | 1986 | Erwin Hochmair becomes professor at the University of Innsbruck; the group moves to the Tyrol |
-| Around 1990 | MED-EL founded in Innsbruck |
+| 1989 | MED-EL founded in Innsbruck |
 | Mid-1990s | Implant with fast, high-rate per-channel processing |
 | 2013 | Lasker~DeBakey Award for Ingeborg Hochmair (with Clark and Blake Wilson) |
 | 2015 | National Academy of Engineering Russ Prize (with Clark, Wilson and Michael Merzenich) |
@@ -78,7 +78,7 @@ The idea they championed, **covering the whole cochlea and respecting its struct
 ## Sources
 
 1. Hochmair-Desoyer IJ, Hochmair ES, Burian K, Fischer RE. Four years of experience with cochlear prostheses. *Med Prog Technol*. 1981;8(3):107-119.
-2. Hochmair I. The importance of being flexible. *Nat Med*. 2013;19(10):1240-1244.
+2. Hochmair I. The importance of being flexible. *Nat Med*. 2013;19(10):1240-1244. [doi:10.1038/nm.3341](https://doi.org/10.1038/nm.3341).
 3. Lasker Foundation. 2013 Lasker~DeBakey Clinical Medical Research Award: modern cochlear implant (Graeme M. Clark, Ingeborg Hochmair, Blake S. Wilson).
 4. Wilson BS, Finley CC, Lawson DT, et al. Better speech recognition with cochlear implants. *Nature*. 1991;352(6332):236-238.
 5. Wilson BS, Dorman MF. Cochlear implants: a remarkable past and a brilliant future. *Hear Res*. 2008;242(1-2):3-21.

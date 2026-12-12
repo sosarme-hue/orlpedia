@@ -99,13 +99,13 @@ Topical or oral antifungals, routine antibiotics in chronic rhinosinusitis, anti
 
 | Criterion | EPOS 2020 threshold |
 |---|---|
-| Type 2 inflammation | Tissue eosinophils ≥ 10 per high-power field, or blood eosinophils ≥ 250/µL, or total IgE ≥ 100 IU/mL |
+| Type 2 inflammation | Tissue eosinophils ≥ 10 per high-power field, or blood eosinophils ≥ 250/µL (≥ 150/µL since the 2023 update), or total IgE ≥ 100 IU/mL |
 | Need for systemic steroids | ≥ 2 courses a year or prolonged use (> 3 months), or contraindication |
 | Markedly impaired quality of life | SNOT-22 ≥ 40 |
 | Significant loss of smell | Anosmic on smell testing |
 | Co-existing asthma | Requiring regular inhaled steroids |
 
-After **previous surgery**, **3 criteria** are enough; without previous surgery, only in exceptional cases and with 4 criteria. The 2023 EPOS/EUFOREA update revises these thresholds and specifies how to assess **response at 6 and 12 months** across five domains: polyp size, need for systemic steroids, quality of life, sense of smell and impact of comorbidities; if there is no response, a change of strategy is advised. In Europe, **dupilumab**, **omalizumab** and **mepolizumab** are approved for this indication. More in [biologics for chronic rhinosinusitis with nasal polyps](../../farmacos/biologicos-en-la-rinosinusitis-cronica-con-polipos/).
+After **previous surgery**, **3 criteria** are enough; without previous surgery, only in exceptional cases and with 4 criteria. The 2023 EPOS/EUFOREA update **lowers the blood eosinophil threshold from 250 to 150/µL** and simplifies the assessment of response: it is evaluated at **6 months** and then yearly, and graded in three levels according to polyp size, quality of life and sense of smell (alongside the need for systemic steroids); if there is no response, a change of strategy or stopping the biologic is advised. In Europe, **dupilumab**, **omalizumab** and **mepolizumab** are approved for this indication, and since late 2025 also **tezepelumab** (WAYPOINT trial). More in [biologics for chronic rhinosinusitis with nasal polyps](../../farmacos/biologicos-en-la-rinosinusitis-cronica-con-polipos/).
 
 ## When to refer from primary care
 

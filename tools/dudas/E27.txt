@@ -1,3 +1,8 @@
+ACTUALIZACIÓN 12-12-2026 (2.º turno de verificación, fichas a medias; 28 búsquedas)
+105: Golub 2006: confirmado el 20 % de disfonía en residentes ≥65 años de un complejo de vida independiente; retirado el «117» (no confirmado) y corregido «que vivían en su domicilio». Roy 2007 (29 % y 47 %): título y revista confirmados, cifras no confirmadas (siguen de memoria). Resto de 105 sin cambios.
+108: Lechien 2024 confirmado: Laryngoscope 2024;134(4):1614-24, doi 10.1002/lary.31134 (añadido). Resto de 108 (Karkos, Hoffman, Devaney, Ylitalo, Piazza 2021, recidiva) sin recontrastar.
+
+--- Estado anterior ---
 Lote E27 — revisión científica (12/12/2026), PARCIAL: el cupo de búsquedas web (200 por turno, compartido) se agotó durante la revisión de la ficha 107; la 108 no se pudo comprobar.
 
 Corregido: 106 — PRGN-2012/Papzimeos: aprobación completa de la FDA en agosto de 2025 confirmada (nota de prensa de la FDA con URL); respuesta completa exacta 18/35 (51 %) en adultos con ≥3 cirugías/año; referencia del ensayo completada (Norberg SM, Valdez J, Napier S, et al. Lancet Respir Med 2025, doi:10.1016/S2213-2600(24)00368-0); situación en la UE precisada (designación huérfana EMA 2024, sin autorización). 107 — Isenberg 2008 confirmado (3,7 %, 10,1 %, 18,1 %; n.º y DOI); el «18-30 %» de alto grado se desglosa por fuente (Isenberg 18 %, Weller 30 %).

@@ -38,7 +38,7 @@ El resultado típico es la **insuficiencia glótica**: al cerrar, las cuerdas de
 
 ## Cuánto afecta
 
-- En una muestra de 117 personas mayores que vivían en su domicilio en Estados Unidos, el **20 %** refería disfonía (Golub y colaboradores, *J Am Geriatr Soc*, 2006). En otra encuesta a mayores de 65 años, la prevalencia de trastornos de la voz fue del **29 %** en el momento del estudio y del **47 %** a lo largo de la vida (Roy y colaboradores, *Laryngoscope*, 2007).
+- Entre los residentes de 65 años o más de un complejo de vida independiente de Estados Unidos, el **20 %** refería disfonía (Golub y colaboradores, *J Am Geriatr Soc*, 2006). En otra encuesta a mayores de 65 años, la prevalencia de trastornos de la voz fue del **29 %** en el momento del estudio y del **47 %** a lo largo de la vida (Roy y colaboradores, *Laryngoscope*, 2007).
 - En las consultas de voz, la atrofia o el arqueamiento de las cuerdas aparecen como hallazgo principal en una proporción importante de los mayores de 65 años, aunque **muchos tienen a la vez otra lesión** (reflujo, parálisis, lesiones benignas, enfermedad neurológica). En residencias de mayores la cifra es más alta.
 - La población envejece: en **España**, el 20,4 % de la población tenía 65 años o más en 2024 (INE, Estadística Continua de Población) y esa proporción crecerá en las próximas décadas, de modo que la presbifonía será cada vez más frecuente en atención primaria.
 - La disfonía en mayores no es un problema menor: se asocia a **aislamiento social, peor calidad de vida y síntomas depresivos**, sobre todo cuando coincide con una pérdida de audición del interlocutor o de la propia persona.

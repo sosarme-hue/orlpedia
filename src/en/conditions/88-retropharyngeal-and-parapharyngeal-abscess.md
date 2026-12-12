@@ -38,7 +38,7 @@ The spaces communicate: a parapharyngeal infection can pass into the retropharyn
 ## How common it is
 
 - Deep neck infections as a whole have been uncommon since the antibiotic era, but remain a regular emergency in hospital ENT departments.
-- In **children**, retropharyngeal abscess occurs mainly between **2 and 5 years**, with a male predominance in several series. In the United States, the analysis of the national paediatric inpatient database by Novis and colleagues (*International Journal of Pediatric Otorhinolaryngology*, 2014) showed that the incidence of retropharyngeal abscess **rose considerably** between 2000 and 2009, while that of peritonsillar abscess stayed stable.
+- In **children**, retropharyngeal abscess occurs mainly between **2 and 5 years**, with a male predominance in several series. In the United States, the analysis of the national paediatric inpatient database by Novis and colleagues (*International Journal of Pediatric Otorhinolaryngology*, 2014) showed that the incidence of retropharyngeal abscess **doubled** between 2000 and 2009 (from 0.10 to 0.22 cases per 10,000 children), while peritonsillar and parapharyngeal abscess did not change significantly; over the same period the proportion of retropharyngeal abscesses treated surgically fell (from 48% to 38%).
 - In **adults**, large European series (for example Boscolo-Rizzo and colleagues, 365 cases, *European Archives of Oto-Rhino-Laryngology*, 2012) identify **dental** and pharyngeal origins as the commonest and **diabetes** as the main risk factor for complications.
 - Neither **Spain** nor the **UK** has published national registers of these infections.
 
@@ -148,6 +148,8 @@ Treatment is always **in hospital** and rests on three priorities: **airway, ant
 | **Accessible, well-defined collection in selected adults** | Ultrasound- or CT-guided needle aspiration |
 | **Mediastinitis** | Cervical and thoracic drainage (thoracic surgery) |
 
+In adults, a 2023 systematic review (Sheikh and colleagues) found few methodologically robust studies of these infections: CT was the most used imaging test and surgical drainage the most common treatment.
+
 ### 4. Treating the cause
 
 - **Extraction or treatment of the offending tooth**.
@@ -222,5 +224,6 @@ With early diagnosis and proper treatment, the **great majority** of children an
 9. Klug TE, Greve T, Hentze M. Complications of peritonsillar abscess. *Ann Clin Microbiol Antimicrob*. 2020;19:32.
 10. StatPearls. Retropharyngeal abscess; Parapharyngeal abscess. Treasure Island (FL): StatPearls Publishing; continuously updated (accessed 2026).
 11. National Institute for Health and Care Excellence. [Sore throat (acute): antimicrobial prescribing (NG84)](https://www.nice.org.uk/guidance/ng84). 2018.
+12. Sheikh Z, Yu B, Heywood E, Quraishi N, Quraishi S. The assessment and management of deep neck space infections in adults: a systematic review and qualitative evidence synthesis. *Clin Otolaryngol*. 2023;48(4):540. doi:10.1111/coa.14064
 
 *Sources reviewed in December 2026.*

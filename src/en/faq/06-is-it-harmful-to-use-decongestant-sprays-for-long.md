@@ -39,7 +39,7 @@ There is no exact threshold valid for everyone. Rebound has been described from 
 | Flying or diving with a blocked nose | Yes, one dose before descent or the dive, if there is no contraindication |
 | Persistent allergic rhinitis | Not as maintenance treatment; the treatment of choice is an intranasal steroid |
 | Obstruction from a deviated septum or large turbinates | No: it only masks an anatomical problem |
-| Children under 6 | Only on medical advice and with a paediatric formulation; many are contraindicated under 2-6 years according to the label |
+| Children under 6 | Only on medical advice and with a paediatric formulation; Spanish summaries of product characteristics for oxymetazoline advise against its use under 6 years and ask for reassessment if there is no improvement after 3 days |
 | Pregnancy, poorly controlled high blood pressure, angle-closure glaucoma, MAOI treatment | Ask first; they are often advised against |
 
 ## Not to be confused with other sprays
@@ -97,7 +97,7 @@ A systematic review (Zucker and colleagues, 2019) concludes that the key step is
 5. Ramey JT, Bailen E, Lockey RF. Rhinitis medicamentosa. *J Investig Allergol Clin Immunol*. 2006;16(3):148-55.
 6. Vaidyanathan S, Williamson P, Clearie K, et al. Fluticasone reverses oxymetazoline-induced tachyphylaxis of response and rebound congestion. *Am J Respir Crit Care Med*. 2010;182(1):19-24.
 7. Mortuaire G, de Gabory L, François M, et al. Rebound congestion and rhinitis medicamentosa: nasal decongestants in clinical practice. Critical review of the literature by a medical panel. *Eur Ann Otorhinolaryngol Head Neck Dis*. 2013;130(3):137-44.
-8. European Medicines Agency. [Pseudoephedrine-containing medicines: PRAC recommends measures to minimise risk of serious side effects (PRES and RCVS)](https://www.ema.europa.eu/). December 2023; endorsed by the CMDh in 2024.
+8. European Medicines Agency. [EMA confirms measures to minimise the risk of serious side effects with medicines containing pseudoephedrine](https://www.ema.europa.eu/en/news/ema-confirms-measures-minimise-risk-serious-side-effects-medicines-containing-pseudoephedrine). 25 January 2024 (CHMP endorsement of the PRAC recommendation).
 9. U.S. Food and Drug Administration. [FDA proposes ending use of oral phenylephrine as OTC monograph nasal decongestant active ingredient](https://www.fda.gov/). November 2024.
 10. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: summaries of product characteristics for oxymetazoline and xylometazoline](https://cima.aemps.es/). Accessed December 2026.
 

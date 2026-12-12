@@ -115,7 +115,7 @@ Se pregunta por ronquido, pausas, sueño, conducta, rendimiento escolar, aliment
 
 En el niño **sin síntomas**, o con ronquido leve sin apnea ni repercusión, lo indicado es **vigilar**: las amígdalas tienden a reducirse con la edad. El ensayo **CHAT** (Marcus y colaboradores, *N Engl J Med*, 2013), con 464 niños de 5 a 9 años con apnea no grave, comparó la adenoamigdalectomía precoz con la espera vigilada durante siete meses: la cirugía no mejoró la atención ni la función ejecutiva, pero sí la conducta, la calidad de vida y los síntomas, y normalizó la polisomnografía en el **79 %** frente al **46 %** del grupo de espera. Es decir, casi la mitad de los niños con apnea leve-moderada mejoraron sin operarse.
 
-El ensayo **PATS** (Redline y colaboradores, *JAMA*, 2023), con 459 niños de 3 a 12 años con **ronquido y apnea leve** (índice de apnea-hipopnea inferior a 3), tampoco encontró diferencias a los 12 meses en la función ejecutiva ni la atención, pero la cirugía mejoró los síntomas, la somnolencia, la calidad de vida y la presión arterial, y menos niños progresaron a apnea moderada. La decisión en estos casos es compartida y depende de cuánto afecten los síntomas al niño y a la familia.
+El ensayo **PATS** (Redline y colaboradores, *JAMA*, 2023), con 459 niños de 3 a 12 años con **ronquido y apnea leve** (índice de apnea-hipopnea inferior a 3), tampoco encontró diferencias a los 12 meses en la función ejecutiva ni la atención, pero la cirugía mejoró los síntomas, la somnolencia, la calidad de vida y la presión arterial; el 2,7 % de los operados tuvo una complicación grave. La decisión en estos casos es compartida y depende de cuánto afecten los síntomas al niño y a la familia.
 
 ### Tratamiento médico
 

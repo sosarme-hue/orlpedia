@@ -1,38 +1,10 @@
-Lote O04 - datos no verificados del todo (revisar antes de publicar)
-Nota: el cupo compartido de búsquedas web estaba agotado al empezar el lote; no se pudo hacer ninguna búsqueda. Todo lo siguiente procede de memoria o de las fuentes ya citadas en otras fichas de Orlpedia.
+Lote O04 - revisión de verificación 12-12-2026 (búsquedas compartidas con O06 y Q01; cochranelibrary.com, PubMed y europepmc no accesibles desde la sesión).
 
-13 Higiene del oído / Ear care
-- Prevalencias de tapón (10 % niños, 5 % adultos, >50 % residencias): según guía AAO-HNS 2017, citadas de memoria.
-- Ameen et al., J Pediatr 2017: ">260.000 niños 1990-2010, unas 34 al día" y tipos de lesión más frecuentes, de memoria.
-- Seely et al., Laryngoscope 1996;106:1226-9: páginas y detalle de la encuesta (quemaduras, oclusión, perforaciones) de memoria.
-- Advertencias de la FDA sobre velas de oído: no se comprobó fecha ni documento concreto.
-- Situación en el Reino Unido (consultas del NHS que dejan de extraer cerumen; RNID lo señala como problema de equidad): redacción genérica, sin documento concreto verificado.
-- Guía AAO-HNS de tubos 2022: páginas S1-S55 de memoria.
-- Comisión Lancet 2024: ~7 % atribuible a hipoacusia, de memoria.
-- No se pudo comprobar si NICE NG98 o la guía AAO-HNS de cerumen han tenido actualización posterior a 2018/2017.
+Corregido: 14 → AEMA citada como «Environmental noise in Europe — 2025» (EEA Report 05/2025) y cifra matizada (más de 1 de cada 5 expuestos a ruido del transporte; ~92 millones por encima de 55 dB Lden por tráfico rodado); H.870 citada como estándar OMS-UIT 2019 + Recomendación UIT-T H.870 (03/2022) en 14 y 15; 16 → GINA 2026, NICE NG12 (actualizada en mayo de 2025) y criterio NG12 de ronquera persistente inexplicada en ≥45 años (se quitó «más de 3 semanas en fumador»). ES y EN.
+Comprobado sin cambios: Munro et al. BJGP 2023;73(727):90-2; Ameen 2017 (263.338 niños, ~34/día; cuerpo extraño ~30 %, perforación ~25 %); HSE L108 3.ª ed. 2021.
 
-14 Ruido y salud auditiva / Noise and hearing health
-- Nelson et al. 2005: 16 % de la hipoacusia discapacitante atribuible a ruido laboral, de memoria.
-- AEMA/EEA: "más de una de cada cinco personas expuestas a ≥55 dB Lden de tráfico rodado": cifra de informes 2020/2025 sin comprobar la edición vigente (citado como "edición vigente").
-- OMS Environmental Noise Guidelines 2018: 53 dB Lden / 45 dB Lnight para tráfico rodado, de memoria.
-- Selander et al., Environ Health Perspect 2016;124:855-60: autores y páginas de memoria.
-- HSE L108 3.ª ed. 2021: año de la edición no comprobado.
-- Tabla de niveles: niveles de las fuentes orientativos; tiempos calculados (80 dB(A)/40 h, intercambio 3 dB).
-- EN: mención a Industrial Injuries Disablement Benefit (enfermedad prescrita por ruido en ciertas ocupaciones en el Reino Unido) y Environmental Noise Regulations en Inglaterra: no verificado al detalle.
-
-15 Escucha segura / Safe listening
-- Dillard 2022: 24 % (auriculares) y 48 % (locales); 0,67-1,35 mil millones, de memoria.
-- Lema del Día Mundial de la Audición 2022 ("To hear for life, listen with care") e inicio de Make Listening Safe en 2015: de memoria.
-- Norma EN 50332 (aviso a 85 dB(A), nivel por defecto) y decisión de la Comisión de 2009 tras el informe SCENIHR 2008: de memoria; actualmente integrada en EN IEC 62368-1, no comprobado.
-- Niveles de móviles al 50-60 % (70-80 dB(A)) y de gimnasios, armas, etc.: orientativos.
-- Estándar OMS 2022 de lugares de ocio: las seis recomendaciones resumidas de memoria.
-
-16 Cuidado de la voz / Looking after your voice
-- Roy 2004 (57,7 % frente a 28,8 % de prevalencia a lo largo de la vida) y Roy 2005 (~30 % de por vida, 6-7 % en un momento dado), de memoria.
-- Revisión Cochrane Ruotsalainen 2007 (CD006372): autores completos y conclusiones resumidas de memoria; no se comprobó si hay actualización.
-- Titze 2006 (J Speech Lang Hear Res 49:448-59) sobre tracto vocal semiocluido: páginas de memoria.
-- GINA: se cita la edición 2025 como vigente sin comprobar si existe la de 2026.
-- NICE NG12: criterio de ronquera persistente inexplicada en ≥45 años para vía rápida de cáncer de laringe, de memoria; fecha de la última actualización no comprobada.
-- Falta una segunda fuente clínica de 2023-2026 específica de higiene vocal (solo Lechien 2023 y GINA 2025).
-
-Revisión 12-12-2026 (agente de verificación): no se pudo comprobar nada. El cupo compartido de búsquedas web del turno ya estaba agotado en la primera búsqueda, y PubMed/eutils/Crossref no son accesibles desde esta sesión (red no permitida). Sin correcciones en este pase; todo lo anterior sigue pendiente.
+Queda sin comprobar con fuente primaria (datos coherentes con lo conocido, no se cambiaron):
+13: prevalencias de tapón de la guía AAO-HNS 2017; Seely 1996 (páginas/detalles); fecha de avisos de la FDA sobre velas; situación NHS/RNID; páginas de la guía de tubos 2022; si NG98 o la guía de cerumen tienen actualización.
+14: Nelson 2005 (16 %); OMS 2018 53/45 dB; Selander 2016 (autores/páginas); mención EN a IIDB y Environmental Noise Regulations.
+15: lema Día Mundial de la Audición 2022; EN 50332/EN IEC 62368-1 y decisión de 2009; recomendaciones del estándar OMS 2022 de locales; niveles orientativos de dispositivos.
+16: Roy 2004/2005 (cifras); Ruotsalainen 2007 (posible actualización); Titze 2006 (páginas).

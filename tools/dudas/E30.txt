@@ -1,3 +1,9 @@
+ACTUALIZACIÓN 12-12-2026 (2.º turno de verificación, fichas a medias; 28 búsquedas)
+117: añadido metaanálisis de 2024 (Mills JF et al., Int J Pediatr Otorhinolaryngol 2024;178:111896; 100 estudios, 18.317 pacientes, resolución completa ~74 %) como fuente 2023-2026. Siguen sin comprobar Preciado 2012 (>90 %), lesiones sincrónicas y resto.
+119: incidencia 1/10.000-20.000 confirmada (Leboulanger y Garabédian 2011, DOI añadido); el «hasta un 20 % con atresia de esófago» no se confirmó y se sustituyó por «otras malformaciones en el 16-68 %» de la misma fuente. Sigue sin fuente 2023-2026; Rahbar 2006, Johnston 2014, Yeung 2017 y Monnier 2011 sin recontrastar.
+120: NG233 reformulada según lo localizado (resumen secundario de GPnotebook, no la web de NICE, inaccesible): drenajes en el cierre del paladar solo tras valoración otológica y audiológica; drenajes como alternativa a los audífonos con pérdida persistente. Retirada la mención no verificada al equipo de fisuras. Resto de 120 sin cambios.
+
+--- Estado anterior ---
 Lote E30 — revisión de verificación del 12-12-2026 (búsquedas web limitadas por cupo compartido; PubMed, Crossref y Cochrane Library no accesibles desde la sesión).
 
 Corregido: 118 la revisión Cochrane de 2023 sobre corticoides en el crup es de Aregbesola A, Tam CM, Kothari A, Le ML, Ragheb M, Klassen TP (no de Gates), con 45 ensayos y 5888 niños y certeza baja; texto rehecho y añadida la versión de 2018 (Gates et al.) para reconsultas y estancia; Brewster 2022 comprobado (Pediatrics 149(6):e2022056492); 120 NICE NG233 (agosto de 2023, sustituye a CG60) comprobada en su existencia y año.

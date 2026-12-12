@@ -72,7 +72,7 @@ The guideline stresses two points for primary care: BPPV is **diagnosed on the c
 | Anterior canal | Yacovino or others | Limited data; exclude a central cause first |
 | Refractory or frequently recurring cases | Repeat manoeuvres, repositioning chairs, vestibular rehabilitation; posterior canal occlusion surgery in exceptional cases | Specialist assessment |
 
-**Recurrence** is common: about half of patients have another episode in the following years. It is associated with older age, female sex, osteoporosis, head injury and prolonged bed rest. A Korean trial (Jeong and colleagues, *Neurology*, 2020) found fewer recurrences with vitamin D and calcium supplements in people with low vitamin D levels; guidelines have not yet adopted this as a general recommendation.
+**Recurrence** is common: a substantial proportion of patients (up to half in some series with long follow-up) have another episode in the following years. It is associated with older age, female sex, osteoporosis, head injury and prolonged bed rest. A Korean trial (Jeong and colleagues, *Neurology*, 2020) found fewer recurrences with vitamin D and calcium supplements in people with low vitamin D levels; guidelines have not yet adopted this as a general recommendation.
 
 ## What GRACE-3 says about BPPV in the emergency department
 
@@ -110,8 +110,8 @@ In the UK, GPs can perform the Dix-Hallpike and Epley manoeuvres themselves, and
 
 1. von Brevern M, Bertholon P, Brandt T, et al. Benign paroxysmal positional vertigo: diagnostic criteria. Consensus document of the Committee for the Classification of Vestibular Disorders of the Bárány Society. *J Vestib Res*. 2015;25(3-4):105-17.
 2. Bhattacharyya N, Gubbels SP, Schwartz SR, et al. Clinical Practice Guideline: Benign Paroxysmal Positional Vertigo (Update). *Otolaryngol Head Neck Surg*. 2017;156(3_suppl):S1-S47.
-3. Pérez-Vázquez P, Franco-Gutiérrez V, Soto-Varela A, et al. Practice guidelines for the diagnosis and management of benign paroxysmal positional vertigo. Otoneurology Committee of the Spanish Otorhinolaryngology and Head and Neck Surgery Consensus Document. *Acta Otorrinolaringol Esp*. 2018;69(6):345-66.
-4. Edlow JA, Carpenter C, Akhter M, et al. Guidelines for reasonable and appropriate care in the emergency department 3 (GRACE-3): acute dizziness and vertigo in the emergency department. *Acad Emerg Med*. 2023;30(5):442-86.
+3. Pérez-Vázquez P, Franco-Gutiérrez V, Soto-Varela A, et al. Practice guidelines for the diagnosis and management of benign paroxysmal positional vertigo. Otoneurology Committee of the Spanish Otorhinolaryngology and Head and Neck Surgery Consensus Document. *Acta Otorrinolaringol Esp*. 2018;69(6):345-66. doi:10.1016/j.otorri.2017.05.001.
+4. Edlow JA, Carpenter C, Akhter M, et al. Guidelines for reasonable and appropriate care in the emergency department 3 (GRACE-3): acute dizziness and vertigo in the emergency department. *Acad Emerg Med*. 2023;30(5):442-86. doi:10.1111/acem.14728.
 5. Bisdorff AR, Staab JP, Newman-Toker DE. Overview of the International Classification of Vestibular Disorders. *Neurol Clin*. 2015;33(3):541-50.
 6. Hilton MP, Pinder DK. The Epley (canalith repositioning) manoeuvre for benign paroxysmal positional vertigo. *Cochrane Database Syst Rev*. 2014;(12):CD003162.
 7. Epley JM. The canalith repositioning procedure: for treatment of benign paroxysmal positional vertigo. *Otolaryngol Head Neck Surg*. 1992;107(3):399-404.

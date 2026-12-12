@@ -1,34 +1,8 @@
-Dudas del lote H02 (12-12-2026). Nota: no se pudo hacer ninguna búsqueda web (cupo de búsquedas agotado); todo se redactó con conocimiento previo y se suavizó lo dudoso.
+Revisión 12-12-2026 (3.er turno, agente de verificación): 28 búsquedas web. PubMed, eutils, Crossref y Europe PMC siguen bloqueados en la red de la sesión, así que todo se ha comprobado con WebSearch.
+Corregido: ficha 04, Mills 2011 páginas 24-44 (no 24-45); Levitt 1987 (J Rehabil Res Dev) no se pudo confirmar y se sustituyó por Levitt H, Trends Amplif 2007;11(1):7-24 (revisión histórica de los audífonos digitales). Ficha 06: Rosen, N Y State J Med 1953;53(22):2650-2653, y la movilización del estribo pasa a 1952 (publicada en 1953); Shea 1998, Am J Otol 19(1):52-55.
+Comprobado sin cambios: NIDCD ~736.900 implantes registrados a diciembre de 2019 (sigue siendo la cifra publicada); House 1976 Ann Otol 85 Suppl 27 (páginas 1-93 en una sola fuente); Mudry 2000 Am J Otol 21(6):877-886; Nylén 1921 y Holmgren 1922 (binocular); Perkins 1980 Laryngoscope 90:228-240; Weber 2017 Sci Robot 2(4):eaal4916.
 
-04 Historia de los audífonos
-- Atribución a Kircher de las descripciones de trompetillas del siglo XVII (redactado como «entre otros»).
-- Fecha exacta del trono acústico de Rein para Juan VI de Portugal (puesto «hacia 1819»).
-- Anécdota de la reina Alejandra probando el Acousticon en 1902 (redactada como «se cuenta»).
-- Renuncia de Bell Labs a cobrar derechos del transistor en audífonos (redactada como discutida).
-- Año del primer audífono con procesado digital comercial (1987, Nicolet Phoenix; no se nombra la marca) y lanzamiento de los primeros digitales de oreja en 1996 (no se nombran marcas).
-- Edad límite y condiciones actuales de la financiación pública de audífonos en España (cartera ortoprotésica): redactado de forma genérica («población infantil y juvenil»); conviene confirmar la edad vigente.
-- Autorización FDA de la función de audífono en auriculares de consumo (septiembre de 2024): sin marca.
-- Cita Mills 2011 (IEEE Annals) y Levitt 1987 (J Rehabil Res Dev): datos bibliográficos de memoria, confirmar páginas.
-- Modelo Medresco del NHS en 1948.
-
-05 Historia del implante coclear
-- Cifra NIDCD de ~736.900 implantes registrados a finales de 2019 (confirmar que sigue siendo la cifra publicada o si hay una más reciente).
-- Fecha y año de fundación de la empresa de los Hochmair (redactado «finales de los ochenta»).
-- Presentación en 1980 del procesador portátil de Viena con comprensión sin lectura labial.
-- Rod Saunders ensordecido «en un accidente» (sin detallar).
-- Retiradas de modelos en 2010-2011 (sin marcas).
-- Postura de la NAD de EE. UU. revisada en 2000.
-- FDA: edad mínima 12 meses (2000), 9 meses (2020), sordera unilateral (2019).
-- Fecha del primer implante coclear en España: no se incluye por no poder verificarla.
-- Páginas de House 1976 (Ann Otol suppl 27) y Hochmair 2006 (Trends Amplif), de memoria.
-
-06 Historia de la cirugía del oído y el microscopio
-- Fechas de Jean-Louis Petit (siglo XVIII, sin año concreto) y de Kessel/Miot (hacia 1876-1890).
-- Fechas de la mastoidectomía radical (Küster, von Bergmann, Zaufal, 1889-1890).
-- Atribución del OPMI 1 a Hans Littmann con aportaciones de Wullstein (1953).
-- Holmgren como «jefe» de Nylén y uso del binocular en 1922.
-- Rosen 1953 y Shea 1998: se citan sin páginas por no poder verificarlas; Nylén 1954 (Acta Otolaryngol Suppl 116) sin páginas.
-- Mudry 2000 (Am J Otol 21:877-886) y Perkins 1980 (Laryngoscope 90:228-240): páginas de memoria.
-- Robot de Berna 2017 (Weber et al., Sci Robot): confirmar volumen y número de artículo.
-
-[Revisión 12-12-2026] Verificación NO realizada: el cupo compartido de búsquedas web del turno estaba agotado desde la primera búsqueda y PubMed/NCBI no es accesible desde la sesión. Corregido: nada. Todo lo anterior sigue pendiente.
+Queda sin comprobar:
+- 04: Kircher; trono acústico de Juan VI (h. 1819); reina Alejandra y el Acousticon (1902); Bell Labs y los derechos del transistor; 1987 y 1996 (digitales); edad de la financiación pública de audífonos en España; FDA 2024 (auriculares); Medresco 1948.
+- 05: fundación de la empresa de los Hochmair; procesador de Viena 1980; Rod Saunders; retiradas 2010-2011; NAD 2000; edades FDA (12 m 2000, 9 m 2020, unilateral 2019); Hochmair 2006 páginas (201-219, sin cotejar); primer implante en España.
+- 06: Petit, Kessel/Miot; mastoidectomía radical (Küster, von Bergmann, Zaufal); OPMI 1 en 1953 (el resumen de Mudry 2000 dice 1951 y otras fuentes 1953; se mantiene 1953); Nylén 1954 sin páginas.

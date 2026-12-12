@@ -82,7 +82,7 @@ Audiology is the study of hearing and balance and their rehabilitation. In pract
 
 The **hearing aid professional** selects and programmes the [hearing aid](../../audiologia/audifonos-tipos-y-adaptacion/), teaches how to use it and reviews it. **They do not diagnose**: with one-sided or sudden hearing loss, pain, discharge, vertigo or wax, they should send the person to a doctor. In the United States, [over-the-counter hearing aids](../../audiologia/audifonos-sin-receta/) have been available since 2022 for mild to moderate hearing loss in adults; Europe has no equivalent category.
 
-In Spain, the National Health System **funds cochlear implants**, and the orthoprosthetic benefit includes **hearing aids for children and young people** with permanent bilateral hearing loss meeting set criteria; public funding of hearing aids for adults is limited and depends on regional schemes. In the UK, the NHS provides hearing aids free of charge at any age.
+In Spain, the National Health System **funds cochlear implants**, and the orthoprosthetic benefit includes **hearing aids from birth to age 26** for permanent bilateral hearing loss not amenable to other treatment, with a loss greater than 40 dB in the better ear (Order SCB/480/2019, which gradually raised the previous limit of 16); public funding of hearing aids for adults is limited and depends on regional schemes. In the UK, the NHS provides hearing aids free of charge at any age.
 
 **Important**: treating hearing loss matters beyond hearing better. The **Lancet Commission** on dementia (2024) lists hearing loss among the leading modifiable risk factors, and the **ACHIEVE** trial (Lancet, 2023) suggested that hearing intervention may slow cognitive decline in older adults at higher risk (see [hearing and cognitive decline](../../audiologia/audicion-y-deterioro-cognitivo/)).
 
@@ -145,5 +145,6 @@ It is teamwork: **the ENT surgeon examines the larynx** (with flexible nasendosc
 14. Kattah JC, Talkad AV, Wang DZ, et al. HINTS to diagnose stroke in the acute vestibular syndrome. *Stroke*. 2009;40(11):3504-3510.
 15. Hall CD, Herdman SJ, Whitney SL, et al. Vestibular rehabilitation for peripheral vestibular hypofunction: an updated clinical practice guideline from the Academy of Neurologic Physical Therapy of the American Physical Therapy Association. *Journal of Neurologic Physical Therapy*. 2022;46(2):118-177.
 16. Sociedad Española de Otorrinolaringología y Cirugía de Cabeza y Cuello (SEORL-CCC). [Official website and consensus documents](https://seorl.net/).
+17. [Orden SCB/480/2019, de 26 de abril, por la que se modifican los anexos I, III y VI del Real Decreto 1030/2006](https://www.boe.es/buscar/doc.php?id=BOE-A-2019-6277). *Boletín Oficial del Estado*. 2019.
 
 *Sources reviewed in December 2026.*

@@ -72,7 +72,7 @@ La guía insiste en dos ideas para atención primaria: el VPPB se **diagnostica 
 | Canal anterior | Yacovino u otras | Datos escasos; descartar antes causa central |
 | Casos rebeldes o muy recurrentes | Repetir maniobras, sillones de reposicionamiento, rehabilitación vestibular; cirugía de oclusión del canal posterior en casos excepcionales | Valoración especializada |
 
-Las **recurrencias** son frecuentes: aproximadamente la mitad de los pacientes tiene otro episodio en los años siguientes. Se asocian a edad avanzada, sexo femenino, osteoporosis, traumatismo craneal y reposo prolongado en cama. Un ensayo coreano (Jeong y colaboradores, *Neurology*, 2020) observó menos recurrencias con suplementos de vitamina D y calcio en personas con niveles bajos de vitamina D; las guías aún no lo han incorporado como recomendación general.
+Las **recurrencias** son frecuentes: una proporción importante de los pacientes (hasta la mitad en algunas series con seguimiento largo) tiene otro episodio en los años siguientes. Se asocian a edad avanzada, sexo femenino, osteoporosis, traumatismo craneal y reposo prolongado en cama. Un ensayo coreano (Jeong y colaboradores, *Neurology*, 2020) observó menos recurrencias con suplementos de vitamina D y calcio en personas con niveles bajos de vitamina D; las guías aún no lo han incorporado como recomendación general.
 
 ## Qué dice GRACE-3 sobre el VPPB en urgencias
 
@@ -108,8 +108,8 @@ La guía GRACE-3 (2023) propone clasificar al paciente mareado según el **patr�
 
 1. von Brevern M, Bertholon P, Brandt T, et al. Benign paroxysmal positional vertigo: diagnostic criteria. Consensus document of the Committee for the Classification of Vestibular Disorders of the Bárány Society. *J Vestib Res*. 2015;25(3-4):105-17.
 2. Bhattacharyya N, Gubbels SP, Schwartz SR, et al. Clinical Practice Guideline: Benign Paroxysmal Positional Vertigo (Update). *Otolaryngol Head Neck Surg*. 2017;156(3_suppl):S1-S47.
-3. Pérez-Vázquez P, Franco-Gutiérrez V, Soto-Varela A, et al. Guía de práctica clínica para el diagnóstico y tratamiento del vértigo posicional paroxístico benigno. Documento de consenso de la Comisión de Otoneurología de la SEORL-CCC. *Acta Otorrinolaringol Esp*. 2018;69(6):345-66.
-4. Edlow JA, Carpenter C, Akhter M, et al. Guidelines for reasonable and appropriate care in the emergency department 3 (GRACE-3): acute dizziness and vertigo in the emergency department. *Acad Emerg Med*. 2023;30(5):442-86.
+3. Pérez-Vázquez P, Franco-Gutiérrez V, Soto-Varela A, et al. Guía de práctica clínica para el diagnóstico y tratamiento del vértigo posicional paroxístico benigno. Documento de consenso de la Comisión de Otoneurología de la SEORL-CCC. *Acta Otorrinolaringol Esp*. 2018;69(6):345-66. doi:10.1016/j.otorri.2017.05.001.
+4. Edlow JA, Carpenter C, Akhter M, et al. Guidelines for reasonable and appropriate care in the emergency department 3 (GRACE-3): acute dizziness and vertigo in the emergency department. *Acad Emerg Med*. 2023;30(5):442-86. doi:10.1111/acem.14728.
 5. Bisdorff AR, Staab JP, Newman-Toker DE. Overview of the International Classification of Vestibular Disorders. *Neurol Clin*. 2015;33(3):541-50.
 6. Hilton MP, Pinder DK. The Epley (canalith repositioning) manoeuvre for benign paroxysmal positional vertigo. *Cochrane Database Syst Rev*. 2014;(12):CD003162.
 7. Epley JM. The canalith repositioning procedure: for treatment of benign paroxysmal positional vertigo. *Otolaryngol Head Neck Surg*. 1992;107(3):399-404.

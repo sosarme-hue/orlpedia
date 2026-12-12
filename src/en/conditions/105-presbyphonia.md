@@ -38,7 +38,7 @@ The typical result is **glottic insufficiency**: on closure, the folds leave a s
 
 ## How common it is
 
-- In a sample of 117 older people living at home in the United States, **20%** reported dysphonia (Golub and colleagues, *J Am Geriatr Soc*, 2006). In another survey of people over 65, the prevalence of voice disorders was **29%** at the time of the study and **47%** over their lifetime (Roy and colleagues, *Laryngoscope*, 2007).
+- Among residents aged 65 or over of an independent living facility in the United States, **20%** reported dysphonia (Golub and colleagues, *J Am Geriatr Soc*, 2006). In another survey of people over 65, the prevalence of voice disorders was **29%** at the time of the study and **47%** over their lifetime (Roy and colleagues, *Laryngoscope*, 2007).
 - In voice clinics, vocal fold atrophy or bowing is the main finding in a sizeable share of people over 65, although **many also have another problem** (reflux, paralysis, benign lesions, neurological disease). Figures are higher in care homes.
 - Populations are ageing: in **Spain**, 20.4% of the population was 65 or over in 2024 (INE), and in the **UK** around one in five people is 65 or over (ONS, 2021 Census). Presbyphonia will be seen ever more often in primary care.
 - Dysphonia in older people is not trivial: it is associated with **social isolation, poorer quality of life and depressive symptoms**, especially when combined with hearing loss in the listener or the speaker.

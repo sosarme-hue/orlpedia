@@ -85,5 +85,5 @@ Bell always regarded himself, above all, as a **teacher of the deaf**. Today chi
 5. World Health Organization. [World report on hearing](https://www.who.int/publications/i/item/9789240020481). Geneva: WHO; 2021.
 6. Real Decreto 286/2006, de 10 de marzo, sobre la protección de la salud y la seguridad de los trabajadores contra los riesgos relacionados con la exposición al ruido. [BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2006-4414).
 7. Health and Safety Executive. [The Control of Noise at Work Regulations 2005](https://www.legislation.gov.uk/uksi/2005/1643).
-8. Greenwald BH, Van Cleve JV. "A deaf variety of the human race": historical memory, Alexander Graham Bell, and eugenics. *J Gilded Age Prog Era*. 2015;14(1):28-48.
+8. Greenwald BH, Van Cleve JV. "A deaf variety of the human race": historical memory, Alexander Graham Bell, and eugenics. *J Gilded Age Prog Era*. 2015;14(1).
 9. Mills M. Hearing aids and the history of electronics miniaturization. *IEEE Ann Hist Comput*. 2011;33(2):24-45.

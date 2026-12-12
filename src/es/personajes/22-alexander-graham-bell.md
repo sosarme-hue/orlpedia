@@ -84,5 +84,5 @@ Bell se consideró siempre, ante todo, **profesor de sordos**. Hoy la sordera in
 4. Library of Congress. [Alexander Graham Bell Family Papers](https://www.loc.gov/collections/alexander-graham-bell-papers/).
 5. Organización Mundial de la Salud. [Informe mundial sobre la audición](https://www.who.int/publications/i/item/9789240020481). Ginebra: OMS; 2021.
 6. Real Decreto 286/2006, de 10 de marzo, sobre la protección de la salud y la seguridad de los trabajadores contra los riesgos relacionados con la exposición al ruido. [BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2006-4414).
-7. Greenwald BH, Van Cleve JV. «A deaf variety of the human race»: historical memory, Alexander Graham Bell, and eugenics. *J Gilded Age Prog Era*. 2015;14(1):28-48.
+7. Greenwald BH, Van Cleve JV. «A deaf variety of the human race»: historical memory, Alexander Graham Bell, and eugenics. *J Gilded Age Prog Era*. 2015;14(1).
 8. Mills M. Hearing aids and the history of electronics miniaturization. *IEEE Ann Hist Comput*. 2011;33(2):24-45.

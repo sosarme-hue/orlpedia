@@ -1,33 +1,9 @@
-Lote Q02 — datos no verificados (12-12-2026)
-Nota general: el cupo compartido de búsquedas web estaba agotado al empezar este lote; no se pudo hacer ninguna búsqueda. Todo se redactó con conocimiento previo y con las fuentes ya citadas en fichas hermanas del repositorio. Conviene confirmar lo siguiente.
+Lote Q02 — revisión científica del 12-12-2026 (WebSearch; PubMed y Europe PMC no accesibles).
+CORREGIDO: 06 referencia EMA sustituida por la nota oficial «EMA confirms measures… pseudoephedrine» (CHMP, 25-01-2024, con URL), en lugar de «PRAC dic-2023 / CMDh 2024»; fila de niños: las fichas técnicas españolas de oximetazolina no la recomiendan en menores de 6 años y piden reevaluar a los 3 días (antes «2-6 años»). 10 criterios NICE TA566 corregidos (>80 dB HL en ≥2 frecuencias de 500-4.000 Hz en ambos oídos; palabras de Arthur Boothroyd a 70 dBA <50 %, no «frases»); Orden SCB/480/2019 confirmada (audífonos hasta los 26 años; BOE-A-2019-6277, 27-04-2019, con URL). 09 criterio NICE NG12 (≥45 años, ronquera persistente inexplicada) confirmado; sin cambios en 2025 localizados (última actualización citada por fuentes secundarias: 2023).
+Comprobado de memoria fiable (referencias bibliográficas estándar, sin búsqueda): ICAR-AR 2023, Zucker 2019, Graf 2005, Ramey 2006, Vaidyanathan 2010, Mortuaire 2013, FDA fenilefrina (nov. 2024), Tunkel 2020 (60 %/6 %), Seikaly 2021, NoPAC 2021, Al-Samkari 2024, Faughnan 2020, Neuhauser 2005 (7,4 %/4,9 %), Kattah 2009, GRACE-3, Roy 2005 (29,9 %), Lechien 2023 y 2024, ACHIEVE (−48 % ARIC), Lancet 2024 (7 %), OMS 2021 (83 %).
 
-06 ¿Es malo usar mucho tiempo spray descongestionante?
-- Límite de días en las fichas técnicas españolas (CIMA) de oximetazolina y xilometazolina: se escribió «pocos días» / «3-7 días» sin dar la cifra exacta de cada ficha.
-- Edades de contraindicación pediátrica («menores de 2-6 años según la ficha»): se dejó genérico.
-- Fecha exacta de la recomendación del PRAC/EMA sobre pseudoefedrina (dic. 2023) y de la confirmación del CMDh (2024).
-- Fuentes de 2023-2026: ICAR-AR 2023, EMA 2023-2024, FDA 2024. No se citó la actualización 2025 de la guía de sinusitis del adulto de la AAO-HNS ni la revisión ARIA-EAACI 2024-2025 por no poder confirmar la referencia completa.
-
-07 ¿Qué hago si me sangra la nariz?
-- «Alrededor del 60 % tendrá una epistaxis en la vida y un 6 % necesitará atención médica»: cifra tal como la recoge la guía AAO-HNS 2020 (de memoria).
-- «5-10 % de origen posterior»: cifra aproximada de la literatura, sin fuente única citada.
-- Tiempo de compresión: se dio 10-15 min (NHS/NICE CKS); la guía AAO-HNS habla de al menos 5 min. Umbral de 20 min para urgencias tomado de la GUIA de Orlpedia.
-- Única fuente de 2023-2026 confirmada: Al-Samkari, NEJM 2024 (pomalidomida en THH). No se encontró una segunda reciente verificable.
-
-08 ¿El vértigo es lo mismo que el mareo?
-- Neuhauser 2005: prevalencia de vértigo vestibular en la vida de ~7 % (7,4 %) y anual ~5 % (4,9 %); de memoria.
-- Kattah 2009: HINTS más sensible que la RM precoz con difusión (100 % frente a ~88 % en ese estudio); no se dieron cifras en el texto.
-- Fuentes de 2023-2026: solo GRACE-3 (2023). Las de la Bárány Society son de 2022 o anteriores.
-
-09 ¿Cuándo preocuparse por una ronquera?
-- Criterio de NICE NG12 (vía rápida a partir de los 45 años por ronquera persistente sin explicación; radiografía de tórax en fumadores con ronquera): según la versión de 2015; no se pudo comprobar si la actualización de 2025 lo cambió.
-- Umbral de 3 semanas en fumadores tomado de la GUIA de Orlpedia (no aparece así en AAO-HNS, que dice 4 semanas como máximo).
-- Roy 2005: prevalencia de trastornos de la voz a lo largo de la vida ~30 % («casi un tercio»).
-
-10 ¿Los audífonos funcionan para todos?
-- Criterios de NICE TA566 (80 dB HL en ≥2 frecuencias de 500-4.000 Hz; frases BKB ≤50 %): de memoria.
-- «Alrededor del 83 % de quienes se beneficiarían no lo usan» (OMS 2021): de memoria.
-- Financiación pública en España para menores de 26 años (Orden SCB/480/2019): tomado de fichas hermanas, sin comprobar el texto del BOE.
-- ACHIEVE: reducción del 48 % en el subgrupo ARIC («casi la mitad»).
-- Comisión Lancet 2024: ~7 % de casos de demencia atribuibles a la hipoacusia.
-
-Revisión del 12-12-2026: no realizada; el cupo compartido de búsquedas web (200 por turno) ya estaba agotado al empezar y PubMed no es accesible desde la sesión. Sin correcciones; todo lo anterior sigue pendiente.
+QUEDA SIN COMPROBAR:
+06 - Límite exacto de días en las fichas de xilometazolina; edad de contraindicación de la xilometazolina.
+07 - «5-10 % de origen posterior» (cifra aproximada sin fuente única); solo una fuente de 2023-2026 (Al-Samkari 2024).
+08 - Solo una fuente de 2023-2026 (GRACE-3).
+09 - Umbral de 3 semanas en fumadores (criterio práctico de la GUIA, no de AAO-HNS ni NICE).

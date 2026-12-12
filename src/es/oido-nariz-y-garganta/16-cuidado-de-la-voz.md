@@ -102,7 +102,7 @@ El médico de familia pregunta por el inicio y la duración, el uso profesional 
 |---|---|
 | Ronquera con **estridor o dificultad para respirar** | **Urgente: 112 o urgencias hospitalarias** |
 | Pérdida brusca de voz con dolor tras un esfuerzo (posible hemorragia de cuerda) | ORL preferente; reposo vocal mientras tanto |
-| Ronquera de **más de 3 semanas en fumador o mayor de 45 años**, o con disfagia, otalgia unilateral, bulto cervical o tos con sangre | **Vía rápida de sospecha de cáncer** (NICE NG12) |
+| Ronquera **persistente e inexplicada en personas de 45 años o más**, o ronquera con disfagia, otalgia unilateral, bulto cervical o tos con sangre | **Vía rápida de sospecha de cáncer** (NICE NG12) |
 | Ronquera de más de 4 semanas sin causa clara | ORL para [nasofibrolaringoscopia](../../pruebas/nasofibrolaringoscopia/) |
 | Ronquera tras cirugía de tiroides, cuello o tórax | ORL preferente (posible parálisis de cuerda) |
 | Profesional de la voz con problemas recurrentes | Unidad de voz (ORL y logopedia); [videolaringoestroboscopia](../../pruebas/videolaringoestroboscopia/) |
@@ -137,8 +137,8 @@ El médico de familia pregunta por el inicio y la duración, el uso profesional 
 6. Ruotsalainen JH, et al. Interventions for preventing voice disorders in adults. *Cochrane Database Syst Rev*. 2007;(4):CD006372.
 7. Titze IR, Lemke J, Montequin D. Populations in the U.S. workforce who rely on voice as a primary tool of trade: a preliminary report. *J Voice*. 1997;11(3):254-9.
 8. Titze IR. Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. *J Speech Lang Hear Res*. 2006;49(2):448-59.
-9. Global Initiative for Asthma. [Global strategy for asthma management and prevention](https://ginasthma.org/reports/). Edición vigente (2025).
-10. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). Última actualización vigente.
+9. Global Initiative for Asthma. [Global strategy for asthma management and prevention](https://ginasthma.org/reports/). Edición 2026.
+10. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). 2015; última actualización, mayo de 2025.
 11. España. Real Decreto 1299/2006, de 10 de noviembre, por el que se aprueba el cuadro de enfermedades profesionales en el sistema de la Seguridad Social. BOE; 2006.
 
 *Fuentes revisadas en diciembre de 2026.*

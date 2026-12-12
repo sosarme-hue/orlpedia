@@ -85,7 +85,7 @@ El problema es mundial: lo recoge el [Informe mundial sobre la audición de la O
 
 ## Fuentes
 
-1. World Health Organization, International Telecommunication Union. [Safe listening devices and systems: a WHO-ITU standard (H.870)](https://www.who.int/publications/i/item/9789241515276). 2019; revisión 2022.
+1. World Health Organization, International Telecommunication Union. [Safe listening devices and systems: a WHO-ITU standard (H.870)](https://www.who.int/publications/i/item/9789241515276). 2019. Recomendación [UIT-T H.870 (03/2022)](https://www.itu.int/rec/T-REC-H.870-202203-I/en).
 2. World Health Organization. [WHO global standard for safe listening venues and events](https://www.who.int/publications/i/item/9789240043114). 2022.
 3. Dillard LK, et al. Prevalence and global estimates of unsafe listening practices in adolescents and young adults: a systematic review and meta-analysis. *BMJ Glob Health*. 2022;7:e010501.
 4. World Health Organization. [World report on hearing](https://www.who.int/publications/i/item/9789240020481). 2021.

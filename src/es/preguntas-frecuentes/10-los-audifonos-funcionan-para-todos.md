@@ -30,7 +30,7 @@ La revisión Cochrane de Ferguson y colaboradores (2017), con adultos con hipoac
 | [Neuropatía auditiva](../../enfermedades/neuropatia-auditiva/) | Beneficio variable e impredecible | Implante coclear en casos seleccionados |
 | Tapón de cerumen u otitis | No hace falta audífono | Tratar la causa ([tapón de cerumen](../../enfermedades/tapon-de-cerumen/)) |
 
-En el Reino Unido, NICE (TA566, 2019) considera candidatos a implante coclear a los adultos con umbrales de **80 dB HL o peores** en al menos dos de las frecuencias de 500 a 4.000 Hz y una comprensión de frases con audífono **del 50 % o menos**. En España, los criterios los establecen los equipos de implantes de la red pública.
+En el Reino Unido, NICE (TA566, 2019) considera candidatos a implante coclear a los adultos con umbrales **peores de 80 dB HL** en al menos dos de las frecuencias de 500 a 4.000 Hz en ambos oídos y una comprensión de palabras con audífono **inferior al 50 %** (prueba de palabras de Arthur Boothroyd presentadas a 70 dBA). En España, los criterios los establecen los equipos de implantes de la red pública.
 
 ## De qué depende el éxito
 
@@ -86,7 +86,7 @@ En España, el Sistema Nacional de Salud financia los audífonos para **menores 
 6. Livingston G, Huntley J, Liu KY, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. *Lancet*. 2024;404:572-628.
 7. Yeo BSY, Song HJJMD, Toh EMS, et al. Association of hearing aids and cochlear implants with cognitive decline and dementia: a systematic review and meta-analysis. *JAMA Neurol*. 2023;80:134-41.
 8. Food and Drug Administration. Medical devices; ear, nose, and throat devices; establishing over-the-counter hearing aids. Final rule. *Federal Register*. 2022;87:50698-762.
-9. Orden SCB/480/2019, de 26 de abril, por la que se modifican los anexos I, III y VI del Real Decreto 1030/2006 (cartera común de servicios del SNS). *BOE*. 2019.
+9. Orden SCB/480/2019, de 26 de abril, por la que se modifican los anexos I, III y VI del Real Decreto 1030/2006 (cartera común de servicios del SNS). *BOE*, 27 de abril de 2019 ([BOE-A-2019-6277](https://www.boe.es/boe/dias/2019/04/27/pdfs/BOE-A-2019-6277.pdf)).
 10. Dillon H. *Hearing aids*. 2.ª ed. Sídney: Boomerang Press; 2012.
 
 *Fuentes revisadas en diciembre de 2026.*

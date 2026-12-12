@@ -11,8 +11,8 @@ rel: urgencias/vertigo-agudo-cuando-es-un-ictus, pruebas/protocolo-hints, enferm
 **En resumen**
 
 - **Qué es:** Un vértigo o una inestabilidad causados por una lesión o un trastorno del **sistema nervioso central** (tronco del encéfalo, cerebelo y sus vías), y no del oído interno ni del nervio vestibular. Sus causas más importantes son el **ictus de la circulación posterior** y la **migraña vestibular**; otras son la esclerosis múltiple, los tumores de la fosa posterior y las enfermedades degenerativas del cerebelo.
-- **Cuánto afecta:** El mareo motiva alrededor del 3-4 % de las visitas a urgencias. En conjunto, un ictus explica solo una pequeña parte (en torno al 3-5 % según las series), pero la proporción es mucho mayor cuando hay un vértigo continuo con nistagmo y factores de riesgo vascular.
-- **Síntomas o cómo se detecta:** Vértigo o inestabilidad, a menudo con incapacidad para mantenerse de pie o caminar, y a veces con dificultad para hablar o tragar, visión doble, debilidad, entumecimiento o dolor de cabeza o de cuello. **La mitad de los ictus que dan vértigo no tienen otros signos evidentes**, por eso se usa la exploración **HINTS** y la **resonancia magnética**.
+- **Cuánto afecta:** El mareo motiva alrededor del 3-4 % de las visitas a urgencias. En conjunto, un ictus explica solo una pequeña parte (en torno al 3 % en un gran estudio poblacional), pero la proporción es mucho mayor cuando hay un vértigo continuo con nistagmo y factores de riesgo vascular.
+- **Síntomas o cómo se detecta:** Vértigo o inestabilidad, a menudo con incapacidad para mantenerse de pie o caminar, y a veces con dificultad para hablar o tragar, visión doble, debilidad, entumecimiento o dolor de cabeza o de cuello. **Más de la mitad de los ictus que dan vértigo continuo no tienen otros signos evidentes**, por eso se usa la exploración **HINTS** y la **resonancia magnética**.
 - **Tratamiento y seguimiento:** Depende de la causa: código ictus y trombólisis o trombectomía en el infarto agudo, prevención secundaria, tratamiento de la migraña o de la esclerosis múltiple, cirugía en algunos tumores y rehabilitación vestibular para compensar.
 - **Cuándo consultar o ir a urgencias:** Llama al **112** si el vértigo se acompaña de dificultad para hablar, visión doble, debilidad, torpeza, imposibilidad de caminar, dolor de cabeza intenso y brusco o dolor de cuello tras un esfuerzo o un giro brusco, o si es un primer vértigo continuo en una persona con factores de riesgo vascular.
 
@@ -44,8 +44,8 @@ La Bárány Society y los grupos de urgencias proponen clasificar el mareo **por
 ## Cuánto afecta
 
 - El mareo y el vértigo suponen en torno al **3-4 % de las consultas en urgencias** en los estudios de Estados Unidos y Europa, y son un motivo de consulta muy frecuente en atención primaria, sobre todo en personas mayores.
-- En los estudios transversales grandes, el **ictus explica alrededor del 3-5 %** de los mareos atendidos en urgencias, y menos del 1 % cuando no hay ningún síntoma o signo neurológico acompañante. En el **síndrome vestibular agudo**, la proporción de ictus es claramente mayor y varía según la población estudiada.
-- Alrededor de la **mitad** de las personas con un síndrome vestibular agudo de causa vascular **no tienen signos neurológicos focales evidentes**, y los ictus de la circulación posterior son los que con más frecuencia **pasan desapercibidos** en la primera visita.
+- En los estudios poblacionales, el **ictus o el accidente isquémico transitorio explican alrededor del 3 %** de los mareos atendidos en urgencias (3,2 % en el estudio poblacional de Kerber de 2006), y menos del 1 % (0,7 %) cuando no hay ningún síntoma o signo neurológico acompañante. En el **síndrome vestibular agudo**, la proporción de ictus es claramente mayor y varía según la población estudiada.
+- **Más de la mitad** de las personas con un síndrome vestibular agudo de causa vascular **no tienen signos neurológicos focales evidentes**, y los ictus de la circulación posterior son los que con más frecuencia **pasan desapercibidos** en la primera visita.
 - La **migraña vestibular** es la causa central más frecuente de vértigo episódico; afecta a alrededor del 1 % de la población según estudios poblacionales europeos.
 - En España, el ictus es una de las primeras causas de muerte y de discapacidad; todas las comunidades autónomas disponen de **Código Ictus** para trasladar con rapidez a las personas con sospecha.
 
@@ -120,7 +120,7 @@ En el estudio de **Kattah y colaboradores** (*Stroke*, 2009), un HINTS con cualq
 | Impulso cefálico | Alterado | Normal |
 | Desviación oblicua | No | Sí |
 | Audición | Puede alterarse (laberintitis, Ménière) | Hipoacusia brusca: sospechar infarto |
-| Signos neurológicos | No | Frecuentes, pero ausentes en la mitad de los casos |
+| Signos neurológicos | No | Frecuentes, pero ausentes en más de la mitad de los casos |
 | Factores de riesgo vascular | No orientan | Aumentan la sospecha |
 | Dolor de cabeza o de cuello | Raro | Posible (disección, hemorragia) |
 
@@ -167,7 +167,7 @@ El pronóstico depende de la causa. Tras un **ictus de tronco o cerebelo**, much
 
 ## Mitos y realidades
 
-- **«Si no tiene parálisis ni habla mal, no puede ser un ictus.»** Falso: la mitad de los ictus que causan vértigo no tienen signos neurológicos evidentes.
+- **«Si no tiene parálisis ni habla mal, no puede ser un ictus.»** Falso: más de la mitad de los ictus que causan un síndrome vestibular agudo no tienen signos neurológicos evidentes.
 - **«El vértigo de las personas mayores es de las cervicales.»** Falso: el «vértigo cervical» es un diagnóstico discutido; antes hay que descartar causas vestibulares y vasculares.
 - **«Si la TC es normal, no es un ictus.»** Falso: la TC detecta mal los infartos pequeños de tronco y cerebelo.
 - **«Cuanto más intenso es el vértigo, más grave es la causa.»** Falso: un vértigo periférico puede ser muy intenso y un ictus dar un vértigo moderado con mucha inestabilidad.

@@ -11,7 +11,7 @@ rel: enfermedades/barotrauma-otico, oido-nariz-y-garganta/la-trompa-de-eustaquio
 **In brief**
 
 - **What it is:** The middle ear is an air-filled space closed off by the eardrum that communicates with the outside only through the **Eustachian tube**. When the surrounding pressure changes quickly, as during an **aircraft's descent** or when **going down on a dive**, the tube has to open to equalise. If it fails, pain, a blocked ear and sometimes an injury called **barotrauma** follow.
-- **Why it matters:** It is the most common complaint of air travel and **the most common medical problem in diving**. In studies at Copenhagen airport (Stangerup and colleagues, 1998 and 2004), about one in five adults and a somewhat higher proportion of children had signs of eardrum barotrauma after landing. It is almost always mild and heals on its own, but **inner ear** barotrauma can leave permanent hearing loss or vertigo.
+- **Why it matters:** It is the most common complaint of air travel and **the most common medical problem in diving**. In studies at Copenhagen airport (Stangerup and colleagues, 1998 and 2004), after landing 20% of adults and 40% of children had negative middle ear pressure, and 10% of adults and 22% of children had signs of eardrum barotrauma. It is almost always mild and heals on its own, but **inner ear** barotrauma can leave permanent hearing loss or vertigo.
 - **What guidelines and consensus statements recommend:** Equalise gently and early (swallowing, yawning, a gentle Valsalva or Toynbee manoeuvre), **avoid flying or diving with a heavy cold or an ear infection** when possible, **never dive if you cannot equalise**, wait at least **12-18 hours** between diving and flying (DAN/UHMS consensus, 2002) and do not routinely give decongestants to children.
 - **When to get help:** If pain or blockage lasts more than a few days, if fluid or blood comes out of the ear, or if you hear less. **The same day**: sudden hearing loss, new loud tinnitus or vertigo after a flight or a dive; after diving it may be **decompression illness**, which needs a hyperbaric chamber.
 
@@ -171,7 +171,7 @@ Treatment of mild middle ear barotrauma is simple: pain relief, treating nasal c
 
 1. Livingstone DM, Smith KA, Lange B. Scuba diving and otology: a systematic review with recommendations on diagnosis, treatment and post-operative care. *Diving and Hyperbaric Medicine*. 2017;47(2):97-109.
 2. Lechner M, Sutton L, Fishman JM, et al. Otorhinolaryngology and diving. Part 1: otorhinolaryngological hazards related to compressed gas scuba diving: a review. *JAMA Otolaryngology–Head & Neck Surgery*. 2018;144(3):252-258.
-3. Mallen JR, Roberts DS. SCUBA medicine for otolaryngologists: part I. Diving into SCUBA physiology and injury prevention. *Laryngoscope Investigative Otolaryngology*. 2019;4(6).
+3. Mallen JR, Roberts DS. SCUBA medicine for otolaryngologists: part I. Diving into SCUBA physiology and injury prevention. *Laryngoscope*. 2020;130(1):52-58.
 4. Ryan P, Treble A, Patel N, Jufas N. Prevention of otic barotrauma in aviation: a systematic review. *Otology & Neurotology*. 2018;39(5):539-549.
 5. Stangerup SE, Klokker M, Vesterhauge S, et al. Point prevalence of barotitis and its prevention and treatment with nasal balloon inflation: a prospective, controlled study. *Otology & Neurotology*. 2004;25(2):89-94.
 6. Csortan E, Jones J, Haan M, Brown M. Efficacy of pseudoephedrine for the prevention of barotitis media in commercial airline passengers. *Annals of Emergency Medicine*. 1994;23(6):1324-1327.
@@ -184,5 +184,6 @@ Treatment of mild middle ear barotrauma is simple: pain relief, treating nasal c
 13. Edmonds C, Bennett M, Lippmann J, Mitchell SJ. *Diving and Subaquatic Medicine*. 5th ed. Boca Raton: CRC Press; 2016.
 14. Real Decreto 550/2020, de 2 de junio, por el que se determinan las condiciones de seguridad de las actividades de buceo. *Boletín Oficial del Estado* (Spain). 2020.
 15. Flint PW, Francis HW, Haughey BH, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Elsevier; 2021.
+16. Stangerup SE, Tjernström O, Klokker M, Harcourt J, Stokholm J. Point prevalence of barotitis in children and adults after flight, and effect of autoinflation. *Aviat Space Environ Med*. 1998;69(1):45-9.
 
 *Sources reviewed in December 2026.*

@@ -11,7 +11,7 @@ rel: enfermedades/disfuncion-de-la-trompa-de-eustaquio, enfermedades/trompa-de-e
 **In brief**
 
 - **What it is:** A passage about 3.5 cm long in adults that connects the **middle ear** with the **nasopharynx** (the part of the throat behind the nose). It is closed most of the time and **opens for a fraction of a second** when we swallow, yawn or chew, thanks to the muscles of the palate. In this way it **equalises pressure** on both sides of the eardrum, **drains** secretions from the middle ear and **protects** it from germs and from the sounds of our own throat.
-- **Why it matters:** When it does not open properly, **Eustachian tube dysfunction** appears, with a blocked feeling in the ear, popping and pain with pressure changes; in children it lies behind most middle-ear infections. In a representative sample of US adults, around 4-5% reported compatible symptoms (Shan and colleagues, *JAMA Otolaryngology*, 2019). The opposite problem, a tube that stays open, makes people hear their own voice and breathing "inside the head".
+- **Why it matters:** When it does not open properly, **Eustachian tube dysfunction** appears, with a blocked feeling in the ear, popping and pain with pressure changes; in children it lies behind most middle-ear infections. In a representative sample of US adults, around 4.6% had negative middle-ear pressure on tympanometry consistent with tube dysfunction, without a recent cold (Shan and colleagues, *JAMA Otolaryngology*, 2019; NHANES data). The opposite problem, a tube that stays open, makes people hear their own voice and breathing "inside the head".
 - **What the guidelines recommend:** Diagnose from the symptoms, otoscopy, [tympanometry](../../pruebas/timpanometria-y-reflejo-estapedial/) and examination of the nasopharynx (international consensus by Schilder and colleagues, 2015); treat the causes first (rhinitis, adenoids), use autoinflation, and reserve [balloon dilation](../../tratamientos/dilatacion-con-balon-de-la-trompa-de-eustaquio/) for adults with persistent, well-investigated obstructive dysfunction (AAO-HNS consensus 2019; NICE IPG665; Cochrane review 2025).
 - **When to get help:** If a blocked ear lasts more than a few weeks, if it is one-sided in an adult, or if there is reduced hearing, pain or discharge. **Within hours**: sudden loss of hearing in one ear (it is not a "pressure block" until proven otherwise).
 
@@ -91,13 +91,13 @@ Obstructive dysfunction that persists for months or years can lead to eardrum **
 
 | Option | For whom | What we know |
 |---|---|---|
-| **Watchful waiting** | Dysfunction after a cold; glue ear in children | Most cases settle on their own within weeks; childhood glue ear is watched for about 3 months (NICE CG60; AAO-HNS 2016) |
+| **Watchful waiting** | Dysfunction after a cold; glue ear in children | Most cases settle on their own within weeks; childhood glue ear is watched for about 3 months (NICE NG233; AAO-HNS 2016) |
 | **Treating the nasal cause** | Allergic or chronic rhinitis, sinusitis | [Intranasal steroids](../../farmacos/corticoides-intranasales/) improve rhinitis; their direct benefit on the tube is modest and poorly proven |
 | **Autoinflation** (nasal balloon, gentle Valsalva) | Children over 4 with glue ear; adults | In Williamson's primary care trial (*CMAJ*, 2015), more children normalised their tympanogram with autoinflation than without |
 | **Nasal decongestants** | Only occasionally, for example before landing | Do not use for more than 5-7 days (rebound risk); not effective in childhood glue ear |
 | **[Grommets](../../tratamientos/tubos-de-ventilacion/)** | Persistent glue ear with hearing loss, retraction, recurrent infections | Take over the tube's ventilating role while it matures or the cause resolves |
 | **Adenoidectomy** | Children with large adenoids and recurrent infections, especially if a second set of grommets is needed | Reduces the need for further surgery in selected children |
-| **Balloon dilation of the tube** | Adults with obstructive dysfunction for more than 3 months, not improved by medical treatment | Improves symptoms and tympanometry in many patients; the 2025 Cochrane review (9 trials, 684 participants) rates the evidence as low certainty |
+| **Balloon dilation of the tube** | Adults with obstructive dysfunction for more than 3 months, not improved by medical treatment | Improves symptoms and tympanometry in many patients; the 2025 Cochrane review (9 trials, 684 participants) concludes that the evidence on its effectiveness and safety remains uncertain |
 | **Patulous tube** | Troublesome autophony | Explanation, regaining weight if lost, saline nose drops; in severe cases, techniques to partly close or fill the tube |
 
 **Important**: Eustachian tube dysfunction almost never needs antibiotics, unless it is complicated by an acute otitis media that requires them.
@@ -128,13 +128,13 @@ The GP or paediatrician performs otoscopy, examines the nose and, where availabl
 
 1. Schilder AG, Bhutta MF, Butler CC, et al. Eustachian tube dysfunction: consensus statement on definition, types, clinical presentation and diagnosis. *Clinical Otolaryngology*. 2015;40(5):407-411.
 2. Tucci DL, McCoul ED, Rosenfeld RM, et al. Clinical consensus statement: balloon dilation of the Eustachian tube. *Otolaryngology–Head and Neck Surgery*. 2019;161(1):6-17.
-3. Balloon dilatation of the Eustachian tube for obstructive Eustachian tube dysfunction in adults. *Cochrane Database of Systematic Reviews*. 2025. [PubMed 40008607](https://pubmed.ncbi.nlm.nih.gov/40008607/)
+3. Balloon dilatation of the Eustachian tube for obstructive Eustachian tube dysfunction in adults. *Cochrane Database of Systematic Reviews*. 2025;(2):CD013429. doi:10.1002/14651858.CD013429.pub2. [PubMed 40008607](https://pubmed.ncbi.nlm.nih.gov/40008607/)
 4. National Institute for Health and Care Excellence. *Balloon dilation for chronic Eustachian tube dysfunction* (IPG665). London: NICE; 2019.
-5. Consensus statement on postoperative management after balloon dilation of the Eustachian tube (Delphi study). *Clinical and Experimental Otorhinolaryngology*. 2024.
+5. Kwak MY, Lee HY, Kong SK, et al. Consensus statement: postoperative management after balloon dilation of the Eustachian tube (Delphi study). *Clinical and Experimental Otorhinolaryngology*. 2024;17(4):273-281. doi:10.21053/ceo.2024.00121.
 6. McCoul ED, Anand VK, Christos PJ. Validating the clinical assessment of Eustachian tube dysfunction: the Eustachian Tube Dysfunction Questionnaire (ETDQ-7). *Laryngoscope*. 2012;122(5):1137-1141.
 7. Shan A, Ward BK, Goman AM, et al. Prevalence of Eustachian tube dysfunction in adults in the United States. *JAMA Otolaryngology–Head & Neck Surgery*. 2019;145(10):974-975.
 8. Williamson I, Vennik J, Harnden A, et al. Effect of nasal balloon autoinflation in children with otitis media with effusion in primary care: an open randomized controlled trial. *CMAJ*. 2015;187(13):961-969.
 9. Rosenfeld RM, Shin JJ, Schwartz SR, et al. Clinical practice guideline: otitis media with effusion (update). *Otolaryngology–Head and Neck Surgery*. 2016;154(1 Suppl):S1-S41.
-10. National Institute for Health and Care Excellence. *Otitis media with effusion in under 12s: surgery* (CG60). London: NICE; 2008.
+10. National Institute for Health and Care Excellence. *Otitis media with effusion in under 12s* (NG233; replaces CG60). London: NICE; 2023. [nice.org.uk/guidance/ng233](https://www.nice.org.uk/guidance/ng233)
 11. Bluestone CD, Bluestone MB. *Eustachian Tube: Structure, Function, Role in Otitis Media*. Hamilton: BC Decker; 2005.
 12. Flint PW, Francis HW, Haughey BH, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Elsevier; 2021.

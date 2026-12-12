@@ -38,7 +38,7 @@ Los espacios están comunicados: una infección parafaríngea puede pasar al esp
 ## Cuánto afecta
 
 - Las infecciones profundas del cuello son, en conjunto, poco frecuentes desde la era antibiótica, pero siguen siendo una urgencia habitual en los servicios de ORL de los hospitales.
-- En **niños**, el absceso retrofaríngeo aparece sobre todo entre **los 2 y los 5 años**, con predominio en varones en varias series. En Estados Unidos, el análisis de la base de datos nacional de ingresos pediátricos de Novis y colaboradores (*International Journal of Pediatric Otorhinolaryngology*, 2014) mostró que la incidencia de absceso retrofaríngeo **aumentó de forma notable** entre 2000 y 2009, mientras que la del periamigdalino se mantenía estable.
+- En **niños**, el absceso retrofaríngeo aparece sobre todo entre **los 2 y los 5 años**, con predominio en varones en varias series. En Estados Unidos, el análisis de la base de datos nacional de ingresos pediátricos de Novis y colaboradores (*International Journal of Pediatric Otorhinolaryngology*, 2014) mostró que la incidencia de absceso retrofaríngeo **se duplicó** entre 2000 y 2009 (de 0,10 a 0,22 casos por 10 000 niños), mientras que la del periamigdalino y la del parafaríngeo no cambiaron de forma significativa; en el mismo periodo bajó la proporción de abscesos retrofaríngeos operados (del 48 % al 38 %).
 - En **adultos**, las grandes series europeas (por ejemplo, Boscolo-Rizzo y colaboradores, 365 casos, *European Archives of Oto-Rhino-Laryngology*, 2012) señalan el **origen dental** y faríngeo como los más frecuentes y la **diabetes** como el principal factor de riesgo de complicaciones.
 - En **España** no existen registros nacionales publicados de estas infecciones.
 
@@ -148,6 +148,8 @@ El tratamiento se hace siempre **en el hospital** y se basa en tres prioridades:
 | **Colección accesible y bien delimitada en adultos seleccionados** | Punción-aspiración guiada por ecografía o TC |
 | **Mediastinitis** | Drenaje cervical y torácico (cirugía torácica) |
 
+En adultos, una revisión sistemática de 2023 (Sheikh y colaboradores) constató que hay pocos estudios metodológicamente sólidos sobre estas infecciones: la TC fue la prueba de imagen más utilizada y el drenaje quirúrgico, el tratamiento más frecuente.
+
 ### 4. Tratar la causa
 
 - **Extracción o tratamiento del diente** causante.
@@ -222,5 +224,6 @@ Con un diagnóstico precoz y un tratamiento adecuado, la **gran mayoría** de lo
 9. Klug TE, Greve T, Hentze M. Complications of peritonsillar abscess. *Ann Clin Microbiol Antimicrob*. 2020;19:32.
 10. StatPearls. Retropharyngeal abscess; Parapharyngeal abscess. Treasure Island (FL): StatPearls Publishing; actualización continua (consultado en 2026).
 11. National Institute for Health and Care Excellence. [Sore throat (acute): antimicrobial prescribing (NG84)](https://www.nice.org.uk/guidance/ng84). 2018.
+12. Sheikh Z, Yu B, Heywood E, Quraishi N, Quraishi S. The assessment and management of deep neck space infections in adults: a systematic review and qualitative evidence synthesis. *Clin Otolaryngol*. 2023;48(4):540. doi:10.1111/coa.14064
 
 *Fuentes revisadas en diciembre de 2026.*

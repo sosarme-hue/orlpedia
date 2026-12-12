@@ -32,4 +32,7 @@ Verificados con búsqueda web (diciembre 2026): Position Paper on Olfactory Dysf
 - Inclusión de los nódulos de cuerdas vocales por esfuerzo vocal profesional en el RD 1299/2006: de memoria (grupo 2, agente L).
 - Van den Berg 1958 (J Speech Hear Res 1:227-44) y Jacobson 1997 (Am J Speech Lang Pathol 6:66-70): páginas de memoria.
 
-Revisión del 12-12-2026: no realizada; el cupo compartido de búsquedas web (200 por turno) ya estaba agotado al empezar y PubMed no es accesible desde la sesión. Sin correcciones; todo lo anterior sigue pendiente.
+REVISIÓN CIENTÍFICA 12-12-2026 (7 búsquedas web de este lote; PubMed/PMC no accesibles):
+COMPROBADO: Tan BMJ 2022 (3.699 pacientes, 74 % al mes, 96 % a 6 meses, 5,6 % persistente: coinciden con el resumen/prensa); GLOBOCAN 2022 laringe (189.191 casos, 103.359 muertes: la cifra de la ficha es correcta); NICE NG12 (45 años o más con ronquera persistente o bulto cervical sin causa; última actualización mayo 2025); Roy 2005 (29,9 % vital, 6,6 % actual); Roy 2004 (JSLHR 47(2):281-93; 57,7 % frente a 28,8 %).
+CORREGIDO: 06 hemorragia primaria postamigdalectomía 0,2-2 % (no 2,2 %); SIGN 117 retirada de Fuentes y del texto (SIGN la marca como no vigente); consenso español sustituido por la actualización SEIP-SEUP-AEPap-SEPEAP 2020 (An Pediatr 93(3):206.e1-e8). 07 redacción de NG12 y fecha de actualización (ES y EN).
+SIGUE PENDIENTE: orden de autores de Roy 2005 (algún índice pone a Smith EM primero); Pinto 2014, Roper 2017, Lechner 2022, Machiels 2020, van den Berg 1958, Jacobson 1997, Titze 1997 (paginación); valores fisiológicos y anatómicos de manual de 05-08; García 1854; RD 1299/2006 grupo 2 agente L; proporción de estreptococo A por edad; coautores del Position Paper 2023 tras el primero.

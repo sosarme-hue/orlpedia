@@ -82,7 +82,7 @@ La audiología es el estudio de la audición y el equilibrio y de su rehabilitac
 
 El **audioprotesista** es un profesional sanitario técnico con título de Formación Profesional de grado superior. Hace audiometrías para adaptar, elige y programa el [audífono](../../audiologia/audifonos-tipos-y-adaptacion/), enseña a usarlo y lo revisa. **No diagnostica**: ante una pérdida unilateral, brusca, con dolor, supuración, vértigo o un tapón de cera, debe enviar al médico. En Estados Unidos existen desde 2022 los [audífonos sin receta](../../audiologia/audifonos-sin-receta/) para la pérdida leve a moderada del adulto; en Europa no hay una categoría equivalente.
 
-En España, la cartera común de servicios del Sistema Nacional de Salud **financia el implante coclear** y la prestación ortoprotésica incluye **audífonos para niños y jóvenes** con hipoacusia bilateral permanente que cumpla los criterios establecidos; en los adultos la financiación pública de audífonos es limitada y depende de ayudas autonómicas o de otros sistemas. En el Reino Unido el NHS proporciona audífonos gratuitos a cualquier edad.
+En España, la cartera común de servicios del Sistema Nacional de Salud **financia el implante coclear** y la prestación ortoprotésica incluye **audífonos de 0 a 26 años** para la hipoacusia bilateral permanente no susceptible de otros tratamientos con una pérdida superior a 40 dB en el mejor oído (Orden SCB/480/2019, que amplió de forma gradual el límite anterior de 16 años); en los adultos la financiación pública de audífonos es limitada y depende de ayudas autonómicas o de otros sistemas. En el Reino Unido el NHS proporciona audífonos gratuitos a cualquier edad.
 
 **Importante**: tratar la pérdida auditiva importa más allá de oír mejor. La **Lancet Commission** sobre demencia (2024) considera la hipoacusia uno de los principales factores de riesgo modificables, y el ensayo **ACHIEVE** (Lancet, 2023) sugirió que la intervención auditiva puede frenar el declive cognitivo en mayores con más riesgo (ver [audición y deterioro cognitivo](../../audiologia/audicion-y-deterioro-cognitivo/)).
 
@@ -145,5 +145,6 @@ El trabajo es en equipo: **el ORL mira la laringe** (con nasofibrolaringoscopia 
 14. Kattah JC, Talkad AV, Wang DZ, et al. HINTS to diagnose stroke in the acute vestibular syndrome. *Stroke*. 2009;40(11):3504-3510.
 15. Hall CD, Herdman SJ, Whitney SL, et al. Vestibular rehabilitation for peripheral vestibular hypofunction: an updated clinical practice guideline from the Academy of Neurologic Physical Therapy of the American Physical Therapy Association. *Journal of Neurologic Physical Therapy*. 2022;46(2):118-177.
 16. Sociedad Española de Otorrinolaringología y Cirugía de Cabeza y Cuello (SEORL-CCC). [Web oficial y documentos de consenso](https://seorl.net/).
+17. [Orden SCB/480/2019, de 26 de abril, por la que se modifican los anexos I, III y VI del Real Decreto 1030/2006](https://www.boe.es/buscar/doc.php?id=BOE-A-2019-6277). *Boletín Oficial del Estado*. 2019.
 
 *Fuentes revisadas en diciembre de 2026.*

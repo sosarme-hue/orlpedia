@@ -130,7 +130,7 @@ Most children need only **monitoring** of weight and symptoms and a clear explan
 | Pulmonary hypertension or cor pulmonale |
 | Significant obstructive sleep apnoea attributable to the supraglottis |
 
-**Effectiveness and risks.** In published series and systematic reviews, supraglottoplasty resolves or clearly improves symptoms in the **great majority** of children (success rates above 90% in otherwise healthy children; Preciado and Zalzal, 2012). Results are **poorer in children with neurological disease, syndromes or synchronous lesions**, who more often need a second procedure or, exceptionally, a [tracheostomy](../../tratamientos/traqueotomia-y-cuidados-de-la-traqueostomia/). Complications are uncommon: transient or new aspiration after surgery, scarring (supraglottic stenosis) if too much tissue is removed, bleeding and persistent symptoms. In children with sleep apnoea, a meta-analysis showed improvement in the apnoea-hypopnoea index after supraglottoplasty, although some had residual apnoea (Farhood and colleagues, 2016).
+**Effectiveness and risks.** In published series and systematic reviews, supraglottoplasty resolves or clearly improves symptoms in the **great majority** of children (success rates above 90% in otherwise healthy children; Preciado and Zalzal, 2012). A 2024 meta-analysis of 100 studies and more than 18,000 children (Mills and colleagues) found reported complete resolution of symptoms in about 74% of patients overall (operated on or not). Results are **poorer in children with neurological disease, syndromes or synchronous lesions**, who more often need a second procedure or, exceptionally, a [tracheostomy](../../tratamientos/traqueotomia-y-cuidados-de-la-traqueostomia/). Complications are uncommon: transient or new aspiration after surgery, scarring (supraglottic stenosis) if too much tissue is removed, bleeding and persistent symptoms. In children with sleep apnoea, a meta-analysis showed improvement in the apnoea-hypopnoea index after supraglottoplasty, although some had residual apnoea (Farhood and colleagues, 2016).
 
 ## What happens in primary care and when to refer
 
@@ -187,5 +187,6 @@ Mild and moderate laryngomalacia has an **excellent outlook**: stridor disappear
 9. Moon RY, Carlin RF, Hand I; Task Force on Sudden Infant Death Syndrome. Sleep-related infant deaths: updated 2022 recommendations for reducing infant deaths in the sleep environment. *Pediatrics*. 2022;150:e2022057990.
 10. Flint PW, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Philadelphia: Elsevier; 2021 (chapters on congenital laryngeal anomalies).
 11. Watkinson JC, Clarke RW, eds. *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8th ed. CRC Press; 2018 (volume 2, paediatric ENT).
+12. Mills JF, et al. Characteristics and outcomes of interventions for pediatric laryngomalacia: a systematic review with meta-analysis. *Int J Pediatr Otorhinolaryngol*. 2024;178:111896.
 
 *Sources reviewed in December 2026.*

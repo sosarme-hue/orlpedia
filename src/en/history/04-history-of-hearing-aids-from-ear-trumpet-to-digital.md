@@ -115,9 +115,9 @@ The modern hearing aid is a small computer that analyses its surroundings hundre
 ## Sources
 
 1. World Health Organization. [World report on hearing](https://www.who.int/publications/i/item/9789240020481). Geneva: WHO; 2021.
-2. Mills M. Hearing aids and the history of electronics miniaturization. *IEEE Annals of the History of Computing*. 2011;33(2):24-45.
+2. Mills M. Hearing aids and the history of electronics miniaturization. *IEEE Annals of the History of Computing*. 2011;33(2):24-44.
 3. Berger KW. *The Hearing Aid: Its Operation and Development*. Livonia (MI): National Hearing Aid Society; 1974 (and later editions).
-4. Levitt H. Digital hearing aids: a tutorial review. *J Rehabil Res Dev*. 1987;24(4):7-20.
+4. Levitt H. A historical perspective on digital hearing aids: how digital technology has changed modern hearing aids. *Trends Amplif*. 2007;11(1):7-24.
 5. Ferguson MA, Kitterick PT, Chong LY, Edmondson-Jones M, Barker F, Hoare DJ. Hearing aids for mild to moderate hearing loss in adults. *Cochrane Database Syst Rev*. 2017;9:CD012023.
 6. Lin FR, Pike JR, Albert MS, et al. Hearing intervention versus health education control to reduce cognitive decline in older adults with hearing loss in the USA (ACHIEVE): a multicentre, randomised controlled trial. *Lancet*. 2023;402:786-797.
 7. Livingston G, Huntley J, Liu KY, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. *Lancet*. 2024;404:572-628.

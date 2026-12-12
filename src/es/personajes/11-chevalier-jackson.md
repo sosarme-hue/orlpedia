@@ -87,6 +87,6 @@ La broncoscopia rígida que perfeccionó sigue siendo imprescindible ante el [at
 2. Jackson C. Tracheotomy. *Laryngoscope*. 1909;19:285-290.
 3. Jackson C. High tracheotomy and other errors the chief causes of chronic laryngeal stenosis. *Surg Gynecol Obstet*. 1921;32:392-398.
 4. Brantigan CO, Grow JB. Cricothyroidotomy: elective use in respiratory problems requiring tracheotomy. *J Thorac Cardiovasc Surg*. 1976;71(1):72-81.
-5. Boyd AD. Chevalier Jackson: the father of American bronchoesophagoscopy. *Ann Thorac Surg*. 1994;57(2):502-505.
+5. Boyd AD. Chevalier Jackson: the father of American bronchoesophagoscopy. *Ann Thorac Surg*. 1994;57(2):502-505. [doi:10.1016/0003-4975(94)91037-5](https://doi.org/10.1016/0003-4975%2894%2991037-5).
 6. Cappello M. *Swallow: Foreign Bodies, Their Ingestion, Inspiration, and the Curious Doctor Who Extracted Them*. Nueva York: The New Press; 2011.
 7. Mütter Museum, College of Physicians of Philadelphia. [Chevalier Jackson Foreign Body Collection](https://muttermuseum.org/).

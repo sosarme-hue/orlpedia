@@ -80,6 +80,6 @@ Monumentos en Sahagún, Oña, Madrid y Barcelona, y numerosos colegios, recuerda
 3. Bonet JP. *Reducción de las letras y arte para enseñar a hablar a los mudos*. Madrid: Francisco Abarca de Angulo; 1620.
 4. Moores DF. *Educating the Deaf: Psychology, Principles, and Practices*. 5.ª ed. Boston: Houghton Mifflin; 2001.
 5. Joint Committee on Infant Hearing. Year 2019 Position Statement: Principles and guidelines for early hearing detection and intervention programs. *J Early Hear Detect Interv*. 2019;4(2):1-44.
-6. Núñez Batalla F, et al. (CODEPEH). Actualización de los programas de detección precoz de la sordera infantil: recomendaciones CODEPEH 2014. *Acta Otorrinolaringol Esp*. 2016;67(1):45-53.
+6. Núñez-Batalla F, Jáudenes-Casaubón C, Sequí-Canet JM, Vivanco-Allende A, Zubicaray-Ugarteche J. Recomendaciones CODEPEH 2014: detección precoz de la hipoacusia diferida, diagnóstico audiológico y adaptación audioprotésica y atención temprana. *Acta Otorrinolaringol Esp*. 2016;67(1):45-53.
 7. Jefatura del Estado. [Ley 27/2007, de 23 de octubre, por la que se reconocen las lenguas de signos españolas y se regulan los medios de apoyo a la comunicación oral](https://www.boe.es/buscar/act.php?id=BOE-A-2007-18476). BOE.
 8. Real Academia de la Historia. Diccionario Biográfico electrónico: [Pedro Ponce de León](https://dbe.rah.es/).

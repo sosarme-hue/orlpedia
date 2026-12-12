@@ -40,7 +40,7 @@ Las consecuencias no son solo «oír menos»: [acúfenos](../../enfermedades/acu
 - **Mundo:** más de 1.500 millones de personas con pérdida auditiva y unos 430 millones con pérdida discapacitante; la OMS prevé 2.500 millones en 2050 si no se actúa (Informe mundial sobre la audición, 2021).
 - **Ruido laboral:** una estimación clásica de la OMS (Nelson y colaboradores, 2005) atribuyó al ruido en el trabajo alrededor del **16 %** de la pérdida auditiva discapacitante del adulto en el mundo. La hipoacusia por ruido es una de las enfermedades profesionales más declaradas en Europa.
 - **Ocio:** un metaanálisis (Dillard y colaboradores, *BMJ Global Health*, 2022) estimó que entre 670 y 1.350 millones de jóvenes de 12 a 34 años podrían estar en riesgo por prácticas de escucha insegura. Se desarrolla en [escucha segura](../escucha-segura-auriculares-conciertos-y-ocio/).
-- **Ruido ambiental:** la Agencia Europea de Medio Ambiente estima que **más de una de cada cinco personas** en Europa vive expuesta a niveles de ruido de tráfico rodado perjudiciales para la salud (55 dB Lden o más), con miles de muertes prematuras y millones de personas con molestias graves o alteraciones del sueño cada año.
+- **Ruido ambiental:** la Agencia Europea de Medio Ambiente estima que **más de una de cada cinco personas** en Europa vive expuesta a niveles de ruido del transporte perjudiciales para la salud, sobre todo de tráfico rodado (unos 92 millones de personas por encima de 55 dB Lden), según su informe de 2025, con miles de muertes prematuras y millones de personas con molestias graves o alteraciones del sueño cada año.
 
 ## Niveles de sonido y tiempo de exposición
 
@@ -138,13 +138,13 @@ El médico de familia pregunta por la **historia de ruido** (laboral, ocio, arma
 
 1. World Health Organization. [World report on hearing](https://www.who.int/publications/i/item/9789240020481). Ginebra: OMS; 2021.
 2. World Health Organization. [Deafness and hearing loss: fact sheet](https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss). Versión vigente.
-3. World Health Organization, International Telecommunication Union. Safe listening devices and systems: a WHO-ITU standard (ITU-T H.870). Ginebra: OMS/UIT; 2019 (revisión 2022).
+3. World Health Organization, International Telecommunication Union. [Safe listening devices and systems: a WHO-ITU standard](https://www.who.int/publications/i/item/9789241515276). Ginebra: OMS/UIT; 2019. Recomendación [UIT-T H.870 (03/2022)](https://www.itu.int/rec/T-REC-H.870-202203-I/en).
 4. World Health Organization Regional Office for Europe. Environmental noise guidelines for the European Region. Copenhague: OMS Europa; 2018.
 5. España. [Real Decreto 286/2006, de 10 de marzo, sobre la protección de la salud y la seguridad de los trabajadores contra los riesgos relacionados con la exposición al ruido](https://www.boe.es/buscar/act.php?id=BOE-A-2006-4414). BOE; 2006.
 6. España. Real Decreto 1299/2006, de 10 de noviembre, por el que se aprueba el cuadro de enfermedades profesionales. BOE; 2006.
 7. España. Ley 37/2003, de 17 de noviembre, del Ruido. BOE; 2003.
 8. Health and Safety Executive. Controlling noise at work: The Control of Noise at Work Regulations 2005. Guidance on regulations (L108). 3.ª ed. HSE; 2021.
-9. European Environment Agency. Environmental noise in Europe. Copenhague: EEA; edición vigente.
+9. European Environment Agency. [Environmental noise in Europe — 2025](https://www.eea.europa.eu/en/analysis/publications/environmental-noise-in-europe-2025). EEA Report 05/2025. Copenhague: EEA; 2025.
 10. Nelson DI, Nelson RY, Concha-Barrientos M, Fingerhut M. The global burden of occupational noise-induced hearing loss. *Am J Ind Med*. 2005;48(6):446-58.
 11. Dillard LK, Arunda MO, Lopez-Perez L, et al. Prevalence and global estimates of unsafe listening practices in adolescents and young adults: a systematic review and meta-analysis. *BMJ Glob Health*. 2022;7:e010501.
 12. Kujawa SG, Liberman MC. Adding insult to injury: cochlear nerve degeneration after "temporary" noise-induced hearing loss. *J Neurosci*. 2009;29:14077-85.

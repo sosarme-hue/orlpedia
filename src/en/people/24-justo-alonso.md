@@ -19,7 +19,7 @@ rel: tratamientos/laringectomia, enfermedades/cancer-de-laringe, personajes/theo
 
 ## Who he was
 
-**Justo M. Alonso** built his career in **Montevideo**, linked to the Faculty of Medicine of the University of the Republic and its department of otolaryngology, at a time when the Uruguayan surgical school enjoyed considerable international prestige. Detailed biographical data (exact dates of birth and death, training) appear in scattered and not always consistent form in the accessible sources, so here we focus on his work, which is well documented. Uruguayan political records list a Justo Alonso as a member of the National Council of Government (1959–1963); some accounts identify him with the surgeon, but we have not been able to confirm this.
+**Justo M. Alonso** built his career in **Montevideo**, linked to the Faculty of Medicine of the University of the Republic and its department of otolaryngology, at a time when the Uruguayan surgical school enjoyed considerable international prestige. Detailed biographical data (exact dates of birth and death, training) appear in scattered and not always consistent form in the accessible sources, so here we focus on his work, which is well documented.
 
 ## The problem: curing cancer without removing the whole larynx
 
@@ -79,7 +79,7 @@ For the GP the practical message is the same as eighty years ago: conservation s
 
 1. Alonso JM. Conservative surgery of cancer of the larynx. *Trans Am Acad Ophthalmol Otolaryngol*. 1947;51:633-642.
 2. Ogura JH. Supraglottic subtotal laryngectomy and radical neck dissection for carcinoma of the epiglottis. *Laryngoscope*. 1958;68(6):983-1003.
-3. Pressman JJ. Submucosal compartmentation of the larynx. *Ann Otol Rhinol Laryngol*. 1956;65.
+3. Pressman JJ. Submucosal compartmentation of the larynx. *Ann Otol Rhinol Laryngol*. 1956;65(3):766-771.
 4. The Department of Veterans Affairs Laryngeal Cancer Study Group. Induction chemotherapy plus radiation compared with surgery plus radiation in patients with advanced laryngeal cancer. *N Engl J Med*. 1991;324(24):1685-1690.
 5. Forastiere AA, Goepfert H, Maor M, et al. Concurrent chemotherapy and radiotherapy for organ preservation in advanced laryngeal cancer. *N Engl J Med*. 2003;349(22):2091-2098.
 6. Machiels JP, René Leemans C, Golusinski W, et al. Squamous cell carcinoma of the oral cavity, larynx, oropharynx and hypopharynx: EHNS-ESMO-ESTRO Clinical Practice Guidelines. *Ann Oncol*. 2020;31(11):1462-1475.

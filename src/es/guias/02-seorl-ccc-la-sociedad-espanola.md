@@ -123,7 +123,7 @@ La sociedad participa en campañas dirigidas a la población, a menudo coincidie
 1. Sociedad Española de Otorrinolaringología y Cirugía de Cabeza y Cuello. [Web oficial](https://seorl.net/).
 2. *Acta Otorrinolaringológica Española*. Revista oficial de la SEORL-CCC. Elsevier.
 3. Plaza G, et al. Consenso sobre el diagnóstico y tratamiento de la sordera súbita. *Acta Otorrinolaringol Esp*. 2011;62(2):144-57.
-4. Herrera M, García Berrocal JR, García Arumí A, Lavilla MJ, Plaza G. Actualización del consenso sobre el diagnóstico y tratamiento de la sordera súbita idiopática. *Acta Otorrinolaringol Esp*. 2019;70(5):290-300.
+4. Herrera M, García Berrocal JR, García Arumí A, Lavilla MJ, Plaza G. Actualización del consenso sobre el diagnóstico y tratamiento de la sordera súbita idiopática. *Acta Otorrinolaringol Esp*. 2019;70(5):290-300. doi:10.1016/j.otorri.2018.04.010.
 5. Manrique M, et al. Guía clínica sobre implantes cocleares. *Acta Otorrinolaringol Esp*. 2019;70(1):47-54.
 6. Lassaletta L, Morales-Puebla JM, Altuna X, et al. Parálisis facial: guía de práctica clínica de la Sociedad Española de ORL. *Acta Otorrinolaringol Esp*. 2020;71(2):99-118. doi:10.1016/j.otorri.2018.12.004.
 7. Cervera Escario J, et al. Indicaciones de amigdalectomía y adenoidectomía: documento de consenso entre la SEORL y la AEP. *Acta Otorrinolaringol Esp*. 2006;57(2):59-65.

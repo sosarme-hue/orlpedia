@@ -116,12 +116,12 @@ En España, los comités de tumores aplican sobre todo la guía EHNS-ESMO-ESTRO 
 ## Fuentes
 
 1. National Comprehensive Cancer Network. [NCCN Clinical Practice Guidelines in Oncology: Head and Neck Cancers](https://www.nccn.org/guidelines). Versión de 2026.
-2. Machiels JP, René Leemans C, Golusinski W, et al. Squamous cell carcinoma of the oral cavity, larynx, oropharynx and hypopharynx: EHNS-ESMO-ESTRO Clinical Practice Guidelines for diagnosis, treatment and follow-up. *Ann Oncol*. 2020;31:1462-75.
+2. Machiels JP, René Leemans C, Golusinski W, et al. Squamous cell carcinoma of the oral cavity, larynx, oropharynx and hypopharynx: EHNS-ESMO-ESTRO Clinical Practice Guidelines for diagnosis, treatment and follow-up. *Ann Oncol*. 2020;31(11):1462-75.
 3. Bossi P, Chan AT, Licitra L, et al. Nasopharyngeal carcinoma: ESMO-EURACAN Clinical Practice Guidelines for diagnosis, treatment and follow-up. *Ann Oncol*. 2021;32.
 4. van Herpen C, Vander Poorten V, Skalova A, et al. Salivary gland cancer: ESMO-European Reference Network on Rare Adult Solid Cancers (EURACAN) Clinical Practice Guideline for diagnosis, treatment and follow-up. *ESMO Open*. 2022;7.
 5. National Institute for Health and Care Excellence. [Cancer of the upper aerodigestive tract: assessment and management in people aged 16 and over (NG36)](https://www.nice.org.uk/guidance/ng36). 2016.
-6. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). Versión vigente.
-7. Homer JJ, Winter SC, et al. Head and neck cancer: United Kingdom National Multidisciplinary Guidelines, sixth edition. *J Laryngol Otol*. 2024.
+6. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). 2015, actualizada en mayo de 2025. Versión vigente.
+7. Homer JJ, Winter SC, et al. Head and neck cancer: United Kingdom National Multidisciplinary Guidelines, sixth edition. *J Laryngol Otol*. 2024;138(S1):S1-224. doi:10.1017/S0022215123001615.
 8. Amin MB, Edge SB, Greene FL, et al., eds. *AJCC Cancer Staging Manual*. 8.ª ed. Nueva York: Springer; 2017.
 9. Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. *CA Cancer J Clin*. 2024;74:229-63.
 10. Uppaluri R, Haddad RI, Tao Y, et al. Neoadjuvant and adjuvant pembrolizumab in locally advanced head and neck cancer (KEYNOTE-689). *N Engl J Med*. 2025;393:37-50.

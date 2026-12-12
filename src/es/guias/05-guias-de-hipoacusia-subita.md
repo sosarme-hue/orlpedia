@@ -26,7 +26,7 @@ La [hipoacusia súbita](../../enfermedades/hipoacusia-subita/) neurosensorial id
 | Clinical Practice Guideline: Sudden Hearing Loss (Update) | American Academy of Otolaryngology–Head and Neck Surgery Foundation (AAO-HNS) | 2019 (sustituye a la de 2012) | Adultos (18 años o más), en cualquier nivel asistencial |
 | Actualización del consenso sobre el diagnóstico y tratamiento de la sordera súbita idiopática | Comisión de Audiología de la [SEORL-CCC](../seorl-ccc-la-sociedad-espanola/) | 2019, *Acta Otorrinolaringológica Española* | Adultos, España |
 | Hearing loss in adults: assessment and management (NG98) | NICE | 2018 (con revisiones posteriores) | Adultos, Reino Unido; plazos de derivación |
-| Guía S1 «Hörsturz» de la Sociedad Alemana de ORL | AWMF / DGHNO-KHC | Revisada tras el ensayo HODOKORT (2024) | Alemania; útil por su lectura crítica de la evidencia |
+| Guía S1 «Hörsturz» de la Sociedad Alemana de ORL | AWMF / DGHNO-KHC | Versión S1 de 2014, en revisión tras el ensayo HODOKORT | Alemania; útil por su lectura crítica de la evidencia |
 
 Las cuatro comparten la misma idea central: **confirmar pronto con audiometría, descartar causas tratables y tumores del ángulo pontocerebeloso, ofrecer corticoides tras explicar sus límites y no usar fármacos sin beneficio demostrado**.
 
@@ -72,7 +72,7 @@ La AAO-HNS hace una **recomendación fuerte** de distinguir la hipoacusia de tra
 
 ### Qué dicen los estudios recientes
 
-La eficacia de los corticoides sistémicos frente a placebo nunca se ha demostrado con ensayos grandes y la revisión Cochrane sobre ellos concluye que la evidencia es de baja calidad. Por eso la AAO-HNS los deja como **opción** y no como recomendación. El ensayo alemán **HODOKORT** (Plontke y colaboradores, *NEJM Evidence*, 2024), con unos 300 pacientes, comparó **dosis altas** de prednisolona o dexametasona con la pauta estándar de prednisolona y **no encontró ventaja** de las dosis altas a los 30 días, con más efectos adversos. La revisión Cochrane de **corticoides intratimpánicos** (Plontke y colaboradores, 2022) concluye que como tratamiento inicial probablemente tienen un efecto similar al de la vía sistémica y que **como rescate** pueden aportar una mejora pequeña de la audición, con incertidumbre. La pauta concreta la decide el especialista; aquí no se dan dosis.
+La eficacia de los corticoides sistémicos frente a placebo nunca se ha demostrado con ensayos grandes y la revisión Cochrane sobre ellos concluye que la evidencia es de baja calidad. Por eso la AAO-HNS los deja como **opción** y no como recomendación. El ensayo alemán **HODOKORT** (Plontke y colaboradores, *NEJM Evidence*, 2024), con 325 pacientes con pérdidas de al menos 50 dB tratados en los primeros 7 días, comparó **dosis altas** de prednisolona intravenosa o dexametasona oral con la pauta estándar de prednisolona y **no encontró ventaja** de las dosis altas a los 30 días, con más efectos adversos. La revisión Cochrane de **corticoides intratimpánicos** (Plontke y colaboradores, 2022) concluye que como tratamiento inicial probablemente tienen un efecto similar al de la vía sistémica y que **como rescate** pueden aportar una mejora pequeña de la audición, con incertidumbre. La pauta concreta la decide el especialista; aquí no se dan dosis.
 
 ### En la práctica española
 
@@ -116,17 +116,17 @@ El consenso de la SEORL-CCC propone corticoides sistémicos lo antes posible, re
 
 1. Chandrasekhar SS, Tsai Do BS, Schwartz SR, et al. Clinical Practice Guideline: Sudden Hearing Loss (Update). *Otolaryngol Head Neck Surg*. 2019;161(1_suppl):S1-S45. [doi:10.1177/0194599819859885](https://doi.org/10.1177/0194599819859885).
 2. Stachler RJ, Chandrasekhar SS, Archer SM, et al. Clinical practice guideline: sudden hearing loss. *Otolaryngol Head Neck Surg*. 2012;146(3 Suppl):S1-35.
-3. Herrera M, García Berrocal JR, García Arumí A, Lavilla MJ, Plaza G; Grupo de Trabajo de la Comisión de Audiología de la SEORL-CCC. Actualización del consenso sobre el diagnóstico y tratamiento de la sordera súbita idiopática. *Acta Otorrinolaringol Esp*. 2019;70(5):290-300.
+3. Herrera M, García Berrocal JR, García Arumí A, Lavilla MJ, Plaza G; Grupo de Trabajo de la Comisión de Audiología de la SEORL-CCC. Actualización del consenso sobre el diagnóstico y tratamiento de la sordera súbita idiopática. *Acta Otorrinolaringol Esp*. 2019;70(5):290-300. doi:10.1016/j.otorri.2018.04.010.
 4. National Institute for Health and Care Excellence. [Hearing loss in adults: assessment and management (NG98)](https://www.nice.org.uk/guidance/ng98). 2018.
-5. Plontke SK, Girndt M, Meisner C, et al. High-dose glucocorticoids for the treatment of sudden hearing loss (HODOKORT). *NEJM Evidence*. 2024;3(1).
+5. Plontke SK, Girndt M, Meisner C, et al. High-dose glucocorticoids for the treatment of sudden hearing loss (HODOKORT). *NEJM Evidence*. 2024;3(1). Publicado en línea en diciembre de 2023.
 6. Plontke SK, Meisner C, Agrawal S, et al. Intratympanic corticosteroids for sudden sensorineural hearing loss. *Cochrane Database Syst Rev*. 2022;7:CD008080.
 7. Wei BP, Stathopoulos D, O'Leary S. Steroids for idiopathic sudden sensorineural hearing loss. *Cochrane Database Syst Rev*. 2013;(7):CD003998.
 8. Bennett MH, Kertesz T, Perleth M, Yeung P, Lehm JP. Hyperbaric oxygen for idiopathic sudden sensorineural hearing loss and tinnitus. *Cochrane Database Syst Rev*. 2012;10:CD004739.
-9. Deutsche Gesellschaft für HNO-Heilkunde, Kopf- und Hals-Chirurgie. Leitlinie Hörsturz (akuter idiopathischer sensorineuraler Hörverlust), registro AWMF 017-010. [awmf.org](https://register.awmf.org/).
+9. Deutsche Gesellschaft für HNO-Heilkunde, Kopf- und Hals-Chirurgie. Leitlinie Hörsturz (akuter idiopathischer sensorineuraler Hörverlust), registro AWMF 017-010. Versión S1 de 2014 (en revisión). [awmf.org](https://register.awmf.org/).
 10. Organización Mundial de la Salud. [World report on hearing](https://www.who.int/publications/i/item/9789240020481). Ginebra: OMS; 2021.
 
 **Guías y documentos recientes (2023-2026)**
 
-11. Ensayo HODOKORT (2024) y revisión de la guía alemana tras sus resultados, citados arriba.
+11. Ensayo HODOKORT (2024), citado arriba.
 
 *Fuentes revisadas en diciembre de 2026.*

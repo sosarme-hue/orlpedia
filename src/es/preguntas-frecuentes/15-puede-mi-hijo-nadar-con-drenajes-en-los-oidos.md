@@ -71,7 +71,7 @@ Tras poner los drenajes se hace una revisión con [otoscopia](../../pruebas/otos
 2. Moualed D, Masterson L, Kumar S, Donnelly N. Water precautions for prevention of infection in children with ventilation tubes (grommets). *Cochrane Database Syst Rev*. 2016;(1):CD010375.
 3. Goldstein NA, Mandel EM, Kurs-Lasky M, Rockette HE, Casselbrant ML. Water precautions and tympanostomy tubes: a randomized, controlled trial. *Laryngoscope*. 2005;115:324-30.
 4. van Dongen TMA, van der Heijden GJMG, Venekamp RP, Rovers MM, Schilder AGM. A trial of treatment for acute otorrhea in children with tympanostomy tubes. *N Engl J Med*. 2014;370:723-33.
-5. NICE. [Otitis media with effusion in under 12s: surgery (CG60)](https://www.nice.org.uk/guidance/cg60). 2008, con revisiones posteriores.
+5. NICE. [Otitis media with effusion in under 12s (NG233)](https://www.nice.org.uk/guidance/ng233). 30 de agosto de 2023 (sustituye a CG60, 2008).
 6. Rosenfeld RM, Shin JJ, Schwartz SR, et al. Clinical practice guideline: otitis media with effusion (update). *Otolaryngol Head Neck Surg*. 2016;154(1 Suppl):S1-S41.
 7. American Academy of Otolaryngology–Head and Neck Surgery. [ENT Health: Ear tubes](https://www.enthealth.org/).
 

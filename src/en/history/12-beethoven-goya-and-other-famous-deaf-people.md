@@ -126,12 +126,12 @@ Beethoven and Goya kept creating with a disability that had no treatment at the 
 ## Sources
 
 1. Begg TJA, et al. Genomic analyses of hair from Ludwig van Beethoven. *Curr Biol*. 2023;33(8):1431-1447.
-2. Rifai N, et al. High lead levels in 2 independent and authenticated locks of Beethoven's hair. *Clin Chem*. 2024.
+2. Rifai N, Meredith W, Brown K, Erdahl SA, Jannetto PJ. High lead levels in 2 independent and authenticated locks of Beethoven's hair. *Clin Chem*. 2024;70(6):878-879. [doi:10.1093/clinchem/hvae054](https://doi.org/10.1093/clinchem/hvae054).
 3. Beethoven L van. Letters to Franz Wegeler and Karl Amenda (1801) and the Heiligenstadt Testament (1802). In: Anderson E, ed. *The Letters of Beethoven*. London: Macmillan; 1961.
 4. Saccenti E, Smilde AK, Saris WHM. Beethoven's deafness and his three styles. *BMJ*. 2011;343:d7589.
 5. Stevens KM, Hemenway WG. Beethoven's deafness. *JAMA*. 1970;213(3):434-437.
 6. Cooper M. *Beethoven: The Last Decade, 1817-1827*. Oxford: Oxford University Press; 1970.
-7. Cawthorne T. Goya's illness. *Proc R Soc Med*. 1962;55:213-217.
+7. Cawthorne T. Goya's illness. *Proc R Soc Med*. 1962;55(3):213-217.
 8. Glendinning N. *Goya and His Critics*. New Haven: Yale University Press; 1977.
 9. Museo Nacional del Prado. Black Paintings and catalogue entries for Francisco de Goya (museodelprado.es).
 10. Cartagena T de. *Arboleda de los enfermos. Admiraçión operum Dey*. Ed. Lewis Joseph Hutton. Madrid: Real Academia Española; 1967.

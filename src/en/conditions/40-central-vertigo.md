@@ -11,8 +11,8 @@ rel: urgencias/vertigo-agudo-cuando-es-un-ictus, pruebas/protocolo-hints, enferm
 **In brief**
 
 - **What it is:** Vertigo or unsteadiness caused by a lesion or disorder of the **central nervous system** (brainstem, cerebellum and their pathways), not of the inner ear or vestibular nerve. Its most important causes are **posterior circulation stroke** and **vestibular migraine**; others are multiple sclerosis, posterior fossa tumours and degenerative cerebellar diseases.
-- **How common it is:** Dizziness accounts for about 3–4% of emergency department visits. Overall, stroke explains only a small share (around 3–5% depending on the series), but the proportion is much higher when there is continuous vertigo with nystagmus and vascular risk factors.
-- **Symptoms or how it is found:** Vertigo or unsteadiness, often with inability to stand or walk, and sometimes with difficulty speaking or swallowing, double vision, weakness, numbness, or headache or neck pain. **Half of the strokes that cause vertigo have no other obvious signs**, which is why the **HINTS** examination and **MRI** are used.
+- **How common it is:** Dizziness accounts for about 3–4% of emergency department visits. Overall, stroke explains only a small share (around 3% in a large population-based study), but the proportion is much higher when there is continuous vertigo with nystagmus and vascular risk factors.
+- **Symptoms or how it is found:** Vertigo or unsteadiness, often with inability to stand or walk, and sometimes with difficulty speaking or swallowing, double vision, weakness, numbness, or headache or neck pain. **More than half of the strokes that cause continuous vertigo have no other obvious signs**, which is why the **HINTS** examination and **MRI** are used.
 - **Treatment and follow-up:** It depends on the cause: stroke pathway with thrombolysis or thrombectomy for acute infarction, secondary prevention, treatment of migraine or multiple sclerosis, surgery for some tumours and vestibular rehabilitation to aid compensation.
 - **When to get help:** Call **112 in Europe, 999 in the UK, or your local emergency number** if vertigo comes with difficulty speaking, double vision, weakness, clumsiness, inability to walk, a sudden severe headache or neck pain after straining or a sudden turn, or if it is a first episode of continuous vertigo in someone with vascular risk factors.
 
@@ -44,8 +44,8 @@ The Bárány Society and emergency medicine groups propose classifying dizziness
 ## How common it is
 
 - Dizziness and vertigo account for about **3–4% of emergency department visits** in US and European studies, and are a very common reason to see a GP, especially in older people.
-- In large cross-sectional studies, **stroke explains around 3–5%** of dizziness seen in emergency departments, and less than 1% when there are no accompanying neurological symptoms or signs. In **acute vestibular syndrome** the proportion of strokes is clearly higher and varies with the population studied.
-- About **half** of people with acute vestibular syndrome of vascular origin **have no obvious focal neurological signs**, and posterior circulation strokes are the ones most often **missed** at the first visit.
+- In population-based studies, **stroke or transient ischaemic attack explains around 3%** of dizziness seen in emergency departments (3.2% in Kerber's 2006 study), and less than 1% (0.7%) when there are no accompanying neurological symptoms or signs. In **acute vestibular syndrome** the proportion of strokes is clearly higher and varies with the population studied.
+- **More than half** of people with acute vestibular syndrome of vascular origin **have no obvious focal neurological signs**, and posterior circulation strokes are the ones most often **missed** at the first visit.
 - **Vestibular migraine** is the most common central cause of episodic vertigo; it affects around 1% of the population according to European population studies.
 - Stroke is one of the leading causes of death and disability in Spain and the UK. Spain's regions all have a **Código Ictus** (stroke code) for rapid transfer; in the UK, the NHS uses the FAST message and hyperacute stroke units, although FAST misses many posterior circulation strokes.
 
@@ -120,7 +120,7 @@ In the study by **Kattah and colleagues** (*Stroke*, 2009), HINTS with any centr
 | Head impulse | Abnormal | Normal |
 | Skew deviation | No | Yes |
 | Hearing | May be affected (labyrinthitis, Ménière's) | Sudden hearing loss: suspect infarction |
-| Neurological signs | No | Common, but absent in half of cases |
+| Neurological signs | No | Common, but absent in more than half of cases |
 | Vascular risk factors | Not discriminating | Raise suspicion |
 | Headache or neck pain | Rare | Possible (dissection, haemorrhage) |
 
@@ -167,7 +167,7 @@ The outlook depends on the cause. After a **brainstem or cerebellar stroke**, ma
 
 ## Myths and facts
 
-- **"If there is no paralysis or slurred speech, it cannot be a stroke."** False: half of the strokes that cause vertigo have no obvious neurological signs.
+- **"If there is no paralysis or slurred speech, it cannot be a stroke."** False: more than half of the strokes that cause acute vestibular syndrome have no obvious neurological signs.
 - **"Vertigo in older people comes from the neck."** False: "cervical vertigo" is a disputed diagnosis; vestibular and vascular causes must be ruled out first.
 - **"If the CT is normal, it is not a stroke."** False: CT detects small brainstem and cerebellar infarcts poorly.
 - **"The more intense the vertigo, the more serious the cause."** False: peripheral vertigo can be very intense, and a stroke can cause moderate vertigo with marked unsteadiness.

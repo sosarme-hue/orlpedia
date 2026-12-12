@@ -100,7 +100,7 @@ The **Sunnybrook** scale (1996) and the digital **eFACE** tool score resting sym
 
 | Option | What the studies show | Comment |
 |---|---|---|
-| **Oral steroids** (within 72 hours) | In Sullivan's Scottish trial (*NEJM*, 2007), complete recovery at 9 months was 94% with prednisolone versus 82% without; Engström's Scandinavian trial (*Lancet Neurology*, 2008) gave consistent results | Strong recommendation for adults in all guidelines. In children, the BellPedi trial (*Lancet Child & Adolescent Health*, 2022) did not show a clear benefit, because children recover very well spontaneously |
+| **Oral steroids** (within 72 hours) | In Sullivan's Scottish trial (*NEJM*, 2007), complete recovery at 9 months was 94% with prednisolone versus 82% without; Engström's Scandinavian trial (*Lancet Neurology*, 2008) gave consistent results | Strong recommendation for adults in all guidelines. In children, the BellPedi trial (Babl and colleagues, *Neurology*, 2022; 187 children) did not show that prednisolone improves complete recovery at one month (49% versus 57% with placebo), although it was underpowered; children recover very well spontaneously (99% versus 93% at 6 months) |
 | **Antivirals** (aciclovir, valaciclovir) | Not effective alone. Combined with steroids, the Cochrane review (Gagyor, 2019) found, with low-quality evidence, a possible small benefit | An option in severe or complete palsy; they do not replace the steroid. See [antivirals in facial palsy](../../farmacos/antivirales-en-la-paralisis-facial-y-el-herpes-zoster-otico/) |
 | **Eye protection** | Essential if the eye does not close | Artificial tears by day, ointment and taping at night, glasses; seek help if the eye is painful or red |
 | **Physiotherapy and neuromuscular retraining** | Limited evidence in the acute phase; useful to control synkinesis | Avoid intensive electrical stimulation in the acute phase |
@@ -145,13 +145,13 @@ The GP confirms that the palsy is peripheral, checks for signs of stroke, examin
 ## Sources
 
 1. Baugh RF, Basura GJ, Ishii LE, et al. Clinical practice guideline: Bell's palsy. *Otolaryngology–Head and Neck Surgery*. 2013;149(3 Suppl):S1-S27.
-2. Spanish Society of Otorhinolaryngology and Head and Neck Surgery. Facial paralysis: clinical practice guideline of the Spanish Society of Otolaryngology. *Acta Otorrinolaringológica Española*. 2020;71(2):99-118. [PubMed 31097197](https://pubmed.ncbi.nlm.nih.gov/31097197/)
+2. Lassaletta L, Morales-Puebla JM, Altuna X, et al. Facial paralysis: clinical practice guideline of the Spanish Society of Otolaryngology. *Acta Otorrinolaringológica Española*. 2020;71(2):99-118. doi:10.1016/j.otorri.2018.12.004. [PubMed 31097197](https://pubmed.ncbi.nlm.nih.gov/31097197/)
 3. Japan Society of Facial Nerve Research. Summary of Japanese clinical practice guidelines for Bell's palsy (idiopathic facial palsy) – 2023 update. *Auris Nasus Larynx*. 2024;51(5):840-845.
 4. Sullivan FM, Swan IR, Donnan PT, et al. Early treatment with prednisolone or acyclovir in Bell's palsy. *New England Journal of Medicine*. 2007;357(16):1598-1607.
 5. Engström M, Berg T, Stjernquist-Desatnik A, et al. Prednisolone and valaciclovir in Bell's palsy: a randomised, double-blind, placebo-controlled, multicentre trial. *Lancet Neurology*. 2008;7(11):993-1000.
 6. Gagyor I, Madhok VB, Daly F, Sullivan F. Antiviral treatment for Bell's palsy (idiopathic facial paralysis). *Cochrane Database of Systematic Reviews*. 2019;(9):CD001869.
 7. Madhok VB, Gagyor I, Daly F, et al. Corticosteroids for Bell's palsy (idiopathic facial paralysis). *Cochrane Database of Systematic Reviews*. 2016;(7):CD001942.
-8. Babl FE, Herd D, Borland ML, et al. Efficacy of prednisolone for Bell palsy in children (BellPedi): a randomised, double-blind, placebo-controlled, multicentre trial. *Lancet Child & Adolescent Health*. 2022.
+8. Babl FE, Herd D, Borland ML, et al. Efficacy of prednisolone for Bell palsy in children: a randomized, double-blind, placebo-controlled, multicenter trial. *Neurology*. 2022. [PubMed 36008143](https://pubmed.ncbi.nlm.nih.gov/36008143/)
 9. Peitersen E. Bell's palsy: the spontaneous course of 2,500 peripheral facial nerve palsies of different etiologies. *Acta Oto-Laryngologica Supplementum*. 2002;(549):4-30.
 10. Gronseth GS, Paduga R. Evidence-based guideline update: steroids and antivirals for Bell palsy. Report of the Guideline Development Subcommittee of the American Academy of Neurology. *Neurology*. 2012;79(22):2209-2213 (reaffirmed by the AAN).
 11. House JW, Brackmann DE. Facial nerve grading system. *Otolaryngology–Head and Neck Surgery*. 1985;93(2):146-147.

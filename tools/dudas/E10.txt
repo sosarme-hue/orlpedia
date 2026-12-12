@@ -1,3 +1,9 @@
+ACTUALIZACIÓN 12-12-2026 (2.º turno de verificación, fichas a medias; 28 búsquedas)
+40: Corregido: ictus/AIT en ~3 % de los mareos en urgencias (Kerber 2006: 3,2 %, 53/1.666; 0,7 % con mareo aislado, 9/1.297, confirmado) en lugar de «3-5 %»; «la mitad sin signos focales» pasa a «más de la mitad» (Tarnutzer CMAJ 2011, confirmado), en ES y EN.
+40: Comprobado: Kerber 2006 (Stroke 37(10):2484-7). Sin comprobar (probablemente correctos): Kattah 2009 (100 %/96 %), 3-4 % de visitas a urgencias, prevalencia de migraña vestibular ~1 % (Neuhauser), datos de TiTrATE 2015, Lempert 2022, Bisdorff 2009, Strupp 2014; frase FAST/NHS (EN).
+Lo pendiente de 37-39 (abajo) sigue igual.
+
+--- Estado anterior ---
 Lote E10 — revisión científica (12/12/2026). REVISIÓN PARCIAL: el cupo de búsquedas web se agotó durante la ficha 40.
 Corregido: 37 Gioacchini (publicado en 2016, no 2015; DOI), Suzuki M et al. Auris Nasus Larynx 2024;51(1):113-119 completada; 39 revisión de alcance 2023 (Kinkhabwala et al., Otol Neurotol 2023;44(4):e197-e203), revisión de alcance 2025 sobre EMT (J Vestib Res 2025;35(4):155-171), DOI de Mucci 2018.
 Comprobado sin cambios: 37 Ward 2021, Michailidou 2023, Gioacchini (150 procedimientos, 94 %), Ziylan 2017, Carey 2000 (0,5 % y 1,4 %); 38 clasificación japonesa en 4 categorías (coincide con Matsuda 2025 y Sarna 2020), definición de diagnóstico definitivo (fístula visible y/o CTP), Ikezono 2010 (especificidad 98,2 %, 168-74), Ikezono 2018 PLoS One, Deveze 2018 (Adv Otorhinolaryngol 81:133-145), Sarna 2020; 39 Mucci 2018 (370 pacientes, J Neurol 265(3):486-499), Cha 2020.

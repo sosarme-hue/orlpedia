@@ -141,7 +141,7 @@ La mayoría de los niños con microtia unilateral y buena audición en el otro o
 
 ## Fuentes
 
-1. Zhang TY, et al. International consensus recommendations on microtia, aural atresia and functional ear reconstruction. *J Int Adv Otol*. 2019;15(2):204-8.
+1. Zhang TY, Bulstrode N, et al. International consensus recommendations on microtia, aural atresia and functional ear reconstruction. *J Int Adv Otol*. 2019;15(2):204-8. doi:10.5152/iao.2019.7383
 2. Truong MT, Liu YC, Kohn J, et al. Integrated microtia and aural atresia management. *Front Surg*. 2022;9:944223. doi:10.3389/fsurg.2022.944223
 3. Luquetti DV, Leoncini E, Mastroiacovo P. Microtia-anotia: a global review of prevalence rates. *Birth Defects Res A Clin Mol Teratol*. 2011;91(9):813-22.
 4. Luquetti DV, et al. Microtia: epidemiology and genetics. *Am J Med Genet A*. 2012;158A(1):124-39.

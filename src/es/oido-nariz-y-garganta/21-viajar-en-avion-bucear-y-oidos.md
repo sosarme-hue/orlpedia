@@ -11,7 +11,7 @@ rel: enfermedades/barotrauma-otico, oido-nariz-y-garganta/la-trompa-de-eustaquio
 **En resumen**
 
 - **Qué es:** El oído medio es una cavidad con aire cerrada por el tímpano que solo se comunica con el exterior a través de la **trompa de Eustaquio**. Cuando la presión ambiente cambia deprisa, como en el **descenso de un avión** o al **bajar en una inmersión**, la trompa tiene que abrirse para igualar. Si no lo consigue aparecen dolor, oído taponado y, a veces, una lesión llamada **barotrauma**.
-- **Por qué importa:** Es la molestia más frecuente de los viajes en avión y **el problema médico más común del buceo**. En estudios realizados en el aeropuerto de Copenhague (Stangerup y colaboradores, 1998 y 2004), alrededor de uno de cada cinco adultos y una proporción algo mayor de niños tenían signos de barotrauma en el tímpano tras aterrizar. Casi siempre es leve y se cura solo, pero el barotrauma del **oído interno** puede dejar sordera o vértigo permanentes.
+- **Por qué importa:** Es la molestia más frecuente de los viajes en avión y **el problema médico más común del buceo**. En estudios realizados en el aeropuerto de Copenhague (Stangerup y colaboradores, 1998 y 2004), tras aterrizar el 20 % de los adultos y el 40 % de los niños tenían presión negativa en el oído medio, y el 10 % de los adultos y el 22 % de los niños, signos de barotrauma en el tímpano. Casi siempre es leve y se cura solo, pero el barotrauma del **oído interno** puede dejar sordera o vértigo permanentes.
 - **Qué recomiendan las guías y los consensos:** Igualar con suavidad y pronto (tragar, bostezar, maniobra de Valsalva suave o de Toynbee), **no volar ni bucear con un catarro fuerte o una otitis** si se puede evitar, **no bucear nunca si no se consigue igualar**, esperar al menos **12-18 horas** entre bucear y volar (consenso DAN/UHMS de 2002) y no usar sistemáticamente descongestionantes en los niños.
 - **Cuándo consultar:** Si el dolor o el taponamiento duran más de unos días, si sale líquido o sangre del oído o si se oye menos. **El mismo día**: pérdida brusca de audición, acúfeno nuevo intenso o vértigo tras un vuelo o una inmersión; si se ha buceado, puede tratarse de una **enfermedad descompresiva** que necesita cámara hiperbárica.
 
@@ -171,7 +171,7 @@ El tratamiento del barotrauma del oído medio leve es sencillo: analgésicos, tr
 
 1. Livingstone DM, Smith KA, Lange B. Scuba diving and otology: a systematic review with recommendations on diagnosis, treatment and post-operative care. *Diving and Hyperbaric Medicine*. 2017;47(2):97-109.
 2. Lechner M, Sutton L, Fishman JM, et al. Otorhinolaryngology and diving. Part 1: otorhinolaryngological hazards related to compressed gas scuba diving: a review. *JAMA Otolaryngology–Head & Neck Surgery*. 2018;144(3):252-258.
-3. Mallen JR, Roberts DS. SCUBA medicine for otolaryngologists: part I. Diving into SCUBA physiology and injury prevention. *Laryngoscope Investigative Otolaryngology*. 2019;4(6).
+3. Mallen JR, Roberts DS. SCUBA medicine for otolaryngologists: part I. Diving into SCUBA physiology and injury prevention. *Laryngoscope*. 2020;130(1):52-58.
 4. Ryan P, Treble A, Patel N, Jufas N. Prevention of otic barotrauma in aviation: a systematic review. *Otology & Neurotology*. 2018;39(5):539-549.
 5. Stangerup SE, Klokker M, Vesterhauge S, et al. Point prevalence of barotitis and its prevention and treatment with nasal balloon inflation: a prospective, controlled study. *Otology & Neurotology*. 2004;25(2):89-94.
 6. Csortan E, Jones J, Haan M, Brown M. Efficacy of pseudoephedrine for the prevention of barotitis media in commercial airline passengers. *Annals of Emergency Medicine*. 1994;23(6):1324-1327.
@@ -184,5 +184,6 @@ El tratamiento del barotrauma del oído medio leve es sencillo: analgésicos, tr
 13. Edmonds C, Bennett M, Lippmann J, Mitchell SJ. *Diving and Subaquatic Medicine*. 5.ª ed. Boca Ratón: CRC Press; 2016.
 14. Real Decreto 550/2020, de 2 de junio, por el que se determinan las condiciones de seguridad de las actividades de buceo. *Boletín Oficial del Estado*. 2020.
 15. Flint PW, Francis HW, Haughey BH, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7.ª ed. Elsevier; 2021.
+16. Stangerup SE, Tjernström O, Klokker M, Harcourt J, Stokholm J. Point prevalence of barotitis in children and adults after flight, and effect of autoinflation. *Aviat Space Environ Med*. 1998;69(1):45-9.
 
 *Fuentes revisadas en diciembre de 2026.*

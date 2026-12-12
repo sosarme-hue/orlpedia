@@ -1,3 +1,7 @@
+ACTUALIZACIÓN 12-12-2026 (2.º turno de verificación, fichas a medias; 28 búsquedas)
+123: «90-95 % del segundo arco» matizado (≈90 % en revisiones; 69 % y 18 % de primer arco en la serie pediátrica de Schroeder 2007, añadida como fuente: Otolaryngol Head Neck Surg 2007;137(2):289-95, de memoria en volumen/páginas). No se encontró revisión 2023-2026 específica. Resto de 123 sin cambios.
+
+--- Estado anterior ---
 Lote E31 — revisión de verificación del 12-12-2026 (búsquedas web limitadas por cupo compartido; PubMed, Crossref y Cochrane Library no accesibles desde la sesión).
 
 Corregido: 121 AAP 2024 (Thomas, Bunik, Holmes; Pediatrics 154(2):e2024067605) y Hill 2021 (8 %, IC 6-10 %; Pediatr Res 90:259-66) comprobados; 122 ATA 2025 completada (Thyroid 2025;35(8):841-985); 124 clasificación ISSVA actualizada a la versión 2025, Léauté-Labrèze 2015 comprobado (460 aleatorizados, 60 % frente a 4 %; DOI añadido), autorización EMA de Hemangiol en 2014 comprobada, Ji 2021 confirmado en JAMA Otolaryngol Head Neck Surg 147(7):599-607 y añadidas sus cifras (377 lactantes, respuesta 93,7 % frente a 92,5 %).

@@ -53,7 +53,7 @@ AOM should not be diagnosed if there is **no middle ear fluid**, which can be co
 
 **Observation** is a decision shared with the family and requires the ability to **reassess within 48-72 hours** or start antibiotics if the child does not improve. NICE takes a similar approach: no antibiotic or a **back-up (delayed) prescription**, with immediate antibiotics considered for children under 2 with bilateral AOM, children with discharge and those who are more unwell or at risk of complications. The Spanish consensus follows the same logic, with more weight given to immediate treatment in children under 2.
 
-The Cochrane review by Venekamp and colleagues shows why: antibiotics **do not reduce pain at 24 hours**, reduce it only slightly at 2-3 days (about 20 children must be treated for one to benefit) and cause vomiting, diarrhoea or rash in roughly one in 14. Most ear infections settle on their own within 3 days to a week.
+The Cochrane review by Venekamp and colleagues (updated in 2023) shows why: antibiotics **do not reduce pain at 24 hours**, reduce it only slightly at 2-3 days (about 20 children must be treated for one to benefit) and cause vomiting, diarrhoea or rash in roughly one in 14. Most ear infections settle on their own within 3 days to a week.
 
 ### Which antibiotic, and what else
 
@@ -123,7 +123,7 @@ Guidelines agree on: **pneumococcal conjugate** and **influenza vaccines** accor
 4. Rosenfeld RM, Shin JJ, Schwartz SR, et al. Clinical Practice Guideline: Otitis Media with Effusion (Update). *Otolaryngol Head Neck Surg*. 2016;154(1 Suppl):S1-S41.
 5. Rosenfeld RM, Tunkel DE, Schwartz SR, et al. Clinical Practice Guideline: Tympanostomy Tubes in Children (Update). *Otolaryngol Head Neck Surg*. 2022;166(1_suppl):S1-S55.
 6. National Institute for Health and Care Excellence. [Otitis media with effusion in under 12s (NG233)](https://www.nice.org.uk/guidance/ng233). 2023.
-7. Venekamp RP, Sanders SL, Glasziou PP, Del Mar CB, Rovers MM. Antibiotics for acute otitis media in children. *Cochrane Database Syst Rev*. 2015;(6):CD000219.
+7. Venekamp RP, et al. Antibiotics for acute otitis media in children. *Cochrane Database Syst Rev*. 2023;(11):CD000219. doi:10.1002/14651858.CD000219.pub5.
 8. Hoberman A, Paradise JL, Rockette HE, et al. Shortened antimicrobial treatment for acute otitis media in young children. *N Engl J Med*. 2016;375(25):2446-56.
 9. Hoberman A, Preciado D, Paradise JL, et al. Tympanostomy tubes or medical management for recurrent acute otitis media. *N Engl J Med*. 2021;384(19):1789-99.
 10. Williamson I, Vennik J, Harnden A, et al. Effect of nasal balloon autoinflation in children with otitis media with effusion in primary care: an open randomized controlled trial. *CMAJ*. 2015;187(13):961-9.
@@ -131,6 +131,6 @@ Guidelines agree on: **pneumococcal conjugate** and **influenza vaccines** accor
 
 **Recent guidelines and documents (2023-2026)**
 
-12. NICE NG233 (2023) and the NICE NG91 update (2022), cited above.
+12. NICE NG233 (2023), the NICE NG91 update (2022) and the 2023 Cochrane review, cited above.
 
 *Sources reviewed in December 2026.*

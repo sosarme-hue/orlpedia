@@ -82,7 +82,7 @@ Keller murió el **1 de junio de 1968** en su casa de Easton (Connecticut). Sus 
 2. Herrmann D. *Helen Keller: A Life*. Nueva York: Knopf; 1998.
 3. Nielsen KE. *The Radical Lives of Helen Keller*. Nueva York: New York University Press; 2004.
 4. Lash JP. *Helen and Teacher: The Story of Helen Keller and Anne Sullivan Macy*. Nueva York: Delacorte; 1980.
-5. World Federation of the Deafblind. *At risk of exclusion from CRPD and SDGs implementation: Inequality and persons with deafblindness*. Initial global report; 2018.
+5. World Federation of the Deafblind. [*At risk of exclusion from CRPD and SDGs implementation: Inequality and persons with deafblindness*](https://wfdb.eu/wfdb-report-2018/). Initial global report; septiembre de 2018.
 6. Jefatura del Estado. [Ley 27/2007, de 23 de octubre](https://www.boe.es/buscar/act.php?id=BOE-A-2007-18476). BOE.
 7. Organización Mundial de la Salud. [Informe mundial sobre la audición](https://www.who.int/publications/i/item/9789240020481). Ginebra: OMS; 2021.
 8. American Foundation for the Blind. [Helen Keller Archive](https://www.afb.org/about-afb/history/helen-keller).

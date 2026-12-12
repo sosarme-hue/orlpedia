@@ -118,7 +118,7 @@ Para seguir: [audífonos sin receta (OTC)](../../audiologia/audifonos-sin-receta
 2. Food and Drug Administration. Medical Devices; Ear, Nose, and Throat Devices; Establishing Over-the-Counter Hearing Aids. Final rule. *Federal Register*. 17 de agosto de 2022;87:50698.
 3. Humes LE, Rogers SE, Quigley TM, et al. The effects of service-delivery model and purchase price on hearing-aid outcomes in older adults: a randomized double-blind placebo-controlled clinical trial. *Am J Audiol*. 2017;26(1):53-79.
 4. Sabin AT, Van Tasell DJ, Rabinowitz B, Dhar S. Validation of a self-fitting method for over-the-counter hearing aids. *Trends Hear*. 2020;24:2331216519900589.
-5. De Sousa KC, Manchaiah V, Moore DR, Graham MA, Swanepoel DW. Effectiveness of an over-the-counter self-fitting hearing aid compared with an audiologist-fitted hearing aid: a randomized clinical trial. *JAMA Otolaryngol Head Neck Surg*. 2023;149(6):522-530.
+5. De Sousa KC, Manchaiah V, Moore DR, Graham MA, Swanepoel DW. Effectiveness of an over-the-counter self-fitting hearing aid compared with an audiologist-fitted hearing aid: a randomized clinical trial. *JAMA Otolaryngol Head Neck Surg*. 2023;149(6):522-530. doi:10.1001/jamaoto.2023.0376.
 6. National Academies of Sciences, Engineering, and Medicine. *Hearing Health Care for Adults: Priorities for Improving Access and Affordability*. Washington DC: National Academies Press; 2016.
 7. Livingston G, Huntley J, Liu KY, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. *Lancet*. 2024;404:572-628.
 8. National Institute for Health and Care Excellence (NICE). *Hearing loss in adults: assessment and management* (NG98). 2018, actualizada.

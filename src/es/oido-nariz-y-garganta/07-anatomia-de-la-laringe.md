@@ -12,7 +12,7 @@ rel: sintomas/ronquera, enfermedades/paralisis-de-cuerdas-vocales, enfermedades/
 
 - **Qué es:** La **laringe** es un órgano de unos 5 cm situado en la parte anterior del cuello, entre la faringe y la tráquea, a la altura de las vértebras cervicales C3 a C6 en el adulto. Está formada por **cartílagos** (tiroides, cricoides, aritenoides y epiglotis), unidos por ligamentos y movidos por pequeños **músculos**, y por dentro está tapizada por mucosa que forma las **cuerdas vocales**. Se divide en tres regiones: **supraglotis**, **glotis** y **subglotis**.
 - **Por qué importa:** Tiene tres funciones vitales y por este orden evolutivo: **proteger** la vía respiratoria al tragar, **respirar** y **hablar**. Cuando falla aparecen ronquera, ruido al respirar (estridor), atragantamientos o tos. El cáncer de laringe es uno de los tumores más frecuentes de cabeza y cuello, muy ligado al tabaco y al alcohol, y su primer síntoma suele ser una ronquera persistente.
-- **Qué recomiendan las guías:** Explorar la laringe (laringoscopia) en toda ronquera que dure más de 4 semanas, o antes si hay sospecha de enfermedad grave, y no tratar la ronquera con antibióticos, corticoides o antirreflujo antes de ver la laringe (AAO-HNS 2018); en el Reino Unido, derivar por vía rápida a las personas de 45 años o más con ronquera persistente sin causa clara (NICE NG12).
+- **Qué recomiendan las guías:** Explorar la laringe (laringoscopia) en toda ronquera que dure más de 4 semanas, o antes si hay sospecha de enfermedad grave, y no tratar la ronquera con antibióticos, corticoides o antirreflujo antes de ver la laringe (AAO-HNS 2018); en el Reino Unido, valorar la derivación por la vía de sospecha de cáncer (cita en 2 semanas) de las personas de 45 años o más con ronquera persistente sin causa clara o con un bulto en el cuello sin explicación (NICE NG12).
 - **Cuándo consultar:** Ronquera de más de 3 semanas (antes si fumas), dolor al tragar o de oído persistente de un lado, bulto en el cuello o tos con sangre. **Urgencias** si hay **dificultad para respirar, estridor, babeo o imposibilidad de tragar la saliva**.
 
 ## Dónde está y para qué sirve
@@ -156,7 +156,7 @@ El **logopeda** interviene en la mayoría de los trastornos funcionales y en la 
 ## Fuentes
 
 1. Stachler RJ, Francis DO, Schwartz SR, et al. Clinical practice guideline: hoarseness (dysphonia) (update). *Otolaryngol Head Neck Surg*. 2018;158(1 Suppl):S1-S42.
-2. National Institute for Health and Care Excellence. Suspected cancer: recognition and referral. NICE guideline NG12. Londres: NICE; 2015, con actualizaciones posteriores.
+2. National Institute for Health and Care Excellence. Suspected cancer: recognition and referral. NICE guideline NG12. Londres: NICE; 2015 (última actualización: mayo de 2025). [nice.org.uk/guidance/ng12](https://www.nice.org.uk/guidance/ng12)
 3. Amin MB, et al., eds. *AJCC Cancer Staging Manual*. 8.ª ed. Nueva York: Springer; 2017.
 4. Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. *CA Cancer J Clin*. 2024;74(3):229-63.
 5. Hirano M. Morphological structure of the vocal cord as a vibrator and its variations. *Folia Phoniatr (Basel)*. 1974;26(2):89-94.

@@ -37,7 +37,7 @@ Durante siglos, la otitis supurada era una enfermedad frecuente y peligrosa. La 
 | Años cuarenta | Sulfamidas y penicilina reducen drásticamente la mastoiditis y sus complicaciones | — |
 | 1952-1956 | Timpanoplastia y su clasificación en tipos | Horst Wullstein y Fritz Zöllner (Alemania) |
 | 1953 | Primer microscopio quirúrgico comercial de Zeiss (OPMI 1) | Hans Littmann, con aportaciones de Wullstein |
-| 1953 | Redescubrimiento de la movilización del estribo | Samuel Rosen (Nueva York) |
+| 1952-1953 | Redescubrimiento de la movilización del estribo (descrita en 1953) | Samuel Rosen (Nueva York) |
 | 1954 | Tubos de ventilación transtimpánicos | Beverly Armstrong (EE. UU.) |
 | 1 de mayo de 1956 | Primera estapedectomía con prótesis | John Shea (Memphis) |
 | Años sesenta | Abordajes translaberíntico y de fosa media para el neurinoma del acústico | William House y William Hitselberger (Los Ángeles) |
@@ -62,7 +62,7 @@ A finales del siglo XIX, cirujanos como **Johannes Kessel** (Alemania) y **Camil
 
 La alternativa fue **crear una ventana nueva**. El sueco **Gunnar Holmgren** realizó fenestraciones del conducto semicircular lateral en los años veinte, y el francés **Maurice Sourdille** las perfeccionó en varios tiempos. En **1938**, [Julius Lempert](../../personajes/julius-lempert/), en Nueva York, describió una **fenestración en un solo tiempo** por vía endoaural, con una fresa dental y luz potente. Durante quince años fue el tratamiento estándar de la sordera por otosclerosis, con mejorías útiles aunque incompletas, y su escuela formó a una generación de otólogos.
 
-En **1953**, **Samuel Rosen**, también en Nueva York, comprobó por casualidad, al palpar el estribo antes de una fenestración, que la audición del paciente mejoraba: había **movilizado** el estribo. La técnica se difundió rápidamente, pero en muchos pacientes el estribo volvía a fijarse.
+En **1952**, **Samuel Rosen**, también en Nueva York, comprobó por casualidad, al palpar el estribo antes de una fenestración, que la audición del paciente mejoraba: había **movilizado** el estribo; lo publicó en 1953. La técnica se difundió rápidamente, pero en muchos pacientes el estribo volvía a fijarse.
 
 La solución definitiva llegó el **1 de mayo de 1956**. [John Shea](../../personajes/john-shea/), en Memphis, extirpó el estribo de una paciente, cubrió la ventana oval con un injerto de vena y colocó una **prótesis de polietileno** que unía el yunque con el oído interno. Era la **estapedectomía**. Con los años, la técnica evolucionó hacia la **estapedotomía** (un pequeño orificio en la platina en lugar de su extirpación completa), con prótesis de teflón, platino o titanio y, desde **1980**, con ayuda del láser. Hoy consigue cerrar la diferencia entre la vía aérea y la ósea en la gran mayoría de los pacientes operados por cirujanos experimentados (véase [estapedectomía y estapedotomía](../../tratamientos/estapedectomia-y-estapedotomia/)).
 
@@ -122,9 +122,9 @@ La otología actual combina el **microscopio** con el **endoscopio**, que desde 
 2. Mudry A. The history of the microscope for use in ear surgery. *Am J Otol*. 2000;21(6):877-886.
 3. Nylén CO. The microscope in aural surgery, its first use and later development. *Acta Otolaryngol Suppl*. 1954;116.
 4. Lempert J. Improvement of hearing in cases of otosclerosis: new one stage surgical technic. *Arch Otolaryngol*. 1938;28:42-97.
-5. Rosen S. Mobilization of the stapes to restore hearing in otosclerosis. *N Y State J Med*. 1953;53.
+5. Rosen S. Mobilization of the stapes to restore hearing in otosclerosis. *N Y State J Med*. 1953;53(22):2650-2653.
 6. Shea JJ. Fenestration of the oval window. *Ann Otol Rhinol Laryngol*. 1958;67(4):932-951.
-7. Shea JJ Jr. Forty years of stapes surgery. *Am J Otol*. 1998;19.
+7. Shea JJ Jr. Forty years of stapes surgery. *Am J Otol*. 1998;19(1):52-55.
 8. Wullstein H. Theory and practice of tympanoplasty. *Laryngoscope*. 1956;66(8):1076-1093.
 9. Armstrong BW. A new treatment for chronic secretory otitis media. *AMA Arch Otolaryngol*. 1954;59(6):653-654.
 10. Perkins RC. Laser stapedotomy for otosclerosis. *Laryngoscope*. 1980;90(2):228-240.

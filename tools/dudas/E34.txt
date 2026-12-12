@@ -1,3 +1,7 @@
+ACTUALIZACIÓN 12-12-2026 (2.º turno de verificación, fichas a medias; 28 búsquedas)
+134: Comprobado: uso de la cepa Rubini en la mayoría de CC. AA. entre 1993 y 1999 con baja efectividad y genotipo G predominante en los brotes (fuentes CNE/ISCIII y Rev Esp Salud Pública); el texto es coherente y no se cambia. Sin comprobar: cifras RENAVE recientes, efectividad 80-90 %, incubación, Marin 2018, Garavello 2018, brote inglés.
+
+--- Estado anterior ---
 Lote E34 — revisión científica 12-12-2026 (búsqueda web disponible, cupo limitado)
 
 CORREGIDO (ES y EN): 133 Escudier y McGurk 1999: la incidencia es «al menos 27 y quizá hasta 59 por millón y año» (59 era solo el límite alto); Iro 2009: cinco centros de referencia (no «Alemania y Reino Unido»; «series internacionales»), eliminación completa 80,5 % + parcial 16,7 %, glándula extirpada 2,9 % (conservada ≈97 %). 135 Ringel 2025: Thyroid 2025;35(8):841-985. 136 SIPH: ensayo escandinavo (no sueco), 191 pacientes, sin diferencias en mortalidad ni en morbilidad estudiada (detallada); NICE NG132: PTH si calcio ≥2,5 mmol/L en dos ocasiones con sospecha clínica (no «con síntomas»).

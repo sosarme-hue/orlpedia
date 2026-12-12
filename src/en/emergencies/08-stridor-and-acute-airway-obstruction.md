@@ -75,7 +75,7 @@ See also [noisy breathing](../../sintomas/ruido-al-respirar/).
 
 In the emergency, the priority is **making sure the person can breathe**; tests come afterwards and must never delay airway control.
 
-- **Clinical assessment**: age, speed of onset, fever, possible foreign body, allergies and medicines (ACE inhibitors), previous intubation, thyroid surgery or radiotherapy. In **croup** the **Westley score** is used (level of consciousness, cyanosis, stridor, air entry and recession): mild (≤ 2), moderate (3-7), severe (≥ 8) and impending respiratory failure (≥ 12).
+- **Clinical assessment**: age, speed of onset, fever, possible foreign body, allergies and medicines (ACE inhibitors), previous intubation, thyroid surgery or radiotherapy. In **croup** the **Westley score** is used (level of consciousness, cyanosis, stridor, air entry and recession): mild (≤ 2), moderate (3-7), severe (8-11) and impending respiratory failure (≥ 12).
 - **Pulse oximetry**: normal saturation **does not exclude** severe obstruction; desaturation is a late sign.
 - **[Flexible nasendoscopy](../../pruebas/nasofibrolaringoscopia/)**: in stable adults, the ENT surgeon views the larynx with a flexible endoscope through the nose under local anaesthetic; it is the key examination in angioedema, supraglottitis, tumours and vocal fold paralysis. In children with suspected epiglottitis it is **not done outside theatre**.
 - **Lateral neck X-ray**: may show the "thumb sign" of epiglottitis or prevertebral widening from an abscess, but **must never delay** taking a sick child to theatre.
@@ -107,7 +107,7 @@ In the emergency, the priority is **making sure the person can breathe**; tests 
 
 | Cause | Main treatment |
 |---|---|
-| **Croup** | Single-dose oral **dexamethasone** at all grades (2018 Cochrane review: fewer return visits and admissions); **nebulised adrenaline** if moderate or severe. See [systemic corticosteroids in ENT](../../farmacos/corticoides-sistemicos-en-orl/) |
+| **Croup** | Single-dose oral **dexamethasone** at all grades (Cochrane review: less severe symptoms in the first hours and, in the 2018 version, fewer return visits and shorter hospital stay); **nebulised adrenaline** if moderate or severe. See [systemic corticosteroids in ENT](../../farmacos/corticoides-sistemicos-en-orl/) |
 | **Epiglottitis or supraglottitis** | Do not examine; secure the airway in theatre (intubation by the anaesthetist with ENT ready for tracheostomy); then intravenous antibiotics. Many stable adults are managed with close observation in critical care |
 | **Anaphylaxis** | Immediate **intramuscular adrenaline** (EAACI 2021 and Resuscitation Council UK guidelines), oxygen, fluids; antihistamines and steroids only as add-ons |
 | **ACE inhibitor angioedema** | Stop the ACE inhibitor for good; airway monitoring; adrenaline, antihistamines and steroids work poorly; drugs for hereditary angioedema (icatibant, C1-inhibitor concentrate) have been tried with mixed results |
@@ -164,14 +164,14 @@ Croup lasts a few days and almost always resolves without after-effects. Epiglot
 ## Sources
 
 1. Bjornson CL, Johnson DW. Croup. *Lancet*. 2008;371(9609):329-39.
-2. Gates A, et al. Glucocorticoids for croup in children. *Cochrane Database Syst Rev*. 2018;8:CD001955.
+2. Aregbesola A, Tam CM, Kothari A, Le ML, Ragheb M, Klassen TP. Glucocorticoids for croup in children. *Cochrane Database Syst Rev*. 2023;1:CD001955. doi:10.1002/14651858.CD001955.pub5. (Previous version: Gates A, et al. 2018;8:CD001955.)
 3. Bjornson C, Russell K, Vandermeer B, et al. Nebulized epinephrine for croup in children. *Cochrane Database Syst Rev*. 2013;(10):CD006619.
 4. Muraro A, et al. EAACI guidelines: anaphylaxis (2021 update). *Allergy*. 2022;77(2):357-77.
 5. Resuscitation Council UK. [Emergency treatment of anaphylaxis: guidelines for healthcare providers](https://www.resus.org.uk/library/additional-guidance/guidance-anaphylaxis/emergency-treatment). 2021.
 6. Ahmad I, et al. Difficult Airway Society 2025 guidelines for management of unanticipated difficult tracheal intubation in adults. *Br J Anaesth*. 2026;136(1):283-307. doi:10.1016/j.bja.2025.10.006.
 7. Cook TM, Woodall N, Frerk C; Fourth National Audit Project. Major complications of airway management in the UK: results of the Fourth National Audit Project of the Royal College of Anaesthetists and the Difficult Airway Society. Part 1: anaesthesia. *Br J Anaesth*. 2011;106(5):617-31.
 8. Maurer M, et al. The international WAO/EAACI guideline for the management of hereditary angioedema: the 2021 revision and update. *Allergy*. 2022;77(7):1961-90.
-9. Sociedad Española de Urgencias de Pediatría (SEUP). [Diagnostic and therapeutic protocols in paediatric emergencies: acute laryngitis (croup)](https://seup.org/protocolos/) (in Spanish).
+9. Guirado Rivas C, Luaces Cubells C. Laringitis [Laryngitis]. In: Sociedad Española de Urgencias de Pediatría (SEUP). *Protocolos diagnósticos y terapéuticos en urgencias de pediatría*. 4th ed. 2024. [seup.org](https://seup.org/wp-content/uploads/2024/04/6_Laringitis_4ed.pdf)
 10. NICE Clinical Knowledge Summaries. [Croup](https://cks.nice.org.uk/topics/croup/).
 11. Flint PW, Francis HW, Haughey BH, et al., eds. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Elsevier; 2021 (chapters on acute airway obstruction and paediatric stridor).
 

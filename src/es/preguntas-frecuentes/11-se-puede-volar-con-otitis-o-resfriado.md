@@ -17,11 +17,11 @@ rel: enfermedades/barotrauma-otico, oido-nariz-y-garganta/viajar-en-avion-bucear
 
 ## Por qué el avión afecta a los oídos
 
-Las cabinas de los aviones comerciales están presurizadas, pero no a nivel del mar: por norma, la presión equivale a una altitud de hasta unos **2.400 metros (8.000 pies)**. Según la ley de Boyle, a esa altitud el gas encerrado en una cavidad se expande alrededor de un 25-30 %. En el **despegue** el aire del oído medio sobra y sale con facilidad por la trompa. El problema llega en el **descenso**: la presión exterior aumenta, el oído medio queda en presión negativa y la trompa, que tiende a cerrarse como una válvula, tiene que abrirse de forma activa (al tragar o bostezar) para dejar entrar aire.
+Las cabinas de los aviones comerciales están presurizadas, pero no a nivel del mar: por norma, la presión equivale a una altitud de hasta unos **2.400 metros (8.000 pies)**. Según la ley de Boyle, a esa altitud el gas encerrado en una cavidad se expande alrededor de un tercio (la presión de cabina a 8.000 pies es aproximadamente tres cuartas partes de la del nivel del mar). En el **despegue** el aire del oído medio sobra y sale con facilidad por la trompa. El problema llega en el **descenso**: la presión exterior aumenta, el oído medio queda en presión negativa y la trompa, que tiende a cerrarse como una válvula, tiene que abrirse de forma activa (al tragar o bostezar) para dejar entrar aire.
 
 Si la nariz y la nasofaringe están inflamadas por un [resfriado](../../enfermedades/resfriado-comun/), una [rinitis alérgica](../../enfermedades/rinitis-alergica/) o una otitis, la trompa se abre peor. El tímpano se retrae, duele, se oye «como en una lata» y, si la diferencia de presión es grande, puede salir un derrame o sangre en el oído medio, o incluso romperse el tímpano: es el [barotrauma ótico](../../enfermedades/barotrauma-otico/). Los senos paranasales pueden sufrir lo mismo (barotrauma sinusal), con dolor intenso en la frente o la mejilla.
 
-En un estudio prospectivo danés (Stangerup y colaboradores, *Otology & Neurotology*, 2004), alrededor de 1 de cada 5 adultos y casi la mitad de los niños tenían presión negativa en el oído medio tras el vuelo, y una parte menor mostraba signos de barotrauma en la otoscopia. Los niños son más vulnerables porque su trompa es más corta, horizontal y menos eficaz (ver [disfunción de la trompa de Eustaquio](../../enfermedades/disfuncion-de-la-trompa-de-eustaquio/)).
+En un estudio danés en pasajeros al aterrizar (Stangerup y colaboradores, *Aviation, Space, and Environmental Medicine*, 1998), el 20 % de los adultos y el 40 % de los niños tenían presión negativa en el oído medio (más de 10 hPa), y el 10 % de los adultos y el 22 % de los niños mostraban signos de barotrauma en la otoscopia. Los niños son más vulnerables porque su trompa es más corta, horizontal y menos eficaz (ver [disfunción de la trompa de Eustaquio](../../enfermedades/disfuncion-de-la-trompa-de-eustaquio/)).
 
 ## Situación por situación
 
@@ -76,7 +76,7 @@ Más detalles en [viajar en avión, bucear y oídos](../../oido-nariz-y-garganta
 
 1. Aerospace Medical Association, Medical Guidelines Task Force. Medical considerations for airline travel. [AsMA](https://www.asma.org/).
 2. Mirza S, Richardson H. Otic barotrauma from air travel. *J Laryngol Otol*. 2005;119:366-70.
-3. Stangerup SE, Klokker M, Vesterhauge S, et al. Point prevalence of barotitis and its prevention and treatment with nasal balloon inflation: a prospective, controlled study. *Otol Neurotol*. 2004;25:89-94.
+3. Stangerup SE, Tjernström O, Klokker M, Harcourt J, Stokholm J. Point prevalence of barotitis in children and adults after flight, and effect of autoinflation. *Aviat Space Environ Med*. 1998;69:45-9.
 4. Csortan E, Jones J, Haan M, Brown M. Efficacy of pseudoephedrine for the prevention of barotrauma during air travel. *Ann Emerg Med*. 1994;23:1324-7.
 5. Buchanan BJ, Hoagland J, Fischer PR. Pseudoephedrine and air travel-associated ear pain in children. *Arch Pediatr Adolesc Med*. 1999;153:466-8.
 6. Rosenfeld RM, Tunkel DE, Schwartz SR, et al. Clinical practice guideline: tympanostomy tubes in children (update). *Otolaryngol Head Neck Surg*. 2022;166(1 Suppl):S1-S55.

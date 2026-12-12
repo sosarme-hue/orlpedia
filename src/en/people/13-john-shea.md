@@ -12,14 +12,14 @@ rel: tratamientos/estapedectomia-y-estapedotomia, enfermedades/otosclerosis, per
 ---
 **In brief**
 
-- **Who he was:** John Joseph Shea Jr. (1924–2015), an ear, nose and throat surgeon from Memphis, Tennessee (United States), from a family of doctors.
+- **Who he was:** John Joseph Shea Jr. (1924–2015), an ear, nose and throat surgeon from Memphis, Tennessee (United States), the son of an ENT surgeon in the same city.
 - **What he contributed:** On 1 May 1956 he removed a stapes fixed by otosclerosis, sealed the oval window with a vein graft and fitted a small Teflon replica of the stapes: the first modern **stapedectomy**.
 - **What changed for patients:** Hearing loss due to otosclerosis could now be corrected in a single short operation through the ear canal, with results that last for decades.
 - **Legacy today:** Today's [stapedotomy](../../tratamientos/estapedectomia-y-estapedotomia/), using a laser or microdrill and a piston, is a direct descendant of his technique.
 
 ## Who he was
 
-**John Joseph Shea Jr.** was born in **1924** in **Memphis** into a medical family: his father was already an ENT surgeon in the city. He studied medicine, trained in otolaryngology and completed his training in otology at a time when the specialty was undergoing a technical revolution: the arrival of the **operating microscope** and the first operations to restore hearing (we tell that story in the [history of ear surgery and the operating microscope](../../historia/historia-de-la-cirugia-del-oido-y-el-microscopio-quirurgico/)).
+**John Joseph Shea Jr.** was born in **1924** in **Memphis** into a medical family: his father was already an ENT surgeon in the city. He studied at the University of Notre Dame and Harvard Medical School, trained in otolaryngology and completed his training in otology at a time when the specialty was undergoing a technical revolution: the arrival of the **operating microscope** and the first operations to restore hearing (we tell that story in the [history of ear surgery and the operating microscope](../../historia/historia-de-la-cirugia-del-oido-y-el-microscopio-quirurgico/)).
 
 In the 1950s the main cause of operable hearing loss in young adults was [otosclerosis](../../enfermedades/otosclerosis/): abnormal bone growth around the oval window that **immobilises the stapes**, the last ossicle in the chain, and stops sound reaching the inner ear. The result is a progressive, often bilateral [conductive hearing loss](../../enfermedades/hipoacusia-conductiva/) that appears between the ages of 20 and 40 and sometimes worsens during pregnancy.
 
@@ -39,7 +39,7 @@ Removing the stapes was not a new idea: some 19th-century surgeons had tried it 
 
 ### 1 May 1956
 
-In Memphis, Shea operated on a woman with advanced otosclerosis who was no longer benefiting from the techniques available. Under the microscope he **removed the stapes**, covered the oval window with a **vein graft** and placed a **Teflon replica of the stapes** (polytetrafluoroethylene) between the incus and the graft, made at his request by the engineer **Harry Treace**. The patient's hearing improved immediately.
+In Memphis, Shea operated on a 54-year-old woman whose otosclerosis was so advanced that she could no longer hear even with a hearing aid. Under the microscope he **removed the stapes**, covered the oval window with a **vein graft** and placed a **Teflon replica of the stapes** (polytetrafluoroethylene) between the incus and the graft, made at his request by the engineer **Harry Treace**. The patient's hearing improved immediately.
 
 Shea presented his first cases and published the technique in **1958** in *Annals of Otology, Rhinology & Laryngology* under the title "Fenestration of the oval window". Within a few years stapedectomy had replaced fenestration and mobilisation around the world.
 
@@ -82,7 +82,7 @@ Shea died in **2015**, in his nineties. Whenever otosclerosis is operated on tod
 ## Sources
 
 1. Shea JJ Jr. Fenestration of the oval window. *Ann Otol Rhinol Laryngol*. 1958;67(4):932-951.
-2. Shea JJ Jr. Forty years of stapes surgery. *Am J Otol*. 1998;19(1):52-55.
+2. Shea JJ Jr. Forty years of stapes surgery. *Am J Otol*. 1998;19(1):52-55. [PubMed](https://pubmed.ncbi.nlm.nih.gov/9455948/).
 3. Häusler R. General history of stapedectomy. *Adv Otorhinolaryngol*. 2007;65:1-5.
 4. Vincent R, Sperling NM, Oates J, Jindal M. Surgical findings and long-term hearing results in 3,050 stapedotomies for primary otosclerosis. *Otol Neurotol*. 2006;27(8 Suppl 2):S25-S47.
 5. Flint PW, Francis HW, Haughey BH, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Philadelphia: Elsevier; 2021 (chapter on otosclerosis and stapes surgery).

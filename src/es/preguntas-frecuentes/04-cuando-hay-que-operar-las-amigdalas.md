@@ -11,7 +11,7 @@ rel: tratamientos/amigdalectomia, enfermedades/amigdalitis-recurrente, enfermeda
 **En resumen**
 
 - **Respuesta corta:** Solo en casos seleccionados. Las dos razones principales son la **apnea o los ronquidos con pausas** por amígdalas grandes, sobre todo en niños, y las **amigdalitis de repetición muy frecuentes y bien documentadas**.
-- **Cuánto afecta:** La [amigdalectomía](../../tratamientos/amigdalectomia/) sigue siendo una de las cirugías más frecuentes en la infancia; en Estados Unidos se hacen unas 500.000 al año en menores de 15 años (AAO-HNS, 2019).
+- **Cuánto afecta:** La [amigdalectomía](../../tratamientos/amigdalectomia/) sigue siendo una de las cirugías más frecuentes en la infancia; en Estados Unidos se hacen unas 289.000 amigdalectomías ambulatorias al año en menores de 15 años (AAO-HNS, 2019).
 - **Cómo se decide:** Contando y documentando los episodios (criterios de Paradise) o confirmando el trastorno respiratorio del sueño con la historia clínica y, a veces, una [polisomnografía](../../pruebas/polisomnografia-y-poligrafia-respiratoria/).
 - **Beneficios y riesgos:** Reduce las amigdalitis y mejora la apnea, pero conlleva dolor durante 1-2 semanas y un riesgo real de sangrado.
 - **Cuándo consultar:** Ronquido con pausas respiratorias, amigdalitis muy repetidas, abscesos o una amígdala claramente más grande que la otra en un adulto.

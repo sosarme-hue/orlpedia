@@ -1,3 +1,7 @@
+ACTUALIZACIÓN 12-12-2026 (2.º turno de verificación, fichas a medias; 28 búsquedas)
+08: Corregido: revisión Cochrane de corticoides en el crup actualizada a Aregbesola et al. 2023 (CD001955.pub5), con la de 2018 como versión previa, y descripción del efecto ajustada; escala de Westley: grave 8-11 (antes «≥ 8», solapado con ≥ 12); protocolo SEUP identificado: Guirado Rivas C, Luaces Cubells C, Laringitis, 4.ª ed., 2024 (URL al PDF). Pendiente: crup ~3 %, angioedema por IECA 0,1-0,7 %, año de Hib en España (descrito como «finales de los noventa»), EAACI/WAO (probablemente correctas).
+
+--- Estado anterior ---
 Lote U02 — revisión científica 12-12-2026 (agente verificador, con búsqueda web limitada; PubMed, NCBI y rcseng.ac.uk bloqueados en la red de la sesión).
 
 CORREGIDO: 05 cifra de muertes en España reformulada sin el dato no verificable de 2.511 y del 61 % > 80 años; 05 frase sobre dispositivos de succión antiatragantamiento atribuida a lo verificado (Resuscitation Council UK no los respalda; FDA 2024); 06 referencia ESPGHAN 2023 de imanes completada (Nugud et al., JPGN 2023;76(4):523-32, doi); 07 NPTA: 3,5 % global (0,6 % primaria, 3 % secundaria; Lowe 2007), retirada la reintervención «~1 %», la mortalidad «1 por decenas de miles» y «un cuarto a un tercio vuelven a quirófano»; 07 TXA: Smaily y Cherfane OHNS 2025;172(1), doi 10.1002/ohn.973, RR 0,62 (0,35-1,10) y metaanálisis pediátrico identificado (Almotairi, Cureus 2025, doi 10.7759/cureus.92834).

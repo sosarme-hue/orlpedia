@@ -1,43 +1,11 @@
-REVISIÓN 12-12-2026: NO REALIZADA. El cupo de búsqueda web compartido (200 búsquedas por turno) se agotó antes de empezar este lote; las fichas no se han modificado y todo lo de abajo sigue pendiente.
+Lote Q01 - revisión de verificación 12-12-2026.
 
-Lote Q01 — datos no verificados del todo (12/12/2026)
-Nota general: el cupo de búsqueda web compartido estaba agotado al empezar el lote; no pude hacer ninguna búsqueda. Todo lo siguiente procede de memoria y conviene confirmarlo.
+Corregido: 02 → H.870 citada como estándar OMS-UIT 2019 + Recomendación UIT-T H.870 (03/2022). 03 → añadida la actualización de la guía AAO-HNS de acúfenos (2026; desaconseja fármacos y suplementos de rutina). 04 → «500.000 amigdalectomías» cambiado a ~289.000 ambulatorias/año en <15 años (cifra de la guía AAO-HNS 2019). 05 → Venekamp actualizada a Cochrane 2023 (CD000219.pub5; no reduce el dolor a las 24 h); NNT 20 atribuido a la versión 2015; quitado «8 de cada 10 mejoran solos»; Spurling actualizada a Cochrane 2023 (CD004417.pub6, nuevo título); consenso español actualizado a López Martín et al. An Pediatr 2023;98(5):362-72. ES y EN.
+Comprobado sin cambios: Ameen 2017 (263.000 niños, ~12.500/año); NATTINA Lancet 2023;401:2051-9 (IRR 0,53); guía AAO-HNS amigdalectomía 2019.
 
-01 ¿Es bueno limpiarse los oídos con bastoncillos?
-- Ameen ZS et al., J Pediatr 2017;186:124-30: cifras 263.000 niños (1990-2010) y ~12.500/año; páginas de memoria.
-- Prevalencia del tapón (10 % niños, 5 % adultos sanos) atribuida a la guía AAO-HNS 2017: de memoria.
-- Aaron K et al. Cochrane 2018;7:CD012171 (gotas para la cera): número y año de memoria.
-- Seely DR et al. Laryngoscope 1996;106:1226-9 (velas de oído): páginas de memoria.
-- EN: NICE NG98 desaconseja la jeringa manual y respalda irrigador electrónico o microaspiración: de memoria.
-
-02 ¿Los auriculares dañan el oído?
-- Dillard LK et al. BMJ Glob Health 2022;7:e010501: rango 0,67-1,35 mil millones; número de artículo de memoria.
-- WHO-ITU H.870: «revisión 2022» sin confirmar (edición 2019 segura). URL de la OMS de memoria (ISBN en la ruta).
-- Estándar OMS de lugares de ocio 2022: 100 dB(A) LAeq 15 min; URL de memoria.
-- Límite UE de reproductores personales (85 dB(A) por defecto, aviso antes de superarlo; EN 50332): de memoria.
-- Natarajan N et al. J Clin Med 2023;12:2347: referencia de memoria (volumen/número de artículo sin confirmar).
-- Tabla de tiempos: calculada con tasa de intercambio de 3 dB; los ejemplos de dispositivos son orientativos.
-
-03 ¿Tienen cura los acúfenos?
-- Jarach CM et al. JAMA Neurol 2022;79:888-900: 14,4 % y ~2 % grave; año/páginas de memoria.
-- Biswas R et al. Lancet Reg Health Eur 2022;12:100250: de memoria.
-- Conlon B et al. Sci Transl Med 2020 (eabb2830) y Sci Rep 2022 (10845): identificadores de memoria. FDA De Novo de Lenire en 2023 (marzo): de memoria.
-- Fuller T et al. Cochrane 2020;1:CD012614 y Sereda M et al. Cochrane 2018;12:CD013094: números de memoria.
-- No pude comprobar si existe una actualización de la guía AAO-HNS de acúfenos (2014) ni de NICE NG155 posterior a 2020. Faltan fuentes de 2023-2026 verificadas.
-- Teléfono 024 (España) y Samaritans 116 123 (Reino Unido): de memoria, vigentes a mi conocimiento.
-
-04 ¿Cuándo hay que operar las amígdalas?
-- «Unas 500.000 amigdalectomías/año en menores de 15 años en EE. UU.» (AAO-HNS 2019): de memoria (la guía da ~289.000 ambulatorias en algunas versiones; revisar).
-- NATTINA (Wilson JA et al. Lancet 2023;401:2051-9): «redujo aproximadamente a la mitad los días de dolor de garganta» (razón de tasas ~0,53): de memoria.
-- CHAT (Marcus 2013): ~46 % de normalización espontánea en vigilancia: de memoria.
-- Hemorragia posamigdalectomía 2-4 %: rango orientativo de memoria.
-- Consenso SEORL-AEP (Cervera Escario 2006, Acta ORL Esp 57:59-65): referencia de memoria; no comprobé si hay un documento español más reciente.
-- Restricción de la codeína (EMA/AEMPS/MHRA 2013): de memoria.
-
-05 ¿Hacen falta antibióticos para la otitis?
-- Venekamp RP et al. Cochrane 2015;6:CD000219: NNT ~20 a los 2-3 días, NNH ~14; «8 de cada 10 mejoran solos en 2-3 días»: de memoria. No pude comprobar si hay una actualización de 2023 de esta revisión.
-- NICE NG91 «actualizada en 2022»: de memoria (creo que añadió gotas anestésicas).
-- Del Castillo Martín F et al. An Pediatr 2012;77:345.e1-8: no pude comprobar si existe una actualización del consenso AEP-SEIP (2023?).
-- Spurling GKP et al. Cochrane 2017;9:CD004417 y Hoberman A NEJM 2011;364:105-15: de memoria.
-- Consumo de antibióticos en España por encima de la media europea (ECDC): de memoria, sin año concreto.
-- Faltan fuentes de 2023-2026 verificadas en 04 (salvo NATTINA) y 05.
+Queda sin comprobar con fuente primaria:
+01: prevalencias de tapón AAO-HNS 2017; Aaron 2018 CD012171; Seely 1996; NG98 y métodos de extracción.
+02: estándar OMS de locales (100 dB(A)/15 min); EN 50332; Natarajan 2023 (de memoria, coherente).
+03: Jarach 2022 (14,4 %/~2 %), Biswas 2022, Conlon 2020/2022, Lenire FDA 2023, Fuller 2020, Sereda 2018 (de memoria, coherentes); autores y volumen de la guía AAO-HNS 2026; NG155 sin comprobar actualización; teléfonos 024 y 116 123.
+04: CHAT 46 %; hemorragia 2-4 %; Cervera Escario 2006 (no se buscó documento español más reciente); codeína 2013.
+05: Venekamp 2023: cifras a 2-3 días no obtenidas (cochranelibrary.com no accesible); NG91 2022; Hoberman 2011; consumo de antibióticos en España (ECDC) sin año; nombres completos de autores del consenso 2023.

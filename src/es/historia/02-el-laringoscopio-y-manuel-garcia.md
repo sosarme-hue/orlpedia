@@ -99,5 +99,5 @@ García no era médico, pero su experimento unió para siempre **la música y la
 5. Stevenson RS, Guthrie D. *A History of Oto-Laryngology*. Edimburgo: E. & S. Livingstone; 1949.
 6. Weir N. *Otolaryngology: An Illustrated History*. Londres: Butterworths; 1990.
 7. Stachler RJ, Francis DO, Schwartz SR, et al. Clinical practice guideline: hoarseness (dysphonia) (update). *Otolaryngology–Head and Neck Surgery*. 2018;158(1 Suppl):S1-S42.
-8. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). Londres: NICE; 2015, actualizada.
+8. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). Londres: NICE; 2015, actualizada en 2025.
 9. Wellcome Collection. Retrato y documentación de Manuel García; espejos laríngeos del siglo XIX. Londres.

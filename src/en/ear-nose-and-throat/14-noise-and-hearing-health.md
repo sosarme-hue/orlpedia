@@ -40,7 +40,7 @@ The consequences go beyond "hearing less": [tinnitus](../../enfermedades/acufeno
 - **Worldwide:** more than 1.5 billion people with hearing loss and about 430 million with disabling hearing loss; the WHO projects 2.5 billion by 2050 if nothing is done (World report on hearing, 2021).
 - **Occupational noise:** a classic WHO estimate (Nelson and colleagues, 2005) attributed around **16%** of disabling adult hearing loss worldwide to noise at work. Noise-induced hearing loss is one of the most frequently reported occupational diseases in Europe.
 - **Leisure:** a meta-analysis (Dillard and colleagues, *BMJ Global Health*, 2022) estimated that between 670 million and 1.35 billion people aged 12 to 34 may be at risk from unsafe listening. See [safe listening](../escucha-segura-auriculares-conciertos-y-ocio/).
-- **Environmental noise:** the European Environment Agency estimates that **more than one in five people** in Europe are exposed to road traffic noise at levels harmful to health (55 dB Lden or more), with thousands of premature deaths and millions of people highly annoyed or with disturbed sleep each year.
+- **Environmental noise:** the European Environment Agency estimates that **more than one in five people** in Europe are exposed to transport noise at levels harmful to health, mainly from road traffic (about 92 million people above 55 dB Lden), according to its 2025 report, with thousands of premature deaths and millions of people highly annoyed or with disturbed sleep each year.
 
 ## Sound levels and exposure time
 
@@ -138,13 +138,13 @@ The GP takes a **noise history** (work, leisure, firearms, music) and asks about
 
 1. World Health Organization. [World report on hearing](https://www.who.int/publications/i/item/9789240020481). Geneva: WHO; 2021.
 2. World Health Organization. [Deafness and hearing loss: fact sheet](https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss). Current version.
-3. World Health Organization, International Telecommunication Union. Safe listening devices and systems: a WHO-ITU standard (ITU-T H.870). Geneva: WHO/ITU; 2019 (revised 2022).
+3. World Health Organization, International Telecommunication Union. [Safe listening devices and systems: a WHO-ITU standard](https://www.who.int/publications/i/item/9789241515276). Geneva: WHO/ITU; 2019. Recommendation [ITU-T H.870 (03/2022)](https://www.itu.int/rec/T-REC-H.870-202203-I/en).
 4. World Health Organization Regional Office for Europe. Environmental noise guidelines for the European Region. Copenhagen: WHO Europe; 2018.
 5. Spain. [Royal Decree 286/2006 of 10 March on the protection of workers' health and safety from the risks of exposure to noise](https://www.boe.es/buscar/act.php?id=BOE-A-2006-4414). BOE; 2006.
 6. Spain. Royal Decree 1299/2006 of 10 November approving the list of occupational diseases. BOE; 2006.
 7. Spain. Law 37/2003 of 17 November on Noise. BOE; 2003.
 8. Health and Safety Executive. Controlling noise at work: The Control of Noise at Work Regulations 2005. Guidance on regulations (L108). 3rd ed. HSE; 2021.
-9. European Environment Agency. Environmental noise in Europe. Copenhagen: EEA; current edition.
+9. European Environment Agency. [Environmental noise in Europe — 2025](https://www.eea.europa.eu/en/analysis/publications/environmental-noise-in-europe-2025). EEA Report 05/2025. Copenhagen: EEA; 2025.
 10. Nelson DI, Nelson RY, Concha-Barrientos M, Fingerhut M. The global burden of occupational noise-induced hearing loss. *Am J Ind Med*. 2005;48(6):446-58.
 11. Dillard LK, Arunda MO, Lopez-Perez L, et al. Prevalence and global estimates of unsafe listening practices in adolescents and young adults: a systematic review and meta-analysis. *BMJ Glob Health*. 2022;7:e010501.
 12. Kujawa SG, Liberman MC. Adding insult to injury: cochlear nerve degeneration after "temporary" noise-induced hearing loss. *J Neurosci*. 2009;29:14077-85.

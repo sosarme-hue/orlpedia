@@ -17,7 +17,7 @@ rel: audiologia/implante-coclear-en-adultos, audiologia/implante-coclear-en-nino
 
 ## Where we have come from
 
-A [cochlear implant](../../audiologia/implante-coclear-en-adultos/) has an internal part, placed by [surgery](../../tratamientos/cirugia-del-implante-coclear/) with an electrode inside the cochlea, and an external processor that picks up sound and turns it into electrical pulses that stimulate the auditory nerve directly, bypassing damaged hair cells. **More than a million** devices have now been implanted worldwide.
+A [cochlear implant](../../audiologia/implante-coclear-en-adultos/) has an internal part, placed by [surgery](../../tratamientos/cirugia-del-implante-coclear/) with an electrode inside the cochlea, and an external processor that picks up sound and turns it into electrical pulses that stimulate the auditory nerve directly, bypassing damaged hair cells. Worldwide, the number of implants has now passed **one million** (Zeng, *JASA Express Letters*, 2022).
 
 For decades implants were offered only to people with **profound bilateral deafness** (thresholds above 90 dB) who understood almost nothing with [hearing aids](../../audiologia/audifonos-tipos-y-adaptacion/). Results with thinner electrodes, less traumatic surgery and better processors have been so good that many implant users now **understand speech better than many people with severe hearing loss using hearing aids**. Hence the question: why wait for deafness to be total?
 
@@ -25,8 +25,8 @@ For decades implants were offered only to people with **profound bilateral deafn
 
 | Area | Classic criterion | Current expanded criterion |
 |---|---|---|
-| Degree of loss (adults) | Profound bilateral (>90 dB) | Severe to profound; in the UK (NICE TA566, 2019), ≥80 dB HL at two or more frequencies between 500 and 4,000 Hz |
-| Understanding with hearing aids | Almost none | NICE: <50% of words at 70 dB; Medicare (USA, 2022): ≤60% of sentences in the best-aided condition |
+| Degree of loss (adults) | Profound bilateral (>90 dB) | Severe to profound; in the UK (NICE TA566, 2019), >80 dB HL at two or more frequencies between 500 and 4,000 Hz in both ears |
+| Understanding with hearing aids | Almost none | NICE: <50% of words (Arthur Boothroyd test) at 70 dBA; Medicare (USA, 2022): ≤60% of sentences in the best-aided condition |
 | Minimum age | 12-24 months | 9 months by licence (FDA, 2020); earlier in selected cases (meningitis with risk of ossification) |
 | Maximum age | Implicit, "too old" | **None**: what counts is general health and motivation |
 | Single-sided or asymmetric deafness | No | Yes (FDA, 2019 and 2022, from age 5; many European countries) |
@@ -106,4 +106,5 @@ In **Spain**, cochlear implants are included in the National Health System's **c
 7. Livingston G, Huntley J, Liu KY, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. *Lancet*. 2024;404:572-628.
 8. Manrique M, Ramos Á, de Paula Vernetta C, et al. Clinical guideline on cochlear implants [Guía clínica sobre implantes cocleares]. *Acta Otorrinolaringol Esp*. 2019;70:47-54.
 9. Joint Committee on Infant Hearing. Year 2019 Position Statement. *J Early Hear Detect Interv*. 2019;4:1-44.
-10. Centers for Medicare & Medicaid Services. National Coverage Determination for Cochlear Implantation (50.3), 2022 revision.
+10. Centers for Medicare & Medicaid Services. [National Coverage Determination: Cochlear Implantation (50.3)](https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=245). Decision of 26 September 2022 (CAG-00107R).
+11. Zeng FG. Celebrating the one millionth cochlear implant. *JASA Express Lett*. 2022. [PubMed 36154048](https://pubmed.ncbi.nlm.nih.gov/36154048/).

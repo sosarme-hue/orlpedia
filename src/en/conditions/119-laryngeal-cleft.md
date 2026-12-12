@@ -39,7 +39,7 @@ Some authors add a **type 0** or **submucous cleft** (the cricoid is open poster
 
 - Estimated incidence is **1 in 10,000 to 20,000 live births**, a small fraction of congenital laryngeal anomalies (Leboulanger and Garabédian, *Orphanet J Rare Dis*, 2011). It is slightly commoner in **boys**.
 - Since paediatric ENT teams began routinely probing the interarytenoid region in children with aspiration, **many more type 1 clefts** are being diagnosed: in some series of infants investigated for unexplained aspiration they are found in an appreciable proportion. Classic incidence figures therefore probably **underestimate** mild forms.
-- In up to **20%** of cases there is associated **oesophageal atresia or tracheo-oesophageal fistula**, and other airway anomalies (laryngomalacia, tracheobronchomalacia) or reflux are common.
+- Between **16% and 68%** of cases, depending on the series, have **other congenital anomalies**, mainly gastrointestinal and airway: **oesophageal atresia or tracheo-oesophageal fistula**, laryngomalacia, tracheobronchomalacia or reflux (Leboulanger and Garabédian, 2011).
 - Neither Spain nor the UK has a dedicated registry; children are treated in paediatric airway units at tertiary hospitals.
 
 ## Causes and associated conditions
@@ -161,7 +161,7 @@ The outlook depends mainly on the **type** and on **associated anomalies**. Chil
 
 1. Benjamin B, Inglis A. Minor congenital laryngeal clefts: diagnosis and classification. *Ann Otol Rhinol Laryngol*. 1989;98:417-20.
 2. Yeung JC, Balakrishnan K, Cheng ATL, et al. International Pediatric Otolaryngology Group: consensus guidelines on the diagnosis and management of type I laryngeal clefts. *Int J Pediatr Otorhinolaryngol*. 2017;101:51-6.
-3. Leboulanger N, Garabédian EN. Laryngo-tracheo-oesophageal clefts. *Orphanet J Rare Dis*. 2011;6:81.
+3. Leboulanger N, Garabédian EN. Laryngo-tracheo-oesophageal clefts. *Orphanet J Rare Dis*. 2011;6:81. doi:10.1186/1750-1172-6-81
 4. Sandu K, Monnier P. Endoscopic laryngotracheal cleft repair without tracheotomy or intubation. *Laryngoscope*. 2006;116:630-4.
 5. Johnston DR, Watters K, Ferrari LR, Rahbar R. Laryngeal cleft: evaluation and management. *Int J Pediatr Otorhinolaryngol*. 2014;78:905-11.
 6. Rahbar R, Rouillard I, Roger G, et al. The presentation and management of laryngeal cleft: a 10-year experience. *Arch Otolaryngol Head Neck Surg*. 2006;132:1335-41.

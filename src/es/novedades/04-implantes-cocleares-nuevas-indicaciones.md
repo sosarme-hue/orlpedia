@@ -17,7 +17,7 @@ rel: audiologia/implante-coclear-en-adultos, audiologia/implante-coclear-en-nino
 
 ## De dónde venimos
 
-El [implante coclear](../../audiologia/implante-coclear-en-adultos/) es un dispositivo con una parte interna, implantada mediante [cirugía](../../tratamientos/cirugia-del-implante-coclear/) con un electrodo dentro de la cóclea, y un procesador externo que capta el sonido y lo convierte en impulsos eléctricos que estimulan directamente el nervio auditivo, saltándose las células ciliadas dañadas. En el mundo se han colocado ya **más de un millón** de dispositivos.
+El [implante coclear](../../audiologia/implante-coclear-en-adultos/) es un dispositivo con una parte interna, implantada mediante [cirugía](../../tratamientos/cirugia-del-implante-coclear/) con un electrodo dentro de la cóclea, y un procesador externo que capta el sonido y lo convierte en impulsos eléctricos que estimulan directamente el nervio auditivo, saltándose las células ciliadas dañadas. En el mundo se ha superado ya **el millón** de implantes (Zeng, *JASA Express Letters*, 2022).
 
 Durante décadas solo se implantaba a personas con **sordera profunda bilateral** (umbrales de más de 90 dB) que no entendían prácticamente nada con [audífonos](../../audiologia/audifonos-tipos-y-adaptacion/). Los resultados con electrodos más finos, cirugía menos traumática y mejores procesadores han sido tan buenos que hoy muchos pacientes con implante **entienden mejor que muchas personas con hipoacusia severa que usan audífonos**. De ahí la pregunta: ¿por qué esperar a que la sordera sea total?
 
@@ -25,8 +25,8 @@ Durante décadas solo se implantaba a personas con **sordera profunda bilateral*
 
 | Ámbito | Criterio clásico | Criterio actual ampliado |
 |---|---|---|
-| Grado de pérdida (adultos) | Profunda bilateral (>90 dB) | Severa a profunda; en el Reino Unido (NICE TA566, 2019), ≥80 dB en al menos dos frecuencias entre 500 y 4.000 Hz |
-| Comprensión con audífonos | Casi nula | NICE: <50 % de palabras a 70 dB; Medicare (EE. UU., 2022): ≤60 % de frases en el mejor oído ayudado |
+| Grado de pérdida (adultos) | Profunda bilateral (>90 dB) | Severa a profunda; en el Reino Unido (NICE TA566, 2019), >80 dB HL en al menos dos frecuencias entre 500 y 4.000 Hz en ambos oídos |
+| Comprensión con audífonos | Casi nula | NICE: <50 % de palabras (prueba de Arthur Boothroyd) a 70 dBA; Medicare (EE. UU., 2022): ≤60 % de frases en el mejor oído ayudado |
 | Edad mínima | 12-24 meses | 9 meses por ficha técnica (FDA, 2020); antes en casos seleccionados (meningitis con riesgo de osificación) |
 | Edad máxima | Implícita, "demasiado mayor" | **Ninguna**: lo que cuenta es la salud general y la motivación |
 | Sordera unilateral o asimétrica | No | Sí (FDA, 2019 y 2022, desde los 5 años; numerosos países europeos) |
@@ -106,4 +106,5 @@ El implante coclear está incluido en la **cartera común de servicios** del Sis
 7. Livingston G, Huntley J, Liu KY, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. *Lancet*. 2024;404:572-628.
 8. Manrique M, Ramos Á, de Paula Vernetta C, et al. Guía clínica sobre implantes cocleares. *Acta Otorrinolaringol Esp*. 2019;70:47-54.
 9. Joint Committee on Infant Hearing. Year 2019 Position Statement. *J Early Hear Detect Interv*. 2019;4:1-44.
-10. Centers for Medicare & Medicaid Services. National Coverage Determination for Cochlear Implantation (50.3), revisión de 2022.
+10. Centers for Medicare & Medicaid Services. [National Coverage Determination: Cochlear Implantation (50.3)](https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=245). Decisión de 26 de septiembre de 2022 (CAG-00107R).
+11. Zeng FG. Celebrating the one millionth cochlear implant. *JASA Express Lett*. 2022. [PubMed 36154048](https://pubmed.ncbi.nlm.nih.gov/36154048/).

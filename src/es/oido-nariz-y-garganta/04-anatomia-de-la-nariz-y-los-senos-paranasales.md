@@ -12,7 +12,7 @@ rel: sintomas/nariz-tapada, pruebas/endoscopia-nasal, pruebas/tc-de-senos-parana
 
 - **Qué es:** La nariz es la puerta de entrada de la vía respiratoria. Por dentro la divide el **tabique** y en sus paredes laterales hay tres **cornetes** que aumentan la superficie de la mucosa. Alrededor, dentro de los huesos de la cara, hay cuatro pares de **senos paranasales** (maxilares, etmoidales, frontales y esfenoidales), cavidades con aire que drenan a la nariz por orificios pequeños.
 - **Por qué importa:** La nariz acondiciona los más de 10.000 litros de aire que respiramos al día, filtra partículas y microbios, aloja el olfato y aporta en torno a la mitad de la resistencia al paso del aire de toda la vía respiratoria. La rinosinusitis crónica afecta a cerca del 11 % de los adultos europeos (GA2LEN, 2011) y alrededor del 60 % de las personas tendrá alguna vez una hemorragia nasal (AAO-HNS, 2020).
-- **Qué recomiendan las guías:** No usar descongestionantes tópicos más de 5-7 días; no pedir radiografías ni TC en la rinosinusitis aguda no complicada; reservar la TC para la rinosinusitis crónica que no responde al tratamiento, las complicaciones o la planificación quirúrgica (EPOS 2020; AAO-HNS 2025).
+- **Qué recomiendan las guías:** No usar descongestionantes tópicos más de 5-7 días; no pedir radiografías ni TC en la rinosinusitis aguda salvo sospecha de complicación o de otro diagnóstico; reservar la TC para la rinosinusitis crónica que no responde al tratamiento, las complicaciones o la planificación quirúrgica (EPOS 2020; AAO-HNS 2025).
 - **Cuándo consultar:** Si tienes la nariz tapada de un solo lado de forma persistente, sobre todo con sangre o mal olor; pérdida de olfato que no se recupera; o síntomas nasales de más de 12 semanas. **Urgencias** si una sinusitis se acompaña de hinchazón alrededor del ojo, visión doble o dolor de cabeza intenso con rigidez de nuca, o si un sangrado no cede tras 20 minutos de presión.
 
 ## La nariz externa
@@ -132,7 +132,7 @@ La radiografía simple de senos está prácticamente abandonada.
 
 1. Fokkens WJ, et al. European Position Paper on Rhinosinusitis and Nasal Polyps 2020 (EPOS 2020). *Rhinology*. 2020;58(Suppl S29):1-464.
 2. Fokkens WJ, et al. EPOS/EUFOREA update on indication and evaluation of biologics in chronic rhinosinusitis with nasal polyps 2023. *Rhinology*. 2023;61:194-202.
-3. American Academy of Otolaryngology–Head and Neck Surgery Foundation. Clinical practice guideline: adult sinusitis update. *Otolaryngol Head Neck Surg*. 2025;173(Suppl 1):S1-S56. doi:10.1002/ohn.1344.
+3. Payne SC, et al. Clinical practice guideline: adult sinusitis update (AAO-HNSF). *Otolaryngol Head Neck Surg*. 2025;173(Suppl 1):S1-S56. doi:10.1002/ohn.1344.
 4. Hastan D, et al. Chronic rhinosinusitis in Europe: an underestimated disease. A GA2LEN study. *Allergy*. 2011;66:1216-23.
 5. Tunkel DE, et al. Clinical practice guideline: nosebleed (epistaxis). *Otolaryngol Head Neck Surg*. 2020;162(1 Suppl):S1-S38.
 6. Orlandi RR, et al. International consensus statement on allergy and rhinology: rhinosinusitis 2021. *Int Forum Allergy Rhinol*. 2021;11:213-739.

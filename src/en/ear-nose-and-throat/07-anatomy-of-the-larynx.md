@@ -12,7 +12,7 @@ rel: sintomas/ronquera, enfermedades/paralisis-de-cuerdas-vocales, enfermedades/
 
 - **What it is:** The **larynx** is an organ about 5 cm long at the front of the neck, between the pharynx and the trachea, level with the cervical vertebrae C3 to C6 in adults. It is made of **cartilages** (thyroid, cricoid, arytenoids and epiglottis) joined by ligaments and moved by small **muscles**, and lined inside by mucosa that forms the **vocal folds** (vocal cords). It has three regions: **supraglottis**, **glottis** and **subglottis**.
 - **Why it matters:** It has three vital functions, in this evolutionary order: **protecting** the airway during swallowing, **breathing** and **speaking**. When it fails, hoarseness, noisy breathing (stridor), choking or coughing appear. Laryngeal cancer is one of the commonest head and neck tumours, closely linked to tobacco and alcohol, and its first symptom is often persistent hoarseness.
-- **What the guidelines recommend:** Examine the larynx (laryngoscopy) in any hoarseness lasting more than 4 weeks, or sooner if serious disease is suspected, and do not treat hoarseness with antibiotics, steroids or anti-reflux drugs before the larynx has been seen (AAO-HNS 2018); in the UK, refer people aged 45 and over with persistent unexplained hoarseness on the suspected cancer pathway (NICE NG12).
+- **What the guidelines recommend:** Examine the larynx (laryngoscopy) in any hoarseness lasting more than 4 weeks, or sooner if serious disease is suspected, and do not treat hoarseness with antibiotics, steroids or anti-reflux drugs before the larynx has been seen (AAO-HNS 2018); in the UK, consider a suspected cancer pathway referral (appointment within 2 weeks) for people aged 45 and over with persistent unexplained hoarseness or an unexplained lump in the neck (NICE NG12).
 - **When to get help:** Hoarseness for more than 3 weeks (sooner if you smoke), persistent one-sided pain on swallowing or earache, a neck lump or coughing up blood. **Act immediately** if there is **difficulty breathing, stridor, drooling or inability to swallow saliva**.
 
 ## Where it is and what it does
@@ -156,7 +156,7 @@ The **speech and language therapist** is involved in most functional disorders a
 ## Sources
 
 1. Stachler RJ, Francis DO, Schwartz SR, et al. Clinical practice guideline: hoarseness (dysphonia) (update). *Otolaryngol Head Neck Surg*. 2018;158(1 Suppl):S1-S42.
-2. National Institute for Health and Care Excellence. Suspected cancer: recognition and referral. NICE guideline NG12. London: NICE; 2015, with later updates.
+2. National Institute for Health and Care Excellence. Suspected cancer: recognition and referral. NICE guideline NG12. London: NICE; 2015 (last updated May 2025). [nice.org.uk/guidance/ng12](https://www.nice.org.uk/guidance/ng12)
 3. Amin MB, et al., eds. *AJCC Cancer Staging Manual*. 8th ed. New York: Springer; 2017.
 4. Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. *CA Cancer J Clin*. 2024;74(3):229-63.
 5. Hirano M. Morphological structure of the vocal cord as a vibrator and its variations. *Folia Phoniatr (Basel)*. 1974;26(2):89-94.

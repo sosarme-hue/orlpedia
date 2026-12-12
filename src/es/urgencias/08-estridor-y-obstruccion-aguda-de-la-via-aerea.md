@@ -75,7 +75,7 @@ Ver también [ruido al respirar](../../sintomas/ruido-al-respirar/).
 
 En la urgencia, la prioridad es **asegurar que la persona respira**; las pruebas vienen después y nunca deben retrasar el control de la vía aérea.
 
-- **Valoración clínica**: edad, rapidez de inicio, fiebre, posible cuerpo extraño, alergias y fármacos (IECA), antecedentes de intubación, cirugía de tiroides o radioterapia. En el **crup** se usa la **escala de Westley** (nivel de conciencia, cianosis, estridor, entrada de aire y tiraje): leve (≤ 2), moderado (3-7), grave (≥ 8) e insuficiencia respiratoria inminente (≥ 12).
+- **Valoración clínica**: edad, rapidez de inicio, fiebre, posible cuerpo extraño, alergias y fármacos (IECA), antecedentes de intubación, cirugía de tiroides o radioterapia. En el **crup** se usa la **escala de Westley** (nivel de conciencia, cianosis, estridor, entrada de aire y tiraje): leve (≤ 2), moderado (3-7), grave (8-11) e insuficiencia respiratoria inminente (≥ 12).
 - **Pulsioximetría**: una saturación normal **no descarta** una obstrucción grave; la desaturación es un signo tardío.
 - **[Nasofibrolaringoscopia](../../pruebas/nasofibrolaringoscopia/)**: en adultos estables, el otorrinolaringólogo visualiza la laringe con un endoscopio flexible por la nariz, con anestesia local; es la exploración clave en el angioedema, la supraglotitis, los tumores y la parálisis de cuerdas vocales. En niños con sospecha de epiglotitis **no se hace fuera del quirófano**.
 - **Radiografía lateral de cuello**: puede mostrar el «signo del pulgar» de la epiglotitis o el ensanchamiento prevertebral del absceso, pero **nunca debe retrasar** el traslado a quirófano de un niño grave.
@@ -107,7 +107,7 @@ En la urgencia, la prioridad es **asegurar que la persona respira**; las pruebas
 
 | Causa | Tratamiento principal |
 |---|---|
-| **Crup** | **Dexametasona** oral en dosis única en todos los grados (revisión Cochrane de 2018: reduce las visitas de vuelta y los ingresos); **adrenalina nebulizada** si es moderado o grave. Ver [corticoides sistémicos en ORL](../../farmacos/corticoides-sistemicos-en-orl/) |
+| **Crup** | **Dexametasona** oral en dosis única en todos los grados (revisión Cochrane: reduce la gravedad de los síntomas en las primeras horas y, en la versión de 2018, las visitas de vuelta y la estancia hospitalaria); **adrenalina nebulizada** si es moderado o grave. Ver [corticoides sistémicos en ORL](../../farmacos/corticoides-sistemicos-en-orl/) |
 | **Epiglotitis o supraglotitis** | No explorar; asegurar la vía aérea en quirófano (intubación por el anestesista con el ORL preparado para traqueotomía); después antibióticos intravenosos. Muchos adultos estables se tratan con vigilancia estrecha en una unidad de críticos |
 | **Anafilaxia** | **Adrenalina intramuscular** inmediata (guías EAACI 2021 y Resuscitation Council UK), oxígeno, sueros; antihistamínicos y corticoides solo como complemento |
 | **Angioedema por IECA** | Retirar el IECA para siempre; vigilancia de la vía aérea; la adrenalina, los antihistamínicos y los corticoides funcionan poco; los fármacos del angioedema hereditario (icatibant, concentrado de inhibidor de C1) se han probado con resultados irregulares |
@@ -164,14 +164,14 @@ El crup dura pocos días y casi siempre se cura sin secuelas. La epiglotitis tra
 ## Fuentes
 
 1. Bjornson CL, Johnson DW. Croup. *Lancet*. 2008;371(9609):329-39.
-2. Gates A, et al. Glucocorticoids for croup in children. *Cochrane Database Syst Rev*. 2018;8:CD001955.
+2. Aregbesola A, Tam CM, Kothari A, Le ML, Ragheb M, Klassen TP. Glucocorticoids for croup in children. *Cochrane Database Syst Rev*. 2023;1:CD001955. doi:10.1002/14651858.CD001955.pub5. (Versión previa: Gates A, et al. 2018;8:CD001955.)
 3. Bjornson C, Russell K, Vandermeer B, et al. Nebulized epinephrine for croup in children. *Cochrane Database Syst Rev*. 2013;(10):CD006619.
 4. Muraro A, et al. EAACI guidelines: anaphylaxis (2021 update). *Allergy*. 2022;77(2):357-77.
 5. Resuscitation Council UK. [Emergency treatment of anaphylaxis: guidelines for healthcare providers](https://www.resus.org.uk/library/additional-guidance/guidance-anaphylaxis/emergency-treatment). 2021.
 6. Ahmad I, et al. Difficult Airway Society 2025 guidelines for management of unanticipated difficult tracheal intubation in adults. *Br J Anaesth*. 2026;136(1):283-307. doi:10.1016/j.bja.2025.10.006.
 7. Cook TM, Woodall N, Frerk C; Fourth National Audit Project. Major complications of airway management in the UK: results of the Fourth National Audit Project of the Royal College of Anaesthetists and the Difficult Airway Society. Part 1: anaesthesia. *Br J Anaesth*. 2011;106(5):617-31.
 8. Maurer M, et al. The international WAO/EAACI guideline for the management of hereditary angioedema: the 2021 revision and update. *Allergy*. 2022;77(7):1961-90.
-9. Sociedad Española de Urgencias de Pediatría (SEUP). [Protocolos diagnósticos y terapéuticos en urgencias de pediatría: laringitis aguda (crup)](https://seup.org/protocolos/).
+9. Guirado Rivas C, Luaces Cubells C. Laringitis. En: Sociedad Española de Urgencias de Pediatría (SEUP). *Protocolos diagnósticos y terapéuticos en urgencias de pediatría*. 4.ª ed. 2024. [seup.org](https://seup.org/wp-content/uploads/2024/04/6_Laringitis_4ed.pdf)
 10. NICE Clinical Knowledge Summaries. [Croup](https://cks.nice.org.uk/topics/croup/).
 11. Flint PW, Francis HW, Haughey BH, et al., eds. *Cummings Otolaryngology–Head and Neck Surgery*. 7.ª ed. Elsevier; 2021 (capítulos de obstrucción aguda de la vía aérea y estridor pediátrico).
 

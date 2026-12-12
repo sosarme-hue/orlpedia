@@ -11,7 +11,7 @@ rel: sintomas/bulto-en-el-cuello, enfermedades/quiste-del-conducto-tirogloso, en
 **In brief**
 
 - **What it is:** A cyst, a sinus (blind-ending opening) or a fistula (a complete tract between the skin and the pharynx or ear canal) arising from remnants of the embryo's **pharyngeal (branchial) arches and clefts**. They are benign.
-- **How common it is:** They are the **second most common congenital neck mass** after thyroglossal cysts, accounting for around 20-30% of these anomalies in paediatric series. **Second arch** anomalies make up the vast majority (around 90-95%).
+- **How common it is:** They are the **second most common congenital neck mass** after thyroglossal cysts, accounting for around 20-30% of these anomalies in paediatric series. **Second arch** anomalies make up the vast majority (around 90% in classic reviews, somewhat fewer in some paediatric series, such as 69% in Schroeder and colleagues, 2007).
 - **Symptoms or how it is found:** A soft lump on the side of the neck, in front of the sternocleidomastoid muscle, that grows or becomes infected with colds; or a **tiny opening** low in the neck that has leaked mucus since birth. First arch anomalies appear next to the ear or in the ear canal; third and fourth arch anomalies present as repeated abscesses or thyroiditis on the left side.
 - **Treatment and follow-up:** Treat infections and then **remove the cyst or tract completely**, once the infection has settled. Fourth arch anomalies can be treated by endoscopic cautery of the internal opening in the piriform sinus.
 - **When to get help:** See your GP about any lump or discharging opening in the neck. Go to A&E if it swells quickly with fever, severe pain, difficulty swallowing or breathing. In an **adult**, especially over 40, a cystic lump on the side of the neck that persists for more than 2-3 weeks must be investigated to rule out cancer.
@@ -32,8 +32,8 @@ The course of each anomaly is predictable because it passes between structures d
 
 | Type | Frequency | Where it appears | Course and relations |
 |---|---|---|---|
-| **First cleft** | 1-8% | Next to the ear, in front of or below the lobe, at the angle of the jaw, or in the ear canal | Passes through the parotid, closely related to the **facial nerve**; may open into the ear canal |
-| **Second cleft** | About 90-95% | Front border of the sternocleidomastoid, upper-middle third (cyst) or lower third (fistula opening) | Runs up between the internal and external carotid arteries, above the hypoglossal nerve, to the **tonsillar fossa** |
+| **First cleft** | 1-8% (up to 18% in one paediatric series) | Next to the ear, in front of or below the lobe, at the angle of the jaw, or in the ear canal | Passes through the parotid, closely related to the **facial nerve**; may open into the ear canal |
+| **Second cleft** | About 70-90% | Front border of the sternocleidomastoid, upper-middle third (cyst) or lower third (fistula opening) | Runs up between the internal and external carotid arteries, above the hypoglossal nerve, to the **tonsillar fossa** |
 | **Third pouch** | Rare (2-3%) | Lower neck or posterior triangle, more often left-sided | Behind the internal carotid, pierces the thyrohyoid membrane and ends in the **piriform sinus** |
 | **Fourth pouch** | Very rare (1-2%), 80-90% on the **left side** | Near the left lobe of the thyroid | From the apex of the **piriform sinus**, runs close to the recurrent laryngeal nerve; presents as **acute suppurative thyroiditis** or recurrent neck abscesses |
 
@@ -174,5 +174,6 @@ The outlook is **excellent** after complete excision. A check-up is arranged a f
 9. Smith RJH. Branchiootorenal spectrum disorder. In: Adam MP, et al., eds. *GeneReviews*. Seattle: University of Washington; current update.
 10. Flint PW, et al., eds. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Elsevier; 2021.
 11. Watkinson JC, Clarke RW, eds. *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8th ed. CRC Press; 2018.
+12. Schroeder JW Jr, Mohyuddin N, Maddalozzo J. Branchial anomalies in the pediatric population. *Otolaryngol Head Neck Surg*. 2007;137(2):289-95.
 
 *Sources reviewed in December 2026.*
