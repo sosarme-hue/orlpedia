@@ -37,7 +37,7 @@ Contrary to what was believed decades ago, **ILO is not a "psychological" or fei
 
 ## How common it is
 
-- **Young general population**: in Denmark, Christensen and colleagues (*European Archives of Oto-Rhino-Laryngology*, 2011) found laryngoscopy-confirmed EILO in about **7.5%** of a sample aged 12 to 25; in Sweden, Johansson and colleagues (*Thorax*, 2015) estimated it at **5.7%** of adolescents. In both studies most cases were supraglottic.
+- **Young general population**: in Denmark, Christensen and colleagues (*European Archives of Oto-Rhino-Laryngology*, 2011) found laryngoscopy-confirmed EILO in at least **7.5%** of a random sample of 556 young people aged 14 to 24 (a minimum prevalence); in Sweden, Johansson and colleagues (*Thorax*, 2015) estimated it at **5.7%** of adolescents in the general population. In both studies most cases were supraglottic.
 - **Athletes**: it is especially common in high-intensity endurance sports (athletics, rowing, cross-country skiing, swimming, team sports); in series of elite athletes with respiratory symptoms it is one of the commonest causes after exercise-induced bronchoconstriction.
 - **Difficult asthma**: in specialist clinics, a substantial proportion of patients referred with severe or refractory asthma have ILO, alone or alongside asthma. GINA lists it among the diagnoses to exclude before labelling asthma as severe.
 - **Sex and age**: the exercise-induced form predominates in **females**, teenagers and young adults; the irritant-induced form is more common in middle-aged women, often with chronic cough, rhinitis or reflux.

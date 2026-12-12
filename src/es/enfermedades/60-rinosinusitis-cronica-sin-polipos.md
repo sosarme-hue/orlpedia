@@ -49,8 +49,8 @@ Esta clasificación es útil porque una RSC **unilateral** debe hacer pensar sie
 
 ## Cuánto afecta
 
-- **Europa**: en el estudio GA²LEN, con 19 centros de 12 países, el **10,9 %** de los adultos cumplía los criterios de síntomas de RSC de EPOS (con amplias diferencias entre centros, entre el 6,9 y el 27,1 %). Los estudios con confirmación endoscópica o por TC dan cifras más bajas, en torno al 3-6 %.
-- **Estados Unidos**: la guía de la AAO-HNS estima que la sinusitis crónica afecta a alrededor del 12 % de los adultos según encuestas, con un gran impacto en costes y en días de trabajo perdidos.
+- **Europa**: en el estudio GA²LEN, con 19 centros de 12 países, el **10,9 %** de los adultos cumplía los criterios de síntomas de RSC de EPOS (con amplias diferencias entre centros, entre el 6,9 y el 27,1 %). Los estudios con confirmación endoscópica o por TC dan cifras más bajas.
+- **Estados Unidos**: la guía de la AAO-HNS destaca que la sinusitis crónica es muy frecuente en los adultos, con un gran impacto en costes y en días de trabajo perdidos.
 - **Con y sin pólipos**: las series y EPOS 2020 sitúan la forma con pólipos en una minoría (aproximadamente un cuarto o menos de los casos); la forma sin pólipos es la mayoritaria.
 - **España y Reino Unido**: no se dispone de estudios poblacionales recientes con la definición EPOS completa; los datos disponibles sugieren una frecuencia similar a la media europea.
 - **Calidad de vida**: el cuestionario **SNOT-22** (*Sino-Nasal Outcome Test*, 22 preguntas, de 0 a 110; Hopkins y colaboradores, 2009) muestra que la RSC afecta a la calidad de vida de forma comparable a otras enfermedades crónicas como el asma o la EPOC. Un cambio de unos **9 puntos** se considera clínicamente relevante.
@@ -114,7 +114,7 @@ El objetivo es **controlar la enfermedad**: aliviar los síntomas, mejorar la ca
 |---|---|---|
 | **[Lavados nasales con suero salino](../../tratamientos/lavados-nasales-con-suero-salino/)** de gran volumen | Revisión Cochrane (Chong y colaboradores, 2016): mejoran los síntomas, sobre todo con volúmenes grandes (unos 150-250 ml por fosa) frente a sprays | Base del tratamiento; con botella de lavado o irrigador; mantener limpio el dispositivo |
 | **[Corticoides intranasales](../../farmacos/corticoides-intranasales/)** | Revisión Cochrane (Chong y colaboradores, 2016): mejoran los síntomas, con efecto algo menor en la forma sin pólipos | Uso diario y continuado; técnica correcta (cabeza ligeramente inclinada hacia delante, dirigir el spray hacia fuera); efectos adversos locales leves (sequedad, pequeños sangrados) |
-| **Macrólidos a largo plazo** (claritromicina, azitromicina u otros, a dosis bajas durante meses) | Ensayos pequeños con resultados dispares; EPOS 2020 los considera una opción en casos seleccionados; el beneficio parece mayor con IgE normal | Efecto antiinflamatorio más que antibiótico; vigilar el intervalo QT, la audición, las interacciones y las resistencias; evitar en cardiopatía de riesgo |
+| **Macrólidos a largo plazo** (claritromicina, azitromicina u otros, a dosis bajas durante meses) | Ensayos pequeños con resultados dispares; EPOS 2020 los consideraba una opción en casos seleccionados. El ensayo británico **MACRO** (Philpott y colaboradores, *Lancet*, 2025; 514 adultos, unos cuatro de cada cinco con pólipos) no encontró beneficio significativo de la claritromicina a dosis baja frente a placebo a los 6 meses, por lo que no apoya su uso rutinario a largo plazo | Efecto antiinflamatorio más que antibiótico; vigilar el intervalo QT, la audición, las interacciones y las resistencias; evitar en cardiopatía de riesgo |
 | **Antibióticos en ciclos cortos** | Escasa evidencia fuera de las reagudizaciones | Solo para reagudizaciones con signos de infección bacteriana, idealmente guiados por cultivo (ver [antibióticos en las infecciones ORL](../../farmacos/antibioticos-en-las-infecciones-orl/)) |
 | **Corticoides orales** | Poca evidencia en la forma sin pólipos | No se recomiendan de forma rutinaria por sus efectos adversos acumulados |
 | **Antifúngicos tópicos o sistémicos, antibióticos tópicos, antihistamínicos (sin alergia), antileucotrienos** | Sin beneficio demostrado | No recomendados por EPOS 2020 ni por la AAO-HNS |
@@ -133,7 +133,7 @@ La **[cirugía endoscópica nasosinusal](../../tratamientos/cirugia-endoscopica-
 
 | Aspecto | Datos |
 |---|---|
-| **Beneficio** | Mejora media del SNOT-22 claramente superior al umbral de relevancia clínica en grandes series y auditorías (por ejemplo, la auditoría nacional británica, Hopkins y colaboradores, 2006), mantenida en el tiempo en la mayoría |
+| **Beneficio** | Mejora media del SNOT-22 claramente superior al umbral de relevancia clínica en grandes series y auditorías (por ejemplo, la auditoría nacional británica, Hopkins y colaboradores, 2006), mantenida en el tiempo en la mayoría. En el ensayo MACRO (2025), la cirugía mejoró el SNOT-22 a los 6 meses unos 20 puntos más que el placebo; como solo una quinta parte de los participantes no tenía pólipos, el resultado en la RSC sin pólipos necesita más estudio |
 | **Complicaciones graves** | Poco frecuentes (en torno al 1 % o menos): fístula de líquido cefalorraquídeo, lesión orbitaria, hemorragia importante |
 | **Complicaciones menores** | Sinequias, costras, sangrado leve, estenosis de los orificios |
 | **Revisión** | Una parte de los pacientes necesita una nueva cirugía con los años, menos en la forma sin pólipos que en la forma con pólipos |
@@ -210,5 +210,6 @@ No se puede prevenir por completo, pero ayudan: **no fumar** y evitar el humo, r
 9. Rudmik L, Soler ZM, Hopkins C, et al. Defining appropriateness criteria for endoscopic sinus surgery during management of uncomplicated adult chronic rhinosinusitis: a RAND/UCLA appropriateness study. *Int Forum Allergy Rhinol*. 2016;6:557-67.
 10. Wallwork B, Coman W, Mackay-Sim A, Greiff L, Cervin A. A double-blind, randomized, placebo-controlled trial of macrolide in the treatment of chronic rhinosinusitis. *Laryngoscope*. 2006;116:189-93.
 11. Hopkins C, Browne JP, Slack R, et al. The national comparative audit of surgery for nasal polyposis and chronic rhinosinusitis. *Clin Otolaryngol*. 2006;31:390-8.
+12. Philpott C, et al. Clarithromycin and endoscopic sinus surgery for adults with chronic rhinosinusitis with and without nasal polyps (MACRO): a pragmatic, multicentre, randomised, double-blind, placebo-controlled, three-arm trial. *Lancet*. 2025;406:926-39. doi:10.1016/S0140-6736(25)01248-6.
 
 *Fuentes revisadas en diciembre de 2026.*

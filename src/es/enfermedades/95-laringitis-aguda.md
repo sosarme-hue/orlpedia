@@ -171,7 +171,7 @@ Más información en [ronquera](../../sintomas/ronquera/) y en [guías de disfon
 2. Stachler RJ, Francis DO, Schwartz SR, et al. Clinical practice guideline: hoarseness (dysphonia) (update). *Otolaryngol Head Neck Surg*. 2018;158(1 Suppl):S1-S42.
 3. Cohen SM, Kim J, Roy N, et al. Prevalence and causes of dysphonia in a large treatment-seeking population. *Laryngoscope*. 2012;122:343-8.
 4. Harris AM, Hicks LA, Qaseem A; High Value Care Task Force of the American College of Physicians and the CDC. Appropriate antibiotic use for acute respiratory tract infection in adults. *Ann Intern Med*. 2016;164:425-34.
-5. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). Versión vigente.
+5. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). 2015, última actualización en mayo de 2025.
 6. Plan Nacional frente a la Resistencia a los Antibióticos (PRAN). Agencia Española de Medicamentos y Productos Sanitarios. [resistenciaantibioticos.es](https://www.resistenciaantibioticos.es/).
 7. Ministerio de Sanidad. Recomendaciones de vacunación frente a gripe y COVID-19 en la temporada 2025-2026. Comisión de Salud Pública; 2025.
 8. Organización Mundial de la Salud. [Gripe (estacional): nota descriptiva](https://www.who.int/es/news-room/fact-sheets/detail/influenza-(seasonal)). 2025.

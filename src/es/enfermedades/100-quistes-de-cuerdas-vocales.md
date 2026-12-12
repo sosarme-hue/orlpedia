@@ -168,7 +168,7 @@ Para más información, consulta [¿cuándo preocuparse por una ronquera?](../..
 3. Bouchayer M, Cornut G, Witzig E, Loire R, Roch JB, Bastian RW. Epidermoid cysts, sulci, and mucosal bridges of the true vocal cord: a report of 157 cases. *Laryngoscope*. 1985;95:1087-94.
 4. Shohet JA, Courey MS, Scott MA, Ossoff RH. Value of videostroboscopic parameters in differentiating true vocal fold cysts from nodules. *Laryngoscope*. 1996;106:19-26.
 5. Courey MS, Garrett CG, Ossoff RH. Medial microflap for excision of benign vocal fold lesions. *Laryngoscope*. 1997;107:340-4.
-6. Martins RHG, Santana MF, Tavares ELM. Vocal cysts: clinical, endoscopic, and surgical aspects. *J Voice*. 2011;25:107-10.
+6. Martins RHG, Santana MF, Tavares ELM. Vocal cysts: clinical, endoscopic, and surgical aspects. *J Voice*. 2011;25(1):107-10. doi:10.1016/j.jvoice.2009.06.008.
 7. Cohen SM, Kim J, Roy N, Asche C, Courey M. Prevalence and causes of dysphonia in a large treatment-seeking population. *Laryngoscope*. 2012;122:343-8.
 8. Roy N, Merrill RM, Gray SD, Smith EM. Voice disorders in the general population: prevalence, risk factors, and occupational impact. *Laryngoscope*. 2005;115:1988-95.
 9. Hirano M. Morphological structure of the vocal cord as a vibrator and its variations. *Folia Phoniatr (Basel)*. 1974;26:89-94.

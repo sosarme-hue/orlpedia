@@ -11,7 +11,7 @@ rel: enfermedades/disfonia, pruebas/nasofibrolaringoscopia, tratamientos/fonocir
 **En resumen**
 
 - **Qué es:** Una acumulación de líquido gelatinoso en la capa más superficial de las cuerdas vocales (el espacio de Reinke), casi siempre en ambas. Es una lesión **benigna**, pero aparece en el mismo terreno que el cáncer de laringe: el tabaco.
-- **Cuánto afecta:** Supone aproximadamente un 10 % de las lesiones benignas de las cuerdas vocales en las series de consultas de voz; más del 90 % de las personas afectadas fuma o ha fumado mucho (Tavaluc y Tan-Geller, *Otolaryngol Clin North Am*, 2019). Es más frecuente en mujeres de 40 a 60 años.
+- **Cuánto afecta:** Es una de las lesiones benignas de las cuerdas vocales que se ven con frecuencia en las consultas de voz, y el tabaco es su principal factor de riesgo: la gran mayoría de las personas afectadas fuma o ha fumado mucho (Tavaluc y Tan-Geller, *Otolaryngol Clin North Am*, 2019). Es más frecuente en mujeres de 40 a 60 años.
 - **Síntomas o cómo se detecta:** Voz **grave, ronca y «cascada»** que se instaura lentamente; en mujeres es frecuente que las confundan con un hombre al teléfono. En casos avanzados, ruido al respirar o ahogo con el esfuerzo. Se diagnostica **viendo la laringe** con un endoscopio.
 - **Tratamiento y seguimiento:** **Dejar de fumar** es imprescindible; logopedia y control del reflujo ayudan. Si la voz o la respiración siguen alteradas, **microcirugía laríngea** para vaciar el edema. Las revisiones vigilan que no aparezcan lesiones blancas o displasia.
 - **Cuándo consultar o ir a urgencias:** Consulta si la ronquera dura **más de 3 semanas** (especialmente si fumas). Urgencias si hay **dificultad para respirar, estridor** o ahogo que empeora.
@@ -30,8 +30,8 @@ Casi siempre es **bilateral**, aunque a menudo asimétrico. No es un tumor ni se
 
 ## Cuánto afecta
 
-- **Frecuencia relativa**: en las series de unidades de voz, el edema de Reinke representa en torno al **8-10 % de las lesiones benignas** de las cuerdas vocales, por detrás de los nódulos, los pólipos y los quistes (Tavaluc y Tan-Geller, 2019). No hay estudios poblacionales fiables de prevalencia en España ni en el Reino Unido.
-- **Tabaco**: más del **90 %** de los pacientes fuma o ha fumado intensamente, a menudo más de 20 años. Según la Encuesta Europea de Salud en España de 2020, alrededor del **20 % de los adultos fuma a diario**, lo que mantiene una población de riesgo amplia. El informe mundial de la OMS sobre tendencias del consumo de tabaco (2024) muestra que el consumo baja lentamente en Europa, pero sigue siendo de los más altos del mundo.
+- **Frecuencia relativa**: en las series de unidades de voz, el edema de Reinke figura entre las lesiones benignas habituales de las cuerdas vocales, junto a los nódulos, los pólipos y los quistes; su proporción exacta varía según la serie. No hay estudios poblacionales fiables de prevalencia en España ni en el Reino Unido.
+- **Tabaco**: el tabaco es el **principal factor de riesgo** y la gran mayoría de los pacientes fuma o ha fumado intensamente, a menudo durante muchos años (Tavaluc y Tan-Geller, 2019). Según la Encuesta Europea de Salud en España de 2020, alrededor del **20 % de los adultos fuma a diario**, lo que mantiene una población de riesgo amplia. El informe mundial de la OMS sobre tendencias del consumo de tabaco (2024) muestra que el consumo baja lentamente en Europa, pero sigue siendo de los más altos del mundo.
 - **Sexo y edad**: se diagnostica sobre todo entre los **40 y los 60 años**. Es más frecuente en mujeres en las consultas, probablemente porque el agravamiento de la voz les resulta más llamativo y socialmente molesto; en hombres pasa más desapercibido.
 - **Profesionales de la voz**: el uso intenso de la voz (docentes, comerciales, teleoperadores, cantantes de música popular) se considera un factor coadyuvante.
 
@@ -76,7 +76,7 @@ La clasificación más usada es la de **Yonekawa (1988)**, según la extensión 
 
 ### Biopsia y otras pruebas
 
-Si hay **zonas blancas o rojas, superficie irregular, rigidez** o asimetría marcada, se toma biopsia, a menudo durante la propia cirugía, porque la histología es la única forma de descartar displasia o carcinoma. Las series de piezas quirúrgicas muestran que la displasia y el carcinoma son infrecuentes, pero no excepcionales, en laringes con edema de Reinke (Lim y colaboradores, *Otolaryngol Head Neck Surg*, 2014). Si no hay tabaco o hay otros síntomas, puede pedirse una analítica de **función tiroidea**.
+Si hay **zonas blancas o rojas, superficie irregular, rigidez** o asimetría marcada, se toma biopsia, a menudo durante la propia cirugía, porque la histología es la única forma de descartar displasia o carcinoma. El riesgo de malignidad es bajo: en una serie de Glasgow de 189 pacientes con edema de Reinke confirmado por biopsia (2001-2010), el 90 % no tenía displasia, el 8 % tenía displasia leve, el 1 % moderada y menos del 1 % grave, y no hubo ningún carcinoma (Lim y colaboradores, *Otolaryngol Head Neck Surg*, 2014). Otras series más pequeñas han descrito tasas mayores, por lo que la biopsia sigue indicada ante cualquier signo sospechoso. Si no hay tabaco o hay otros síntomas, puede pedirse una analítica de **función tiroidea**.
 
 ### Diagnóstico diferencial
 
@@ -173,9 +173,9 @@ Más información en [disfonía](../disfonia/), [ronquera](../../sintomas/ronque
 ## Fuentes
 
 1. Stachler RJ, Francis DO, Schwartz SR, et al. Clinical practice guideline: hoarseness (dysphonia) (update). *Otolaryngol Head Neck Surg*. 2018;158(1 Suppl):S1-S42.
-2. Tavaluc R, Tan-Geller M. Reinke's edema. *Otolaryngol Clin North Am*. 2019;52(4):627-35.
+2. Tavaluc R, Tan-Geller M. Reinke's edema. *Otolaryngol Clin North Am*. 2019;52(4):627-35. doi:10.1016/j.otc.2019.03.006.
 3. Yonekawa H. A clinical study of Reinke's edema. *Auris Nasus Larynx*. 1988;15(1):57-78.
-4. Lim S, Sau P, Cooper L, McPhaden A, Mackenzie K. The incidence of premalignant and malignant disease in Reinke's edema. *Otolaryngol Head Neck Surg*. 2014;150(3):434-6.
+4. Lim S, Sau P, Cooper L, McPhaden A, Mackenzie K. The incidence of premalignant and malignant disease in Reinke's edema. *Otolaryngol Head Neck Surg*. 2014;150(3):434-6. doi:10.1177/0194599813520123.
 5. Hirano M. *Clinical examination of voice*. Viena: Springer; 1981.
 6. Lechien JR, Vaezi MF, Chan WW, et al. The Dubai definition and diagnostic criteria of laryngopharyngeal reflux: the IFOS consensus. *Laryngoscope*. 2024;134:1614-24.
 7. World Health Organization. *WHO global report on trends in prevalence of tobacco use 2000–2030*. Ginebra: OMS; 2024.

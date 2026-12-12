@@ -38,7 +38,7 @@ An angiofibroma in a girl or woman is so rare that it calls for a review of the 
 ## How common it is
 
 - It is a **rare** tumour: it represents between 0.05% and 0.5% of all head and neck tumours, according to the classic series summarised in the reference textbooks (Scott-Brown, Cummings).
-- A Danish population study (Glad and colleagues, *Acta Oto-Laryngologica*, 2007) estimated an incidence of **0.4 cases per million people per year**, equivalent to about 3.7 cases per million males aged 10 to 24.
+- A Danish population study (Glad and colleagues, *Acta Oto-Laryngologica*, 2007) estimated an incidence of **0.4 cases per million people per year**, equivalent to about 3.7 cases per million males aged 10 to 24; the primary recurrence rate was 23%. A later Danish nationwide study (diagnoses from 2003 to mid-2022; *Rhinology*, 2026), with 61 males and a median age of 16.5 years, estimated 0.12 cases per 100,000 male person-years (0.43 per 100,000 males aged 10 to 24).
 - There are no recent published Spanish or UK registries; tertiary ENT departments see only a few cases a year, so treatment is usually **concentrated in centres experienced in skull base surgery** (in the UK, regional skull base multidisciplinary teams).
 - Higher incidences have been reported in some countries of the Middle East, India and Egypt, for reasons that are unclear.
 - The **mean age at diagnosis** is around 14-17 years; it is very unusual after 25.
@@ -168,7 +168,7 @@ The GP or paediatrician does not make the diagnosis but does make the **suspicio
 |---|---|
 | Nosebleed not stopping after 20 minutes of pressure, heavy, with dizziness or pallor | **A&E or emergency number** (see [severe epistaxis](../../urgencias/epistaxis-grave/)) |
 | Nasal mass with visual loss, double vision, displaced eye or severe headache | **Urgent same-day referral** |
-| Adolescent boy with persistent one-sided nasal obstruction and repeated nosebleeds | **Urgent ENT referral** for nasal endoscopy within a few weeks (in the UK, NICE NG12 also lists persistent unilateral nasal symptoms among features warranting assessment) |
+| Adolescent boy with persistent one-sided nasal obstruction and repeated nosebleeds | **Urgent ENT referral** for nasal endoscopy within a few weeks |
 | Persistent one-sided nasal obstruction without bleeding | ENT, priority depending on progress |
 | Known familial adenomatous polyposis and nasal symptoms | ENT, soon |
 
@@ -214,12 +214,12 @@ There is no known way to prevent angiofibroma. What can be avoided is **delayed 
 2. Snyderman CH, Pant H, Carrau RL, Gardner P. A new endoscopic staging system for angiofibromas. *Arch Otolaryngol Head Neck Surg*. 2010;136:588-94.
 3. Radkowski D, McGill T, Healy GB, Ohlms L, Jones DT. Angiofibroma: changes in staging and treatment. *Arch Otolaryngol Head Neck Surg*. 1996;122:122-9.
 4. Boghani Z, Husain Q, Kanumuri VV, et al. Juvenile nasopharyngeal angiofibroma: a systematic review and comparison of endoscopic, endoscopic-assisted, and open resection in 1047 cases. *Laryngoscope*. 2013;123:859-69.
-5. Glad H, Vainer B, Buchwald C, et al. Juvenile nasopharyngeal angiofibromas in Denmark 1981-2003: diagnosis, incidence, and treatment. *Acta Otolaryngol*. 2007;127:292-9.
+5. Glad H, Vainer B, Buchwald C, et al. Juvenile nasopharyngeal angiofibromas in Denmark 1981-2003: diagnosis, incidence, and treatment. *Acta Otolaryngol*. 2007;127:292-9. [doi:10.1080/00016480600818138](https://doi.org/10.1080/00016480600818138)
 6. Lund VJ, Stammberger H, Nicolai P, et al. European position paper on endoscopic management of tumours of the nose, paranasal sinuses and skull base. *Rhinol Suppl*. 2010;22:1-143.
 7. Wang EW, Zanation AM, Gardner PA, et al. ICAR: endoscopic skull-base surgery. *Int Forum Allergy Rhinol*. 2019;9(S3):S145-S365.
 8. López F, Triantafyllou A, Snyderman CH, et al. Nasal juvenile angiofibroma: current perspectives with emphasis on management. *Head Neck*. 2017;39:1033-45.
 9. Watkinson JC, Clarke RW, eds. *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8th ed. CRC Press; 2018.
 10. Flint PW, Francis HW, Haughey BH, et al., eds. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Elsevier; 2021.
-11. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). Accessed December 2026.
+11. Juvenile nasopharyngeal angiofibroma: nationwide study on incidence, diagnosis, treatment, and recurrence. *Rhinology*. 2026;64(3):405-14.
 
-*Sources reviewed in December 2026. No angiofibroma-specific guidelines published in 2023-2026 were identified; the information reflects the current consensus documents and reviews cited.*
+*Sources reviewed in December 2026. No angiofibroma-specific guidelines published in 2023-2026 were identified; the information reflects the current consensus documents and reviews cited and the 2026 Danish nationwide study.*

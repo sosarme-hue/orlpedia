@@ -44,7 +44,7 @@ El punto de partida suele ser una **mala ventilación del oído medio** por disf
 
 - **Mundo:** la revisión sistemática de **Onifade y colaboradores (2025)**, basada en 29 estudios de población, estimó una prevalencia del **3,8 %** (unos **297 millones** de personas), con enfermedad bilateral en el 21,5 % y **pérdida auditiva discapacitante** asociada en el 62 % de los casos. La estimación clásica de **Monasta y colaboradores (2012)**, para la OMS, calculaba unos 31 millones de casos nuevos al año, el 22,6 % en menores de 5 años.
 - **Desigualdad:** es una enfermedad de la **pobreza y del acceso limitado a la atención sanitaria**. Las prevalencias más altas se describen en comunidades indígenas de Australia, Groenlandia y Alaska y en zonas de África subsahariana y Asia meridional. El Informe mundial sobre la audición de la OMS (2021) la sitúa entre las principales causas evitables de pérdida auditiva.
-- **Europa, España y Reino Unido:** las prevalencias publicadas en países de ingresos altos están en torno al **0,5-1 %** de la población, con amplias variaciones según el estudio. No hay un registro nacional en España ni en el Reino Unido; en ambos, la timpanoplastia y la mastoidectomía figuran entre las intervenciones más frecuentes de la cirugía otológica.
+- **Europa, España y Reino Unido:** las prevalencias publicadas en países de ingresos altos son **mucho más bajas** que en los de ingresos bajos y medios, con amplias variaciones según el estudio. No hay un registro nacional en España ni en el Reino Unido; en ambos, la timpanoplastia y la mastoidectomía figuran entre las intervenciones más frecuentes de la cirugía otológica.
 - **Carga:** la pérdida auditiva del niño afecta al lenguaje y al rendimiento escolar; en el adulto, la **Comisión *Lancet* sobre demencia (2024)** considera la pérdida auditiva no tratada uno de los principales factores de riesgo modificables de deterioro cognitivo (ver [audición y deterioro cognitivo](../../audiologia/audicion-y-deterioro-cognitivo/)).
 
 ## Causas y factores de riesgo
@@ -110,7 +110,7 @@ El tratamiento persigue tres objetivos: **secar el oído**, **eliminar la enferm
 ### Tratamiento médico de la supuración
 
 - **Limpieza del conducto (toilet aural)**: retirar la secreción mediante aspiración bajo microscopio o con mechas secas. Sin limpieza, las gotas no llegan al oído medio.
-- **[Gotas óticas](../../farmacos/gotas-oticas/) antibióticas** de **quinolona** (ciprofloxacino u ofloxacino), solas o con corticoide. Las revisiones Cochrane sobre la OMC supurativa (Brennan-Jones, Head y colaboradores, 2020) concluyeron que las **quinolonas tópicas** probablemente aumentan la resolución de la otorrea a las 1-2 semanas frente a no tratar o frente a los antisépticos, y que los **antibióticos tópicos son más eficaces que los orales**; la calidad de las pruebas es baja o moderada.
+- **[Gotas óticas](../../farmacos/gotas-oticas/) antibióticas** de **quinolona** (ciprofloxacino u ofloxacino), solas o con corticoide. Las revisiones Cochrane sobre la OMC supurativa (Brennan-Jones, Head y colaboradores, 2020) concluyeron que las **quinolonas tópicas** probablemente aumentan la resolución de la otorrea a las 1-2 semanas frente a no tratar o frente a los antisépticos; la calidad de las pruebas es baja o moderada.
 - **No usar gotas con aminoglucósidos** (gentamicina, neomicina, framicetina) cuando hay perforación, salvo indicación expresa del especialista: son **potencialmente ototóxicas** (ver [fármacos ototóxicos](../../farmacos/farmacos-ototoxicos/)).
 - **Antibióticos orales**: solo cuando hay signos de infección que se extiende (celulitis, fiebre) o como apoyo en casos resistentes; por sí solos son poco eficaces.
 - **Antisépticos** (por ejemplo, ácido acético o soluciones yodadas): útiles en algunos entornos con pocos recursos; menos eficaces que las quinolonas según Cochrane.
@@ -122,7 +122,7 @@ Si la otorrea no responde tras 2-3 semanas de tratamiento bien hecho, hay que re
 
 | Técnica | Qué hace | Cuándo se indica | Resultados orientativos |
 |---|---|---|---|
-| **Miringoplastia / [timpanoplastia](../../tratamientos/miringoplastia-y-timpanoplastia/) tipo I** | Cierra la perforación con un injerto (fascia del músculo temporal, cartílago, pericondrio) | Perforación con supuraciones de repetición o hipoacusia, deseo de nadar | Cierre del tímpano en torno al 85-90 % en series y metaanálisis; mejor con oído seco |
+| **Miringoplastia / [timpanoplastia](../../tratamientos/miringoplastia-y-timpanoplastia/) tipo I** | Cierra la perforación con un injerto (fascia del músculo temporal, cartílago, pericondrio) | Perforación con supuraciones de repetición o hipoacusia, deseo de nadar | Cierre del tímpano en la gran mayoría de los casos en series y metaanálisis; mejor con oído seco |
 | **Timpanoplastia con osiculoplastia** | Reconstruye además la cadena de huesecillos con prótesis o con el propio yunque remodelado | Erosión o fijación de huesecillos | Ganancia auditiva variable; depende sobre todo del estado del estribo |
 | **[Mastoidectomía](../../tratamientos/mastoidectomia/) con pared conservada** (*canal wall up*) | Limpia la mastoides respetando la pared del conducto | Enfermedad mucosa extensa, granulaciones en mastoides, colesteatoma limitado | Conserva la anatomía; mayor riesgo de colesteatoma residual que obliga a vigilar |
 | **Mastoidectomía radical modificada** (*canal wall down*) | Une conducto y mastoides en una cavidad abierta | Colesteatoma extenso, recidivas, complicaciones | Menos recidivas; la cavidad requiere limpiezas periódicas |
@@ -130,7 +130,7 @@ Si la otorrea no responde tras 2-3 semanas de tratamiento bien hecho, hay que re
 Puntos prácticos:
 
 - La cirugía se programa preferiblemente con el **oído seco**, aunque muchas series no encuentran grandes diferencias si se opera con supuración leve.
-- La **cirugía endoscópica** de oído complementa o sustituye al microscopio en casos seleccionados. Un metaanálisis publicado en *European Archives of Oto-Rhino-Laryngology* (2023) no encontró diferencias en el éxito del injerto ni en la ganancia auditiva entre la timpanoplastia tipo I endoscópica y la microscópica, con tiempos quirúrgicos algo más cortos con endoscopio.
+- La **cirugía endoscópica** de oído complementa o sustituye al microscopio en casos seleccionados. Un metaanálisis de 22 estudios publicado en *European Archives of Oto-Rhino-Laryngology* (Elnahal y colaboradores, 2023) no encontró diferencias en el éxito del injerto ni en la ganancia auditiva entre la timpanoplastia tipo I endoscópica y la microscópica, con tiempos quirúrgicos algo más cortos con endoscopio.
 - Riesgos: fracaso del injerto, empeoramiento de la audición (pocos casos), alteración del gusto por manipulación de la cuerda del tímpano, acúfenos, vértigo transitorio y, muy rara vez, parálisis facial o pérdida total de audición del oído operado. Ver también la historia de la cirugía del oído y el microscopio quirúrgico.
 
 ### Rehabilitación auditiva
@@ -195,14 +195,14 @@ Con tratamiento adecuado, la mayoría de las personas consiguen un **oído seco*
 
 ## Fuentes
 
-1. Onifade A, et al. Epidemiology of chronic suppurative otitis media: systematic review to estimate global prevalence. *J Epidemiol Glob Health*. 2025. doi:10.1007/s44197-025-00396-9.
+1. Onifade A, Katolo HW, Mookerjee S, Bhutta MF. Epidemiology of chronic suppurative otitis media: systematic review to estimate global prevalence. *J Epidemiol Glob Health*. 2025;15:55. doi:10.1007/s44197-025-00396-9.
 2. Monasta L, et al. Burden of disease caused by otitis media: systematic review and global estimates. *PLoS One*. 2012;7(4):e36226.
 3. Organización Mundial de la Salud. [World report on hearing](https://www.who.int/publications/i/item/9789240020481). Ginebra: OMS; 2021.
-4. Brennan-Jones CG, et al. Topical antibiotics for chronic suppurative otitis media. *Cochrane Database Syst Rev*. 2020;1:CD013051.
-5. Head K, et al. Topical antiseptics for chronic suppurative otitis media. *Cochrane Database Syst Rev*. 2020;1:CD013055.
+4. Brennan-Jones CG, et al. Topical antibiotics for chronic suppurative otitis media. *Cochrane Database Syst Rev*. 2020;1:CD013051. doi:10.1002/14651858.CD013051.pub2.
+5. Head K, et al. Topical antiseptics for chronic suppurative otitis media. *Cochrane Database Syst Rev*. 2020;1:CD013055. doi:10.1002/14651858.CD013055.pub2.
 6. Chong LY, et al. Systemic antibiotics for chronic suppurative otitis media. *Cochrane Database Syst Rev*. 2021;2:CD013052.
 7. Livingston G, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. *Lancet*. 2024;404:572-628.
-8. Metaanálisis de timpanoplastia tipo I endoscópica frente a microscópica. *Eur Arch Otorhinolaryngol*. 2023. doi:10.1007/s00405-023-08305-1.
+8. Elnahal, Hassan, Maarouf. Comparison of endoscope-assisted and microscope-assisted type I tympanoplasty: a systematic review and meta-analysis. *Eur Arch Otorhinolaryngol*. 2024;281:2243-52. doi:10.1007/s00405-023-08305-1.
 9. Yung M, et al. EAONO/JOS joint consensus statements on the definitions, classification and staging of middle ear cholesteatoma. *J Int Adv Otol*. 2017;13(1):1-8.
 10. Schilder AGM, et al. Otitis media. *Nat Rev Dis Primers*. 2016;2:16063.
 11. National Institute for Health and Care Excellence (NICE). [Hearing loss in adults: assessment and management (NG98)](https://www.nice.org.uk/guidance/ng98). 2018.

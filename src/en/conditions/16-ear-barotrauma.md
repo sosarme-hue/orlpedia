@@ -48,7 +48,7 @@ In diving, vertigo and hearing loss after a dive may be due to **inner ear barot
 
 - **Flights**: in the study by Stangerup and colleagues (*Aviation, Space, and Environmental Medicine*, 1998), with otoscopy after landing at Copenhagen airport, about **10% of adults** and **22% of children** had barotrauma, a figure that rises in people with colds or allergies.
 - **Diving**: middle ear barotrauma is the **most common injury in scuba and breath-hold diving**, especially in beginners; most divers experience it to some degree during their diving life. Inner ear barotrauma is much less common.
-- **Hyperbaric oxygen**: it is the most common complication. A systematic review published in *Undersea and Hyperbaric Medicine* in 2025, with 54 studies and more than 18,000 patients, found adverse events in **15%** of patients treated, mostly middle ear barotrauma, of which almost half were mild and only about 6% severe. Individual series report rates ranging from under 10% to over 40% of patients, depending on the population (intubated patients, children, people unable to equalise), the compression protocol and the definition used.
+- **Hyperbaric oxygen**: it is the most common complication. A systematic review of otologic adverse events published in *Undersea and Hyperbaric Medicine* in 2025 (Voigt and colleagues), with 54 studies and more than 18,000 patients, found adverse events in **15%** of patients treated, mostly middle ear barotrauma, of which almost half were mild and only about 6% severe. Individual series report rates ranging from under 10% to over 40% of patients, depending on the population (intubated patients, children, people unable to equalise), the compression protocol and the definition used.
 - **Spain and the UK**: there are no national registries; recreational diving and air travel make it a common reason for consultation in summer in primary care and in emergency departments in coastal areas.
 
 ## Causes and risk factors
@@ -197,8 +197,8 @@ Teach the manoeuvres before the first session, compress slowly and, in patients 
 
 ## Sources
 
-1. Stangerup SE, Tjernström O, Klokker M, et al. Point prevalence of barotitis in children and adults after flight, and effect of autoinflation. *Aviat Space Environ Med*. 1998;69:45-9.
-2. Systematic review of adverse effects of hyperbaric oxygen therapy (54 studies, 18,284 patients). *Undersea Hyperb Med*. 2025;52(4).
+1. Stangerup SE, Tjernström O, Klokker M, et al. Point prevalence of barotitis in children and adults after flight, and effect of autoinflation. *Aviat Space Environ Med*. 1998;69(1):45-9.
+2. Voigt, Laspro, Thys, Jethanamest, Chiu. Systematic review of otologic adverse events in hyperbaric oxygen therapy. *Undersea Hyperb Med*. 2025;52(4):537-47.
 3. O'Neill OJ, Weitzner ED. The O'Neill grading system for evaluation of the tympanic membrane: a practical approach for clinical hyperbaric patients. *Undersea Hyperb Med*. 2015;42:265-71.
 4. Teed RW. Factors producing obstruction of the auditory tube in submarine personnel. *US Nav Med Bull*. 1944;44:293-306.
 5. Edmonds C, Bennett M, Lippmann J, Mitchell SJ. *Diving and Subaquatic Medicine*. 5th ed. Boca Raton: CRC Press; 2015.

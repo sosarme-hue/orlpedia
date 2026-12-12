@@ -11,7 +11,7 @@ rel: sintomas/dificultad-para-tragar, pruebas/evaluacion-endoscopica-de-la-deglu
 **In brief**
 
 - **What it is:** Difficulty preparing the bolus in the mouth and moving it through the pharynx into the oesophagus **efficiently** (without leaving residue) and **safely** (without it entering the airway). It is not a disease in itself but a disorder with many causes, mainly neurological and age-related.
-- **How common it is:** According to the position paper of the European swallowing and geriatric societies (ESSD-EUGMS, 2016), it affects **30-40% of older people living at home**, about **44%** of those admitted to acute geriatric units and **up to 60%** of care-home residents; after acute stroke, between **37% and 78%** depending on the detection method (Martino, 2005).
+- **How common it is:** According to the position paper of the European swallowing and geriatric societies (ESSD-EUGMS, 2016), it is a common and serious problem across all groups of older people, affecting a substantial share of those living at home and an even larger proportion of those in hospital and in care homes, and it remains underdiagnosed; after acute stroke, between **37% and 78%** depending on the detection method (Martino, 2005).
 - **Symptoms or how it is found:** Coughing or throat clearing when eating or drinking, a "wet" voice after swallowing, choking, needing to swallow several times, food left in the mouth, very long meals, weight loss and repeated chest infections. It is detected with questionnaires and screening tests (EAT-10, the volume-viscosity swallow test) and confirmed with [fibreoptic endoscopic evaluation of swallowing (FEES)](../../pruebas/evaluacion-endoscopica-de-la-deglucion/) or [videofluoroscopy](../../pruebas/videofluoroscopia-de-la-deglucion/).
 - **Treatment and follow-up:** Treating the cause where possible, adapting food textures and drink thickness, postures and manoeuvres, oral hygiene, [swallowing rehabilitation](../../audiologia/rehabilitacion-de-la-deglucion/) with a speech and language therapist, and monitoring nutrition; in severe cases, tube feeding or gastrostomy.
 - **When to get help:** See your GP if you cough when eating, lose weight or have repeated chest infections. Call **112 in Europe, 999 in the UK, or your local emergency number** if food gets stuck and you cannot breathe, speak or swallow your saliva, or if swallowing difficulty starts suddenly with weakness, slurred speech or a drooping face (possible stroke).
@@ -36,10 +36,10 @@ Pere Clavé's group in Mataró (Spain) and the European Society for Swallowing D
 
 ## How common it is
 
-- **Older people**: the ESSD-EUGMS paper (Baijens and colleagues, 2016) estimates a prevalence of 30-40% in community-dwelling older adults, about 44% in those admitted to acute geriatric units and up to 60% in care homes.
+- **Older people**: the ESSD-EUGMS paper (Baijens and colleagues, 2016) describes it as a common and serious geriatric syndrome whose prevalence rises from community-dwelling older adults to hospital inpatients and, above all, care-home residents, and which remains underdiagnosed and untreated in many centres.
 - **Stroke**: the systematic review by Martino and colleagues (*Stroke*, 2005) found 37-45% with screening methods, 51-55% with clinical examination and 64-78% with instrumental tests. Many patients improve in the first weeks, but some are left with lasting problems.
 - **Neurodegenerative diseases**: dysphagia is almost universal in advanced **motor neurone disease (ALS)** and very common in **Parkinson's disease**: in Kalf's meta-analysis (2012) about a third of patients reported it, but objective testing showed it in more than 80%. It is also common in dementia, multiple sclerosis and myopathies.
-- **Head and neck cancer**: more than half of patients treated with radiotherapy or chemoradiotherapy develop some degree of dysphagia during treatment, and some keep it long term because of fibrosis.
+- **Head and neck cancer**: many patients treated with radiotherapy or chemoradiotherapy develop some degree of dysphagia during treatment, and some keep it long term because of fibrosis.
 - **Spain and the UK**: neither country has a national register. Given the number of older people, dysphagia affects hundreds of thousands of people in each and is widely underdiagnosed: in studies from the Mataró group most older people with dysphagia had not been diagnosed or treated. In the UK, the Royal College of Speech and Language Therapists highlights dysphagia as a major part of speech and language therapy caseloads in hospitals and care homes.
 
 The consequences are serious: in older hospital patients dysphagia is independently associated with **aspiration pneumonia**, **malnutrition**, **readmission**, longer stays, moving into care and **death**, as well as poorer quality of life, social isolation and anxiety about eating.
@@ -77,7 +77,7 @@ Factors that raise the risk of aspiration pneumonia include **poor oral hygiene*
 
 In people with cognitive impairment the symptoms are less obvious: refusing food, holding food in the mouth or taking a very long time may be the only clue. Many families put it down "to age".
 
-**Important**: the absence of coughing does not mean swallowing is safe. Up to half of aspirations after stroke may be silent, so a formal screen is recommended rather than simply watching whether the person coughs.
+**Important**: the absence of coughing does not mean swallowing is safe. A substantial share of aspirations after stroke are silent, so a formal screen is recommended rather than simply watching whether the person coughs.
 
 ## Diagnosis
 
@@ -86,7 +86,7 @@ In people with cognitive impairment the symptoms are less obvious: refusing food
 The aim is to identify early who needs further assessment and to protect them in the meantime:
 
 - **EAT-10 questionnaire** (Belafsky, 2008): ten questions scored 0-4; a total of 3 or more suggests a risk of dysphagia. It has been validated in several languages, including Spanish.
-- **Volume-viscosity swallow test (V-VST)**, developed in Mataró (Clavé, 2008): increasing volumes (5, 10 and 20 ml) of fluid at three viscosities (nectar, thin liquid and pudding) are given while watching for safety signs (cough, voice change, a fall in oxygen saturation) and efficacy signs (lip seal, residue, piecemeal swallowing). Its sensitivity for impaired safety is high (over 90% in validation studies) and it shows which texture and volume are safe.
+- **Volume-viscosity swallow test (V-VST)**, developed in Mataró (Clavé, 2008): increasing volumes (5, 10 and 20 ml) of fluid at three viscosities (nectar, thin liquid and pudding) are given while watching for safety signs (cough, voice change, a fall in oxygen saturation) and efficacy signs (lip seal, residue, piecemeal swallowing). Its sensitivity for impaired safety is high (in the validation study by Clavé, 2008) and it shows which texture and volume are safe.
 - **Water swallow tests** (3-ounce, 90 ml, Daniels test, GUSS in stroke): simple, but they say nothing about the ideal texture.
 
 The joint guideline of the European Stroke Organisation and the ESSD (Dziewas, 2021) recommends **screening every stroke patient before giving any food, drink or medication by mouth**, and the NICE stroke rehabilitation guideline (NG236, 2023) stresses assessment by a speech and language therapist when screening is abnormal.
@@ -211,7 +211,7 @@ This depends on the cause: after stroke many people regain a safe swallow within
 3. Martino R, Foley N, Bhogal S, et al. Dysphagia after stroke: incidence, diagnosis, and pulmonary complications. *Stroke*. 2005;36(12):2756-63.
 4. Dziewas R, Michou E, Trapl-Grundschober M, et al. European Stroke Organisation and European Society for Swallowing Disorders guideline for the diagnosis and treatment of post-stroke dysphagia. *Eur Stroke J*. 2021;6(3):LXXXIX-CXV.
 5. National Institute for Health and Care Excellence. [Stroke rehabilitation in adults (NG236)](https://www.nice.org.uk/guidance/ng236). 2023.
-6. Labeit B, Michou E, Trapl-Grundschober M, et al. Dysphagia after stroke: research advances in treatment interventions. *Lancet Neurol*. 2024;23(4):418-28.
+6. Labeit B, Michou E, Trapl-Grundschober M, et al. Dysphagia after stroke: research advances in treatment interventions. *Lancet Neurol*. 2024;23(4):418-28. doi:10.1016/S1474-4422(24)00053-X.
 7. Clavé P, Arreola V, Romea M, et al. Accuracy of the volume-viscosity swallow test for clinical screening of oropharyngeal dysphagia and aspiration. *Clin Nutr*. 2008;27(6):806-15.
 8. Belafsky PC, Mouadeb DA, Rees CJ, et al. Validity and reliability of the Eating Assessment Tool (EAT-10). *Ann Otol Rhinol Laryngol*. 2008;117(12):919-24.
 9. Rosenbek JC, Robbins JA, Roecker EB, et al. A penetration-aspiration scale. *Dysphagia*. 1996;11(2):93-8.

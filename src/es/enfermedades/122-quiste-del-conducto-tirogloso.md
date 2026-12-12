@@ -151,7 +151,7 @@ El pronóstico es **excelente**. Tras una operación de Sistrunk completa la gra
 2. Allard RH. The thyroglossal cyst. *Head Neck Surg*. 1982;5(2):134-46.
 3. Thompson LDR, Herrera HB, Lau SK. A clinicopathologic series of 685 thyroglossal duct remnant cysts. *Head Neck Pathol*. 2016;10(4):465-74.
 4. Rohof D, Honings J, Theunisse HJ, et al. Recurrences after thyroglossal duct cyst surgery: results in 207 consecutive cases and review of the literature. *Head Neck*. 2015;37(12):1699-704.
-5. Ringel MD, Sosa JA, Baloch Z, et al. 2025 American Thyroid Association management guidelines for adult patients with differentiated thyroid cancer. *Thyroid*. 2025.
+5. Ringel MD, Sosa JA, Baloch Z, et al. 2025 American Thyroid Association management guidelines for adult patients with differentiated thyroid cancer. *Thyroid*. 2025;35(8):841-985.
 6. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). Última actualización vigente.
 7. Pynnonen MA, Gillespie MB, Roman B, et al. Clinical practice guideline: evaluation of the neck mass in adults. *Otolaryngol Head Neck Surg*. 2017;157(2 Suppl):S1-S30.
 8. Brousseau VJ, Solares CA, Xu M, et al. Thyroglossal duct cysts: presentation and management in children versus adults. *Int J Pediatr Otorhinolaryngol*. 2003;67(12):1285-90.

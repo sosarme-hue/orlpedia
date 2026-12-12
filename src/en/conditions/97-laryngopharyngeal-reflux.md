@@ -33,7 +33,7 @@ To understand it, it helps to recall the [anatomy of the larynx](../../oido-nari
 | Feature | "Classic" GORD | Laryngopharyngeal reflux |
 |---|---|---|
 | Leading symptom | Heartburn and regurgitation | Throat clearing, globus, hoarseness, cough |
-| Heartburn | Almost always | Absent in more than half of cases |
+| Heartburn | Almost always | Often absent |
 | Timing | Mainly at night, lying down | Mainly by day, upright (upright reflux episodes) |
 | Oesophagitis on endoscopy | Common | Uncommon |
 | Response to PPIs | Good in oesophagitis | Inconsistent; in trials, similar to placebo for isolated throat symptoms |
@@ -46,7 +46,7 @@ In the **Dubai consensus** (IFOS, published in 2024), an international group of 
 
 - In 2002 the **AAO-HNS** Committee on Speech, Voice and Swallowing Disorders estimated that reflux lay behind about **10%** of ENT consultations and up to half of voice disorders seen in specialist units.
 - **GORD**, with which it overlaps, affects 10-20% of adults in Western Europe and North America (a usual estimate in gastroenterology guidelines such as the American College of Gastroenterology guideline of 2022).
-- The real frequency of laryngopharyngeal reflux is **uncertain**: symptoms are non-specific, laryngeal findings are also seen in healthy people (in up to 80% of symptom-free volunteers in one study from the 2000s) and pH tests are not done routinely. It is therefore considered an **overused** diagnosis.
+- The real frequency of laryngopharyngeal reflux is **uncertain**: symptoms are non-specific, laryngeal findings are also seen in healthy people (at least one sign of laryngeal irritation in 83-93% of 52 healthy non-smoking volunteers, depending on the laryngoscope used; Milstein et al., 2005) and pH tests are not done routinely. It is therefore considered an **overused** diagnosis.
 - In **Spain** and the **UK** there are no population studies, although these symptoms are a very common reason for consulting in general practice and in ENT.
 
 ## Causes and risk factors
@@ -172,7 +172,7 @@ Laryngopharyngeal reflux is a **chronic, fluctuating** condition that usually im
 
 ## Myths and facts
 
-- **"If I don't have heartburn, it can't be reflux."** False: most people with laryngopharyngeal reflux do not have heartburn.
+- **"If I don't have heartburn, it can't be reflux."** False: many people with laryngopharyngeal reflux do not have heartburn.
 - **"All throat clearing is reflux."** False: postnasal drip, smoking, dryness, voice misuse and the throat-clearing habit itself are very common causes.
 - **"Omeprazole cures everything; if it doesn't work, always double the dose."** False: trials show modest responses for isolated throat symptoms; if a well-conducted trial fails, the diagnosis needs revisiting.
 - **"Reflux causes laryngeal cancer."** Not proven: the main factors are tobacco and alcohol.
@@ -190,7 +190,7 @@ To learn more about when to worry, see [when should hoarseness worry me?](../../
 ## Sources
 
 1. Koufman JA, Aviv JE, Casiano RR, Shaw GY. Laryngopharyngeal reflux: position statement of the Committee on Speech, Voice, and Swallowing Disorders of the American Academy of Otolaryngology–Head and Neck Surgery. *Otolaryngol Head Neck Surg*. 2002;127:32-5.
-2. Lechien JR, Vaezi MF, Chan WW, et al. The Dubai definition and diagnostic criteria of laryngopharyngeal reflux: the IFOS consensus. *Laryngoscope*. 2024.
+2. Lechien JR, Vaezi MF, Chan WW, et al. The Dubai definition and diagnostic criteria of laryngopharyngeal reflux: the IFOS consensus. *Laryngoscope*. 2024;134(4):1614-24.
 3. Gyawali CP, Yadlapati R, Fass R, et al. Updates to the modern diagnosis of GERD: Lyon consensus 2.0. *Gut*. 2024;73:361-71.
 4. Katz PO, Dunbar KB, Schnoll-Sussman FH, et al. ACG Clinical Guideline for the diagnosis and management of gastroesophageal reflux disease. *Am J Gastroenterol*. 2022;117:27-56.
 5. O'Hara J, Stocken DD, Watson GC, et al. Use of proton pump inhibitors to treat persistent throat symptoms: multicentre, double blind, randomised, placebo controlled trial (TOPPITS). *BMJ*. 2021;372:m4903.
@@ -202,5 +202,6 @@ To learn more about when to worry, see [when should hoarseness worry me?](../../
 11. Stachler RJ, Francis DO, Schwartz SR, et al. Clinical practice guideline: hoarseness (dysphonia) (update). *Otolaryngol Head Neck Surg*. 2018;158(1 Suppl):S1-S42.
 12. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). Current version accessed December 2026.
 13. Medicines and Healthcare products Regulatory Agency / Agencia Española de Medicamentos y Productos Sanitarios. Summaries of product characteristics ([CIMA](https://cima.aemps.es/)).
+14. Milstein CF, Charbel S, Hicks DM, et al. Prevalence of laryngeal irritation signs associated with reflux in asymptomatic volunteers: impact of endoscopic technique (rigid vs. flexible laryngoscope). *Laryngoscope*. 2005;115:2256-61.
 
 *Sources reviewed in December 2026.*

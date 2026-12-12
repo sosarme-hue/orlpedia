@@ -112,7 +112,7 @@ Endoscopic transsphenoidal surgery is **teamwork**: the **ENT surgeon** (rhinolo
 | Aspect | Endoscopic endonasal | Microscopic transsphenoidal |
 |---|---|---|
 | View | Panoramic and angled, better in lateral and suprasellar recesses | Tubular, straight-line |
-| Resection of macroadenomas | Equal or slightly better in series and meta-analyses; in the prospective TRANSSPHER study (Little and colleagues, *J Neurosurg*, 2020) there was no significant difference in overall resection, with an endoscopic advantage in tumours invading the cavernous sinus | Good for intrasellar tumours |
+| Resection of macroadenomas | Equal or slightly better in series and meta-analyses; in the prospective TRANSSPHER study (Little and colleagues, *J Neurosurg*, 2020) experienced microscopic surgeons and less experienced endoscopic surgeons achieved similar extents of resection, with possibly less postoperative pituitary dysfunction after endoscopic surgery | Good for intrasellar tumours |
 | Nasal morbidity | No speculum; quick nasal recovery, although more mucosa is involved | Speculum, sublabial or septal incision in some variants |
 | Learning curve | Long; needs an ENT-neurosurgery team | Shorter for the neurosurgeon |
 

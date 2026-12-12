@@ -41,7 +41,7 @@ Lymphomas, adenocarcinomas, sarcomas and melanomas of the nasopharynx are much r
 
 ## How common it is
 
-- **Worldwide:** according to GLOBOCAN 2022 (Bray and colleagues, *CA Cancer J Clin*, 2024), there were about **120,000 new cases** and about **73,000 deaths**. More than 70% of cases occur in **East and South-East Asia**.
+- **Worldwide:** according to GLOBOCAN 2022 (Bray and colleagues, *CA Cancer J Clin*, 2024), there were about **120,000 new cases** and about **73,000 deaths**. More than 80% of cases (and of deaths) occur in **Asia**, mainly in the east and south-east of the continent.
 - **Endemic areas:** in southern China (Guangdong) incidence exceeds 20 cases per 100,000 men a year; it is also common in South-East Asia, the Maghreb and among the Inuit of the Arctic.
 - **Europe, Spain and the UK:** it is a **rare** tumour, with an incidence generally below 1 case per 100,000 people a year. In the UK it accounts for a small fraction of head and neck cancers, with a higher share among people of Chinese and South-East Asian heritage.
 - **Sex and age:** it is 2-3 times more common in **men**. The peak is between 40 and 60 years, with a small youth peak in low-incidence areas.
@@ -126,8 +126,8 @@ A **multidisciplinary team** decides. Surgery plays a small role: the site is ha
 | **III-IVA** | **Chemoradiotherapy** with concurrent cisplatin, preceded in most cases by **induction chemotherapy** |
 
 - Modern [radiotherapy](../../tratamientos/radioterapia-en-cabeza-y-cuello/) (IMRT, or protons in selected centres) achieves local control above 90% in early stages and reduces dry mouth by sparing the parotid glands.
-- **Induction chemotherapy:** in the trial by Zhang and colleagues (*N Engl J Med*, 2019), adding gemcitabine and cisplatin before chemoradiotherapy increased 3-year recurrence-free survival from 76.5% to 85.3%, and later follow-up confirmed an overall survival benefit. Docetaxel, cisplatin and fluorouracil is another option.
-- **Adjuvant treatment:** in high-risk patients, low-dose, prolonged oral capecitabine after chemoradiotherapy reduced relapses in a Chinese trial (Chen and colleagues, *Lancet*, 2021).
+- **Induction chemotherapy:** in the trial by Zhang and colleagues (*N Engl J Med*, 2019), adding gemcitabine and cisplatin before chemoradiotherapy increased 3-year recurrence-free survival from 76.5% to 85.3%, and the final analysis (*J Clin Oncol*, 2022) confirmed a 5-year overall survival benefit (87.9% versus 78.8%). Docetaxel, cisplatin and fluorouracil is another option.
+- **Adjuvant treatment:** in high-risk patients, low-dose, prolonged oral capecitabine after chemoradiotherapy reduced relapses in a Chinese trial: 3-year failure-free survival of 85.3% versus 75.7% with observation (Chen and colleagues, *Lancet*, 2021).
 - Details of the drugs are in [chemotherapy and immunotherapy in head and neck cancer](../../tratamientos/quimioterapia-e-inmunoterapia-en-cabeza-y-cuello/).
 
 ### Recurrent or metastatic disease
@@ -202,5 +202,6 @@ Follow-up includes endoscopic and neck examination every 1-3 months in the first
 11. WHO Classification of Tumours Editorial Board. *Head and Neck Tumours*. WHO Classification of Tumours, 5th ed. Lyon: IARC; 2022.
 12. Amin MB, et al., eds. *AJCC Cancer Staging Manual*, 8th ed. New York: Springer; 2017.
 13. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12).
+14. Zhang Y, et al. Final overall survival analysis of gemcitabine and cisplatin induction chemotherapy in nasopharyngeal carcinoma: a multicenter, randomized phase III trial. *J Clin Oncol*. 2022. [PubMed 35709465](https://pubmed.ncbi.nlm.nih.gov/35709465/)
 
 *Sources reviewed in December 2026.*

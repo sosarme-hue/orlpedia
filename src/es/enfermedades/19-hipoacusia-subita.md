@@ -115,7 +115,7 @@ El tratamiento debe empezar **lo antes posible**. La mayoría de los beneficios 
 
 | Tratamiento | Qué dicen las guías | Evidencia y comentarios |
 |---|---|---|
-| **[Corticoides sistémicos](../../farmacos/corticoides-sistemicos-en-orl/)** (orales o intravenosos) | AAO-HNS 2019: opción como tratamiento inicial en las 2 primeras semanas. Consenso SEORL-CCC 2019: tratamiento de primera línea | Es el estándar, aunque los ensayos frente a placebo son escasos y antiguos. El ensayo alemán **HODOKORT** (*NEJM Evidence*, 2024; unos 300 adultos en unos 40 centros) no encontró ventaja de las dosis altas frente a la dosis estándar y sí más efectos adversos |
+| **[Corticoides sistémicos](../../farmacos/corticoides-sistemicos-en-orl/)** (orales o intravenosos) | AAO-HNS 2019: opción como tratamiento inicial en las 2 primeras semanas. Consenso SEORL-CCC 2019: tratamiento de primera línea | Es el estándar, aunque los ensayos frente a placebo son escasos y antiguos. El ensayo alemán **HODOKORT** (*NEJM Evidence*, 2024; 325 adultos en 39 centros de Alemania) no encontró ventaja de las dosis altas frente a la dosis estándar y sí más efectos adversos |
 | **[Corticoides intratimpánicos](../../tratamientos/tratamientos-intratimpanicos/)** | AAO-HNS: recomendados como **rescate** si la recuperación es incompleta entre 2 y 6 semanas; opción inicial si los sistémicos están contraindicados | Revisión Cochrane (Plontke, 2022): evidencia de certeza baja; como rescate puede añadir algo de mejoría. Evitan los efectos sistémicos (útil en diabéticos) |
 | **Combinación sistémica + intratimpánica** | Opción en algunos centros | Beneficio adicional incierto |
 | **Oxigenoterapia hiperbárica** | AAO-HNS: opción combinada con corticoides en las 2 primeras semanas desde el inicio, o como rescate en el primer mes | Revisión Cochrane (Bennett, 2012): posible mejoría en algunos pacientes, con evidencia limitada; disponibilidad escasa y coste |
@@ -179,14 +179,14 @@ No hay una prevención específica. Sí ayudan el control de los factores de rie
 
 1. Chandrasekhar SS, et al. Clinical practice guideline: Sudden hearing loss (update). *Otolaryngol Head Neck Surg*. 2019;161(1 Suppl):S1-S45.
 2. Plaza G, et al. Actualización del consenso sobre el diagnóstico y tratamiento de la sordera súbita idiopática. *Acta Otorrinolaringol Esp*. 2019;70(5):290-300.
-3. Plontke SK, et al. High-dose glucocorticoids for the treatment of sudden hearing loss (HODOKORT). *NEJM Evidence*. 2024;3(1).
+3. Plontke SK, et al. High-dose glucocorticoids for the treatment of sudden hearing loss (HODOKORT). *NEJM Evid*. 2024;3(1):EVIDoa2300172. doi:10.1056/EVIDoa2300172.
 4. Plontke SK, et al. Intratympanic corticosteroids for sudden sensorineural hearing loss. *Cochrane Database Syst Rev*. 2022;7:CD008080.
 5. Bennett MH, et al. Hyperbaric oxygen for idiopathic sudden sensorineural hearing loss and tinnitus. *Cochrane Database Syst Rev*. 2012;10:CD004739.
 6. Siegel LG. The treatment of idiopathic sudden sensorineural hearing loss. *Otolaryngol Clin North Am*. 1975;8:467-73.
 7. Lin HC, et al. Sudden sensorineural hearing loss increases the risk of stroke: a 5-year follow-up study. *Stroke*. 2008;39:2744-8.
 8. Kuhn M, et al. Sudden sensorineural hearing loss: a review of diagnosis, treatment, and prognosis. *Trends Amplif*. 2011;15:91-105.
 9. ENT UK. [Sudden onset sensorineural hearing loss: guidance](https://www.entuk.org/). Londres: ENT UK.
-10. Current role of the nonsteroid treatment of idiopathic sudden sensorineural hearing loss (ISSNHL): a narrative review. *J Clin Med*. 2025.
+10. Rodríguez-Izquierdo, et al. Current role of the nonsteroid treatment of idiopathic sudden sensorineural hearing loss (ISSNHL): a narrative review. *J Clin Med*. 2025;14(8):2811. doi:10.3390/jcm14082811.
 11. National Institute for Health and Care Excellence. [Hearing loss in adults: assessment and management (NG98)](https://www.nice.org.uk/guidance/ng98). 2018.
 
 *Fuentes revisadas en diciembre de 2026.*

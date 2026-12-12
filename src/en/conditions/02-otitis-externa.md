@@ -177,8 +177,8 @@ With proper treatment, acute otitis externa **improves within 2-3 days and heals
 3. Kaushik V, Malik T, Saeed SR. Interventions for acute otitis externa. *Cochrane Database Syst Rev*. 2010;(1):CD004740.
 4. Wiegand S, Berner R, Schneider A, Lundershausen E, Dietz A. Otitis externa. *Dtsch Arztebl Int*. 2019;116(13):224-34.
 5. Hodgson SH, Khan MM, Patrick-Smith M, et al.; UK NOE Collaborative. UK consensus definitions for necrotising otitis externa: a Delphi study. *BMJ Open*. 2023;13(2):e061349. doi:10.1136/bmjopen-2022-061349.
-6. Diagnostic criteria and core outcome set development for necrotising otitis externa: the COSNOE Delphi consensus study. *J Laryngol Otol*. 2024;138:913-20.
-7. Schwartz SR, Magit AE, Rosenfeld RM, et al. Clinical practice guideline (update): earwax (cerumen impaction). *Otolaryngol Head Neck Surg*. 2017;156(1 Suppl):S1-S29.
+6. Lodhi S, Dodgson K, Dykes M, et al.; Stapleton E. Diagnostic criteria and core outcome set development for necrotising otitis externa: the COSNOE Delphi consensus study. *J Laryngol Otol*. 2024. doi:10.1017/S0022215124000513.
+7. Schwartz SR, Magit AE, Rosenfeld RM, et al. Clinical practice guideline (update): earwax (cerumen impaction). *Otolaryngol Head Neck Surg*. 2017;156(1 Suppl):S1-S29. doi:10.1177/0194599816671491.
 8. Guía de Terapéutica Antimicrobiana del Área Aljarafe (Andalusian Health Service, Spain). Otitis externa chapter. Current online edition.
 9. Spanish Agency of Medicines and Medical Devices (AEMPS). [CIMA medicines information centre](https://cima.aemps.es/). Accessed December 2026.
 

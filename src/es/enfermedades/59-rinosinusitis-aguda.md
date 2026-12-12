@@ -122,7 +122,7 @@ Una revisión Cochrane (Lemiengre y colaboradores, 2018) concluyó que, en adult
 | Persona con mal estado general, inmunodepresión o enfermedad grave de base | Antibiótico precoz y valoración médica cuidadosa |
 | Sospecha de complicación (órbita, intracraneal) | **Urgencias hospitalarias**: antibiótico intravenoso, imagen y ORL |
 
-La actualización de 2025 de la AAO-HNS propone la **espera vigilada como opción inicial** en adultos sanos con sinusitis bacteriana leve o moderada y pautas de antibiótico **más cortas** que antes. Cuando se decide tratar, la primera elección en España y en Estados Unidos es la **amoxicilina** (con o sin ácido clavulánico, según el riesgo de resistencias), y en el Reino Unido NICE propone la **fenoximetilpenicilina**; en alergia a la penicilina hay alternativas. La elección, la dosis y la duración las decide el profesional según la ficha técnica y las guías locales (ver [antibióticos en las infecciones ORL](../../farmacos/antibioticos-en-las-infecciones-orl/)).
+La actualización de 2025 de la AAO-HNS propone la **espera vigilada como opción inicial** en adultos sanos con sinusitis bacteriana leve o moderada y pautas de antibiótico **más cortas** que antes (de 5-7 días en la mayoría de los adultos, frente a los 5-10 días de la guía de 2015). Cuando se decide tratar, la primera elección en España y en Estados Unidos es la **amoxicilina** (con o sin ácido clavulánico, según el riesgo de resistencias), y en el Reino Unido NICE propone la **fenoximetilpenicilina**; en alergia a la penicilina hay alternativas. La elección, la dosis y la duración las decide el profesional según la ficha técnica y las guías locales (ver [antibióticos en las infecciones ORL](../../farmacos/antibioticos-en-las-infecciones-orl/)).
 
 ### En niños
 

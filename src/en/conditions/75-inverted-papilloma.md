@@ -13,7 +13,7 @@ rel: tratamientos/cirugia-endoscopica-nasosinusal, enfermedades/tumores-malignos
 - **What it is:** A **benign** tumour arising from the lining of the nose and paranasal sinuses (the so-called Schneiderian mucosa) that grows **inwards** into the supporting tissue, hence its name. It almost always affects **one side**, on the lateral nasal wall or in the maxillary sinus.
 - **How common it is:** It is rare: an estimated **0.2 to 1.5 new cases per 100,000 people a year**, mostly in men (about three times more often) aged 40 to 70; even so, it is the most common benign epithelial sinonasal tumour that comes to surgery.
 - **Symptoms or how it is found:** A **one-sided** blocked nose that gets worse, discharge, sometimes bleeding or loss of smell; it is seen as a mass on [nasal endoscopy](../../pruebas/endoscopia-nasal/) and confirmed by biopsy; CT and MRI show its extent.
-- **Treatment and follow-up:** Complete surgical removal, nowadays mainly **endoscopically**, drilling the bone at the attachment site. It recurs in about **12%** after endoscopic surgery (meta-analysis by Busquets and Hwang, 2006) and in **5-10%** it is associated with carcinoma, so follow-up with endoscopy lasts for years.
+- **Treatment and follow-up:** Complete surgical removal, nowadays mainly **endoscopically**, drilling the bone at the attachment site. It recurs in about **12%** after endoscopic surgery (meta-analysis by Busquets and Hwang, 2006) and a minority are associated with carcinoma (generally under 10% in published series, with wide variation between centres), so follow-up with endoscopy lasts for years.
 - **When to get help:** See your GP if one side of your nose has been blocked for more than a few weeks, especially with bleeding, a bad smell or loss of smell. Ask for urgent assessment if you develop facial pain, cheek swelling, a watery eye, double vision or facial numbness.
 
 ## What it is
@@ -69,7 +69,7 @@ Symptoms are **non-specific** and resemble those of chronic sinusitis or polyps,
 - Reduced or [lost sense of smell](../../sintomas/perdida-de-olfato/).
 - **Facial pain or pressure**, headache, if there is accompanying sinusitis or a mucocele.
 - In advanced cases: a **watery eye** (blocked tear duct), **displacement of the eye**, double vision, cheek swelling.
-- Up to 10-15% are found by chance, for example on a CT done for another reason or during surgery for "polyps".
+- Some are found by chance, for example on a CT done for another reason or during surgery for "polyps".
 
 **Important**: **pain**, repeated **bleeding**, **numbness** of the cheek or teeth, **double vision** or **loosening teeth** are not features of a benign papilloma and raise suspicion of an associated carcinoma or a [sinonasal malignancy](../tumores-malignos-nasosinusales/).
 

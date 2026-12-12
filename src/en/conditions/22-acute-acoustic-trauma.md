@@ -109,7 +109,7 @@ There is no treatment with efficacy proven in good-quality clinical trials speci
 | **Rest from noise** and protection from further noise | Always | Reasonable to avoid adding damage during the vulnerable phase | None |
 | **[Systemic steroids](../../farmacos/corticoides-sistemicos-en-orl/)** (oral or intravenous), as early as possible | Significant loss, ideally in the first days | Several military and civilian series suggest better recovery when started early; no conclusive randomised trials | High blood sugar, insomnia, mood changes, raised blood pressure; caution in diabetes |
 | **Intratympanic steroids** | When systemic steroids cannot be used, or as salvage if recovery is insufficient | Extrapolated from sudden hearing loss; see [intratympanic treatments](../../tratamientos/tratamientos-intratimpanicos/) | Pain, transient dizziness, persistent perforation (rare) |
-| **Hyperbaric oxygen** | In some centres, added to steroids in the first weeks | A rapid systematic review (2014) judged it uncertain; a meta-analysis of observational studies (*Military Medicine*, 2022) and a retrospective series of 118 ears (*Eur Arch Otorhinolaryngol*, 2025) suggest benefit from the combination if started within the first week | Limited availability; ear barotrauma, claustrophobia; low-quality evidence |
+| **Hyperbaric oxygen** | In some centres, added to steroids in the first weeks | A rapid systematic review (2014) judged it uncertain; a meta-analysis of five observational cohorts (*Military Medicine*, 2022) and a retrospective series of 90 patients and 118 ears (*Eur Arch Otorhinolaryngol*, 2025) describe its combination with steroids, without randomised trials; military series link early start with better results | Limited availability; ear barotrauma, claustrophobia; low-quality evidence |
 | **Vasodilators, antioxidants, magnesium, vitamins** | Not recommended outside trials | No proven benefit | Cost, false hope |
 | **Management of a perforation** | If present | Most small traumatic perforations close on their own within weeks; if not, [myringoplasty](../../tratamientos/miringoplastia-y-timpanoplastia/) | Keep the ear dry; drops only for infection and never ototoxic ones |
 | **Managing tinnitus and residual hearing loss** | If they persist | Education, sound therapy, cognitive behavioural therapy and hearing aids as appropriate | — |
@@ -176,9 +176,9 @@ In Spain, trauma occurring at work (police or military firearms, blasting) is tr
 
 1. Chandrasekhar SS, et al. Clinical practice guideline: sudden hearing loss (update). *Otolaryngol Head Neck Surg*. 2019;161(1 Suppl):S1-S45.
 2. Plaza G, et al. Consenso sobre el diagnóstico y tratamiento de la sordera súbita. *Acta Otorrinolaringol Esp*. 2019;70:290-300.
-3. Hyperbaric oxygen therapy in acute acoustic trauma: a rapid systematic review. *Otolaryngol Head Neck Surg*. 2014.
-4. Efficacy of steroid and hyperbaric oxygen therapy in acute noise-induced hearing loss: a systematic review and meta-analysis. *Mil Med*. 2022.
-5. Hyperbaric oxygen therapy and corticosteroids as combined treatment for acute acoustic trauma. *Eur Arch Otorhinolaryngol*. 2025.
+3. van der Veen EL, van Hulst RA, de Ru JA. Hyperbaric oxygen therapy in acute acoustic trauma: a rapid systematic review. *Otolaryngol Head Neck Surg*. 2014;151(1):42-5.
+4. Noise-induced hearing loss treatment: systematic review and meta-analysis. *Mil Med*. 2022;187(5-6).
+5. Hyperbaric oxygen therapy and corticosteroids as combined treatment for acute acoustic trauma. *Eur Arch Otorhinolaryngol*. 2025;282(7):3489-97.
 6. Kujawa SG, Liberman MC. Adding insult to injury: cochlear nerve degeneration after "temporary" noise-induced hearing loss. *J Neurosci*. 2009;29:14077-85.
 7. Natarajan N, Batts S, Stankovic KM. Noise-induced hearing loss. *J Clin Med*. 2023;12:2347.
 8. Ritenour AE, et al. Tympanic membrane perforation and hearing loss from blast overpressure in Operation Enduring Freedom and Operation Iraqi Freedom wounded. *J Trauma*. 2008;64(2 Suppl):S174-8.

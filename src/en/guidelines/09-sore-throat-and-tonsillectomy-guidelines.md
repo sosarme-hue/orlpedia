@@ -25,7 +25,7 @@ rel: enfermedades/amigdalitis-estreptococica, enfermedades/amigdalitis-recurrent
 | Guideline | Publisher | Year (current edition) | Scope |
 |---|---|---|---|
 | Sore throat (acute): antimicrobial prescribing (NG84) | NICE (UK) | 2018 | Children and adults, antibiotic use |
-| Management of sore throat and indications for tonsillectomy (SIGN 117) | SIGN (Scotland) | 2010 | Children and adults; its criteria are still used in the NHS |
+| Management of sore throat and indications for tonsillectomy (SIGN 117) | SIGN (Scotland) | 2010 | Children and adults; SIGN itself flags it as out of date (over 10 years old), though its criteria are still cited |
 | Diagnosis and management of group A streptococcal pharyngitis | IDSA (USA) | 2012 | Children and adults |
 | Guideline for the management of acute sore throat | ESCMID (Europe) | 2012 | Children and adults |
 | Clinical practice guideline: tonsillectomy in children (update) | AAO-HNS (USA) | 2019 | Children aged 1 to 18 |

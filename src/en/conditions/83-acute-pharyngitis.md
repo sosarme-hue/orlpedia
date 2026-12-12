@@ -218,7 +218,7 @@ The outlook is **excellent**: the vast majority recover within a week without af
 12. de Cassan S, Thompson MJ, Perera R, et al. Corticosteroids as standalone or add-on treatment for sore throat. *Cochrane Database Syst Rev*. 2020;5:CD008268.
 13. Centor RM, Atkinson TP, Ratliff AE, et al. The clinical presentation of *Fusobacterium*-positive and streptococcal-positive pharyngitis in a university health clinic: a cross-sectional study. *Ann Intern Med*. 2015;162:241-7.
 14. World Health Organization. [Increased incidence of scarlet fever and invasive Group A Streptococcus infection – multi-country](https://www.who.int/emergencies/disease-outbreak-news). Disease Outbreak News, 15 December 2022.
-15. UK Health Security Agency. Group A streptococcal infections: report on seasonal activity in England, 2022 to 2023. London: UKHSA; 2023.
+15. UK Health Security Agency. [Group A streptococcal infections: report on seasonal activity in England, 2022 to 2023](https://www.gov.uk/government/publications/group-a-streptococcal-infections-activity-during-the-2022-to-2023-season/group-a-streptococcal-infections-report-on-seasonal-activity-in-england-2022-to-2023). London: UKHSA; 29 June 2023.
 16. Agencia Española de Medicamentos y Productos Sanitarios. [Plan Nacional frente a la Resistencia a los Antibióticos (PRAN)](https://resistenciaantibioticos.es/). Accessed December 2026.
 
 *Sources reviewed in December 2026.*

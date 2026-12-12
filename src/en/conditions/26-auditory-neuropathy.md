@@ -85,7 +85,7 @@ See also [hearing in childhood and language development](../../audiologia/audici
 
 ### Newborn screening
 
-In Spain, universal [newborn hearing screening](../../audiologia/cribado-auditivo-neonatal/) uses otoacoustic emissions or automated ABR; in England, the NHS Newborn Hearing Screening Programme screens well babies with emissions and babies from intensive care with both emissions and automated ABR. The Spanish **CODEPEH** and the US **JCIH** (2019) recommend that babies admitted to neonatal intensive care for more than 5 days are screened **with automated ABR**, precisely because emissions alone do not detect auditory neuropathy.
+In Spain, universal [newborn hearing screening](../../audiologia/cribado-auditivo-neonatal/) uses otoacoustic emissions or automated ABR; in England, the NHS Newborn Hearing Screening Programme screens well babies with emissions and babies from intensive care with both emissions and automated ABR. The US **JCIH** (2019) recommends that babies admitted to neonatal intensive care for more than 5 days are screened **with automated ABR**, precisely because emissions alone do not detect auditory neuropathy.
 
 ### The diagnostic combination
 
@@ -163,7 +163,7 @@ Paediatricians, health visitors and practice nurses are key to ensuring that **n
 ## Prevention
 
 - High-quality neonatal care: control of jaundice, oxygenation and ototoxic drugs.
-- **Automated ABR screening** in at-risk newborns and audiological follow-up to 2-3 years in children with risk factors, as recommended by CODEPEH and JCIH.
+- **Automated ABR screening** in at-risk newborns (JCIH) and audiological follow-up of children with risk factors (CODEPEH 2023 and JCIH).
 - **Genetic counselling** for families with an identified variant.
 
 ## Follow-up and outlook
@@ -195,9 +195,9 @@ The outlook depends on the cause, the timing of diagnosis and the intervention. 
 3. Hayes D, Sininger YS, Northern J. Guidelines for identification and management of infants and young children with auditory neuropathy spectrum disorder (Como conference). Aurora (CO): The Children's Hospital Colorado; 2008.
 4. Joint Committee on Infant Hearing. Year 2019 position statement: principles and guidelines for early hearing detection and intervention programs. *J Early Hear Detect Interv*. 2019;4(2):1-44.
 5. Keintzel T, et al. Systematic literature review and early benefit of cochlear implantation in two pediatric auditory neuropathy cases. *J Pers Med*. 2023;13.
-6. Lv J, et al. AAV1-hOTOF gene therapy for autosomal recessive deafness 9: a single-arm trial. *Lancet*. 2024;403:2317-25.
+6. Lv J, et al. AAV1-hOTOF gene therapy for autosomal recessive deafness 9: a single-arm trial. *Lancet*. 2024;403(10441):2317-25. doi:10.1016/S0140-6736(23)02874-X.
 7. Rodríguez-Ballesteros M, et al. A multicenter study on the prevalence and spectrum of mutations in the otoferlin gene (OTOF) in subjects with nonsyndromic hearing impairment and auditory neuropathy. *Hum Mutat*. 2008;29:823-31.
-8. Comisión para la Detección Precoz de la Hipoacusia (CODEPEH). Recommendations for early hearing screening and diagnosis (updates). *Acta Otorrinolaringol Esp*.
+8. Núñez Batalla F, et al. Sordera infantil progresiva, de desarrollo tardío o adquirida: recomendaciones CODEPEH 2023 [Progressive, late-onset or acquired childhood deafness: CODEPEH 2023 recommendations]. *Rev Esp Discapac*. 2024;12(1):197-211. doi:10.5569/2340-5104.12.01.10.
 9. Rance G, Starr A. Pathophysiological mechanisms and functional hearing consequences of auditory neuropathy. *Brain*. 2015;138:3141-58.
 10. World Health Organization. [World report on hearing](https://www.who.int/publications/i/item/9789240020481). Geneva: WHO; 2021.
 11. National Institute on Deafness and Other Communication Disorders (NIDCD). [Auditory neuropathy](https://www.nidcd.nih.gov/health/auditory-neuropathy).

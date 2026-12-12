@@ -188,9 +188,9 @@ Most sensorineural losses are **permanent** and some progress, so audiometry sho
 5. National Institute for Health and Care Excellence. [Cochlear implants for children and adults with severe to profound deafness (TA566)](https://www.nice.org.uk/guidance/ta566). 2019.
 6. Livingston G, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. *Lancet*. 2024;404:572-628.
 7. Ferguson MA, et al. Hearing aids for mild to moderate hearing loss in adults. *Cochrane Database Syst Rev*. 2017;9:CD012023.
-8. Lv J, et al. AAV1-hOTOF gene therapy for autosomal recessive deafness 9: a single-arm trial. *Lancet*. 2024;403:2317-25.
+8. Lv J, et al. AAV1-hOTOF gene therapy for autosomal recessive deafness 9: a single-arm trial. *Lancet*. 2024;403(10441):2317-25. doi:10.1016/S0140-6736(23)02874-X.
 9. Brock PR, et al. Sodium thiosulfate for protection from cisplatin-induced hearing loss. *N Engl J Med*. 2018;378:2376-85.
-10. CODEPEH. Núñez Batalla F, et al. CODEPEH recommendations on early detection of hearing loss. *Acta Otorrinolaringol Esp* (updates 2014-2023).
+10. Núñez Batalla F, et al. Sordera infantil progresiva, de desarrollo tardío o adquirida: recomendaciones CODEPEH 2023 [Progressive, late-onset or acquired childhood deafness: CODEPEH 2023 recommendations]. *Rev Esp Discapac*. 2024;12(1):197-211. doi:10.5569/2340-5104.12.01.10.
 11. Joint Committee on Infant Hearing. Year 2019 position statement. *J Early Hear Detect Interv*. 2019;4(2):1-44.
 12. RNID. [Prevalence of deafness and hearing loss](https://rnid.org.uk/). London: RNID.
 13. Cunningham LL, Tucci DL. Hearing loss in adults. *N Engl J Med*. 2017;377:2465-73.

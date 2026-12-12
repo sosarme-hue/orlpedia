@@ -174,7 +174,7 @@ Presbycusis progresses slowly, at a rate that varies widely between people. A **
 4. Livingston G, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. *Lancet*. 2024;404:572-628.
 5. Lin FR, et al. Hearing intervention versus health education control to reduce cognitive decline in older adults with hearing loss in the USA (ACHIEVE). *Lancet*. 2023;402:786-97.
 6. Yeo BSY, et al. Association of hearing aids and cochlear implants with cognitive decline and dementia: a systematic review and meta-analysis. *JAMA Neurol*. 2023;80:134-41.
-7. Choi JS, et al. Association between hearing aid use and mortality in adults with hearing loss in the USA. *Lancet Healthy Longev*. 2024.
+7. Choi JS, et al. Association between hearing aid use and mortality in adults with hearing loss in the USA. *Lancet Healthy Longev*. 2024;5(1):e66-e75.
 8. National Institute for Health and Care Excellence. [Hearing loss in adults: assessment and management (NG98)](https://www.nice.org.uk/guidance/ng98). 2018.
 9. US Preventive Services Task Force. Screening for hearing loss in older adults: recommendation statement. *JAMA*. 2021;325:1196-201.
 10. Ferguson MA, et al. Hearing aids for mild to moderate hearing loss in adults. *Cochrane Database Syst Rev*. 2017;9:CD012023.

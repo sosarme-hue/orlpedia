@@ -121,7 +121,7 @@ If the leak **persists beyond 7-10 days**, recurs, is associated with pneumoceph
 |---|---|---|
 | Closure at first attempt | Around 90% | Meta-analysis by Hegazy and colleagues (2000) and systematic review by Psaltis and colleagues (2012) |
 | Closure after revision | About 95-97% | Same reviews |
-| Spontaneous leaks | High overall success; recurrence more frequent if IIH persists | 2026 meta-analysis of 47 studies and about 2,600 people: reconstruction technique and lumbar drain use did not significantly influence success |
+| Spontaneous leaks | High overall success; recurrence more frequent if IIH persists | Meta-analysis by Mughal and colleagues (*Laryngoscope*, 2026) of 47 studies and about 2,600 people: reconstruction technique and lumbar drain use did not significantly influence success |
 | Complications | Meningitis, sinusitis, loss of smell, mucocele, rare intracranial complications | ICAR 2019 (Wang and colleagues) |
 
 **Craniotomy** is reserved for defects that are hard to reach through the nose (some very lateral defects of the back wall of the frontal sinus), repeated failure or associated brain injuries requiring open surgery.
@@ -201,7 +201,7 @@ With endoscopic repair, the great majority of leaks close permanently. After sur
 7. Ratilal BO, Costa J, Pappamikail L, Sampaio C. Antibiotic prophylaxis for preventing meningitis in patients with basilar skull fractures. *Cochrane Database Syst Rev*. 2015;(4):CD004884.
 8. Mollan SP, Davies B, Silver NC, et al. Idiopathic intracranial hypertension: consensus guidelines on management. *J Neurol Neurosurg Psychiatry*. 2018;89:1088-100.
 9. Bernal-Sprekelsen M, Alobid I, Mullol J, Trobat F, Tomás-Barberán M. Closure of cerebrospinal fluid leaks prevents ascending bacterial meningitis. *Rhinology*. 2005;43:277-81.
-10. Meta-analysis of the management of spontaneous CSF rhinorrhoea (47 studies, 2,586 patients; searches to June 2025), published in 2026 (Nuffield Department of Surgical Sciences, University of Oxford, and collaborators).
+10. Mughal et al. Outcomes of endoscopic management of spontaneous cerebrospinal fluid rhinorrhea: a meta-analysis. *Laryngoscope*. 2026;136:36-49. [doi:10.1002/lary.32428](https://doi.org/10.1002/lary.32428)
 11. UK Health Security Agency. [Pneumococcal: the Green Book, chapter 25](https://www.gov.uk/government/publications/pneumococcal-the-green-book-chapter-25).
 12. Centers for Disease Control and Prevention (CDC). Pneumococcal vaccine recommendations (current edition).
 13. Fokkens WJ, Lund VJ, Hopkins C, et al. European Position Paper on Rhinosinusitis and Nasal Polyps 2020 (EPOS 2020). *Rhinology*. 2020;58(Suppl S29):1-464.

@@ -11,7 +11,7 @@ rel: enfermedades/rinosinusitis-cronica-con-polipos-nasales, tratamientos/cirugi
 **En resumen**
 
 - **Qué es:** La afectación de la nariz y los senos paranasales en la **fibrosis quística (FQ)**, una enfermedad genética en la que un canal de cloro (la proteína CFTR) funciona mal y las secreciones se vuelven espesas. En los senos causa **rinosinusitis crónica**, a menudo con **pólipos nasales**, y actúa como reservorio de bacterias que infectan los pulmones.
-- **Cuánto afecta:** La FQ afecta a unas 100.000 personas en el mundo y, según los programas de cribado neonatal, a alrededor de 1 de cada 5.000-6.000 recién nacidos en España (en el Reino Unido, cerca de 1 de cada 2.500). Las alteraciones de los senos en la TC aparecen en prácticamente todas las personas con FQ, y los pólipos en una proporción que varía del 6 al 50 % según las series.
+- **Cuánto afecta:** La FQ afecta a unas 100.000 personas en el mundo y, en Europa, a entre 1 de cada 2.500 y 1 de cada 6.000 recién nacidos según el país (en el Reino Unido, cerca de 1 de cada 2.500); en España, todas las comunidades autónomas hacen cribado neonatal de FQ desde 2015. Las alteraciones de los senos en la TC aparecen en prácticamente todas las personas con FQ, y los pólipos en una proporción que varía del 6 al 48 % según las series.
 - **Síntomas o cómo se detecta:** Nariz tapada, moco espeso, goteo posnasal, pérdida de olfato, dolor facial y cefalea, ronquido; muchos niños se quejan poco pese a tener los senos ocupados. Se valora con endoscopia nasal, cuestionarios como el SNOT-22 y TC cuando se plantea cirugía.
 - **Tratamiento y seguimiento:** Lavados nasales de gran volumen, corticoides intranasales si hay pólipos, antibióticos según cultivos, cirugía endoscópica de senos en casos seleccionados y, sobre todo, los **moduladores de CFTR** (como elexacaftor-tezacaftor-ivacaftor), que mejoran claramente los síntomas nasales y la imagen. Vigilancia de la audición si se reciben aminoglucósidos.
 - **Cuándo consultar o ir a urgencias:** Comenta con tu unidad de FQ la obstrucción nasal persistente, la pérdida de olfato o el empeoramiento respiratorio. Acude a urgencias si aparecen hinchazón alrededor del ojo, visión doble, dolor de cabeza intenso con fiebre o rigidez de nuca, o confusión.
@@ -39,11 +39,11 @@ Además, una pequeña proporción de personas con rinosinusitis crónica sin FQ 
 |---|---|---|
 | **Mundo** | Más de 100.000 personas con FQ diagnosticada | Registros internacionales de FQ |
 | **Europa** | Unas 50.000 personas en el registro de la European Cystic Fibrosis Society (ECFS); incidencia entre 1/2.500 y 1/6.000 nacimientos según el país | Informes del registro ECFS |
-| **España** | En torno a 1 de cada 5.000-6.000 recién nacidos; el cribado neonatal de FQ forma parte de la cartera común de servicios del Sistema Nacional de Salud | Programas autonómicos de cribado neonatal; Ministerio de Sanidad |
+| **España** | Cribado neonatal de FQ en todas las comunidades autónomas desde 2015; el cribado neonatal de FQ forma parte de la cartera común de servicios del Sistema Nacional de Salud | Programas autonómicos de cribado neonatal; Ministerio de Sanidad |
 | **Reino Unido** | Más de 11.000 personas con FQ; cerca de 1 de cada 2.500 nacimientos | UK Cystic Fibrosis Registry |
-| **Senos** | Alteraciones en la TC en prácticamente todas las personas con FQ; pólipos en el 6-50 % según la edad y la serie; síntomas nasales referidos en una parte menor | Revisión de Chaaban y colaboradores (2013) y EPOS 2020 |
+| **Senos** | Alteraciones en la TC en prácticamente todas las personas con FQ; pólipos en el 6-48 % según la edad y la serie; síntomas nasales referidos en una parte menor | Revisiones de la literatura y EPOS 2020 |
 
-La **esperanza de vida** de las personas con FQ ha aumentado muchísimo: en los registros europeos y británicos la mediana de supervivencia prevista supera ya los 50 años, y se espera que siga aumentando con los moduladores de CFTR. Eso hace que cada vez más adultos con FQ consulten por problemas nasales, de olfato y de calidad de vida.
+La **esperanza de vida** de las personas con FQ ha aumentado muchísimo: en el registro británico, la mediana de supervivencia prevista para quienes nacen hoy con FQ es de 66,2 años (informe de 2024), y se espera que siga aumentando con los moduladores de CFTR. Eso hace que cada vez más adultos con FQ consulten por problemas nasales, de olfato y de calidad de vida.
 
 ## Causas y factores de riesgo
 
@@ -191,12 +191,12 @@ La afectación sinusal de la FQ es **crónica**, pero con los moduladores muchas
 1. Fokkens WJ, Lund VJ, Hopkins C, et al. European Position Paper on Rhinosinusitis and Nasal Polyps 2020 (EPOS 2020). *Rhinology*. 2020;58(Suppl S29):1-464.
 2. Chaaban MR, Kejner A, Rowe SM, Woodworth BA. Cystic fibrosis chronic rhinosinusitis: a comprehensive review. *Am J Rhinol Allergy*. 2013;27:387-95.
 3. Middleton PG, Mall MA, Dřevínek P, et al. Elexacaftor-tezacaftor-ivacaftor for cystic fibrosis with a single Phe508del allele. *N Engl J Med*. 2019;381:1809-19.
-4. DiMango E, Overdevest J, Keating C, et al. Effect of highly effective modulator treatment on sinonasal symptoms in cystic fibrosis. *J Cyst Fibros*. 2021;20:460-3.
-5. Southern KW, Addy C, Bell SC, et al. Standards for the care of people with cystic fibrosis; establishing and maintaining health. *J Cyst Fibros*. 2024;23:12-28.
+4. DiMango E, Overdevest J, Keating C, et al. Effect of highly effective modulator treatment on sinonasal symptoms in cystic fibrosis. *J Cyst Fibros*. 2021;20:460-3. [doi:10.1016/j.jcf.2020.07.002](https://doi.org/10.1016/j.jcf.2020.07.002)
+5. Southern KW, Addy C, Bell SC, et al. Standards for the care of people with cystic fibrosis; establishing and maintaining health. *J Cyst Fibros*. 2024;23:12-28. [doi:10.1016/j.jcf.2023.12.002](https://doi.org/10.1016/j.jcf.2023.12.002)
 6. Castellani C, Duff AJA, Bell SC, et al. ECFS best practice guidelines: the 2018 revision. *J Cyst Fibros*. 2018;17:153-78.
 7. National Institute for Health and Care Excellence (NICE). [Cystic fibrosis: diagnosis and management (NG78)](https://www.nice.org.uk/guidance/ng78). 2017.
 8. European Cystic Fibrosis Society. ECFS Patient Registry: informes anuales.
-9. Cystic Fibrosis Trust. UK Cystic Fibrosis Registry: informe anual de datos.
+9. Cystic Fibrosis Trust. [UK Cystic Fibrosis Registry: 2024 annual data report](https://www.cysticfibrosis.org.uk/about-us/uk-cf-registry/reporting-and-resources/2024-registry-report-highlights). 2025.
 10. Ministerio de Sanidad. Programa de cribado neonatal del Sistema Nacional de Salud.
 11. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: centro de información de medicamentos](https://cima.aemps.es/).
 12. U.S. Food and Drug Administration. Approval of vanzacaftor/tezacaftor/deutivacaftor for cystic fibrosis. Diciembre de 2024.

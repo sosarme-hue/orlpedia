@@ -38,7 +38,7 @@ Un angiofibroma en una mujer es tan raro que obliga a revisar el diagnóstico y,
 ## Cuánto afecta
 
 - Es un tumor **raro**: representa entre el 0,05 % y el 0,5 % de todos los tumores de cabeza y cuello, según las series clásicas recogidas en los tratados de referencia (Scott-Brown, Cummings).
-- Un estudio poblacional danés (Glad y colaboradores, *Acta Oto-Laryngologica*, 2007) estimó una incidencia de **0,4 casos por millón de habitantes y año**, que equivale a unos 3,7 casos por millón de varones de 10 a 24 años.
+- Un estudio poblacional danés (Glad y colaboradores, *Acta Oto-Laryngologica*, 2007) estimó una incidencia de **0,4 casos por millón de habitantes y año**, que equivale a unos 3,7 casos por millón de varones de 10 a 24 años; la recidiva primaria fue del 23 %. Un estudio nacional danés posterior (diagnósticos de 2003 a mediados de 2022; *Rhinology*, 2026), con 61 varones y una mediana de edad de 16,5 años, estimó 0,12 casos por 100.000 varones-año (0,43 por 100.000 varones de 10 a 24 años).
 - No hay registros españoles ni británicos publicados recientes; los servicios de ORL de tercer nivel de España atienden unos pocos casos al año, por lo que el tratamiento suele **concentrarse en centros con experiencia en cirugía de base de cráneo**.
 - Se han descrito incidencias más altas en algunos países de Oriente Medio, India y Egipto, sin causa bien aclarada.
 - La **edad media al diagnóstico** ronda los 14-17 años; por encima de los 25 años es muy infrecuente.
@@ -214,12 +214,13 @@ No hay forma conocida de prevenir el angiofibroma. Lo que sí puede evitarse es 
 2. Snyderman CH, Pant H, Carrau RL, Gardner P. A new endoscopic staging system for angiofibromas. *Arch Otolaryngol Head Neck Surg*. 2010;136:588-94.
 3. Radkowski D, McGill T, Healy GB, Ohlms L, Jones DT. Angiofibroma: changes in staging and treatment. *Arch Otolaryngol Head Neck Surg*. 1996;122:122-9.
 4. Boghani Z, Husain Q, Kanumuri VV, et al. Juvenile nasopharyngeal angiofibroma: a systematic review and comparison of endoscopic, endoscopic-assisted, and open resection in 1047 cases. *Laryngoscope*. 2013;123:859-69.
-5. Glad H, Vainer B, Buchwald C, et al. Juvenile nasopharyngeal angiofibromas in Denmark 1981-2003: diagnosis, incidence, and treatment. *Acta Otolaryngol*. 2007;127:292-9.
+5. Glad H, Vainer B, Buchwald C, et al. Juvenile nasopharyngeal angiofibromas in Denmark 1981-2003: diagnosis, incidence, and treatment. *Acta Otolaryngol*. 2007;127:292-9. [doi:10.1080/00016480600818138](https://doi.org/10.1080/00016480600818138)
 6. Lund VJ, Stammberger H, Nicolai P, et al. European position paper on endoscopic management of tumours of the nose, paranasal sinuses and skull base. *Rhinol Suppl*. 2010;22:1-143.
 7. Wang EW, Zanation AM, Gardner PA, et al. ICAR: endoscopic skull-base surgery. *Int Forum Allergy Rhinol*. 2019;9(S3):S145-S365.
 8. López F, Triantafyllou A, Snyderman CH, et al. Nasal juvenile angiofibroma: current perspectives with emphasis on management. *Head Neck*. 2017;39:1033-45.
 9. Watkinson JC, Clarke RW, eds. *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8.ª ed. CRC Press; 2018.
 10. Flint PW, Francis HW, Haughey BH, et al., eds. *Cummings Otolaryngology–Head and Neck Surgery*. 7.ª ed. Elsevier; 2021.
 11. Sociedad Española de Otorrinolaringología y Cirugía de Cabeza y Cuello (SEORL-CCC). [Comisión de Rinología, Alergia y Base de Cráneo](https://seorl.net/). Consultado en diciembre de 2026.
+12. Juvenile nasopharyngeal angiofibroma: nationwide study on incidence, diagnosis, treatment, and recurrence. *Rhinology*. 2026;64(3):405-14.
 
-*Fuentes revisadas en diciembre de 2026. No se han localizado guías específicas del angiofibroma publicadas en 2023-2026; la información refleja los consensos y revisiones vigentes citados.*
+*Fuentes revisadas en diciembre de 2026. No se han localizado guías específicas del angiofibroma publicadas en 2023-2026; la información refleja los consensos y revisiones vigentes citados y el estudio nacional danés de 2026.*

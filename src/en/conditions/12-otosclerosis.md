@@ -112,11 +112,11 @@ Otosclerosis is **not life-threatening**, and treatment aims to **improve hearin
 
 In **stapedotomy**, a small hole (about 0.5-0.8 mm) is made in the fixed footplate with a microdrill or **laser**, and a piston **prosthesis** (Teflon, titanium or platinum) is placed between the incus and the inner ear, restoring sound transmission. **Stapedectomy** (removing all or most of the footplate) is the historical technique and is used less often. The operation is done through the ear canal, with a microscope or endoscope, often under local anaesthetic with sedation or general anaesthetic, as a day case or with a short stay.
 
-- **Results:** in the prospective series by **Vincent and colleagues (2006)**, with more than 3,000 primary stapedotomies, the air-bone gap closed to **10 dB or less in about 94%** of ears. A 2025 systematic review in *Cureus* (11 studies) reported air conduction improvements of **20-30 dB** and gap closure to 10 dB or less in **57-89%** depending on the study, with no clear differences by prosthesis or fenestration size and minimal complications, mainly transient vertigo.
+- **Results:** in the prospective series by **Vincent and colleagues (2006)**, with more than 3,000 primary stapedotomies, the air-bone gap closed to **10 dB or less in 94.2%** of cases. A 2025 systematic review in *Cureus* (11 studies) reported air conduction improvements of **20-30 dB** and gap closure to 10 dB or less in **57-89%** depending on the study, with no clear differences by prosthesis or fenestration size and minimal complications, mainly transient vertigo.
 - **Risks:** **vertigo** in the first few days (common and short-lived), **altered taste** from handling the chorda tympani, eardrum perforation, tinnitus and, in **fewer than 1%** of cases in classic series, **severe sensorineural loss** in the operated ear (a "dead ear"). Exceptionally, facial palsy.
 - **Surgeon experience:** results depend heavily on case volume; as otosclerosis becomes less common, surgery is increasingly concentrated in otology units.
 - **Second ear:** the worse-hearing ear is usually operated on first; if the other ear is considered, surgeons generally wait at least 6-12 months and weigh it carefully.
-- **Revision:** some patients need revision surgery years later because of prosthesis displacement, incus erosion or disease progression; a 2025 systematic review in *Frontiers in Audiology and Otology* puts this at around 20% over long-term follow-up, with wide variation between series. Results of revision are somewhat poorer than those of the first operation.
+- **Revision:** some patients need revision surgery years later because of prosthesis displacement, incus erosion or disease progression; in a 2025 systematic review in *Frontiers in Audiology and Otology* (Gioacchini and colleagues; 14 retrospective studies, 686 patients), the commonest reason for revision was recurrent conductive hearing loss (61% of cases), and almost all were done with the microscope. Another 2025 meta-analysis (Tomasoni and colleagues, *Otolaryngology–Head and Neck Surgery*) pooled 19 studies with 2,602 patients undergoing revision.
 - **When surgery is discouraged or postponed:** only hearing ear, active ear infection, active Ménière's disease, eardrum perforation, some occupations with sudden pressure changes (professional divers, aerobatic pilots), very poor discrimination.
 
 See also the [history of ear surgery and the operating microscope](../../historia/historia-de-la-cirugia-del-oido-y-el-microscopio-quirurgico/) and [John Shea](../../personajes/john-shea/), who in 1956 popularised stapedectomy with a prosthesis.
@@ -184,7 +184,7 @@ Otosclerosis is **slowly progressive**. With hearing aids or surgery, the great 
 1. Declau F, et al. Prevalence of otosclerosis in an unselected series of temporal bones. *Otol Neurotol*. 2001;22(5):596-602.
 2. Vincent R, Sperling NM, Oates J, Jindal M. Surgical findings and long-term hearing results in 3,050 stapedotomies for primary otosclerosis: a prospective study with the otology-neurotology database. *Otol Neurotol*. 2006;27(8 Suppl 2):S25-47.
 3. Shrikrishna BH, Deepa G. Impact of fenestration size and prosthesis diameter on hearing outcomes after stapedotomy: a review. *Cureus*. 2025;17(8):e89692. doi:10.7759/cureus.89692.
-4. Systematic review of revision stapes surgery and hearing aids in otosclerosis. *Front Audiol Otol*. 2025. doi:10.3389/fauot.2025.1569666.
+4. Gioacchini FM, Ralli M, Re M, et al. Comparison of microscopic vs. endoscopic technique in revision stapes surgery: a systematic literature review. *Front Audiol Otol*. 2025. doi:10.3389/fauot.2025.1569666.
 5. Hentschel MA, et al. Limited evidence for the effect of sodium fluoride on deterioration of hearing loss in patients with otosclerosis: a systematic review of the literature. *Otol Neurotol*. 2014;35(6):1052-7.
 6. Wegner I, et al. Laser versus conventional fenestration in stapedotomy for otosclerosis: a systematic review. *Laryngoscope*. 2014;124(7):1687-93.
 7. Rudic M, et al. The pathophysiology of otosclerosis: review of current research. *Hear Res*. 2015;330(Pt A):51-6.
@@ -192,5 +192,6 @@ Otosclerosis is **slowly progressive**. With hearing aids or surgery, the great 
 9. National Institute for Health and Care Excellence (NICE). [Hearing loss in adults: assessment and management (NG98)](https://www.nice.org.uk/guidance/ng98). 2018.
 10. Livingston G, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. *Lancet*. 2024;404:572-628.
 11. Flint PW, et al (eds). *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Elsevier; 2021.
+12. Tomasoni M, Borsetto D, Canzi P, et al. Indications, surgical strategies, and hearing outcomes of revision stapes surgery for otosclerosis: a systematic review and meta-analysis on 2602 patients. *Otolaryngol Head Neck Surg*. 2025;172(1). doi:10.1002/ohn.974.
 
 *Sources reviewed in December 2026.*

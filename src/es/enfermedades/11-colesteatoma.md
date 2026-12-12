@@ -11,7 +11,7 @@ rel: tratamientos/mastoidectomia, enfermedades/otitis-media-cronica, pruebas/tc-
 **En resumen**
 
 - **Qué es:** Una **acumulación de piel** (epitelio escamoso que produce queratina) **dentro del oído medio y la mastoides**, donde no debería haberla. Crece lentamente, se infecta con facilidad y **erosiona el hueso**: huesecillos, oído interno, canal del nervio facial y techo que separa el oído del cerebro. No es un cáncer, pero sí una enfermedad destructiva.
-- **Cuánto afecta:** Es poco frecuente: estudios poblacionales del norte de Europa estiman en torno a **9 casos nuevos por 100.000 adultos al año** y entre 3 y 15 por 100.000 niños, según la serie. Es más habitual en varones y en personas con antecedentes de otitis y disfunción de la trompa.
+- **Cuánto afecta:** Es poco frecuente: un estudio poblacional finlandés (Kemppainen, 1999) estimó en torno a **9 casos nuevos por 100.000 habitantes al año**. Es más habitual en varones y en personas con antecedentes de otitis y disfunción de la trompa.
 - **Síntomas o cómo se detecta:** **Supuración persistente y maloliente** de un oído que no se cura con gotas, **pérdida de audición** progresiva y, a veces, vértigo, acúfenos o parálisis facial. Se diagnostica con **otomicroscopia**; la **TC** muestra la extensión y la **RM con difusión** confirma el diagnóstico y detecta recidivas.
 - **Tratamiento y seguimiento:** **La cirugía es el único tratamiento curativo** (timpanoplastia con mastoidectomía, con microscopio y/o endoscopio). Las gotas solo controlan la infección. Tras la operación hacen falta **revisiones durante al menos 5 años**, con RM o una segunda cirugía, porque puede reaparecer.
 - **Cuándo consultar o ir a urgencias:** Consulta si un oído supura durante semanas o huele mal. Ve a **urgencias** si aparecen **parálisis facial**, **vértigo intenso con vómitos**, **dolor de cabeza fuerte, fiebre, rigidez de nuca o somnolencia**, o **hinchazón detrás de la oreja**.
@@ -46,7 +46,7 @@ Existen otras clasificaciones, como la **ChOLE** (Linder y colaboradores, 2019),
 
 ## Cuánto afecta
 
-- **Incidencia:** un estudio poblacional finlandés (Kemppainen y colaboradores, 1999) estimó **9,2 casos nuevos por 100.000 adultos al año**; en niños, las series europeas dan entre **3 y 15 por 100.000** al año. Es más frecuente en **varones** (en torno a 1,4-1,5 por cada mujer en varias series) y en la segunda a quinta décadas de la vida.
+- **Incidencia:** un estudio poblacional finlandés de 500 pacientes (Kemppainen y colaboradores, 1999) estimó una incidencia media de **9,2 casos nuevos por 100.000 habitantes al año** (entre 3,7 y 13,9 según el año), con tendencia a disminuir; el 72 % había tenido otitis media previa. Es más frecuente en **varones**, sobre todo antes de los 50 años.
 - **Grupos de riesgo:** niños con **fisura palatina** (incluso operada), **síndrome de Down** y otros síndromes craneofaciales; personas con otitis media con derrame persistente, otitis de repetición o tubos de ventilación repetidos.
 - **Mundo:** donde la otitis media crónica es frecuente y el acceso a la cirugía limitado, el colesteatoma se diagnostica más tarde y con más complicaciones.
 - **España y Reino Unido:** no hay registro nacional; es una de las principales indicaciones de [mastoidectomía](../../tratamientos/mastoidectomia/) en ambos países.
@@ -132,7 +132,7 @@ El colesteatoma **no desaparece con fármacos**: las gotas y la limpieza solo co
 Puntos clave:
 
 - La reconstrucción de la cadena (**osiculoplastia**) puede hacerse en el mismo acto o en una segunda cirugía, junto con la revisión. Ver [miringoplastia y timpanoplastia](../../tratamientos/miringoplastia-y-timpanoplastia/).
-- La revisión narrativa de **Bovi y colaboradores (*Acta Otorhinolaryngol Ital*, 2023)** concluyó que la enfermedad residual y la recidiva son más frecuentes con la pared conservada que con la abierta, y que el endoscopio, la obliteración mastoidea y el láser KTP pueden reducirlas. Un metaanálisis de 2025 estimó una recidiva global en torno al **11 %**, del **7 % con pared abierta** frente al **16 % con pared conservada**, con gran variabilidad entre estudios y definiciones.
+- La revisión narrativa de **Bovi y colaboradores (*Acta Otorhinolaryngol Ital*, 2023)** concluyó que la enfermedad residual y la recidiva son más frecuentes con la pared conservada que con la abierta, y que el endoscopio, la obliteración mastoidea y el láser KTP pueden reducirlas. Un metaanálisis de 2025 (*Biomedicines*; 84 estudios, 12.819 pacientes) estimó una recidiva global en torno al **11 %**, del **7 % con pared abierta** frente al **16 % con pared conservada**, con gran variabilidad entre estudios y definiciones.
 - En **niños** el colesteatoma suele ser más agresivo y recidiva más que en adultos; se tiende a planificar una vigilancia más estrecha.
 - **Riesgos** de la cirugía: empeoramiento de la audición o, rara vez, pérdida total del oído operado; vértigo; acúfenos; alteración del gusto por la cuerda del tímpano; **lesión del nervio facial** (poco frecuente en manos expertas, con monitorización del nervio); fístula de líquido cefalorraquídeo (excepcional).
 
@@ -196,13 +196,13 @@ Con cirugía experta, la gran mayoría de las personas quedan **libres de enferm
 1. Yung M, et al. EAONO/JOS joint consensus statements on the definitions, classification and staging of middle ear cholesteatoma. *J Int Adv Otol*. 2017;13(1):1-8.
 2. Linder TE, et al. ChOLE-based classification system for middle ear cholesteatoma. *Otol Neurotol*. 2019;40(1):63-72.
 3. Bovi C, et al. Recurrence in cholesteatoma surgery: what have we learnt and where are we going? A narrative review. *Acta Otorhinolaryngol Ital*. 2023;43.
-4. Metaanálisis de la tasa de recidiva del colesteatoma tras la cirugía y sus determinantes. *Biomedicines*. 2025;13(10):2506.
-5. Amoodi H, et al. Non-echo planar diffusion-weighted imaging in the detection of recurrent or residual cholesteatoma: a systematic review and meta-analysis of diagnostic studies. *Cureus*. 2022.
-6. Kemppainen HO, et al. Epidemiology and aetiology of middle ear cholesteatoma. *Acta Otolaryngol*. 1999;119(5):568-72.
+4. Long-term recurrence of cholesteatoma after surgery: pooled rates and determinants. *Biomedicines*. 2025;13(10):2506. doi:10.3390/biomedicines13102506.
+5. Amoodi H, et al. Non-echo planar diffusion-weighted imaging in the detection of recurrent or residual cholesteatoma: a systematic review and meta-analysis of diagnostic studies. *Cureus*. 2022;14(12):e32127. doi:10.7759/cureus.32127.
+6. Kemppainen HO, Puhakka HJ, Laippala PJ, et al. Epidemiology and aetiology of middle ear cholesteatoma. *Acta Otolaryngol*. 1999;119(5):568-72. doi:10.1080/00016489950180801.
 7. Olszewska E, et al. Etiopathogenesis of cholesteatoma. *Eur Arch Otorhinolaryngol*. 2004;261(1):6-24.
 8. Kuo CL, et al. Updates and knowledge gaps in cholesteatoma research. *Biomed Res Int*. 2015;2015:854024.
 9. Rosenfeld RM, et al. Clinical practice guideline: otitis media with effusion (update). *Otolaryngol Head Neck Surg*. 2016;154(1 Suppl):S1-S41.
 10. Watkinson JC, Clarke RW (eds.). *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8.ª ed. CRC Press; 2018. Vol. 2: Cholesteatoma.
-11. Onifade A, et al. Epidemiology of chronic suppurative otitis media: systematic review to estimate global prevalence. *J Epidemiol Glob Health*. 2025. doi:10.1007/s44197-025-00396-9.
+11. Onifade A, Katolo HW, Mookerjee S, Bhutta MF. Epidemiology of chronic suppurative otitis media: systematic review to estimate global prevalence. *J Epidemiol Glob Health*. 2025;15:55. doi:10.1007/s44197-025-00396-9.
 
 *Fuentes revisadas en diciembre de 2026.*

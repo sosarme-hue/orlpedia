@@ -132,7 +132,7 @@ La **[fonocirugía y microcirugía laríngea](../../tratamientos/fonocirugia-y-m
 
 ### Riesgo de cáncer
 
-En una revisión sistemática (Weller y colaboradores, *Clinical Otolaryngology*, 2010), alrededor del **14 %** de las displasias laríngeas evolucionaron a cáncer, con más riesgo cuanto mayor era el grado (en torno al 11 % para las leves o moderadas y al 30 % para las graves o el carcinoma in situ), y con un intervalo medio de unos 5 años. Por eso las lesiones blancas o rojas no se quedan sin diagnóstico, y el seguimiento se mantiene años.
+En una revisión sistemática (Weller y colaboradores, *Clinical Otolaryngology*, 2010), alrededor del **14 %** de las displasias laríngeas evolucionaron a cáncer, con más riesgo cuanto mayor era el grado (10,6 % para las leves o moderadas y 30,4 % para las graves o el carcinoma in situ), y con un tiempo medio hasta la transformación de 5,8 años. Por eso las lesiones blancas o rojas no se quedan sin diagnóstico, y el seguimiento se mantiene años.
 
 ## Qué se hace en atención primaria y cuándo derivar
 
@@ -184,7 +184,7 @@ Las formas catarrales mejoran en semanas o meses si se elimina la causa; el edem
 ## Fuentes
 
 1. Stachler RJ, Francis DO, Schwartz SR, et al. Clinical practice guideline: hoarseness (dysphonia) (update). *Otolaryngol Head Neck Surg*. 2018;158(1 Suppl):S1-S42.
-2. Lechien JR, Vaezi MF, Chan WW, et al. The Dubai definition and diagnostic criteria of laryngopharyngeal reflux: the IFOS consensus. *Laryngoscope*. 2024;134:1614-24.
+2. Lechien JR, Vaezi MF, Chan WW, et al. The Dubai definition and diagnostic criteria of laryngopharyngeal reflux: the IFOS consensus. *Laryngoscope*. 2024;134:1614-24. [doi:10.1002/lary.31134](https://doi.org/10.1002/lary.31134)
 3. WHO Classification of Tumours Editorial Board. *Head and neck tumours*. WHO Classification of Tumours, 5.ª ed. Lyon: IARC; 2022.
 4. Weller MD, Nankivell PC, McConkey C, et al. The risk and interval to malignancy of patients with laryngeal dysplasia; a systematic review of case series and meta-analysis. *Clin Otolaryngol*. 2010;35:364-72.
 5. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2025 update](https://ginasthma.org/).

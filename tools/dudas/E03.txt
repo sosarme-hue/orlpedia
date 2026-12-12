@@ -1,40 +1,9 @@
-Lote E03 — datos no verificados del todo (ficha por ficha). Fecha: 12-12-2026.
-Nota: PubMed no era accesible desde la sesión; las comprobaciones se hicieron con el buscador web (resúmenes y fichas bibliográficas).
+Lote E03 — revisión del 12-12-2026 (WebSearch; PubMed, doi.org, Springer y Crossref no accesibles desde la sesión).
 
-09 Otitis media crónica
-- Onifade 2025 (J Epidemiol Glob Health, doi 10.1007/s44197-025-00396-9): 3,8 %, 297 millones, 85 % en países de ingresos bajos y medios, 21,5 % bilateral, 62 % con hipoacusia discapacitante: verificado en el resumen. Inicial del autor y volumen/páginas sin confirmar.
-- Monasta 2012: 31 millones de casos nuevos/año y 22,6 % en menores de 5 años, según el resumen; PLoS One 7(4):e36226 de memoria.
-- Revisiones Cochrane de OMC supurativa (Brennan-Jones 2020 CD013051; Head 2020 CD013055; Chong 2021 CD013052): años, números CD y conclusiones generales de memoria. La afirmación «tópicos mejor que orales» procede de la serie Cochrane (revisión de antibióticos tópicos frente a sistémicos), no comprobada en el texto.
-- Prevalencia de 0,5-1 % en países de ingresos altos: rango aproximado de la bibliografía, sin fuente única.
-- Cierre del injerto en torno al 85-90 %: rango habitual de series y metaanálisis, sin cifra única verificada.
-- Metaanálisis Eur Arch Otorhinolaryngol 2023 (doi 10.1007/s00405-023-08305-1): conclusiones del resumen vía buscador; autores no confirmados (se cita sin autores).
-- NICE NG98 citada como 2018; no comprobado si tiene actualizaciones posteriores.
+Corregido: Onifade 2025 con autores completos y 2025;15:55; metaanálisis EAO 2023 identificado (Elnahal, Hassan, Maarouf; 22 estudios; 2024;281:2243-52), en 09 y 10; DOI de Cochrane CD013051/CD013055; quitada la frase «tópicos más eficaces que orales» (no comprobada), la prevalencia 0,5-1 % en países ricos y el 85-90 % de cierre del injerto; perforación traumática: sustituido el 80-90 % por los datos de Lou 2012 (729 casos; 92 % pequeñas, 54 % grandes; bordes enrollados sin efecto); quitado el 80-90 % de la miringoplastia con grasa; colesteatoma: Kemppainen corregido (9,2/100.000 habitantes, no adultos; 500 pacientes; 72 % otitis previa; DOI) y quitados 3-15/100.000 niños y razón 1,4-1,5; metaanálisis Biomedicines 2025 confirmado (título, 84 estudios, 12.819 pacientes, DOI); Amoodi Cureus 2022;14(12):e32127; Vincent 2006: 94,2 % confirmado; Frontiers 2025 identificado (Gioacchini et al., revisión microscopio frente a endoscopio) y quitado el «~20 % de reintervención»; añadido Tomasoni 2025 (OHNS, 2.602 pacientes).
 
-10 Perforación timpánica
-- Cierre espontáneo del 80-90 % de las perforaciones traumáticas y en 4-8 semanas: rango de series clínicas, de memoria. Lou 2012 (Am J Otolaryngol 33(5):549-55) y Orji 2008 (Clin Otolaryngol 33(5):420-6): referencias de memoria, volumen y páginas sin comprobar.
-- Miringoplastia con grasa: cierre del 80-90 % en perforaciones pequeñas, rango aproximado.
-- Terapia con bFGF en Japón (Kanemaru 2011, Otol Neurotol 32(8):1218-23): referencia de memoria; no se da año de autorización en Japón a propósito (no verificado).
-- Perforación persistente tras tubos de ventilación: se dice «un pequeño porcentaje» sin cifra (no verificada).
-- NICE CKS «perforated eardrum»: se cita sin fecha de revisión (no comprobada).
-
-11 Colesteatoma
-- Kemppainen 1999 (9,2/100.000 adultos/año): de memoria, volumen y páginas sin comprobar. Rango de 3-15/100.000 niños y razón varón/mujer 1,4-1,5: aproximados.
-- Estadios EAONO/JOS (STAM) simplificados de memoria; comprobar redacción literal del estadio III.
-- Bovi 2023 (Acta Otorhinolaryngol Ital, PMID 37698100): conclusiones del resumen; volumen 43 supuesto por el año, páginas sin confirmar.
-- Metaanálisis 2025 (recidiva global 11 %, 7 % pared abierta frente a 16 % pared conservada): cifras del resumen vía buscador (PMC12587149); revista citada como Biomedicines 2025;13(10):2506 por un enlace de MDPI asociado a un artículo similar (PMC12562222). Revista, autores y correspondencia exacta entre ambos artículos sin confirmar.
-- Metaanálisis de RM no EPI (sensibilidad 92,2 %, especificidad 91,7 %, 32 estudios): Amoodi y colaboradores, Cureus 2022 (posible publicación en enero de 2023); volumen y número sin confirmar.
-- Linder 2019 (ChOLE, Otol Neurotol 40(1):63-72), Olszewska 2004, Kuo 2015: de memoria.
-- Calendario de RM (1 año y 3-5 años) y second look a 9-18 meses: práctica habitual, no de una guía concreta.
-
-12 Otosclerosis
-- Prevalencia clínica 0,3-0,4 %, razón mujer/varón 2:1, bilateralidad 70-80 %, más de la mitad con antecedentes familiares: cifras clásicas de memoria.
-- Declau 2001 (2,5 % histológica, 0,3 % clínica): de memoria.
-- Vincent 2006 (3.050 estapedotomías, gap ≤10 dB en ~94 %): de memoria; la cifra exacta recordada es 94,2 %.
-- Shrikrishna y Deepa, Cureus 2025 (e89692): verificado (11 estudios, mejoría 20-30 dB, cierre ≤10 dB en 57-88,9 %). Volumen 17(8) deducido de la fecha (agosto de 2025).
-- Revisión de Frontiers in Audiology and Otology 2025 (doi 10.3389/fauot.2025.1569666): la cifra de ~20 % de reintervención procede de su introducción; autores no confirmados.
-- Pérdida neurosensorial grave <1 %: cifra clásica de las series, sin fuente concreta.
-- Hentschel 2014, Wegner 2014, Rudic 2015, Batson 2017: de memoria, volumen y páginas sin comprobar.
-- Disminución de la incidencia y relación con la vacunación del sarampión: descrita como hipótesis, sin cita concreta.
-- John Shea, primera estapedectomía con prótesis en 1956: de memoria.
-
-Revisión 12-12-2026 (agente de verificación): no se pudo comprobar nada. El cupo compartido de búsquedas web del turno ya estaba agotado en la primera búsqueda, y PubMed/eutils/Crossref no son accesibles desde esta sesión (red no permitida). Sin correcciones en este pase; todo lo anterior sigue pendiente.
+Queda sin comprobar:
+09 Monasta 2012 y Chong 2021 de memoria; conclusiones exactas (certeza) de las Cochrane de OMC; posible actualización Cochrane 2025 (CD013051.pub3) no confirmada; NG98 sin revisar actualizaciones.
+10 Orji 2008, Kanemaru 2011 de memoria; perforación tras tubos «un pequeño porcentaje»; fecha de NICE CKS.
+11 Estadios EAONO/JOS (redacción del estadio III); Bovi 2023 (volumen/páginas); Linder 2019, Olszewska 2004, Kuo 2015 de memoria; autores del metaanálisis Biomedicines; calendario de RM y second look (práctica habitual).
+12 Prevalencia clínica 0,3-0,4 %, razón 2:1, bilateralidad, antecedentes familiares; Declau 2001; Hentschel, Wegner, Rudic, Batson; pérdida neurosensorial <1 %; Shea 1956; volumen de Tomasoni 2025 sin páginas.

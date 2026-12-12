@@ -11,7 +11,7 @@ rel: enfermedades/otitis-externa, farmacos/gotas-oticas, pruebas/otoscopia-y-oto
 **En resumen**
 
 - **Qué es:** Una infección superficial de la piel del conducto auditivo externo por hongos, sobre todo del género *Aspergillus* (en especial *A. niger*) y del género *Candida*. Es una forma de otitis externa.
-- **Cuánto afecta:** Según las revisiones publicadas, los hongos causan entre el 10 y el 30 % de las otitis externas, con más casos en climas cálidos y húmedos y en verano.
+- **Cuánto afecta:** Según una revisión de 2023, su prevalencia oscila entre el 9 y el 30 % según las series, con más casos en climas cálidos y húmedos y en verano.
 - **Síntomas o cómo se detecta:** Picor intenso, sensación de oído taponado, molestia o dolor moderado, secreción y, a veces, pérdida de audición o acúfenos. En la otoscopia se ven restos algodonosos blancos, grises o con puntos negros.
 - **Tratamiento y seguimiento:** Limpieza minuciosa del conducto por un profesional (a menudo con aspiración bajo microscopio) y antifúngicos tópicos durante una a tres semanas; suspender las gotas antibióticas innecesarias y mantener el oído seco. Las recaídas son frecuentes.
 - **Cuándo consultar o ir a urgencias:** Consulta si el picor y el taponamiento persisten tras una otitis tratada con gotas antibióticas; acude pronto si tienes diabetes o defensas bajas y aparece dolor intenso, o si notas debilidad de la cara, fiebre o pérdida brusca de audición.
@@ -29,7 +29,7 @@ Los dos grandes grupos son:
 
 ## Cuánto afecta
 
-- Las revisiones de la literatura (Vennewald y Klemm, 2010; Bojanović y colaboradores, 2023) sitúan la proporción de otitis externas causadas por hongos **entre el 10 y el 30 %**, con grandes diferencias según el clima y el entorno: es más frecuente en **regiones tropicales y subtropicales**, en **verano** y en personas que **nadan** o trabajan en ambientes húmedos.
+- La revisión de la literatura de Bojanović y colaboradores (*Journal of Fungi*, 2023) sitúa la prevalencia de la otomicosis **entre el 9 y el 30 %** según las series, con grandes diferencias según el clima y el entorno: es más frecuente en **regiones tropicales y subtropicales**, en **verano** y en personas que **nadan** o trabajan en ambientes húmedos.
 - Se observa con más frecuencia desde la generalización de las **gotas de quinolonas**, muy eficaces frente a las bacterias pero sin actividad frente a los hongos.
 - No hay cifras poblacionales fiables en **España** ni en el **Reino Unido**; en la práctica, es una causa frecuente de otitis externa «que no se cura» en las consultas de atención primaria y de otorrinolaringología.
 
@@ -116,7 +116,7 @@ La disponibilidad de antifúngicos con indicación ótica específica varía ent
 
 ### 4. Otomicosis con perforación timpánica
 
-Cuando hay una [perforación timpánica](../perforacion-timpanica/) (previa o producida por la propia infección, algo descrito sobre todo con *Aspergillus*) o un tubo de ventilación, hay que elegir antifúngicos con **bajo riesgo de ototoxicidad** (el clotrimazol es el más utilizado) y evitar los antisépticos irritantes y el alcohol. La revisión de Koltsidopoulos y Skoulakis (2020) recoge que muchas perforaciones pequeñas cierran solas una vez curada la infección; las que persisten pueden requerir [miringoplastia](../../tratamientos/miringoplastia-y-timpanoplastia/) cuando el oído lleva un tiempo seco.
+Cuando hay una [perforación timpánica](../perforacion-timpanica/) (previa o producida por la propia infección, algo descrito sobre todo con *Aspergillus*) o un tubo de ventilación, hay que elegir antifúngicos con **bajo riesgo de ototoxicidad** (el clotrimazol es el más utilizado) y evitar los antisépticos irritantes y el alcohol. La revisión de Koltsidopoulos y Skoulakis (2020) recoge que, en los tres estudios que lo analizaron, la perforación persistió tras curar la infección en el 5,5-27 % de los casos, de modo que la mayoría cierran solas; las que persisten pueden requerir [miringoplastia](../../tratamientos/miringoplastia-y-timpanoplastia/) cuando el oído lleva un tiempo seco.
 
 ### 5. Antifúngicos orales
 
@@ -169,7 +169,7 @@ La mayoría de los casos **se curan** con limpieza y antifúngicos tópicos en u
 ## Fuentes
 
 1. Lee A, Tysome JR, Saeed SR. Topical azole treatments for otomycosis. *Cochrane Database Syst Rev*. 2021;5:CD009289.
-2. Bojanović M, et al. Etiology, predisposing factors, clinical features and diagnostic procedure of otomycosis: a literature review. *J Fungi (Basel)*. 2023;9(6):662.
+2. Bojanović M, et al. Etiology, predisposing factors, clinical features and diagnostic procedure of otomycosis: a literature review. *J Fungi (Basel)*. 2023;9(6):662. doi:10.3390/jof9060662.
 3. Vennewald I, Klemm E. Otomycosis: diagnosis and treatment. *Clin Dermatol*. 2010;28(2):202-11.
 4. Koltsidopoulos P, Skoulakis C. Otomycosis with tympanic membrane perforation: a review of the literature. *Ear Nose Throat J*. 2020.
 5. Rosenfeld RM, Schwartz SR, Cannon CR, et al. Clinical practice guideline: acute otitis externa. *Otolaryngol Head Neck Surg*. 2014;150(1 Suppl):S1-S24.

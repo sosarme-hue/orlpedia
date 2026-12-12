@@ -11,7 +11,7 @@ rel: enfermedades/disfonia, pruebas/nasofibrolaringoscopia, tratamientos/fonocir
 **In brief**
 
 - **What it is:** A build-up of jelly-like fluid in the most superficial layer of the vocal folds (Reinke’s space), almost always on both sides. It is a **benign** lesion, but it arises on the same ground as laryngeal cancer: tobacco.
-- **How common it is:** It accounts for roughly 10% of benign vocal fold lesions in voice clinic series; more than 90% of those affected smoke or have smoked heavily (Tavaluc and Tan-Geller, *Otolaryngol Clin North Am*, 2019). It is most often diagnosed in women aged 40 to 60.
+- **How common it is:** It is one of the benign vocal fold lesions commonly seen in voice clinics, and smoking is its main risk factor: the great majority of those affected smoke or have smoked heavily (Tavaluc and Tan-Geller, *Otolaryngol Clin North Am*, 2019). It is most often diagnosed in women aged 40 to 60.
 - **Symptoms or how it is found:** A **deep, hoarse, "gravelly"** voice that develops slowly; women are often mistaken for men on the telephone. In advanced cases, noisy breathing or breathlessness on exertion. It is diagnosed by **looking at the larynx** with an endoscope.
 - **Treatment and follow-up:** **Stopping smoking** is essential; speech and language therapy and reflux control help. If the voice or breathing remain affected, **laryngeal microsurgery** drains the oedema. Follow-up watches for white patches or dysplasia.
 - **When to get help:** See your GP if hoarseness lasts **more than 3 weeks** (especially if you smoke). Go to A&E if you have **difficulty breathing, stridor** or breathlessness that is getting worse.
@@ -30,8 +30,8 @@ It is almost always **bilateral**, though often asymmetrical. It is not a tumour
 
 ## How common it is
 
-- **Relative frequency**: in voice unit series, Reinke’s oedema represents about **8-10% of benign vocal fold lesions**, after nodules, polyps and cysts (Tavaluc and Tan-Geller, 2019). There are no reliable population prevalence studies for Spain or the UK.
-- **Tobacco**: more than **90%** of patients smoke or have smoked heavily, often for over 20 years. According to the 2020 European Health Survey in Spain, around **20% of adults smoke daily**; in the UK, the proportion of adults who smoke is lower (roughly one in nine to one in eight in recent ONS estimates), but the at-risk population remains large. The WHO global report on trends in tobacco use (2024) shows that tobacco use in Europe is falling slowly but remains among the highest in the world.
+- **Relative frequency**: in voice unit series, Reinke’s oedema is one of the usual benign vocal fold lesions, alongside nodules, polyps and cysts; its exact share varies between series. There are no reliable population prevalence studies for Spain or the UK.
+- **Tobacco**: smoking is the **main risk factor**, and the great majority of patients smoke or have smoked heavily, often for many years (Tavaluc and Tan-Geller, 2019). According to the 2020 European Health Survey in Spain, around **20% of adults smoke daily**; in the UK, the proportion of adults who smoke is lower (about 12% in 2023, according to the Office for National Statistics), but the at-risk population remains large. The WHO global report on trends in tobacco use (2024) shows that tobacco use in Europe is falling slowly but remains among the highest in the world.
 - **Sex and age**: it is diagnosed mainly between **40 and 60 years of age**. It is seen more often in women in clinic, probably because the deepening of the voice is more noticeable and socially troublesome for them; in men it is more easily overlooked.
 - **Professional voice users**: heavy voice use (teachers, sales staff, call-centre workers, popular music singers) is considered a contributing factor.
 
@@ -76,7 +76,7 @@ The most widely used classification is that of **Yonekawa (1988)**, based on the
 
 ### Biopsy and other tests
 
-If there are **white or red areas, an irregular surface, stiffness** or marked asymmetry, a biopsy is taken, often during surgery itself, because histology is the only way to rule out dysplasia or carcinoma. Surgical specimen series show that dysplasia and carcinoma are uncommon, but not exceptional, in larynges with Reinke’s oedema (Lim and colleagues, *Otolaryngol Head Neck Surg*, 2014). If there is no smoking history or there are other symptoms, **thyroid function** tests may be requested.
+If there are **white or red areas, an irregular surface, stiffness** or marked asymmetry, a biopsy is taken, often during surgery itself, because histology is the only way to rule out dysplasia or carcinoma. The risk of malignancy is low: in a Glasgow series of 189 patients with biopsy-proven Reinke’s oedema (2001-2010), 90% had no dysplasia, 8% had mild, 1% moderate and under 1% severe dysplasia, and there was no carcinoma (Lim and colleagues, *Otolaryngol Head Neck Surg*, 2014). Other, smaller series have reported higher rates, so biopsy remains indicated if anything looks suspicious. If there is no smoking history or there are other symptoms, **thyroid function** tests may be requested.
 
 ### Differential diagnosis
 
@@ -173,9 +173,9 @@ More information in [dysphonia](../disfonia/), [hoarseness](../../sintomas/ronqu
 ## Sources
 
 1. Stachler RJ, Francis DO, Schwartz SR, et al. Clinical practice guideline: hoarseness (dysphonia) (update). *Otolaryngol Head Neck Surg*. 2018;158(1 Suppl):S1-S42.
-2. Tavaluc R, Tan-Geller M. Reinke's edema. *Otolaryngol Clin North Am*. 2019;52(4):627-35.
+2. Tavaluc R, Tan-Geller M. Reinke's edema. *Otolaryngol Clin North Am*. 2019;52(4):627-35. doi:10.1016/j.otc.2019.03.006.
 3. Yonekawa H. A clinical study of Reinke's edema. *Auris Nasus Larynx*. 1988;15(1):57-78.
-4. Lim S, Sau P, Cooper L, McPhaden A, Mackenzie K. The incidence of premalignant and malignant disease in Reinke's edema. *Otolaryngol Head Neck Surg*. 2014;150(3):434-6.
+4. Lim S, Sau P, Cooper L, McPhaden A, Mackenzie K. The incidence of premalignant and malignant disease in Reinke's edema. *Otolaryngol Head Neck Surg*. 2014;150(3):434-6. doi:10.1177/0194599813520123.
 5. Hirano M. *Clinical examination of voice*. Vienna: Springer; 1981.
 6. Lechien JR, Vaezi MF, Chan WW, et al. The Dubai definition and diagnostic criteria of laryngopharyngeal reflux: the IFOS consensus. *Laryngoscope*. 2024;134:1614-24.
 7. World Health Organization. *WHO global report on trends in prevalence of tobacco use 2000–2030*. Geneva: WHO; 2024.

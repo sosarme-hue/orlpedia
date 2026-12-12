@@ -44,7 +44,7 @@ The WHO classification (5th edition, 2022) recognises more than twenty sinonasal
 - **Europe**: rare cancer registries (the RARECARE project) estimate an incidence of the order of **0.5 per 100,000 people per year** for epithelial tumours of the nasal cavity and sinuses; adding all types, the figure approaches 1 per 100,000. They account for under **1%** of all cancers and about **3-5%** of head and neck cancers.
 - **Distribution by type**: squamous cell carcinoma is the commonest in almost every country. **Adenocarcinoma** makes up a larger share in European countries with a tradition of carpentry and cabinet-making (France, Italy, the Netherlands, Spain), where in some series it is as common as squamous carcinoma.
 - **Sex and age**: male predominance (roughly 2 to 1) and a peak between **55 and 70 years**, except for olfactory neuroblastoma (which can occur at any age) and childhood sarcomas.
-- **Spain and the UK**: neither country has a dedicated national registry for these tumours. Because of its links with wood, leather and nickel, nasal cavity cancer appears on Spain's **list of occupational diseases** (Royal Decree 1299/2006), and hardwood dust was added to the carcinogens regulated at work in 2020 (Royal Decree 1154/2020), with an exposure limit. In the UK, sinonasal adenocarcinoma in woodworkers and leather workers is a **prescribed disease** for Industrial Injuries Disablement Benefit, and the Health and Safety Executive (HSE) sets workplace exposure limits for hardwood dust.
+- **Spain and the UK**: neither country has a dedicated national registry for these tumours. Because of its links with wood, leather and nickel, nasal cavity cancer appears on Spain's **list of occupational diseases** (Royal Decree 1299/2006), and hardwood dust is among the carcinogens regulated at work (Royal Decree 665/1997), whose exposure limit was updated in 2020 (Royal Decree 1154/2020, transposing EU Directive 2017/2398). In the UK, sinonasal adenocarcinoma in woodworkers and leather workers is a **prescribed disease** for Industrial Injuries Disablement Benefit, and the Health and Safety Executive (HSE) sets workplace exposure limits for hardwood dust.
 
 ## Causes and risk factors
 
@@ -56,7 +56,7 @@ The WHO classification (5th edition, 2022) recognises more than twenty sinonasal
 | **Formaldehyde** | Sinonasal and nasopharyngeal carcinoma | IARC Group 1 |
 | **Smoking** | Squamous cell carcinoma | See [tobacco, alcohol and head and neck cancer](../../oido-nariz-y-garganta/tabaco-alcohol-y-cancer-de-cabeza-y-cuello/) |
 | **High-risk HPV** | Some non-keratinising squamous carcinoma and multiphenotypic carcinoma | HPV is a recognised cause of some sinonasal tumours, though far less than in the oropharynx |
-| **Inverted papilloma** | Squamous cell carcinoma | 5-10% are associated with carcinoma |
+| **Inverted papilloma** | Squamous cell carcinoma | A minority (generally under 10% in published series) are associated with carcinoma |
 | **Epstein-Barr virus** | NK/T-cell lymphoma, nasal type | More common in East Asia and Latin America |
 | **Previous radiotherapy** and other industrial carcinogens | Sarcomas and carcinomas | Rare |
 
@@ -149,6 +149,8 @@ Surgery is the mainstay for most resectable tumours. The aim is **complete remov
 
 ### Summary by type
 
+In the US SEER database (1973-2011; Dutta and colleagues, *Laryngoscope*, 2015), 5-year disease-specific survival for all sinonasal malignancies together was **53.7%**, higher for nasal cavity tumours (67.1%) than for those involving several sinuses (37.6%). The figures by type in the table are approximate and vary widely with stage and series.
+
 | Type | Usual treatment | Approximate 5-year survival in large series |
 |---|---|---|
 | **Squamous cell carcinoma** | Surgery + radiotherapy (± chemotherapy) | Around 40-60%, strongly stage-dependent |
@@ -222,5 +224,6 @@ The outlook depends mainly on **histological type**, **stage** (involvement of t
 10. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12); [Cancer of the upper aerodigestive tract (NG36)](https://www.nice.org.uk/guidance/ng36).
 11. Health and Safety Executive. [Wood dust: controlling the risks](https://www.hse.gov.uk/woodworking/).
 12. RARECARE / RARECAREnet. [Information on rare cancers in Europe](https://www.rarecarenet.eu/).
+13. Dutta R, Dubal PM, Svider PF, et al. Sinonasal malignancies: a population-based analysis of site-specific incidence and survival. *Laryngoscope*. 2015;125:2491-7. doi:10.1002/lary.25465.
 
 *Sources reviewed in December 2026.*

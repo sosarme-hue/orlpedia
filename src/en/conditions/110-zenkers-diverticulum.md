@@ -109,13 +109,13 @@ Other classic classifications, such as those of Brombart or Lahey, describe stag
 
 ## Treatment
 
-**Small, symptom-free pouches** can be watched. When there are symptoms, the natural tendency is to worsen and treatment is recommended, because the risk of aspiration and malnutrition increases over time. The European Society of Gastrointestinal Endoscopy (ESGE, 2020) guideline on motility disorders recommends treating symptomatic diverticula and considers both rigid and flexible endoscopic techniques acceptable, depending on local expertise. All techniques share the same aim: **divide the cricopharyngeus muscle** (the cause) and remove or drain the pouch. Details are in the page on [Zenker's diverticulum surgery](../../tratamientos/cirugia-del-diverticulo-de-zenker/).
+**Small, symptom-free pouches** can be watched. When there are symptoms, the natural tendency is to worsen and treatment is recommended, because the risk of aspiration and malnutrition increases over time. The European Society of Gastrointestinal Endoscopy (ESGE, 2020) guideline on motility disorders covers endoscopic treatment of Zenker’s diverticulum and includes both rigid and flexible techniques, the choice depending on local expertise. All techniques share the same aim: **divide the cricopharyngeus muscle** (the cause) and remove or drain the pouch. Details are in the page on [Zenker's diverticulum surgery](../../tratamientos/cirugia-del-diverticulo-de-zenker/).
 
 ### Options
 
 - **Rigid endoscopic stapled diverticulotomy** (Collard's technique and others, 1990s): under general anaesthetic, through a rigid diverticuloscope, the common wall between pouch and oesophagus, which contains the cricopharyngeus, is divided and stapled at the same time. Patients usually eat the next day and the stay is short. It requires good neck extension and mouth opening; in small pouches a residual septum may remain and symptoms can recur.
 - **Rigid endoscopic CO₂ laser diverticulotomy** (a modern version of Dohlman's technique): similar, using a laser to cut; allows smaller pouches to be treated (see [lasers in ENT](../../tratamientos/laser-en-orl/)).
-- **Flexible endoscopic septotomy**: with a flexible endoscope, sedation and a cap or soft diverticuloscope, the endoscopist divides the septum with an electrosurgical knife. Useful in frail older people or those with a stiff neck. In the meta-analysis by Ishaq and colleagues (2016) clinical success was about 90%, with complications (mainly perforation and bleeding) in around 11% and symptomatic recurrence in about 11%.
+- **Flexible endoscopic septotomy**: with a flexible endoscope, sedation and a cap or soft diverticuloscope, the endoscopist divides the septum with an electrosurgical knife. Useful in frail older people or those with a stiff neck. In the meta-analysis by Ishaq and colleagues (2016; 20 studies, 813 patients) clinical success was 91%, with complications (mainly perforation and bleeding) in 11.3% and symptomatic recurrence in 11%, with marked heterogeneity between studies.
 - **Submucosal endoscopic myotomy (Z-POEM)**: a recent variant that creates a tunnel under the lining to divide the muscle completely; early results in expert centres are promising, but long-term follow-up and randomised comparisons are lacking.
 - **Open surgery**: through an incision on the left side of the neck, a **cricopharyngeal myotomy** is performed with **diverticulectomy** (removal of the pouch) or **diverticulopexy** (suspending the pouch upwards so it drains). It has the lowest recurrence rates, but means a longer anaesthetic, a longer stay and more risk of fistula, recurrent laryngeal nerve injury (with hoarseness) and infection. It is reserved for large pouches, recurrences, anatomy unsuitable for endoscopy or suspected tumour.
 
@@ -181,7 +181,7 @@ The outlook after treatment is **good**: the great majority of patients swallow 
 7. Collard JM, Otte JB, Kestens PJ. Endoscopic stapling technique of esophagodiverticulostomy for Zenker's diverticulum. *Ann Thorac Surg*. 1993;56(3):573-6.
 8. Cook IJ, Gabb M, Panagopoulos V, et al. Pharyngeal (Zenker's) diverticulum is a disorder of upper esophageal sphincter opening. *Gastroenterology*. 1992;103(4):1229-35.
 9. Baijens LW, Clavé P, Cras P, et al. ESSD-EUGMS white paper: oropharyngeal dysphagia as a geriatric syndrome. *Clin Interv Aging*. 2016;11:1403-28.
-10. Cummings CW, Flint PW, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Elsevier; 2021. Chapters on swallowing disorders and the cervical oesophagus.
+10. Flint PW, Haughey BH, Lund VJ, et al., eds. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Elsevier; 2021. Chapters on swallowing disorders and the cervical oesophagus.
 11. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). Current version.
 
 *Sources reviewed in December 2026.*

@@ -27,10 +27,10 @@ La **sialolitiasis** es la presencia de **cálculos (sialolitos)** en ese sistem
 ## Cuánto afecta
 
 - Los cálculos salivales son la causa más frecuente de **obstrucción salival** y de hinchazón recurrente de una glándula en adultos. Clásicamente se describen en torno a un **1 %** de las autopsias, pero la mayoría nunca dan síntomas.
-- En Inglaterra, un estudio basado en datos hospitalarios estimó una incidencia de sialolitiasis sintomática de unos **59 casos por millón de habitantes y año** (Escudier y McGurk, *British Dental Journal*, 1999).
+- En Inglaterra, un estudio basado en datos hospitalarios estimó una incidencia de sialolitiasis sintomática de **al menos 27 y quizá hasta 59 casos por millón de habitantes y año** (Escudier y McGurk, *British Dental Journal*, 1999).
 - Se ven sobre todo entre los **30 y los 60 años**, algo más en hombres; en la infancia son raros.
 - Localización: **80-90 % en la submandibular**, **5-20 % en la parótida** y 1-2 % en la sublingual o en glándulas menores. En alrededor de una cuarta parte de los casos hay **más de un cálculo**, y la afectación bilateral es poco frecuente.
-- No hay registros poblacionales españoles específicos; las grandes series europeas (Iro y colaboradores, 2009, con 4.691 pacientes tratados en Alemania y Reino Unido) dan una idea de su frecuencia en las consultas de ORL y cirugía maxilofacial.
+- No hay registros poblacionales españoles específicos; las grandes series internacionales (Iro y colaboradores, 2009, con 4.691 pacientes tratados en cinco centros de referencia) dan una idea de su frecuencia en las consultas de ORL y cirugía maxilofacial.
 
 ## Causas y factores de riesgo
 
@@ -113,7 +113,7 @@ El objetivo moderno es **eliminar el cálculo conservando la glándula**, que su
 | **Litotricia extracorpórea por ondas de choque** | Cálculos parotídeos o submandibulares intraglandulares seleccionados | Varias sesiones; útil sobre todo en la parótida. Disponibilidad limitada en España |
 | **Abordaje combinado** (endoscopia + pequeña incisión externa o transoral) | Cálculos parotídeos grandes o fijos | Permite evitar la parotidectomía en muchos casos |
 
-En la mayor serie publicada (Iro y colaboradores, *The Laryngoscope*, 2009; 4.691 pacientes), la combinación de estas técnicas dejó a la mayoría de los pacientes **sin cálculos** y permitió **conservar la glándula en más del 95 %** de los casos.
+En la mayor serie publicada (Iro y colaboradores, *The Laryngoscope*, 2009; 4.691 pacientes), la combinación de estas técnicas eliminó por completo los cálculos en el **80,5 %** de los pacientes (y en parte en otro 16,7 %), y solo hubo que **extirpar la glándula en el 2,9 %**: se conservó en alrededor del 97 % de los casos.
 
 ### Extirpación de la glándula
 

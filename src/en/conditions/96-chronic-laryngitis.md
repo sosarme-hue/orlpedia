@@ -132,7 +132,7 @@ If symptoms and signs are suggestive, lifestyle changes are recommended (eating 
 
 ### Cancer risk
 
-In a systematic review (Weller and colleagues, *Clinical Otolaryngology*, 2010), about **14%** of laryngeal dysplasias progressed to cancer, with greater risk the higher the grade (around 11% for mild or moderate and 30% for severe dysplasia or carcinoma in situ), and a mean interval of about 5 years. That is why white or red lesions are never left undiagnosed, and follow-up continues for years.
+In a systematic review (Weller and colleagues, *Clinical Otolaryngology*, 2010), about **14%** of laryngeal dysplasias progressed to cancer, with greater risk the higher the grade (10.6% for mild or moderate and 30.4% for severe dysplasia or carcinoma in situ), and a mean time to transformation of 5.8 years. That is why white or red lesions are never left undiagnosed, and follow-up continues for years.
 
 ## What happens in primary care and when to refer
 
@@ -184,7 +184,7 @@ Catarrhal forms improve over weeks or months once the cause is removed; Reinke's
 ## Sources
 
 1. Stachler RJ, Francis DO, Schwartz SR, et al. Clinical practice guideline: hoarseness (dysphonia) (update). *Otolaryngol Head Neck Surg*. 2018;158(1 Suppl):S1-S42.
-2. Lechien JR, Vaezi MF, Chan WW, et al. The Dubai definition and diagnostic criteria of laryngopharyngeal reflux: the IFOS consensus. *Laryngoscope*. 2024;134:1614-24.
+2. Lechien JR, Vaezi MF, Chan WW, et al. The Dubai definition and diagnostic criteria of laryngopharyngeal reflux: the IFOS consensus. *Laryngoscope*. 2024;134:1614-24. [doi:10.1002/lary.31134](https://doi.org/10.1002/lary.31134)
 3. WHO Classification of Tumours Editorial Board. *Head and neck tumours*. WHO Classification of Tumours, 5th ed. Lyon: IARC; 2022.
 4. Weller MD, Nankivell PC, McConkey C, et al. The risk and interval to malignancy of patients with laryngeal dysplasia; a systematic review of case series and meta-analysis. *Clin Otolaryngol*. 2010;35:364-72.
 5. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2025 update](https://ginasthma.org/).

@@ -115,7 +115,7 @@ Si la espina **se ve** en la amígdala o la base de la lengua, puede retirarse e
 | Objeto | Localización | Actitud orientativa (ESGE 2016, ESPGHAN 2021) |
 |---|---|---|
 | **Pila de botón** | Esófago | **Extracción inmediata**, idealmente en menos de 2 horas: en ese tiempo ya puede quemar la pared |
-| **Pila de botón** | Estómago | Extracción si hay síntomas, si el niño es pequeño y la pila de 20 mm o más, o si la ingestión fue en las 12 horas previas sin poder descartar lesión esofágica; si no, vigilancia estrecha según protocolo |
+| **Pila de botón** | Estómago | Extracción si hay síntomas; en el niño sin síntomas diagnosticado en las primeras 12 horas, la ESPGHAN (2021) propone vigilancia con radiografía de control a los 7-14 días; en los demás casos, según protocolo hospitalario |
 | **Objetos punzantes** (espinas grandes, huesos, alfileres, cuchillas) | Esófago | Extracción de emergencia, con protector para no lesionar la mucosa |
 | **Varios imanes** o imán + metal | Cualquiera | Extracción urgente si están al alcance del endoscopio: pueden atraerse a través de dos asas intestinales y perforarlas |
 | **Monedas** y objetos romos | Esófago | Extracción en las primeras 24 horas; en el niño asintomático algunas pasan solas en pocas horas |
@@ -182,8 +182,8 @@ La gran mayoría de los casos se resuelven sin secuelas, ya sea porque el objeto
 1. Birk M, Bauerfeind P, Deprez PH, et al. Removal of foreign bodies in the upper gastrointestinal tract in adults: European Society of Gastrointestinal Endoscopy (ESGE) Clinical Guideline. *Endoscopy*. 2016;48:489-96.
 2. ASGE Standards of Practice Committee; Ikenberry SO, et al. Management of ingested foreign bodies and food impactions. *Gastrointest Endosc*. 2011;73:1085-91.
 3. Kramer RE, Lerner DG, Lin T, et al. Management of ingested foreign bodies in children: a clinical report of the NASPGHAN Endoscopy Committee. *J Pediatr Gastroenterol Nutr*. 2015;60:562-74.
-4. Mubarak A, Benninga MA, Broekaert I, et al. Diagnosis, management, and prevention of button battery ingestion in childhood: a European Society for Paediatric Gastroenterology Hepatology and Nutrition position paper. *J Pediatr Gastroenterol Nutr*. 2021;73:129-36.
-5. Dellon ES, Muir AB, Katzka DA, et al. ACG Clinical Guideline: diagnosis and management of eosinophilic esophagitis. *Am J Gastroenterol*. 2025;120:31-59.
+4. Mubarak A, Benninga MA, Broekaert I, et al. Diagnosis, management, and prevention of button battery ingestion in childhood: a European Society for Paediatric Gastroenterology Hepatology and Nutrition position paper. *J Pediatr Gastroenterol Nutr*. 2021;73:129-36. [doi:10.1097/MPG.0000000000003048](https://doi.org/10.1097/MPG.0000000000003048)
+5. Dellon ES, Muir AB, Katzka DA, et al. ACG Clinical Guideline: diagnosis and management of eosinophilic esophagitis. *Am J Gastroenterol*. 2025;120:31-59. [doi:10.14309/ajg.0000000000003194](https://doi.org/10.14309/ajg.0000000000003194)
 6. Anfang RR, Jatana KR, Linn RL, et al. pH-neutralizing esophageal irrigations as a novel mitigation strategy for button battery injury. *Laryngoscope*. 2019;129:49-57.
 7. Jatana KR, Litovitz T, Reilly JS, et al. Pediatric button battery injuries: 2013 task force update. *Int J Pediatr Otorhinolaryngol*. 2013;77:1392-9.
 8. Long B, Koyfman A, Gottlieb M. Esophageal foreign bodies and obstruction in the emergency department setting: an evidence-based review. *J Emerg Med*. 2019;56:499-511.

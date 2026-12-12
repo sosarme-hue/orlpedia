@@ -189,7 +189,7 @@ La DCP es crónica y su evolución es muy variable: muchas personas tienen una f
 6. Behan L, Dimitrov BD, Kuehni CE, et al. PICADAR: a diagnostic predictive tool for primary ciliary dyskinesia. *Eur Respir J*. 2016;47:1103-12.
 7. Shoemark A, Boon M, Brochhausen C, et al. International consensus guideline for reporting transmission electron microscopy results in the diagnosis of primary ciliary dyskinesia (BEAT PCD TEM Criteria). *Eur Respir J*. 2020;55:1900725.
 8. Lucas JS, Davis SD, Omran H, Shoemark A. Primary ciliary dyskinesia in the genomics age. *Lancet Respir Med*. 2020;8:202-16.
-9. Despotes KA, Zariwala MA, Davis SD, Ferkol TW. Primary ciliary dyskinesia: a clinical review. *Cells*. 2024;13:974.
+9. Despotes KA, Zariwala MA, Davis SD, Ferkol TW. Primary ciliary dyskinesia: a clinical review. *Cells*. 2024;13:974. [doi:10.3390/cells13110974](https://doi.org/10.3390/cells13110974)
 10. Fokkens WJ, Lund VJ, Hopkins C, et al. European Position Paper on Rhinosinusitis and Nasal Polyps 2020 (EPOS 2020). *Rhinology*. 2020;58(Suppl S29):1-464.
 11. Kartagener M. Zur Pathogenese der Bronchiektasien: Bronchiektasien bei Situs viscerum inversus. *Beitr Klin Tuberk*. 1933;83:489-501.
 

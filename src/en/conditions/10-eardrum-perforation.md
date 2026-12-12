@@ -11,7 +11,7 @@ rel: tratamientos/miringoplastia-y-timpanoplastia, enfermedades/otitis-media-cro
 **In brief**
 
 - **What it is:** A **hole in the eardrum**, the thin membrane that separates the ear canal from the middle ear. It may be caused by **infection** (acute otitis media), **injury** (a slap, a cotton bud, an explosion, diving, flying) or previous surgery (grommets). If it does not close, it becomes a chronic perforation.
-- **How common it is:** Common: acute otitis media with perforation is frequent in childhood, and traumatic perforations are a regular A&E presentation. In published series, **around 80-90% of small traumatic perforations heal on their own** within a few weeks to 3 months.
+- **How common it is:** Common: acute otitis media with perforation is frequent in childhood, and traumatic perforations are a regular A&E presentation. In a series of 729 cases (Lou and colleagues, 2012), **92% of small traumatic perforations healed on their own**, as did about half of the large ones, within weeks.
 - **Symptoms or how it is found:** **Sudden pain** that often eases quickly, **hearing loss**, **ringing**, sometimes **discharge** or a little blood. It is diagnosed with **otoscopy**; audiometry measures any hearing loss.
 - **Treatment and follow-up:** **Keep the ear dry**, put nothing in the canal and have it checked at 4-8 weeks. Non-ototoxic antibiotic drops only if there is discharge or contamination. If it has not closed by 3 months, **myringoplasty** may be considered.
 - **When to get help:** See your GP within a day or two if you have sudden pain with hearing loss or discharge. Go to **A&E straight away** if, after a blow or an object in the ear, you develop **severe vertigo**, **marked hearing loss**, **facial weakness**, **clear fluid leaking** or heavy bleeding.
@@ -36,7 +36,7 @@ When the eardrum tears, sound is transmitted less well and the middle ear is **o
 
 - **Infections:** [acute otitis media](../otitis-media-aguda/) is the commonest cause of perforation in childhood. The perforation relieves the pain and usually closes within days as the infection settles.
 - **Injuries:** hospital series list slaps, open-handed blows, **cotton buds** and other objects, water sports (water-skiing, diving in head first), road traffic accidents and explosions as the main causes. Blast perforations are very common among people injured in terrorist attacks and armed conflict.
-- **Spontaneous healing:** according to reviews of clinical series, **80-90%** of traumatic perforations close without surgery, most within the first **4-8 weeks**. Large perforations, those involving more than half the eardrum, those with everted edges, thermal injuries (welding sparks) and infected ones heal less well.
+- **Spontaneous healing:** in the Chinese series of **729 traumatic perforations** reported by Lou and colleagues (*American Journal of Otolaryngology*, 2012), **92% of small** perforations closed without surgery (mean about 23 days) and **54% of large** ones (mean about 47 days); "wet" perforations (with blood or fluid) healed better than dry ones, and curled edges made no difference. Large perforations, those involving more than half the eardrum, thermal injuries (welding sparks) and infected ones heal less well.
 - **Grommets:** a small proportion of children with [grommets](../../tratamientos/tubos-de-ventilacion/) are left with a perforation after the tube comes out, more often with long-term tubes.
 - **Spain and the UK:** there are no national registries; myringoplasty and tympanoplasty are among the most frequent ear operations in both countries.
 
@@ -120,14 +120,14 @@ If the perforation has not closed by **3 months**, it is unlikely to do so on it
 | Option | How it is done | Indications | Results and risks |
 |---|---|---|---|
 | **Watch and keep water out** | Earplugs, reviews | Small, dry perforation without significant loss, person not wanting surgery or with anaesthetic risk | Risk of discharge; no surgical risk |
-| **Fat graft myringoplasty** | A small plug of fat from the earlobe seals the hole, as day surgery | Small central perforations | Closure around 80-90% for small perforations in series; lower for large ones |
+| **Fat graft myringoplasty** | A small plug of fat from the earlobe seals the hole, as day surgery | Small central perforations | Good results for small perforations in series; worse for large ones |
 | **[Myringoplasty / type I tympanoplasty](../../tratamientos/miringoplastia-y-timpanoplastia/)** | Graft of temporalis fascia, perichondrium or cartilage, through the canal (microscope or endoscope) or from behind the ear | Medium and large perforations, repeated discharge, hearing loss, wish to swim | Closure around 85-90% in series and meta-analyses; cartilage holds up better in subtotal perforations or revisions |
 | **Tympanoplasty with ossiculoplasty** | Also rebuilds the ossicular chain | Associated ossicular damage | Variable hearing gain |
 | **Hearing aid** or **bone conduction implant** | Hearing rehabilitation without closing the hole | Person who does not want or cannot have surgery | Closed moulds may encourage discharge |
 
 Key points about surgery:
 
-- **Endoscopic** and **microscopic** techniques achieve similar closure rates; a meta-analysis in *European Archives of Oto-Rhino-Laryngology* (2023) found no difference in graft success or hearing, with somewhat shorter operations endoscopically.
+- **Endoscopic** and **microscopic** techniques achieve similar closure rates; a meta-analysis of 22 studies in *European Archives of Oto-Rhino-Laryngology* (Elnahal and colleagues, 2023) found no difference in graft success or hearing, with shorter operations and fewer complications endoscopically.
 - In **children**, myringoplasty is often delayed until ear infections become less frequent, although more and more teams operate earlier with good results when the ear is stable.
 - **Risks**: graft failure (a new perforation), altered taste on the tongue from handling the chorda tympani, tinnitus, transient dizziness, worse hearing (a few cases) and, rarely, cholesteatoma from skin trapped under the graft.
 - In Japan a **regenerative therapy** has been developed using basic fibroblast growth factor (bFGF) on a gelatin sponge sealed with fibrin glue, which closes perforations without a graft in selected cases; it is not routinely available in Europe or the UK.
@@ -192,10 +192,10 @@ The outlook is **very good** for small traumatic perforations and those due to a
 2. Flint PW, et al (eds). *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Elsevier; 2021.
 3. Lou ZC, Lou ZH, Zhang QP. Traumatic tympanic membrane perforations: a study of etiology and factors affecting outcome. *Am J Otolaryngol*. 2012;33(5):549-55.
 4. Orji FT, Agu CC. Determinants of spontaneous healing in traumatic perforations of the tympanic membrane. *Clin Otolaryngol*. 2008;33(5):420-6.
-5. Meta-analysis of endoscopic versus microscopic type I tympanoplasty. *Eur Arch Otorhinolaryngol*. 2023. doi:10.1007/s00405-023-08305-1.
+5. Elnahal, Hassan, Maarouf. Comparison of endoscope-assisted and microscope-assisted type I tympanoplasty: a systematic review and meta-analysis. *Eur Arch Otorhinolaryngol*. 2024;281:2243-52. doi:10.1007/s00405-023-08305-1.
 6. Rosenfeld RM, et al. Clinical practice guideline: tympanostomy tubes in children (update). *Otolaryngol Head Neck Surg*. 2022;166(1 Suppl):S1-S55.
-7. Brennan-Jones CG, et al. Topical antibiotics for chronic suppurative otitis media. *Cochrane Database Syst Rev*. 2020;1:CD013051.
-8. Onifade A, et al. Epidemiology of chronic suppurative otitis media: systematic review to estimate global prevalence. *J Epidemiol Glob Health*. 2025. doi:10.1007/s44197-025-00396-9.
+7. Brennan-Jones CG, et al. Topical antibiotics for chronic suppurative otitis media. *Cochrane Database Syst Rev*. 2020;1:CD013051. doi:10.1002/14651858.CD013051.pub2.
+8. Onifade A, Katolo HW, Mookerjee S, Bhutta MF. Epidemiology of chronic suppurative otitis media: systematic review to estimate global prevalence. *J Epidemiol Glob Health*. 2025;15:55. doi:10.1007/s44197-025-00396-9.
 9. Kanemaru S, et al. Regenerative treatment for tympanic membrane perforation. *Otol Neurotol*. 2011;32(8):1218-23.
 10. National Institute for Health and Care Excellence (NICE). [Clinical Knowledge Summaries: perforated eardrum](https://cks.nice.org.uk/). Accessed December 2026.
 11. López Martín D, et al. Actualización del documento de consenso sobre etiología, diagnóstico y tratamiento de la otitis media aguda y sinusitis. *An Pediatr (Barc)*. 2023;98(5):362-72.

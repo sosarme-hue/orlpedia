@@ -1,43 +1,9 @@
-Lote E21 — datos no verificados del todo (revisar antes de publicar)
+Lote E21 — revisión científica 12-12-2026 (verificador, 3.er turno). WebFetch bloqueado para la mayoría de dominios; comprobaciones con WebSearch.
 
-Nota general: en esta sesión no se pudo hacer ninguna búsqueda web (se había agotado el cupo de búsquedas compartido). Todas las cifras y referencias se han redactado de memoria con fuentes conocidas; no se ha añadido ningún DOI. Conviene comprobar volumen y páginas de las referencias y buscar fuentes de 2023-2026 adicionales.
+CORREGIDO: 81: Glad 2007 confirmado (+DOI; 0,4/millón/año, 3,7/millón de varones de 10-24 años) y añadida su recidiva primaria (23 %); añadido el estudio nacional danés de 2026 (Rhinology 2026;64(3):405-14; 61 varones, 0,12/100.000 varones-año) como fuente reciente; en EN quitada la mención no confirmada a NICE NG12 (síntomas nasales unilaterales) y su referencia. 82: TRANSSPHER: quitada la «ventaja endoscópica en invasión del seno cavernoso» (no confirmada) y sustituida por la conclusión del resumen (resección similar; posiblemente menos disfunción hipofisaria con endoscopio). 83/84: informe UKHSA confirmado (título exacto, fecha 29-6-2023 y URL de GOV.UK); Pharmacy First (enero de 2024, ≥5 años, FeverPAIN) confirmado; SIGN 117 marcado como desfasado según la propia SIGN (más de 10 años, no debe usarse), con URL.
 
-81 Angiofibroma nasofaríngeo juvenil
-- Sin fuentes de 2023-2026: no pude buscar revisiones o consensos recientes (p. ej., una posible actualización del European Position Paper on endoscopic management of tumours o revisiones sistemáticas de 2023-2025). Se dice así en la nota final de la ficha.
-- Glad H et al., Acta Otolaryngol 2007: incidencia de 0,4/millón/año y 3,7/millón de varones de 10-24 años, de memoria; volumen y páginas sin comprobar.
-- «0,05-0,5 % de los tumores de cabeza y cuello»: rango clásico de los tratados, sin fuente concreta comprobada.
-- Boghani et al., Laryngoscope 2013: se afirma solo «menos sangrado y menos recidivas con la endoscópica» sin cifras; volumen y páginas de memoria.
-- Recidiva «alrededor de 1 de cada 5» y «menos del 10 % en limitados a un tercio o más en avanzados»: rangos de revisiones, no comprobados con una fuente única.
-- Tabla UPMC resumida de memoria (Snyderman 2010); revisar redacción exacta de los estadios.
-- López F et al., Head Neck 2017: referencia de memoria.
-- Mención de NICE NG12 en la versión inglesa (síntomas nasales unilaterales persistentes): comprobar el texto vigente de NG12.
-
-82 Tumores de hipófisis: abordaje endoscópico
-- Petersenn S et al., Nat Rev Endocrinol 2023;19:722-40 y Giustina A et al., Pituitary 2024;27:7-22: existencia razonablemente segura, pero volumen y páginas de memoria.
-- Little AS et al., TRANSSPHER, J Neurosurg 2020;132:1043-53: resultados resumidos de memoria (sin diferencias globales en la resección; ventaja endoscópica en invasión del seno cavernoso) — comprobar.
-- Proporciones de tipos de tumor (prolactinomas 40-60 %, no funcionantes ~1/3), remisión del 70-90 % en microadenomas, 5 % hereditarios, ~12 % de incidentalomas en RM y 17 % en Ezzat 2004: cifras de revisiones, no comprobadas una a una.
-- Recuperación nasal (SNOT-22) a los 3-6 meses: dato general de varias series, sin cita concreta.
-- No se ha comprobado si existe una guía ESE de tumores agresivos posterior a 2018.
-- Registros de la SEEN (acromegalia, Cushing): mencionados de forma genérica.
-
-83 Faringitis aguda
-- Fuentes de 2023-2026: solo el informe de la UKHSA de 2023 (título aproximado, sin URL comprobada). El resto de guías vigentes son de 2012-2021 (NICE NG84 2018; no he comprobado si NG84 tiene actualizaciones posteriores).
-- Cifras del Cochrane de Spinks 2021 (40 % a los 3 días, 80-85 % a la semana; 16 horas de acortamiento): de memoria.
-- Sensibilidad del TRDA ~86 % y especificidad ~95 % (Cohen 2016): de memoria.
-- Shaikh 2010: 37 % de positividad y 12 % de portadores, de memoria.
-- Notas de seguridad de la AEMPS sobre metamizol y agranulocitosis: existen (2018 y posteriores), pero no he comprobado la fecha de la más reciente; en la versión inglesa se menciona también la MHRA de forma genérica (no comprobado).
-- Pharmacy First en Inglaterra (desde enero de 2024, dolor de garganta en mayores de 5 años con FeverPAIN): de memoria, sin comprobar.
-- Vuelta al colegio a las 24 h (UK) y 12 h (algunas guías pediátricas): de memoria.
-- URL del PRAN (resistenciaantibioticos.es) y de la página de DON de la OMS: genéricas, no comprobadas.
-
-84 Amigdalitis estreptocócica
-- Fuentes de 2023-2026: NATTINA (Lancet 2023) y UKHSA 2023. Del NATTINA solo se dice que redujo los días de dolor de garganta en 24 meses, sin cifras (volumen y páginas de memoria).
-- Carapetis 2005 (> 600 millones de faringitis/año) y «unos 40 millones con cardiopatía reumática en 2019» (GBD): de memoria.
-- Skoog Ståhlgren G et al., BMJ 2019: autores y resultado de memoria.
-- NICE NG84 «5-10 días de penicilina V»: de memoria, comprobar.
-- Probabilidad de estreptococo con Centor 4 en adultos (40-60 %): rango de memoria.
-- Resistencia a macrólidos: se cita de forma genérica (varía por país y época), sin cifra española.
-- Mitchell RB et al., guía AAO-HNS 2019 de amigdalectomía y SIGN 117 (2010): comprobar si SIGN 117 sigue vigente.
-- Escarlatina como enfermedad de declaración obligatoria en Inglaterra (versión inglesa): de memoria.
-
-REVISIÓN 12-12-2026 (agente verificador): sin verificar. El cupo compartido de WebSearch ya estaba agotado en la primera búsqueda y PubMed (pubmed.ncbi.nlm.nih.gov y eutils) no está permitido en la red de la sesión. No se ha corregido nada; todo lo anterior sigue pendiente.
+QUEDA SIN COMPROBAR:
+81: autores del estudio danés de 2026 (no localizados: se cita sin autores); López 2017 y Boghani 2013 (páginas, de memoria; parecen correctas); «0,05-0,5 %»; tabla UPMC.
+82: Petersenn 2023, Giustina 2024 (páginas de memoria; parecen correctas); proporciones de tipos de tumor, remisión 70-90 %, recuperación nasal; guía ESE de tumores agresivos posterior a 2018.
+83: cifras de Spinks 2021, Cohen 2016 (86 %/95 %), Shaikh 2010 (37 %/12 %) — coinciden con lo que recuerdo; notas de la AEMPS/MHRA sobre metamizol; vuelta al colegio 24/12 h; actualizaciones de NG84.
+84: Carapetis 2005, carga de cardiopatía reumática (GBD 2019), Centor 4 (40-60 %), escarlatina notificable en Inglaterra.

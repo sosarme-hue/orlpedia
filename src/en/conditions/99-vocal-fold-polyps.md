@@ -107,7 +107,7 @@ The consensus nomenclature of Rosen and colleagues (*Laryngoscope*, 2012) define
 
 [Speech and language therapy](../../audiologia/logopedia-que-hace-y-cuando/) helps at three points:
 
-1. **As the only treatment** for small, recent or gelatinous polyps: in case series, some shrink or disappear and others improve enough to avoid surgery (for example, Schindler and colleagues, 2012).
+1. **As the only treatment** for small, recent or gelatinous polyps: therapy improves voice quality and perceived handicap in some patients, although the evidence is limited: in an Italian series of 16 patients with benign lesions, 10 sessions of voice therapy improved some acoustic measures and the Voice Handicap Index (VHI), but the lesion did not resolve on stroboscopy in any case (Schindler and colleagues, 2012).
 2. **Before surgery**, to correct habits and prepare for recovery.
 3. **After surgery**, to regain an efficient voice and prevent recurrence.
 

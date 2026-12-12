@@ -175,7 +175,7 @@ El pronóstico es **excelente** en la gran mayoría de los casos: tras la extrac
 ## Fuentes
 
 1. Kalan A, Tariq M. Foreign bodies in the nasal cavities: a comprehensive review of the aetiology, diagnostic pointers, and therapeutic measures. *Postgrad Med J*. 2000;76:484-7.
-2. Cook S, Burton M, Glasziou P. Efficacy and safety of the «mother's kiss» technique: a systematic review of case reports and case series. *CMAJ*. 2012;184:E904-12.
+2. Cook S, Burton M, Glasziou P. Efficacy and safety of the «mother's kiss» technique: a systematic review of case reports and case series. *CMAJ*. 2012;184:E904-12. doi:10.1503/cmaj.111864.
 3. Heim SW, Maughan KL. Foreign bodies in the ear, nose, and throat. *Am Fam Physician*. 2007;76:1185-9.
 4. National Capital Poison Center. [National Button Battery Ingestion and Insertion Guideline](https://www.poison.org/battery) (versión vigente).
 5. U.S. Consumer Product Safety Commission. Safety Standard for Button Cell or Coin Batteries and Consumer Products Containing Such Batteries (16 CFR 1263). 2023. [cpsc.gov](https://www.cpsc.gov/).

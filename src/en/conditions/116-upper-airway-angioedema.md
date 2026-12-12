@@ -131,7 +131,7 @@ The international WAO/EAACI guideline (2021 revision) recommends that **everyone
 | **Garadacimab** | Antibody against activated factor XII | Monthly subcutaneous | VANGUARD (*Lancet*, 2023) |
 | **Attenuated androgens (danazol)** and **tranexamic acid** | Raise C1-INH / antifibrinolytic | Oral | Older; now second line because of side effects or lower efficacy |
 
-In 2025 new options reached the United States, such as **sebetralstat**, the first oral on-demand treatment for attacks (KONFIDENT trial, *NEJM*, 2024), and **donidalorsen**, an antisense oligonucleotide for prophylaxis (OASIS-HAE trial, *NEJM*, 2024). Their licensing and funding in Europe, Spain and the UK should be checked with the EMA, CIMA, the MHRA and NICE.
+In 2025 the US FDA approved **garadacimab** (June), already licensed in the European Union and the UK, and other new options arrived, such as **sebetralstat** (July), the first oral on-demand treatment for attacks (KONFIDENT trial, *NEJM*, 2024), and **donidalorsen**, an antisense oligonucleotide for prophylaxis (OASIS-HAE trial, *NEJM*, 2024; about 81% reduction in the monthly attack rate versus placebo over 24 weeks). The World Allergy Organization (WAO) has prepared 2025 guidelines on the classification, diagnosis and treatment of HAE, in press at the end of 2026. Their licensing and funding in Europe, Spain and the UK should be checked with the EMA, CIMA, the MHRA and NICE.
 
 **Short-term prophylaxis**: before dental procedures, endoscopy, intubation or surgery, especially of the head and neck, C1-INH is given beforehand, because manipulation can trigger laryngeal oedema.
 
@@ -191,9 +191,10 @@ Allergic angioedema usually settles within 24-48 hours with treatment, and the o
 9. Zuraw B, Lumry WR, Johnston DT, et al. Oral once-daily berotralstat for the prevention of hereditary angioedema attacks: a randomized, double-blind, placebo-controlled phase 3 trial. *J Allergy Clin Immunol*. 2021;148:164-72.
 10. Longhurst H, Cicardi M, Craig T, et al. Prevention of hereditary angioedema attacks with a subcutaneous C1 inhibitor. *N Engl J Med*. 2017;376:1131-40.
 11. Craig T, Reshef A, Li HH, et al. Efficacy and safety of garadacimab, a factor XIIa inhibitory monoclonal antibody, in patients with hereditary angioedema (VANGUARD): a global, multicentre, randomised, double-blind, placebo-controlled, phase 3 trial. *Lancet*. 2023;401:1079-90.
-12. Riedl MA, Farkas H, Aygören-Pürsün E, et al. Oral sebetralstat for on-demand treatment of hereditary angioedema attacks. *N Engl J Med*. 2024;391:32-43.
-13. Riedl MA, Tachdjian R, Lumry WR, et al. Efficacy and safety of donidalorsen for hereditary angioedema. *N Engl J Med*. 2024;391:21-31.
+12. Riedl MA, Farkas H, Aygören-Pürsün E, et al. Oral sebetralstat for on-demand treatment of hereditary angioedema attacks. *N Engl J Med*. 2024;391:32-43. doi:10.1056/NEJMoa2314192.
+13. Riedl MA, Tachdjian R, Lumry WR, et al. Efficacy and safety of donidalorsen for hereditary angioedema. *N Engl J Med*. 2024;391:21-31. doi:10.1056/NEJMoa2402478.
 14. Muraro A, Worm M, Alviani C, et al. EAACI guidelines: anaphylaxis (2021 update). *Allergy*. 2022;77:357-77.
 15. Frerk C, Mitchell VS, McNarry AF, et al. Difficult Airway Society 2015 guidelines for management of unanticipated difficult intubation in adults. *Br J Anaesth*. 2015;115:827-48.
+16. World Allergy Organization. The 2025 WAO Guidelines for the classification, diagnosis, and treatment of hereditary angioedema. *World Allergy Organ J*. 2026 (in press):101335. doi:10.1016/j.waojou.2026.101335.
 
 *Sources reviewed in December 2026.*

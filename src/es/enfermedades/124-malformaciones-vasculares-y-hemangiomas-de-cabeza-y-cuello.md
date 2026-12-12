@@ -18,7 +18,7 @@ rel: sintomas/ruido-al-respirar, urgencias/estridor-y-obstruccion-aguda-de-la-vi
 
 ## Qué es
 
-Hasta finales del siglo XX, palabras como «angioma», «hemangioma cavernoso» o «linfangioma» se usaban para lesiones muy diferentes, lo que llevaba a tratamientos equivocados. En 1982, **Mulliken y Glowacki** propusieron separar las lesiones que **proliferan** (tumores, con multiplicación de células endoteliales) de las que son **errores de formación** de los vasos (malformaciones, con células normales). Esa idea es la base de la **clasificación de la ISSVA**, adoptada en 1996 y actualizada periódicamente (la versión de referencia publicada es de 2018, con revisiones posteriores), que hoy incluye también los **genes** implicados.
+Hasta finales del siglo XX, palabras como «angioma», «hemangioma cavernoso» o «linfangioma» se usaban para lesiones muy diferentes, lo que llevaba a tratamientos equivocados. En 1982, **Mulliken y Glowacki** propusieron separar las lesiones que **proliferan** (tumores, con multiplicación de células endoteliales) de las que son **errores de formación** de los vasos (malformaciones, con células normales). Esa idea es la base de la **clasificación de la ISSVA**, adoptada en 1996 y actualizada periódicamente (tras la versión de 2018, la vigente es la de 2025, revisada en los congresos mundiales de la ISSVA de 2024 y 2025, que reorganiza categorías y añade entidades nuevas), que hoy incluye también los **genes** implicados.
 
 ### Clasificación ISSVA simplificada
 
@@ -107,8 +107,8 @@ La **historia clínica** (¿estaba al nacer?, ¿cuándo empezó a crecer?, ¿cam
 ### Hemangioma infantil
 
 - **Observación activa** con fotografías para los hemangiomas pequeños sin riesgo: la mayoría involuciona sin tratamiento.
-- **Propranolol oral**: primera línea para los hemangiomas de riesgo desde el hallazgo casual de **Léauté-Labrèze** y colaboradores (*NEJM*, 2008). En el ensayo aleatorizado publicado en *NEJM* en 2015 (460 lactantes), el 60 % de los tratados con la pauta elegida logró la resolución completa o casi completa a las 24 semanas frente al 4 % con placebo. La Agencia Europea del Medicamento autorizó en 2014 una solución oral pediátrica para esta indicación. Se inicia idealmente en la **fase de crecimiento** (antes de los 3-5 meses), se mantiene habitualmente al menos 6 meses o hasta el año de edad, y debe tomarse **con las tomas** para evitar la **hipoglucemia**. Otros efectos: alteraciones del sueño, manos frías, broncoespasmo, bajada de tensión o del pulso. Debe **suspenderse temporalmente** si el bebé no come, vomita o tiene una infección respiratoria con sibilancias. Las dosis y controles los decide el especialista (ver ficha técnica en CIMA).
-- **Atenolol**: alternativa con menos efectos respiratorios y sobre el sueño; un ensayo aleatorizado chino (Ji y colaboradores, *JAMA Otolaryngology–Head & Neck Surgery*, 2021) lo encontró no inferior al propranolol.
+- **Propranolol oral**: primera línea para los hemangiomas de riesgo desde el hallazgo casual de **Léauté-Labrèze** y colaboradores (*NEJM*, 2008). En el ensayo aleatorizado publicado en *NEJM* en 2015 (460 lactantes aleatorizados), el 60 % de los tratados con la pauta elegida logró la resolución completa o casi completa a las 24 semanas frente al 4 % con placebo. La Agencia Europea del Medicamento autorizó en 2014 una solución oral pediátrica para esta indicación. Se inicia idealmente en la **fase de crecimiento** (antes de los 3-5 meses), se mantiene habitualmente al menos 6 meses o hasta el año de edad, y debe tomarse **con las tomas** para evitar la **hipoglucemia**. Otros efectos: alteraciones del sueño, manos frías, broncoespasmo, bajada de tensión o del pulso. Debe **suspenderse temporalmente** si el bebé no come, vomita o tiene una infección respiratoria con sibilancias. Las dosis y controles los decide el especialista (ver ficha técnica en CIMA).
+- **Atenolol**: alternativa con menos efectos respiratorios y sobre el sueño; un ensayo aleatorizado chino (Ji y colaboradores, *JAMA Otolaryngology–Head & Neck Surgery*, 2021) con 377 lactantes, obtuvo tasas de respuesta a los 6 meses similares a las del propranolol (92,5 % frente a 93,7 %).
 - **Timolol tópico**: para hemangiomas pequeños, superficiales y sin riesgo.
 - **Corticoides sistémicos**: hoy de segunda línea (ver [corticoides sistémicos en ORL](../../farmacos/corticoides-sistemicos-en-orl/)).
 - **[Láser](../../tratamientos/laser-en-orl/)** de colorante pulsado: para úlceras y telangiectasias residuales.
@@ -180,9 +180,9 @@ El **logopeda** interviene en niños con lesiones de lengua, labios o faringe qu
 
 ## Fuentes
 
-1. International Society for the Study of Vascular Anomalies. [ISSVA classification for vascular anomalies](https://www.issva.org/classification). Versión vigente (2018 y revisiones posteriores).
+1. International Society for the Study of Vascular Anomalies. [ISSVA classification for vascular anomalies](https://www.issva.org/classification). ISSVA Classification & Glossary for Vascular Anomalies, 2025.
 2. Krowchuk DP, Frieden IJ, Mancini AJ, et al. Clinical practice guideline for the management of infantile hemangiomas. *Pediatrics*. 2019;143(1):e20183475.
-3. Léauté-Labrèze C, Hoeger P, Mazereeuw-Hautier J, et al. A randomized, controlled trial of oral propranolol in infantile hemangioma. *N Engl J Med*. 2015;372(8):735-46.
+3. Léauté-Labrèze C, Hoeger P, Mazereeuw-Hautier J, et al. A randomized, controlled trial of oral propranolol in infantile hemangioma. *N Engl J Med*. 2015;372(8):735-46. doi:10.1056/NEJMoa1404710.
 4. Léauté-Labrèze C, Dumas de la Roque E, Hubiche T, et al. Propranolol for severe hemangiomas of infancy. *N Engl J Med*. 2008;358(24):2649-51.
 5. Baselga Torres E, et al. Consenso español sobre el hemangioma infantil. *An Pediatr (Barc)*. 2016;85(5):256-65.
 6. Seront E, Van Damme A, Legrand C, et al. Preliminary results of the European multicentric phase III trial regarding sirolimus in slow-flow vascular malformations. *JCI Insight*. 2023;8(21):e173095.

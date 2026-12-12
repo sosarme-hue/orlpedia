@@ -115,7 +115,7 @@ If the bone **can be seen** in the tonsil or the base of the tongue, it can be r
 | Object | Location | Usual approach (ESGE 2016, ESPGHAN 2021) |
 |---|---|---|
 | **Button battery** | Oesophagus | **Immediate removal**, ideally within 2 hours: by then it may already be burning the wall |
-| **Button battery** | Stomach | Removal if there are symptoms, if the child is young and the battery is 20 mm or more, or if ingestion was in the previous 12 hours and oesophageal injury cannot be excluded; otherwise close monitoring according to protocol |
+| **Button battery** | Stomach | Removal if there are symptoms; in a symptom-free child diagnosed within 12 hours, ESPGHAN (2021) suggests monitoring with a repeat X-ray at 7-14 days; otherwise, according to hospital protocol |
 | **Sharp objects** (large bones, pins, razor blades) | Oesophagus | Emergency removal, using a protective hood to avoid tearing the lining |
 | **Several magnets** or magnet + metal | Anywhere | Urgent removal if within endoscopic reach: they can attract each other across two loops of bowel and perforate them |
 | **Coins** and blunt objects | Oesophagus | Removal within 24 hours; in an asymptomatic child some pass on their own within a few hours |
@@ -182,8 +182,8 @@ Most cases resolve without lasting harm, either because the object passes on its
 1. Birk M, Bauerfeind P, Deprez PH, et al. Removal of foreign bodies in the upper gastrointestinal tract in adults: European Society of Gastrointestinal Endoscopy (ESGE) Clinical Guideline. *Endoscopy*. 2016;48:489-96.
 2. ASGE Standards of Practice Committee; Ikenberry SO, et al. Management of ingested foreign bodies and food impactions. *Gastrointest Endosc*. 2011;73:1085-91.
 3. Kramer RE, Lerner DG, Lin T, et al. Management of ingested foreign bodies in children: a clinical report of the NASPGHAN Endoscopy Committee. *J Pediatr Gastroenterol Nutr*. 2015;60:562-74.
-4. Mubarak A, Benninga MA, Broekaert I, et al. Diagnosis, management, and prevention of button battery ingestion in childhood: a European Society for Paediatric Gastroenterology Hepatology and Nutrition position paper. *J Pediatr Gastroenterol Nutr*. 2021;73:129-36.
-5. Dellon ES, Muir AB, Katzka DA, et al. ACG Clinical Guideline: diagnosis and management of eosinophilic esophagitis. *Am J Gastroenterol*. 2025;120:31-59.
+4. Mubarak A, Benninga MA, Broekaert I, et al. Diagnosis, management, and prevention of button battery ingestion in childhood: a European Society for Paediatric Gastroenterology Hepatology and Nutrition position paper. *J Pediatr Gastroenterol Nutr*. 2021;73:129-36. [doi:10.1097/MPG.0000000000003048](https://doi.org/10.1097/MPG.0000000000003048)
+5. Dellon ES, Muir AB, Katzka DA, et al. ACG Clinical Guideline: diagnosis and management of eosinophilic esophagitis. *Am J Gastroenterol*. 2025;120:31-59. [doi:10.14309/ajg.0000000000003194](https://doi.org/10.14309/ajg.0000000000003194)
 6. Anfang RR, Jatana KR, Linn RL, et al. pH-neutralizing esophageal irrigations as a novel mitigation strategy for button battery injury. *Laryngoscope*. 2019;129:49-57.
 7. Jatana KR, Litovitz T, Reilly JS, et al. Pediatric button battery injuries: 2013 task force update. *Int J Pediatr Otorhinolaryngol*. 2013;77:1392-9.
 8. Long B, Koyfman A, Gottlieb M. Esophageal foreign bodies and obstruction in the emergency department setting: an evidence-based review. *J Emerg Med*. 2019;56:499-511.

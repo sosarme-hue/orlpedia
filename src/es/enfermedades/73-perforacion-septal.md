@@ -33,7 +33,7 @@ Se describen por su **tamaño** (diámetro mayor, en milímetros o centímetros)
 ## Cuánto afecta
 
 - **Población general**: el estudio de Oberg y colaboradores (*Rhinology*, 2003), con exploración de una muestra de adultos suecos, estimó una prevalencia del **0,9 %**. Un estudio de imagen en una población urbana estadounidense (Gold y colaboradores, *Clinical Imaging*, 2017) encontró perforación en alrededor del **2 %** de las TC de cara y senos, una cifra probablemente influida por el consumo de cocaína en esa población.
-- **Tras cirugía del tabique**: es una complicación conocida de la [septoplastia](../../tratamientos/septoplastia/); las series modernas suelen describirla en torno al **1-3 %** de las intervenciones, más con técnicas antiguas de resección submucosa amplia o si se desgarra la mucosa en ambos lados en el mismo punto.
+- **Tras cirugía del tabique**: es una complicación conocida de la [septoplastia](../../tratamientos/septoplastia/); un metaanálisis de 2023 de las series recientes (Brescia y colaboradores, *Am J Otolaryngol*) la situó en torno al **2 %** de las intervenciones (intervalo de confianza del 1 al 4 %), más con técnicas antiguas de resección submucosa amplia o si se desgarra la mucosa en ambos lados en el mismo punto.
 - **España y Europa**: no hay estudios poblacionales españoles publicados. Sí sabemos que la **cocaína** es la segunda droga ilegal más consumida en España tras el cannabis, según las encuestas EDADES del Observatorio Español de las Drogas y las Adicciones, y el *Informe Europeo sobre Drogas* de la Agencia de la Unión Europea sobre Drogas (EUDA) sitúa a España entre los países europeos con mayor consumo. En consulta de ORL se ven cada vez más perforaciones y lesiones destructivas por cocaína.
 
 ## Causas y factores de riesgo
@@ -54,7 +54,7 @@ En muchas series, la **causa iatrogénica** (cirugía nasal previa) y los **trau
 
 ## Síntomas
 
-Hasta un tercio o más de las perforaciones se descubren por casualidad, sin molestias. Cuando dan síntomas, los más típicos son:
+Muchas perforaciones, sobre todo las pequeñas y posteriores, se descubren por casualidad, sin molestias. Cuando dan síntomas, los más típicos son:
 
 - **Costras** que se forman una y otra vez en el borde y que la persona se retira, a veces con un pequeño sangrado.
 - **[Sangrado por la nariz](../../sintomas/sangrado-por-la-nariz/)** recurrente, por lo general leve, desde el borde inflamado.
@@ -123,7 +123,7 @@ Se plantea en perforaciones sintomáticas, con la causa resuelta y un periodo es
 - **Colgajos pediculados** de vascularización conocida: colgajo de la **arteria etmoidal anterior**, colgajo de **cornete inferior**, colgajo nasoseptal o colgajos de mucosa de la pared lateral.
 - Abordaje **endonasal (endoscópico)** o **abierto** (rinoplastia externa), según el tamaño, la localización y la experiencia del equipo.
 
-**Eficacia.** Una revisión sistemática con metanálisis de 2022 (Fermin y colaboradores, PMID 34978162), con 64 estudios y casi 1.600 pacientes, encontró un **cierre completo en torno al 91 %** de los casos, sin diferencias claras entre abordaje abierto y endonasal ni entre los distintos tipos de injertos, colgajos o férulas. El factor que más pesa en el fracaso es el **tamaño**: por encima de **2 cm** el cierre es más difícil (Kim y Rhee, 2012). Conviene tener presente que los estudios publicados son en su mayoría series de un solo centro, con sesgo de publicación y seguimiento corto; una revisión crítica de 2021 en *Auris Nasus Larynx* recordaba que las tasas de éxito «realistas» varían mucho entre series y que hay pocos datos a largo plazo.
+**Eficacia.** Una revisión sistemática con metanálisis de 2022 (Fermin y colaboradores, PMID 34978162), con 64 estudios y casi 1.600 pacientes, encontró un **cierre completo en torno al 91 %** de los casos, sin diferencias claras entre abordaje abierto y endonasal ni entre los distintos tipos de injertos, colgajos o férulas. El factor que más pesa en el fracaso es el **tamaño**: por encima de **2 cm** el cierre es más difícil (Kim y Rhee, 2012). Conviene tener presente que los estudios publicados son en su mayoría series de un solo centro, con sesgo de publicación y seguimiento corto; una revisión crítica de 2021 (Lindemann y colaboradores, *Auris Nasus Larynx*) señalaba que los seguimientos más largos se asocian a menos cierres completos y que una tasa de éxito a largo plazo del **70-80 %** parece más realista que el 90 % habitual en las publicaciones.
 
 **Riesgos.** Reapertura de la perforación (total o parcial), costras durante semanas, sangrado, sinequias, alteración del olfato transitoria y, en abordajes abiertos, cicatriz en la columela y cambios en la forma de la nariz. En perforaciones grandes con nariz en silla de montar puede necesitarse además una reconstrucción del dorso con injertos.
 
@@ -184,15 +184,16 @@ Una perforación no se cierra sola, pero **puede estabilizarse** y dejar de dar 
 ## Fuentes
 
 1. Oberg D, Akerlund A, Johansson L, Bende M. Prevalence of nasal septal perforation: the Skövde population-based study. *Rhinology*. 2003;41:72-5.
-2. Gold M, Boyack I, Caputo N, Pearlman A. Imaging prevalence of nasal septal perforation in an urban population. *Clin Imaging*. 2017.
-3. Fermin JM, et al. Surgical repair of nasal septal perforations: a systematic review and meta-analysis. 2022. [PubMed 34978162](https://pubmed.ncbi.nlm.nih.gov/34978162/).
+2. Gold M, Boyack I, Caputo N, Pearlman A. Imaging prevalence of nasal septal perforation in an urban population. *Clin Imaging*. 2017;43. doi:10.1016/j.clinimag.2017.02.002.
+3. Fermin JM, Bui R, McCoul E, et al. Surgical repair of nasal septal perforations: a systematic review and meta-analysis. *Int Forum Allergy Rhinol*. 2022. [PubMed 34978162](https://pubmed.ncbi.nlm.nih.gov/34978162/).
 4. Kim SW, Rhee CS. Nasal septal perforation repair: predictive factors and systematic review of the literature. *Curr Opin Otolaryngol Head Neck Surg*. 2012;20:58-65.
-5. A contemporary review of «realistic» success rates after surgical closure of nasal septal perforations. *Auris Nasus Larynx*. 2021. [doi:10.1016/j.anl.2021.03.013](https://doi.org/10.1016/j.anl.2021.03.013).
+5. Lindemann J, Goldberg-Bockhorn E, Scheithauer MO. A contemporary review of «realistic» success rates after surgical closure of nasal septal perforations. *Auris Nasus Larynx*. 2021;48:1039-46. [doi:10.1016/j.anl.2021.03.013](https://doi.org/10.1016/j.anl.2021.03.013).
 6. Hellmich B, et al. EULAR recommendations for the management of ANCA-associated vasculitis: 2022 update. *Ann Rheum Dis*. 2024;83:30-47.
 7. Trimarchi M, et al. Cocaine-induced midline destructive lesions: clinical, radiographic, histopathologic, and serologic features and their differentiation from Wegener granulomatosis. *Medicine (Baltimore)*. 2001;80:391-404.
 8. Agencia de la Unión Europea sobre Drogas (EUDA). [Informe Europeo sobre Drogas 2025](https://www.euda.europa.eu/).
 9. Observatorio Español de las Drogas y las Adicciones. [Encuesta EDADES](https://pnsd.sanidad.gob.es/), Ministerio de Sanidad.
 10. Scott-Brown's Otorhinolaryngology Head and Neck Surgery. 8.ª ed. CRC Press; 2018. Vol. 1: Rinología.
 11. Sociedad Española de Otorrinolaringología y Cirugía de Cabeza y Cuello (SEORL-CCC). [Libro virtual de formación en ORL](https://seorl.net/).
+12. Brescia G, Franz L, Frasconi S, et al. Conventional septoplasty complications: a systematic review and meta-analysis. *Am J Otolaryngol*. 2023;44:103811.
 
 *Fuentes revisadas en diciembre de 2026.*

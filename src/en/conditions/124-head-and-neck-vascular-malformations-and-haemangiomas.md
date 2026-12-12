@@ -18,7 +18,7 @@ rel: sintomas/ruido-al-respirar, urgencias/estridor-y-obstruccion-aguda-de-la-vi
 
 ## What it is
 
-Until the end of the twentieth century, terms such as "angioma", "cavernous haemangioma" or "lymphangioma" were used for very different lesions, leading to the wrong treatments. In 1982 **Mulliken and Glowacki** proposed separating lesions that **proliferate** (tumours, with multiplying endothelial cells) from those that are **errors in vessel formation** (malformations, with normal cells). This idea underpins the **ISSVA classification**, adopted in 1996 and periodically updated (the published reference version dates from 2018, with later revisions), which now also includes the **genes** involved.
+Until the end of the twentieth century, terms such as "angioma", "cavernous haemangioma" or "lymphangioma" were used for very different lesions, leading to the wrong treatments. In 1982 **Mulliken and Glowacki** proposed separating lesions that **proliferate** (tumours, with multiplying endothelial cells) from those that are **errors in vessel formation** (malformations, with normal cells). This idea underpins the **ISSVA classification**, adopted in 1996 and periodically updated (after the 2018 version, the current one is the 2025 classification, reviewed at the ISSVA world congresses of 2024 and 2025, which reorganises categories and adds new entities), which now also includes the **genes** involved.
 
 ### Simplified ISSVA classification
 
@@ -107,8 +107,8 @@ The **history** (was it present at birth? when did it start growing? does it cha
 ### Infantile haemangioma
 
 - **Active observation** with photographs for small, low-risk haemangiomas: most regress without treatment.
-- **Oral propranolol**: first-line treatment for high-risk haemangiomas since the chance finding by **Léauté-Labrèze** and colleagues (*NEJM*, 2008). In the randomised trial published in *NEJM* in 2015 (460 infants), 60% of those treated with the selected regimen achieved complete or nearly complete resolution at 24 weeks compared with 4% on placebo. The European Medicines Agency authorised a paediatric oral solution for this indication in 2014. It is ideally started during the **growth phase** (before 3-5 months), usually continued for at least 6 months or until around one year of age, and must be given **with feeds** to avoid **hypoglycaemia**. Other effects: sleep disturbance, cold hands, bronchospasm, low blood pressure or heart rate. It should be **paused** if the baby is not feeding, is vomiting or has a chest infection with wheeze. Doses and monitoring are decided by the specialist (see the summary of product characteristics).
-- **Atenolol**: an alternative with fewer respiratory and sleep effects; a Chinese randomised trial (Ji and colleagues, *JAMA Otolaryngology–Head & Neck Surgery*, 2021) found it non-inferior to propranolol.
+- **Oral propranolol**: first-line treatment for high-risk haemangiomas since the chance finding by **Léauté-Labrèze** and colleagues (*NEJM*, 2008). In the randomised trial published in *NEJM* in 2015 (460 infants randomised), 60% of those treated with the selected regimen achieved complete or nearly complete resolution at 24 weeks compared with 4% on placebo. The European Medicines Agency authorised a paediatric oral solution for this indication in 2014. It is ideally started during the **growth phase** (before 3-5 months), usually continued for at least 6 months or until around one year of age, and must be given **with feeds** to avoid **hypoglycaemia**. Other effects: sleep disturbance, cold hands, bronchospasm, low blood pressure or heart rate. It should be **paused** if the baby is not feeding, is vomiting or has a chest infection with wheeze. Doses and monitoring are decided by the specialist (see the summary of product characteristics).
+- **Atenolol**: an alternative with fewer respiratory and sleep effects; a Chinese randomised trial (Ji and colleagues, *JAMA Otolaryngology–Head & Neck Surgery*, 2021) with 377 infants, found response rates at 6 months similar to propranolol (92.5% versus 93.7%).
 - **Topical timolol**: for small, superficial, low-risk haemangiomas.
 - **Systemic corticosteroids**: now second-line (see [systemic corticosteroids in ENT](../../farmacos/corticoides-sistemicos-en-orl/)).
 - Pulsed dye **[laser](../../tratamientos/laser-en-orl/)**: for ulcers and residual telangiectasia.
@@ -180,9 +180,9 @@ The **speech and language therapist** helps children with lesions of the tongue,
 
 ## Sources
 
-1. International Society for the Study of Vascular Anomalies. [ISSVA classification for vascular anomalies](https://www.issva.org/classification). Current version (2018 and later revisions).
+1. International Society for the Study of Vascular Anomalies. [ISSVA classification for vascular anomalies](https://www.issva.org/classification). ISSVA Classification & Glossary for Vascular Anomalies, 2025.
 2. Krowchuk DP, Frieden IJ, Mancini AJ, et al. Clinical practice guideline for the management of infantile hemangiomas. *Pediatrics*. 2019;143(1):e20183475.
-3. Léauté-Labrèze C, Hoeger P, Mazereeuw-Hautier J, et al. A randomized, controlled trial of oral propranolol in infantile hemangioma. *N Engl J Med*. 2015;372(8):735-46.
+3. Léauté-Labrèze C, Hoeger P, Mazereeuw-Hautier J, et al. A randomized, controlled trial of oral propranolol in infantile hemangioma. *N Engl J Med*. 2015;372(8):735-46. doi:10.1056/NEJMoa1404710.
 4. Léauté-Labrèze C, Dumas de la Roque E, Hubiche T, et al. Propranolol for severe hemangiomas of infancy. *N Engl J Med*. 2008;358(24):2649-51.
 5. Baselga Torres E, et al. Consenso español sobre el hemangioma infantil. *An Pediatr (Barc)*. 2016;85(5):256-65.
 6. Seront E, Van Damme A, Legrand C, et al. Preliminary results of the European multicentric phase III trial regarding sirolimus in slow-flow vascular malformations. *JCI Insight*. 2023;8(21):e173095.

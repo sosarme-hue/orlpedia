@@ -100,7 +100,7 @@ There is no single test: a battery exploring different functions is used and com
 | **Binaural interaction** | Masking level difference, LiSN-S (listening in spatialised noise) | Using both ears to separate speech from noise |
 | **Electrophysiology** | Middle and late latency responses, MMN, P300 | Cortical activity; useful in selected cases |
 
-A systematic review and meta-analysis (Samara and colleagues, *Frontiers in Neurology*, 2023) analysed **questionnaires** for auditory processing screening and evaluation (for parents, teachers or the patient) and concluded that they are useful as a complement but do not replace testing.
+A systematic review and meta-analysis (Samara and colleagues, *Frontiers in Neurology*, 2023) analysed **questionnaires** for auditory processing screening and evaluation (for parents, teachers or the patient) (12 studies, 783 participants): people with APD scored worse than healthy controls on all of them, but results against other clinical groups were mixed. The authors advise using standardised questionnaires within an assessment that still relies on auditory testing.
 
 ### Step 3: multidisciplinary assessment
 
@@ -210,8 +210,8 @@ The central auditory system matures until adolescence, so many children **improv
 4. Moore DR, Ferguson MA, Edmondson-Jones AM, Ratib S, Riley A. Nature of auditory processing disorder in children. *Pediatrics*. 2010;126:e382-90.
 5. de Wit E, et al. Characteristics of auditory processing disorders: a systematic review. *J Speech Lang Hear Res*. 2016;59:384-413.
 6. Iliadou VV, et al. A European perspective on auditory processing disorder: current knowledge and future research focus. *Front Neurol*. 2017;8:622.
-7. Samara M, et al. Systematic review and meta-analysis of questionnaires for auditory processing screening and evaluation. *Front Neurol*. 2023;14:1243170.
-8. Etiology, diagnostic, and rehabilitative methods for children with central auditory processing disorders: a scoping review. *Audiol Res*. 2024.
+7. Samara M, et al. A systematic review and metanalysis of questionnaires used for auditory processing screening and evaluation. *Front Neurol*. 2023;14:1243170. doi:10.3389/fneur.2023.1243170.
+8. Konopka AK, Kasprzyk A, Pyttel J, Chmielik LP, Niedzielski A. Etiology, diagnostic, and rehabilitative methods for children with central auditory processing disorders—a scoping review. *Audiol Res*. 2024;14(4):736-46. doi:10.3390/audiolres14040062.
 9. Jerger J, Musiek F. Report of the consensus conference on the diagnosis of auditory processing disorders in school-aged children. *J Am Acad Audiol*. 2000;11:467-74.
 10. Musiek FE, et al. GIN (Gaps-In-Noise) test performance in subjects with confirmed central auditory nervous system involvement. *Ear Hear*. 2005;26:608-18.
 11. National Institute on Deafness and Other Communication Disorders (NIDCD). [Auditory processing disorder](https://www.nidcd.nih.gov/health/auditory-processing-disorder).

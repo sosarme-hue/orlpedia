@@ -112,7 +112,7 @@ Las técnicas **ampliadas** (transtuberculum, transclival, transpterigoidea) per
 | Aspecto | Endoscópica endonasal | Microscópica transesfenoidal |
 |---|---|---|
 | Visión | Panorámica y angulada, mejor en los recesos laterales y suprasellares | Tubular, en línea recta |
-| Resección en macroadenomas | Igual o algo mayor en las series y metaanálisis; en el estudio prospectivo TRANSSPHER (Little y colaboradores, *J Neurosurg*, 2020) no hubo diferencias significativas en la resección global, con ventaja endoscópica en tumores que invaden el seno cavernoso | Buena en tumores intraselares |
+| Resección en macroadenomas | Igual o algo mayor en las series y metaanálisis; en el estudio prospectivo TRANSSPHER (Little y colaboradores, *J Neurosurg*, 2020) cirujanos expertos con microscopio y cirujanos menos experimentados con endoscopio lograron una resección similar, con posiblemente menos disfunción hipofisaria tras la cirugía endoscópica | Buena en tumores intraselares |
 | Morbilidad nasal | Sin espéculo; recuperación nasal rápida, aunque se trabaja con más superficie de mucosa | Uso de espéculo, incisión sublabial o septal en algunas variantes |
 | Curva de aprendizaje | Larga; requiere equipo ORL-neurocirugía | Más corta para el neurocirujano |
 

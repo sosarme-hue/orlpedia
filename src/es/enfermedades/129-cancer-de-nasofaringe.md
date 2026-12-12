@@ -41,7 +41,7 @@ Linfomas, adenocarcinomas, sarcomas y melanomas de la nasofaringe son mucho más
 
 ## Cuánto afecta
 
-- **Mundo:** según GLOBOCAN 2022 (Bray y colaboradores, *CA Cancer J Clin*, 2024), hubo unos **120.000 casos nuevos** y unas **73.000 muertes**. Más del 70 % de los casos se dan en el **este y el sudeste de Asia**.
+- **Mundo:** según GLOBOCAN 2022 (Bray y colaboradores, *CA Cancer J Clin*, 2024), hubo unos **120.000 casos nuevos** y unas **73.000 muertes**. Más del 80 % de los casos (y de las muertes) se dan en **Asia**, sobre todo en el este y el sudeste del continente.
 - **Zonas endémicas:** en el sur de China (Guangdong) la incidencia supera los 20 casos por 100.000 varones al año; también es frecuente en el Sudeste Asiático, el Magreb y entre los inuit del Ártico.
 - **Europa y España:** es un tumor **raro**, con una incidencia en general inferior a 1 caso por 100.000 habitantes al año.
 - **Sexo y edad:** es 2-3 veces más frecuente en **varones**. El pico está entre los 40 y los 60 años, con un pequeño pico juvenil en zonas de baja incidencia.
@@ -126,8 +126,8 @@ Decide un **comité multidisciplinar**. La cirugía tiene un papel pequeño: la 
 | **III-IVA** | **Quimiorradioterapia** con cisplatino concomitante, precedida en la mayoría de los casos de **quimioterapia de inducción** |
 
 - La [radioterapia](../../tratamientos/radioterapia-en-cabeza-y-cuello/) moderna (IMRT o protones en centros seleccionados) logra un control local superior al 90 % en estadios precoces y reduce la sequedad de boca al proteger las parótidas.
-- **Quimioterapia de inducción:** en el ensayo de Zhang y colaboradores (*N Engl J Med*, 2019), añadir gemcitabina y cisplatino antes de la quimiorradioterapia aumentó la supervivencia libre de recaída a 3 años del 76,5 % al 85,3 %, y el seguimiento posterior confirmó una mejora de la supervivencia global. El esquema de docetaxel, cisplatino y fluorouracilo es otra opción.
-- **Tratamiento adyuvante:** en personas de alto riesgo, la capecitabina oral a dosis bajas y prolongada tras la quimiorradioterapia redujo las recaídas en un ensayo chino (Chen y colaboradores, *Lancet*, 2021).
+- **Quimioterapia de inducción:** en el ensayo de Zhang y colaboradores (*N Engl J Med*, 2019), añadir gemcitabina y cisplatino antes de la quimiorradioterapia aumentó la supervivencia libre de recaída a 3 años del 76,5 % al 85,3 %, y el análisis final (*J Clin Oncol*, 2022) confirmó una mejora de la supervivencia global a 5 años (87,9 % frente a 78,8 %). El esquema de docetaxel, cisplatino y fluorouracilo es otra opción.
+- **Tratamiento adyuvante:** en personas de alto riesgo, la capecitabina oral a dosis bajas y prolongada tras la quimiorradioterapia redujo las recaídas en un ensayo chino: supervivencia libre de fracaso a 3 años del 85,3 % frente al 75,7 % con observación (Chen y colaboradores, *Lancet*, 2021).
 - Los detalles de los fármacos están en [quimioterapia e inmunoterapia en cabeza y cuello](../../tratamientos/quimioterapia-e-inmunoterapia-en-cabeza-y-cuello/).
 
 ### Enfermedad recurrente o metastásica
@@ -202,5 +202,6 @@ El seguimiento incluye exploración endoscópica y del cuello cada 1-3 meses el 
 11. WHO Classification of Tumours Editorial Board. *Head and Neck Tumours*. WHO Classification of Tumours, 5.ª ed. Lyon: IARC; 2022.
 12. Amin MB, et al., eds. *AJCC Cancer Staging Manual*, 8.ª ed. Nueva York: Springer; 2017.
 13. Sociedad Española de Oncología Médica (SEOM). *Las cifras del cáncer en España*, edición vigente (2025-2026).
+14. Zhang Y, et al. Final overall survival analysis of gemcitabine and cisplatin induction chemotherapy in nasopharyngeal carcinoma: a multicenter, randomized phase III trial. *J Clin Oncol*. 2022. [PubMed 35709465](https://pubmed.ncbi.nlm.nih.gov/35709465/)
 
 *Fuentes revisadas en diciembre de 2026.*

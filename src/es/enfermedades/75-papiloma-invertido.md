@@ -13,7 +13,7 @@ rel: tratamientos/cirugia-endoscopica-nasosinusal, enfermedades/tumores-malignos
 - **Qué es:** Un tumor **benigno** que nace del epitelio que tapiza la nariz y los senos paranasales (la llamada mucosa schneideriana) y crece **hacia el interior** del tejido de soporte, de ahí su nombre. Casi siempre aparece en **un solo lado**, en la pared lateral de la fosa o en el seno maxilar.
 - **Cuánto afecta:** Es raro: se estiman entre **0,2 y 1,5 casos nuevos por 100.000 habitantes al año**, con predominio en varones (unas 3 veces más) de 40 a 70 años; aun así, es el tumor benigno epitelial nasosinusal más frecuente de los que se operan.
 - **Síntomas o cómo se detecta:** Nariz tapada **de un solo lado** que va a más, moco, a veces sangrado o pérdida de olfato; se ve como una masa con la [endoscopia nasal](../../pruebas/endoscopia-nasal/) y se confirma con biopsia; la TC y la RM muestran su extensión.
-- **Tratamiento y seguimiento:** Extirpación quirúrgica completa, hoy sobre todo por **vía endoscópica**, con fresado del punto de implantación. Reaparece en torno al **12 %** tras la cirugía endoscópica (metaanálisis de Busquets y Hwang, 2006) y en un **5-10 %** se asocia a un carcinoma, por lo que el seguimiento con endoscopia dura años.
+- **Tratamiento y seguimiento:** Extirpación quirúrgica completa, hoy sobre todo por **vía endoscópica**, con fresado del punto de implantación. Reaparece en torno al **12 %** tras la cirugía endoscópica (metaanálisis de Busquets y Hwang, 2006) y en una minoría se asocia a un carcinoma (en general menos del 10 % en las series, con cifras muy variables entre centros), por lo que el seguimiento con endoscopia dura años.
 - **Cuándo consultar o ir a urgencias:** Consulta si tienes la nariz tapada **de un lado** durante más de unas semanas, sobre todo con sangrado, mal olor o pérdida de olfato. Pide valoración preferente si aparece dolor facial, hinchazón de la mejilla, lagrimeo, visión doble o entumecimiento de la cara.
 
 ## Qué es
@@ -69,7 +69,7 @@ Los síntomas son **poco específicos** y se parecen a los de una sinusitis cró
 - **[Pérdida de olfato](../../sintomas/perdida-de-olfato/)** o disminución.
 - **Dolor o presión facial**, cefalea, si hay sinusitis acompañante o un mucocele.
 - En casos avanzados: **lagrimeo** (obstrucción del conducto lacrimonasal), **desplazamiento del ojo**, visión doble, hinchazón de la mejilla.
-- Hasta un 10-15 % se descubre por casualidad, por ejemplo en una TC hecha por otro motivo o en una cirugía de «pólipos».
+- Una parte se descubre por casualidad, por ejemplo en una TC hecha por otro motivo o en una cirugía de «pólipos».
 
 **Importante**: el **dolor**, el **sangrado** repetido, el **entumecimiento** de la mejilla o los dientes, la **visión doble** o la **pérdida de piezas dentarias** no son propios de un papiloma benigno y hacen sospechar un carcinoma asociado o un [tumor maligno nasosinusal](../tumores-malignos-nasosinusales/).
 

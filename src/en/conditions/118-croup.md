@@ -100,7 +100,7 @@ Treatment rests on **two medicines** of proven effectiveness (steroids and nebul
 
 ### Steroids: for everyone, including mild croup
 
-A **single dose of steroid**, usually **oral dexamethasone**, is indicated at **every level of severity**, including mild croup (see [systemic corticosteroids in ENT](../../farmacos/corticoides-sistemicos-en-orl/)). The Cochrane review updated in **2023** (Gates and colleagues), including more than 40 trials, concluded that steroids **reduce symptom severity** from 2 hours onwards, **reduce return visits and admissions** and **shorten time spent** in the emergency department and hospital. In mild croup, a Canadian trial of more than 700 children showed that a single oral dose of dexamethasone roughly halved further visits (Bjornson and colleagues, *N Engl J Med*, 2004).
+A **single dose of steroid**, usually **oral dexamethasone**, is indicated at **every level of severity**, including mild croup (see [systemic corticosteroids in ENT](../../farmacos/corticoides-sistemicos-en-orl/)). The Cochrane review updated in **2023** (Aregbesola and colleagues), with 45 trials and 5888 children, concluded that steroids **reduce symptom severity** at 2, 6 and 12 hours compared with placebo, with low certainty because almost all trials were at high or unclear risk of bias; the previous version (Gates and colleagues, 2018) also showed that they **reduce return visits** and **shorten hospital stay**. In mild croup, a Canadian trial of more than 700 children showed that a single oral dose of dexamethasone roughly halved further visits (Bjornson and colleagues, *N Engl J Med*, 2004).
 
 - The **oral route** is as effective as intramuscular and is preferred; if the child vomits or cannot swallow, other routes are used (intramuscular or nebulised budesonide).
 - Several trials have shown that **low doses** of dexamethasone are as effective as high doses, and that **prednisolone** is a reasonable alternative (Parker and Cooper, *Pediatrics*, 2019). The dose is decided by the clinician according to the child's weight.
@@ -183,7 +183,7 @@ Croup is almost always **benign and self-limiting**: most children improve withi
 
 ## Sources
 
-1. Gates A, Johnson DW, Klassen TP. Glucocorticoids for croup in children. *Cochrane Database Syst Rev*. 2023;1:CD001955.
+1. Aregbesola A, Tam CM, Kothari A, Le ML, Ragheb M, Klassen TP. Glucocorticoids for croup in children. *Cochrane Database Syst Rev*. 2023;1:CD001955. doi:10.1002/14651858.CD001955.pub5.
 2. Bjornson CL, Klassen TP, Williamson J, et al. A randomized trial of a single dose of oral dexamethasone for mild croup. *N Engl J Med*. 2004;351:1306-13.
 3. Parker CM, Cooper MN. Prednisolone versus dexamethasone for croup: a randomized controlled trial. *Pediatrics*. 2019;144:e20183772.
 4. Westley CR, Cotton EK, Brooks JG. Nebulized racemic epinephrine by IPPB for the treatment of croup: a double-blind study. *Am J Dis Child*. 1978;132:484-7.
@@ -191,10 +191,11 @@ Croup is almost always **benign and self-limiting**: most children improve withi
 6. Scolnik D, Coates AL, Stephens D, et al. Controlled delivery of high vs low humidity vs mist therapy for croup in emergency departments: a randomized controlled trial. *JAMA*. 2006;295:1274-80.
 7. Moore M, Little P. Humidified air inhalation for treating croup. *Cochrane Database Syst Rev* (CD002870).
 8. Moraa I, Sturman N, McGuire TM, van Driel ML. Heliox for croup in children. *Cochrane Database Syst Rev*. 2021;8:CD006822.
-9. Brewster RCL, Parsons C, Laird-Gion J, et al. COVID-19-associated croup in children. *Pediatrics*. 2022;149:e2022056492.
+9. Brewster RCL, Parsons C, Laird-Gion J, et al. COVID-19-associated croup in children. *Pediatrics*. 2022;149(6):e2022056492.
 10. Bjornson CL, Johnson DW. Croup in children. *CMAJ*. 2013;185:1317-23.
 11. Spanish Society of Paediatric Emergency Medicine (SEUP). Diagnostic and therapeutic protocols in paediatric emergencies: acute laryngitis (croup). [seup.org](https://seup.org/).
 12. NICE Clinical Knowledge Summaries. [Croup](https://cks.nice.org.uk/topics/croup/).
 13. Royal Children's Hospital Melbourne. Clinical Practice Guidelines: Croup (laryngotracheobronchitis). [rch.org.au](https://www.rch.org.au/clinicalguide/).
+14. Gates A, Gates M, Vandermeer B, et al. Glucocorticoids for croup in children. *Cochrane Database Syst Rev*. 2018;8:CD001955. doi:10.1002/14651858.CD001955.pub4.
 
 *Sources reviewed in December 2026.*

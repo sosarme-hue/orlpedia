@@ -109,7 +109,7 @@ No hay un tratamiento con eficacia demostrada en ensayos clínicos de calidad es
 | **Reposo auditivo** y protección frente a nuevos ruidos | Siempre | Razonable para no sumar daño durante la fase vulnerable | Ninguno |
 | **[Corticoides sistémicos](../../farmacos/corticoides-sistemicos-en-orl/)** (orales o intravenosos), lo antes posible | Pérdida significativa, idealmente en los primeros días | Varias series militares y civiles sugieren mejor recuperación cuando se empiezan pronto; no hay ensayos aleatorizados concluyentes | Hiperglucemia, insomnio, alteraciones del ánimo, aumento de tensión; cuidado en diabetes |
 | **Corticoides intratimpánicos** | Si no pueden usarse por vía sistémica o como rescate si la recuperación es insuficiente | Extrapolado de la hipoacusia súbita; ver [tratamientos intratimpánicos](../../tratamientos/tratamientos-intratimpanicos/) | Dolor, mareo transitorio, perforación persistente (rara) |
-| **Oxígeno hiperbárico** | En algunos centros, añadido a los corticoides en las primeras semanas | Una revisión sistemática rápida (2014) lo consideró incierto; un metaanálisis de estudios observacionales (*Military Medicine*, 2022) y una serie retrospectiva de 118 oídos (*Eur Arch Otorhinolaryngol*, 2025) sugieren beneficio de la combinación si se inicia en la primera semana | Disponibilidad limitada; barotrauma ótico, claustrofobia; evidencia de baja calidad |
+| **Oxígeno hiperbárico** | En algunos centros, añadido a los corticoides en las primeras semanas | Una revisión sistemática rápida (2014) lo consideró incierto; un metaanálisis de cinco cohortes observacionales (*Military Medicine*, 2022) y una serie retrospectiva de 90 pacientes y 118 oídos (*Eur Arch Otorhinolaryngol*, 2025) describen la combinación con corticoides, sin ensayos aleatorizados; las series militares asocian el inicio precoz con mejores resultados | Disponibilidad limitada; barotrauma ótico, claustrofobia; evidencia de baja calidad |
 | **Vasodilatadores, antioxidantes, magnesio, vitaminas** | No se recomiendan fuera de ensayos | Sin beneficio demostrado | Coste, falsa expectativa |
 | **Tratamiento de la perforación** | Si hay perforación | La mayoría de las perforaciones traumáticas pequeñas cierran solas en semanas; si no, [miringoplastia](../../tratamientos/miringoplastia-y-timpanoplastia/) | Mantener el oído seco; gotas solo si hay infección y sin ototóxicos |
 | **Manejo de los acúfenos y de la hipoacusia residual** | Si persisten | Educación, terapia sonora, terapia cognitivo-conductual y audífonos según el caso | — |
@@ -176,9 +176,9 @@ En España, si el trauma ocurre en el trabajo (tiro policial o militar, voladura
 
 1. Chandrasekhar SS, et al. Clinical practice guideline: sudden hearing loss (update). *Otolaryngol Head Neck Surg*. 2019;161(1 Suppl):S1-S45.
 2. Plaza G, et al. Consenso sobre el diagnóstico y tratamiento de la sordera súbita. *Acta Otorrinolaringol Esp*. 2019;70:290-300.
-3. Hyperbaric oxygen therapy in acute acoustic trauma: a rapid systematic review. *Otolaryngol Head Neck Surg*. 2014.
-4. Efficacy of steroid and hyperbaric oxygen therapy in acute noise-induced hearing loss: a systematic review and meta-analysis. *Mil Med*. 2022.
-5. Hyperbaric oxygen therapy and corticosteroids as combined treatment for acute acoustic trauma. *Eur Arch Otorhinolaryngol*. 2025.
+3. van der Veen EL, van Hulst RA, de Ru JA. Hyperbaric oxygen therapy in acute acoustic trauma: a rapid systematic review. *Otolaryngol Head Neck Surg*. 2014;151(1):42-5.
+4. Noise-induced hearing loss treatment: systematic review and meta-analysis. *Mil Med*. 2022;187(5-6).
+5. Hyperbaric oxygen therapy and corticosteroids as combined treatment for acute acoustic trauma. *Eur Arch Otorhinolaryngol*. 2025;282(7):3489-97.
 6. Kujawa SG, Liberman MC. Adding insult to injury: cochlear nerve degeneration after "temporary" noise-induced hearing loss. *J Neurosci*. 2009;29:14077-85.
 7. Natarajan N, Batts S, Stankovic KM. Noise-induced hearing loss. *J Clin Med*. 2023;12:2347.
 8. Ritenour AE, et al. Tympanic membrane perforation and hearing loss from blast overpressure in Operation Enduring Freedom and Operation Iraqi Freedom wounded. *J Trauma*. 2008;64(2 Suppl):S174-8.

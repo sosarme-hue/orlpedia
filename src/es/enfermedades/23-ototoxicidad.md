@@ -110,8 +110,8 @@ El daño establecido de las células ciliadas **no se recupera**. Por eso el én
 |---|---|---|
 | **Indicación justificada y duración mínima** de aminoglucósidos | Reducir la exposición | Práctica recomendada en todas las guías de uso de antibióticos |
 | **Dosis única diaria y niveles plasmáticos** de aminoglucósidos | Evitar niveles tóxicos | Reduce la nefrotoxicidad; no elimina la ototoxicidad |
-| **Prueba de la variante m.1555A>G** antes de dar aminoglucósidos cuando sea posible | Evitar la sordera en portadores | La guía farmacogenética CPIC (2022) recomienda evitar aminoglucósidos en portadores salvo que el riesgo de no tratar sea mayor; el estudio PALOH (*JAMA Pediatrics*, 2022) demostró una prueba rápida en la unidad neonatal; NICE la evaluó en 2023 (HTE6) |
-| **Tiosulfato sódico** tras el cisplatino en niños con tumores sólidos localizados | Proteger la cóclea | ACCL0431 (*Lancet Oncology*, 2017): hipoacusia 28,6 % frente a 56,4 %; SIOPEL-6 (*N Engl J Med*, 2018): 33 % frente a 63 %, sin afectar a la supervivencia en el hepatoblastoma de riesgo estándar. La guía internacional de Freyer y colaboradores (*Lancet Child Adolesc Health*, 2020) lo recomienda en tumores no metastásicos. Autorizado por la FDA (2022) y por la Comisión Europea (2023) para niños con tumores sólidos localizados |
+| **Prueba de la variante m.1555A>G** antes de dar aminoglucósidos cuando sea posible | Evitar la sordera en portadores | La guía farmacogenética CPIC (2022) recomienda evitar aminoglucósidos en portadores salvo que el riesgo de no tratar sea mayor; el estudio PALOH (*JAMA Pediatrics*, 2022) demostró una prueba rápida en la unidad neonatal; NICE la evaluó en 2023 en una evaluación temprana (HTE6), con evidencia todavía limitada |
+| **Tiosulfato sódico** tras el cisplatino en niños con tumores sólidos localizados | Proteger la cóclea | ACCL0431 (*Lancet Oncology*, 2017): hipoacusia 28,6 % frente a 56,4 %; SIOPEL-6 (*N Engl J Med*, 2018): 33 % frente a 63 %, sin afectar a la supervivencia en el hepatoblastoma de riesgo estándar. La guía internacional de Freyer y colaboradores (*Lancet Child Adolesc Health*, 2020) lo recomienda en tumores no metastásicos. Autorizado por la FDA (2022) y por la Comisión Europea (2023) para niños con tumores sólidos localizados; en Inglaterra y Gales, NICE lo recomienda desde 2025 (TA1034) de 1 mes a 17 años |
 | **Evitar combinaciones** (diurético de asa intravenoso con aminoglucósido; otros ototóxicos) | Reducir la sinergia | Recomendación de fichas técnicas |
 | **Evitar ruido intenso** durante y en los meses posteriores | No sumar daño | Plausible; basado en estudios experimentales |
 | **Gotas sin aminoglucósidos** (por ejemplo, quinolonas) si hay perforación o drenajes | Evitar ototoxicidad tópica | Recomendación de guías de otitis externa y de [gotas óticas](../../farmacos/gotas-oticas/) |
@@ -177,7 +177,7 @@ Cuando aparece ototoxicidad, **la decisión de cambiar o reducir el fármaco cor
 
 ## Fuentes
 
-1. Freyer DR, et al. Prevention of cisplatin-induced ototoxicity in children and adolescents with cancer: a clinical practice guideline. *Lancet Child Adolesc Health*. 2020;4:141-50.
+1. Freyer DR, et al. Prevention of cisplatin-induced ototoxicity in children and adolescents with cancer: a clinical practice guideline. *Lancet Child Adolesc Health*. 2020;4(2):141-50.
 2. Brock PR, et al. Sodium thiosulfate for protection from cisplatin-induced hearing loss (SIOPEL-6). *N Engl J Med*. 2018;378:2376-85.
 3. Freyer DR, et al. Effects of sodium thiosulfate versus observation on development of cisplatin-induced hearing loss in children with cancer (ACCL0431). *Lancet Oncol*. 2017;18:63-74.
 4. Brock PR, et al. Platinum-induced ototoxicity in children: a consensus review on mechanisms, predisposition, and protection, including a new International Society of Pediatric Oncology Boston ototoxicity scale. *J Clin Oncol*. 2012;30:2408-17.
@@ -185,10 +185,11 @@ Cuando aparece ototoxicidad, **la decisión de cambiar o reducir el fármaco cor
 6. Bitner-Glindzicz M, et al. Prevalence of mitochondrial 1555A→G mutation in European children. *N Engl J Med*. 2009;360:640-2.
 7. McDermott JH, et al. Clinical Pharmacogenetics Implementation Consortium guideline for the use of aminoglycosides based on MT-RNR1 genotype. *Clin Pharmacol Ther*. 2022;111:366-72.
 8. McDermott JH, et al. Rapid point-of-care genotyping to avoid aminoglycoside-induced ototoxicity in neonatal intensive care (PALOH). *JAMA Pediatr*. 2022;176:486-92.
-9. National Institute for Health and Care Excellence. [Genedrive MT-RNR1 ID Kit for detecting a genetic variant to guide antibiotic use and prevent hearing loss in babies: early value assessment (HTE6)](https://www.nice.org.uk/guidance/hte6). 2023.
+9. National Institute for Health and Care Excellence. [Genedrive MT-RNR1 ID Kit for detecting a genetic variant to guide antibiotic use and prevent hearing loss in babies: early value assessment (HTE6)](https://www.nice.org.uk/guidance/hte6). 2023 (actualizada en agosto de 2023).
 10. American Speech-Language-Hearing Association. Audiologic management of individuals receiving cochleotoxic drug therapy. *ASHA*. 1994;36(Suppl 12):11-9.
 11. European Medicines Agency. [Pedmarqsi (sodium thiosulfate): EPAR](https://www.ema.europa.eu/en/medicines/human/EPAR/pedmarqsi). 2023.
 12. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: Centro de Información online de Medicamentos](https://cima.aemps.es/). Consultado en diciembre de 2026.
 13. World Health Organization. [World report on hearing](https://www.who.int/publications/i/item/9789240020481). Ginebra: WHO; 2021.
+14. National Institute for Health and Care Excellence. [Anhydrous sodium thiosulfate for preventing hearing loss caused by cisplatin chemotherapy in people 1 month to 17 years with localised solid tumours (TA1034)](https://www.nice.org.uk/guidance/ta1034). 2025.
 
 *Fuentes revisadas en diciembre de 2026.*

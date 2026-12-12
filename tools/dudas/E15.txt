@@ -1,41 +1,9 @@
-Lote E15 — datos no verificados del todo (12/12/2026)
-Nota: el cupo de búsquedas web compartido se agotó tras 3 búsquedas; lo demás se citó de memoria.
+Lote E15 — revisión de verificación 12-12-2026 (27 búsquedas compartidas entre E15, E17 y E19; WebFetch bloqueado para PubMed/PMC/repositorios)
 
-57 Atresia de coanas
-- Verificado: consenso IPOG (Moreddu et al., IJPORL 2019;123:151-5, doi 10.1016/j.ijporl.2019.05.010): endoscopia + TC, esperar ≥6 meses en unilateral, vía endoscópica transnasal, seguimiento ≥1 año sin TC rutinaria. Que "no recomienda stents de forma sistemática" se deduce, no lo leí en el texto completo.
-- Recomendaciones nacionales 2023 (PMC9856561): existencia y título confirmados; no comprobé autores ni revista (parece Eslovenia; cito sin autores).
-- Incidencia 1/5.000-8.000, 60-70 % unilateral, predominio femenino 2:1, ~50 % con anomalías asociadas, tipo mixto 70 %/óseo 30 % (Brown 1996): cifras clásicas de memoria.
-- CHARGE 1/10.000-15.000 y ">50 % con atresia/estenosis de coanas": de memoria; GeneReviews CHD7 (NBK1117) "actualización 2022" no verificada.
-- Reestenosis 10-50 %: rango amplio de series, no verificado con una fuente concreta.
-- Estimación 40-60 casos/año en España y 80-140 en Reino Unido: cálculo propio a partir de ~320.000 nacimientos (INE) y ~600.000-700.000 (UK), cifras de nacimientos aproximadas.
-- Strychowsky 2016, Cedin Cochrane 2012, Hengerer 2008, Ramsden 2009: referencias de memoria (páginas no comprobadas).
-- Embriopatía por metimazol/carbimazol con atresia de coanas: dato conocido, sin fuente citada.
+Corregido: 60 añade el ensayo MACRO (Philpott, Lancet 2025;406:926-39; cirugía −20,4 puntos SNOT-22 frente a placebo; claritromicina sin beneficio significativo) y quita las cifras «3-6 %» y «12 % en EE. UU.»; 59 añade la duración 5-7 días (antes 5-10) de la AAO-HNS 2025; 58 quita la referencia sin identificar del Laryngoscope 2024 (MCID 6,25) y renumera; 57 completa la ref. 2 (Urbančič et al., Children 2023;10:91, Eslovenia).
 
-58 Rinitis atrófica y síndrome de la nariz vacía
-- Verificado en búsqueda: revisión sistemática OHNS 2024 (35 artículos, 957 pacientes, sin ECA; PMID 39126290); metaanálisis Laryngoscope 2024 con MCID del ENS6Q 6,25 (autores no comprobados, citado sin autores); metaanálisis de metaanálisis 2025 (PMC12321921, revista no comprobada); umbral ENS6Q ≥11.
-- Velasquez 2017 IFAR 7:64-71, Houser 2007, Dutt 2005, Hildenbrand 2011, Hellings 2017 (EAACI), Young 1967: de memoria.
-- Kern y Stenkvist como acuñadores del término "en los años noventa": de memoria, sin cita.
-- No hay cifras de prevalencia fiables; así se dice en la ficha.
-- Línea 024 (URL sanidad.gob.es/linea024) y Samaritans 116 123: de memoria.
-
-59 Rinosinusitis aguda
-- Verificado: actualización AAO-HNS 2025 (Payne SC et al., OHNS 2025;173(5 Suppl):S1-S56, doi 10.1002/ohn.1344): espera vigilada inicial en leve-moderada, pauta antibiótica más corta, AERD añadida. No leí el texto completo: la duración exacta recomendada no se cita.
-- Prevalencia anual 6-15 % (EPOS 2020), 0,5-2 % de resfriados con sobreinfección bacteriana, "1 de cada 8 adultos" en EE. UU. y ">30 millones" (AAO-HNS 2015): de memoria.
-- Cochrane Lemiengre 2018: NNTB ~19 y NNTH ~8: de memoria.
-- NICE NG79: fenoximetilpenicilina de primera elección y corticoide nasal en ≥12 años si >10 días: de memoria (no comprobé si NG79 ha sido revisada después de 2017).
-- AAP 2013 (Wald): 6-7 % de niños con síntomas respiratorios; criterios de inicio grave ≥39 °C y 3 días: de memoria.
-- Alertas de EMA/AEMPS/MHRA sobre pseudoefedrina (SEPR/SVCR, 2023-2024): de memoria, sin cita.
-- PRAN URL resistenciaantibioticos.es: de memoria.
-
-60 Rinosinusitis crónica sin pólipos
-- Verificado: Payne 2025 (AAO-HNS). No pude buscar el ensayo británico MACRO (claritromicina y cirugía en RSC); por eso no se citan sus resultados.
-- GA2LEN (Hastan 2011): 10,9 % y rango 6,9-27,1 %: de memoria. "3-6 % con confirmación objetiva" y "12 % en EE. UU.": aproximaciones de memoria.
-- Proporción sin pólipos (≥2/3) y con pólipos (≤1/4): aproximación, no cifra exacta de EPOS.
-- MCID SNOT-22 ~9 (8,9; Hopkins 2009): de memoria.
-- Rudmik 2016 (Lund-Mackay ≥1 y SNOT-22 ≥20 tras ≥8 semanas): de memoria.
-- Fokkens 2023 EPOS/EUFOREA (Rhinology 61:194-202), ICAR-RS 2021, Chong 2016 (dos Cochrane), Wallwork 2006, Hopkins 2006 auditoría: de memoria.
-- Complicaciones graves de la CENS "en torno al 1 % o menos": aproximación.
-- Dilatación con balón: no comprobé el estado actual de la guía NICE de procedimientos.
-- En el resultado de búsqueda apareció una "nueva guía de práctica clínica sobre el tratamiento quirúrgico de la RSC en adultos" (2025) que no pude identificar; no se cita.
-
-Revisión del 12-12-2026: no realizada; el cupo compartido de búsquedas web (200 por turno) ya estaba agotado al empezar y PubMed no es accesible desde la sesión. Sin correcciones; todo lo anterior sigue pendiente.
+Queda sin comprobar con fuente (se mantiene por ser dato clásico o de confianza alta):
+57: incidencia 1/5.000-8.000, 2:1 niñas, ~50 % con anomalías, reestenosis 10-50 %, CHARGE; estimaciones de casos/año en España y Reino Unido (cálculo propio); páginas de Brown 1996, Ramsden 2009, Hengerer 2008, Strychowsky 2016, Cedin 2012; GeneReviews «actualización 2022».
+58: Kern y Stenkvist (años noventa); páginas de Velasquez 2017, Houser 2007, Dutt 2005, Hildenbrand 2011, Hellings 2017, Young 1967; revista de PMC12321921 (metaanálisis de metaanálisis 2025) sin identificar.
+59: 6-15 % (EPOS), 0,5-2 %, «1 de cada 8» y >30 millones (AAO-HNS 2015), NNTB 19 / NNTH 8 (Lemiengre 2018), NICE NG79 (no comprobado si se ha revisado tras 2017), AAP 2013, alertas sobre pseudoefedrina.
+60: GA2LEN 10,9 % (6,9-27,1 %), MCID SNOT-22 ~9, criterios de Rudmik 2016, complicaciones de la CENS ~1 %, estado de la guía NICE de dilatación con balón; la «guía 2025 de tratamiento quirúrgico de la RSC» sigue sin identificar.

@@ -18,7 +18,7 @@ rel: enfermedades/otitis-externa, pruebas/tc-y-rm-del-hueso-temporal, farmacos/a
 
 ## Qué es
 
-La **otitis externa maligna**, llamada hoy preferentemente **otitis externa necrotizante**, es una **osteomielitis de la base del cráneo** que se origina en el conducto auditivo externo. James Chandler la describió en 1968 en *The Laryngoscope* como una «otitis externa maligna» en personas mayores con diabetes, porque entonces era mortal en cerca de la mitad de los casos. El nombre ha generado confusión: **no es un tumor**, aunque algunos tumores del conducto pueden simularla.
+La **otitis externa maligna**, llamada hoy preferentemente **otitis externa necrotizante**, es una **osteomielitis de la base del cráneo** que se origina en el conducto auditivo externo. James Chandler la describió en 1968 en *The Laryngoscope* como una «otitis externa maligna» en personas mayores con diabetes, porque en su serie de 13 pacientes fue mortal en cerca de la mitad. El nombre ha generado confusión: **no es un tumor**, aunque algunos tumores del conducto pueden simularla.
 
 Para entender cómo progresa conviene recordar la [anatomía del oído](../../oido-nariz-y-garganta/anatomia-del-oido/). El suelo del conducto auditivo tiene en su parte cartilaginosa unas pequeñas hendiduras (**fisuras de Santorini**) y, en la unión con la parte ósea, un punto débil por donde la infección pasa a los tejidos blandos situados debajo del hueso temporal. Desde allí avanza siguiendo los planos de la base del cráneo:
 
@@ -33,7 +33,7 @@ La infección progresa porque coinciden un germen agresivo (*Pseudomonas aerugin
 
 - Es una enfermedad **rara**. No hay cifras fiables de incidencia en España ni en Europa, y la mayoría de los datos proceden de series de hospitales.
 - En **Inglaterra**, un análisis de las estadísticas de episodios hospitalarios (Chawdhary y colaboradores, *Journal of Laryngology and Otology*, 2015) mostró un **aumento progresivo de los casos** durante la primera década y media del siglo XXI, que se atribuye al envejecimiento, a la mayor prevalencia de diabetes y, probablemente, a un mejor reconocimiento.
-- En las series clásicas, **más del 90 % de los pacientes eran diabéticos**; hoy aumentan los casos en personas **inmunodeprimidas sin diabetes** (quimioterapia, trasplante, VIH avanzado, tratamientos biológicos o corticoides prolongados) y en personas con **insuficiencia renal**.
+- En las series clásicas, **la inmensa mayoría de los pacientes eran diabéticos**; hoy aumentan los casos en personas **inmunodeprimidas sin diabetes** (quimioterapia, trasplante, VIH avanzado, tratamientos biológicos o corticoides prolongados) y en personas con **insuficiencia renal**.
 - Predomina en **varones mayores de 60-65 años**. En niños es excepcional y se asocia a inmunodepresión grave.
 
 ## Causas y factores de riesgo
@@ -95,7 +95,7 @@ Ver [TC y RM del hueso temporal](../../pruebas/tc-y-rm-del-hueso-temporal/). La 
 
 ### Criterios y definiciones
 
-Durante décadas se usaron los criterios de **Cohen y Friedman (1987)**, que combinaban signos obligatorios (dolor, edema, secreción, granulación, gammagrafía positiva o fracaso del tratamiento local durante más de una semana) y ocasionales (diabetes, afectación de pares craneales, edad avanzada, enfermedad debilitante). La falta de una definición común ha dificultado comparar estudios. En 2023, un grupo colaborativo multidisciplinar del Reino Unido publicó en *BMJ Open* unas **definiciones de consenso** obtenidas por método Delphi con 74 especialistas en ORL, enfermedades infecciosas y radiología, pensadas para **diagnosticar y descartar** la enfermedad en la práctica; y en 2024 el estudio **COSNOE** (*Journal of Laryngology and Otology*) propuso criterios diagnósticos y un conjunto mínimo de resultados para la investigación. Ambos trabajos subrayan que la evidencia todavía es de baja calidad.
+Durante décadas se usaron los criterios de **Cohen y Friedman (1987)**, que combinaban signos obligatorios (dolor, edema, secreción, granulación, gammagrafía positiva o fracaso del tratamiento local durante más de una semana) y ocasionales (diabetes, afectación de pares craneales, edad avanzada, enfermedad debilitante). La falta de una definición común ha dificultado comparar estudios. En 2023, un grupo colaborativo multidisciplinar del Reino Unido publicó en *BMJ Open* unas **definiciones de consenso** obtenidas por método Delphi con 74 especialistas en ORL, enfermedades infecciosas y radiología, pensadas para **diagnosticar y descartar** la enfermedad en la práctica; y en 2024 el estudio **COSNOE** (*Journal of Laryngology and Otology*) propuso unos criterios diagnósticos de consenso (12 elementos agrupados en 6 temas) y un conjunto mínimo de 36 resultados para la investigación. Ambos trabajos subrayan que la evidencia todavía es de baja calidad.
 
 ### Diagnóstico diferencial
 
@@ -190,10 +190,10 @@ Con el diagnóstico precoz y los antibióticos antipseudomónicos, la mortalidad
 
 ## Fuentes
 
-1. Chandler JR. Malignant external otitis. *Laryngoscope*. 1968;78:1257-94.
+1. Chandler JR. Malignant external otitis. *Laryngoscope*. 1968;78(8):1257-94. doi:10.1288/00005537-196808000-00002.
 2. Cohen D, Friedman P. The diagnostic criteria of malignant external otitis. *J Laryngol Otol*. 1987;101:216-21.
 3. Hodgson SH, Khan MM, Patrick-Smith M, et al.; UK NOE Collaborative. UK consensus definitions for necrotising otitis externa: a Delphi study. *BMJ Open*. 2023;13(2):e061349. doi:10.1136/bmjopen-2022-061349.
-4. Diagnostic criteria and core outcome set development for necrotising otitis externa: the COSNOE Delphi consensus study. *J Laryngol Otol*. 2024;138:913-20.
+4. Lodhi S, Dodgson K, Dykes M, et al.; Stapleton E. Diagnostic criteria and core outcome set development for necrotising otitis externa: the COSNOE Delphi consensus study. *J Laryngol Otol*. 2024. doi:10.1017/S0022215124000513.
 5. Chawdhary G, Liow N, Democratis J, Whiteside O. Necrotising (malignant) otitis externa in the UK: a growing problem. Review of five cases and analysis of national Hospital Episode Statistics trends. *J Laryngol Otol*. 2015;129:600-3.
 6. Phillips JS, Jones SEM. Hyperbaric oxygen as an adjuvant treatment for malignant otitis externa. *Cochrane Database Syst Rev*. 2013;(5):CD004617.
 7. Rosenfeld RM, Schwartz SR, Cannon CR, et al. Clinical practice guideline: acute otitis externa. *Otolaryngol Head Neck Surg*. 2014;150(1 Suppl):S1-S24.

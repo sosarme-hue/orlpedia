@@ -123,7 +123,7 @@ En el ensayo de Vertigan y colaboradores (*Thorax*, 2006) la terapia logopédica
 
 - Las guías ERS 2020 y BTS 2023 recomiendan la **morfina a dosis bajas** y la **gabapentina o pregabalina** como opciones en adultos con tos crónica refractaria, con una revisión a las pocas semanas y retirada si no hay beneficio.
 - El **gefapixant** fue autorizado en Japón en 2022 y por la Comisión Europea en septiembre de 2023 para la tos crónica refractaria o no explicada en adultos; la FDA estadounidense no lo aprobó. Su financiación y disponibilidad en España deben consultarse en CIMA, y su situación en el Reino Unido, en las recomendaciones de NICE.
-- Otros antagonistas P2X3 más selectivos, como el **camlipixant**, están en ensayos de fase 3, con la esperanza de menos alteraciones del gusto.
+- Otros antagonistas P2X3 más selectivos se han ensayado con la esperanza de causar menos alteraciones del gusto. El **camlipixant** tuvo resultados mixtos en los ensayos de fase 3 CALM-1 y CALM-2 (solo uno alcanzó su objetivo principal), y en julio de 2026 el laboratorio anunció que abandonaba su desarrollo para la tos crónica refractaria (GSK, 2026).
 - Los **antitusígenos clásicos** (dextrometorfano, codeína) y los jarabes de venta libre tienen poco papel en la tos crónica (ver [fármacos para la tos y la garganta: qué funciona](../../farmacos/farmacos-para-la-tos-y-la-garganta-que-funciona/)).
 
 ### 4. Procedimientos sobre la laringe
@@ -182,7 +182,7 @@ La tos crónica refractaria **no es peligrosa** una vez descartadas otras enferm
 ## Fuentes
 
 1. Morice AH, Millqvist E, Bieksiene K, et al. ERS guidelines on the diagnosis and treatment of chronic cough in adults and children. *Eur Respir J*. 2020;55:1901136.
-2. Parker SM, Smith JA, Birring SS, et al. British Thoracic Society Clinical Statement on chronic cough in adults. *Thorax*. 2023;78(Suppl 6):s3-s19.
+2. Parker SM, Smith JA, Birring SS, et al. British Thoracic Society Clinical Statement on chronic cough in adults. *Thorax*. 2023;78(Suppl 6):s3-s19. doi:10.1136/thorax-2023-220592.
 3. Gibson P, Wang G, McGarvey L, et al. Treatment of unexplained chronic cough: CHEST guideline and expert panel report. *Chest*. 2016;149:27-44.
 4. Song WJ, Chang YS, Faruqi S, et al. The global epidemiology of chronic cough in adults: a systematic review and meta-analysis. *Eur Respir J*. 2015;45:1479-81.
 5. Morice AH, Millqvist E, Belvisi MG, et al. Expert opinion on the cough hypersensitivity syndrome in respiratory medicine. *Eur Respir J*. 2014;44:1132-48.
@@ -196,5 +196,6 @@ La tos crónica refractaria **no es peligrosa** una vez descartadas otras enferm
 13. McGarvey LP, Birring SS, Morice AH, et al. Efficacy and safety of gefapixant, a P2X3 receptor antagonist, in refractory chronic cough and unexplained chronic cough (COUGH-1 and COUGH-2). *Lancet*. 2022;399:909-23.
 14. Agencia Europea de Medicamentos. [Lyfnua (gefapixant): informe público europeo de evaluación (EPAR), 2023](https://www.ema.europa.eu/en/medicines/human/EPAR/lyfnua).
 15. Birring SS, Prudon B, Carr AJ, et al. Development of a symptom specific health status measure for patients with chronic cough: Leicester Cough Questionnaire (LCQ). *Thorax*. 2003;58:339-43.
+16. GSK. [GSK provides an update on CALM-1 and CALM-2 phase III trials](https://www.gsk.com/en-gb/media/press-releases/gsk-provides-an-update-on-calm-1-and-calm-2-phase-iii-trials/). Nota de prensa, 17 de julio de 2026.
 
 *Fuentes revisadas en diciembre de 2026.*

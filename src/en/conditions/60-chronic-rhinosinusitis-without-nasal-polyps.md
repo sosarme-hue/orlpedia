@@ -49,8 +49,8 @@ This classification matters because **one-sided** CRS should always prompt a sea
 
 ## How common it is
 
-- **Europe**: in the GA²LEN study, with 19 centres in 12 countries, **10.9%** of adults met the EPOS symptom criteria for CRS (with wide differences between centres, from 6.9% to 27.1%). Studies with endoscopic or CT confirmation give lower figures, around 3-6%.
-- **United States**: the AAO-HNS guideline estimates from surveys that chronic sinusitis affects about 12% of adults, with a large impact on costs and lost working days.
+- **Europe**: in the GA²LEN study, with 19 centres in 12 countries, **10.9%** of adults met the EPOS symptom criteria for CRS (with wide differences between centres, from 6.9% to 27.1%). Studies with endoscopic or CT confirmation give lower figures.
+- **United States**: the AAO-HNS guideline highlights that chronic sinusitis is very common in adults, with a large impact on costs and lost working days.
 - **With and without polyps**: case series and EPOS 2020 place the polyp form in a minority (roughly a quarter of cases or fewer); the form without polyps is the majority.
 - **Spain and the UK**: there appear to be no recent population studies using the full EPOS definition; available data suggest a frequency similar to the European average.
 - **Quality of life**: the **SNOT-22** questionnaire (*Sino-Nasal Outcome Test*, 22 items, scored 0-110; Hopkins and colleagues, 2009) shows that CRS affects quality of life to a degree comparable with other chronic diseases such as asthma or COPD. A change of about **9 points** is considered clinically meaningful.
@@ -114,7 +114,7 @@ The aim is to **control the disease**: relieve symptoms, improve quality of life
 |---|---|---|
 | High-volume **[saline nasal rinses](../../tratamientos/lavados-nasales-con-suero-salino/)** | Cochrane review (Chong and colleagues, 2016): improve symptoms, especially large volumes (about 150-250 ml per side) compared with sprays | Cornerstone of treatment; squeeze bottle or irrigator; keep the device clean |
 | **[Intranasal corticosteroids](../../farmacos/corticoides-intranasales/)** | Cochrane review (Chong and colleagues, 2016): improve symptoms, with a somewhat smaller effect in the form without polyps | Daily, continued use; correct technique (head tilted slightly forward, spray aimed outwards); mild local side effects (dryness, minor bleeding) |
-| **Long-term macrolides** (clarithromycin, azithromycin or others, at low doses for months) | Small trials with mixed results; EPOS 2020 regards them as an option in selected cases; benefit appears greater with normal IgE | Anti-inflammatory rather than antibacterial effect; monitor QT interval, hearing, interactions and resistance; avoid in high-risk heart disease |
+| **Long-term macrolides** (clarithromycin, azithromycin or others, at low doses for months) | Small trials with mixed results; EPOS 2020 regarded them as an option in selected cases. The UK **MACRO** trial (Philpott and colleagues, *Lancet*, 2025; 514 adults, about four in five with polyps) found no significant benefit of low-dose clarithromycin over placebo at 6 months, so it does not support routine long-term use | Anti-inflammatory rather than antibacterial effect; monitor QT interval, hearing, interactions and resistance; avoid in high-risk heart disease |
 | **Short antibiotic courses** | Little evidence outside exacerbations | Only for exacerbations with signs of bacterial infection, ideally culture-guided (see [antibiotics in ENT infections](../../farmacos/antibioticos-en-las-infecciones-orl/)) |
 | **Oral corticosteroids** | Little evidence in the form without polyps | Not recommended routinely because of cumulative side effects |
 | **Topical or systemic antifungals, topical antibiotics, antihistamines (without allergy), leukotriene antagonists** | No proven benefit | Not recommended by EPOS 2020 or the AAO-HNS |
@@ -133,7 +133,7 @@ Other measures: **stopping smoking**, treating associated allergic rhinitis and 
 
 | Aspect | Data |
 |---|---|
-| **Benefit** | Average SNOT-22 improvement clearly above the threshold of clinical relevance in large series and audits (for example the UK national comparative audit, Hopkins and colleagues, 2006), sustained over time in most people |
+| **Benefit** | Average SNOT-22 improvement clearly above the threshold of clinical relevance in large series and audits (for example the UK national comparative audit, Hopkins and colleagues, 2006), sustained over time in most people. In the MACRO trial (2025), surgery improved SNOT-22 at 6 months by about 20 points more than placebo; as only a fifth of participants had no polyps, the result in CRS without polyps needs further study |
 | **Major complications** | Uncommon (around 1% or less): cerebrospinal fluid leak, orbital injury, significant haemorrhage |
 | **Minor complications** | Adhesions, crusting, minor bleeding, narrowing of the openings |
 | **Revision** | Some patients need further surgery over the years, fewer in the form without polyps than in the polyp form |
@@ -210,6 +210,7 @@ It cannot be fully prevented, but these help: **not smoking** and avoiding smoke
 9. Rudmik L, Soler ZM, Hopkins C, et al. Defining appropriateness criteria for endoscopic sinus surgery during management of uncomplicated adult chronic rhinosinusitis: a RAND/UCLA appropriateness study. *Int Forum Allergy Rhinol*. 2016;6:557-67.
 10. Wallwork B, Coman W, Mackay-Sim A, Greiff L, Cervin A. A double-blind, randomized, placebo-controlled trial of macrolide in the treatment of chronic rhinosinusitis. *Laryngoscope*. 2006;116:189-93.
 11. Hopkins C, Browne JP, Slack R, et al. The national comparative audit of surgery for nasal polyposis and chronic rhinosinusitis. *Clin Otolaryngol*. 2006;31:390-8.
+12. Philpott C, et al. Clarithromycin and endoscopic sinus surgery for adults with chronic rhinosinusitis with and without nasal polyps (MACRO): a pragmatic, multicentre, randomised, double-blind, placebo-controlled, three-arm trial. *Lancet*. 2025;406:926-39. doi:10.1016/S0140-6736(25)01248-6.
 12. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12).
 
 *Sources reviewed in December 2026.*

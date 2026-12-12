@@ -123,7 +123,7 @@ In the trial by Vertigan and colleagues (*Thorax*, 2006) speech pathology therap
 
 - The ERS 2020 guidelines and BTS 2023 statement support **low-dose morphine** and **gabapentin or pregabalin** as options in adults with refractory chronic cough, with review after a few weeks and withdrawal if there is no benefit.
 - **Gefapixant** was approved in Japan in 2022 and by the European Commission in September 2023 for refractory or unexplained chronic cough in adults; the US FDA did not approve it. Its availability in Spain should be checked in CIMA, and its status in the UK in NICE guidance.
-- Other more selective P2X3 antagonists, such as **camlipixant**, are in phase 3 trials, with the hope of fewer taste disturbances.
+- More selective P2X3 antagonists have been tested in the hope of causing fewer taste disturbances. **Camlipixant** gave mixed results in the phase 3 CALM-1 and CALM-2 trials (only one met its primary endpoint), and in July 2026 the manufacturer announced it would stop developing it for refractory chronic cough (GSK, 2026).
 - **Classic cough suppressants** (dextromethorphan, codeine) and over-the-counter syrups have little role in chronic cough (see [medicines for cough and sore throat: what works](../../farmacos/farmacos-para-la-tos-y-la-garganta-que-funciona/)).
 
 ### 4. Laryngeal procedures
@@ -182,7 +182,7 @@ Refractory chronic cough **is not dangerous** once other diseases have been excl
 ## Sources
 
 1. Morice AH, Millqvist E, Bieksiene K, et al. ERS guidelines on the diagnosis and treatment of chronic cough in adults and children. *Eur Respir J*. 2020;55:1901136.
-2. Parker SM, Smith JA, Birring SS, et al. British Thoracic Society Clinical Statement on chronic cough in adults. *Thorax*. 2023;78(Suppl 6):s3-s19.
+2. Parker SM, Smith JA, Birring SS, et al. British Thoracic Society Clinical Statement on chronic cough in adults. *Thorax*. 2023;78(Suppl 6):s3-s19. doi:10.1136/thorax-2023-220592.
 3. Gibson P, Wang G, McGarvey L, et al. Treatment of unexplained chronic cough: CHEST guideline and expert panel report. *Chest*. 2016;149:27-44.
 4. Song WJ, Chang YS, Faruqi S, et al. The global epidemiology of chronic cough in adults: a systematic review and meta-analysis. *Eur Respir J*. 2015;45:1479-81.
 5. Morice AH, Millqvist E, Belvisi MG, et al. Expert opinion on the cough hypersensitivity syndrome in respiratory medicine. *Eur Respir J*. 2014;44:1132-48.
@@ -196,5 +196,6 @@ Refractory chronic cough **is not dangerous** once other diseases have been excl
 13. McGarvey LP, Birring SS, Morice AH, et al. Efficacy and safety of gefapixant, a P2X3 receptor antagonist, in refractory chronic cough and unexplained chronic cough (COUGH-1 and COUGH-2). *Lancet*. 2022;399:909-23.
 14. European Medicines Agency. [Lyfnua (gefapixant): European public assessment report (EPAR), 2023](https://www.ema.europa.eu/en/medicines/human/EPAR/lyfnua).
 15. Birring SS, Prudon B, Carr AJ, et al. Development of a symptom specific health status measure for patients with chronic cough: Leicester Cough Questionnaire (LCQ). *Thorax*. 2003;58:339-43.
+16. GSK. [GSK provides an update on CALM-1 and CALM-2 phase III trials](https://www.gsk.com/en-gb/media/press-releases/gsk-provides-an-update-on-calm-1-and-calm-2-phase-iii-trials/). Press release, 17 July 2026.
 
 *Sources reviewed in December 2026.*

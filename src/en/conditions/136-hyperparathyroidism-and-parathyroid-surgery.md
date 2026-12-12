@@ -122,7 +122,7 @@ Surgery is the only cure and is **indicated in everyone with symptoms**, and in 
 | **Kidney** | eGFR < 60 mL/min; stones or nephrocalcinosis on imaging; urine calcium > 250 mg/day in women or > 300 mg/day in men |
 | **Age** | Under 50 |
 
-In addition, the workshop and the **AAES (2016)** and **NICE (NG132, 2019)** guidelines agree that surgery is **reasonable for anyone without contraindications** who prefers it after proper information, because it cures the disease, avoids indefinite monitoring and improves bone density. What is less clear is how much it helps non-specific symptoms: the Swedish **SIPH** trial, which randomised 191 people with mild hyperparathyroidism to surgery or observation, found no differences in mortality or in most complications at 10 years (Pretorius and colleagues, 2022), although bone density improved after surgery.
+In addition, the workshop and the **AAES (2016)** and **NICE (NG132, 2019)** guidelines agree that surgery is **reasonable for anyone without contraindications** who prefers it after proper information, because it cures the disease, avoids indefinite monitoring and improves bone density. What is less clear is how much it helps non-specific symptoms: the Scandinavian **SIPH** trial, which randomised 191 people with mild hyperparathyroidism to surgery or observation, found no differences in mortality or in the complications studied (cardiovascular, cerebrovascular, cancer, peripheral fractures and kidney stones) at 10 years (Pretorius and colleagues, 2022), although bone density improved after surgery.
 
 ### Parathyroidectomy
 
@@ -164,7 +164,7 @@ The GP is usually the one who finds the **high calcium** on a blood test. They c
 | Very high calcium (above 3.5 mmol/L or 14 mg/dL) or symptoms of crisis: confusion, vomiting, dehydration, arrhythmia | **Urgent, same day (A&E / 999 or 112)** |
 | High calcium with suppressed PTH and suspected cancer (weight loss, bone pain, anaemia) | **Suspected cancer pathway** |
 | Confirmed high calcium with high or inappropriately normal PTH, plus symptoms, stones, osteoporosis or calcium ≥ 2.85 mmol/L | **Soon**, to endocrinology or endocrine surgery (NICE NG132) |
-| Mildly raised calcium without symptoms (NICE NG132 advises measuring PTH if adjusted calcium is ≥ 2.6 mmol/L on two occasions, or ≥ 2.5 with symptoms) | Complete the work-up and refer **routinely** |
+| Mildly raised calcium without symptoms (NICE NG132 advises measuring PTH if adjusted calcium is ≥ 2.6 mmol/L on two occasions, or ≥ 2.5 on two occasions with clinical suspicion) | Complete the work-up and refer **routinely** |
 | Palpable neck mass with very high calcium | **Suspected cancer pathway** (possible parathyroid carcinoma; see [neck mass in adults](../masa-cervical-en-el-adulto/)) |
 | Hyperparathyroidism secondary to kidney disease | Nephrology |
 

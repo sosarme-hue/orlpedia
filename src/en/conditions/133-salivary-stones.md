@@ -27,10 +27,10 @@ Why nearly always the submandibular gland? Its saliva is more **alkaline**, more
 ## How common it is
 
 - Salivary stones are the commonest cause of **salivary obstruction** and of recurrent swelling of a single gland in adults. Classic autopsy studies found them in around **1%** of people, but most never cause symptoms.
-- In England, a study based on hospital data estimated the incidence of symptomatic sialolithiasis at about **59 cases per million people per year** (Escudier and McGurk, *British Dental Journal*, 1999).
+- In England, a study based on hospital data estimated the incidence of symptomatic sialolithiasis at **at least 27 and possibly up to 59 cases per million people per year** (Escudier and McGurk, *British Dental Journal*, 1999).
 - They are seen mainly between **30 and 60 years of age**, slightly more often in men; they are rare in children.
 - Location: **80-90% in the submandibular gland**, **5-20% in the parotid** and 1-2% in the sublingual or minor glands. Around a quarter of people have **more than one stone**, and both sides are rarely affected.
-- There are no specific population registers in Spain or the UK; large European series (Iro and colleagues, 2009, with 4,691 patients treated in Germany and the UK) give an idea of how often they are seen in ENT and maxillofacial clinics.
+- There are no specific population registers in Spain or the UK; large international series (Iro and colleagues, 2009, with 4,691 patients treated at five referral centres) give an idea of how often they are seen in ENT and maxillofacial clinics.
 
 ## Causes and risk factors
 
@@ -113,7 +113,7 @@ Useful for small stones (a few millimetres), mild episodes and while waiting to 
 | **Extracorporeal shock-wave lithotripsy** | Selected parotid or intraglandular submandibular stones | Several sessions; useful mainly in the parotid. Limited availability in Spain and the UK |
 | **Combined approach** (endoscopy plus a small external or transoral incision) | Large or fixed parotid stones | Avoids parotidectomy in many cases |
 
-In the largest published series (Iro and colleagues, *The Laryngoscope*, 2009; 4,691 patients), these techniques combined left most patients **stone-free** and allowed the **gland to be kept in more than 95%** of cases.
+In the largest published series (Iro and colleagues, *The Laryngoscope*, 2009; 4,691 patients), these techniques combined cleared the stones completely in **80.5%** of patients (and partly in a further 16.7%), and the **gland had to be removed in only 2.9%**: it was kept in about 97% of cases.
 
 ### Removing the gland
 

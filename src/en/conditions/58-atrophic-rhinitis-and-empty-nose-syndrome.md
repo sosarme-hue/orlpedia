@@ -134,7 +134,7 @@ There is no cure; the aim is to **control symptoms** and, where possible, treat 
 
 | Technique | Indication | What studies show | Risks |
 |---|---|---|---|
-| **Augmentation of the inferior meatus or lateral wall** with implants (septal, ear or rib cartilage, acellular dermis, synthetic materials) | ENS with a high ENS6Q and positive cotton test | 2024 meta-analysis (*Laryngoscope*): long-term ENS6Q improvement above the minimal clinically important difference (6.25 points); no randomised trials | Implant extrusion or infection, resorption, partial improvement |
+| **Augmentation of the inferior meatus or lateral wall** with implants (septal, ear or rib cartilage, acellular dermis, synthetic materials) | ENS with a high ENS6Q and positive cotton test | 2024 systematic review and 2025 meta-analysis of meta-analyses: ENS6Q and SNOT improvement sustained over time in many patients; non-randomised, heterogeneous series, no randomised trials | Implant extrusion or infection, resorption, partial improvement |
 | **Filler injection** (hyaluronic acid, others) | Diagnostic trial or temporary treatment | Short-term improvement in small series; effect resorbs | Resorption, rarely local reactions |
 | **Young's operation and variants** (total or partial closure of the nostrils for months) | Severe atrophic rhinitis with disabling crusts | Older series showing mucosal regeneration and less crusting | Mouth breathing while closed; very rarely used today |
 | **Repair of septal perforation or saddle nose** | Secondary forms with structural defects | Improves function and appearance in selected cases | Those of reconstructive surgery |
@@ -202,13 +202,12 @@ In clinic:
 
 1. Velasquez N, Thamboo A, Habib AR, Huang Z, Nayak JV. The Empty Nose Syndrome 6-Item Questionnaire (ENS6Q): a validated 6-item questionnaire as a diagnostic aid for empty nose syndrome patients. *Int Forum Allergy Rhinol*. 2017;7:64-71.
 2. A systematic review and meta-analysis of management options for empty nose syndrome: a proposed management algorithm. *Otolaryngol Head Neck Surg*. 2024 (epub August 2024). [PubMed 39126290](https://pubmed.ncbi.nlm.nih.gov/39126290/).
-3. Meta-analysis of inferior turbinate or meatus augmentation in empty nose syndrome (ENS6Q minimal clinically important difference: 6.25). *Laryngoscope*. 2024.
-4. Surgical interventions for empty nose syndrome: a meta-analysis of meta-analyses. 2025. [PMC12321921](https://pmc.ncbi.nlm.nih.gov/articles/PMC12321921/).
-5. Houser SM. Surgical treatment for empty nose syndrome. *Arch Otolaryngol Head Neck Surg*. 2007;133:858-63.
-6. Dutt SN, Kameswaran M. The aetiology and management of atrophic rhinitis. *J Laryngol Otol*. 2005;119:843-52.
-7. Hildenbrand T, Weber RK, Brehmer D. Rhinitis sicca, dry nose and atrophic rhinitis: a review of the literature. *Eur Arch Otorhinolaryngol*. 2011;268:17-26.
-8. Hellings PW, Klimek L, Cingi C, et al. Non-allergic rhinitis: position paper of the European Academy of Allergy and Clinical Immunology. *Allergy*. 2017;72:1657-65.
-9. Young A. Closure of the nostrils in atrophic rhinitis. *J Laryngol Otol*. 1967;81:515-24.
-10. Samaritans. [Contact us: 116 123](https://www.samaritans.org/).
+3. Surgical interventions for empty nose syndrome: a meta-analysis of meta-analyses. 2025. [PMC12321921](https://pmc.ncbi.nlm.nih.gov/articles/PMC12321921/).
+4. Houser SM. Surgical treatment for empty nose syndrome. *Arch Otolaryngol Head Neck Surg*. 2007;133:858-63.
+5. Dutt SN, Kameswaran M. The aetiology and management of atrophic rhinitis. *J Laryngol Otol*. 2005;119:843-52.
+6. Hildenbrand T, Weber RK, Brehmer D. Rhinitis sicca, dry nose and atrophic rhinitis: a review of the literature. *Eur Arch Otorhinolaryngol*. 2011;268:17-26.
+7. Hellings PW, Klimek L, Cingi C, et al. Non-allergic rhinitis: position paper of the European Academy of Allergy and Clinical Immunology. *Allergy*. 2017;72:1657-65.
+8. Young A. Closure of the nostrils in atrophic rhinitis. *J Laryngol Otol*. 1967;81:515-24.
+9. Samaritans. [Contact us: 116 123](https://www.samaritans.org/).
 
 *Sources reviewed in December 2026.*

@@ -98,7 +98,7 @@ Que el acúfeno **moleste** o no depende de otras redes cerebrales: las de la **
 
 ## Tratamiento
 
-El objetivo no es siempre que el sonido desaparezca, sino **reducir su impacto** hasta que deje de importar (habituación). La revisión de las guías vigentes (NICE NG155, 2020; guía europea multidisciplinar de Cima y colaboradores, 2019; guía de la AAO-HNS, actualizada en octubre de 2026 tras la de 2014) coincide en lo esencial. El resumen comparado está en [guías de acúfenos](../../guias/guias-de-acufenos/).
+El objetivo no es siempre que el sonido desaparezca, sino **reducir su impacto** hasta que deje de importar (habituación). La revisión de las guías vigentes (NICE NG155, 2020; guía europea multidisciplinar de Cima y colaboradores, 2019; guía de la AAO-HNS, actualizada en 2026 tras la de 2014) coincide en lo esencial. El resumen comparado está en [guías de acúfenos](../../guias/guias-de-acufenos/).
 
 | Tratamiento | Para quién | Evidencia |
 |---|---|---|

@@ -11,7 +11,7 @@ rel: enfermedades/disfonia, audiologia/logopedia-que-hace-y-cuando, pruebas/vide
 **In brief**
 
 - **What it is:** Dysphonia caused by **excessive, poorly coordinated tension** in the muscles of the larynx and neck during speech. It may be **primary** (no vocal fold lesion explains it) or **secondary** (the body "squeezes" to compensate for another problem, such as inflammation, paralysis or an ageing voice).
-- **How common it is:** It is one of the commonest diagnoses in voice clinics: depending on the series, **10-40%** of patients seen for dysphonia (Van Houtte and colleagues, *J Voice*, 2011). It mainly affects middle-aged women and professional voice users.
+- **How common it is:** It is one of the commonest diagnoses in voice clinics, although its share varies widely depending on how it is defined (Van Houtte and colleagues, *J Voice*, 2011). It mainly affects middle-aged women and professional voice users.
 - **Symptoms or how it is found:** A **hoarse, strained, pressed or breathy** voice that **gets worse through the day**, with **fatigue**, neck pain or tightness and a lump-in-the-throat feeling. Diagnosis requires **seeing the larynx** and ruling out lesions.
 - **Treatment and follow-up:** **Speech and language therapy** is the main treatment and usually works within a few weeks. Factors that keep it going (vocal overload, reflux, stress) are also addressed. No medicine cures it.
 - **When to get help:** See your GP if hoarseness lasts **more than 3-4 weeks** (sooner if you smoke). Go to A&E if you develop **difficulty breathing or stridor**: these are not features of this condition.
@@ -29,7 +29,7 @@ Two situations are distinguished, and they often overlap:
 
 ## How common it is
 
-- In specialist voice clinics, MTD accounts for **10-40%** of diagnoses, depending on how it is defined and whether secondary forms are included (Van Houtte, Van Lierde and Claeys, *J Voice*, 2011).
+- In specialist voice clinics, MTD is one of the most frequent diagnoses; its exact share varies widely between series depending on how it is defined and whether secondary forms are included (Van Houtte, Van Lierde and Claeys, *J Voice*, 2011).
 - Voice disorders in general affect almost **30%** of adults during their lifetime and **58%** of teachers (Roy and colleagues, 2004 and 2005); MTD is one of the main causes in this group (see [the professional voice](../../audiologia/la-voz-profesional-docentes-cantantes-y-locutores/)).
 - It is more common in **women** (roughly 2-3 for every man in clinical series) and between the ages of **30 and 50**.
 - There are no specific population figures for Spain or the UK; in both countries voice disorders in teachers are a recognised cause of sickness absence.
@@ -98,7 +98,7 @@ These findings are **not exclusive** to MTD (they also appear in people without 
 
 ### Speech and language therapy: the main treatment
 
-[Speech and language therapy](../../audiologia/logopedia-que-hace-y-cuando/) is the cornerstone of treatment for primary MTD and an essential part of treating secondary MTD. The Cochrane review of functional dysphonia (Ruotsalainen and colleagues, 2007) concluded that voice therapy improves outcomes compared with no treatment, although the trials were small and of limited quality; clinical experience and later case series are very favourable. The most widely used techniques are:
+[Speech and language therapy](../../audiologia/logopedia-que-hace-y-cuando/) is the cornerstone of treatment for primary MTD and an essential part of treating secondary MTD. The Cochrane review of functional dysphonia (Ruotsalainen and colleagues, 2007) pooled six randomised trials (about 300 participants, only one of high quality) and found that combined direct and indirect voice therapy improved vocal function compared with no treatment, although the trials were small and of limited quality; clinical experience and later case series are very favourable. The most widely used techniques are:
 
 | Technique | What it involves | Usefulness |
 |---|---|---|
@@ -180,7 +180,7 @@ More information in [dysphonia](../disfonia/), [hoarseness](../../sintomas/ronqu
 3. Morrison MD, Rammage LA. Muscle misuse voice disorders: description and classification. *Acta Otolaryngol*. 1993;113:428-34.
 4. Koufman JA, Blalock PD. Classification and approach to patients with functional voice disorders. *Ann Otol Rhinol Laryngol*. 1982;91:372-7.
 5. Roy N, Bless DM, Heisey D, Ford CN. Manual circumlaryngeal therapy for functional dysphonia: an evaluation of short- and long-term treatment outcomes. *J Voice*. 1997;11:321-31.
-6. Ruotsalainen JH, Sellman J, Lehto L, Jauhiainen M, Verbeek JH. Interventions for treating functional dysphonia in adults. *Cochrane Database Syst Rev*. 2007;(3):CD006373.
+6. Ruotsalainen JH, Sellman J, Lehto L, Jauhiainen M, Verbeek JH. Interventions for treating functional dysphonia in adults. *Cochrane Database Syst Rev*. 2007;(3):CD006373. doi:10.1002/14651858.CD006373.pub2.
 7. Roy N, Merrill RM, Gray SD, Smith EM. Voice disorders in the general population: prevalence, risk factors, and occupational impact. *Laryngoscope*. 2005;115:1988-95.
 8. Roy N, Merrill RM, Thibeault S, et al. Prevalence of voice disorders in teachers and the general population. *J Speech Lang Hear Res*. 2004;47:281-93.
 9. Lechien JR, Vaezi MF, Chan WW, et al. The Dubai definition and diagnostic criteria of laryngopharyngeal reflux: the IFOS consensus. *Laryngoscope*. 2024;134:1614-24.

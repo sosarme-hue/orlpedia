@@ -103,7 +103,7 @@ The **Japan Otological Society** proposed criteria in 2012, revised in 2016, pub
 
 ## Treatment
 
-There is no standard treatment backed by good-quality trials. The available systematic reviews (Luu and colleagues, 2015, with 39 studies and 533 patients; a 2020 review in the *Saudi Medical Journal*, with 59 articles and about 1,279 patients; and a 2015 review in *The Laryngoscope* focused on surgery) agree that the evidence comes almost entirely from **small case series** using different outcome measures. Treatment is therefore **stepwise and individualised**.
+There is no standard treatment backed by good-quality trials. The available systematic reviews (Luu and colleagues, 2015, with 39 studies and 533 patients; a 2020 review in the *Saudi Medical Journal*, with 59 articles and about 1,279 patients; and the 2015 review by Turner and colleagues in *The Laryngoscope*, focused on surgery, with 14 studies and 226 patients) agree that the evidence comes almost entirely from **small case series** using different outcome measures. Treatment is therefore **stepwise and individualised**.
 
 ### 1. Explanation and reassurance
 
@@ -182,8 +182,8 @@ The course is **variable**: in many cases symptoms are **intermittent** and impr
 2. Kobayashi T, et al. Diagnostic criteria for patulous Eustachian tube: a proposal by the Japan Otological Society. *Auris Nasus Larynx*. 2018;45:1-5.
 3. The characteristic of patulous eustachian tube patients diagnosed by the JOS diagnostic criteria. *PLoS One*. 2019;14(12).
 4. Ward BK, Ashry Y, Poe DS. Patulous Eustachian tube dysfunction: patient demographics and comorbidities. *Otol Neurotol*. 2017;38:1362-9.
-5. Luu K, et al. Treatment effectiveness for symptomatic patulous eustachian tube: a systematic review. *Otol Neurotol*. 2015;36:1593-600.
-6. Surgical management of patulous Eustachian tube: a systematic review. *Laryngoscope*. 2015.
+5. Luu K, et al. Treatment effectiveness for symptoms of patulous eustachian tube: a systematic review. *Otol Neurotol*. 2015;36(10):1593-600.
+6. Turner, Hussein, Adams. Surgical management of patulous Eustachian tube: a systematic review. *Laryngoscope*. 2015.
 7. Systematic review of treatments for patulous Eustachian tube (59 articles, 1,279 patients). *Saudi Med J*. 2020;41(6):572.
 8. Blatová, et al. Patulous Eustachian tube: a case series and review of current diagnostic and treatment options. *Otorinolaryngologie a Foniatrie*. 2025.
 9. Tucci DL, McCoul ED, Rosenfeld RM, et al. Clinical consensus statement: balloon dilation of the Eustachian tube. *Otolaryngol Head Neck Surg*. 2019;161:6-17.

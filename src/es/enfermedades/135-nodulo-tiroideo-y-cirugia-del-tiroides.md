@@ -217,7 +217,7 @@ El médico de familia palpa el cuello, pide **TSH** y una **ecografía**, revisa
 
 ## Fuentes
 
-1. Ringel MD, Sosa JA, Baloch Z, et al. 2025 American Thyroid Association management guidelines for adult patients with differentiated thyroid cancer. *Thyroid*. 2025;35. [Resumen de la ATA](https://www.thyroid.org/new-ata-guidelines-adult-patients-differentiated-thyroid-cancer/)
+1. Ringel MD, Sosa JA, Baloch Z, et al. 2025 American Thyroid Association management guidelines for adult patients with differentiated thyroid cancer. *Thyroid*. 2025;35(8):841-985. [Resumen de la ATA](https://www.thyroid.org/new-ata-guidelines-adult-patients-differentiated-thyroid-cancer/)
 2. Durante C, Hegedüs L, Czarniecka A, et al. 2023 European Thyroid Association clinical practice guidelines for thyroid nodule management. *European Thyroid Journal*. 2023;12(5):e230067.
 3. Ali SZ, Baloch ZW, Cochand-Priollet B, Schmitt FC, Vielh P, VanderLaan PA. The 2023 Bethesda System for Reporting Thyroid Cytopathology. *Thyroid*. 2023;33(9):1039-1044.
 4. Haugen BR, Alexander EK, Bible KC, et al. 2015 American Thyroid Association management guidelines for adult patients with thyroid nodules and differentiated thyroid cancer. *Thyroid*. 2016;26(1):1-133.

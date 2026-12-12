@@ -18,7 +18,7 @@ rel: enfermedades/otitis-externa, pruebas/tc-y-rm-del-hueso-temporal, farmacos/a
 
 ## What it is
 
-**Malignant otitis externa**, now preferably called **necrotising otitis externa (NOE)**, is **osteomyelitis of the skull base** that starts in the external ear canal. James Chandler described it in 1968 in *The Laryngoscope* as "malignant external otitis" in older people with diabetes, because at the time it killed about half of those affected. The name has caused confusion: **it is not a tumour**, although some canal tumours can mimic it.
+**Malignant otitis externa**, now preferably called **necrotising otitis externa (NOE)**, is **osteomyelitis of the skull base** that starts in the external ear canal. James Chandler described it in 1968 in *The Laryngoscope* as "malignant external otitis" in older people with diabetes, because about half of the 13 patients in his series died. The name has caused confusion: **it is not a tumour**, although some canal tumours can mimic it.
 
 To understand how it spreads, recall the [anatomy of the ear](../../oido-nariz-y-garganta/anatomia-del-oido/). The floor of the cartilaginous ear canal has small clefts (**fissures of Santorini**) and, at the junction with the bony canal, a weak point through which infection passes into the soft tissues beneath the temporal bone. From there it advances along the planes of the skull base:
 
@@ -33,7 +33,7 @@ The infection progresses because an aggressive organism (*Pseudomonas aeruginosa
 
 - It is a **rare** disease. There are no reliable incidence figures for Spain or Europe, and most data come from hospital case series.
 - In **England**, an analysis of Hospital Episode Statistics (Chawdhary and colleagues, *Journal of Laryngology and Otology*, 2015) showed a **steady increase in cases** during the first decade and a half of the twenty-first century, attributed to population ageing, the rising prevalence of diabetes and probably better recognition.
-- In classic series, **more than 90% of patients had diabetes**; today there are more cases in **immunosuppressed people without diabetes** (chemotherapy, transplantation, advanced HIV, biologics or long-term steroids) and in people with **kidney failure**.
+- In classic series, **the great majority of patients had diabetes**; today there are more cases in **immunosuppressed people without diabetes** (chemotherapy, transplantation, advanced HIV, biologics or long-term steroids) and in people with **kidney failure**.
 - It predominates in **men over 60-65**. In children it is exceptional and linked to severe immunosuppression.
 
 ## Causes and risk factors
@@ -95,7 +95,7 @@ See [CT and MRI of the temporal bone](../../pruebas/tc-y-rm-del-hueso-temporal/)
 
 ### Criteria and definitions
 
-For decades the **Cohen and Friedman (1987)** criteria were used, combining obligatory signs (pain, oedema, discharge, granulation, positive bone scan or failure of local treatment for more than a week) and occasional ones (diabetes, cranial nerve involvement, older age, debilitating illness). The lack of a common definition has made studies hard to compare. In 2023 a UK multidisciplinary collaborative published in *BMJ Open* **consensus definitions** reached by Delphi method with 74 ENT, infection and radiology specialists, designed to help **diagnose and exclude** the disease in practice; and in 2024 the **COSNOE** study (*Journal of Laryngology and Otology*) proposed diagnostic criteria and a core outcome set for research. Both stress that the evidence is still of low quality.
+For decades the **Cohen and Friedman (1987)** criteria were used, combining obligatory signs (pain, oedema, discharge, granulation, positive bone scan or failure of local treatment for more than a week) and occasional ones (diabetes, cranial nerve involvement, older age, debilitating illness). The lack of a common definition has made studies hard to compare. In 2023 a UK multidisciplinary collaborative published in *BMJ Open* **consensus definitions** reached by Delphi method with 74 ENT, infection and radiology specialists, designed to help **diagnose and exclude** the disease in practice; and in 2024 the **COSNOE** study (*Journal of Laryngology and Otology*) proposed consensus diagnostic criteria (12 items in 6 themes) and a core outcome set of 36 items for research. Both stress that the evidence is still of low quality.
 
 ### Differential diagnosis
 
@@ -190,10 +190,10 @@ With early diagnosis and antipseudomonal antibiotics, mortality has fallen sharp
 
 ## Sources
 
-1. Chandler JR. Malignant external otitis. *Laryngoscope*. 1968;78:1257-94.
+1. Chandler JR. Malignant external otitis. *Laryngoscope*. 1968;78(8):1257-94. doi:10.1288/00005537-196808000-00002.
 2. Cohen D, Friedman P. The diagnostic criteria of malignant external otitis. *J Laryngol Otol*. 1987;101:216-21.
 3. Hodgson SH, Khan MM, Patrick-Smith M, et al.; UK NOE Collaborative. UK consensus definitions for necrotising otitis externa: a Delphi study. *BMJ Open*. 2023;13(2):e061349. doi:10.1136/bmjopen-2022-061349.
-4. Diagnostic criteria and core outcome set development for necrotising otitis externa: the COSNOE Delphi consensus study. *J Laryngol Otol*. 2024;138:913-20.
+4. Lodhi S, Dodgson K, Dykes M, et al.; Stapleton E. Diagnostic criteria and core outcome set development for necrotising otitis externa: the COSNOE Delphi consensus study. *J Laryngol Otol*. 2024. doi:10.1017/S0022215124000513.
 5. Chawdhary G, Liow N, Democratis J, Whiteside O. Necrotising (malignant) otitis externa in the UK: a growing problem. Review of five cases and analysis of national Hospital Episode Statistics trends. *J Laryngol Otol*. 2015;129:600-3.
 6. Phillips JS, Jones SEM. Hyperbaric oxygen as an adjuvant treatment for malignant otitis externa. *Cochrane Database Syst Rev*. 2013;(5):CD004617.
 7. Rosenfeld RM, Schwartz SR, Cannon CR, et al. Clinical practice guideline: acute otitis externa. *Otolaryngol Head Neck Surg*. 2014;150(1 Suppl):S1-S24.

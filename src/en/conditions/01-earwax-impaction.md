@@ -103,7 +103,7 @@ They may be **water-based** (water, saline, sodium bicarbonate, diluted hydrogen
 | Active otitis externa or otitis media, discharge in the past year | Previous radiotherapy to the ear |
 | Vegetable foreign body (swells with water) | Person unable to cooperate or with pre-existing vertigo |
 
-Complications are uncommon but real: **pain, dizziness or vertigo, otitis externa, eardrum perforation, canal trauma and tinnitus**. A classic UK survey (Sharp and colleagues, *BMJ*, 1990) estimated about **one significant complication per thousand irrigations**. If severe pain or dizziness occurs, **stop**.
+Complications are uncommon but real: **pain, dizziness or vertigo, otitis externa, eardrum perforation, canal trauma and tinnitus**. A classic UK survey (Sharp and colleagues, *BMJ*, 1990) of 289 general practitioners estimated about **one complication requiring specialist referral per thousand ears syringed**. If severe pain or dizziness occurs, **stop**.
 
 ### 3. Microsuction and instrument removal
 
@@ -170,7 +170,7 @@ The outlook is **excellent**: removing the plug restores previous hearing in the
 
 ## Sources
 
-1. Schwartz SR, Magit AE, Rosenfeld RM, et al. Clinical practice guideline (update): earwax (cerumen impaction). *Otolaryngol Head Neck Surg*. 2017;156(1 Suppl):S1-S29.
+1. Schwartz SR, Magit AE, Rosenfeld RM, et al. Clinical practice guideline (update): earwax (cerumen impaction). *Otolaryngol Head Neck Surg*. 2017;156(1 Suppl):S1-S29. doi:10.1177/0194599816671491.
 2. National Institute for Health and Care Excellence. [Hearing loss in adults: assessment and management (NG98)](https://www.nice.org.uk/guidance/ng98). 2018.
 3. Munro KJ, Giles TC, Smith-Howell C, Nazareth I. Ear wax management in primary care: what the busy GP needs to know. *Br J Gen Pract*. 2023;73(727):90-2. doi:10.3399/bjgp23X732009.
 4. Aaron K, Cooper TE, Warner L, Burton MJ. Ear drops for the removal of ear wax. *Cochrane Database Syst Rev*. 2018;7:CD012171.

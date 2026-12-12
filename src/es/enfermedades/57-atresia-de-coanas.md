@@ -198,7 +198,7 @@ No se puede prevenir en la gran mayoría de los casos. Lo que sí está al alcan
 ## Fuentes
 
 1. Moreddu E, Rizzi M, Adil E, et al. International Pediatric Otolaryngology Group (IPOG) consensus recommendations: diagnosis, pre-operative, operative and post-operative pediatric choanal atresia care. *Int J Pediatr Otorhinolaryngol*. 2019;123:151-5. doi:10.1016/j.ijporl.2019.05.010.
-2. Management of choanal atresia: national recommendations with a comprehensive literature review. 2023. [PMC9856561](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9856561/).
+2. Urbančič J, Vozel D, Battelino S, et al. Management of choanal atresia: national recommendations with a comprehensive literature review. *Children (Basel)*. 2023;10(1):91. doi:10.3390/children10010091. [PMC9856561](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9856561/).
 3. Brown OE, Pownell P, Manning SC. Choanal atresia: a new anatomic classification and clinical management applications. *Laryngoscope*. 1996;106:97-101.
 4. Ramsden JD, Campisi P, Forte V. Choanal atresia and choanal stenosis. *Otolaryngol Clin North Am*. 2009;42:339-52.
 5. Hengerer AS, Brickman TM, Jeyakumar A. Choanal atresia: embryologic analysis and evolution of treatment, a 30-year experience. *Laryngoscope*. 2008;118:862-6.

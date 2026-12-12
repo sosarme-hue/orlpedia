@@ -11,7 +11,7 @@ rel: enfermedades/otitis-externa, farmacos/gotas-oticas, pruebas/otoscopia-y-oto
 **In brief**
 
 - **What it is:** A superficial fungal infection of the skin of the external ear canal, mainly caused by *Aspergillus* (especially *A. niger*) and *Candida*. It is a form of otitis externa.
-- **How common it is:** According to published reviews, fungi cause between 10% and 30% of cases of otitis externa, with more cases in warm, humid climates and in summer.
+- **How common it is:** According to a 2023 review, its prevalence ranges from 9% to 30% depending on the series, with more cases in warm, humid climates and in summer.
 - **Symptoms or how it is found:** Intense itching, a blocked ear, discomfort or moderate pain, discharge and sometimes hearing loss or tinnitus. Otoscopy shows cotton-wool-like white or grey debris, sometimes with black dots.
 - **Treatment and follow-up:** Thorough cleaning of the canal by a clinician (often microsuction) and topical antifungals for one to three weeks; stop unnecessary antibiotic drops and keep the ear dry. Recurrence is common.
 - **When to get help:** See a clinician if itching and blockage persist after an ear infection treated with antibiotic drops; seek prompt help if you have diabetes or a weakened immune system and develop severe pain, or if you notice facial weakness, fever or sudden hearing loss.
@@ -29,7 +29,7 @@ The two main groups are:
 
 ## How common it is
 
-- Literature reviews (Vennewald and Klemm, 2010; Bojanović and colleagues, 2023) put the proportion of otitis externa caused by fungi at **between 10% and 30%**, with large differences depending on climate and setting: it is commoner in **tropical and subtropical regions**, in **summer** and in people who **swim** or work in humid environments.
+- The literature review by Bojanović and colleagues (*Journal of Fungi*, 2023) puts the prevalence of otomycosis at **between 9% and 30%** depending on the series, with large differences depending on climate and setting: it is commoner in **tropical and subtropical regions**, in **summer** and in people who **swim** or work in humid environments.
 - It has been seen more often since **quinolone drops** became widespread; they are very effective against bacteria but have no activity against fungi.
 - There are no reliable population figures for **Spain** or the **UK**; in practice, it is a common cause of otitis externa "that won't clear up" in general practice and ENT clinics.
 
@@ -116,7 +116,7 @@ The availability of antifungals specifically licensed for the ear varies between
 
 ### 4. Otomycosis with eardrum perforation
 
-When there is an [eardrum perforation](../perforacion-timpanica/) (pre-existing or caused by the infection itself, described mainly with *Aspergillus*) or a ventilation tube, antifungals with a **low risk of ototoxicity** should be chosen (clotrimazole is the most widely used) and irritant antiseptics and alcohol avoided. The review by Koltsidopoulos and Skoulakis (2020) notes that many small perforations close on their own once the infection clears; those that persist may need [myringoplasty](../../tratamientos/miringoplastia-y-timpanoplastia/) once the ear has been dry for some time.
+When there is an [eardrum perforation](../perforacion-timpanica/) (pre-existing or caused by the infection itself, described mainly with *Aspergillus*) or a ventilation tube, antifungals with a **low risk of ototoxicity** should be chosen (clotrimazole is the most widely used) and irritant antiseptics and alcohol avoided. The review by Koltsidopoulos and Skoulakis (2020) found that, in the three studies that looked at it, the perforation persisted after the infection cleared in 5.5-27% of cases, so most close on their own; those that persist may need [myringoplasty](../../tratamientos/miringoplastia-y-timpanoplastia/) once the ear has been dry for some time.
 
 ### 5. Oral antifungals
 
@@ -169,7 +169,7 @@ Most cases **clear up** with cleaning and topical antifungals within one to thre
 ## Sources
 
 1. Lee A, Tysome JR, Saeed SR. Topical azole treatments for otomycosis. *Cochrane Database Syst Rev*. 2021;5:CD009289.
-2. Bojanović M, et al. Etiology, predisposing factors, clinical features and diagnostic procedure of otomycosis: a literature review. *J Fungi (Basel)*. 2023;9(6):662.
+2. Bojanović M, et al. Etiology, predisposing factors, clinical features and diagnostic procedure of otomycosis: a literature review. *J Fungi (Basel)*. 2023;9(6):662. doi:10.3390/jof9060662.
 3. Vennewald I, Klemm E. Otomycosis: diagnosis and treatment. *Clin Dermatol*. 2010;28(2):202-11.
 4. Koltsidopoulos P, Skoulakis C. Otomycosis with tympanic membrane perforation: a review of the literature. *Ear Nose Throat J*. 2020.
 5. Rosenfeld RM, Schwartz SR, Cannon CR, et al. Clinical practice guideline: acute otitis externa. *Otolaryngol Head Neck Surg*. 2014;150(1 Suppl):S1-S24.

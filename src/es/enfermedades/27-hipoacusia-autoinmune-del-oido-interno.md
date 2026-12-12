@@ -108,11 +108,11 @@ Se usan cuando la enfermedad depende de los corticoides o recae, casi siempre en
 |---|---|---|
 | **Metotrexato** | Ensayo aleatorizado de Harris (*JAMA*, 2003): no fue mejor que placebo para mantener la audición ganada con prednisona | Se sigue usando en la práctica; en la serie de la Clínica Mayo (2025), 11 de 17 pacientes refirieron mejoría |
 | **Azatioprina, ciclofosfamida, micofenolato** | Series de casos | Ciclofosfamida reservada a formas graves o vasculitis |
-| **Etanercept** (anti-TNF) | Ensayo aleatorizado pequeño sin beneficio frente a placebo | No recomendado de rutina |
+| **Etanercept** (anti-TNF) | Ensayo piloto aleatorizado de Cohen (*Otol Neurotol*, 2005; 20 pacientes): sin beneficio frente a placebo | No recomendado de rutina |
 | **Anakinra** (bloqueo de la IL-1) | Ensayo fase I/II (Vambutas, *J Clin Invest*, 2014): 7 de 10 pacientes resistentes a corticoides mejoraron | Prometedor, pendiente de ensayos mayores |
 | **Rituximab, infliximab, tocilizumab** | Casos y series pequeñas | Sobre todo en formas secundarias |
 
-Una revisión sistemática (Haberman y colaboradores, 2020) concluyó que los corticoides sistémicos son la primera línea y que la evidencia para los demás fármacos procede de cohortes pequeñas con resultados variables.
+Una revisión sistemática (*Laryngoscope Investigative Otolaryngology*, 2020) concluyó que los corticoides sistémicos son la primera línea y que la evidencia para los demás fármacos procede de cohortes pequeñas con resultados variables.
 
 ### Tratamiento de la enfermedad de base
 
@@ -171,12 +171,13 @@ La EAOI suele tener un curso **crónico con recaídas**. Con tratamiento precoz,
 2. Harris JP, et al. Treatment of corticosteroid-responsive autoimmune inner ear disease with methotrexate: a randomized controlled trial. *JAMA*. 2003;290:1875-83.
 3. Vambutas A, et al. Interleukin-1β as a therapeutic target in autoimmune inner ear disease. *J Clin Invest*. 2014;124:4115-22.
 4. Ruckenstein MJ. Autoimmune inner ear disease. *Curr Opin Otolaryngol Head Neck Surg*. 2004;12:426-30.
-5. Haberman RS, et al. Autoimmune inner ear disease: a systematic review of management. 2020.
-6. Autoimmune inner ear disease from a rheumatologic perspective (serie de la Clínica Mayo). *Diagnostics (Basel)*. 2025;15(13):1577.
+5. Autoimmune inner ear disease: a systematic review of management (Haberman RS, autor sénior). *Laryngoscope Investig Otolaryngol*. 2020.
+6. Diaz-Menindez M, Chindris AM, Mead-Harvey C, Li Y, Butendieck RR, Chirila RM, Britt KL, Berianu F. Autoimmune inner ear disease from a rheumatologic perspective (serie de la Clínica Mayo). *Diagnostics (Basel)*. 2025;15(13):1577. doi:10.3390/diagnostics15131577.
 7. Chandrasekhar SS, et al. Clinical practice guideline: sudden hearing loss (update). *Otolaryngol Head Neck Surg*. 2019;161(1 Suppl):S1-S45.
 8. Plaza G, et al. Actualización del consenso sobre el diagnóstico y tratamiento de la sordera súbita idiopática. *Acta Otorrinolaringol Esp*. 2019;70:290-300.
-9. Frejo L, Lopez-Escamez JA. Cytokines and inflammation in Meniere disease. *Clin Exp Otorhinolaryngol*. 2022;15.
+9. Frejo L, Lopez-Escamez JA. Cytokines and inflammation in Meniere disease. *Clin Exp Otorhinolaryngol*. 2022;15(1):49-59. doi:10.21053/ceo.2021.00920.
 10. National Institute for Health and Care Excellence. [Hearing loss in adults: assessment and management (NG98)](https://www.nice.org.uk/guidance/ng98). 2018.
 11. National Institute on Deafness and Other Communication Disorders (NIDCD). [Autoimmune inner ear disease](https://www.nidcd.nih.gov/health/autoimmune-inner-ear-disease).
+12. Cohen S, Shoup A, Weisman MH, Harris J. Etanercept treatment for autoimmune inner ear disease: results of a pilot placebo-controlled study. *Otol Neurotol*. 2005;26(5):903-7.
 
 *Fuentes revisadas en diciembre de 2026.*

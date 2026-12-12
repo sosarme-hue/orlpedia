@@ -31,7 +31,7 @@ El [dolor de garganta](../../sintomas/dolor-de-garganta/) es uno de los motivos 
 | Guideline for the management of acute sore throat | ESCMID (Europa) | 2012 | Niños y adultos |
 | Clinical practice guideline: tonsillectomy in children (update) | AAO-HNS (Estados Unidos) | 2019 | Niños de 1 a 18 años |
 | Indicaciones de amigdalectomía y adenoidectomía | SEORL y AEP | 2006 | Niños y adultos |
-| Management of sore throat and indications for tonsillectomy (SIGN 117) | SIGN (Escocia) | 2010 | Niños y adultos; sus criterios siguen usándose en el NHS |
+| Management of sore throat and indications for tonsillectomy (SIGN 117) | SIGN (Escocia) | 2010 | Niños y adultos; la propia SIGN la considera desfasada (más de 10 años), aunque sus criterios aún se citan |
 
 Todas comparten tres ideas: **la mayoría de los dolores de garganta son víricos y se curan solos en una semana**, el antibiótico aporta un **beneficio modesto** incluso cuando hay estreptococo, y la **amigdalectomía** solo compensa en pacientes muy seleccionados.
 

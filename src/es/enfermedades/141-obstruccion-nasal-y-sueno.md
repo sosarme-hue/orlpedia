@@ -111,7 +111,7 @@ El objetivo es **recuperar la respiración nasal** tratando la causa y, si hay a
 | [Corticoides intranasales](../../farmacos/corticoides-intranasales/) | Primera línea en rinitis persistente y pólipos | Mejoran la calidad subjetiva del sueño en la rinitis alérgica; en la apnea con rinitis reducen el IAH de forma modesta (Kiely, *Thorax*, 2004) | Técnica correcta; efecto en días; sequedad o pequeños sangrados |
 | Antihistamínicos orales o nasales | Útiles para estornudos y picor; menos para la congestión | Los de primera generación sedan, pero empeoran la calidad del sueño y el rendimiento del día siguiente | Preferir los de segunda generación |
 | Antileucotrienos | Modestos en rinitis | Opción en apnea infantil leve, con corticoide nasal | Alerta de efectos neuropsiquiátricos con montelukast |
-| [Descongestionantes nasales](../../farmacos/descongestionantes-nasales/) | Alivio inmediato | En la apnea establecida no reducen de forma relevante el IAH (Clarenbach, *Chest*, 2008) | **No más de 5-7 días**: riesgo de efecto rebote |
+| [Descongestionantes nasales](../../farmacos/descongestionantes-nasales/) | Alivio inmediato | En la apnea establecida no reducen de forma relevante el IAH (Clarenbach, *J Sleep Res*, 2008) | **No más de 5-7 días**: riesgo de efecto rebote |
 | Biológicos | Pólipos nasales graves no controlados | Mejoran obstrucción y olfato; datos de sueño limitados | Indicación hospitalaria |
 
 La inmunoterapia con alérgenos puede plantearse en la rinitis alérgica bien caracterizada que no se controla con fármacos.
@@ -122,7 +122,7 @@ Se valora cuando hay una **causa estructural** que no mejora con el tratamiento 
 
 | Técnica | Indicación | Qué cabe esperar |
 |---|---|---|
-| [Septoplastia](../../tratamientos/septoplastia/) | Desviación del tabique que obstruye | Mejoría de la respiración y de la calidad de vida en pacientes bien seleccionados; el ensayo británico NAIROS (2024) mostró más mejoría con cirugía que con tratamiento médico a los 6 meses |
+| [Septoplastia](../../tratamientos/septoplastia/) | Desviación del tabique que obstruye | Mejoría de la respiración y de la calidad de vida en pacientes bien seleccionados; el ensayo británico NAIROS (*BMJ*, 2023; 378 adultos) mostró a los 6 meses unos 20 puntos más de mejoría en la escala SNOT-22 con cirugía que con aerosol de corticoide y lavados; la diferencia se reducía a los 12 meses |
 | Cirugía de cornetes | Hipertrofia de cornetes inferiores que no responde a corticoides | Reducción con radiofrecuencia o microdesbridador, conservando la mucosa |
 | Cirugía de la válvula (injertos, rinoplastia funcional) | Colapso de la válvula interna o externa | Mejoría cuando el colapso es la causa principal |
 | Cirugía endoscópica nasosinusal | Rinosinusitis crónica o pólipos que no responden | Mejora la obstrucción y el olfato |
@@ -187,18 +187,18 @@ La obstrucción inflamatoria mejora en semanas con tratamiento, pero puede reapa
 2. American Academy of Sleep Medicine. *International Classification of Sleep Disorders, third edition, text revision (ICSD-3-TR)*. Darien: AASM; 2023.
 3. Mediano O, et al. Documento internacional de consenso sobre apnea obstructiva del sueño. *Arch Bronconeumol*. 2022;58:52-68.
 4. Wise SK, et al. International consensus statement on allergy and rhinology: allergic rhinitis – 2023. *Int Forum Allergy Rhinol*. 2023;13:293-859.
-5. Allergic Rhinitis and its Impact on Asthma (ARIA). Guías ARIA de tratamiento farmacológico de la rinitis alérgica (edición vigente).
+5. Sousa-Pinto B, Vieira RJ, Bousquet J, et al. Guías ARIA-EAACI, revisión 2024-2025: parte I (tratamientos intranasales) y parte II (tratamientos orales y oculares). *Allergy*. 2026.
 6. Fokkens WJ, et al. European Position Paper on Rhinosinusitis and Nasal Polyps 2020 (EPOS 2020). *Rhinology*. 2020;58(Suppl S29):1-464.
 7. Malhotra A, et al. Tirzepatide for the treatment of obstructive sleep apnea and obesity (SURMOUNT-OSA). *N Engl J Med*. 2024;391:1193-205.
 8. Kent D, et al. Referral of adults with obstructive sleep apnea for surgical consultation: an American Academy of Sleep Medicine clinical practice guideline. *J Clin Sleep Med*. 2021;17:2499-505.
 9. Camacho M, et al. The effect of nasal surgery on continuous positive airway pressure device use and therapeutic treatment pressures: a systematic review and meta-analysis. *Sleep*. 2015;38:279-86.
 10. Ishii L, et al. Does nasal surgery improve OSA in patients with nasal obstruction and OSA? A meta-analysis. *Otolaryngol Head Neck Surg*. 2015;153:326-33.
-11. Carrie S, et al. Septoplasty versus non-surgical management for nasal airway obstruction in adults (ensayo NAIROS). 2024.
+11. Carrie S, O'Hara J, Fouweather T, et al. Clinical effectiveness of septoplasty versus medical management for nasal airways obstruction: multicentre, open label, randomised controlled trial (NAIROS). *BMJ*. 2023;383:e075445.
 12. Young T, Finn L, Kim H. Nasal obstruction as a risk factor for sleep-disordered breathing. *J Allergy Clin Immunol*. 1997;99:S757-62.
 13. Léger D, et al. Allergic rhinitis and its consequences on quality of sleep: an unexplored area. *Arch Intern Med*. 2006;166:1744-8.
 14. Fitzpatrick MF, et al. Effect of nasal or oral breathing route on upper airway resistance during sleep. *Eur Respir J*. 2003;22:827-32.
 15. Kiely JL, Nolan P, McNicholas WT. Intranasal corticosteroid therapy for obstructive sleep apnoea in patients with co-existing rhinitis. *Thorax*. 2004;59:50-5.
-16. Clarenbach CF, et al. Effect of a nasal decongestant on obstructive sleep apnea: a randomized controlled trial. *Chest*. 2008;134:1069-75.
+16. Clarenbach CF, Kohler M, Senn O, Thurnheer R, Bloch KE. Does nasal decongestion improve obstructive sleep apnea? *J Sleep Res*. 2008;17:444-9.
 17. Stewart MG, et al. Development and validation of the Nasal Obstruction Symptom Evaluation (NOSE) scale. *Otolaryngol Head Neck Surg*. 2004;130:157-63.
 18. Durán J, et al. Obstructive sleep apnea-hypopnea and related clinical features in a population-based sample of subjects aged 30 to 70 yr. *Am J Respir Crit Care Med*. 2001;163:685-9.
 19. Marcus CL, et al. Diagnosis and management of childhood obstructive sleep apnea syndrome. *Pediatrics*. 2012;130:576-84.

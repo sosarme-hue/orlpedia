@@ -100,7 +100,7 @@ El tratamiento se basa en **dos fármacos** con eficacia demostrada (corticoides
 
 ### Corticoides: para todos, también en el crup leve
 
-Una **dosis única de corticoide**, habitualmente **dexametasona por vía oral**, está indicada en **todos los grados de gravedad**, también en el crup leve (ver [corticoides sistémicos en ORL](../../farmacos/corticoides-sistemicos-en-orl/)). La revisión Cochrane actualizada en **2023** (Gates y colaboradores), con más de 40 ensayos, concluye que los corticoides **reducen la gravedad de los síntomas** desde las 2 horas, **disminuyen las reconsultas y los ingresos** y **acortan la estancia** en urgencias y en el hospital. En el crup leve, un ensayo canadiense con más de 700 niños mostró que una sola dosis oral de dexametasona reducía a la mitad aproximadamente las nuevas consultas (Bjornson y colaboradores, *N Engl J Med*, 2004).
+Una **dosis única de corticoide**, habitualmente **dexametasona por vía oral**, está indicada en **todos los grados de gravedad**, también en el crup leve (ver [corticoides sistémicos en ORL](../../farmacos/corticoides-sistemicos-en-orl/)). La revisión Cochrane actualizada en **2023** (Aregbesola y colaboradores), con 45 ensayos y 5888 niños, concluye que los corticoides **reducen la gravedad de los síntomas** a las 2, 6 y 12 horas frente a placebo, con una certeza baja porque casi todos los ensayos tienen riesgo de sesgo alto o incierto; la versión anterior (Gates y colaboradores, 2018) mostró además que **disminuyen las reconsultas** y **acortan la estancia** en el hospital. En el crup leve, un ensayo canadiense con más de 700 niños mostró que una sola dosis oral de dexametasona reducía a la mitad aproximadamente las nuevas consultas (Bjornson y colaboradores, *N Engl J Med*, 2004).
 
 - La **vía oral** es tan eficaz como la intramuscular y es la preferida; si el niño vomita o no puede tragar se usan otras vías (intramuscular o budesonida nebulizada).
 - Varios ensayos han mostrado que **dosis bajas** de dexametasona son tan eficaces como las altas, y que la **prednisolona** es una alternativa razonable (Parker y Cooper, *Pediatrics*, 2019). La dosis la decide el profesional según el peso del niño.
@@ -183,7 +183,7 @@ El crup es casi siempre **benigno y autolimitado**: la mayoría mejora en **48-7
 
 ## Fuentes
 
-1. Gates A, Johnson DW, Klassen TP. Glucocorticoids for croup in children. *Cochrane Database Syst Rev*. 2023;1:CD001955.
+1. Aregbesola A, Tam CM, Kothari A, Le ML, Ragheb M, Klassen TP. Glucocorticoids for croup in children. *Cochrane Database Syst Rev*. 2023;1:CD001955. doi:10.1002/14651858.CD001955.pub5.
 2. Bjornson CL, Klassen TP, Williamson J, et al. A randomized trial of a single dose of oral dexamethasone for mild croup. *N Engl J Med*. 2004;351:1306-13.
 3. Parker CM, Cooper MN. Prednisolone versus dexamethasone for croup: a randomized controlled trial. *Pediatrics*. 2019;144:e20183772.
 4. Westley CR, Cotton EK, Brooks JG. Nebulized racemic epinephrine by IPPB for the treatment of croup: a double-blind study. *Am J Dis Child*. 1978;132:484-7.
@@ -191,10 +191,11 @@ El crup es casi siempre **benigno y autolimitado**: la mayoría mejora en **48-7
 6. Scolnik D, Coates AL, Stephens D, et al. Controlled delivery of high vs low humidity vs mist therapy for croup in emergency departments: a randomized controlled trial. *JAMA*. 2006;295:1274-80.
 7. Moore M, Little P. Humidified air inhalation for treating croup. *Cochrane Database Syst Rev* (CD002870).
 8. Moraa I, Sturman N, McGuire TM, van Driel ML. Heliox for croup in children. *Cochrane Database Syst Rev*. 2021;8:CD006822.
-9. Brewster RCL, Parsons C, Laird-Gion J, et al. COVID-19-associated croup in children. *Pediatrics*. 2022;149:e2022056492.
+9. Brewster RCL, Parsons C, Laird-Gion J, et al. COVID-19-associated croup in children. *Pediatrics*. 2022;149(6):e2022056492.
 10. Bjornson CL, Johnson DW. Croup in children. *CMAJ*. 2013;185:1317-23.
 11. Sociedad Española de Urgencias de Pediatría (SEUP). Protocolos diagnósticos y terapéuticos en urgencias de pediatría: laringitis aguda (crup). [seup.org](https://seup.org/).
 12. NICE Clinical Knowledge Summaries. [Croup](https://cks.nice.org.uk/topics/croup/).
 13. Royal Children's Hospital Melbourne. Clinical Practice Guidelines: Croup (laryngotracheobronchitis). [rch.org.au](https://www.rch.org.au/clinicalguide/).
+14. Gates A, Gates M, Vandermeer B, et al. Glucocorticoids for croup in children. *Cochrane Database Syst Rev*. 2018;8:CD001955. doi:10.1002/14651858.CD001955.pub4.
 
 *Fuentes revisadas en diciembre de 2026.*

@@ -11,7 +11,7 @@ rel: urgencias/complicaciones-orbitarias-e-intracraneales-de-la-sinusitis, enfer
 **In brief**
 
 - **What it is:** Spread of a paranasal sinus infection beyond the sinuses: into the **orbit** (the most common, especially in children), the **bone** of the skull or **inside the skull** (meningitis, abscesses, venous sinus thrombosis). Chronic local complications, such as a mucocele, are also included.
-- **How common it is:** They are **rare**: the vast majority of acute rhinosinusitis episodes are viral and resolve on their own. A Dutch population study (Hansen and colleagues, 2012), cited in EPOS 2020, estimated the incidence of serious complications at **a few cases per million people per year**, mostly orbital and mostly in children.
+- **How common it is:** They are **rare**: the vast majority of acute rhinosinusitis episodes are viral and resolve on their own. A Dutch population study (Hansen and colleagues, 2012), cited in EPOS 2020, found 47 patients admitted nationwide in one year (2004), **a few cases per million people**, and estimated that in otherwise healthy people a serious complication occurs in about **1 in 12,000 episodes in children and 1 in 32,000 in adults**, mostly orbital.
 - **Symptoms or how it is found:** Swollen, red eyelid, a bulging eye, pain on moving the eye, double or blurred vision; or high fever with severe headache, vomiting, neck stiffness, drowsiness, seizures or a soft swelling of the forehead. It is confirmed with contrast-enhanced CT and, if intracranial spread is suspected, MRI.
 - **Treatment and follow-up:** Hospital admission, intravenous antibiotics and, depending on the case, endoscopic or external surgical drainage, with ENT, ophthalmology, paediatrics and neurosurgery. Most people recover without lasting damage if treated promptly.
 - **When to get help:** Go to **A&E immediately** (or call **112 in Europe, 999 in the UK, or your local emergency number**) if there is swelling around the eye with sinusitis, double vision or loss of vision, severe headache with neck stiffness, confusion or drowsiness.
@@ -36,9 +36,9 @@ Complications fall into three groups:
 ## How common it is
 
 - Complications are **exceptional** relative to the huge number of colds and sinus infections. EPOS 2020 points out that an adult has several colds a year on average and only a small fraction develop bacterial rhinosinusitis; of these, only a tiny proportion become complicated.
-- The population study by Hansen and colleagues in the Netherlands (*Family Practice*, 2012) estimated the incidence of complications of acute rhinosinusitis at **a few cases per million people per year**, more often in **children** and mostly **orbital**.
+- The population study by Hansen and colleagues in the Netherlands (*Family Practice*, 2012) collected every hospital admission for complications of acute rhinosinusitis in 2004: 47 patients with 48 complications (**32 orbital and 16 intracranial**), that is, **a few cases per million people per year**, with a higher risk in **children** (1 in 12,000 episodes versus 1 in 32,000 in adults). The authors concluded that antibiotics in primary care did not appear to prevent these complications.
 - **Orbital** complications predominate in childhood (periorbital cellulitis of ethmoidal origin is the typical form in young children); **intracranial** complications are more typical of **adolescents and young men**, whose frontal sinus is still developing and richly vascularised.
-- In 2022 the US CDC investigated a rise in **brain abscesses and empyemas in children**, largely of sinus or ear origin and caused by streptococci (Accorsi and colleagues, *MMWR*, 2022), coinciding with the rebound of respiratory infections after the pandemic; later data suggest a return to previous levels, but the episode was a reminder that these complications still occur.
+- In 2022 the US CDC investigated a possible rise in streptococcal **brain abscesses and empyemas in children**, often of sinus origin (Accorsi and colleagues, *MMWR*, 2022): after falling at the start of the pandemic, cases rose in summer 2021, peaked in March 2022, within historical seasonal variation, and then returned to baseline. The episode was a reminder that these complications still occur.
 - There are no national registries in Spain or the UK; published series are hospital-based.
 
 ## Causes and risk factors
@@ -190,13 +190,13 @@ After discharge, vision, radiological progress where appropriate and the cause o
 ## Sources
 
 1. Fokkens WJ, Lund VJ, Hopkins C, et al. European Position Paper on Rhinosinusitis and Nasal Polyps 2020 (EPOS 2020). *Rhinology*. 2020;58(Suppl S29):1-464. [EPOS](https://www.rhinologyjournal.com/).
-2. Payne SC, et al. Clinical Practice Guideline: Adult Sinusitis Update. *Otolaryngol Head Neck Surg*. 2025 ([AAO-HNS](https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/)).
+2. Payne SC, McKenna M, Buckley J, et al. Clinical practice guideline: adult sinusitis update. *Otolaryngol Head Neck Surg*. 2025;173(5 Suppl):S1-S56. doi:10.1002/ohn.1344 ([AAO-HNS](https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/)).
 3. National Institute for Health and Care Excellence. [Sinusitis (acute): antimicrobial prescribing (NG79)](https://www.nice.org.uk/guidance/ng79). 2017.
 4. Chandler JR, Langenbrunner DJ, Stevens ER. The pathogenesis of orbital complications in acute sinusitis. *Laryngoscope*. 1970;80:1414-28.
 5. Hansen FS, Hoffmans R, Georgalas C, Fokkens WJ. Complications of acute rhinosinusitis in The Netherlands. *Fam Pract*. 2012;29:147-53.
 6. Accorsi EK, et al. Pediatric brain abscesses, epidural empyemas, and subdural empyemas associated with *Streptococcus* species — United States, January 2016–August 2022. *MMWR Morb Mortal Wkly Rep*. 2022;71:1169-73.
 7. Garcia GH, Harris GJ. Criteria for nonsurgical management of subperiosteal abscess of the orbit: analysis of outcomes 1988-1998. *Ophthalmology*. 2000;107:1454-6.
-8. Bodilsen J, et al. European Society of Clinical Microbiology and Infectious Diseases guidelines on diagnosis and treatment of brain abscess in children and adults. *Clin Microbiol Infect*. 2024.
+8. Bodilsen J, D'Alessandris QG, Humphreys H, et al. European Society of Clinical Microbiology and Infectious Diseases guidelines on diagnosis and treatment of brain abscess in children and adults. *Clin Microbiol Infect*. 2024;30(1):66-89. doi:10.1016/j.cmi.2023.08.016.
 9. Orlandi RR, Kingdom TT, Smith TL, et al. International consensus statement on allergy and rhinology: rhinosinusitis 2021. *Int Forum Allergy Rhinol*. 2021;11:213-739.
 10. Lemiengre MB, van Driel ML, Merenstein D, et al. Antibiotics for acute rhinosinusitis in adults. *Cochrane Database Syst Rev*. 2018;9:CD006089.
 

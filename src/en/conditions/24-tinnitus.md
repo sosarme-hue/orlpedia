@@ -98,7 +98,7 @@ Whether tinnitus is **bothersome** depends on other brain networks: those for **
 
 ## Treatment
 
-The aim is not always for the sound to disappear, but to **reduce its impact** until it no longer matters (habituation). Current guidelines (NICE NG155, 2020; the multidisciplinary European guideline by Cima and colleagues, 2019; the AAO-HNS guideline, updated in October 2026 after the 2014 version) agree on the essentials. A comparative summary is in [tinnitus guidelines](../../guias/guias-de-acufenos/).
+The aim is not always for the sound to disappear, but to **reduce its impact** until it no longer matters (habituation). Current guidelines (NICE NG155, 2020; the multidisciplinary European guideline by Cima and colleagues, 2019; the AAO-HNS guideline, updated in 2026 after the 2014 version) agree on the essentials. A comparative summary is in [tinnitus guidelines](../../guias/guias-de-acufenos/).
 
 | Treatment | For whom | Evidence |
 |---|---|---|

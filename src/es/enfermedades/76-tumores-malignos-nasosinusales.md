@@ -44,7 +44,7 @@ La clasificación de la OMS (5.ª edición, 2022) reconoce más de una veintena 
 - **Europa**: los registros de cánceres raros (proyecto RARECARE) estiman una incidencia del orden de **0,5 por 100.000 habitantes y año** para los tumores epiteliales de fosas nasales y senos; si se suman todos los tipos, la cifra se acerca a 1 por 100.000. Suponen menos del **1 %** de todos los cánceres y en torno al **3-5 %** de los cánceres de cabeza y cuello.
 - **Distribución por tipos**: el carcinoma epidermoide es el más frecuente en casi todos los países. El **adenocarcinoma** tiene un peso mayor en países europeos con tradición en carpintería y ebanistería (Francia, Italia, Países Bajos, España), donde en algunas series llega a ser tan frecuente como el epidermoide.
 - **Sexo y edad**: predominio masculino (aproximadamente 2 a 1) y pico entre los **55 y 70 años**, salvo el estesioneuroblastoma (que puede aparecer a cualquier edad) y los sarcomas infantiles.
-- **España**: no hay un registro nacional específico. Por su relación con la madera, el cuero y el níquel, el cáncer de cavidad nasal figura en el **cuadro de enfermedades profesionales** (Real Decreto 1299/2006), y el polvo de madera dura se incluyó en 2020 entre los agentes cancerígenos regulados en el trabajo (Real Decreto 1154/2020), con un valor límite de exposición.
+- **España**: no hay un registro nacional específico. Por su relación con la madera, el cuero y el níquel, el cáncer de cavidad nasal figura en el **cuadro de enfermedades profesionales** (Real Decreto 1299/2006), y el polvo de maderas duras figura entre los agentes cancerígenos regulados en el trabajo (Real Decreto 665/1997), cuyo valor límite de exposición se actualizó en 2020 (Real Decreto 1154/2020, que traspone la Directiva europea 2017/2398).
 
 ## Causas y factores de riesgo
 
@@ -56,7 +56,7 @@ La clasificación de la OMS (5.ª edición, 2022) reconoce más de una veintena 
 | **Formaldehído** | Carcinoma nasosinusal y de nasofaringe | Grupo 1 de la IARC |
 | **Tabaco** | Carcinoma epidermoide | Ver [tabaco, alcohol y cáncer de cabeza y cuello](../../oido-nariz-y-garganta/tabaco-alcohol-y-cancer-de-cabeza-y-cuello/) |
 | **VPH de alto riesgo** | Parte del carcinoma epidermoide no queratinizante y el carcinoma multifenotípico | El VPH es causa reconocida de algunos tumores nasosinusales, aunque mucho menos que en orofaringe |
-| **Papiloma invertido** | Carcinoma epidermoide | Un 5-10 % se asocia a carcinoma |
+| **Papiloma invertido** | Carcinoma epidermoide | Una minoría (en general menos del 10 % en las series) se asocia a carcinoma |
 | **Virus de Epstein-Barr** | Linfoma NK/T de tipo nasal | Más frecuente en Asia oriental y Latinoamérica |
 | **Radioterapia previa** y otros cancerígenos industriales | Sarcomas y carcinomas | Raro |
 
@@ -149,6 +149,8 @@ Es la base del tratamiento en la mayoría de los tumores resecables. El objetivo
 
 ### Resumen por tipos
 
+En la base de datos estadounidense SEER (1973-2011; Dutta y colaboradores, *Laryngoscope*, 2015), la supervivencia específica a 5 años del conjunto de los tumores malignos nasosinusales fue del **53,7 %**, mayor en los de fosa nasal (67,1 %) que en los que afectan a varios senos (37,6 %). Las cifras por tipo de la tabla son orientativas y varían mucho según el estadio y la serie.
+
 | Tipo | Tratamiento habitual | Supervivencia a 5 años orientativa en grandes series |
 |---|---|---|
 | **Carcinoma epidermoide** | Cirugía + radioterapia (± quimioterapia) | En torno al 40-60 %, muy dependiente del estadio |
@@ -221,5 +223,6 @@ El pronóstico depende sobre todo del **tipo histológico**, el **estadio** (la 
 9. International Agency for Research on Cancer. *IARC Monographs*, vol. 100C (2012): Wood dust; Leather dust; Nickel compounds; Formaldehyde (vol. 100F).
 10. Real Decreto 1299/2006, por el que se aprueba el cuadro de enfermedades profesionales; y Real Decreto 1154/2020, que modifica el Real Decreto 665/1997 sobre agentes cancerígenos en el trabajo. *BOE*.
 11. RARECARE / RARECAREnet. [Información sobre cánceres raros en Europa](https://www.rarecarenet.eu/).
+12. Dutta R, Dubal PM, Svider PF, et al. Sinonasal malignancies: a population-based analysis of site-specific incidence and survival. *Laryngoscope*. 2015;125:2491-7. doi:10.1002/lary.25465.
 
 *Fuentes revisadas en diciembre de 2026.*

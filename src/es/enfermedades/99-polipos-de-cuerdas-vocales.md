@@ -107,7 +107,7 @@ La nomenclatura de consenso de Rosen y colaboradores (*Laryngoscope*, 2012) defi
 
 La [logopedia](../../audiologia/logopedia-que-hace-y-cuando/) es útil en tres momentos:
 
-1. **Como tratamiento único** en pólipos pequeños, recientes o gelatinosos: en series de casos, una parte de ellos se reduce o desaparece y otros mejoran lo suficiente como para evitar la cirugía (por ejemplo, Schindler y colaboradores, 2012).
+1. **Como tratamiento único** en pólipos pequeños, recientes o gelatinosos: la terapia mejora la calidad de la voz y la discapacidad percibida en algunos pacientes, aunque las pruebas son escasas: en una serie italiana de 16 pacientes con lesiones benignas, 10 sesiones de logopedia mejoraron algunos parámetros acústicos y el índice de incapacidad vocal (VHI), pero la lesión no desapareció en ningún caso en la estroboscopia (Schindler y colaboradores, 2012).
 2. **Antes de la cirugía**, para corregir hábitos y preparar la recuperación.
 3. **Después de la cirugía**, para recuperar una voz eficiente y evitar recidivas.
 

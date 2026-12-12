@@ -1,42 +1,12 @@
-REVISIÓN 12-12-2026 (verificación): NO REALIZADA. El cupo compartido de búsquedas web (200/turno) ya estaba agotado al empezar (0 búsquedas posibles) y pubmed.ncbi.nlm.nih.gov no es accesible en la sesión (DNS bloqueado). Corregido: nada. Todo lo de abajo sigue pendiente de comprobar.
-
-Lote E05 — datos no verificados del todo (revisar antes de publicar)
-Fecha: 12-12-2026
-
-GENERAL (las cuatro fichas)
-- España: no encontré una cifra fiable de prevalencia de hipoacusia por tipo ni la cifra exacta de discapacidad auditiva de la EDAD 2020 (INE); se cita de forma genérica («entre las más frecuentes en mayores de 65 años»). Convendría añadir la cifra exacta de la EDAD 2020.
-- Reino Unido: «RNID estima unos 18 millones de adultos sordos, con hipoacusia o acúfenos» (versión inglesa de 17, 18 y 20): cifra de memoria, no verificada en la web de RNID.
-- OMS: nota descriptiva confirmada (actualizada en marzo de 2026: 430 millones con pérdida discapacitante, 34 millones de niños, 2.500 millones en 2050). «Más del 25 % de los mayores de 60 años» y «83 % de quienes necesitan audífono no lo usan» y «casi 1 billón de dólares anuales» proceden del World Report on Hearing 2021; no los he vuelto a comprobar en el texto.
-- NICE NG98: no pude confirmar la fecha de su última actualización (se cita 2018). Criterio de asimetría (15 dB en dos frecuencias contiguas) citado de memoria.
-
-17 HIPOACUSIA CONDUCTIVA
-- «Hasta el 80 % de los niños tienen otitis con derrame antes de los 10 años (NICE 2008)»: cifra de memoria atribuida a NICE CG60.
-- Prevalencia del tapón (10 % niños, 5 % adultos, >50 % institucionalizados, AAO-HNS 2017) y de la otosclerosis clínica (3-4/1.000 en europeos): de memoria.
-- Tasas de cierre del injerto en timpanoplastia (85-90 %) y de cierre del gap tras estapedotomía (>80-90 %; riesgo de cofosis ~1 %): rangos de la literatura, sin un estudio concreto citado.
-- Amplificación del oído medio «20-25 veces»: valor docente aproximado.
-
-18 HIPOACUSIA NEUROSENSORIAL
-- Lv J, et al. Lancet 2024;403:2317-25 (terapia génica OTOF): comprobar volumen y páginas.
-- Brock PR, et al. NEJM 2018;378:2376-85 (tiosulfato sódico, SIOPEL 6): comprobar páginas. Aprobación FDA 2022 / EMA 2023 citada de memoria.
-- Cita CODEPEH en Acta ORL Esp «actualizaciones 2014-2023»: referencia genérica; sustituir por la recomendación concreta más reciente.
-- Financiación de audífonos en menores de 26 años (Orden SCB/480/2019): la ampliación gradual se confirmó en una nota del Ministerio y en FIAPAS (plena efectividad prevista en 2023); no confirmé su aplicación vigente en 2026.
-- Criterios NICE TA566 (80 dB en dos o más frecuencias; BKB < 50 %): de memoria.
-- Lancet Commission 2024: 7 % de las demencias atribuibles a la hipoacusia (confirmado en búsqueda).
-
-19 HIPOACUSIA SÚBITA
-- HODOKORT (Plontke, NEJM Evidence 2024): confirmado que no hubo ventaja de las dosis altas y sí más efectos adversos; el tamaño exacto (protocolo: 312 pacientes, unos 40 centros) y la cita completa (vol. 3, núm. 1) no se comprobaron en el artículo original; en el texto puse «unos 300 adultos».
-- Proporción de schwannomas vestibulares en las RM de sordera súbita («3-10 %»): rango de memoria.
-- Incidencia 5-27/100.000 y 66.000 casos/año en EE. UU.; recuperación espontánea de un tercio a dos tercios: tomadas de la guía AAO-HNS 2019 de memoria.
-- Recomendaciones AAO-HNS 2019 sobre oxígeno hiperbárico (2 semanas inicial / 1 mes rescate) e intratimpánicos de rescate (2-6 semanas): confirmadas en resúmenes secundarios.
-- Consenso español (Plaza 2019, Acta ORL Esp 70:290-300): confirmado; no pude leer qué cambió en tratamiento respecto a 2011.
-- Fuente 10 (revisión narrativa J Clin Med 2025 sobre tratamientos no esteroideos): no conozco los autores; se cita sin ellos.
-- Lin HC, Stroke 2008 (riesgo de ictus tras sordera súbita): páginas de memoria.
-- No encontré una guía específica de ENT UK con URL directa; se enlaza la web general de ENT UK.
-
-20 PRESBIACUSIA
-- ACHIEVE (Lin, Lancet 2023;402:786-97): 977 participantes, 48 % en el subgrupo ARIC: de memoria, muy probablemente correcto.
-- Yeo BSY, JAMA Neurol 2023;80:134-41 (19 % menos de declive cognitivo): de memoria.
-- Choi JS, Lancet Healthy Longev 2024 (uso regular de audífonos y menor mortalidad): la búsqueda no lo localizó; cita sin volumen ni páginas. Verificar o retirar.
-- USPSTF 2021 (JAMA 325:1196-201) y la postura del UK National Screening Committee: de memoria.
-- FDA: función de audífono en auriculares de consumo autorizada en 2024 (de memoria; septiembre de 2024).
-- Dubno JR, et al. JARO 2013;14:687-701: páginas de memoria.
+Lote E05 — revisión de verificación 12-12-2026
+CORREGIDO (ES y EN): Lv J (Lancet 2024;403(10441):2317-25, DOI) en 18; CODEPEH genérica sustituida por «Sordera infantil progresiva, de desarrollo tardío o adquirida: recomendaciones CODEPEH 2023» (Rev Esp Discapac 2024;12(1):197-211) en 18; HODOKORT: 325 adultos en 39 centros (antes «unos 300 / unos 40») y cita NEJM Evid 2024;3(1):EVIDoa2300172 en 19; fuente 10 de 19 con autor, volumen y DOI (Rodríguez-Izquierdo, J Clin Med 2025;14(8):2811); Choi JS, Lancet Healthy Longev 2024;5(1):e66-e75 en 20.
+COMPROBADO sin cambios: Brock NEJM 2018;378:2376-85 (SIOPEL 6, 33 % frente a 63 %); Lancet Commission 2024.
+SIGUE PENDIENTE (sin cupo de búsquedas; WebFetch no llega a nice.org.uk ni a PubMed):
+- EDAD 2020 (INE): sigue sin cifra exacta de discapacidad auditiva (solo una cifra secundaria de 1,23 millones sin confirmar; no se ha añadido).
+- RNID «18 millones» (versiones EN de 17, 18 y 20) sin comprobar.
+- World Report on Hearing 2021: «>25 % de mayores de 60», «83 % sin audífono», «casi 1 billón de dólares» no releídos.
+- NICE NG98: fecha de última actualización sin confirmar; el criterio de asimetría de 15 dB en dos frecuencias contiguas solo se confirmó en fuentes secundarias (protocolo NHS).
+- 17: 80 % de OME antes de los 10 años (NICE CG60), prevalencia del tapón y de la otosclerosis, tasas quirúrgicas y «20-25 veces»: de memoria.
+- 18: FDA 2022 / EMA 2023 del tiosulfato (de memoria); Orden SCB/480/2019 vigente en 2026; criterios NICE TA566.
+- 19: schwannomas 3-10 %; incidencia y recuperación espontánea (AAO-HNS 2019); páginas de Lin HC Stroke 2008 y Kuhn 2011; guía ENT UK sin URL directa.
+- 20: Yeo JAMA Neurol 2023 (19 %), ACHIEVE (977), USPSTF 2021, UK NSC, FDA 2024 (función audífono en auriculares) y Dubno 2013: de memoria (muy probablemente correctos).

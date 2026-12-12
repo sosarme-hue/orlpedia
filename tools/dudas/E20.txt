@@ -1,41 +1,9 @@
-Lote E20: datos que no se verificaron del todo (12/12/2026)
+Lote E20 — revisión científica 12-12-2026 (verificador, 3.er turno). WebFetch bloqueado para la mayoría de dominios (nds.ox.ac.uk, regionh.dk...); comprobaciones hechas con WebSearch.
 
-Nota general: solo pude hacer una búsqueda web (sobre la fístula de LCR) porque se agotó el cupo de búsquedas compartido del turno. Casi todas las referencias y cifras se citan de memoria; conviene contrastarlas en PubMed antes de publicar.
+CORREGIDO: 77: metaanálisis 2026 identificado y citado (Mughal et al., Laryngoscope 2026;136:36-49, doi:10.1002/lary.32428), atribución en la tabla. 78: Despotes 2024 confirmado (+DOI; 54 genes, coherente con «más de 50»). 79: DiMango 2021 y Southern 2024 confirmados (+DOI); quitada la cifra no confirmada de incidencia en España (1/5.000-6.000) y sustituida por el rango europeo 1/2.500-1/6.000 y el cribado neonatal en todas las CC. AA. desde 2015; supervivencia prevista: 66,2 años (UK CF Registry, informe 2024, con URL); pólipos 6-48 % (no 6-50 %) y quitada la atribución a Chaaban.
 
-77 Fístula de líquido cefalorraquídeo nasal
-- Metaanálisis de 2026 sobre la rinolicuorrea espontánea (47 estudios, 2.586 pacientes, búsqueda hasta junio de 2025; la técnica de reconstrucción y el drenaje lumbar no influyen en el éxito): lo encontré en la búsqueda, pero sin autores, revista ni DOI claros. Lo atribuyo a la Universidad de Oxford (NDS) porque los enlaces del resultado apuntaban allí, pero no es seguro. Completar la cita o quitarla.
-- "Fístula en el 1-3 % de los traumatismos cerrados", "10-40 % de las fístulas no traumáticas son espontáneas", "menos del 1 % en la cirugía endoscópica de senos": cifras habituales en revisiones, citadas de memoria.
-- Hegazy 2000 (90 % al primer intento, 97 % global) y Psaltis 2012: volumen/páginas de memoria.
-- Hadad 2006, Warnecke 2004, Oakley 2016, Mollan 2018, ICAR 2019 (Wang): referencias de memoria; no comprobé páginas.
-- Bernal-Sprekelsen et al., Rhinology 2005;43:277-81: de memoria (autores y páginas).
-- Cochrane Ratilal 2015 (CD004884): de memoria; comprobar si hay versión posterior.
-- La fístula de LCR como grupo de riesgo de vacunación antineumocócica (Ministerio de Sanidad, CDC, Green Book cap. 25): lo doy por seguro, pero quité las URL de Sanidad y CDC por no poder comprobarlas; se conserva la del Green Book.
-- No encontré fuentes de 2023-2026 específicas aparte del metaanálisis de 2026.
-
-78 Discinesia ciliar primaria
-- Hannah et al. 2022 (prevalencia ≥1/7.554): autores, cifra y páginas de memoria.
-- BESTCILIA (Kobbernagel 2020): "reducción aproximada a la mitad de las exacerbaciones" (razón de tasas ~0,45) de memoria.
-- CLEAN-PCD (idrevloride; Ringshausen et al., Lancet Respir Med 2024;12:21-33): existencia y páginas de memoria; el resultado se describe solo de forma cualitativa.
-- Despotes et al., Cells 2024;13:974: referencia de memoria; verificar.
-- Corte de óxido nasal 77 nl/min (ATS 2018), "más de 50 genes", "50 % situs inversus, >10 % heterotaxia", "hasta 30 % de TEM normal": datos habituales, no comprobados en el texto original.
-- Servicio nacional de diagnóstico de DCP en Inglaterra (NHS England): de memoria. No he citado un consenso español de DCP (existe al menos un documento de SEPAR/SENP, pero no pude confirmar autores ni año).
-- No sé si se ha publicado una guía ERS de tratamiento de la DCP en 2025-2026; no la cito.
-
-79 Fibrosis quística y senos paranasales
-- Incidencia en España de alrededor de 1/5.000-6.000 recién nacidos y en el Reino Unido de cerca de 1/2.500; "más de 11.000 personas en el Reino Unido"; "unas 50.000 en el registro ECFS"; "más de 100.000 en el mundo"; mediana de supervivencia prevista por encima de 50 años: órdenes de magnitud de los registros, no verificados con el último informe.
-- Pólipos en el 6-50 % (Chaaban 2013): rango de memoria.
-- Autorización de Kaftrio en la UE en 2020: de memoria (creo que agosto de 2020). No indico la fecha de financiación en España.
-- Aprobación de vanzacaftor-tezacaftor-deutivacaftor por la FDA en diciembre de 2024: de memoria; no indico la fecha de la autorización europea.
-- DiMango et al., J Cyst Fibros 2021;20:460-3, y Southern et al., J Cyst Fibros 2024;23:12-28 (estándares ECFS): referencias de memoria.
-- Quité las URL de los registros ECFS y UK CF, y la del programa de cribado neonatal del Ministerio, porque no pude comprobarlas.
-- Cribado neonatal de FQ en la cartera común (Orden SSI/2065/2014): de memoria; en el texto no se cita la orden.
-
-80 Granulomatosis con poliangitis en ORL
-- Incidencia europea de 5-12 por millón y año y prevalencia de 25-160 por millón: rangos de memoria (Kitching 2020).
-- Afectación ORL en el 70-100 % (Trimarchi 2013), estenosis subglótica en el 10-20 %, nariz en silla de montar en el 10-25 %: de memoria.
-- Puntuación de los criterios ACR/EULAR 2022 de GPA: reproducida de memoria; comprobar cada ítem y su peso con Robson et al. 2022.
-- EULAR 2022 (Hellmich, Ann Rheum Dis 2024;83:30-47) y KDIGO 2024 (Kidney Int 2024;105(3S):S71-S116): páginas de memoria.
-- Avacopán "autorizado en la UE y el Reino Unido": de memoria; no doy fechas.
-- "Mitad de recaídas" y "80-90 % de remisión": cifras generales de revisiones, no de un estudio concreto.
-
-[Revisión 12-12-2026, 2.º turno] No se pudo comprobar nada: el cupo compartido de búsquedas web (200 por turno) ya estaba agotado al empezar, y PubMed/Crossref están bloqueados en la red de la sesión. Sin correcciones en este turno; todo lo anterior sigue pendiente.
+QUEDA SIN COMPROBAR (contrastado solo con conocimiento propio, sin búsqueda):
+77: cifras 1-3 % TCE cerrado, 10-40 % espontáneas, <1 % en CENS; páginas de Hegazy, Psaltis, Hadad, Warnecke, Oakley, Mollan, ICAR, Bernal-Sprekelsen y Ratilal (parecen correctas). Autor «Mughal» sin iniciales confirmadas. Existe un consenso internacional sobre fístula espontánea (Int Forum Allergy Rhinol 2021;11:794-803, doi:10.1002/alr.22704) que no se ha añadido por no poder confirmar su autoría.
+78: Hannah 2022 (1/7.554), BESTCILIA (RR ~0,45), CLEAN-PCD (páginas), corte de ONn 77 nl/min, porcentajes de situs/heterotaxia/TEM normal.
+79: ~100.000 en el mundo, ~50.000 en el registro ECFS, >11.000 en el Reino Unido (la Cystic Fibrosis Trust da >11.300), fecha UE de Kaftrio (2020).
+80: rangos epidemiológicos (5-12/millón; 25-160/millón), afectación ORL 70-100 %, estenosis subglótica 10-20 %, nariz en silla 10-25 %; tabla ACR/EULAR 2022 coincide con lo que recuerdo de Robson 2022 pero no se ha cotejado con el original; páginas de EULAR 2022 y KDIGO 2024.

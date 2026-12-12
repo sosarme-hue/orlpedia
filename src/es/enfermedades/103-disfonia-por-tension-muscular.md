@@ -11,7 +11,7 @@ rel: enfermedades/disfonia, audiologia/logopedia-que-hace-y-cuando, pruebas/vide
 **En resumen**
 
 - **Qué es:** Una disfonía producida por una **tensión excesiva y mal coordinada** de los músculos de la laringe y del cuello al hablar. Puede ser **primaria** (sin lesión de las cuerdas que la explique) o **secundaria** (el cuerpo «aprieta» para compensar otro problema, como una inflamación, una parálisis o el envejecimiento de la voz).
-- **Cuánto afecta:** Es uno de los diagnósticos más frecuentes en las unidades de voz: según las series, entre el **10 y el 40 %** de los pacientes que consultan por disfonía (Van Houtte y colaboradores, *J Voice*, 2011). Predomina en mujeres de mediana edad y en profesionales de la voz.
+- **Cuánto afecta:** Es uno de los diagnósticos más frecuentes en las unidades de voz, aunque su proporción varía mucho según cómo se defina (Van Houtte y colaboradores, *J Voice*, 2011). Predomina en mujeres de mediana edad y en profesionales de la voz.
 - **Síntomas o cómo se detecta:** Voz **ronca, tensa, apretada o aireada**, que **empeora a lo largo del día**, con **fatiga**, dolor o tirantez en el cuello y sensación de nudo. El diagnóstico exige **ver la laringe** y descartar lesiones.
 - **Tratamiento y seguimiento:** La **logopedia** es el tratamiento principal y suele dar buen resultado en pocas semanas. Se tratan además los factores que la mantienen (sobrecarga vocal, reflujo, estrés). No hay fármacos que la curen.
 - **Cuándo consultar o ir a urgencias:** Consulta si la ronquera dura **más de 3-4 semanas** (antes si fumas). Urgencias si aparece **dificultad para respirar o estridor**: no es propio de esta disfonía.
@@ -29,7 +29,7 @@ Se distinguen dos situaciones, con frecuencia mezcladas:
 
 ## Cuánto afecta
 
-- En las consultas especializadas de voz, la DTM representa entre el **10 y el 40 %** de los diagnósticos, según cómo se defina y si se incluyen las formas secundarias (Van Houtte, Van Lierde y Claeys, *J Voice*, 2011).
+- En las consultas especializadas de voz, la DTM es uno de los diagnósticos más habituales; su proporción exacta varía mucho entre series según cómo se defina y si se incluyen las formas secundarias (Van Houtte, Van Lierde y Claeys, *J Voice*, 2011).
 - Las alteraciones de la voz en general afectan a casi un **30 %** de los adultos a lo largo de la vida y al **58 %** de los docentes (Roy y colaboradores, 2004 y 2005); la DTM es una de las causas principales en este grupo (ver [la voz profesional](../../audiologia/la-voz-profesional-docentes-cantantes-y-locutores/)).
 - Es más frecuente en **mujeres** (aproximadamente 2-3 por cada hombre en las series clínicas) y entre los **30 y los 50 años**.
 - No hay datos poblacionales específicos de España ni del Reino Unido; en ambos países los trastornos de la voz de los docentes son una causa reconocida de bajas laborales.
@@ -98,7 +98,7 @@ El [análisis acústico y perceptivo de la voz](../../pruebas/analisis-acustico-
 
 ### Logopedia: el tratamiento principal
 
-La [logopedia](../../audiologia/logopedia-que-hace-y-cuando/) es la base del tratamiento de la DTM primaria y una parte esencial del de la secundaria. La revisión Cochrane sobre la disfonía funcional (Ruotsalainen y colaboradores, 2007) concluyó que la terapia de voz mejora los resultados frente a no tratar, aunque con estudios pequeños y de calidad limitada; la experiencia clínica y las series posteriores son muy favorables. Las técnicas más usadas son:
+La [logopedia](../../audiologia/logopedia-que-hace-y-cuando/) es la base del tratamiento de la DTM primaria y una parte esencial del de la secundaria. La revisión Cochrane sobre la disfonía funcional (Ruotsalainen y colaboradores, 2007) reunió seis ensayos aleatorizados (unos 300 participantes, solo uno de alta calidad) y encontró que la combinación de terapia directa e indirecta mejoraba la función vocal frente a no tratar, aunque con estudios pequeños y de calidad limitada; la experiencia clínica y las series posteriores son muy favorables. Las técnicas más usadas son:
 
 | Técnica | En qué consiste | Utilidad |
 |---|---|---|
@@ -180,7 +180,7 @@ Más información en [disfonía](../disfonia/), [ronquera](../../sintomas/ronque
 3. Morrison MD, Rammage LA. Muscle misuse voice disorders: description and classification. *Acta Otolaryngol*. 1993;113:428-34.
 4. Koufman JA, Blalock PD. Classification and approach to patients with functional voice disorders. *Ann Otol Rhinol Laryngol*. 1982;91:372-7.
 5. Roy N, Bless DM, Heisey D, Ford CN. Manual circumlaryngeal therapy for functional dysphonia: an evaluation of short- and long-term treatment outcomes. *J Voice*. 1997;11:321-31.
-6. Ruotsalainen JH, Sellman J, Lehto L, Jauhiainen M, Verbeek JH. Interventions for treating functional dysphonia in adults. *Cochrane Database Syst Rev*. 2007;(3):CD006373.
+6. Ruotsalainen JH, Sellman J, Lehto L, Jauhiainen M, Verbeek JH. Interventions for treating functional dysphonia in adults. *Cochrane Database Syst Rev*. 2007;(3):CD006373. doi:10.1002/14651858.CD006373.pub2.
 7. Roy N, Merrill RM, Gray SD, Smith EM. Voice disorders in the general population: prevalence, risk factors, and occupational impact. *Laryngoscope*. 2005;115:1988-95.
 8. Roy N, Merrill RM, Thibeault S, et al. Prevalence of voice disorders in teachers and the general population. *J Speech Lang Hear Res*. 2004;47:281-93.
 9. Lechien JR, Vaezi MF, Chan WW, et al. The Dubai definition and diagnostic criteria of laryngopharyngeal reflux: the IFOS consensus. *Laryngoscope*. 2024;134:1614-24.

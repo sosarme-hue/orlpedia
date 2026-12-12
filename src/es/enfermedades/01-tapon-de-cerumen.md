@@ -103,7 +103,7 @@ Se introduce **agua a temperatura corporal** (a unos 37 °C, para no provocar v�
 | Otitis externa u otitis media activa, otorrea en el último año | Radioterapia previa en el oído |
 | Cuerpo extraño vegetal (se hincha con el agua) | Persona que no colabora o con mareo previo |
 
-Las complicaciones son poco frecuentes pero reales: **dolor, mareo o vértigo, otitis externa, perforación timpánica, traumatismo del conducto y acúfenos**. Una encuesta clásica en el Reino Unido (Sharp y colaboradores, *BMJ*, 1990) estimó en torno a **una complicación significativa por cada mil irrigaciones**. Si aparece dolor o mareo intenso, hay que **parar**.
+Las complicaciones son poco frecuentes pero reales: **dolor, mareo o vértigo, otitis externa, perforación timpánica, traumatismo del conducto y acúfenos**. Una encuesta clásica en el Reino Unido (Sharp y colaboradores, *BMJ*, 1990) de 289 médicos de familia estimó en torno a **una complicación que obligaba a derivar al especialista por cada mil oídos irrigados**. Si aparece dolor o mareo intenso, hay que **parar**.
 
 ### 3. Microaspiración y extracción instrumental
 
@@ -170,7 +170,7 @@ El pronóstico es **excelente**: retirar el tapón devuelve la audición previa 
 
 ## Fuentes
 
-1. Schwartz SR, Magit AE, Rosenfeld RM, et al. Clinical practice guideline (update): earwax (cerumen impaction). *Otolaryngol Head Neck Surg*. 2017;156(1 Suppl):S1-S29.
+1. Schwartz SR, Magit AE, Rosenfeld RM, et al. Clinical practice guideline (update): earwax (cerumen impaction). *Otolaryngol Head Neck Surg*. 2017;156(1 Suppl):S1-S29. doi:10.1177/0194599816671491.
 2. National Institute for Health and Care Excellence. [Hearing loss in adults: assessment and management (NG98)](https://www.nice.org.uk/guidance/ng98). 2018.
 3. Munro KJ, Giles TC, Smith-Howell C, Nazareth I. Ear wax management in primary care: what the busy GP needs to know. *Br J Gen Pract*. 2023;73(727):90-2. doi:10.3399/bjgp23X732009.
 4. Aaron K, Cooper TE, Warner L, Burton MJ. Ear drops for the removal of ear wax. *Cochrane Database Syst Rev*. 2018;7:CD012171.

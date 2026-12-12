@@ -134,7 +134,7 @@ No existe un tratamiento curativo; el objetivo es **controlar los síntomas** y,
 
 | Técnica | Indicación | Lo que dicen los estudios | Riesgos |
 |---|---|---|---|
-| **Aumento del meato inferior o de la pared lateral** con implantes (cartílago septal, auricular o costal, dermis acelular, materiales sintéticos) | SNV con ENS6Q alto y prueba del algodón positiva | Metaanálisis de 2024 (*Laryngoscope*): mejoría del ENS6Q a largo plazo superior a la diferencia mínima clínicamente importante (6,25 puntos); sin ensayos aleatorizados | Extrusión o infección del implante, reabsorción, mejoría parcial |
+| **Aumento del meato inferior o de la pared lateral** con implantes (cartílago septal, auricular o costal, dermis acelular, materiales sintéticos) | SNV con ENS6Q alto y prueba del algodón positiva | Revisión sistemática de 2024 y metaanálisis de metaanálisis de 2025: mejoría del ENS6Q y del SNOT mantenida en el tiempo en muchos pacientes; series no aleatorizadas y heterogéneas, sin ensayos aleatorizados | Extrusión o infección del implante, reabsorción, mejoría parcial |
 | **Inyección de materiales de relleno** (ácido hialurónico, otros) | Prueba diagnóstica o tratamiento temporal | Mejoría a corto plazo en series pequeñas; efecto que se reabsorbe | Reabsorción, rara vez reacciones locales |
 | **Operación de Young y variantes** (cierre total o parcial de las narinas durante meses) | Rinitis atrófica grave con costras incapacitantes | Series antiguas con regeneración de la mucosa y mejoría de las costras | Respiración bucal mientras dura el cierre; muy poco usada hoy |
 | **Reconstrucción de perforación septal o de la nariz en silla de montar** | Formas secundarias con defectos estructurales | Mejora la función y la estética en casos seleccionados | Las propias de la cirugía reconstructiva |
@@ -202,13 +202,12 @@ En la consulta:
 
 1. Velasquez N, Thamboo A, Habib AR, Huang Z, Nayak JV. The Empty Nose Syndrome 6-Item Questionnaire (ENS6Q): a validated 6-item questionnaire as a diagnostic aid for empty nose syndrome patients. *Int Forum Allergy Rhinol*. 2017;7:64-71.
 2. A systematic review and meta-analysis of management options for empty nose syndrome: a proposed management algorithm. *Otolaryngol Head Neck Surg*. 2024 (publicación electrónica, agosto de 2024). [PubMed 39126290](https://pubmed.ncbi.nlm.nih.gov/39126290/).
-3. Metaanálisis sobre el aumento del cornete o del meato inferior en el síndrome de la nariz vacía (diferencia mínima clínicamente importante del ENS6Q: 6,25). *Laryngoscope*. 2024.
-4. Surgical interventions for empty nose syndrome: a meta-analysis of meta-analyses. 2025. [PMC12321921](https://pmc.ncbi.nlm.nih.gov/articles/PMC12321921/).
-5. Houser SM. Surgical treatment for empty nose syndrome. *Arch Otolaryngol Head Neck Surg*. 2007;133:858-63.
-6. Dutt SN, Kameswaran M. The aetiology and management of atrophic rhinitis. *J Laryngol Otol*. 2005;119:843-52.
-7. Hildenbrand T, Weber RK, Brehmer D. Rhinitis sicca, dry nose and atrophic rhinitis: a review of the literature. *Eur Arch Otorhinolaryngol*. 2011;268:17-26.
-8. Hellings PW, Klimek L, Cingi C, et al. Non-allergic rhinitis: position paper of the European Academy of Allergy and Clinical Immunology. *Allergy*. 2017;72:1657-65.
-9. Young A. Closure of the nostrils in atrophic rhinitis. *J Laryngol Otol*. 1967;81:515-24.
-10. Ministerio de Sanidad. [Línea 024 de atención a la conducta suicida](https://www.sanidad.gob.es/linea024/home.htm).
+3. Surgical interventions for empty nose syndrome: a meta-analysis of meta-analyses. 2025. [PMC12321921](https://pmc.ncbi.nlm.nih.gov/articles/PMC12321921/).
+4. Houser SM. Surgical treatment for empty nose syndrome. *Arch Otolaryngol Head Neck Surg*. 2007;133:858-63.
+5. Dutt SN, Kameswaran M. The aetiology and management of atrophic rhinitis. *J Laryngol Otol*. 2005;119:843-52.
+6. Hildenbrand T, Weber RK, Brehmer D. Rhinitis sicca, dry nose and atrophic rhinitis: a review of the literature. *Eur Arch Otorhinolaryngol*. 2011;268:17-26.
+7. Hellings PW, Klimek L, Cingi C, et al. Non-allergic rhinitis: position paper of the European Academy of Allergy and Clinical Immunology. *Allergy*. 2017;72:1657-65.
+8. Young A. Closure of the nostrils in atrophic rhinitis. *J Laryngol Otol*. 1967;81:515-24.
+9. Ministerio de Sanidad. [Línea 024 de atención a la conducta suicida](https://www.sanidad.gob.es/linea024/home.htm).
 
 *Fuentes revisadas en diciembre de 2026.*

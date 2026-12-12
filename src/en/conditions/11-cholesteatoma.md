@@ -11,7 +11,7 @@ rel: tratamientos/mastoidectomia, enfermedades/otitis-media-cronica, pruebas/tc-
 **In brief**
 
 - **What it is:** A **build-up of skin** (keratin-producing squamous epithelium) **inside the middle ear and mastoid**, where it should not be. It grows slowly, gets infected easily and **erodes bone**: the ossicles, the inner ear, the facial nerve canal and the plate separating the ear from the brain. It is not a cancer, but it is a destructive disease.
-- **How common it is:** Uncommon: population studies from northern Europe estimate around **9 new cases per 100,000 adults a year** and between 3 and 15 per 100,000 children, depending on the series. It is more common in males and in people with a history of ear infections and Eustachian tube dysfunction.
+- **How common it is:** Uncommon: a Finnish population study (Kemppainen, 1999) estimated around **9 new cases per 100,000 inhabitants a year**. It is more common in males and in people with a history of ear infections and Eustachian tube dysfunction.
 - **Symptoms or how it is found:** **Persistent, smelly discharge** from one ear that does not clear with drops, **progressive hearing loss** and sometimes vertigo, tinnitus or facial palsy. It is diagnosed with **otomicroscopy**; **CT** shows its extent and **diffusion-weighted MRI** confirms the diagnosis and detects recurrence.
 - **Treatment and follow-up:** **Surgery is the only curative treatment** (tympanoplasty with mastoidectomy, using a microscope and/or endoscope). Drops only control infection. After surgery, **follow-up for at least 5 years** is needed, with MRI or a second operation, because it can come back.
 - **When to get help:** See your GP if an ear discharges for weeks or smells. Go to **A&E** if you develop **facial weakness**, **severe vertigo with vomiting**, **a severe headache, fever, neck stiffness or drowsiness**, or **swelling behind the ear**.
@@ -46,7 +46,7 @@ Other classifications exist, such as **ChOLE** (Linder and colleagues, 2019), wh
 
 ## How common it is
 
-- **Incidence:** a Finnish population study (Kemppainen and colleagues, 1999) estimated **9.2 new cases per 100,000 adults a year**; in children, European series report **3 to 15 per 100,000** a year. It is more common in **males** (around 1.4-1.5 per female in several series) and between the second and fifth decades of life.
+- **Incidence:** a Finnish population study of 500 patients (Kemppainen and colleagues, 1999) estimated a mean incidence of **9.2 new cases per 100,000 inhabitants a year** (3.7 to 13.9 depending on the year), with a downward trend; 72% had had previous otitis media. It is more common in **males**, especially under the age of 50.
 - **At-risk groups:** children with **cleft palate** (even when repaired), **Down syndrome** and other craniofacial syndromes; people with persistent otitis media with effusion, recurrent ear infections or repeated grommets.
 - **Worldwide:** where chronic otitis media is common and access to surgery limited, cholesteatoma is diagnosed later and with more complications.
 - **Spain and the UK:** there is no national registry; it is one of the main reasons for [mastoidectomy](../../tratamientos/mastoidectomia/) in both countries.
@@ -132,7 +132,7 @@ Cholesteatoma **does not go away with medicines**: drops and cleaning only contr
 Key points:
 
 - Rebuilding the chain (**ossiculoplasty**) can be done at the same operation or at a second stage, together with the second look. See [myringoplasty and tympanoplasty](../../tratamientos/miringoplastia-y-timpanoplastia/).
-- The narrative review by **Bovi and colleagues (*Acta Otorhinolaryngol Ital*, 2023)** concluded that residual and recurrent disease are more frequent with canal wall up than canal wall down surgery, and that endoscopes, mastoid obliteration and KTP laser may reduce them. A 2025 meta-analysis estimated overall recurrence at around **11%**, **7% after canal wall down** versus **16% after canal wall up**, with wide variation between studies and definitions.
+- The narrative review by **Bovi and colleagues (*Acta Otorhinolaryngol Ital*, 2023)** concluded that residual and recurrent disease are more frequent with canal wall up than canal wall down surgery, and that endoscopes, mastoid obliteration and KTP laser may reduce them. A 2025 meta-analysis (*Biomedicines*; 84 studies, 12,819 patients) estimated overall recurrence at around **11%**, **7% after canal wall down** versus **16% after canal wall up**, with wide variation between studies and definitions.
 - In **children** cholesteatoma tends to be more aggressive and recurs more often than in adults; closer surveillance is usually planned.
 - **Surgical risks**: worse hearing or, rarely, total loss of hearing in the operated ear; vertigo; tinnitus; altered taste from the chorda tympani; **facial nerve injury** (uncommon in experienced hands, with nerve monitoring); cerebrospinal fluid leak (exceptional).
 
@@ -196,13 +196,13 @@ With expert surgery, the great majority of people become **disease-free** with a
 1. Yung M, et al. EAONO/JOS joint consensus statements on the definitions, classification and staging of middle ear cholesteatoma. *J Int Adv Otol*. 2017;13(1):1-8.
 2. Linder TE, et al. ChOLE-based classification system for middle ear cholesteatoma. *Otol Neurotol*. 2019;40(1):63-72.
 3. Bovi C, et al. Recurrence in cholesteatoma surgery: what have we learnt and where are we going? A narrative review. *Acta Otorhinolaryngol Ital*. 2023;43.
-4. Meta-analysis of the rate and determinants of cholesteatoma recurrence after surgery. *Biomedicines*. 2025;13(10):2506.
-5. Amoodi H, et al. Non-echo planar diffusion-weighted imaging in the detection of recurrent or residual cholesteatoma: a systematic review and meta-analysis of diagnostic studies. *Cureus*. 2022.
-6. Kemppainen HO, et al. Epidemiology and aetiology of middle ear cholesteatoma. *Acta Otolaryngol*. 1999;119(5):568-72.
+4. Long-term recurrence of cholesteatoma after surgery: pooled rates and determinants. *Biomedicines*. 2025;13(10):2506. doi:10.3390/biomedicines13102506.
+5. Amoodi H, et al. Non-echo planar diffusion-weighted imaging in the detection of recurrent or residual cholesteatoma: a systematic review and meta-analysis of diagnostic studies. *Cureus*. 2022;14(12):e32127. doi:10.7759/cureus.32127.
+6. Kemppainen HO, Puhakka HJ, Laippala PJ, et al. Epidemiology and aetiology of middle ear cholesteatoma. *Acta Otolaryngol*. 1999;119(5):568-72. doi:10.1080/00016489950180801.
 7. Olszewska E, et al. Etiopathogenesis of cholesteatoma. *Eur Arch Otorhinolaryngol*. 2004;261(1):6-24.
 8. Kuo CL, et al. Updates and knowledge gaps in cholesteatoma research. *Biomed Res Int*. 2015;2015:854024.
 9. Rosenfeld RM, et al. Clinical practice guideline: otitis media with effusion (update). *Otolaryngol Head Neck Surg*. 2016;154(1 Suppl):S1-S41.
 10. Watkinson JC, Clarke RW (eds). *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8th ed. CRC Press; 2018. Vol 2: Cholesteatoma.
-11. Onifade A, et al. Epidemiology of chronic suppurative otitis media: systematic review to estimate global prevalence. *J Epidemiol Glob Health*. 2025. doi:10.1007/s44197-025-00396-9.
+11. Onifade A, Katolo HW, Mookerjee S, Bhutta MF. Epidemiology of chronic suppurative otitis media: systematic review to estimate global prevalence. *J Epidemiol Glob Health*. 2025;15:55. doi:10.1007/s44197-025-00396-9.
 
 *Sources reviewed in December 2026.*

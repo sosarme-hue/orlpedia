@@ -11,7 +11,7 @@ rel: tratamientos/miringoplastia-y-timpanoplastia, enfermedades/otitis-media-cro
 **En resumen**
 
 - **Qué es:** Un **orificio en el tímpano**, la membrana fina que separa el conducto auditivo del oído medio. Puede deberse a una **infección** (otitis media aguda), a un **traumatismo** (bofetada, bastoncillo, explosión, buceo, avión) o a una cirugía previa (tubos de ventilación). Si no se cierra, se convierte en una perforación crónica.
-- **Cuánto afecta:** Es frecuente: la otitis media aguda con perforación es habitual en la infancia y las perforaciones traumáticas suponen una consulta común en urgencias. Según las series publicadas, **alrededor del 80-90 % de las perforaciones traumáticas pequeñas se cierran solas** en unas semanas a 3 meses.
+- **Cuánto afecta:** Es frecuente: la otitis media aguda con perforación es habitual en la infancia y las perforaciones traumáticas suponen una consulta común en urgencias. En una serie de 729 casos (Lou y colaboradores, 2012), **se cerraron solas el 92 % de las perforaciones traumáticas pequeñas** y alrededor de la mitad de las grandes, en unas semanas.
 - **Síntomas o cómo se detecta:** **Dolor brusco** que a menudo alivia enseguida, **pérdida de audición**, **pitido**, a veces **supuración** o un poco de sangre. Se diagnostica con **otoscopia**; la audiometría mide la pérdida auditiva.
 - **Tratamiento y seguimiento:** **Mantener el oído seco**, no meter nada en el conducto y revisar a las 4-8 semanas. Gotas antibióticas no ototóxicas solo si hay supuración o contaminación. Si a los 3 meses no se ha cerrado, se valora una **miringoplastia**.
 - **Cuándo consultar o ir a urgencias:** Consulta en uno o dos días si notas un dolor brusco con pérdida de audición o supuración. Ve a **urgencias de inmediato** si tras un golpe o un objeto en el oído aparecen **vértigo intenso**, **pérdida de audición importante**, **parálisis facial**, **salida de líquido claro** o sangrado abundante.
@@ -36,7 +36,7 @@ Cuando el tímpano se rompe, el sonido se transmite peor y el oído medio queda 
 
 - **Infecciones:** la [otitis media aguda](../otitis-media-aguda/) es la causa más frecuente de perforación en la infancia. La perforación alivia el dolor y suele cerrarse en pocos días al curarse la infección.
 - **Traumatismos:** las series hospitalarias describen las bofetadas, los golpes con la mano abierta, los **bastoncillos** y otros objetos, los deportes de agua (esquí acuático, saltos de cabeza), los accidentes de tráfico y las explosiones como causas principales. Las perforaciones por explosión son muy frecuentes en heridos de atentados y conflictos armados.
-- **Cierre espontáneo:** según las revisiones de series clínicas, entre el **80 y el 90 %** de las perforaciones traumáticas cierran sin cirugía, la mayoría en las primeras **4-8 semanas**. Cierran peor las grandes, las que afectan a más de la mitad del tímpano, las de bordes evertidos, las térmicas (chispas de soldadura) y las que se infectan.
+- **Cierre espontáneo:** en la serie china de **729 perforaciones traumáticas** de Lou y colaboradores (*American Journal of Otolaryngology*, 2012) cerraron sin cirugía el **92 % de las pequeñas** (en una media de unos 23 días) y el **54 % de las grandes** (media de unos 47 días); las perforaciones «húmedas» (con sangre o líquido) cerraron mejor que las secas, y tener los bordes enrollados no cambió el resultado. Cierran peor las grandes, las que afectan a más de la mitad del tímpano, las térmicas (chispas de soldadura) y las que se infectan.
 - **Tubos de ventilación:** un pequeño porcentaje de los niños con [tubos de ventilación](../../tratamientos/tubos-de-ventilacion/) mantiene una perforación tras la caída del tubo, más con los tubos de larga duración.
 - **España y Reino Unido:** no hay registros nacionales; la miringoplastia y la timpanoplastia figuran entre las cirugías de oído más frecuentes en ambos países.
 
@@ -120,14 +120,14 @@ Si a los **3 meses** la perforación no se ha cerrado, es improbable que lo haga
 | Opción | Cómo se hace | Indicaciones | Resultados y riesgos |
 |---|---|---|---|
 | **Vigilar y proteger del agua** | Tapones, revisiones | Perforación pequeña, seca, sin pérdida relevante, persona que no desea operarse o con riesgo anestésico | Riesgo de supuraciones; sin riesgos quirúrgicos |
-| **Miringoplastia con grasa** | Un pequeño injerto de grasa del lóbulo de la oreja tapona la perforación, en cirugía ambulatoria | Perforaciones pequeñas centrales | Cierre en torno al 80-90 % en perforaciones pequeñas según series; menos en las grandes |
+| **Miringoplastia con grasa** | Un pequeño injerto de grasa del lóbulo de la oreja tapona la perforación, en cirugía ambulatoria | Perforaciones pequeñas centrales | Buenos resultados en perforaciones pequeñas según series; peores en las grandes |
 | **[Miringoplastia / timpanoplastia tipo I](../../tratamientos/miringoplastia-y-timpanoplastia/)** | Injerto de fascia temporal, pericondrio o cartílago, por el conducto (con microscopio o endoscopio) o por detrás de la oreja | Perforaciones medianas y grandes, supuraciones de repetición, hipoacusia, deseo de nadar | Cierre en torno al 85-90 % en series y metaanálisis; el cartílago resiste mejor en perforaciones subtotales o reintervenciones |
 | **Timpanoplastia con osiculoplastia** | Además, reconstrucción de la cadena de huesecillos | Lesión de huesecillos asociada | Ganancia auditiva variable |
 | **Audífono** o **implante de conducción ósea** | Rehabilitación auditiva sin cerrar la perforación | Persona que no quiere o no puede operarse | Los moldes cerrados pueden favorecer la supuración |
 
 Puntos clave sobre la cirugía:
 
-- La técnica **endoscópica** y la **microscópica** consiguen tasas de cierre similares; un metaanálisis publicado en *European Archives of Oto-Rhino-Laryngology* (2023) no encontró diferencias en el éxito del injerto ni en la audición, con tiempos quirúrgicos algo menores con endoscopio.
+- La técnica **endoscópica** y la **microscópica** consiguen tasas de cierre similares; un metaanálisis de 22 estudios publicado en *European Archives of Oto-Rhino-Laryngology* (Elnahal y colaboradores, 2023) no encontró diferencias en el éxito del injerto ni en la audición, con tiempos quirúrgicos menores y menos complicaciones con endoscopio.
 - En **niños** la miringoplastia se suele diferir hasta que disminuyen las otitis, aunque cada vez más grupos operan antes con buenos resultados si el oído está estable.
 - **Riesgos**: fracaso del injerto (nueva perforación), alteración del gusto en la lengua por manipulación de la cuerda del tímpano, acúfenos, vértigo pasajero, empeoramiento de la audición (pocos casos) y, raramente, colesteatoma por piel atrapada bajo el injerto.
 - En Japón se ha desarrollado una **terapia regenerativa** con factor de crecimiento de fibroblastos (bFGF) aplicado en una esponja de gelatina y sellado con fibrina, que cierra perforaciones sin injerto en casos seleccionados; no está disponible de forma habitual en Europa.
@@ -192,10 +192,10 @@ El pronóstico es **muy bueno** en las perforaciones traumáticas pequeñas y en
 2. Flint PW, et al. (eds.). *Cummings Otolaryngology–Head and Neck Surgery*. 7.ª ed. Elsevier; 2021.
 3. Lou ZC, Lou ZH, Zhang QP. Traumatic tympanic membrane perforations: a study of etiology and factors affecting outcome. *Am J Otolaryngol*. 2012;33(5):549-55.
 4. Orji FT, Agu CC. Determinants of spontaneous healing in traumatic perforations of the tympanic membrane. *Clin Otolaryngol*. 2008;33(5):420-6.
-5. Metaanálisis de timpanoplastia tipo I endoscópica frente a microscópica. *Eur Arch Otorhinolaryngol*. 2023. doi:10.1007/s00405-023-08305-1.
+5. Elnahal, Hassan, Maarouf. Comparison of endoscope-assisted and microscope-assisted type I tympanoplasty: a systematic review and meta-analysis. *Eur Arch Otorhinolaryngol*. 2024;281:2243-52. doi:10.1007/s00405-023-08305-1.
 6. Rosenfeld RM, et al. Clinical practice guideline: tympanostomy tubes in children (update). *Otolaryngol Head Neck Surg*. 2022;166(1 Suppl):S1-S55.
-7. Brennan-Jones CG, et al. Topical antibiotics for chronic suppurative otitis media. *Cochrane Database Syst Rev*. 2020;1:CD013051.
-8. Onifade A, et al. Epidemiology of chronic suppurative otitis media: systematic review to estimate global prevalence. *J Epidemiol Glob Health*. 2025. doi:10.1007/s44197-025-00396-9.
+7. Brennan-Jones CG, et al. Topical antibiotics for chronic suppurative otitis media. *Cochrane Database Syst Rev*. 2020;1:CD013051. doi:10.1002/14651858.CD013051.pub2.
+8. Onifade A, Katolo HW, Mookerjee S, Bhutta MF. Epidemiology of chronic suppurative otitis media: systematic review to estimate global prevalence. *J Epidemiol Glob Health*. 2025;15:55. doi:10.1007/s44197-025-00396-9.
 9. Kanemaru S, et al. Regenerative treatment for tympanic membrane perforation. *Otol Neurotol*. 2011;32(8):1218-23.
 10. National Institute for Health and Care Excellence (NICE). [Clinical Knowledge Summaries: perforated eardrum](https://cks.nice.org.uk/). Consultado en diciembre de 2026.
 11. López Martín D, et al. Actualización del documento de consenso sobre etiología, diagnóstico y tratamiento de la otitis media aguda y sinusitis. *An Pediatr (Barc)*. 2023;98(5):362-72.

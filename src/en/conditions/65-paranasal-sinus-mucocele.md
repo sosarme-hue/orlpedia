@@ -102,7 +102,7 @@ Treatment of a symptomatic or enlarging mucocele is **surgical**. Antibiotics on
 
 This is now the technique of choice. Using [endoscopic sinus surgery](../../tratamientos/cirugia-endoscopica-nasosinusal/), under general anaesthetic and often with CT-based **image guidance**, the wall of the mucocele is widely opened into the nose, its contents are drained and the sac is left **permanently communicating** with the nasal cavity. The lining of the mucocele is not stripped: it is preserved and resumes working as the lining of a ventilated sinus. Frontal lesions may need extended approaches (such as Draf IIb or Draf III, also called the modified endoscopic Lothrop procedure).
 
-- **Effectiveness**: endoscopic series report **low recurrence rates**, generally below 5-10% over several years of follow-up; in the Har-El series (2001) it was around 1%, and the meta-analysis by Courson and colleagues (*Laryngoscope*, 2014) on frontal mucoceles found results at least comparable to open surgery, with fewer complications and shorter hospital stays.
+- **Effectiveness**: endoscopic series report **low recurrence rates**, generally below 5-10% over several years of follow-up; in the Har-El series (2001) it was around 1%, and the meta-analysis by Courson and colleagues (*Laryngoscope*, 2014) on frontal mucoceles supports the endoscopic approach as first choice for most frontal mucoceles, keeping open surgery for hard-to-reach sites (lateral frontal sinus, orbital roof).
 - **Advantages**: no external scar, preserves mucosa and bone, the cavity can be checked in clinic and the procedure can be repeated if it closes.
 - **Risks** (uncommon): bleeding, stenosis or closure of the opening (the main cause of recurrence), orbital injury (haematoma, double vision), cerebrospinal fluid leak (see [CSF rhinorrhoea](../fistula-de-liquido-cefalorraquideo-nasal/)) and, very rarely, loss of vision.
 
@@ -182,7 +182,7 @@ Follow-up involves periodic **nasal endoscopy** (to check the opening remains pa
 3. Natvig K, Larsen TE. Mucocele of the paranasal sinuses. A retrospective clinical and histological study. *J Laryngol Otol*. 1978;92:1075-82.
 4. Har-El G. Endoscopic management of 108 sinus mucoceles. *Laryngoscope*. 2001;111:2131-4.
 5. Courson AM, Stankiewicz JA, Lal D. Contemporary management of frontal sinus mucoceles: a meta-analysis. *Laryngoscope*. 2014;124:378-86.
-6. Payne SC, et al. Clinical Practice Guideline: Adult Sinusitis Update. *Otolaryngol Head Neck Surg*. 2025 ([AAO-HNS](https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/)).
+6. Payne SC, McKenna M, Buckley J, et al. Clinical practice guideline: adult sinusitis update. *Otolaryngol Head Neck Surg*. 2025;173(5 Suppl):S1-S56. doi:10.1002/ohn.1344 ([AAO-HNS](https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/)).
 7. Lund VJ, Stammberger H, Fokkens WJ, et al. European position paper on the anatomical terminology of the internal nose and paranasal sinuses. *Rhinol Suppl*. 2014;24:1-34.
 8. Watkinson JC, Clarke RW (eds.). *Scott-Brown's Otorhinolaryngology Head and Neck Surgery*. 8th ed. CRC Press; 2018.
 9. Flint PW, et al. (eds.). *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Elsevier; 2021.

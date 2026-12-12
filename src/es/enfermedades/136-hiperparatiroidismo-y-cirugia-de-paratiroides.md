@@ -122,7 +122,7 @@ La cirugía es el único tratamiento curativo y está **indicada en todas las pe
 | **Riñón** | Filtrado glomerular < 60 mL/min; litiasis o nefrocalcinosis en imagen; calciuria > 250 mg/día en mujeres o > 300 mg/día en hombres |
 | **Edad** | Menor de 50 años |
 
-Además, el taller y las guías de la **AAES (2016)** y de **NICE (NG132, 2019)** coinciden en que la cirugía es **razonable en cualquier persona sin contraindicaciones** que la prefiera tras una información adecuada, porque cura la enfermedad, evita el seguimiento indefinido y mejora la densidad ósea. Lo que no está tan claro es cuánto mejora los síntomas inespecíficos: el ensayo sueco **SIPH**, que aleatorizó a 191 personas con hiperparatiroidismo leve a cirugía u observación, no halló diferencias en mortalidad ni en la mayoría de las complicaciones a 10 años (Pretorius y colaboradores, 2022), aunque sí mejoró la densidad ósea en los operados.
+Además, el taller y las guías de la **AAES (2016)** y de **NICE (NG132, 2019)** coinciden en que la cirugía es **razonable en cualquier persona sin contraindicaciones** que la prefiera tras una información adecuada, porque cura la enfermedad, evita el seguimiento indefinido y mejora la densidad ósea. Lo que no está tan claro es cuánto mejora los síntomas inespecíficos: el ensayo escandinavo **SIPH**, que aleatorizó a 191 personas con hiperparatiroidismo leve a cirugía u observación, no halló diferencias en mortalidad ni en las complicaciones estudiadas (cardiovasculares, cerebrovasculares, cáncer, fracturas periféricas y cálculos renales) a 10 años (Pretorius y colaboradores, 2022), aunque sí mejoró la densidad ósea en los operados.
 
 ### La paratiroidectomía
 
@@ -164,7 +164,7 @@ El médico de familia es quien suele encontrar el **calcio alto** en un análisi
 | Calcio muy alto (por encima de 3,5 mmol/L o 14 mg/dL) o síntomas de crisis: confusión, vómitos, deshidratación, arritmia | **Urgente, el mismo día (urgencias / 112)** |
 | Calcio alto con PTH suprimida y sospecha de cáncer (pérdida de peso, dolor óseo, anemia) | **Vía rápida de sospecha de cáncer** |
 | Calcio alto confirmado con PTH alta o inapropiadamente normal, con síntomas, cálculos, osteoporosis o calcio ≥ 2,85 mmol/L | **Preferente** a endocrinología o cirugía endocrina (NICE NG132) |
-| Calcio levemente alto sin síntomas (NICE NG132 propone medir la PTH si el calcio corregido es ≥ 2,6 mmol/L en dos ocasiones, o ≥ 2,5 con síntomas) | Completar el estudio y derivar de forma **normal** |
+| Calcio levemente alto sin síntomas (NICE NG132 propone medir la PTH si el calcio corregido es ≥ 2,6 mmol/L en dos ocasiones, o ≥ 2,5 en dos ocasiones si hay sospecha clínica) | Completar el estudio y derivar de forma **normal** |
 | Masa cervical palpable con calcio muy alto | **Vía rápida** (posible carcinoma de paratiroides; véase [masa cervical en el adulto](../masa-cervical-en-el-adulto/)) |
 | Hiperparatiroidismo secundario a enfermedad renal | Nefrología |
 

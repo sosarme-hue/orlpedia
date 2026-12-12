@@ -33,7 +33,7 @@ Para entenderlo conviene recordar la [anatomía de la laringe](../../oido-nariz-
 | Rasgo | ERGE «clásica» | Reflujo laringofaríngeo |
 |---|---|---|
 | Síntoma guía | Ardor (pirosis) y regurgitación | Carraspeo, globo, ronquera, tos |
-| Ardor de estómago | Casi siempre | Ausente en más de la mitad de los casos |
+| Ardor de estómago | Casi siempre | Con frecuencia ausente |
 | Momento | Sobre todo de noche, tumbado | Sobre todo de día, de pie (episodios en posición erguida) |
 | Esofagitis en la endoscopia | Frecuente | Poco frecuente |
 | Respuesta a los IBP | Buena en la esofagitis | Irregular; en ensayos, similar al placebo en síntomas faríngeos aislados |
@@ -46,7 +46,7 @@ En el **consenso de Dubái** (IFOS, publicado en 2024), un grupo internacional d
 
 - En 2002, el comité de voz, habla y deglución de la **AAO-HNS** estimó que el reflujo estaba detrás de alrededor del **10 %** de las consultas de ORL y de hasta la mitad de los trastornos de la voz atendidos en unidades especializadas.
 - La **ERGE**, con la que se solapa, afecta a un 10-20 % de los adultos de Europa occidental y Norteamérica (estimación habitual de las guías de gastroenterología, como la del American College of Gastroenterology de 2022).
-- La frecuencia real del reflujo laringofaríngeo es **incierta**: los síntomas son inespecíficos, los hallazgos de la laringe se ven también en personas sanas (hasta en el 80 % de voluntarios sin síntomas en algún estudio de la década de 2000) y las pruebas de pH no se hacen de forma sistemática. Por eso se considera un diagnóstico **sobreutilizado**.
+- La frecuencia real del reflujo laringofaríngeo es **incierta**: los síntomas son inespecíficos, los hallazgos de la laringe se ven también en personas sanas (al menos un signo de irritación laríngea en el 83-93 % de 52 voluntarios sanos no fumadores, según el laringoscopio empleado; Milstein y col., 2005) y las pruebas de pH no se hacen de forma sistemática. Por eso se considera un diagnóstico **sobreutilizado**.
 - En **España** no hay estudios poblacionales, aunque estos síntomas son motivo de consulta muy habitual en primaria y en ORL.
 
 ## Causas y factores de riesgo
@@ -172,7 +172,7 @@ El reflujo laringofaríngeo es una situación **crónica y fluctuante** que suel
 
 ## Mitos y realidades
 
-- **«Si no tengo ardor, no puede ser reflujo.»** Falso: la mayoría de las personas con reflujo laringofaríngeo no tienen pirosis.
+- **«Si no tengo ardor, no puede ser reflujo.»** Falso: muchas personas con reflujo laringofaríngeo no tienen pirosis.
 - **«Todo carraspeo es reflujo.»** Falso: el goteo posnasal, el tabaco, la sequedad, el mal uso de la voz y el propio hábito de carraspear son causas muy frecuentes.
 - **«El omeprazol lo cura todo; si no funciona, hay que doblar la dosis siempre.»** Falso: los ensayos muestran respuestas modestas en síntomas faríngeos aislados; si no funciona tras un ensayo bien hecho, hay que revisar el diagnóstico.
 - **«El reflujo causa cáncer de laringe.»** No demostrado: los factores principales son el tabaco y el alcohol.
@@ -190,7 +190,7 @@ Para saber más sobre cuándo preocuparse, consulta [¿cuándo preocuparse por u
 ## Fuentes
 
 1. Koufman JA, Aviv JE, Casiano RR, Shaw GY. Laryngopharyngeal reflux: position statement of the Committee on Speech, Voice, and Swallowing Disorders of the American Academy of Otolaryngology–Head and Neck Surgery. *Otolaryngol Head Neck Surg*. 2002;127:32-5.
-2. Lechien JR, Vaezi MF, Chan WW, et al. The Dubai definition and diagnostic criteria of laryngopharyngeal reflux: the IFOS consensus. *Laryngoscope*. 2024.
+2. Lechien JR, Vaezi MF, Chan WW, et al. The Dubai definition and diagnostic criteria of laryngopharyngeal reflux: the IFOS consensus. *Laryngoscope*. 2024;134(4):1614-24.
 3. Gyawali CP, Yadlapati R, Fass R, et al. Updates to the modern diagnosis of GERD: Lyon consensus 2.0. *Gut*. 2024;73:361-71.
 4. Katz PO, Dunbar KB, Schnoll-Sussman FH, et al. ACG Clinical Guideline for the diagnosis and management of gastroesophageal reflux disease. *Am J Gastroenterol*. 2022;117:27-56.
 5. O'Hara J, Stocken DD, Watson GC, et al. Use of proton pump inhibitors to treat persistent throat symptoms: multicentre, double blind, randomised, placebo controlled trial (TOPPITS). *BMJ*. 2021;372:m4903.
@@ -202,5 +202,6 @@ Para saber más sobre cuándo preocuparse, consulta [¿cuándo preocuparse por u
 11. Stachler RJ, Francis DO, Schwartz SR, et al. Clinical practice guideline: hoarseness (dysphonia) (update). *Otolaryngol Head Neck Surg*. 2018;158(1 Suppl):S1-S42.
 12. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). Versión vigente consultada en diciembre de 2026.
 13. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: centro de información de medicamentos](https://cima.aemps.es/).
+14. Milstein CF, Charbel S, Hicks DM, et al. Prevalence of laryngeal irritation signs associated with reflux in asymptomatic volunteers: impact of endoscopic technique (rigid vs. flexible laryngoscope). *Laryngoscope*. 2005;115:2256-61.
 
 *Fuentes revisadas en diciembre de 2026.*

@@ -44,7 +44,7 @@ The usual starting point is **poor ventilation of the middle ear** due to Eustac
 
 - **Worldwide:** the systematic review by **Onifade and colleagues (2025)**, based on 29 population studies, estimated a prevalence of **3.8%** (about **297 million** people), with bilateral disease in 21.5% and associated **disabling hearing loss** in 62% of cases. The classic WHO-commissioned estimate by **Monasta and colleagues (2012)** put new cases at around 31 million a year, 22.6% in children under 5.
 - **Inequality:** this is a disease of **poverty and poor access to healthcare**. The highest prevalence is reported among Indigenous communities in Australia, Greenland and Alaska, and in parts of sub-Saharan Africa and South Asia. The WHO World Report on Hearing (2021) lists it among the leading preventable causes of hearing loss.
-- **Europe, Spain and the UK:** published prevalence in high-income countries is around **0.5-1%** of the population, varying widely between studies. Neither Spain nor the UK has a national registry; in both, tympanoplasty and mastoidectomy are among the most common otological operations.
+- **Europe, Spain and the UK:** published prevalence in high-income countries is **much lower** than in low- and middle-income countries, varying widely between studies. Neither Spain nor the UK has a national registry; in both, tympanoplasty and mastoidectomy are among the most common otological operations.
 - **Burden:** hearing loss in children affects language and schooling; in adults, the **2024 Lancet Commission on dementia** counts untreated hearing loss among the leading modifiable risk factors for cognitive decline (see [hearing and cognitive decline](../../audiologia/audicion-y-deterioro-cognitivo/)).
 
 ## Causes and risk factors
@@ -110,7 +110,7 @@ Treatment has three aims: **dry the ear**, **remove disease** that may progress,
 ### Medical treatment of discharge
 
 - **Aural toilet**: removing discharge by microsuction or dry mopping. Without cleaning, drops do not reach the middle ear.
-- **Antibiotic [ear drops](../../farmacos/gotas-oticas/)** containing a **quinolone** (ciprofloxacin or ofloxacin), alone or with a steroid. The Cochrane reviews of chronic suppurative otitis media (Brennan-Jones, Head and colleagues, 2020) concluded that **topical quinolones** probably increase resolution of discharge at 1-2 weeks compared with no treatment or with antiseptics, and that **topical antibiotics work better than oral ones**; the certainty of evidence is low to moderate.
+- **Antibiotic [ear drops](../../farmacos/gotas-oticas/)** containing a **quinolone** (ciprofloxacin or ofloxacin), alone or with a steroid. The Cochrane reviews of chronic suppurative otitis media (Brennan-Jones, Head and colleagues, 2020) concluded that **topical quinolones** probably increase resolution of discharge at 1-2 weeks compared with no treatment or with antiseptics; the certainty of evidence is low to moderate.
 - **Avoid aminoglycoside drops** (gentamicin, neomycin, framycetin) when there is a perforation, unless a specialist specifically advises them: they are **potentially ototoxic** (see [ototoxic drugs](../../farmacos/farmacos-ototoxicos/)).
 - **Oral antibiotics**: only when infection is spreading (cellulitis, fever) or as an adjunct in resistant cases; on their own they are not very effective.
 - **Antiseptics** (for example acetic acid or iodine solutions): useful in some low-resource settings; less effective than quinolones according to Cochrane.
@@ -122,7 +122,7 @@ If discharge does not settle after 2-3 weeks of well-delivered treatment, the di
 
 | Technique | What it does | When it is used | Typical results |
 |---|---|---|---|
-| **Myringoplasty / type I [tympanoplasty](../../tratamientos/miringoplastia-y-timpanoplastia/)** | Closes the perforation with a graft (temporalis fascia, cartilage, perichondrium) | Perforation with repeated discharge or hearing loss, wish to swim | Eardrum closure in around 85-90% in series and meta-analyses; better with a dry ear |
+| **Myringoplasty / type I [tympanoplasty](../../tratamientos/miringoplastia-y-timpanoplastia/)** | Closes the perforation with a graft (temporalis fascia, cartilage, perichondrium) | Perforation with repeated discharge or hearing loss, wish to swim | Eardrum closure in the large majority of cases in series and meta-analyses; better with a dry ear |
 | **Tympanoplasty with ossiculoplasty** | Also rebuilds the ossicular chain with a prosthesis or the patient's own reshaped incus | Eroded or fixed ossicles | Variable hearing gain; depends mainly on the state of the stapes |
 | **Canal wall up [mastoidectomy](../../tratamientos/mastoidectomia/)** | Clears the mastoid while keeping the ear canal wall | Extensive mucosal disease, granulations in the mastoid, limited cholesteatoma | Keeps normal anatomy; higher risk of residual cholesteatoma, so follow-up is needed |
 | **Modified radical (canal wall down) mastoidectomy** | Joins the canal and mastoid into one open cavity | Extensive cholesteatoma, recurrence, complications | Fewer recurrences; the cavity needs periodic cleaning |
@@ -130,7 +130,7 @@ If discharge does not settle after 2-3 weeks of well-delivered treatment, the di
 Practical points:
 
 - Surgery is preferably planned with a **dry ear**, although many series find little difference when operating on an ear with mild discharge.
-- **Endoscopic ear surgery** complements or replaces the microscope in selected cases. A meta-analysis in *European Archives of Oto-Rhino-Laryngology* (2023) found no difference in graft success or hearing gain between endoscopic and microscopic type I tympanoplasty, with somewhat shorter operating times endoscopically.
+- **Endoscopic ear surgery** complements or replaces the microscope in selected cases. A meta-analysis of 22 studies in *European Archives of Oto-Rhino-Laryngology* (Elnahal and colleagues, 2023) found no difference in graft success or hearing gain between endoscopic and microscopic type I tympanoplasty, with somewhat shorter operating times endoscopically.
 - Risks: graft failure, worse hearing (a few cases), altered taste from handling the chorda tympani, tinnitus, transient vertigo and, very rarely, facial palsy or total hearing loss in the operated ear.
 
 ### Hearing rehabilitation
@@ -195,14 +195,14 @@ With proper treatment most people achieve a **dry**, stable ear. Tympanoplasty c
 
 ## Sources
 
-1. Onifade A, et al. Epidemiology of chronic suppurative otitis media: systematic review to estimate global prevalence. *J Epidemiol Glob Health*. 2025. doi:10.1007/s44197-025-00396-9.
+1. Onifade A, Katolo HW, Mookerjee S, Bhutta MF. Epidemiology of chronic suppurative otitis media: systematic review to estimate global prevalence. *J Epidemiol Glob Health*. 2025;15:55. doi:10.1007/s44197-025-00396-9.
 2. Monasta L, et al. Burden of disease caused by otitis media: systematic review and global estimates. *PLoS One*. 2012;7(4):e36226.
 3. World Health Organization. [World report on hearing](https://www.who.int/publications/i/item/9789240020481). Geneva: WHO; 2021.
-4. Brennan-Jones CG, et al. Topical antibiotics for chronic suppurative otitis media. *Cochrane Database Syst Rev*. 2020;1:CD013051.
-5. Head K, et al. Topical antiseptics for chronic suppurative otitis media. *Cochrane Database Syst Rev*. 2020;1:CD013055.
+4. Brennan-Jones CG, et al. Topical antibiotics for chronic suppurative otitis media. *Cochrane Database Syst Rev*. 2020;1:CD013051. doi:10.1002/14651858.CD013051.pub2.
+5. Head K, et al. Topical antiseptics for chronic suppurative otitis media. *Cochrane Database Syst Rev*. 2020;1:CD013055. doi:10.1002/14651858.CD013055.pub2.
 6. Chong LY, et al. Systemic antibiotics for chronic suppurative otitis media. *Cochrane Database Syst Rev*. 2021;2:CD013052.
 7. Livingston G, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. *Lancet*. 2024;404:572-628.
-8. Meta-analysis of endoscopic versus microscopic type I tympanoplasty. *Eur Arch Otorhinolaryngol*. 2023. doi:10.1007/s00405-023-08305-1.
+8. Elnahal, Hassan, Maarouf. Comparison of endoscope-assisted and microscope-assisted type I tympanoplasty: a systematic review and meta-analysis. *Eur Arch Otorhinolaryngol*. 2024;281:2243-52. doi:10.1007/s00405-023-08305-1.
 9. Yung M, et al. EAONO/JOS joint consensus statements on the definitions, classification and staging of middle ear cholesteatoma. *J Int Adv Otol*. 2017;13(1):1-8.
 10. Schilder AGM, et al. Otitis media. *Nat Rev Dis Primers*. 2016;2:16063.
 11. National Institute for Health and Care Excellence (NICE). [Hearing loss in adults: assessment and management (NG98)](https://www.nice.org.uk/guidance/ng98). 2018.

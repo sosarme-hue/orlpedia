@@ -119,7 +119,7 @@ Con bujías o balón, por vía endoscópica, se distiende el esfínter. Es poco 
 
 ### Toxina botulínica
 
-La **inyección de toxina botulínica** en el cricofaríngeo, guiada por endoscopia o electromiografía, relaja el músculo durante unos meses (ver [toxina botulínica en ORL](../../tratamientos/inyeccion-de-toxina-botulinica-en-orl/)). Además de tratar, sirve de **prueba terapéutica**: si mejora, es probable que la miotomía también funcione. Puede causar, de forma pasajera, más disfagia o reflujo si difunde a músculos vecinos. En la **disfunción retrógrada**, la toxina es el tratamiento de elección: en la serie de Bastian y Smithson (2019) casi todos los pacientes pudieron eructar tras la inyección, y muchos mantuvieron la mejoría cuando el efecto farmacológico había pasado.
+La **inyección de toxina botulínica** en el cricofaríngeo, guiada por endoscopia o electromiografía, relaja el músculo durante unos meses (ver [toxina botulínica en ORL](../../tratamientos/inyeccion-de-toxina-botulinica-en-orl/)). Además de tratar, sirve de **prueba terapéutica**: si mejora, es probable que la miotomía también funcione. Puede causar, de forma pasajera, más disfagia o reflujo si difunde a músculos vecinos. En la **disfunción retrógrada**, la toxina es el tratamiento de elección: en la serie de Bastian y Smithson (2019), los 51 pacientes consecutivos pudieron eructar tras la inyección y aliviaron los síntomas asociados, y en muchos la mejoría duró más que el efecto farmacológico esperado; es una serie de un solo centro y sin grupo control.
 
 ### Miotomía cricofaríngea
 
@@ -130,7 +130,7 @@ Es el tratamiento más **duradero**:
 
 ### Comparación de tratamientos
 
-En la revisión sistemática de Kocdor y colaboradores (*Laryngoscope*, 2016), que reunió series de pacientes tratados con las tres técnicas, la mejoría de la disfagia fue del orden del **70-80 %**, algo mayor con la **miotomía** que con la dilatación o la toxina, con pocas complicaciones graves. Los estudios son mayoritariamente retrospectivos y heterogéneos.
+En la revisión sistemática de Kocdor y colaboradores (*Laryngoscope*, 2016), que reunió series de pacientes tratados con las tres técnicas, la **mayoría de los pacientes mejoró** con cualquiera de las tres técnicas, con resultados algo mejores con la **miotomía**. Otra revisión sistemática del mismo año (Ashman y colaboradores, *J Laryngol Otol*, 2016) observó más recidivas con la toxina y la dilatación, que pueden convenir en personas mayores o con otras enfermedades, y una eficacia similar con menos morbilidad de la miotomía endoscópica frente a la abierta. Los estudios son mayoritariamente retrospectivos y heterogéneos.
 
 | Tratamiento | Ventajas | Inconvenientes | Para quién |
 |---|---|---|---|
@@ -179,14 +179,15 @@ El pronóstico depende de la causa. En la forma idiopática del anciano con buen
 
 ## Fuentes
 
-1. Kocdor P, Siegel ER, Tulunay-Ugur OE. Cricopharyngeal dysfunction: a systematic review comparing outcomes of dilatation, botulinum toxin injection, and myotomy. *Laryngoscope*. 2016;126(1):135-41.
+1. Kocdor P, Siegel ER, Tulunay-Ugur OE. Cricopharyngeal dysfunction: a systematic review comparing outcomes of dilatation, botulinum toxin injection, and myotomy. *Laryngoscope*. 2016;126(1):135-41. doi:10.1002/lary.25447.
 2. Bastian RW, Smithson ML. Inability to belch and associated symptoms due to retrograde cricopharyngeus dysfunction: diagnosis and treatment. *OTO Open*. 2019;3(1):2473974X19834553.
 3. Omari TI, Ciucci M, Gozdzikowska K, et al. High-resolution pharyngeal manometry and impedance: protocols and metrics—recommendations of a high-resolution pharyngeal manometry international working group. *Dysphagia*. 2020;35(2):281-95.
 4. Cook IJ, Gabb M, Panagopoulos V, et al. Pharyngeal (Zenker's) diverticulum is a disorder of upper esophageal sphincter opening. *Gastroenterology*. 1992;103(4):1229-35.
 5. Baijens LW, Clavé P, Cras P, et al. ESSD-EUGMS white paper: oropharyngeal dysphagia as a geriatric syndrome. *Clin Interv Aging*. 2016;11:1403-28.
 6. Weusten BLAM, Barret M, Bredenoord AJ, et al. Endoscopic management of gastrointestinal motility disorders – part 2: ESGE Guideline. *Endoscopy*. 2020;52(7):600-14.
-7. Labeit B, Michou E, Trapl-Grundschober M, et al. Dysphagia after stroke: research advances in treatment interventions. *Lancet Neurol*. 2024;23(4):418-28.
+7. Labeit B, Michou E, Trapl-Grundschober M, et al. Dysphagia after stroke: research advances in treatment interventions. *Lancet Neurol*. 2024;23(4):418-28. doi:10.1016/S1474-4422(24)00053-X.
 8. Dziewas R, Michou E, Trapl-Grundschober M, et al. European Stroke Organisation and European Society for Swallowing Disorders guideline for the diagnosis and treatment of post-stroke dysphagia. *Eur Stroke J*. 2021;6(3):LXXXIX-CXV.
-9. Cummings CW, Flint PW, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7.ª ed. Elsevier; 2021. Capítulos de trastornos de la deglución.
+9. Flint PW, Haughey BH, Lund VJ, et al., eds. *Cummings Otolaryngology–Head and Neck Surgery*. 7.ª ed. Elsevier; 2021. Capítulos de trastornos de la deglución.
+10. Ashman A, Baldwin DL, Dale OT. Management of isolated cricopharyngeal dysfunction: systematic review. *J Laryngol Otol*. 2016. [PubMed 27194375](https://pubmed.ncbi.nlm.nih.gov/27194375/).
 
 *Fuentes revisadas en diciembre de 2026.*

@@ -121,7 +121,7 @@ La **cirugía endoscópica transnasal** es hoy el tratamiento de elección para 
 |---|---|---|
 | Cierre al primer intento | En torno al 90 % | Metaanálisis de Hegazy y colaboradores (2000) y revisión sistemática de Psaltis y colaboradores (2012) |
 | Cierre tras reintervención | Alrededor del 95-97 % | Mismas revisiones |
-| Fístulas espontáneas | Éxito global alto; recurrencias más frecuentes si persiste la HII | Metaanálisis de 2026 con 47 estudios y unas 2.600 personas: la técnica de reconstrucción y el drenaje lumbar no influyeron de forma significativa en el éxito |
+| Fístulas espontáneas | Éxito global alto; recurrencias más frecuentes si persiste la HII | Metaanálisis de Mughal y colaboradores (*Laryngoscope*, 2026) con 47 estudios y unas 2.600 personas: la técnica de reconstrucción y el drenaje lumbar no influyeron de forma significativa en el éxito |
 | Complicaciones | Meningitis, sinusitis, pérdida de olfato, mucocele, raras complicaciones intracraneales | ICAR 2019 (Wang y colaboradores) |
 
 La **craneotomía** se reserva para defectos que no se alcanzan bien por la nariz (algunos de la pared posterior del seno frontal muy laterales), fracasos repetidos o lesiones cerebrales asociadas que necesitan cirugía abierta.
@@ -201,7 +201,7 @@ Con la reparación endoscópica, la gran mayoría de las fístulas se cierran de
 7. Ratilal BO, Costa J, Pappamikail L, Sampaio C. Antibiotic prophylaxis for preventing meningitis in patients with basilar skull fractures. *Cochrane Database Syst Rev*. 2015;(4):CD004884.
 8. Mollan SP, Davies B, Silver NC, et al. Idiopathic intracranial hypertension: consensus guidelines on management. *J Neurol Neurosurg Psychiatry*. 2018;89:1088-100.
 9. Bernal-Sprekelsen M, Alobid I, Mullol J, Trobat F, Tomás-Barberán M. Closure of cerebrospinal fluid leaks prevents ascending bacterial meningitis. *Rhinology*. 2005;43:277-81.
-10. Metaanálisis sobre el tratamiento de la rinolicuorrea espontánea (47 estudios, 2.586 pacientes; búsqueda hasta junio de 2025), publicado en 2026 (Nuffield Department of Surgical Sciences, Universidad de Oxford, y colaboradores).
+10. Mughal et al. Outcomes of endoscopic management of spontaneous cerebrospinal fluid rhinorrhea: a meta-analysis. *Laryngoscope*. 2026;136:36-49. [doi:10.1002/lary.32428](https://doi.org/10.1002/lary.32428)
 11. Ministerio de Sanidad. Vacunación en grupos de riesgo de todas las edades y en determinadas situaciones (documento vigente).
 12. Centers for Disease Control and Prevention (CDC). Pneumococcal vaccine recommendations (current edition).
 13. Fokkens WJ, Lund VJ, Hopkins C, et al. European Position Paper on Rhinosinusitis and Nasal Polyps 2020 (EPOS 2020). *Rhinology*. 2020;58(Suppl S29):1-464.

@@ -48,7 +48,7 @@ En el buceo, el vértigo y la hipoacusia tras una inmersión pueden deberse a un
 
 - **Vuelos**: en el estudio de Stangerup y colaboradores (*Aviation, Space, and Environmental Medicine*, 1998), con otoscopia tras el aterrizaje en el aeropuerto de Copenhague, presentaban barotrauma alrededor del **10 % de los adultos** y el **22 % de los niños**, una cifra que aumenta en personas resfriadas o con alergia.
 - **Buceo**: el barotrauma del oído medio es la **lesión más frecuente del buceo** con escafandra autónoma y en apnea, especialmente en principiantes; la mayoría de los buceadores lo sufren en algún grado a lo largo de su vida deportiva. El barotrauma del oído interno es mucho menos frecuente.
-- **Oxígeno hiperbárico**: es la complicación más habitual. Una revisión sistemática publicada en *Undersea and Hyperbaric Medicine* en 2025, con 54 estudios y más de 18.000 pacientes, encontró efectos adversos en el **15 %** de los pacientes tratados, la mayoría barotraumas del oído medio, y de estos, casi la mitad leves y solo un 6 % graves. Las series individuales describen frecuencias que van desde menos del 10 % hasta más del 40 % de los pacientes, según la población (intubados, niños, personas que no pueden compensar), el protocolo de compresión y la definición utilizada.
+- **Oxígeno hiperbárico**: es la complicación más habitual. Una revisión sistemática de los efectos adversos otológicos publicada en *Undersea and Hyperbaric Medicine* en 2025 (Voigt y colaboradores), con 54 estudios y más de 18.000 pacientes, encontró efectos adversos en el **15 %** de los pacientes tratados, la mayoría barotraumas del oído medio, y de estos, casi la mitad leves y solo un 6 % graves. Las series individuales describen frecuencias que van desde menos del 10 % hasta más del 40 % de los pacientes, según la población (intubados, niños, personas que no pueden compensar), el protocolo de compresión y la definición utilizada.
 - **España**: no hay registros nacionales; el buceo recreativo y el número de vuelos hacen que sea un motivo de consulta frecuente en verano en atención primaria y en las urgencias de las zonas costeras.
 
 ## Causas y factores de riesgo
@@ -197,8 +197,8 @@ Enseñar las maniobras antes de la primera sesión, comprimir de forma lenta y, 
 
 ## Fuentes
 
-1. Stangerup SE, Tjernström O, Klokker M, et al. Point prevalence of barotitis in children and adults after flight, and effect of autoinflation. *Aviat Space Environ Med*. 1998;69:45-9.
-2. Revisión sistemática de los efectos adversos de la oxigenoterapia hiperbárica (54 estudios, 18.284 pacientes). *Undersea Hyperb Med*. 2025;52(4).
+1. Stangerup SE, Tjernström O, Klokker M, et al. Point prevalence of barotitis in children and adults after flight, and effect of autoinflation. *Aviat Space Environ Med*. 1998;69(1):45-9.
+2. Voigt, Laspro, Thys, Jethanamest, Chiu. Systematic review of otologic adverse events in hyperbaric oxygen therapy. *Undersea Hyperb Med*. 2025;52(4):537-47.
 3. O'Neill OJ, Weitzner ED. The O'Neill grading system for evaluation of the tympanic membrane: a practical approach for clinical hyperbaric patients. *Undersea Hyperb Med*. 2015;42:265-71.
 4. Teed RW. Factors producing obstruction of the auditory tube in submarine personnel. *US Nav Med Bull*. 1944;44:293-306.
 5. Edmonds C, Bennett M, Lippmann J, Mitchell SJ. *Diving and Subaquatic Medicine*. 5.ª ed. Boca Ratón: CRC Press; 2015.

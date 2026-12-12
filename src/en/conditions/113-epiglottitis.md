@@ -33,7 +33,7 @@ There are two profiles:
 
 - **Before the Hib vaccine**, childhood epiglottitis was a recognised cause of sudden death from asphyxia in young children. After the vaccine entered national schedules (in Spain generally in the late 1990s, in the UK in 1992), paediatric cases fell dramatically, by more than 90% according to series from several countries.
 - **In adults**, population series from Scandinavia, the UK and the United States describe incidences of roughly 1 to 3 cases per 100,000 people per year, with no fall after childhood vaccination and a rising trend in some series, partly because flexible endoscopy detects more cases. The mean age is between 40 and 50, with a slight male predominance.
-- **Mortality**: in the national analysis by Shah and Stocks (*Laryngoscope*, 2010) of hospital admissions in the United States it was below 1%; deaths cluster among patients diagnosed late, those with sudden obstruction outside hospital, or those with serious underlying illness.
+- **Mortality**: in the national analysis by Shah and Stocks (*Laryngoscope*, 2010) of hospital admissions in the United States it was 0.89% (about 36 deaths a year), mostly in adults; deaths cluster among patients diagnosed late, those with sudden obstruction outside hospital, or those with serious underlying illness.
 - **Spain and the UK**: there are no published specific registries of epiglottitis; cases are captured within invasive *H. influenzae* disease, which is notifiable. In the European Union, the ECDC reports invasive *H. influenzae* disease annually, and **non-typeable** strains rather than serotype b now predominate.
 
 ## Causes and risk factors
@@ -98,7 +98,7 @@ The golden rule is **do nothing that upsets the child**: no throat examination w
 Every suspected case is managed in hospital with **oxygen**, the patient **sitting up** and the team ready. Decisions depend on severity:
 
 - **Children with confirmed epiglottitis**: almost always intubated electively in theatre under inhalational anaesthesia, keeping spontaneous breathing, with the ENT surgeon ready for rigid bronchoscopy or tracheostomy.
-- **Adults**: many are managed with **close observation** in a high-dependency or intensive care unit, with repeated endoscopy. Roughly 10-20% need an airway intervention, depending on the series. Stridor, respiratory distress, symptoms of less than 24 hours, needing to sit upright, diabetes and an abscess are associated with higher risk.
+- **Adults**: many are managed with **close observation** in a high-dependency or intensive care unit, with repeated endoscopy. Roughly 10-20% need an airway intervention, depending on the series; in the US national analysis by Shah and Stocks (2010), 13% of admitted patients were intubated and 3.6% needed a tracheostomy. Stridor, respiratory distress, symptoms of less than 24 hours, needing to sit upright, diabetes and an abscess are associated with higher risk.
 - When needed, **awake fibreoptic intubation** is preferred and, if not possible, **tracheostomy or cricothyroidotomy** under local anaesthesia (see [tracheostomy and tracheostomy care](../../tratamientos/traqueotomia-y-cuidados-de-la-traqueostomia/) and [stridor and acute airway obstruction](../../urgencias/estridor-y-obstruccion-aguda-de-la-via-aerea/)).
 
 ### 2. Antibiotics

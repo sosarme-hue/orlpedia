@@ -11,7 +11,7 @@ rel: sintomas/dificultad-para-tragar, pruebas/evaluacion-endoscopica-de-la-deglu
 **En resumen**
 
 - **Qué es:** La dificultad para preparar el bolo en la boca y hacerlo pasar por la faringe hasta el esófago de forma **eficaz** (sin que queden restos) y **segura** (sin que entre en la vía aérea). No es una enfermedad, sino un trastorno con muchas causas, sobre todo neurológicas y del envejecimiento.
-- **Cuánto afecta:** Según el documento de posición de las sociedades europeas de deglución y de geriatría (ESSD-EUGMS, 2016), la presentan el **30-40 % de las personas mayores que viven en su casa**, alrededor del **44 %** de las ingresadas en unidades de agudos de geriatría y **hasta el 60 %** de las que viven en residencias; tras un ictus agudo, entre el **37 y el 78 %** según el método de detección (Martino, 2005).
+- **Cuánto afecta:** Según el documento de posición de las sociedades europeas de deglución y de geriatría (ESSD-EUGMS, 2016), es un problema frecuente y grave en todos los perfiles de personas mayores, que afecta a una parte importante de las que viven en su casa y a una proporción aún mayor de las hospitalizadas y de las que viven en residencias, y sigue infradiagnosticada; tras un ictus agudo, entre el **37 y el 78 %** según el método de detección (Martino, 2005).
 - **Síntomas o cómo se detecta:** Tos o carraspeo al comer o beber, voz «mojada» tras tragar, atragantamientos, necesidad de tragar varias veces, restos de comida en la boca, comidas que se alargan, pérdida de peso y neumonías repetidas. Se detecta con cuestionarios y pruebas de cribado (EAT-10, método de exploración clínica volumen-viscosidad) y se confirma con [evaluación endoscópica (FEES)](../../pruebas/evaluacion-endoscopica-de-la-deglucion/) o [videofluoroscopia](../../pruebas/videofluoroscopia-de-la-deglucion/).
 - **Tratamiento y seguimiento:** Tratar la causa cuando se puede, adaptar la textura de los alimentos y la viscosidad de los líquidos, posturas y maniobras, higiene oral, [rehabilitación de la deglución](../../audiologia/rehabilitacion-de-la-deglucion/) con logopeda y vigilancia del estado nutricional; en casos graves, sonda o gastrostomía.
 - **Cuándo consultar o ir a urgencias:** Consulta si toses al comer, pierdes peso o tienes neumonías repetidas. Ve a urgencias o llama al **112** si la comida se queda atascada y no puedes respirar, hablar o tragar la saliva, o si la dificultad para tragar aparece de golpe junto con debilidad, alteración del habla o asimetría de la cara (posible ictus).
@@ -36,10 +36,10 @@ El grupo de Pere Clavé, en Mataró, y la Sociedad Europea de Trastornos de la D
 
 ## Cuánto afecta
 
-- **Personas mayores**: el documento ESSD-EUGMS (Baijens y colaboradores, 2016) estima una prevalencia del 30-40 % en mayores que viven en la comunidad, de alrededor del 44 % en los ingresados en unidades geriátricas de agudos y de hasta el 60 % en residencias.
+- **Personas mayores**: el documento ESSD-EUGMS (Baijens y colaboradores, 2016) la describe como un síndrome geriátrico frecuente y grave, con una prevalencia que aumenta de los mayores que viven en la comunidad a los hospitalizados y, sobre todo, a los que viven en residencias, y que sigue infradiagnosticado y sin tratar en muchos centros.
 - **Ictus**: la revisión sistemática de Martino y colaboradores (*Stroke*, 2005) halló entre un 37 y un 45 % con métodos de cribado, un 51-55 % con exploración clínica y un 64-78 % con pruebas instrumentales. Muchos pacientes mejoran en las primeras semanas, pero una parte queda con secuelas.
 - **Enfermedades neurodegenerativas**: es casi constante en la **esclerosis lateral amiotrófica** avanzada y muy frecuente en la **enfermedad de Parkinson**: en el metaanálisis de Kalf (2012) la refería alrededor de un tercio de los pacientes, pero las pruebas objetivas la mostraban en más del 80 %. También en la demencia, la esclerosis múltiple y las miopatías.
-- **Cáncer de cabeza y cuello**: más de la mitad de los pacientes tratados con radioterapia o quimiorradioterapia presentan algún grado de disfagia durante el tratamiento, y una parte la mantiene a largo plazo por fibrosis.
+- **Cáncer de cabeza y cuello**: muchos pacientes tratados con radioterapia o quimiorradioterapia presentan algún grado de disfagia durante el tratamiento, y una parte la mantiene a largo plazo por fibrosis.
 - **España**: no hay un registro nacional. Por la proporción de personas mayores, la disfagia afecta a cientos de miles de personas y está muy infradiagnosticada: en estudios del grupo de Mataró, la mayoría de los ancianos con disfagia no estaban diagnosticados ni recibían tratamiento.
 
 Sus consecuencias son graves: en el anciano hospitalizado, la disfagia se asocia de forma independiente a **neumonía por aspiración**, **desnutrición**, **reingresos**, mayor estancia, institucionalización y **mortalidad**, además de un deterioro de la calidad de vida, el aislamiento social y la ansiedad a la hora de comer.
@@ -77,7 +77,7 @@ Aumentan el riesgo de neumonía por aspiración: la **mala higiene oral** (más 
 
 En las personas con deterioro cognitivo los síntomas son menos evidentes: negarse a comer, retener la comida en la boca o tardar mucho puede ser la única pista. Muchas familias lo atribuyen «a la edad».
 
-**Importante**: la ausencia de tos no garantiza que la deglución sea segura. Hasta la mitad de las aspiraciones en el ictus pueden ser silentes, por lo que se recomienda un cribado formal y no solo observar si la persona tose.
+**Importante**: la ausencia de tos no garantiza que la deglución sea segura. Una parte importante de las aspiraciones tras un ictus son silentes, por lo que se recomienda un cribado formal y no solo observar si la persona tose.
 
 ## Diagnóstico
 
@@ -86,7 +86,7 @@ En las personas con deterioro cognitivo los síntomas son menos evidentes: negar
 El objetivo es identificar pronto a quién hay que estudiar y proteger mientras tanto:
 
 - **Cuestionario EAT-10** (Belafsky, 2008): diez preguntas que la persona puntúa de 0 a 4; una suma de 3 o más sugiere riesgo de disfagia. Está validado en castellano.
-- **Método de exploración clínica volumen-viscosidad (MECV-V)**, desarrollado en Mataró (Clavé, 2008): se administran volúmenes crecientes (5, 10 y 20 ml) de líquido con tres viscosidades (néctar, líquido y pudin) controlando signos de seguridad (tos, cambio de voz, caída de la saturación de oxígeno) y de eficacia (sello labial, residuos, deglución fraccionada). Su sensibilidad para detectar alteraciones de la seguridad es alta (superior al 90 % en los estudios de validación) y orienta qué textura y volumen son seguros.
+- **Método de exploración clínica volumen-viscosidad (MECV-V)**, desarrollado en Mataró (Clavé, 2008): se administran volúmenes crecientes (5, 10 y 20 ml) de líquido con tres viscosidades (néctar, líquido y pudin) controlando signos de seguridad (tos, cambio de voz, caída de la saturación de oxígeno) y de eficacia (sello labial, residuos, deglución fraccionada). Su sensibilidad para detectar alteraciones de la seguridad es alta (en el estudio de validación de Clavé, 2008) y orienta qué textura y volumen son seguros.
 - **Pruebas de agua** (de 3 onzas, de 90 ml, test de Daniels, GUSS en el ictus): sencillas, pero sin información sobre la textura ideal.
 
 La guía conjunta de la Organización Europea del Ictus y la ESSD (Dziewas, 2021) recomienda **cribar a todos los pacientes con ictus antes de darles cualquier alimento, bebida o medicación por boca**, y la guía NICE de rehabilitación del ictus (NG236, 2023) insiste en la valoración por el logopeda cuando el cribado es anormal.
@@ -211,7 +211,7 @@ Depende de la causa: tras un ictus muchas personas recuperan una deglución segu
 3. Martino R, Foley N, Bhogal S, et al. Dysphagia after stroke: incidence, diagnosis, and pulmonary complications. *Stroke*. 2005;36(12):2756-63.
 4. Dziewas R, Michou E, Trapl-Grundschober M, et al. European Stroke Organisation and European Society for Swallowing Disorders guideline for the diagnosis and treatment of post-stroke dysphagia. *Eur Stroke J*. 2021;6(3):LXXXIX-CXV.
 5. National Institute for Health and Care Excellence. [Stroke rehabilitation in adults (NG236)](https://www.nice.org.uk/guidance/ng236). 2023.
-6. Labeit B, Michou E, Trapl-Grundschober M, et al. Dysphagia after stroke: research advances in treatment interventions. *Lancet Neurol*. 2024;23(4):418-28.
+6. Labeit B, Michou E, Trapl-Grundschober M, et al. Dysphagia after stroke: research advances in treatment interventions. *Lancet Neurol*. 2024;23(4):418-28. doi:10.1016/S1474-4422(24)00053-X.
 7. Clavé P, Arreola V, Romea M, et al. Accuracy of the volume-viscosity swallow test for clinical screening of oropharyngeal dysphagia and aspiration. *Clin Nutr*. 2008;27(6):806-15.
 8. Belafsky PC, Mouadeb DA, Rees CJ, et al. Validity and reliability of the Eating Assessment Tool (EAT-10). *Ann Otol Rhinol Laryngol*. 2008;117(12):919-24.
 9. Rosenbek JC, Robbins JA, Roecker EB, et al. A penetration-aspiration scale. *Dysphagia*. 1996;11(2):93-8.

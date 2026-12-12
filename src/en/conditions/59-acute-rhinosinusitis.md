@@ -122,7 +122,7 @@ A Cochrane review (Lemiengre and colleagues, 2018) concluded that, in adults wit
 | Systemically very unwell, immunosuppressed or serious underlying illness | Early antibiotic and careful medical assessment |
 | Suspected complication (orbit, intracranial) | **Hospital A&E**: intravenous antibiotics, imaging and ENT |
 
-The 2025 AAO-HNS update proposes **watchful waiting as the initial option** for healthy adults with mild or moderate bacterial sinusitis and **shorter** antibiotic courses than before. When treatment is chosen, first choice in Spain and the United States is **amoxicillin** (with or without clavulanic acid, depending on resistance risk), and in the UK NICE recommends **phenoxymethylpenicillin**; alternatives exist for penicillin allergy. The choice, dose and duration are for the prescriber according to the product information and local guidelines (see [antibiotics in ENT infections](../../farmacos/antibioticos-en-las-infecciones-orl/)).
+The 2025 AAO-HNS update proposes **watchful waiting as the initial option** for healthy adults with mild or moderate bacterial sinusitis and **shorter** antibiotic courses than before (5-7 days for most adults, compared with 5-10 days in the 2015 guideline). When treatment is chosen, first choice in Spain and the United States is **amoxicillin** (with or without clavulanic acid, depending on resistance risk), and in the UK NICE recommends **phenoxymethylpenicillin**; alternatives exist for penicillin allergy. The choice, dose and duration are for the prescriber according to the product information and local guidelines (see [antibiotics in ENT infections](../../farmacos/antibioticos-en-las-infecciones-orl/)).
 
 ### In children
 

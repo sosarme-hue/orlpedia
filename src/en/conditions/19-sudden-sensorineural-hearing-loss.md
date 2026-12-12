@@ -115,7 +115,7 @@ Treatment should start **as soon as possible**. Most of the benefit is obtained 
 
 | Treatment | What guidelines say | Evidence and comments |
 |---|---|---|
-| **[Systemic steroids](../../farmacos/corticoides-sistemicos-en-orl/)** (oral or intravenous) | AAO-HNS 2019: option as initial treatment within 2 weeks. SEORL-CCC consensus 2019: first-line treatment | The standard, although placebo-controlled trials are few and old. The German **HODOKORT** trial (*NEJM Evidence*, 2024; around 300 adults at about 40 centres) found no advantage of high doses over the standard dose, and more adverse effects |
+| **[Systemic steroids](../../farmacos/corticoides-sistemicos-en-orl/)** (oral or intravenous) | AAO-HNS 2019: option as initial treatment within 2 weeks. SEORL-CCC consensus 2019: first-line treatment | The standard, although placebo-controlled trials are few and old. The German **HODOKORT** trial (*NEJM Evidence*, 2024; 325 adults at 39 centres in Germany) found no advantage of high doses over the standard dose, and more adverse effects |
 | **[Intratympanic steroids](../../tratamientos/tratamientos-intratimpanicos/)** | AAO-HNS: recommended as **salvage** if recovery is incomplete at 2-6 weeks; initial option if systemic steroids are contraindicated | Cochrane review (Plontke, 2022): low-certainty evidence; as salvage it may add some improvement. Avoids systemic effects (useful in diabetes) |
 | **Combined systemic + intratympanic** | Option in some centres | Additional benefit uncertain |
 | **Hyperbaric oxygen** | AAO-HNS: option combined with steroids within 2 weeks of onset, or as salvage within a month | Cochrane review (Bennett, 2012): possible improvement in some patients, limited evidence; limited availability and cost |
@@ -179,14 +179,14 @@ There is no specific prevention. Helpful measures include controlling cardiovasc
 
 1. Chandrasekhar SS, et al. Clinical practice guideline: Sudden hearing loss (update). *Otolaryngol Head Neck Surg*. 2019;161(1 Suppl):S1-S45.
 2. Plaza G, et al. Update on consensus on diagnosis and treatment of idiopathic sudden sensorineural hearing loss. *Acta Otorrinolaringol Esp*. 2019;70(5):290-300.
-3. Plontke SK, et al. High-dose glucocorticoids for the treatment of sudden hearing loss (HODOKORT). *NEJM Evidence*. 2024;3(1).
+3. Plontke SK, et al. High-dose glucocorticoids for the treatment of sudden hearing loss (HODOKORT). *NEJM Evid*. 2024;3(1):EVIDoa2300172. doi:10.1056/EVIDoa2300172.
 4. Plontke SK, et al. Intratympanic corticosteroids for sudden sensorineural hearing loss. *Cochrane Database Syst Rev*. 2022;7:CD008080.
 5. Bennett MH, et al. Hyperbaric oxygen for idiopathic sudden sensorineural hearing loss and tinnitus. *Cochrane Database Syst Rev*. 2012;10:CD004739.
 6. Siegel LG. The treatment of idiopathic sudden sensorineural hearing loss. *Otolaryngol Clin North Am*. 1975;8:467-73.
 7. Lin HC, et al. Sudden sensorineural hearing loss increases the risk of stroke: a 5-year follow-up study. *Stroke*. 2008;39:2744-8.
 8. Kuhn M, et al. Sudden sensorineural hearing loss: a review of diagnosis, treatment, and prognosis. *Trends Amplif*. 2011;15:91-105.
 9. ENT UK. [Sudden onset sensorineural hearing loss: guidance](https://www.entuk.org/). London: ENT UK.
-10. Current role of the nonsteroid treatment of idiopathic sudden sensorineural hearing loss (ISSNHL): a narrative review. *J Clin Med*. 2025.
+10. Rodríguez-Izquierdo, et al. Current role of the nonsteroid treatment of idiopathic sudden sensorineural hearing loss (ISSNHL): a narrative review. *J Clin Med*. 2025;14(8):2811. doi:10.3390/jcm14082811.
 11. National Institute for Health and Care Excellence. [Hearing loss in adults: assessment and management (NG98)](https://www.nice.org.uk/guidance/ng98). 2018.
 
 *Sources reviewed in December 2026.*

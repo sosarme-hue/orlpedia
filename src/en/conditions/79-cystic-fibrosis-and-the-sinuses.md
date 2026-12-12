@@ -11,7 +11,7 @@ rel: enfermedades/rinosinusitis-cronica-con-polipos-nasales, tratamientos/cirugi
 **In brief**
 
 - **What it is:** Involvement of the nose and paranasal sinuses in **cystic fibrosis (CF)**, a genetic condition in which a chloride channel (the CFTR protein) works poorly and secretions become thick. In the sinuses it causes **chronic rhinosinusitis**, often with **nasal polyps**, and acts as a reservoir of bacteria that infect the lungs.
-- **How common it is:** CF affects about 100,000 people worldwide and, according to newborn screening programmes, around 1 in 5,000-6,000 newborns in Spain (in the UK, about 1 in 2,500). Sinus changes on CT are found in practically everyone with CF, and polyps in between 6% and 50% depending on the series.
+- **How common it is:** CF affects about 100,000 people worldwide and, between 1 in 2,500 and 1 in 6,000 newborns in Europe depending on the country (in the UK, about 1 in 2,500); in Spain, every region has screened newborns for CF since 2015. Sinus changes on CT are found in practically everyone with CF, and polyps in between 6% and 48% depending on the series.
 - **Symptoms or how it is found:** Blocked nose, thick mucus, postnasal drip, loss of smell, facial pain and headache, snoring; many children complain little despite opacified sinuses. It is assessed with nasal endoscopy, questionnaires such as SNOT-22, and CT when surgery is being considered.
 - **Treatment and follow-up:** High-volume nasal rinses, intranasal steroids if there are polyps, antibiotics guided by cultures, endoscopic sinus surgery in selected cases and, above all, **CFTR modulators** (such as elexacaftor-tezacaftor-ivacaftor), which clearly improve nasal symptoms and imaging. Hearing monitoring for anyone receiving aminoglycosides.
 - **When to get help:** Raise persistent nasal blockage, loss of smell or worsening breathing with your CF team. Seek emergency care if you develop swelling around the eye, double vision, severe headache with fever or neck stiffness, or confusion.
@@ -39,11 +39,11 @@ In addition, a small proportion of people with chronic rhinosinusitis without CF
 |---|---|---|
 | **Worldwide** | More than 100,000 people with diagnosed CF | International CF registries |
 | **Europe** | About 50,000 people in the European Cystic Fibrosis Society (ECFS) registry; incidence between 1 in 2,500 and 1 in 6,000 births depending on the country | ECFS registry reports |
-| **Spain** | Around 1 in 5,000-6,000 newborns; newborn screening for CF is part of the National Health System's common service portfolio | Regional newborn screening programmes; Spanish Ministry of Health |
+| **Spain** | Newborn screening for CF in every region since 2015; newborn screening for CF is part of the National Health System's common service portfolio | Regional newborn screening programmes; Spanish Ministry of Health |
 | **United Kingdom** | More than 11,000 people with CF; about 1 in 2,500 births | UK Cystic Fibrosis Registry |
-| **Sinuses** | CT changes in practically everyone with CF; polyps in 6-50% depending on age and series; nasal symptoms reported by fewer | Review by Chaaban and colleagues (2013) and EPOS 2020 |
+| **Sinuses** | CT changes in practically everyone with CF; polyps in 6-48% depending on age and series; nasal symptoms reported by fewer | Literature reviews and EPOS 2020 |
 
-**Life expectancy** for people with CF has risen dramatically: in European and UK registries the predicted median survival now exceeds 50 years, and it is expected to keep rising with CFTR modulators. As a result, more and more adults with CF are seeking help for nasal, smell and quality-of-life problems.
+**Life expectancy** for people with CF has risen dramatically: in the UK registry, the median predicted survival for babies born with CF today is 66.2 years (2024 report), and it is expected to keep rising with CFTR modulators. As a result, more and more adults with CF are seeking help for nasal, smell and quality-of-life problems.
 
 ## Causes and risk factors
 
@@ -191,12 +191,12 @@ Sinus disease in CF is **chronic**, but with modulators many people notice a cle
 1. Fokkens WJ, Lund VJ, Hopkins C, et al. European Position Paper on Rhinosinusitis and Nasal Polyps 2020 (EPOS 2020). *Rhinology*. 2020;58(Suppl S29):1-464.
 2. Chaaban MR, Kejner A, Rowe SM, Woodworth BA. Cystic fibrosis chronic rhinosinusitis: a comprehensive review. *Am J Rhinol Allergy*. 2013;27:387-95.
 3. Middleton PG, Mall MA, Dřevínek P, et al. Elexacaftor-tezacaftor-ivacaftor for cystic fibrosis with a single Phe508del allele. *N Engl J Med*. 2019;381:1809-19.
-4. DiMango E, Overdevest J, Keating C, et al. Effect of highly effective modulator treatment on sinonasal symptoms in cystic fibrosis. *J Cyst Fibros*. 2021;20:460-3.
-5. Southern KW, Addy C, Bell SC, et al. Standards for the care of people with cystic fibrosis; establishing and maintaining health. *J Cyst Fibros*. 2024;23:12-28.
+4. DiMango E, Overdevest J, Keating C, et al. Effect of highly effective modulator treatment on sinonasal symptoms in cystic fibrosis. *J Cyst Fibros*. 2021;20:460-3. [doi:10.1016/j.jcf.2020.07.002](https://doi.org/10.1016/j.jcf.2020.07.002)
+5. Southern KW, Addy C, Bell SC, et al. Standards for the care of people with cystic fibrosis; establishing and maintaining health. *J Cyst Fibros*. 2024;23:12-28. [doi:10.1016/j.jcf.2023.12.002](https://doi.org/10.1016/j.jcf.2023.12.002)
 6. Castellani C, Duff AJA, Bell SC, et al. ECFS best practice guidelines: the 2018 revision. *J Cyst Fibros*. 2018;17:153-78.
 7. National Institute for Health and Care Excellence (NICE). [Cystic fibrosis: diagnosis and management (NG78)](https://www.nice.org.uk/guidance/ng78). 2017.
 8. European Cystic Fibrosis Society. ECFS Patient Registry annual data reports.
-9. Cystic Fibrosis Trust. UK Cystic Fibrosis Registry annual data report.
+9. Cystic Fibrosis Trust. [UK Cystic Fibrosis Registry: 2024 annual data report](https://www.cysticfibrosis.org.uk/about-us/uk-cf-registry/reporting-and-resources/2024-registry-report-highlights). 2025.
 10. Ministerio de Sanidad (Spain). Programa de cribado neonatal del Sistema Nacional de Salud.
 11. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: centro de información de medicamentos](https://cima.aemps.es/).
 12. U.S. Food and Drug Administration. Approval of vanzacaftor/tezacaftor/deutivacaftor for cystic fibrosis. December 2024.

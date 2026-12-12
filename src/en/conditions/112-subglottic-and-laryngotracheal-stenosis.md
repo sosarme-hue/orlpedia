@@ -117,13 +117,13 @@ Decisions are made by specialist airway teams (ENT, thoracic surgery, anaesthesi
 
 ### Comparing treatments in idiopathic subglottic stenosis
 
-The prospective multicentre study by the North American NoAAC consortium (Gelbard, *JAMA Otolaryngology*, 2020), involving more than 800 women, compared the three main strategies; the five-year update (Tierney, 2023) confirmed the pattern:
+The prospective multicentre study by the North American NoAAC consortium (Gelbard, *JAMA Otolaryngology*, 2020), involving 810 patients with idiopathic subglottic stenosis, compared the three main strategies: at 3 years, 28% needed a further operation after dilatation, 12% after endoscopic resection with adjuvant therapy and 1% after cricotracheal resection. The five-year update (Tierney and colleagues, 2023; 487 patients re-enrolled) confirmed the same order, with recurrence rates of 50%, 30% and 5% respectively:
 
 | Strategy | Recurrence | Voice and quality of life | Comment |
 |---|---|---|---|
-| **Endoscopic dilatation** | Highest: repeat procedures common | Preserves the voice | Most widely used because it is simple |
-| **Endoscopic resection with adjuvant therapy** | Intermediate | Good | Needs expertise; prolonged medical treatment |
-| **Open cricotracheal resection** | Lowest | Greater early voice change | Major surgery; best long-term control |
+| **Endoscopic dilatation** | Highest (28% at 3 years; 50% at 5 years) | Preserves the voice | Most widely used because it is simple |
+| **Endoscopic resection with adjuvant therapy** | Intermediate (12% at 3 years; 30% at 5 years) | Good | Needs expertise; prolonged medical treatment |
+| **Open cricotracheal resection** | Lowest (1% at 3 years; 5% at 5 years) | Best quality of life when successful, but worse long-term voice and greater perioperative risk | Major surgery; best long-term control |
 
 The choice is a **shared decision** between the patient and the team, weighing how often repeat procedures are needed against the risks of open surgery and voice change.
 
@@ -180,12 +180,12 @@ Laryngotracheal stenosis is a **chronic condition that tends to recur**, especia
 2. McCaffrey TV. Classification of laryngotracheal stenosis. *Laryngoscope*. 1992;102(12):1335-40.
 3. Monnier P, Dikkers FG, Eckel H, et al. Preoperative assessment and classification of benign laryngotracheal stenosis: a consensus paper of the European Laryngological Society. *Eur Arch Otorhinolaryngol*. 2015;272(10):2885-96.
 4. Gelbard A, Francis DO, Sandulache VC, et al. Causes and consequences of adult laryngotracheal stenosis. *Laryngoscope*. 2015;125(5):1137-43.
-5. Gelbard A, Anderson C, Berry LD, et al. Comparative treatment outcomes for patients with idiopathic subglottic stenosis. *JAMA Otolaryngol Head Neck Surg*. 2020;146(1):20-9.
-6. Tierney WS, Huang LC, Chen SC, et al. Comparative treatment outcomes for idiopathic subglottic stenosis: 5-year update. *Otolaryngol Head Neck Surg*. 2023.
+5. Gelbard A, Anderson C, Berry LD, et al. Comparative treatment outcomes for patients with idiopathic subglottic stenosis. *JAMA Otolaryngol Head Neck Surg*. 2020;146(1):20-9. doi:10.1001/jamaoto.2019.3022.
+6. Tierney WS, Huang LC, Chen SC, et al. Comparative treatment outcomes for idiopathic subglottic stenosis: 5-year update. *Otolaryngol Head Neck Surg*. 2023;168(6):1570-5. [PubMed 36939627](https://pubmed.ncbi.nlm.nih.gov/36939627/).
 7. Nouraei SAR, Ma E, Patel A, Howard DJ, Sandhu GS. Estimating the population incidence of adult post-intubation laryngotracheal stenosis. *Clin Otolaryngol*. 2007;32(5):411-2.
 8. Piazza C, Filauro M, Dikkers FG, et al. Long-term intubation and high rate of tracheostomy in COVID-19 patients might determine an unprecedented increase of airway stenoses: a call to action from the European Laryngological Society. *Eur Arch Otorhinolaryngol*. 2021;278(1):1-7.
 9. Grillo HC, Mathisen DJ, Wain JC. Laryngotracheal resection and reconstruction for subglottic stenosis. *Ann Thorac Surg*. 1992;53(1):54-63.
 10. Empey DW. Assessment of upper airways obstruction. *Br Med J*. 1972;3(5825):503-5.
-11. Cummings CW, Flint PW, et al. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Elsevier; 2021. Chapters on adult and paediatric laryngotracheal stenosis.
+11. Flint PW, Haughey BH, Lund VJ, et al., eds. *Cummings Otolaryngology–Head and Neck Surgery*. 7th ed. Elsevier; 2021. Chapters on adult and paediatric laryngotracheal stenosis.
 
 *Sources reviewed in December 2026.*
