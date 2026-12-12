@@ -1,0 +1,53 @@
+Lote K01 — datos no verificados del todo (12/12/2026)
+Nota general: el cupo de búsquedas web de la sesión estaba agotado; solo se pudieron consultar por WebFetch las entradas de Wikipedia (en inglés) de los seis personajes. Lo demás procede de memoria y de las fuentes clásicas citadas.
+
+01 Bartolomeo Eustachi
+- Fecha de nacimiento (entre 1500 y 1510; «hacia 1510») y muerte (agosto de 1574, camino de Fossombrone): confirmadas en Wikipedia; día exacto (27 de agosto) no puesto.
+- Conocimiento de hebreo y árabe, gota, mención de Alcmeón de Crotona: de memoria.
+- Carta De auditus organis escrita «hacia 1562»: aproximado.
+- Que Valsalva acuñó «tuba Eustachiana» en 1704: Wikipedia de Valsalva confirma que le dio nombre; el año 1704 se infiere de De aure humana.
+- Tensor del tímpano, nervio abducens, conducto torácico «en el caballo», válvula de Eustaquio, Libellus de dentibus (1563): de memoria (Wikipedia confirma dientes, suprarrenales 1563, conducto torácico y válvula).
+- Tabulae: 47 láminas con Pini, publicadas en 1714 por Lancisi (confirmado); fecha de grabado «hacia 1552», 39 láminas inéditas, marco graduado con coordenadas y editor Francesco Gonzaga (imprenta romana de 1714): de memoria.
+- Schilder 2015 Clin Otolaryngol 40(5):407-411 y NICE IPG665 (2019): de memoria, volumen/páginas sin comprobar.
+- Entrada de Britannica citada sin URL (no verificada).
+
+02 Antonio Maria Valsalva
+- Fechas (17-1-1666 Imola; 2-2-1723 Bolonia, ictus), Malpighi, Morgagni (edición y biografía 1740), De aure humana 1704, nombre de la trompa, senos de Valsalva póstumos (1740), trato humano a enfermos mentales, anécdota del pus gangrenoso, disfasia previa al ictus: confirmados en Wikipedia.
+- Doctorado en 1687, cirujano del Hospital de los Incurables, «más de mil cabezas», «unos dieciséis años» de disecciones, ligamentos del pabellón: de memoria.
+- Atribución de la primera observación de un estribo anquilosado (otosclerosis): tradición historiográfica, no confirmada; redactado como «se le atribuye».
+- REVERT (Lancet 2015;386:1747-53): 43 % frente a 17 %, de memoria.
+- Yale SH, Clin Med Res 2005;3(1):35-38: de memoria. Imprenta de 1704 (Pisarius) y edición de 1740 (Pitteri, Venecia): de memoria.
+
+03 Prosper Ménière
+- Fechas (18-6-1799 Angers; 7-2-1862 París), doctorado 1828, Dupuytren, cólera y Legión de Honor: confirmados en Wikipedia (sin año del cólera: 1832 es de memoria).
+- Nombramiento en 1838 sucediendo a Itard; causa de la muerte (neumonía): de memoria, redactado con «probablemente».
+- Presentación en enero de 1861 y referencia Gazette médicale de Paris 1861;16:597-601: de memoria.
+- Caso de la joven con exudado en los conductos semicirculares (posible leucemia): de memoria.
+- Que él firmara «Menière» y su hijo Émile fijara «Ménière»: Wikipedia solo dice que el hijo usó la grafía Ménière.
+- Charcot y el término «vértigo de Ménière» en la década de 1870; diario publicado por su hijo en 1903; obras sobre los poetas latinos y Cicerón: de memoria.
+- Hallpike y Cairns 1938 (J Laryngol Otol 53:625-655), Baloh 2001 (Arch Neurol 58:1151-6), Lopez-Escamez 2015, Basura 2020, BEMED 2016: de memoria; no se encontraron/verificaron fuentes de 2023-2026 específicas.
+
+04 Manuel García
+- 17-3-1805 (Madrid según la tradición; posible Zafra), muerte 1-7-1906 en Londres, Royal Academy 1848-1895, doctorado honoris causa de Königsberg, Proc R Soc 1855;7:399-410, alumnos: confirmados en Wikipedia.
+- Wikipedia da Conservatorio de París 1830-1848; en la ficha solo «hasta 1848».
+- Palais-Royal, septiembre de 1854, espejo comprado a Charrière, calentado en agua tibia: tradición recogida por Mackinlay (1908), de memoria.
+- Nueva York 1825, abandono de la escena hacia 1829, disecciones en hospitales militares: de memoria.
+- Honores del centenario (Gran Cruz de Alfonso XII, Eduardo VII, emperador alemán, retrato de Sargent): solo el retrato de Sargent confirmado; el resto de memoria.
+- Fechas de Bozzini, Babington, Liston, Türck y Czermak: de memoria.
+- Stachler 2018 (OHNS 158(1 Suppl):S1-S42) y criterio NICE NG12 (≥45 años, ronquera persistente sin explicación): de memoria.
+
+05 Adam Politzer
+- Fechas (1-10-1835 Alberti; 10-8-1920 Viena), doctorado 1859, maestros, estancias (Kölliker, Helmholtz, Toynbee), 1861 docencia, 1870 profesor extraordinario con Gruber, Beleuchtungsbilder 1865, Lehrbuch 1878, Geschichte 1907/1913, Archiv für Ohrenheilkunde, otosclerosis 1893, Bárány: confirmados en Wikipedia.
+- Fecha de la maniobra de Politzer: Wikipedia da 1861, otras fuentes 1863; se escribió «a principios de la década de 1860».
+- Clínica del Hospital General: Wikipedia dice 1871 (otras fuentes 1873); se escribió «desde comienzos de esa década». Dirección en solitario (1889 o 1895, contradictorio): sin año en la ficha.
+- Claude Bernard en París, experimentos con Ludwig sobre inervación del oído medio, jubilación en 1907, colección de «miles» de preparaciones, origen judío: de memoria.
+- Referencia Zeitschrift für Ohrenheilkunde 1894;25 (sin páginas): de memoria.
+- Williamson 2015 CMAJ 187(13):961-969 (niños de 4 a 11 años): de memoria.
+- Año de fundación de la Politzer Society: no verificado; se omitió.
+
+06 Robert Bárány
+- Fechas (22-4-1876 Viena; 8-4-1936 Uppsala), MD 1900, anécdota calórica, Nobel 1914 y cita, liberación en 1916 por gestiones de países neutrales y Cruz Roja, ceremonia en 1916, Uppsala desde 1917, Freud 1917, esperanto, hijo Ernst: confirmados en Wikipedia.
+- Tuberculosis ósea infantil, formación en Alemania, ayudante de Politzer desde 1903, Przemyśl (caída en marzo de 1915), cierre primario de heridas cerebrales, campo de Turkestán (Merv), acusaciones de colegas vieneses e investigación del Karolinska: de memoria.
+- Año 1906 de la publicación calórica (Monatsschr Ohrenheilkd 1906;40, sin páginas) y descripción del VPPB en 1921 (Acta Otolaryngol 1921;2:434-437): de memoria.
+- Bárány Society «fundada en Uppsala» (1960 según la memoria, año omitido).
+- Von Brevern 2015, Strupp 2022 (J Vestib Res 32(5):389-406) y Bhattacharyya 2017: de memoria.

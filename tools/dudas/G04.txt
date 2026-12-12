@@ -1,0 +1,14 @@
+G04 — Dudas y datos no verificados (no se pudo usar la búsqueda web: el cupo compartido de búsquedas estaba agotado; todo se redactó con conocimiento previo)
+
+Ficha: guias/13-guias-de-apnea-obstructiva-del-sueno (ES) y guidelines/13-obstructive-sleep-apnoea-guidelines (EN)
+- No se ha confirmado si existen guías AASM, NICE o ERS posteriores a 2021-2023 sobre la AOS del adulto (p. ej., una actualización de NG202, de la guía AASM de CPAP de 2019 o una guía ERS de 2024-2026 sobre somnolencia residual o fármacos). Comprobar las ediciones vigentes.
+- Consenso español 2022 (Mediano et al.): no se ha comprobado de nuevo la cifra de «17 sociedades» ni la lista exacta (SEORL-CCC, semFYC, SEMERGEN, SES); tampoco la redacción literal del criterio diagnóstico (IAH ≥15 o IAH ≥5 con síntomas) ni la propuesta de gravedad con el T90.
+- Umbrales pediátricos de gravedad (IAH obstructivo 1-4 / 5-9 / ≥10): son el criterio habitual, pero varían según la guía (el consenso español de 2011 usa otros puntos de corte para tratar).
+- Tirzepatida: aprobación FDA en diciembre de 2024 confirmada de memoria; NO se ha verificado si la EMA/Comisión Europea ha aprobado una indicación específica para la AOS, por eso no se menciona. Cifras de SURMOUNT-OSA redondeadas (reducción del IAH de ~25-29 eventos/h frente a ~5 con placebo).
+- NICE IPG598 (2017) sobre estimulación del hipogloso: se afirma que la limita a «acuerdos especiales»; no se ha comprobado si hay una actualización posterior.
+- Afirmación de que la AASM no recomienda la pulsioximetría como prueba diagnóstica y que NICE NG202 la admite si no hay poligrafía: de memoria.
+- Directiva 2014/85/UE y RD 1055/2014: periodicidad exacta de las revisiones (máx. 3 años grupo 1, 1 año grupo 2) no se incluyó por no poder verificarla.
+- Metanálisis Sánchez-de-la-Torre JAMA 2023: HR ~0,69 en adherentes (31 % menos de eventos); paginación citada de memoria (330(13):1255-1265).
+- PATS (Redline, JAMA 2023): paginación 330(21):2084-2095 de memoria.
+- Disponibilidad de la estimulación del hipogloso en España («muy limitada») y poligrafía desde atención primaria en «varias comunidades autónomas»: formulación prudente, sin datos concretos.
+- La ficha española supera el rango de la GUIA para guías (unas 2.090 palabras de cuerpo sin contar las fuentes; check.py cuenta 2.654 con tablas y fuentes).

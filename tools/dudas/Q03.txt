@@ -1,0 +1,43 @@
+Q03 — Datos no verificados (la búsqueda web no estuvo disponible en esta sesión: el cupo compartido de búsquedas estaba agotado). Todo se redactó con conocimiento previo y con formulación prudente; conviene comprobar lo siguiente.
+
+GENERAL
+- No se pudo confirmar en la web ninguna edición vigente ni dato reciente. En varias fichas hay menos de dos fuentes de 2023-2026 (ver abajo).
+
+11 — ¿Se puede volar con otitis o resfriado?
+- Stangerup 2004 (Otol Neurotol 25:89-94): cifras de presión negativa tras el vuelo (~20 % adultos, ~46 % niños) citadas de forma aproximada («1 de cada 5 adultos y casi la mitad de los niños»); confirmar revista, año y cifras.
+- Expansión del gas a 8.000 pies «alrededor de un 25-30 %»: cálculo aproximado por ley de Boyle.
+- Csortan 1994 y Buchanan 1999: confirmar páginas.
+- NICE NG91: año de actualización (2022) sin confirmar.
+- Sin fuentes de 2023-2026 específicas sobre barotrauma en vuelo (solo Rosenfeld 2022). Buscar una revisión reciente.
+- AsMA «Medical considerations for airline travel»: citada sin año ni URL concreta.
+
+12 — ¿Recuperaré el olfato?
+- Whitcroft 2023 (Rhinology Suppl 33): cifra «1 de cada 5 adultos» con disfunción olfativa, atribuida al documento; confirmar (puede proceder de Desiato 2021).
+- Tan BMJ 2022: 74 % al mes, ~96 % a los 6 meses, ~5 % persistente; confirmar redondeos.
+- Cavazzana 2018 (Laryngoscope 128:10-5): citada sin cifra; confirmar páginas.
+- Addison 2021 (JACI 147:1704-19): confirmar páginas.
+- Solo una fuente de 2023-2026 (Whitcroft 2023). Valorar añadir un estudio de seguimiento a 2-3 años del olfato tras la COVID-19.
+- «La mejoría posviral puede continuar 1-3 años»: consenso general, sin cifra concreta.
+
+13 — ¿Es peligroso roncar?
+- HypnoLaus: 49 % hombres / 23 % mujeres con AOS moderada-grave (IAH ≥ 15); confirmar si la población era de 40 años o más (la muestra era de 40-85 años).
+- Ronquido habitual en ~10 % de niños y AOS infantil 1-5 % (Marcus/AAP 2012): confirmar.
+- Tirzepatida: aprobación FDA para AOS con obesidad en diciembre de 2024 (confirmada en memoria); no se menciona la situación EMA/España por no poder verificarla.
+- Directiva 2014/85/UE: confirmar fecha (1 de julio de 2014).
+- Solo una fuente de 2023-2026 (Malhotra NEJM 2024). Valorar añadir una guía reciente (p. ej., ERS/AASM/SES posterior a 2023).
+
+14 — ¿Un bulto en el cuello es cáncer?
+- «Unos 900.000 casos nuevos al año» de cáncer de cabeza y cuello (GLOBOCAN 2022): suma aproximada de labio/cavidad oral, laringe, orofaringe, hipofaringe, nasofaringe y glándulas salivales; confirmar.
+- «Unos 300 ganglios» en el cuello: cifra clásica de libro de texto.
+- NICE NG12: criterio de 45 años o más para bulto cervical inexplicado (vía de cáncer de laringe); confirmar redacción y fecha de la última actualización.
+- NCCN Head and Neck: citada como «versión vigente», sin número de versión.
+- Lechner 2022 (Nat Rev Clin Oncol 19:306-27): confirmar páginas.
+- No se dan cifras de España (SEOM/REDECAN) por no poder verificarlas.
+- Fuentes de 2023-2026: Bray 2024 y NCCN vigente.
+
+15 — ¿Puede mi hijo nadar con drenajes en los oídos?
+- Goldstein 2005 (Laryngoscope 115:324-30): número de niños y tamaño del efecto no citados; confirmar.
+- Cochrane Moualed 2016: «un episodio menos cada varios años de uso», formulación aproximada del efecto.
+- Duración de los tubos de corta duración (6-18 meses): cifra habitual, no comprobada en una fuente concreta.
+- NICE CG60: confirmar si sigue vigente o ha sido sustituida/actualizada.
+- Ninguna fuente de 2023-2026 (la más reciente es Rosenfeld 2022). Buscar estudios o guías posteriores.

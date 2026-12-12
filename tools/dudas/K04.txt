@@ -1,0 +1,37 @@
+K04 — Datos no verificados (12-12-2026)
+Nota general: el cupo de búsqueda web estaba agotado y PubMed no era accesible desde la sesión; solo se pudieron contrastar algunos datos en Wikipedia (en/es). Las referencias bibliográficas se citan de memoria y conviene comprobar volumen y páginas.
+
+19 Theodor Billroth
+- Supervivencia del primer laringectomizado: las fuentes varían (unos 7 meses frente a «un año»); se ha escrito «entre siete meses y un año».
+- Profesión del paciente («profesor de religión»): procede de relatos secundarios.
+- Fecha de inauguración del Rudolfinerhaus (se ha dejado en «década de 1880») y causa de la muerte (cardiaca).
+- Detalles bibliográficos: Gussenbauer 1874 (vol. 17, pp. 343-356), Stell 1975 y Weir 1973 en J Laryngol Otol: comprobar volumen y páginas.
+
+20 Pedro Ponce de León
+- Lugar y año de nacimiento (Sahagún c. 1508 según la tradición; otros dicen Valladolid / c. 1520).
+- Gaspar de Gurrea como alumno, y la fecha de 1550 del tratado del licenciado Lasso.
+- Monumento en Madrid y en Barcelona: tomado de Wikipedia, sin fuente primaria.
+- Visita de Kenelm Digby a Madrid en 1623 y su testimonio sobre Luis de Velasco.
+- Cita CODEPEH (Acta Otorrinolaringol Esp 2016;67(1):45-53): comprobar paginación.
+
+21 Helen Keller
+- «Unas sesenta señas caseras»: cifra habitual en las biografías, no comprobada en fuente primaria.
+- Akita de 1937 como «uno de los primeros» de la raza en EE. UU.
+- Cifra de la World Federation of the Deafblind (0,2-2 %, informe 2018): comprobar título exacto del informe.
+- URL del archivo de la AFB.
+
+22 Alexander Graham Bell
+- Año en que se acuñó el «bel» en los Bell Labs (se ha puesto «década de 1920»).
+- Paginación de la memoria de 1883/1884 (Mem Natl Acad Sci 1884;2:177-262), del artículo de Greenwald y Van Cleve (2015) y del de Mills (2011).
+- Identificador BOE-A-2006-4414 del RD 286/2006.
+
+23 John Epley
+- Año de nacimiento: no confirmado (se ha puesto «c. 1930» por la fecha de licenciatura, 1957). Fecha de muerte (31-7-2019), licenciatura (Oregón, 1957) y residencia en Stanford con investigación sobre implante coclear multicanal: confirmadas en Wikipedia.
+- Participación de Epley en sillas rotatorias multieje (sistema Omniax): no verificada con fuente primaria.
+- Estimación de recurrencias (~1/3) y datos de la revisión Cochrane 2014 sin cifras concretas; comprobar si hay actualización de la guía AAO-HNS del VPPB posterior a 2017 o de los criterios Bárány.
+
+24 Justo Alonso
+- No se pudieron verificar fechas de nacimiento y muerte ni su formación; por eso el campo «vida» dice «s. XX (activo hacia 1930-1960)». Completar si se confirman (se citan a veces 1886-1974, sin comprobar).
+- Identidad con el consejero nacional de gobierno de Uruguay «Justo Alonso» (1959-1963): no confirmada; así consta en el texto.
+- Referencia Alonso 1947 (Trans Am Acad Ophthalmol Otolaryngol 51:633-642) y Ogura 1958 (Laryngoscope 68:983-1003): de memoria. Pressman 1956: citado sin páginas.
+- Fechas de Majer y Rieder (1959) y Labayle/Piquet (década de 1970).

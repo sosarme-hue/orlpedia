@@ -1,0 +1,38 @@
+Lote N03 — datos no verificados del todo. El cupo de búsquedas web del turno estaba agotado al empezar (0 búsquedas posibles): todo se redactó de memoria, con prudencia, y sin DOI.
+
+09 Inmunoterapia en el cáncer de cabeza y cuello
+- KEYNOTE-689 (Uppaluri, NEJM 2025): n=714 y HR de supervivencia libre de eventos (≈0,66 en CPS ≥10; 0,73 en toda la población) de memoria; volumen y páginas sin citar.
+- Aprobación FDA de pembrolizumab perioperatorio en junio de 2025 (CPS ≥1): de memoria. No se pudo comprobar si la Comisión Europea lo ha aprobado ya; el texto remite a la EMA y a CIMA.
+- NIVOPOSTOP (GORTEC, ASCO 2025, HR ≈0,76): de memoria; no se comprobó si ya está publicado (no se cita en Fuentes).
+- Fechas de la UE: pembrolizumab en primera línea (noviembre de 2019), nivolumab en segunda línea (2017), toripalimab en nasofaringe (2024): de memoria.
+- Proporciones de CPS (<1 ≈15 %, 1-19 ≈40 %, ≥20 ≈45 %): aproximadas de KEYNOTE-048, de memoria.
+- Hipotiroidismo en «uno de cada diez o quince»: aproximado.
+- KEYNOTE-412 (Lancet Oncol 2024): volumen/páginas no citados. IMvoke010 y NRG-HN004 citados sin referencia bibliográfica.
+- Situación de financiación en España no comprobada (se remite a CIMA/BIFIMED).
+
+10 Estimulación del hipogloso y nuevos fármacos para la apnea
+- Ampliación de indicación de la FDA en 2023 (IAH más altos, IMC hasta 40, adolescentes con síndrome de Down): de memoria.
+- Sistema bilateral (marcado CE, ensayo DREAM): no se comprobó si la FDA lo ha aprobado; se omite.
+- Registro ADHERE: «uso medio de 5-6 h por noche» aproximado.
+- Disponibilidad y financiación en España («pocos centros»): no comprobada.
+- NICE IPG598 (2017): no se comprobó el tipo de recomendación (no se describe en el texto).
+- SURMOUNT-OSA: cifras de IAH (−25,3 vs −5,3; −29,3 vs −5,5) y porcentajes de memoria; «40-50 % alcanzan remisión o apnea leve sin síntomas» aproximado. Indicación europea de tirzepatida para la apnea no comprobada (se remite a CIMA).
+- AD109 (SynAIRgy, LunAIRo, 2025): resultados positivos de fase 3 de memoria; estado regulatorio a diciembre de 2026 desconocido.
+- Hedner 2022 (sultiame): páginas de memoria.
+- Fechas EMA de solriamfetol (2020) y pitolisant en la apnea (2021): de memoria.
+
+11 Implante vestibular
+- No hay fuentes de 2023-2026 específicas (no se pudieron buscar). Situación regulatoria («ningún implante vestibular aprobado a diciembre de 2026») basada en conocimiento previo, no reverificada.
+- Chow et al. NEJM 2021: n=8 y la pérdida de audición «en varios participantes» de memoria.
+- Prevalencia de 28/100.000 (Ward 2013) de memoria.
+- Primera estimulación en humanos en Ginebra «desde 2007» y prototipo de Seattle «hacia 2010-2012»: aproximados.
+- Starkov 2020 y Guinand 2015: títulos y páginas de memoria.
+- Ensayos aleatorizados recientes de estimulación galvánica con ruido: mencionados sin cita concreta («resultados mixtos»).
+
+12 Inteligencia artificial en ORL
+- Habib 2022 y Hoch 2023: coautores y páginas no comprobados (citados de forma abreviada).
+- Xiong 2019: precisión «en torno al 87 %» de memoria.
+- NICE HTE11 (2023): código y año de memoria.
+- «Más de mil» productos con IA autorizados por la FDA: de memoria (cifra de 2025).
+- Calendario de aplicación del Reglamento (UE) 2024/1689 (escalonado hasta 2027): de memoria.
+- Precisión global «85-95 %» de los algoritmos de otoscopia/laringe: rango orientativo, no extraído de un único estudio.

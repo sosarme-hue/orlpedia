@@ -1,0 +1,29 @@
+Lote H01 — datos no verificados (no hubo cupo de búsqueda web en esta sesión: todo se redactó con conocimiento previo, sin comprobación en línea)
+
+01 Historia de la otorrinolaringología
+- Mudry A. «History of otology: a tribute to Adam Politzer», Otol Neurotol 2000;21(5):753-756: autor y título plausibles, volumen y páginas sin comprobar.
+- Zeitels SM 1999, Ann Otol Rhinol Laryngol 108(9 Suppl 179):2-24: comprobar la paginación.
+- Feldmann H, serie histórica en Laryngo-Rhino-Otologie: citada sin año ni volumen a propósito.
+- Fechas aproximadas: Politzer, primera clínica universitaria de otología en Viena (1873); Nylén 1921 / Holmgren 1922; Wullstein y Zöllner 1952-1953; Djourno y Eyriès 1957; autorización de la FDA para la TORS en diciembre de 2009.
+- La atribución del estribo a Ingrassia y del tratado de Du Verney (1683) es la habitual, pero no se ha cotejado.
+- «Estapedotomía con más del 90 % de buenos resultados auditivos»: es una cifra habitual en las series (cierre del gap <10 dB), pero no se ha citado ninguna serie concreta.
+- Radiación de la nasofaringe con radio en niños: hecho histórico conocido, sin fuente concreta en la lista.
+- No se ha dado la fecha de fundación de la sociedad española (SEORL) porque no se pudo verificar; queda remitida a la ficha «La ORL en España».
+
+02 El laringoscopio y Manuel García
+- García M. Proc R Soc Lond 1855;7:399-410: el volumen y las páginas son los citados habitualmente; comprobar. El mes en que se envió (¿marzo o mayo de 1855?) se omitió adrede.
+- García sirvió en hospitales militares franceses «hacia 1830»: fecha aproximada.
+- Babington, glotiscopio de 1829; Liston, 1840; Avery, h. 1844: fechas habituales en la bibliografía secundaria, sin cotejar con la fuente original.
+- Homenajes del centenario (Alfonso XIII, el káiser, el retrato de Sargent): bien conocidos, pero los detalles de las condecoraciones no se han comprobado.
+- Se eliminó la relación entre el Día Mundial de la Voz (16 de abril) y García porque no se pudo confirmar.
+- NICE NG12: ronquera persistente e inexplicada a partir de los 45 años (vía rápida por cáncer de laringe); comprobar si la revisión de NG12 de 2025 ha cambiado este criterio.
+
+03 Historia de la traqueotomía
+- Copenhague 1952: la caída de la mortalidad del 87 % a cerca del 40 % (Lassen, Lancet 1953) es la cifra que se cita habitualmente; no se ha comprobado en el original. Comprobar también las páginas 37-41 y el volumen 261(6749).
+- Jackson 1909, Laryngoscope 19(4):285-290, y Jackson 1921, Surg Gynecol Obstet 32:392-398: citas habituales, sin cotejar.
+- Frost EAM 1976, Ann Otol Rhinol Laryngol 85:618-624: comprobar.
+- McGrath BA et al., Lancet Respir Med 2020;8(7):717-725 (traqueostomía en la COVID-19): comprobar la paginación.
+- Asclepíades (s. I a. C.) y Antilo (s. II): atribuciones a través de fuentes posteriores; así se indica en el texto.
+- El caso de las monedas de Habicot (1620) y la traqueotomía de Bretonneau de 1825: versiones de la bibliografía secundaria.
+- Válvula Passy-Muir, 1985: el año es aproximado.
+- No se encontraron fuentes de 2023-2026 específicas de historia; la más reciente es la de 2020 sobre la COVID-19 (las fichas de historia no son clínicas).

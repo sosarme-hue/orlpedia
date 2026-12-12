@@ -1,0 +1,25 @@
+Fotos de Orlpedia: créditos y elecciones que conviene revisar (12-12-2026)
+
+Créditos incompletos (Commons no da el autor en sus metadatos)
+- sintom-dolor-de-garganta: Pharyngitis.jpg (CC BY-SA 2.5). Autor no indicado; revisar la página del archivo.
+- tratam-lavados-nasales-con-suero-s: Neti pot.jpg (CC BY-SA 3.0). Autor no indicado; revisar la página del archivo.
+- histor-historia-de-la-traqueotomia: Girolamo Fabrizi d'Acquapendente.jpg (dominio público). Se acredita como "Autor desconocido".
+- Retratos en dominio público con "Autor desconocido": person-alfonso-corti, person-bartolomeo-eustachi, person-robert-barany, enferm-obstruccion-laringea-induci.
+- pregun-es-bueno-limpiarse-los-oido, person-prosper-meniere, person-chevalier-jackson: imágenes de la Wellcome Collection (CC BY 4.0), acreditadas a mano a "Wellcome Collection" o "G. Bodinier (Wellcome Collection)".
+- person-graeme-clark: retrato al óleo de Peter Wegner, subido por Smallworldsocial con licencia CC BY-SA 4.0. Comprobar que quien lo subió tiene derechos sobre la obra.
+
+Imágenes con rótulos anatómicos (palabras sueltas, no frases). Se mantienen, igual que las láminas de Gray:
+- oido-n-el-cuello-ganglios-glandula, enferm-rinosinusitis-aguda, enferm-rinitis-medicamentosa, tratam-laringectomia, enferm-atresia-de-coanas (TC con flechas), las láminas de Gray y algunas de Blausen.
+- No pude ver la miniatura (límite de peticiones de Wikimedia), así que puede llevar rótulos: enferm-laringitis-aguda (Laryngitis.png), enferm-otitis-media-con-derrame (Otitis Media.png), tratam-miringoplastia-y-timpanopla (Tympanoplasty.png), prueba-otoemisiones-acusticas, histor-historia-de-la-otorrinolari (Head mirror in use.png), sintom-dolor-o-presion-en-la-cara.
+
+Descartadas por texto, envases o personas identificables (esas fichas quedan sin imagen):
+- Por texto o rótulos explicativos: parálisis de cuerdas vocales, vértigo/mareo (myUpchar), globo faríngeo (myUpchar), fibrosis quística, fisura palatina, Ramsay Hunt, dehiscencia del canal semicircular, videonistagmografía.
+- Por envases con texto: inmunoterapia con alérgenos, sedantes vestibulares, tos crónica (frasco con etiqueta). En IBP y en ácido tranexámico el envase se cambió por un modelo molecular.
+- Por mostrar una multitud identificable de autor desconocido: mareo postural perceptivo persistente.
+
+Unsplash, elecciones discutibles:
+- pregun-lengua-de-signos (o equivalente): foto de una mano en blanco y negro; puede que no muestre lengua de signos.
+
+Otras notas:
+- El texto alternativo (img_alt) y el pie (img_pie) de las fichas en src/es y src/en se escribieron pensando en ilustraciones genéricas. Pueden no describir bien la foto elegida. No los he tocado porque el encargo lo prohíbe.
+- Se dejaron sin imagen a propósito las tres fichas de anatomía (oído, laringe, nariz), que ya llevan las ilustraciones de Alex.

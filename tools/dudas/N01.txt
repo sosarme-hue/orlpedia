@@ -1,0 +1,34 @@
+DUDAS DEL LOTE N01 (12-12-2026)
+Nota general: el cupo de búsqueda web estaba agotado cuando se redactó el lote; no se hizo ninguna búsqueda. Todo lo de abajo se escribió de memoria y conviene verificarlo.
+
+01 Terapia génica para la sordera (OTOF)
+- Lv et al., Lancet 2024: cifras exactas de umbrales ABR tras el tratamiento (se dice "de >95 dB a grado leve-moderado").
+- Qi et al., Nat Med 2025: lista de autores, título exacto, volumen y páginas (citado sin ellos); n=10 y edad de 1 a 24 años.
+- CHORD (Regeneron, DB-OTO): si los resultados se han publicado ya en NEJM, número de NCT y estado regulatorio ante la FDA (no se afirma que esté aprobado). Países participantes.
+- AK-OTOF (Akouos/Lilly) y SENS-501 (Sensorion, Audiogene): estado actual de los ensayos.
+- Que no haya autorización de la EMA a diciembre de 2026.
+- Frecuencia de OTOF (2-8 % de las sorderas genéticas no sindrómicas) y referencia Rodríguez-Ballesteros 2003 (Hum Mutat 22:451-456).
+
+02 Regeneración de células ciliadas
+- Schilder et al., Nat Commun 2024;15:1896 (REGAIN, LY3056480): autores y paginación.
+- McLean et al., Otol Neurotol 2021;42:e849-e857 (FX-322): paginación; tamaño del ensayo de fase 2b (~140).
+- CGF166 (Novartis): no hay resultados publicados de eficacia (se dice "sin beneficio comunicado").
+- Fecha exacta de la autorización de tiosulfato sódico por la Comisión Europea (2023) y la FDA (septiembre de 2022).
+- Estado de los ensayos de terapia celular (p. ej., neuronas auditivas derivadas de células madre): no se nombra ninguna compañía.
+
+03 Biológicos en la poliposis nasal
+- Tezepelumab: aprobación FDA para poliposis en octubre de 2025 (casi seguro) y su situación en la UE / MHRA; cifras de WAYPOINT (>90 % menos cirugía, ~85 % menos corticoides orales); volumen y páginas de NEJM 2025.
+- Depemokimab (ANCHOR-1/2, Lancet 2025): estado regulatorio (si la FDA/EMA ya lo han autorizado para poliposis), nº de pacientes (~530), autores.
+- EVEREST (dupilumab frente a omalizumab): revista y año de publicación.
+- Financiación en España de cada biológico para la poliposis (BIFIMED) y situación NICE en el Reino Unido.
+- Documento POLINA: edición vigente, autores y año.
+- Scangas et al., Laryngoscope 2021: paginación.
+- Cifra de recidiva del 40 % a 18 meses tras la cirugía (series concretas).
+
+04 Implantes cocleares: nuevas indicaciones
+- Proporción de adultos candidatos implantados (<10 %): cifra aproximada, sin fuente concreta citada.
+- "Más de un millón de dispositivos implantados en el mundo".
+- Situación exacta en la cartera común de servicios del SNS (bilateral en adultos, SSD, renovación de procesadores) por comunidades.
+- NHS: que la sordera unilateral no se financie de forma rutinaria (NICE TA566 no la incluye).
+- Fechas FDA: SSD/AHL 2019 (MED-EL) y 2022 (Cochlear); 9 meses (2020). Medicare NCD 50.3 revisión 2022 (≤60 %).
+- Paginación de Dettman 2016, Zwolan 2020 y Manrique 2019.

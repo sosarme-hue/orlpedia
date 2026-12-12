@@ -1,0 +1,35 @@
+Lote G02 — datos no verificados del todo (12/12/2026)
+Nota general: la búsqueda web no estuvo disponible en esta sesión (cupo de búsquedas agotado por el conjunto de agentes). Todo se redactó de memoria; conviene contrastar lo siguiente.
+
+05 Guías de hipoacusia súbita
+- DOI de la guía AAO-HNS 2019 (10.1177/0194599819859885) y paginación S1-S45: de memoria.
+- Consenso SEORL-CCC 2019 (Herrera M et al., Acta Otorrinolaringol Esp 2019;70(5):290-300): autores y páginas de memoria; título en castellano aproximado.
+- HODOKORT: autores (Plontke SK, Girndt M, Meisner C…), NEJM Evidence 2024;3(1), «unos 300 pacientes», ausencia de beneficio a los 30 días y más efectos adversos: de memoria.
+- Guía alemana S1 «Hörsturz» (AWMF 017-010) «revisada tras HODOKORT»: no confirmado que la revisión posterior a 2024 esté publicada; nº de registro de memoria.
+- NICE NG98: plazos (24 h si pérdida en ≤3 días en los últimos 30 días; ~2 semanas en los demás) de memoria; no confirmé revisiones posteriores a 2018.
+- Fuerza exacta de cada recomendación de la AAO-HNS 2019 (tabla) y incidencia 5-27/100.000, recuperación espontánea 32-65 %: de memoria.
+- No se encontraron (sin búsqueda) dos fuentes 2023-2026 seguras distintas de HODOKORT; revisar si existe guía SEORL-CCC o AAO-HNS más reciente.
+
+06 Guías de VPPB y criterios de la Bárány Society
+- No pude comprobar si la AAO-HNS ha publicado una actualización de la guía de VPPB posterior a 2017 (había rumores de actualización en curso).
+- Consenso SEORL-CCC 2018 (Pérez-Vázquez P, Franco-Gutiérrez V, Soto-Varela A et al., Acta Otorrinolaringol Esp 2018;69(6):345-66): referencia de memoria.
+- GRACE-3 (Edlow JA et al., Acad Emerg Med 2023;30(5):442-86): páginas de memoria.
+- Fuerza de cada recomendación AAO-HNS 2017 (tabla): de memoria.
+- «Aproximadamente la mitad recidiva en los años siguientes»: cifra aproximada de la literatura, sin fuente única citada.
+- Solo una fuente 2023-2026 segura (GRACE-3).
+
+07 Guías de acúfenos
+- Mazurek B et al. S3 Guideline Chronic Tinnitus, HNO 2022;70(11):795-827: volumen y páginas de memoria; guía AWMF fechada 2021.
+- NICE NG155: detalles de derivación (pulsátil, unilateral, imagen) simplificados de memoria; postura exacta de NICE sobre terapia sonora y generadores no verificada.
+- Tabla comparativa de la guía europea 2019 (fuerza de recomendación de terapia sonora, TRT, acupuntura): de memoria.
+- FDA De Novo de Lenire en marzo de 2023: de memoria; Conlon 2020 Sci Transl Med 12(564):eabb2830 de memoria.
+- Prevalencia 14 % y grave 2 % (Jarach 2022): de memoria (14,4 % y ~2,3 %).
+- Faltan dos fuentes 2023-2026 sólidas (solo la autorización FDA 2023). Revisar si hay actualización de la guía AAO-HNS de acúfenos o documento SEORL-CCC reciente.
+
+08 Guías de otitis media en la infancia
+- NICE NG233 «Otitis media with effusion in under 12s» (2023) que sustituye a CG60: de memoria; contenido (audífonos como alternativa, autoinsuflación) no verificado.
+- NICE NG91: actualización de 2022 con gotas de fenazona-lidocaína: de memoria.
+- Consenso español OMA 2012 (del Castillo Martín F et al., An Pediatr 2012;77(5):345.e1-8): sociedades firmantes de memoria; no comprobé si existe una actualización posterior del consenso SEIP/AEPap/SEPEAP.
+- No comprobé si la AAP ha actualizado su guía de OMA de 2013.
+- Cochrane Venekamp: se cita la versión de 2015 (NNT ~20, NNH ~14); puede existir una actualización de 2023.
+- «90 % de los niños con OMD antes de la edad escolar»: cifra de la guía AAO-HNS 2016, de memoria.
