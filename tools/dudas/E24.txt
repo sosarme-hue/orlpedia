@@ -1,0 +1,39 @@
+Lote E24: datos que no se verificaron del todo (revisar antes de publicar)
+Fecha: 12-12-2026
+
+AVISO GENERAL: el cupo de búsquedas web compartido se agotó tras solo 2 búsquedas (una para la ficha 93 y otra para la 94). Casi todo lo demás se ha escrito de memoria, con fuentes que conozco bien. Lo que no comprobé está listado abajo. Hay menos de dos fuentes de 2023-2026 comprobadas por ficha: conviene confirmarlas.
+
+93 CUERPO EXTRAÑO FARÍNGEO Y ESOFÁGICO
+- Comprobado en la búsqueda: la guía ESGE (Birk 2016, Endoscopy 48:489-96) sigue siendo la vigente; no encontré ninguna actualización de 2025. Sus plazos (emergencia en la obstrucción completa, en las pilas y en los objetos punzantes; urgente en 24 h; no hacer radiología en la impactación de alimento sin hueso; protector al extraer objetos punzantes; alta tras extracción sin complicaciones) coinciden con lo que se dice en la ficha.
+- De memoria: «emergencia idealmente en 2 h y como máximo en 6 h» (ESGE 2016); que la ESGE desaconseje el esofagograma con bario; las cifras 80-90 % que pasan solos, 10-20 % endoscopia y <1 % cirugía (ASGE 2011); que el 80 % de los casos sean niños, con un pico entre 6 meses y 3 años (NASPGHAN 2015).
+- La esofagitis eosinofílica «hasta cerca de la mitad» de las impactaciones en algunas series de adultos: cifra que recuerdo de varias series, sin una referencia concreta.
+- Dellon ES et al., ACG Clinical Guideline on EoE, Am J Gastroenterol 2025;120:31-59: no comprobé el volumen ni las páginas. Es la única fuente de 2023-2026 de la ficha.
+- Mubarak A et al., posición de la ESPGHAN sobre las pilas de botón, J Pediatr Gastroenterol Nutr 2021;73:129-36: no comprobé las páginas. Los criterios para extraer una pila del estómago se dan de forma orientativa.
+- Anfang 2019 (Laryngoscope 129:49-57; miel y sucralfato), Jatana 2013 (Int J Pediatr Otorhinolaryngol 77:1392-9) y Long 2019 (J Emerg Med 56:499-511): las páginas son de memoria.
+- Los umbrales de tamaño en el estómago (más de 5-6 cm de largo o más de 2-2,5 cm de diámetro) y que la sensibilidad de la radiografía para las espinas sea «baja y variable»: datos de memoria. No di ninguna cifra de sensibilidad de la TC.
+- Reese's Law (EE. UU., 2022), solo en la versión inglesa: de memoria.
+- El SIT depende del INTCF (Ministerio de Justicia). Se cita sin URL.
+
+94 DISFONÍA
+- Comprobado en la búsqueda: la guía AAO-HNS de ronquera, actualización de Stachler 2018 (laringoscopia a las 4 semanas en lugar de a los 3 meses; factores para valorar antes la laringe), y que la disfonía afecta a casi un tercio de la población a lo largo de la vida. No encontré ningún estudio de prevalencia de 2024.
+- De memoria: Roy 2005 (29,9 % a lo largo de la vida y 6,6 % en un momento dado), Roy 2004 (docentes 57,7 % frente a 28,8 %), Cohen 2012 (alrededor del 1 % de más de 55 millones de asegurados; diagnósticos más frecuentes). Las cifras me parecen correctas, pero no las comprobé.
+- Lechien JR et al., consenso IFOS «Dubai definition», Laryngoscope 2024;134:1614-24: no comprobé el volumen, las páginas ni los coautores.
+- GINA 2025: cito el informe anual sin comprobar la redacción exacta sobre la disfonía.
+- Núñez-Batalla 2007 (VHI en español, Acta Otorrinolaringol Esp 58:386-92): las páginas y los coautores son de memoria.
+- NICE NG12: «45 años o más con ronquera persistente sin causa» es la recomendación que recuerdo. No comprobé si la actualización de 2025 cambió algo.
+- Las frecuencias fundamentales (100-150 Hz en hombres y 180-250 Hz en mujeres) son valores aproximados de los manuales.
+
+95 LARINGITIS AGUDA
+- No hice búsquedas.
+- Reveiz y Cardona, Cochrane 2015, CD004783: estoy bastante seguro de las conclusiones (sin beneficio objetivo; con eritromicina, mejora subjetiva modesta de la voz a la semana y de la tos a las dos semanas).
+- Que la laringitis aguda fuera el diagnóstico más frecuente en Cohen 2012: lo recuerdo (alrededor del 40 %), pero en el texto no di la cifra.
+- Fuentes de 2023-2026: las recomendaciones de vacunación del Ministerio de Sanidad para la temporada 2025-2026 y la nota descriptiva de la gripe de la OMS (2025). Las cito de forma genérica y no comprobé el título exacto ni la fecha. Quité una cita de Lechien sobre la disfonía en la COVID-19 (J Voice) porque no estaba seguro de los datos.
+- PRAN: se enlaza a la web general, sin citar el plan vigente.
+
+96 LARINGITIS CRÓNICA
+- No hice búsquedas.
+- Weller MD et al., Clin Otolaryngol 2010;35:364-72: recuerdo las cifras (14 % en total, alrededor del 11 % en las displasias leves y moderadas, alrededor del 30 % en las graves y el carcinoma in situ, intervalo medio de unos 5 años), pero no las comprobé.
+- Clasificación de la OMS (5.ª ed., 2022), con displasia de bajo y alto grado: la recuerdo; conviene comprobar el año de edición (2022 o 2023/2024 en papel).
+- Encuesta Europea de Salud en España 2020 (alrededor del 20 % fuma a diario; recuerdo el 19,8 %): sin comprobar. En la versión inglesa digo que en el Reino Unido la proporción es menor, sin dar cifra.
+- Karkos y Wilson 2006 (Laryngoscope 116:144-8) y Belafsky 2001 y 2002: las páginas son de memoria.
+- Lechien 2024 (IFOS) y GINA 2025: igual que en la ficha 94.

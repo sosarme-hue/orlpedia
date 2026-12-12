@@ -1,0 +1,46 @@
+Lote E17 — datos no verificados del todo (revisar antes de publicar)
+
+Nota general: el cupo de búsquedas web de la sesión estaba agotado cuando empecé este lote (límite compartido), así que no pude hacer ninguna búsqueda. Todo lo que sigue se ha citado de memoria y debe comprobarse. He evitado los DOI.
+
+65 Mucocele de los senos paranasales
+- Distribución por senos (60-65 % frontal/frontoetmoidal, 20-30 % etmoidal, <10 % maxilar, 1-2 % esfenoidal): rangos clásicos de las series (Natvig y Larsen 1978 y revisiones posteriores), no comprobados en el texto original.
+- Har-El G, Laryngoscope 2001 (108 mucoceles, recidiva en torno al 1 %): volumen y páginas de memoria.
+- Courson AM, Stankiewicz JA, Lal D, Laryngoscope 2014 (metaanálisis de mucoceles frontales): conclusión resumida de memoria; volumen y páginas sin comprobar.
+- Natvig K, Larsen TE, J Laryngol Otol 1978;92:1075-82: páginas de memoria.
+- «Recidivas en general por debajo del 5-10 %» tras marsupialización endoscópica: rango orientativo, sin fuente única.
+- Payne SC et al., actualización 2025 de la guía AAO-HNS de sinusitis del adulto: creo que se publicó en 2025, pero no he podido confirmar autores, número ni páginas; se cita sin volumen. Además, es poco específica para el mucocele.
+- Fuentes de 2023-2026: no he podido identificar ni verificar revisiones específicas sobre mucocele de ese periodo; la única reciente citada es la guía AAO-HNS 2025 (pendiente de confirmar). Conviene añadir una revisión sistemática reciente si existe.
+- Sin datos poblacionales de España ni del Reino Unido (se dice así en el texto).
+
+66 Complicaciones de la sinusitis
+- Hansen FS et al., Fam Pract 2012: la incidencia se expresa de forma vaga («pocos casos por millón de habitantes y año»); recuerdo cifras del tipo 1 por 12 000 episodios en niños y 1 por 32 000 en adultos, pero no las he comprobado y por eso no aparecen.
+- Proporción de complicaciones orbitarias («dos tercios o más»): rango de series, sin fuente única.
+- Accorsi EK et al., MMWR 2022;71:1169-73 (abscesos cerebrales pediátricos por estreptococos en EE. UU.): autores y páginas de memoria; la afirmación de que «los datos posteriores apuntan a una vuelta a cifras previas» no está comprobada.
+- Bodilsen J et al., guía ESCMID de absceso cerebral, Clin Microbiol Infect 2024: creo que existe con ese año; volumen y páginas sin comprobar.
+- Payne SC et al., AAO-HNS 2025: ver ficha 65.
+- Garcia GH, Harris GJ, Ophthalmology 2000;107:1454-6: páginas de memoria.
+- Lemiengre MB et al., Cochrane 2018 CD006089: número de revisión de memoria.
+- Corticoides en la celulitis orbitaria: «estudios observacionales sugieren recuperación más rápida» — afirmación general, sin estudio concreto citado.
+- Variantes de clasificación (Mortimore y Wormald; Velasco e Cruz): nombres de memoria.
+
+67 Anosmia e hiposmia
+- Desiato VM et al., Am J Rhinol Allergy 2021 (22,2 %): cifra y páginas de memoria.
+- OLFACAT (Mullol J et al., BMJ Open 2012): 19,4 % de alteración, 0,3 % de anosmia y 19,1 % de hiposmia, «casi 10 000 personas» (recuerdo 9348): de memoria.
+- Murphy C et al., JAMA 2002 (24,5 %; >60 % entre 80 y 97 años): de memoria.
+- Tan BKJ et al., BMJ 2022 (5,6 % sin recuperar a los 6 meses): de memoria.
+- Puntos de corte TDI (≥30,75; 16,25-30,5; ≤16) de Oleszkiewicz 2019: de memoria; los valores exactos dependen de la edad.
+- Liu B et al., Ann Intern Med 2019 (mortalidad): no se da cifra en el texto; páginas de memoria.
+- Whitcroft KL et al., Position paper 2023, Rhinology Suppl 33: autores y suplemento de memoria (bastante seguro).
+- «Unos 400 tipos de receptores funcionales»: dato clásico, no verificado con una fuente concreta.
+- Recuperación posvírica («un tercio o más en el primer año»): rango orientativo.
+- Fuentes de 2023-2026: Whitcroft 2023 es la principal; no he podido verificar otras de ese periodo (p. ej., revisiones Cochrane recientes sobre entrenamiento olfativo).
+
+68 Parosmia y fantosmia
+- Bainbridge KE et al., JAMA Otolaryngol Head Neck Surg 2018 (6,5 % en ≥40 años, NHANES 2011-2014) y factores asociados: de memoria.
+- Parker JK et al., Commun Med 2022: la descripción de las moléculas desencadenantes (compuestos azufrados, pirazinas) es aproximada.
+- Liu DT et al., Laryngoscope 2021: título y páginas de memoria.
+- Yan CH et al., Int Forum Allergy Rhinol 2023;13:989-97 (PRP en pérdida de olfato por COVID-19): autores, volumen y páginas de memoria; el ensayo trató pérdida de olfato, no específicamente parosmia (así se dice en el texto).
+- Leopold DA et al., Arch Otolaryngol Head Neck Surg 2002;128:642-7: título exacto no verificado.
+- Proporción de parosmia tras la COVID-19 y su inicio a los 2-3 meses: se expresa de forma cualitativa porque las cifras varían mucho entre cohortes.
+- Bloqueo del ganglio estrellado y gabapentina: descritos como series de casos; no se citan estudios concretos.
+- Fuentes de 2023-2026: Whitcroft 2023 y Yan 2023 (pendiente de verificar).

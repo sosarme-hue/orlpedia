@@ -1,0 +1,41 @@
+E23 — Datos no verificados (12-12-2026)
+
+NOTA GENERAL: el cupo compartido de búsquedas web estaba agotado al empezar el lote (0 búsquedas posibles). Todas las referencias se han citado de memoria, sin DOI, y deben comprobarse en PubMed. Por la misma razón no se ha podido cumplir con seguridad el requisito de «al menos dos fuentes de 2023-2026 por ficha»: solo hay fuentes 2023-2026 en la ficha 89 (PATS 2023, NATTINA 2023) y en la 90 (NATTINA 2023, citado de forma indirecta). En las fichas 91 y 92 conviene añadir revisiones o guías de 2023-2026 cuando se pueda buscar.
+
+89 Hipertrofia amigdalar
+- Prevalencias de ronquido (7,5 %) y AOS (1-4 %) de Lumeng y Chervin 2008, y 1,2-5,7 % de la guía AAP 2012: de memoria.
+- Revisión Cochrane Blackshaw 2020 (CD011365): comprobar autores, año y conclusiones exactas.
+- Auditoría británica de amigdalectomía 2005: 3,5 % de hemorragias en total (de memoria).
+- Afirmación de que la amigdalotomía es la técnica más usada en niños con obstrucción en Suecia (registro nacional): sin cifra; comprobar.
+- PATS (JAMA 2023): resultados secundarios (presión arterial, progresión a AOS moderada) citados de memoria; comprobar páginas 2084-95.
+- Cochrane AINE en amigdalectomía 2013 (Lewis SR et al., CD003591): comprobar autores; hay actualizaciones posteriores posibles.
+- Documento de consenso SEORL-CCC/AEP 2006 (Cervera Escario et al.): comprobar si existe una actualización más reciente.
+- Clasificación de Friedman 2002: referencia de memoria.
+
+90 Cálculos amigdalares
+- Fauroux 2013 (Dentomaxillofac Radiol): prevalencia aproximada del 25 % (recordada como 24,6 %); comprobar.
+- Proporción de halitosis de origen oral (80-90 %) y ORL (5-10 %): cifra habitual en revisiones, sin fuente concreta verificada.
+- Seemann 2014 (J Breath Res, consenso sobre halitosis): comprobar la referencia.
+- Tsuneishi 2006 (Microbes Infect): comprobar páginas.
+- Sin datos de prevalencia en España ni en el Reino Unido.
+- Criptólisis con láser: solo series de casos; no se citan estudios concretos.
+- Faltan fuentes de 2023-2026 específicas sobre tonsilolitos.
+
+91 Síndrome PFAPA
+- Incidencia de 2,3/10.000 menores de 5 años (Førsvoll 2013): de memoria.
+- Criterios Eurofever/PRINTO 2019 (al menos 7 de 8 elementos): comprobar la redacción exacta.
+- Cochrane Burton 2019: dos ensayos y 67 niños; la conclusión se ha redactado de forma cualitativa a propósito (no se dan porcentajes).
+- Colchicina (Butbul Aviel 2016): no se ha podido confirmar si fue un ensayo aleatorizado; se describe como «estudios pequeños de calidad limitada».
+- Frecuencias de aftas, faringitis y adenitis: dadas de forma aproximada («la mayoría», «alrededor de la mitad»).
+- Resolución espontánea a los 4-8 años: cifra habitual en revisiones, no comprobada.
+- Manthiram 2020 (PNAS): comprobar páginas.
+- Faltan fuentes de 2023-2026 (por ejemplo, revisiones recientes o recomendaciones de PReS/EULAR, si existen).
+
+92 Globo faríngeo
+- Thompson y Heaton 1982 (CMAJ, 45 %) y Moloy y Charter 1982 (Arch Otolaryngol, 4 % de las derivaciones nuevas a ORL): citados de memoria; comprobar revista y cifras.
+- Harar 2004 (699 casos): conclusión redactada de forma prudente; comprobar.
+- Rasmussen 2018 (Clin Otolaryngol): volumen y páginas sin comprobar.
+- Khalil 2003 (logopedia, ensayo aleatorizado) y You 2013 (amitriptilina frente a IBP): comprobar.
+- Criterios de Roma IV: la frecuencia mínima («al menos una vez por semana») es de memoria.
+- Pronóstico a largo plazo (persistencia de síntomas años después): redactado sin cifra.
+- Faltan fuentes de 2023-2026 (revisiones o guías recientes sobre el globo; NICE NG12 se cita como versión vigente sin fecha concreta de actualización).

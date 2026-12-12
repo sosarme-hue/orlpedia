@@ -1,0 +1,38 @@
+Lote S06 — datos no verificados del todo (12/12/2026)
+Nota general: el cupo de búsquedas web de la sesión estaba agotado al empezar este lote, así que no se pudo hacer ninguna búsqueda. Todo lo que sigue se citó de memoria o se tomó de fuentes ya verificadas por otros redactores (dudas S03, E11 y fichas de urgencias y enfermedades ya escritas). Revisar antes de publicar.
+
+21 Ruido al respirar (estridor) / Noisy breathing (stridor)
+- Laringomalacia: 45-75 % de los estridores congénitos, 10-20 % con formas que requieren cirugía, máximo hacia los 6-8 meses y resolución hacia los 12-24 meses: cifras clásicas de manuales (Cummings 7.ª ed.), sin comprobar.
+- Crup: alrededor del 3 % anual en menores de 6 años (Bjornson y Johnson, Lancet 2008): de memoria.
+- Subglotis infantil de «unos 4-5 mm»: valor aproximado de manual.
+- Carter J et al. IPOG laryngomalacia consensus (Int J Pediatr Otorhinolaryngol 2016;86:256-61), Halvorsen T et al. ERS/ELS ILO statement (Eur Respir J 2017;50:1602221), Westley 1978 (Am J Dis Child 132:484-7): datos bibliográficos de memoria.
+- European Resuscitation Council Guidelines 2025: se da por publicada en 2025 sin comprobar la referencia exacta (revista, volumen); citada solo con la web del ERC.
+- DAS 2025 (Br J Anaesth 2026;136(1):283-307): tomada de la ficha de urgencias 08, no verificada por mí.
+- «Frutos secos enteros no antes de los 4-5 años»: recomendación pediátrica habitual, no atribuida a una guía concreta.
+- Fuentes de 2023-2026: solo DAS 2025 y ERC 2025, de pertinencia indirecta (vía aérea); no se pudo buscar una revisión pediátrica reciente sobre estridor.
+
+22 Mal aliento de origen ORL / Bad breath from the ear, nose and throat
+- Proporciones de la tabla (80-90 % origen oral, 5-10 % extraoral con la mitad o más de origen ORL, pseudohalitosis hasta un 25 %): rangos aproximados de la literatura, sin fuente única.
+- Silva MF et al. 2018 (Clin Oral Investig 22:47-55; prevalencia en torno al 31,8 %): de memoria.
+- Miyazaki 1999 (Niigata Dent J 32:7-11), Seemann 2014 (J Breath Res 8:017101), Tangerman y Winkel 2007 (J Clin Periodontol 34:748-55), Bollen y Beikler 2012 (Int J Oral Sci 4:55-63), Rosenberg 1996 (JADA 127:475-82), Kuo 2013 (Nurs Res 62:422-9), Fedorowicz Cochrane 2008 (CD006701): datos bibliográficos de memoria.
+- NICE CKS «Halitosis» y página de pacientes de SEPA: URL construidas según el patrón habitual, no abiertas.
+- No se encontró (no se pudo buscar) ningún estudio específico de halitosis de 2023-2026; las fuentes recientes (AAO-HNS sinusitis 2025, Whitcroft 2023) son pertinentes de forma indirecta (sinusitis, fantosmia).
+
+23 Tos crónica de origen ORL / Chronic cough from the upper airway
+- Tos por IECA en «alrededor del 5-20 %»: rango aproximado; resolución en 1-4 semanas (hasta 3 meses): de memoria.
+- Song 2015 (prevalencia ~10 %; Eur Respir J 45:1479-81) y predominio femenino (2/3) con pico a los 50-60 años: de memoria.
+- Gefapixant: autorización de la Comisión Europea/EMA (Lyfnua) en 2023 de memoria; no comprobada su financiación en España ni su disponibilidad en el Reino Unido. No se mencionan otros antagonistas P2X3 (camlipixant) por no poder verificar sus resultados de fase 3.
+- Lechien JR et al. «Dubai definition... IFOS consensus», Laryngoscope 2024: no estoy seguro de la cita exacta (título, volumen, páginas); comprobar o retirar.
+- Morice 2020 (ERS), Irwin 2018 (CHEST), Vertigan 2006, Chamberlain Mitchell 2017, Ryan 2012, Morice 2007, McGarvey 2022, Chang 2017, Vertigan 2016 (Chest 149:639-48): datos bibliográficos de memoria.
+- NICE NG12: criterio de radiografía urgente (≥ 40 años con tos inexplicada y otros síntomas, o fumadores) resumido de memoria.
+- NICE CKS «Cough» (versión inglesa): URL no abierta.
+
+24 Cara caída o debilidad facial / Facial drooping or weakness
+- Incidencia 15-30/100.000/año (AAO-HNS 2013), pico 15-45 años, mayor riesgo en embarazo y diabetes: de memoria.
+- Sullivan 2007: 83 % frente a 64 % a los 3 meses y 94 % frente a 82 % a los 9 meses: de memoria (cifras clásicas del ensayo).
+- Peitersen 2002: «alrededor del 70 %» de recuperación completa sin tratamiento en la parálisis de Bell: de memoria.
+- BellPedia (Babl 2022): se dice solo que no demostró beneficio significativo, sin cifras; resultado tomado de las dudas del lote E11.
+- Guía japonesa 2023 (Auris Nasus Larynx 2024) y guía SEORL 2020 (Martínez Pascual): tomadas de la ficha de enfermedades 44, no verificadas por mí.
+- Powers 2019 (Stroke 50:e344-418), NICE NG128 y NG95: de memoria; no se comprobó si hay versiones posteriores (p. ej., guía AHA/ASA más reciente).
+- Electroneurografía entre los días 3 y 14 en parálisis completas, y desaconsejar la electroestimulación en fase aguda: recomendaciones habituales, no releídas en la guía.
+- Versión inglesa: mención de la organización Facial Palsy UK, de memoria.

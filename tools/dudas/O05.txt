@@ -1,0 +1,51 @@
+Lote O05 — datos no verificados del todo (la búsqueda web no estuvo disponible en esta sesión: el cupo compartido de búsquedas estaba agotado; todo se ha redactado con conocimiento previo y con cifras redondeadas o prudentes)
+
+17 Tabaco, alcohol y cáncer de cabeza y cuello / Tobacco, alcohol and head and neck cancer
+- GLOBOCAN 2022 (Bray et al., CA Cancer J Clin 2024;74:229-63): cifras por localización redondeadas de memoria (≈390.000 cavidad oral, 190.000 laringe, 120.000 nasofaringe, 106.000 orofaringe, 86.000 hipofaringe; total ≈900.000 casos y >450.000 muertes).
+- España: «11.000-12.000 casos/año» de cavidad oral-faringe más laringe (REDECAN/SEOM): estimación aproximada, sin comprobar la edición vigente de «Las cifras del cáncer en España».
+- Reino Unido: «12.000-13.000 casos/año» (Cancer Research UK): de memoria.
+- INHANCE: 72 % atribuible (Hashibe 2009) y riesgo >10 veces en grandes fumadores-bebedores: de memoria; también la cifra de >10.000 casos y 15.000 controles.
+- Marron 2010: reducción del riesgo y aproximación al no fumador a los ~20 años; beneficio del alcohol tras ≥20 años: de memoria.
+- «Más del 80-90 % de cánceres de laringe en fumadores o exfumadores»: aproximación habitual, no comprobada con una fuente concreta.
+- Anderson et al., Lancet Public Health 2023;8:e6-e7 (OMS Europa, «no hay nivel seguro»): autores y páginas de memoria.
+- Aviso del Cirujano General de EE. UU. sobre alcohol y cáncer (enero de 2025): de memoria.
+- Lindson et al., revisión Cochrane viva de cigarrillos electrónicos (CD010216): autores y año de la última actualización sin comprobar; se cita como «actualización vigente».
+- Disponibilidad/financiación en España de vareniclina y citisiniclina: no afirmada; se remite a CIMA.
+- Sankaranarayanan 2005 (Kerala) y Browman 1993 (NEJM): datos bibliográficos de memoria.
+
+18 Vacunas y enfermedades ORL / Vaccines and ENT diseases
+- Efecto de la VNC7 sobre la otitis (≈6-7 % del total, >50 % de serotipos vacunales; FinOM y Kaiser): de memoria. Fortanier Cochrane 2019 CD001480: número de la revista no comprobado.
+- Norhayati Cochrane 2017 (CD010089): resultado descrito de forma cualitativa.
+- Introducción de la vacuna Hib en España «a finales de los noventa»: aproximado.
+- Pico de sarampión en la Región Europea de la OMS en 2024 («mayor en más de dos décadas»; comunicado OMS/UNICEF 2025): de memoria, sin cifra.
+- Recomendación de gripe a niños de 6-59 meses en España desde 2023-2024: de memoria.
+- VPH: niños en España desde 2023; Reino Unido niños desde 2019 y dosis única desde 2023; posición OMS 2022 (Wkly Epidemiol Rec 2022;97:645-72): de memoria. No se ha especificado si España usa ya pauta de una dosis.
+- Novakovic 2018 (J Infect Dis 217:208-12) y Chaturvedi 2018 (J Clin Oncol 36:262-7, ≈88-90 % de reducción): datos de memoria.
+- Reefhuis 2003 (NEJM 349:435-45) y retirada del posicionador en 2002: de memoria.
+- Vacuna recombinante frente al zóster: eficacia >90 % (ZOE-50, Lal 2015); financiación en España por cohortes y grupos de riesgo: sin detalle de cohortes.
+- CMV: se dice que no hay vacuna autorizada y que las candidatas no han demostrado eficacia; no se citó el resultado concreto del ensayo de fase 3 de ARNm (no verificado).
+- Programa de VRS del Reino Unido desde 2024 (EN): de memoria.
+- Afirmación de que los estudios poblacionales no muestran aumento claro de sordera súbita tras la vacuna COVID-19: sin cita concreta.
+
+19 La pérdida auditiva en el mundo / Hearing loss worldwide
+- Cifras del Informe mundial sobre la audición 2021 (1.500 millones, 430 millones, 34 millones de niños, 2.500 y 700 millones en 2050, >25 % de mayores de 60, 80 % en países de ingresos bajos y medios, 83 % de necesidad de audífonos no cubierta, 980.000 millones de dólares, 60 % prevenible en niños, <1 ORL por millón en países de ingresos bajos): de memoria.
+- EDAD 2020: «más de un millón» de personas con discapacidad auditiva en España: cifra aproximada, no comprobada en la tabla del INE.
+- Cobertura del cribado neonatal en España >95 %: de memoria.
+- Financiación de audífonos en el SNS para menores de 26 años: de memoria (cartera común de prestación ortoprotésica).
+- RNID: 18 millones de adultos (1 de cada 3) en el Reino Unido: de memoria.
+- OMS 2004, otitis media crónica supurativa (65-330 millones): de memoria.
+- Tiosulfato de sodio (Brock 2018, NEJM 378:2376-85) y su autorización en EE. UU. y UE: de memoria.
+- ACHIEVE (Lin 2023, Lancet 402:786-97; −48 % en la cohorte ARIC) y Comisión Lancet 2024 (7 %): de memoria.
+- Retorno de la inversión en atención auditiva: se dice «varios dólares por cada dólar», sin cifra exacta.
+
+20 El oído, la nariz y la garganta en las personas mayores / Ear, nose and throat in older people
+- Goman y Lin 2016 (dos de cada tres ≥70 años con hipoacusia): de memoria.
+- AAO-HNS cerumen 2017 (>30 % en mayores y discapacidad intelectual): de memoria.
+- Jarach 2022 (JAMA Neurol 79:888-900; ≈24 % en mayores de 65): de memoria.
+- Oghalai 2000 (≈9 % de VPPB no diagnosticado en geriatría): de memoria.
+- Murphy 2002 (JAMA 288:2307-12; 24,5 % de 53-97 años, >60 % de mayores de 80): de memoria.
+- Baijens 2016 (libro blanco ESSD-EUGMS): no se dan cifras concretas de prevalencia por prudencia.
+- HypnoLaus (Heinzer 2015): ≈49,7 % hombres y 23,4 % mujeres con IAH ≥15: de memoria, redondeado.
+- Beers 2023 y STOPP/START v3 (O'Mahony 2023, Eur Geriatr Med 14:625-32): referencias de memoria.
+- RNID «la mayoría de los mayores de 70 tienen algo de pérdida auditiva» (solo en la versión inglesa): de memoria.
+- Epistaxis AAO-HNS 2020 (Tunkel, Anne, Payne): autores de memoria.

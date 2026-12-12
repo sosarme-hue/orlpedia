@@ -1,0 +1,39 @@
+Lote U03 — datos no verificados del todo (ficha por ficha). Fecha: 12-12-2026.
+(La búsqueda web no estuvo disponible en esta sesión: el cupo compartido de búsquedas estaba agotado. Todas las referencias se citan de memoria; volúmenes, páginas y cifras deberían comprobarse en PubMed antes de la revisión clínica.)
+
+09 Traumatismo del oído y del hueso temporal
+- «14-22 % de las fracturas de cráneo afectan al temporal» y «70-90 % longitudinales»: cifras clásicas de libros y revisiones; sin fuente primaria comprobada.
+- Brodie y Thompson 1997 (820 fracturas): «~7 % lesión facial» y «~15 % fístula de LCR», la mayoría cerrada en una semana: de memoria.
+- Little y Kesser 2006: se dice «riesgo varias veces mayor» sin cifras exactas (de memoria: ~2× facial, ~4× LCR, ~7× hipoacusia NS profunda). «Más del 90 % respetan la cápsula ótica»: de memoria (series dan ~94-97 %).
+- NICE NG232 (2023): TC en 1 hora con signos de fractura de base de cráneo: de memoria, coherente con CG176 previa.
+- Criterio de descompresión del facial (> 90 % de degeneración en ENoG): criterio clásico de Fisch, sin verificar en Nash 2010.
+- Cochrane Ratilal 2015 (CD004884): número y año de memoria.
+- Solo una fuente de 2023-2026 (NICE NG232): no se pudo buscar una revisión reciente específica.
+
+10 Hematoma septal
+- Frecuencia «del orden del 1-2 % de los traumatismos nasales»: cifra orientativa de revisiones; sin fuente primaria verificada.
+- Sanyaolu 2014 (BMJ 349:g6075), Alshaikh y Lo 2011 (IJPORL 75:737-44), Canty y Berkowitz 1996, Kühnel y Reichert 2015: volumen y páginas de memoria.
+- Derivación de la fractura nasal a los 5-7 días (antes de 14): práctica habitual (ENT UK), sin documento concreto verificado.
+- NICE CG89 «actualizada en 2017»: año de la actualización de memoria.
+- Fuentes 2023-2026: solo NICE NG232 (2023), de pertinencia indirecta; no se encontró (sin búsqueda) una revisión reciente.
+- Enlace a ENT UK genérico (página de inicio), no a un folleto concreto.
+
+11 Infecciones profundas del cuello
+- Incidencia del absceso periamigdalino «30-40/100.000/año» (Klug, Dinamarca): de memoria; la referencia citada (Klug 2016, OHNS) puede no ser la que da esa cifra exacta.
+- Mortalidad global «1-2 %» y de la mediastinitis descendente «10-40 %»: rangos habituales en revisiones; sin fuente concreta comprobada.
+- Klebsiella en diabéticos, papel de los AINE (asociación observacional): de memoria, formulado con prudencia.
+- Cheng y Elden 2013 (178 niños): no se citan porcentajes; de memoria.
+- DAS 2025 (BJA 2026;136(1):283-307): datos tomados de la ficha 05/08 del lote U02 (allí confirmados por buscador). DAS ATI 2020 (Anaesthesia 75:509-28): de memoria.
+- Fuentes 2023-2026: solo DAS 2025; no se pudo confirmar una revisión sistemática reciente de infecciones cervicales profundas.
+
+12 Vértigo agudo: cuándo es un ictus
+- Kerber 2006 «~3 %» (3,2 %), Tarnutzer 2011 «~1 de cada 4 central», Tarnutzer 2017 «~9 % de ictus no diagnosticados»: de memoria.
+- Saber Tehrani 2014: «~1 de cada 8 falsos negativos de RM» (12 %): de memoria.
+- «1 de cada 5 ictus isquémicos son de circulación posterior»: cifra habitual (~20 %).
+- SEN: «100.000-120.000 ictus al año en España»: de memoria; la SEN ha dado cifras distintas según el año.
+- ATTENTION y BAOCHE (NEJM 2022;387:1361-72 y 1373-84): páginas de memoria; ventana «hasta 12-24 horas» simplificada.
+- Ohle 2020 y Shah 2023: no se dan cifras de sensibilidad/especificidad del HINTS en no expertos por no poder verificarlas.
+- Kim JS et al. 2022 (criterios de vértigo vascular, Bárány; J Vestib Res 32(3):205-22): páginas de memoria.
+- En la versión inglesa: «999 activa un prealerta a una unidad de ictus hiperagudo» (descripción genérica del circuito británico).
+
+General: la extensión de 09 (≈3.300 palabras según check.py) y 12 (≈3.100) supera el rango de 1.700-2.500 de la guía; similar a otras fichas de urgencias ya publicadas.

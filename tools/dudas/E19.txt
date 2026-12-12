@@ -1,0 +1,52 @@
+Lote E19 — datos no verificados del todo (12/12/2026)
+
+Nota general: solo pude hacer UNA búsqueda web (perforación septal); el cupo compartido de búsquedas se agotó al intentar la segunda. El resto de datos procede de memoria y está citado con prudencia. Conviene revisar las referencias marcadas aquí.
+
+73 Perforación septal
+- Verificado por búsqueda: metaanálisis de Fermin et al. 2022 (PMID 34978162): 64 estudios, 1.591 pacientes, cierre total ~91 %, sin diferencias abierto/endonasal ni por injerto/colgajo/férula. Revista, volumen y páginas no confirmados (por eso se cita con PMID).
+- Verificado por búsqueda: Kim y Rhee 2012 (tamaño >2 cm como predictor de fracaso); volumen/páginas (Curr Opin Otolaryngol Head Neck Surg 20:58-65) de memoria.
+- Verificado por búsqueda: revisión crítica en Auris Nasus Larynx 2021 (doi 10.1016/j.anl.2021.03.013), tasas 30-100 %; autores no localizados (se cita sin autores).
+- Oberg et al. Rhinology 2003;41:72-5 (prevalencia 0,9 %): de memoria.
+- Gold et al. Clin Imaging 2017 (prevalencia ~2,05 % en TC): de memoria; volumen/páginas omitidos.
+- Tasa de perforación tras septoplastia "1-3 %": rango habitual de libros de texto, no verificado.
+- "Hasta un tercio o más son asintomáticas": estimación clínica, sin fuente concreta.
+- Trimarchi 2001 (Medicine 80:391-404) sobre CIMDL: de memoria.
+- EULAR 2022 (Hellmich, Ann Rheum Dis 2024;83:30-47): de memoria.
+- EUDA "Informe Europeo sobre Drogas 2025" y encuesta EDADES: cito de forma genérica (sin cifras); no verifiqué la edición más reciente ni que España y el Reino Unido figuren entre los de mayor consumo en la última edición (lo eran en las anteriores).
+- Fuentes 2023-2026 de la ficha: EULAR (publicada 2024) y EUDA 2025; no encontré una revisión sistemática específica de 2023-2026 de perforación septal (la búsqueda no la mostró).
+
+74 Cuerpo extraño nasal
+- Kalan y Tariq 2000 (Postgrad Med J 76:484-7), pico 2-5 años: de memoria.
+- Cook, Burton y Glasziou 2012 (CMAJ 184:E904-12), éxito ~60 % del «beso de la madre»: de memoria (recuerdo 59,9 %).
+- Heim y Maughan 2007 (Am Fam Physician 76:1185-9): de memoria.
+- Norma CPSC 16 CFR 1263 (Ley de Reese) "aprobada en 2023": de memoria; no verifiqué la fecha exacta de publicación ni de entrada en vigor.
+- ERC Guidelines 2025: doy por hecho que se publicaron en octubre de 2025; no verificado.
+- Guía del National Capital Poison Center: existe; no comprobé la fecha de la versión vigente.
+- ESPGHAN 2021 (Mubarak, JPGN 73:129-36): de memoria.
+- Consejo de no poner gotas/lavados ante pila de botón nasal: práctica habitual recomendada; no verifiqué una guía concreta que lo formule así.
+- RoSPA / Child Accident Prevention Trust (EN): campañas existentes; URL genérica.
+- Fuentes 2023-2026: CPSC 2023 y ERC 2025 (ambas por confirmar). No localicé estudios clínicos 2023-2026 específicos de cuerpo extraño nasal.
+
+75 Papiloma invertido
+- Incidencia 0,2-1,5/100.000/año y razón varón:mujer ~3:1: rangos habituales de la literatura, no verificados.
+- Recidiva 12 % endoscópica vs 20 % no endoscópica (Busquets y Hwang 2006, Otolaryngol Head Neck Surg 134:476-82): de memoria.
+- Malignización 5-10 %: rango habitual; no verificado con un metaanálisis reciente.
+- Udager et al. 2015 (Cancer Res 75:2600-6), EGFR en ~88 %: de memoria.
+- Syrjänen y Syrjänen 2013 (Laryngoscope 123:181-92), VPH en ~un tercio: de memoria; la cifra exacta (≈38 %) no confirmada.
+- Krouse 2000 (Laryngoscope 110:965-8) y Cannady 2007 (Laryngoscope 117:1283-7): de memoria.
+- "10-15 % se descubren por casualidad": estimación, sin fuente concreta.
+- ICAR Sinonasal Tumors (Kuan et al., IFAR 2024;14:149-608): de memoria; volumen y páginas a confirmar. Es la única fuente 2023-2026 de la ficha; no pude buscar otras (p. ej., revisiones sistemáticas 2023-2025 sobre recidiva).
+- OMS 5.ª ed. (Head and Neck Tumours) fechada en 2022; no confirmé si la edición impresa es de 2022 o 2023.
+
+76 Tumores malignos nasosinusales
+- Incidencia ~0,5/100.000 (RARECARE) y "<1 % de todos los cánceres, 3-5 % de cabeza y cuello": cifras habituales, no verificadas en la fuente original.
+- Supervivencias a 5 años por tipo (tabla): rangos orientativos de memoria procedentes de grandes series; no verificados. Se advierte en el texto que son orientativos.
+- Ganglios al diagnóstico ~10-15 %: rango habitual, no verificado.
+- RD 1299/2006 (cáncer de cavidad nasal por maderas duras, níquel, etc.) y RD 1154/2020 (polvo de madera dura en RD 665/1997, con valor límite): de memoria; no comprobé el texto del BOE.
+- Reino Unido: enfermedad prescrita (PD D6) para carcinoma nasal en trabajadores de la madera, cuero/calzado y níquel; protonterapia NHS en The Christie y UCLH; de memoria.
+- Protonterapia en España: redactado de forma genérica («número limitado de centros») por no poder verificar qué centros públicos funcionan a finales de 2026.
+- Hanna et al. 2009 (Arch Otolaryngol Head Neck Surg 135:1219-24); Amit et al. 2019 (J Clin Oncol 37:504-12); Burtness 2019 (KEYNOTE-048, Lancet 394:1915-28): de memoria; lista de autores de Amit no confirmada.
+- 5-FU tópico en el ITAC (grupo holandés/belga): de memoria, sin cita específica.
+- IARC 100C/100F: de memoria.
+- NCCN "versión vigente 2026": no comprobé el número de versión.
+- Fuentes 2023-2026: ICAR-ST 2024 y NCCN 2026. No pude buscar guías ESMO/EURACAN específicas ni datos españoles recientes.

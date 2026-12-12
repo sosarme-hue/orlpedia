@@ -1,0 +1,44 @@
+Lote S04 — datos no verificados o verificados solo de forma indirecta (diciembre de 2026)
+
+Nota general: el cupo de búsquedas web de la sesión estaba agotado cuando se redactó este lote (no se pudo hacer ninguna búsqueda). Todas las referencias se citan de memoria o tomadas de fichas hermanas ya revisadas (Payne 2025, López Martín 2023, ARIA-EAACI 2024-2025, ICAR-AR 2023, Lechien 2023 ELS/UEP, Bray/GLOBOCAN 2024). Conviene una revisión bibliográfica completa.
+
+13 Dolor o presión en la cara / Facial pain or pressure
+- SAMS (Schreiber CP et al., Arch Intern Med 2004;164:1769-72): 88 % de «cefaleas sinusales» con criterios de migraña; cifra y paginación de memoria.
+- «0,5-2 % de los catarros se complican con sinusitis bacteriana»: estimación clásica de la guía AAO-HNS (2007/2015); no comprobada en el texto de la actualización de 2025.
+- Criterios EPOS 2020 de rinosinusitis bacteriana (3 de 5) y criterios AEP 2023: de memoria.
+- ICOP 2020 (Cephalalgia 2020;40(2):129-221) y definición del dolor facial idiopático persistente (>2 h/día, >3 meses): de memoria.
+- Jones NS, «Midfacial segment pain», Curr Allergy Asthma Rep 2004;4:187-92: revista, año y páginas NO verificados (existe también un artículo de Jones en Clin Otolaryngol 2001); confirmar.
+- Dejaco C et al., EULAR large vessel vasculitis 2022 update, Ann Rheum Dis 2024;83:741-51: año, volumen y páginas de memoria.
+- Bendtsen L et al., EAN trigeminal neuralgia, Eur J Neurol 2019;26:831-49: páginas de memoria.
+- NICE NG79: corticoide nasal en ≥12 años si >10 días y receta diferida: de memoria.
+- «Hallazgos de engrosamiento mucoso frecuentes en personas sin síntomas»: formulado sin cifra a propósito.
+- Solo dos fuentes 2023-2026 (Payne 2025, López Martín 2023) más Dejaco 2024 (no verificado).
+
+14 Goteo posnasal / Postnasal drip
+- «Uno a dos vasos de moco al día»: estimación divulgativa clásica sin fuente primaria concreta.
+- Pratter MR, Chest 2006;129(1 Suppl):63S-71S; Morice AH et al., ERS 2020, Eur Respir J 2020;55:1901136; Song WJ et al., Eur Respir J 2015;45:1479-81 (prevalencia 9,6 %, redondeada a «cerca del 10 %»): datos bibliográficos de memoria.
+- Lechien JR et al., Dubai definition (IFOS), Laryngoscope 2024;134:1614-24: título, año y páginas de memoria; confirmar.
+- Chamberlain Mitchell SAF et al., Thorax 2017;72:129-36 (fisioterapia y logopedia en tos crónica refractaria): de memoria.
+- Afirmación de que la ACCP propuso antihistamínicos de primera generación + descongestionante para el goteo posnasal: de memoria (guía 2006).
+- Mucolíticos «no han demostrado aliviar el goteo posnasal»: formulación prudente, sin revisión sistemática concreta citada.
+- Versión inglesa: consejo de acudir a A&E o NHS 111 ante pila de botón (no se da el teléfono de toxicología británico).
+
+15 Dolor de garganta / Sore throat
+- Estreptococo en el 5-15 % de adultos y 20-30 % de niños con faringitis: cifras clásicas (IDSA 2012); no releídas.
+- NICE NG84: duración «alrededor de una semana», reducción de unas 16 horas con antibiótico, umbrales de FeverPAIN y Centor: de memoria.
+- Spinks A et al., Cochrane 2021;12:CD000023: año y número de la actualización de memoria.
+- Cohen JF et al., Cochrane 2016 (sensibilidad 86 %, especificidad 95 % del test rápido): de memoria.
+- Piñeiro Pérez R et al., An Pediatr 2020;93(3):206.e1-8: de memoria.
+- NATTINA (Wilson JA et al., Lancet 2023;401:2051-9): «redujo aproximadamente a la mitad los días de dolor de garganta» (IRR ~0,53); cifra y paginación de memoria.
+- Guy R et al., Euro Surveill 2023;28(1):2200942 (aumento de iGAS en Inglaterra 2022): de memoria. En la ficha española se quitó la mención a España por no poder confirmarla.
+- Sadeghirad B et al., BMJ 2017;358:j3887: de memoria.
+- Versión inglesa: Pharmacy First (Inglaterra, desde 2024) incluye el dolor de garganta agudo con FeverPAIN: de memoria.
+- Retorno al colegio tras ~24 h de antibiótico en la amigdalitis estreptocócica: recomendación habitual (UKHSA/AEP), no releída.
+
+16 Ronquera / Hoarseness
+- Stachler RJ et al., AAO-HNS 2018 (laringoscopia a las 4 semanas; no antirreflujo, corticoides ni antibióticos empíricos; no imagen antes de laringoscopia; terapia de voz): de memoria.
+- NICE NG12: derivación por vía rápida en ≥45 años con ronquera persistente sin explicación; fecha de la última actualización de NG12 no comprobada (citado como «2015, con actualizaciones posteriores»).
+- Roy N et al. 2005 (29,9 % de prevalencia a lo largo de la vida) y 2004 (docentes ~58 %); Cohen SM et al. 2012 (~1 % que consulta): cifras y paginación de memoria.
+- GLOBOCAN 2022: «cerca de 190.000 casos nuevos de cáncer de laringe»: cifra de memoria (aprox. 189.000).
+- Dejonckere PH et al. 2001 (protocolo básico ELS): de memoria.
+- No se dan cifras españolas de incidencia del cáncer de laringe (no verificables en esta sesión); podría añadirse el dato de REDECAN/SEOM más reciente.

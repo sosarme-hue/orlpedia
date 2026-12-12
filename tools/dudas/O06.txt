@@ -1,0 +1,22 @@
+Lote O06 — datos no verificados del todo. Sin acceso a la búsqueda web en esta sesión (cupo de búsquedas agotado; nice.org.uk y dan.org no accesibles), así que todo se ha escrito de memoria con criterio prudente.
+
+21 Viajar en avión, bucear y oídos / Flying, diving and your ears
+- Prevalencia de barotrauma tras el vuelo («uno de cada cinco adultos y algo más en niños», Stangerup 1998 y 2004): cifra aproximada de memoria; Stangerup 2004 (Otol Neurotol 25:89-94) citado de memoria; el estudio de 1998 en adultos no figura en Fuentes.
+- No se han podido verificar fuentes de 2023-2026 específicas de barotrauma/buceo; la única reciente es la Cochrane 2025 de dilatación tubárica (tomada de la ficha hermana 12). Conviene añadir alguna revisión reciente si existe.
+- Umbral de «bloqueo» de la trompa a unos 90 mmHg: dato clásico de memoria.
+- Altitud de cabina máxima de 8.000 pies (normativa FAA/EASA): de memoria.
+- Intervalos de vuelo tras buceo 12/18 h (consenso DAN/UHMS 2002; actas Sheffield y Vann, DAN 2004): de memoria; no se comprobó si DAN ha publicado una actualización.
+- Csortan 1994, Jones 1998, Buchanan 1999, Ryan 2018, Livingstone 2017, Lechner 2018, Mallen y Roberts 2019, AsMA 2003: datos bibliográficos (volumen, páginas) de memoria.
+- Clasificación de Teed modificada: descripción de memoria; los plazos de pronóstico por grado son orientativos y no salen de una fuente concreta.
+- Real Decreto 550/2020 (buceo): existencia y alcance de memoria; en la versión inglesa se menciona la UK Sport Diving Medical Committee sin cita formal.
+- Implante coclear y buceo (límites de profundidad del fabricante) y espera tras cirugía de oído: se dejan en términos generales a propósito.
+
+22 Quién hace qué / Who does what
+- Financiación de audífonos en España: se dice «niños y jóvenes con hipoacusia bilateral permanente que cumpla criterios»; creo que el límite de edad son 26 años (Orden SCB/480/2019 o norma afín), pero no lo he podido confirmar, así que no se da la edad ni la norma.
+- Real Decreto 1685/2007 (título de Técnico Superior en Audiología Protésica): número y fecha de memoria; año de BOE puesto como 2008.
+- Ley 44/2003 (logopedas como profesión sanitaria) y RD 1030/2006 (logopedia en la cartera de rehabilitación): de memoria.
+- Reino Unido: audiólogos del NHS como científicos sanitarios, registro HCPC de hearing aid dispensers y SLT, especialidad de medicina audiovestibular: de memoria.
+- NICE NG98 (2018): no se comprobó si hay actualización posterior; NG12 citado como «2015, con actualizaciones posteriores».
+- Norma final de la FDA sobre audífonos sin receta (agosto de 2022): citada sin número de página del Federal Register.
+- CODEPEH: citada de forma genérica, sin año de la recomendación más reciente.
+- Hall CD 2022 (J Neurol Phys Ther 46:118-177), Kattah 2009, Livingston 2024, Lin 2023: datos bibliográficos de memoria (habituales, pero sin comprobar).

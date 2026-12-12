@@ -1,0 +1,34 @@
+Lote U04 — datos no verificados del todo (revisar antes de publicar)
+
+Nota general: el cupo de búsqueda web compartido estaba agotado (límite de 200 búsquedas por turno), así que no pude hacer ninguna búsqueda. Todo se escribió de memoria y con referencias ya comprobadas por otros redactores en sus dudas (Payne 2025, DAS 2025, Babl 2022, guía japonesa 2023, BMJ Best Practice 2025). Conviene cotejar lo siguiente.
+
+13 Parálisis facial aguda / Acute facial palsy
+- Incidencia «15-30 por 100 000 y año» atribuida a la guía AAO-HNS 2013: rango de memoria (otras fuentes dan 11-40).
+- Sullivan 2007: recuperación completa a los 9 meses del 81,6 % al 94,4 % con prednisolona: de memoria, comprobar.
+- Peitersen 2002: «alrededor del 70 % recuperación completa sin tratamiento» y «≈5 % tumores», «≈2/3 Bell»: cifras clásicas, de memoria.
+- Cochrane Madhok 2016 y Gagyor 2019: conclusiones resumidas sin cifras (beneficio claro de corticoides; beneficio pequeño y de certeza baja de la combinación con antivirales).
+- BellPedi (Babl 2022): revista citada como Neurology 2022;99(20):e2241-52 siguiendo la ficha 44; en las dudas de otro lote figura como Lancet Child Adolesc Health. Comprobar cuál es la correcta.
+- Guía japonesa 2023 (Auris Nasus Larynx 2024): citada sin volumen ni páginas.
+- Recomendaciones AAO-HNS (no pedir pruebas de rutina; protección ocular; reevaluar o derivar a los 3 meses; no recomendar acupuntura ni fisioterapia ni descompresión): de memoria.
+- Ventana de electroneurografía «entre el día 3 y el 14»: dato clásico, sin fuente concreta.
+- Fuentes 2023-2026: guía japonesa (2024) y BMJ Best Practice (2025); no se pudo buscar ninguna revisión sistemática reciente.
+
+14 Emergencias en el paciente traqueostomizado / Tracheostomy emergencies
+- No he podido comprobar si el NTSP ha publicado algoritmos actualizados después de 2012/2018.
+- NAP4 «alrededor de la mitad de los incidentes graves de vía aérea en UCI relacionados con traqueostomías»: de memoria. Parte 2 de NAP4 (Cook TM, Woodall N, Harper J, Benger J. Br J Anaesth 2011;106(5):632-42): autores y páginas de memoria.
+- NCEPOD 2014: hallazgos resumidos de forma cualitativa, sin cifras.
+- McGrath 2020 (Br J Anaesth 125(1):e119-29) y Brenner 2020 (Br J Anaesth 125(1):e104-18): autores, título exacto y páginas de memoria.
+- Grant CA et al., Br J Anaesth 2006;96(1):127-31 (fístula traqueo-innominada): referencia de memoria; comprobar o quitar.
+- ERC Guidelines 2025: citadas de forma genérica, sin volumen ni páginas (no comprobé la fecha exacta de publicación).
+- Estoma «maduro» a los 7-10 días (más tarde en la percutánea): consenso clínico, sin fuente única.
+- Fuentes 2023-2026: solo DAS 2025 (BJA 2026, confirmada por otro redactor) y ERC 2025 (no verificada). No hay cifras españolas ni británicas de número de traqueostomías.
+
+15 Complicaciones orbitarias e intracraneales de la sinusitis / Orbital and intracranial complications of sinusitis
+- Hansen 2012 (Fam Pract 29(2):147-53): «3 por millón y año; 1/12 000 episodios en niños y 1/32 000 en adultos»: de memoria (cifras recogidas en EPOS 2020); comprobar.
+- «Orbitarias, dos tercios o más de las complicaciones»: rango de revisiones, sin fuente única.
+- Accorsi 2022 (MMWR 71(37):1169-73): autores y páginas de memoria; quité la afirmación sobre si el germen había cambiado.
+- Criterios de García y Harris (Ophthalmology 2000;107(8):1454-6): resumidos (niño pequeño, absceso pequeño y medial, visión normal); el corte de edad exacto (menos de 9 años) no se cita.
+- Germiller 2006 (Arch Otolaryngol Head Neck Surg 132(9):969-76): de memoria; la frase sobre secuelas («proporción relevante» con epilepsia o déficits) es cualitativa.
+- Payne 2025 (guía AAO-HNSF de sinusitis del adulto): confirmada por otro redactor; no he leído qué dice exactamente sobre las complicaciones.
+- Pautas antibióticas (cefalosporina de 3.ª generación + metronidazol, vancomicina): práctica habitual, sin guía concreta citada.
+- Fuentes 2023-2026: solo Payne 2025. MMWR es de 2022. No se pudo buscar una serie o revisión reciente (2023-2026).
