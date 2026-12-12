@@ -1,0 +1,40 @@
+Lote A03 — datos no verificados del todo (12/12/2026)
+Aviso general: el cupo de búsquedas web de la sesión estaba agotado al empezar este lote (límite compartido), así que no pude hacer ninguna búsqueda. Todas las referencias y cifras proceden de memoria; se han elegido las más conocidas y se han citado sin DOI. Conviene verificarlas antes de publicar.
+
+09 Implante coclear en niños
+- FDA: implantación desde los 9 meses en algunos dispositivos «desde 2020»: de memoria (Cochlear Nucleus, marzo de 2020).
+- Plasticidad máxima antes de los 3,5 años y reducida tras los 7 (Sharma 2002, Ear Hear 23:532-9): de memoria.
+- CDaCI (Niparko, JAMA 2010;303:1498-506, 188 niños, ventaja en implantados antes de los 18 meses): de memoria.
+- LOCHI (Ching, Pediatrics 2017;140:e20164274), Dettman 2016 (Otol Neurotol 37:e82-95), Karltorp 2020 (Acta Paediatr 109:332-41): datos bibliográficos de memoria.
+- Prevalencia de 1-3 por 1.000 recién nacidos con hipoacusia bilateral permanente y «en torno a 1 de cada 1.000» grave-profunda: cifras habituales, no comprobadas con una fuente concreta. «34 millones de niños» con pérdida discapacitante: OMS 2021, de memoria.
+- Terapia génica OTOF: Lv, Lancet 2024;403:2317-25 y Wang H, Nat Med 2024;30(7):1898-904: autores, volumen y páginas de memoria.
+- Criterios de la guía SEORL-CCC 2019 (Manrique, Acta Otorrinolaringol Esp 2019;70:47-54): resumidos de forma general.
+- CODEPEH: se cita la web sin documento concreto (no pude confirmar la última edición de sus recomendaciones). Faltan, por tanto, dos fuentes 2023-2026 específicas de implante infantil (solo las de terapia génica de 2024).
+- Inclusión del implante coclear y la renovación de componentes externos en la cartera común del SNS: conocimiento general.
+
+10 Implante auditivo de tronco cerebral
+- Primer ABI en 1979 (House y Hitselberger) y autorización FDA en 2000 para NF2 desde los 12 años: de memoria.
+- Número de electrodos (12-21 según fabricante): de memoria.
+- Incidencia de NF2 «1 de cada 25.000-35.000 nacimientos»: rango aproximado de memoria (Evans).
+- Plotkin 2022 (Genet Med 24:1967-77), Colletti 2009 (Otol Neurotol 30:614-8), Behr 2014 (Otol Neurotol 35:1844-51), Wilkinson 2017 (Otol Neurotol 38:212-20), Plotkin 2009 (NEJM 361:358-67), Wong 2019 (Front Neurosci 13:10), Sennaroglu y Bajin 2017 (Balkan Med J 34:397-411): datos bibliográficos de memoria.
+- Resultados (minoría con comprensión abierta en NF2, mejores en no tumorales): descripción cualitativa sin cifras para no inventar porcentajes.
+- No pude localizar ni verificar fuentes de 2023-2026 específicas del ABI; la ficha queda sin ellas.
+- Organización de la NF2 en centros especializados del NHS England y concentración del ABI en pocos centros españoles: general, sin nombrar hospitales.
+
+11 Pérdida auditiva unilateral
+- Definiciones SSD/AHL (Van de Heyning, Audiol Neurootol 2016;21:391-8): umbrales aproximados de memoria.
+- Prevalencia 0,5-1/1.000 recién nacidos y 1-3 % en escolares: rangos aproximados, sin fuente concreta.
+- Incidencia de sordera súbita 5-27/100.000/año: según la guía AAO-HNS 2019, de memoria.
+- CINGLE (Peters, PLoS One 2021;16:e0257447): resultados resumidos de memoria; no comprobé si hay publicaciones de seguimiento a 3-5 años (2023-2025).
+- Daher 2023 (Otol Neurotol 44:297-309): existencia, autores y páginas de memoria; conviene verificar.
+- Benchetrit 2021, Kitterick 2016, Lieu 2010, Bess y Tharpe 1986, Van de Heyning 2008: datos bibliográficos de memoria.
+- FDA 2019 para SSD/AHL desde los 5 años: de memoria. NHS sin financiación rutinaria del IC en SSD: de memoria. Que la guía SEORL-CCC 2019 contemple la SSD en casos seleccionados: no comprobado con el texto.
+
+12 Audición y deterioro cognitivo
+- Comisión Lancet 2024: 14 factores, ~45 %, pérdida auditiva 7 % (empatada con LDL); 2020: 8 %: de memoria, coherente con lo publicado.
+- ACHIEVE (Lancet 2023;402:786-97): 977 participantes de 70-84 años, sin diferencia global, 48 % menos declive en el subgrupo ARIC: de memoria. No comprobé resultados de seguimiento posteriores (2025-2026).
+- Lin 2011 (HR aproximados 2, 3 y 5): de memoria. Loughrey 2018 «36 estudios»: de memoria.
+- Jiang 2023 (UK Biobank, «más de 400.000», +42 % sin audífono): de memoria.
+- Yeo 2023: «más de 130.000 participantes» y 19 % menos de declive a largo plazo: de memoria.
+- GBD 2019: 1.570 millones en 2019; previsión OMS de 2.500 millones en 2050; «un tercio de los mayores de 65»: de memoria.
+- España: financiación de audífonos solo en la población infantil-juvenil (prestación ortoprotésica, límite de 26 años no citado en el texto): no verificado con la norma vigente; texto prudente.

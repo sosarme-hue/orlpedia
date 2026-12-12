@@ -1,0 +1,40 @@
+Lote E31: datos no verificados del todo (12-12-2026)
+Nota general: la búsqueda web no estaba disponible (se había agotado el cupo de búsquedas compartido del turno), así que no se pudo hacer ninguna búsqueda. Todas las referencias se citan de memoria; habría que comprobar volumen, páginas y autores antes de la revisión clínica. No se ha puesto ningún DOI.
+
+121 Frenillo lingual corto / Tongue-tie
+- AAP 2024: Thomas J, Bunik M, Holmes A, et al. Pediatrics 2024;154(2):e2024067605. Comprobar autores, número y e-locator. Las afirmaciones que se le atribuyen (frenotomía solo tras valoración funcional, sin pruebas para cólicos, reflujo o sueño) son de memoria.
+- Hill RR, Lee CS, Pados BF. Pediatr Res 2021;90:259-66: prevalencia combinada de alrededor del 8 %, sin verificar.
+- Walsh 2017 (Otolaryngol Head Neck Surg 156:735-40): el aumento de unas diez veces de 1997 a 2012 es de memoria.
+- Cochrane O'Shea 2017: 5 ensayos y 302 lactantes, de memoria.
+- LeFort Y et al. ABM 2021 (Breastfeed Med 16:278-81) y Mills N et al. Clin Anat 2019;32:749-61: páginas sin verificar.
+- Herencia ligada al X (TBX22) en la fisura palatina con anquiloglosia: dato clásico, no comprobado ahora.
+- España: no se encontró ni se citó ninguna cifra ni documento español (AEP o IHAN) por no poder verificarlos.
+- Solo hay una fuente de 2023-2026 (AAP 2024).
+
+122 Quiste del conducto tirogloso / Thyroglossal duct cyst
+- ATA 2025 (Ringel MD et al., Thyroid 2025): se cita sin volumen ni páginas; habría que confirmar que se publicó y qué dice sobre el carcinoma del conducto tirogloso (se redactó de forma genérica).
+- NICE NG12: se cita como «versión vigente», sin año de la última actualización.
+- Recidivas: un 3-5 % tras Sistrunk y un 40-50 % tras extirpación simple en series antiguas, de memoria. Rohof 2015 (Head Neck 37:1699-704), páginas sin verificar.
+- Restos del conducto en el 7 % de las autopsias (Allard 1982), alrededor del 70 % de las masas congénitas, carcinoma en alrededor del 1 % y papilar en más del 80-90 %: cifras clásicas de memoria.
+- Thompson 2016 (685 casos), Brousseau 2003 y Patel & Bhatt 2019: datos bibliográficos de memoria.
+- Frecuencias por localización (más de la mitad infrahioideos, una cuarta parte suprahioideos): aproximadas.
+- Solo hay una fuente de 2023-2026 (ATA 2025), además de NG12.
+
+123 Quistes y fístulas branquiales / Branchial cysts and sinuses
+- Porcentajes por tipo (primera hendidura 1-8 %, segunda 90-95 %, tercera 2-3 %, cuarta 1-2 % y el 80-90 % izquierdas) y que sean bilaterales en el 2-3 %: cifras habituales de los tratados, no verificadas.
+- Recidiva de alrededor del 3 % en quistes no complicados: aproximada.
+- Nicoucar 2009 (J Pediatr Surg 44:1432-9), Bajaj 2011, Goff 2012, Work 1972: datos bibliográficos de memoria. La referencia de Bailey 1929 (libro) es aproximada.
+- No se dio cifra de malignidad de los «quistes branquiales» del adulto mayor de 40 años por no poder verificarla.
+- No se encontraron fuentes de 2023-2026 específicas; se citan NCCN (versión vigente en 2026) y NICE NG12 como fuentes actuales.
+
+124 Malformaciones vasculares y hemangiomas / Vascular malformations and haemangiomas
+- Clasificación ISSVA: se cita 2018 «y revisiones posteriores»; no se pudo confirmar si hay una versión de 2025.
+- Léauté-Labrèze NEJM 2015: 460 lactantes y 60 % frente a 4 % a las 24 semanas, de memoria (cifras muy conocidas, pero conviene confirmarlas).
+- Autorización de la EMA de Hemangiol en 2014: de memoria.
+- Ji Y et al. 2021: citado como JAMA Otolaryngol Head Neck Surg 147(7):599-607; hay que confirmar la revista (dudé con JAMA Netw Open).
+- VASE: Seront E et al. JCI Insight 2023;8(21):e173095, de memoria.
+- Adams 2016 (sirolimus): se dijo «respuesta parcial en la mayoría de los evaluables», sin cifra exacta.
+- Alpelisib: autorización acelerada de la FDA en 2022 (de memoria). No se pudo comprobar su situación en la EMA o el Reino Unido; se escribió «disponibilidad limitada».
+- Consenso español (Baselga Torres E, et al. An Pediatr 2016;85(5):256-65): volumen y páginas sin verificar.
+- Prevalencias de las malformaciones (vino de Oporto 0,3 %, linfáticas 1/2.000-4.000, 40 % de las venosas en cabeza y cuello) y alrededor del 80 % del tamaño final a los 3 meses (Chang 2008): aproximadas.
+- La ficha española supera algo el rango de palabras (unas 3.140 con las fuentes).

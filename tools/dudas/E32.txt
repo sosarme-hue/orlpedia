@@ -1,0 +1,47 @@
+Lote E32 — datos no verificados del todo (12/12/2026)
+
+Nota general: el cupo de búsquedas web compartido estaba agotado al empezar este lote (0 búsquedas posibles). Todo se ha redactado con conocimiento previo; las cifras dudosas se han dado de forma aproximada o sin número. Conviene revisar lo siguiente.
+
+Común a las cuatro fichas
+- NCCN Head and Neck Cancers: citada como «versión de 2026» sin número de versión exacto.
+- KEYNOTE-689 (Uppaluri, N Engl J Med 2025;393:37-50): volumen y páginas de memoria; aprobación FDA en junio de 2025 de memoria; no se afirma nada sobre EMA/España (remite a CIMA).
+- Mehanna H et al., EPIC-OPC, Lancet Oncol 2023;24:239-51: páginas de memoria; «más de 7.600 pacientes» y «8-10 % discordantes» aproximados.
+- AJCC/UICC 8.ª edición: no se pudo confirmar si la 9.ª edición de la UICC (2025) cambia algo en cavidad oral, laringe u orofaringe p16+; se cita la 8.ª.
+- ESMO: se cita la guía EHNS-ESMO-ESTRO 2020 (Machiels); no se pudo comprobar si hay actualización 2024-2026.
+- España (REDECAN/SEOM): no se pudieron consultar las cifras del informe vigente; en laringe se da un rango «3.000-3.500 casos/año» (de memoria) y en cavidad oral/faringe solo «varios miles».
+
+125 Masa cervical en el adulto
+- «Unos 300 ganglios en el cuello»: cifra clásica de manuales, no comprobada.
+- «Cerca de 900.000 casos/año» sumando labio-cavidad oral, laringe, orofaringe, hipofaringe y nasofaringe (GLOBOCAN 2022): suma aproximada de memoria.
+- Nódulo tiroideo palpable en ~5 % de adultos: dato clásico, no comprobado.
+- Rasgos de alto riesgo de la AAO-HNS 2017 (> 1,5 cm, ≥ 2 semanas, fija, dura, ulcerada) y la recomendación de revisión en ~2 semanas si se dan antibióticos: de memoria.
+- EN: Cancer Research UK «12.000-13.000 cánceres de cabeza y cuello al año»: aproximado.
+
+126 Cáncer de laringe
+- GLOBOCAN 2022: 189.000 casos y 103.000 muertes (de memoria, cifras redondeadas).
+- Proporción supraglotis/glotis/subglotis y mayor peso supraglótico en España: de manuales, no verificada con datos recientes.
+- EE. UU. 2025 «12.000-13.000 casos» (Siegel 2025) y SEER (60-62 % global, 78-80 % localizado, 30-35 % a distancia): aproximados.
+- RTOG 91-11: conservación laríngea «en torno al 80 % a 10 años» con quimiorradioterapia concomitante: aproximado (publicado 81,7 % según recuerdo).
+- Control local T1 glótico 85-95 %: rango de series, sin fuente única.
+- Riesgo relativo del tabaco «10 a 20 veces»: aproximado.
+- EN: Cancer Research UK «2.000-2.200 casos/año»: aproximado.
+
+127 Cáncer de orofaringe y VPH
+- GLOBOCAN 2022 orofaringe: «106.000 casos y 52.000 muertes»: de memoria.
+- Proporción VPH+ en España «10-30 %»: rango estimado de varias series españolas, sin fuente única citada.
+- NHANES: ~7 % VPH oral y ~1 % VPH 16: de memoria (Gillison, JAMA 2012).
+- CDC «~70 % de los cánceres de orofaringe por VPH» y superación del cáncer de cuello uterino en EE. UU.: de memoria.
+- Herrero 2013 (Costa Rica): reducción ~93 % de VPH 16/18 oral: de memoria.
+- FDA 2020: ampliación de indicación de Gardasil 9 para prevención del cáncer orofaríngeo (aprobación acelerada): de memoria.
+- España: vacunación de niños de 12 años desde 2023: de memoria. EN: Reino Unido niños desde 2019 y pauta de una dosis desde 2023 (septiembre 2023): de memoria.
+- PATHOS y NRG-HN005: solo se mencionan como ensayos en curso/estudiados; no se afirman resultados.
+- Supervivencia VPH negativo avanzado «40-50 %»: aproximado.
+
+128 Cáncer de cavidad oral
+- GLOBOCAN 2022 labio y cavidad oral: «390.000 casos y 188.000 muertes»: de memoria.
+- Proporciones por subsede (lengua 30-40 %, suelo 20-30 %...): aproximadas de manuales.
+- Riesgo de transformación de la leucoplasia «1-3 % anual» y del liquen plano «~1 %»: rangos aproximados de la literatura.
+- EE. UU. 2025 «~59.000 casos de cavidad oral y faringe» (Siegel 2025): de memoria.
+- Hasegawa 2021 (J Clin Oncol 39:2025-36): páginas de memoria.
+- Supervivencia global 50-65 %, > 80 % en precoces, < 40 % en avanzados: aproximados.
+- EN: Cancer Research UK sin cifra concreta.

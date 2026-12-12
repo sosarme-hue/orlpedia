@@ -1,0 +1,37 @@
+Lote E29 — datos no verificados del todo
+Nota general: el cupo compartido de búsquedas web estaba agotado al empezar este lote (0 búsquedas realizadas). Todas las referencias se han citado de memoria; conviene comprobar volumen/páginas y, sobre todo, las fechas de autorización de fármacos.
+
+113 Epiglotitis / Epiglottitis
+- Incidencia adulta «1-3 por 100 000/año» y mortalidad «<1 %» (Shah y Stocks 2010): orden de magnitud de memoria, sin cifra exacta comprobada.
+- «Entre el 10 y el 20 % de los adultos necesitan intervención sobre la vía aérea»: rango aproximado de series diversas, sin fuente única verificada.
+- Descenso >90 % de casos pediátricos tras la vacuna Hib: dato general, sin estudio concreto citado.
+- Introducción generalizada de Hib en España «a finales de los noventa» (1998 aprox.) y en el Reino Unido en 1992: de memoria.
+- Calendario común de vacunación 2025 (hexavalente 2, 4 y 11 meses): de memoria; comprobar que siga vigente en la edición 2026.
+- UKHSA, informe de estreptococo del grupo A 2022-2023 y casos de supraglotitis entre ellos: el informe existe, pero la mención expresa de supraglotitis no está comprobada.
+- ECDC Annual Epidemiological Report y UKHSA Green Book cap. 16 / guía Hib: citados sin año exacto (edición vigente).
+- Datos bibliográficos de Guldfred 2008, Sack 2002, Mayo-Smith 1995: de memoria.
+
+114 Obstrucción laríngea inducible / Inducible laryngeal obstruction
+- Prevalencias 7,5 % (Christensen 2011) y 5,7 % (Johansson 2015): de memoria; comprobar.
+- No se pudo comprobar si existe una declaración o guía ERS/ELS más reciente que la de 2017 (2023-2026).
+- GINA 2025 y NICE/BTS/SIGN NG245 (noviembre 2024) citados como fuentes recientes; no comprobado que mencionen expresamente la ILO con el detalle indicado.
+- Maat 2011 y Hull 2016: título/páginas de memoria.
+- Cuestionarios (Pittsburgh VCD Index, Dyspnea Index, VCDQ, Newcastle): nombres de memoria.
+
+115 Tos crónica refractaria / Refractory chronic cough
+- BTS Clinical Statement 2023 (Parker et al., Thorax 2023;78 Suppl 6): referencia de memoria.
+- Gefapixant: autorización en Japón (2022) y por la Comisión Europea (septiembre de 2023), rechazo de la FDA: de memoria. Situación en España (CIMA/financiación) y en NICE no comprobadas; el texto remite a CIMA/NICE.
+- Camlipixant «en fase 3»: no se pudo comprobar si ya hay resultados publicados o solicitudes de autorización en 2025-2026.
+- Prevalencia 9,6 % (Song 2015) y perfil «mujeres de 50-60 años»: de memoria.
+- Normativa SEPAR tos crónica 2015 (Pacheco et al.): no comprobado si hay actualización posterior.
+- Chung et al. Nat Rev Dis Primers 2022;8:45: de memoria.
+
+116 Angioedema de las vías altas / Upper airway angioedema
+- Revisión de la guía WAO/EAACI de AEH: se cita la de 2021 (Allergy 2022); no se pudo comprobar si se publicó una revisión 2025.
+- Consenso DANCE (J Allergy Clin Immunol 2024;154:398-411): páginas de memoria.
+- Aprobaciones de 2025 (FDA: garadacimab, sebetralstat, donidalorsen) — fechas no verificadas; el texto dice solo «en 2025 llegaron a Estados Unidos» para sebetralstat y donidalorsen y no detalla la autorización europea de garadacimab. Situación en la UE/España no comprobada.
+- Referencias de KONFIDENT y OASIS-HAE (NEJM 2024;391:32-43 y 21-31) y VANGUARD (Lancet 2023;401:1079-90): de memoria.
+- Prevalencia de AEH en España «≈1/100 000» (Roche 2005): de memoria (recordado como 1,09/100 000).
+- Incidencia de angioedema por IECA 0,1-0,7 % y 0,68 % con enalapril en OCTAVE: de memoria.
+- HELP: reducción ≈87 % con la pauta cada 2 semanas: de memoria.
+- «10-20 % de la población tendrá urticaria o angioedema en la vida»: cifra clásica no verificada.

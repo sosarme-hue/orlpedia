@@ -1,0 +1,30 @@
+Lote E35 - datos no verificados (sin búsqueda web disponible: el cupo compartido de búsquedas estaba agotado; todo se redactó con conocimiento previo y se citó de forma prudente)
+
+137 Linfadenitis cervical
+- Jone PN et al., actualización AHA de Kawasaki, Circulation 2024;150:e481-e500: volumen y páginas no comprobados.
+- AAP Red Book 2024-2027 (33.ª ed.): edición citada sin comprobar capítulos.
+- Protocolo AEP de adenitis cervical: URL genérica de la sección de protocolos y sin año; comprobar edición vigente.
+- Incidencia de linfadenitis por micobacterias no tuberculosas «1-4 por 100.000 niños/año»: cifra aproximada de estudios europeos, sin fuente concreta citada.
+- NICE NG12: umbral de 45 años para bulto cervical inexplicado y derivación muy urgente si se sospecha linfoma en niños: comprobar tras las actualizaciones de 2023-2025.
+
+138 Ronquido simple
+- Prevalencia del ronquido en Europa «20-50 %» y en niños «7-10 %»: rangos aproximados (Lumeng y Chervin 2008 da 7,45 %).
+- No hay cifra española reciente del ronquido simple: confirmar si existe encuesta nacional.
+- La frase sobre la falta de financiación en el NHS de la cirugía del ronquido (solo en EN) es general; no comprobada con documento concreto.
+- Ieto V et al., Chest 2015;148:683-91: páginas no comprobadas.
+
+139 AOS del adulto
+- Tirzepatida: aprobación FDA para AOS en diciembre de 2024 (seguro); situación de la indicación en la EMA y en España NO comprobada (el texto remite a EMA/CIMA).
+- SURMOUNT-OSA: cifras de reducción del IAH (25-29 frente a ~5 eventos/h) y pérdida de peso (18-20 %) aproximadas; páginas NEJM 2024;391:1193-205 a confirmar.
+- AD109 (atomoxetina + aroxibutinina): fase 3 con resultados positivos en 2025; estado regulatorio a fecha de diciembre de 2026 no comprobado (se describe como «en investigación»).
+- Solriamfetol (EMA 2020) y pitolisant para AOS (EMA 2021): años de memoria; disponibilidad en España no comprobada.
+- Normativa española de conductores y Directiva 2014/85/UE: descrita de forma general, sin citar la norma española concreta de transposición.
+- Financiación de la CPAP en el SNS: segura; falta de financiación general de los dispositivos de avance mandibular: no comprobada por comunidades.
+- «70-80 % de los hipertensos resistentes con apnea» y riesgo de accidente «unas dos veces y media»: cifras de series y metaanálisis clásicos, sin cita concreta.
+
+140 AOS infantil
+- Estimulación del hipogloso en adolescentes con síndrome de Down aprobada por la FDA en 2023: de memoria, sin comprobar.
+- Tasa de hemorragia tras amigdalectomía «2-5 %»: rango aproximado.
+- Alonso-Álvarez ML et al., consenso SAHS infantil, Arch Bronconeumol 2011;47(Supl 5):2-18: páginas a confirmar; comprobar si hay un consenso español más reciente (2023-2026).
+- Nota de la AEMPS sobre la codeína en pediatría (2013): URL genérica de la AEMPS.
+- Puntos de corte de gravedad del IAHO (1-5, 5-10, >10) según criterio europeo habitual; la ERS 2016 usa umbrales algo distintos.

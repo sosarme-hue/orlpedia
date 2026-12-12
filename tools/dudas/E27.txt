@@ -1,0 +1,41 @@
+Lote E27: datos que no se verificaron del todo (revisar antes de publicar)
+Fecha: 12-12-2026
+
+AVISO GENERAL: el cupo de búsquedas web compartido ya estaba agotado al empezar el lote (la primera búsqueda fue rechazada). Las cuatro fichas se han escrito de memoria, con fuentes que conozco bien, pero no se ha comprobado nada en línea. Ninguna ficha tiene dos fuentes de 2023-2026 verificadas; las que se citan de esos años están marcadas abajo.
+
+105 PRESBIFONÍA
+- Golub 2006 (20 % de 117 mayores) y Roy 2007 (29 % actual, 47 % a lo largo de la vida): cifras de memoria; creo que son correctas.
+- Ziegler 2014 (PhoRTE frente a ejercicios de función vocal): conclusiones y páginas de memoria.
+- Pessin 2017 (Clin Otolaryngol 42:330-5) y Gregory 2012 (J Voice 26:254-8): no comprobé los coautores ni las páginas.
+- Hirano 2013 (Laryngoscope 123:2749-55) trata del bFGF en la cicatriz y el sulco, no en concreto en la atrofia por la edad; en el texto solo digo que la inyección de factores de crecimiento es experimental (estudios japoneses). Podría cambiarse por un estudio del bFGF en la atrofia vocal (Kanazawa y cols.), que no pude localizar.
+- INE: 20,4 % de 65 años o más a 1-1-2024; ONS (Census 2021): «uno de cada cinco» en el Reino Unido. Cifras aproximadas de memoria.
+- NICE NG12: «45 años o más con ronquera persistente sin explicación»; no comprobé si la actualización de 2025 cambió algo.
+- «6 a 12 sesiones» de logopedia: cifra orientativa de la práctica clínica.
+- Fuentes de 2023-2026: solo la consulta de NICE NG12 (2025) y el INE 2024.
+
+106 PAPILOMATOSIS RESPIRATORIA RECURRENTE
+- PRGN-2012 (zopapogén imadenovec, Papzimeos): recuerdo la aprobación completa de la FDA en agosto de 2025 para adultos y una respuesta completa (sin cirugía en 12 meses) en alrededor del 51 % del ensayo pivotal (unos 35 pacientes). No lo pude comprobar; en el texto digo «alrededor de la mitad». La situación en la UE y el Reino Unido (no autorizada) también es de memoria.
+- Referencia 9 (Norberg SM, Allen CT y cols.): no recuerdo la revista ni el año exactos de la publicación del ensayo; se cita sin datos bibliográficos completos.
+- Derkay 1995 (4,3 y 1,8 por 100.000), Novakovic 2018 (0,16 a 0,02 por 100.000), Rosenberg 2019 (intervalo de 7,0 a 34,5 meses), McMurray 2008, Pogoda 2022, Derkay y Bai 2019: páginas y volúmenes de memoria.
+- Transformación maligna «en torno al 1-3 %» y extensión traqueal o pulmonar: rangos aproximados de las revisiones; varían mucho según la serie.
+- Vacunación frente al VPH de los niños de 12 años en España «desde 2023»: de memoria (aprobada por el Consejo Interterritorial en 2022). Reino Unido: niños desde septiembre de 2019 y pauta de una dosis desde 2023.
+- Posición de la OMS 2022 (Wkly Epidemiol Rec 97:645-72): páginas de memoria.
+- Fuentes de 2023-2026: FDA 2025, ensayo PRGN-2012, calendario del Ministerio 2025 (cita genérica) y guía de la UKHSA 2023 (versión inglesa). Ninguna comprobada.
+
+107 LEUCOPLASIA Y DISPLASIA LARÍNGEA
+- Weller 2010 (14 %, 5,8 años, más de 900 pacientes): de memoria.
+- Isenberg 2008: recuerdo 3,7 % sin displasia, 10,1 % leve-moderada y 18,1 % grave/in situ; el «18-30 %» del texto mezcla Isenberg con Weller (30,4 % en grave/in situ). Conviene revisarlo.
+- Bouquot y Gnepp 1991 (10,2 y 2,1 por 100.000 al año): de memoria.
+- OMS 5.ª edición: sé que mantiene los dos grados; no comprobé si el carcinoma in situ se separa o se incluye en el alto grado, ni el año exacto de la edición (2022 en línea; impresa 2023-2024).
+- Arens 2016, Ni 2011, Remacle 2000, Mehanna 2010: coautores y páginas de memoria.
+- Tabaquismo: 20 % en España (EESE 2020) y 11,9 % en el Reino Unido (ONS 2023, en la versión inglesa «around 12%»).
+- El ritmo de seguimiento («cada pocos meses el primer año o los dos primeros, al menos cinco años») es orientativo; no hay una pauta única.
+- Fuentes de 2023-2026: OMS 5.ª edición (2022-2024), NCCN 2026 (cita genérica) y NICE NG12 (2025). Sin comprobar.
+
+108 GRANULOMA LARÍNGEO
+- No di cifras de incidencia porque no las recuerdo con seguridad.
+- Karkos 2014, Hoffman 2001, Devaney 2005, Ylitalo 1999: conclusiones y páginas de memoria.
+- «Recidiva tras la cirugía en la mitad o más de los casos» en algunas series: rango de memoria (las series dan cifras muy distintas).
+- Lechien 2024 (consenso IFOS «Dubai definition», Laryngoscope 134:1614-24): no comprobé el volumen ni las páginas (otro lote, el E24, ya lo marcó como dudoso).
+- Piazza 2021 (llamada a la acción de la ELS sobre las estenosis tras la COVID-19): no comprobé las páginas.
+- Fuentes de 2023-2026: Lechien 2024 y NICE NG12 (2025). Sin comprobar.

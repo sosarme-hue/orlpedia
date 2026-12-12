@@ -1,0 +1,46 @@
+Lote E34 — datos no verificados del todo (revisar antes de publicar)
+
+Nota general: el cupo de búsqueda web compartido estaba agotado (límite de 200 búsquedas por turno), así que no pude hacer ninguna búsqueda. Todo se escribió de memoria, salvo la guía ATA 2025 (Ringel, Sosa; Thyroid 2025), confirmada en las dudas de otro lote (falta volumen y páginas). Los recuentos de palabras de check.py (2.900-3.400) incluyen tablas y fuentes; la prosa queda dentro o cerca del rango alto de la guía.
+
+133 Sialolitiasis / Salivary stones
+- Escudier y McGurk 1999: incidencia de «59 casos por millón y año» (≈1/15.000-20.000) citada de memoria.
+- Prevalencia en autopsias «≈1 %» (estudios clásicos, sin fuente concreta citada).
+- Reparto 80-90 % submandibular / 5-20 % parótida / 1-2 % sublingual y menores; «una cuarta parte con varios cálculos»: rangos de manual.
+- Iro 2009 (4.691 pacientes): «conservación de la glándula en más del 95 %»: de memoria; comprobar la cifra exacta.
+- Strychowsky 2012: «éxito en la gran mayoría, conservación de la glándula en más del 90 %»: resumido sin cifras exactas.
+- Umbrales de sialendoscopia (≈4 mm submandibular, ≈3 mm parótida): criterios clásicos de Marchal.
+- Zenk 2012 (Otolaryngol Head Neck Surg 147(5):858-63) y Kraaij 2014 (Br Dent J 217(11):E23): autores y páginas de memoria.
+- Sin fuentes de 2023-2026: no pude buscar revisiones recientes. Conviene añadir una revisión sistemática o un consenso reciente sobre sialendoscopia.
+
+134 Sialadenitis y parotiditis / Sialadenitis and parotitis
+- Datos españoles de paperas (RENAVE): descritos sin cifras («miles de casos en años epidémicos», picos a comienzos y finales de la década de 2010, descenso en la pandemia). Comprobar con los informes del CNE.
+- Cepa Rubini en cohortes nacidas «aproximadamente 1992-1999»: rango de años de memoria.
+- Brote de paperas en Inglaterra en 2004-2005 (solo en la versión inglesa): de memoria.
+- Efectividad de dos dosis de triple vírica «80-90 %»: rango orientativo.
+- «Hasta un tercio de infecciones leves o asintomáticas»; incubación 16-18 días (12-25); contagio de 2 días antes a 5 días después: datos clásicos (CDC), no comprobados en su edición vigente.
+- Calendario común de vacunación: citado como «edición vigente» sin año; no pude confirmar si en 2025-2026 se ha adelantado la segunda dosis de triple vírica.
+- ECDC Annual Epidemiological Report de parotiditis: citado de forma genérica, sin año.
+- Marin 2018 (MMWR 67(1):33-38, tercera dosis) y Garavello 2018 (Int J Pediatr Otorhinolaryngol 112:151-7): referencias de memoria.
+- Sin fuentes de 2023-2026 verificadas.
+
+135 Nódulo tiroideo y cirugía del tiroides / Thyroid nodules and thyroid surgery
+- Ringel 2025: falta volumen y páginas; la recomendación de lobectomía «hasta 4 cm» y del yodo selectivo se resume de la guía de 2015 y del resumen de la ATA; comprobar matices de la edición de 2025.
+- Durante 2023 (Eur Thyroid J 12(5):e230067): referencia de memoria; comprobar que mantiene los umbrales de punción EU-TIRADS (20/15/10 mm) y el texto sobre 5-10 mm en EU-TIRADS 5.
+- Riesgos de malignidad EU-TIRADS (2-4 %, 6-17 %, 26-87 %) y Bethesda 2023 (13, 4, 22, 30, 74, 97 %): de memoria.
+- GLOBOCAN 2022: «≈821.000 casos» de cáncer de tiroides (Bray 2024): de memoria.
+- España «varios miles de casos al año» (REDECAN/SEOM) sin cifra exacta; Reino Unido «3.000-4.000 al año» (Cancer Research UK, solo en inglés): aproximado.
+- Complicaciones de la tiroidectomía (parálisis permanente ≤1 %, hipocalcemia transitoria ≈20 %, hipoparatiroidismo permanente 1-3 %, hematoma 1-2 %; ≈25 % necesitan levotiroxina tras lobectomía): rangos de series, no de una fuente concreta.
+- Ablación térmica: reducción de volumen 50-80 % al año (Papini 2020, Eur Thyroid J 9(4):172-85, páginas de memoria). La mención a una guía de procedimientos intervencionistas de NICE sobre radiofrecuencia (solo en inglés) no está verificada.
+- Clasificación británica U1-U5 (BTA) y déficit leve de yodo en el Reino Unido (solo en inglés): de memoria.
+- Kuma (Ito 2014): conclusiones resumidas sin cifras.
+
+136 Hiperparatiroidismo y cirugía de paratiroides / Hyperparathyroidism and parathyroid surgery
+- Prevalencia 1-7 por 1.000 (Quinto Taller 2022) e incidencia de Yeh 2013 (≈50-65 y 13-35 por 100.000 y año): de memoria.
+- Criterios quirúrgicos del Quinto Taller (calcio >0,25 mmol/L sobre el límite superior; T-score ≤ −2,5 o fractura vertebral; FG <60, litiasis o nefrocalcinosis, calciuria >250/300 mg/día; edad <50): comprobar sobre todo los umbrales de calciuria.
+- NICE NG132: umbrales para medir la PTH (≥2,6 mmol/L en dos ocasiones o ≥2,5 con síntomas) y para derivar (≥2,85 mmol/L, síntomas o daño de órgano): de memoria; comprobar el texto exacto.
+- SIPH (Pretorius 2022, Ann Intern Med 175(6):812-9, 191 pacientes): cifras y páginas de memoria.
+- «Alrededor de un tercio de los pacientes vigilados acaban teniendo criterio quirúrgico»: dato clásico (cohortes de Silverberg/Rubin), sin fuente citada.
+- Porcentaje de formas hereditarias «5-10 %», curación «>95 %», lesión del recurrente «≈1 % o menos»: rangos orientativos.
+- Comisión de cabeza y cuello de la SEORL-CCC que «incluye la cirugía tiroidea y paratiroidea»: no verificado en la web de la sociedad.
+- Petranović Ovčariček 2021 (EANM), Bollerslev 2022 (ESE): autores y páginas de memoria.
+- Sin fuentes de 2023-2026 verificadas (las más recientes son de 2022).

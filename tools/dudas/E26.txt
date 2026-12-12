@@ -1,0 +1,40 @@
+Lote E26 — datos no verificados del todo
+Nota general: la búsqueda web no estuvo disponible en esta sesión (se había agotado el cupo compartido de búsquedas), así que no pude comprobar en línea ninguna edición vigente ni ningún dato reciente. Todas las referencias se citan de memoria; las cifras se han redondeado o expresado de forma prudente. No se han puesto DOI. Ninguna de las cuatro fichas llega con seguridad a dos fuentes de 2023-2026 específicas de la enfermedad.
+
+101 Edema de Reinke / Reinke's oedema
+- «8-10 % de las lesiones benignas» y «>90 % fumadores»: atribuidas a Tavaluc y Tan-Geller (Otolaryngol Clin North Am 2019;52:627-35); datos y páginas de memoria.
+- Clasificación de Yonekawa (Auris Nasus Larynx 1988;15:57-78): descripción de los tipos I-III simplificada y de memoria.
+- Lim et al. (Otolaryngol Head Neck Surg 2014;150:434-6): no se da cifra de displasia o carcinoma porque no la recuerdo con seguridad; páginas sin comprobar.
+- Reinke 1895: año de memoria.
+- Rangos de frecuencia fundamental (180-220 Hz en la mujer; 110-140 Hz tras el edema): orientativos, sin fuente concreta.
+- Encuesta Europea de Salud en España 2020, «alrededor del 20 % fuma a diario»: de memoria (creo que fue el 19,8 %). URL del Ministerio no comprobada.
+- Ficha inglesa: «uno de cada nueve u ocho adultos fuma en el Reino Unido (ONS)»: aproximado y sin comprobar.
+- Informe de la OMS sobre tendencias del consumo de tabaco 2000-2030 (2024): título y año de memoria.
+- Fuentes de 2023-2026 citadas: Lechien 2024 (consenso de Dubái, reflujo) y OMS 2024 (tabaco); ninguna es específica del edema de Reinke.
+
+102 Parálisis de cuerdas vocales / Vocal fold paralysis
+- Jeannon et al. 2009 (parálisis transitoria 9,8 %, permanente 2,3 %): cifras de memoria; conviene comprobarlas.
+- Rosenthal 2007 y Spataro 2014: el orden de causas (cirugía > tumores > idiopática) es de memoria; deliberadamente no se dan porcentajes.
+- Paniello 2011 (reinervación frente a tiroplastia; mejor en menores de 52 años): punto de corte de edad de memoria.
+- Friedman 2010, Siu 2016, Walton 2017, Randolph 2011, Isshiki 1974: volúmenes y páginas de memoria.
+- Proporción de recuperación espontánea en las idiopáticas: se dice «una parte importante», sin cifra.
+- No encontré (sin búsqueda) fuentes de 2023-2026 específicas; falta comprobar si hay una guía o un consenso reciente (por ejemplo, de la AAO-HNS o de la British Laryngological Association).
+
+103 Disfonía por tensión muscular / Muscle tension dysphonia
+- «10-40 % de los pacientes de las unidades de voz» (Van Houtte 2011): rango de memoria.
+- Relación mujer:hombre de 2-3:1 y edad de 30-50 años: aproximadas, sin fuente concreta.
+- Patrones endoscópicos atribuidos a Morrison y Rammage 1993 en forma simplificada (sin la numeración original de tipos).
+- Roy 1997 (terapia manual), Stemple 1994 y Ruotsalainen, Cochrane 2007 (CD006373): datos bibliográficos de memoria; no sé si existe una actualización Cochrane.
+- «6-12 sesiones de logopedia»: orientativo, de la práctica habitual.
+- Vía de derivación a logopedia en España (ORL o rehabilitación según la comunidad autónoma): generalización sin comprobar.
+- Fuente de 2023-2026 citada: solo Lechien 2024 (no es específica de la DTM).
+
+104 Distonía laríngea / Laryngeal dystonia
+- Prevalencia de 1-6/100 000, 80 % mujeres, comienzo a los 30-50 años, 80-90 % aductora y 10-15 % abductora: cifras clásicas de memoria (Hintze 2017, Simonyan 2021).
+- Blitzer 1998 («en torno al 90 % de la función normal»): cifra de memoria.
+- Evaluación de la AAN (Simpson et al., Neurology 2008;70:1699-706), nivel B en la forma aductora: de memoria; sin comprobar si una actualización posterior cambió la calificación.
+- Watts, Nye y Whurr 2006: lo cito como publicado en Clin Rehabil 2006;20:112-22; también hay una versión Cochrane (CD004327). Sin comprobar.
+- Ficha técnica: la afirmación de que la distonía laríngea no figura en la ficha técnica de la toxina botulínica en muchos países (uso fuera de ficha) no está comprobada en CIMA.
+- Tiroplastia de tipo II con puente de titanio «aprobada en Japón»: sin comprobar el año ni el alcance de la aprobación; no se cita referencia concreta.
+- Genes THAP1 y TOR1A: se mencionan como ejemplos, sin cifra de frecuencia.
+- No pude comprobar estudios de 2023-2026 (por ejemplo, ensayos de oxibato sódico o de biomarcadores e inteligencia artificial); se mencionan solo de forma genérica.

@@ -1,0 +1,17 @@
+Lote E36 — datos no verificados del todo. La búsqueda web no estuvo disponible en esta sesión (cupo compartido de búsquedas agotado): todas las referencias se citan de memoria y conviene comprobarlas.
+
+141 Obstrucción nasal y sueño / Nasal obstruction and sleep
+- NAIROS (Carrie S, et al., 2024): se cita sin revista, volumen ni páginas (no pude confirmar si salió en Lancet o en Lancet Respir Med). En el texto solo se dice que la cirugía mejoró más que el tratamiento médico a los 6 meses, sin cifras.
+- ARIA: no pude confirmar la referencia exacta de la guía ARIA 2024-2025 de tratamiento farmacológico; se cita como «edición vigente», sin autores ni revista.
+- Camacho 2015 (Sleep 38:279-86): la reducción media de presión de la CPAP (~2 cmH2O, de 11,6 a 9,5) y el aumento de uso, de memoria.
+- Ishii 2015 (Otolaryngol Head Neck Surg 153:326-33): conclusiones (sin cambio significativo del IAH; mejoría de Epworth y ronquido) y paginación de memoria.
+- Kent 2021 (J Clin Sleep Med 17:2499-505): paginación de memoria.
+- Young, Finn, Kim 1997 (J Allergy Clin Immunol 99:S757-62): no se dan cifras (de memoria la OR ~1,8); solo «mayor probabilidad».
+- Léger 2006 (Arch Intern Med 166:1744-8): «casi 600 personas» de memoria.
+- Kiely 2004 (Thorax 59:50-5): «reducción modesta del IAH» sin cifras (de memoria 30,3 a 23,3).
+- Clarenbach 2008 (Chest 134:1069-75): volumen y páginas de memoria.
+- Durán 2001 (Am J Respir Crit Care Med 163:685-9): «uno de cada cuatro» con IAH ≥ 5 (26 % hombres, 28 % mujeres) de memoria.
+- Malhotra 2024 SURMOUNT-OSA (N Engl J Med 391:1193-205): paginación de memoria.
+- Wise 2023 ICAR-AR (Int Forum Allergy Rhinol 13:293-859) y Mediano 2022 (Arch Bronconeumol 58:52-68): paginación de memoria.
+- Prevalencia de rinitis alérgica 10-40 % (ARIA/ICAR) y apnea infantil 1-5 % (AAP 2012): cifras habituales, citadas de memoria.
+- No se encontraron cifras españolas específicas de obstrucción nasal y sueño; se dan las de apnea (Durán 2001).

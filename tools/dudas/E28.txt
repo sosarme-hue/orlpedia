@@ -1,0 +1,44 @@
+Lote E28: datos que no se verificaron del todo (revisar antes de publicar)
+Fecha: 12-12-2026
+
+AVISO GENERAL: el cupo de búsquedas web compartido estaba agotado al empezar el lote (la primera búsqueda ya fue rechazada). No se hizo ninguna búsqueda: las cuatro fichas (y sus versiones inglesas) están escritas de memoria, con fuentes que conozco bien, pero sin comprobar volumen, páginas, coautores ni ediciones vigentes. No se ha puesto ningún DOI. En ninguna ficha hay dos fuentes de 2023-2026 comprobadas.
+
+109 DISFAGIA OROFARÍNGEA
+- Prevalencias del documento ESSD-EUGMS (Baijens 2016): 30-40 % en la comunidad, 44 % en geriatría de agudos y hasta 60 % en residencias. De memoria; conviene confirmar las cifras exactas.
+- Martino 2005 (Stroke): 37-45 % con cribado, 51-55 % con exploración clínica, 64-78 % con pruebas instrumentales. De memoria.
+- Kalf 2012: alrededor de un tercio subjetiva y más del 80 % objetiva en el Parkinson. De memoria.
+- «Más de la mitad» con disfagia durante la radioterapia de cabeza y cuello: cifra genérica, sin referencia concreta.
+- Sensibilidad del MECV-V «superior al 90 %» (Clavé 2008; Rofes 2014): aproximada.
+- «Hasta la mitad de las aspiraciones en el ictus son silentes»: dato clásico, sin referencia concreta en la lista.
+- Fuentes de 2023-2026: Labeit et al., Lancet Neurol 2024;23(4):418-28 (no comprobé el volumen ni las páginas) y NICE NG236 (2023). No sé si la ESSD ha publicado en 2024-2026 algún documento nuevo que convenga citar.
+- PHAST-TRAC (Dziewas, Lancet Neurol 2018;17:849-59) y FOOD (Dennis, Lancet 2005;365:764-72): las páginas son de memoria.
+- Speyer 2022 (Dysphagia 37:333-49) y Dziewas 2021 (Eur Stroke J, paginación romana): las páginas son de memoria.
+- Versión inglesa: la frase sobre el Royal College of Speech and Language Therapists es genérica y no está referenciada. MUST como herramienta de cribado nutricional en el Reino Unido: correcto según mi conocimiento.
+- La ficha española supera el rango de palabras de la guía (unas 3.600 según check.py).
+
+110 DIVERTÍCULO DE ZENKER
+- Prevalencia 0,01-0,11 % e incidencia de unos 2/100.000/año; relación hombre:mujer 1,5-2:1; más frecuente en el norte de Europa que en Japón e Indonesia: datos clásicos de revisiones (Law 2014; Bizzotto 2013), de memoria.
+- Carcinoma en el divertículo: 0,3-1,5 %. De memoria.
+- Ishaq 2016: éxito alrededor del 90 %, complicaciones alrededor del 11 % y recidiva alrededor del 11 %. Recuerdo 91 %, 11,3 % y 11 %, sin comprobar.
+- ESGE 2020 (Weusten, Endoscopy 52:600-14): que recomiende tratar el divertículo sintomático y que acepte técnicas rígidas y flexibles según la experiencia del centro. No comprobé la redacción exacta ni la postura sobre la Z-POEM.
+- Clasificación por tamaño de Morton y Bartley (<2, 2-4, >4 cm): la atribución es de memoria; no se cita la referencia original.
+- Bizzotto 2013 y Yuan 2013: los coautores y las páginas son de memoria.
+- Que Zenker y von Ziemssen publicaran la serie en 1877: de memoria.
+- No hay fuentes de 2023-2026: no pude buscar revisiones o metaanálisis recientes (por ejemplo, de Z-POEM) ni una posible actualización de la ESGE.
+
+111 DISFUNCIÓN CRICOFARÍNGEA
+- Barra cricofaríngea en un 5-20 % de las videofluoroscopias de mayores: rango aproximado de series clásicas, sin referencia concreta.
+- Kocdor 2016: mejoría del 70-80 %, algo mayor con miotomía. Recuerdo alrededor del 78 % con miotomía, del 73 % con dilatación y del 69 % con toxina, sin comprobar. En el texto solo doy el rango.
+- Bastian y Smithson 2019: «casi todos pudieron eructar» y muchos mantuvieron la mejoría. De memoria; conviene confirmar las cifras de la serie.
+- Omari 2020 (Dysphagia 35:281-95): las páginas y los coautores son de memoria.
+- Fuentes de 2023-2026: solo Labeit 2024, que es pertinente solo de forma indirecta (disfagia tras el ictus). No pude buscar estudios recientes sobre la disfunción retrógrada (hay series de 2022-2025 que no he citado).
+
+112 ESTENOSIS SUBGLÓTICA Y LARINGOTRAQUEAL
+- Nouraei 2007: 4,9 casos por millón y año. De memoria.
+- Gelbard 2015: que la causa iatrogénica supere la mitad de los casos. De memoria.
+- Gelbard 2020 (JAMA Otolaryngol 146:20-9): más de 800 pacientes; recidiva mayor con la dilatación, intermedia con la resección endoscópica con adyuvantes y menor con la resección cricotraqueal; mayor afectación inicial de la voz con la cirugía abierta. Estoy bastante seguro del patrón; no doy cifras.
+- Tierney WS et al., «Comparative treatment outcomes for idiopathic subglottic stenosis: 5-year update», Otolaryngol Head Neck Surg 2023: creo que existe, pero no comprobé los autores, el volumen ni las páginas, y la cito sin ellos. Es la única fuente de 2023-2026. Si no se puede confirmar, hay que quitarla junto con la frase que la menciona en el texto (sección de comparación de tratamientos).
+- Más del 95 % de mujeres en la forma idiopática; afectación subglótica en el 10-20 % de la granulomatosis con poliangitis; estenosis en el 1-2 % o menos de los neonatos intubados; umbrales orientativos de 8 mm (disnea de esfuerzo) y 5 mm (estridor en reposo): datos de manuales y revisiones, de memoria.
+- Índice de Empey > 10 (Empey, BMJ 1972;3:503-5): las páginas son de memoria.
+- Piazza 2021 (Eur Arch Otorhinolaryngol 278:1-7): las páginas son de memoria.
+- Presión del balón de 20-30 cmH2O: recomendación habitual, sin referencia concreta.

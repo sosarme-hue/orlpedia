@@ -1,0 +1,38 @@
+Lote E33: datos que no se verificaron del todo (revisar antes de publicar)
+Fecha: 12-12-2026
+
+AVISO GENERAL: el cupo de búsquedas web compartido estaba agotado al empezar el lote (0 búsquedas posibles). Las cuatro fichas se escribieron de memoria, con fuentes que conozco bien, y no se pudo confirmar en la web ninguna edición vigente, cifra ni paginación. Todo lo de abajo debería comprobarse. En cada ficha hay al menos dos fuentes de 2023-2026, pero ninguna se comprobó en línea.
+
+129 CÁNCER DE NASOFARINGE
+- GLOBOCAN 2022 (Bray 2024): unos 120.000 casos y 73.000 muertes; «más del 70 % en el este y el sudeste de Asia». Cifras de memoria.
+- Incidencia en Guangdong > 20/100.000 varones; Europa/España < 1/100.000: de memoria y aproximadas. No di ninguna cifra absoluta de casos en España.
+- Afectación ganglionar al diagnóstico 70-80 %; «hasta la mitad consultan solo por el bulto»: valores orientativos de la literatura, sin una referencia concreta.
+- Zhang Y, NEJM 2019;381:1124-35 (supervivencia libre de recaída a 3 años 85,3 % frente a 76,5 %) y su beneficio en supervivencia global en el seguimiento posterior (JCO 2022): cifras de memoria.
+- Chen YP, Lancet 2021;398:303-13 (capecitabina metronómica); Zhang L, Lancet 2016;388:1883-92; Mai HQ, JAMA 2023;330:1961-70 (JUPITER-02, supervivencia global); Chan KCA, NEJM 2017;377:513-22; Chen YP (CSCO-ASCO), JCO 2021;39:840-59; Bossi P (ESMO-EURACAN), Ann Oncol 2021;32:452-65: volumen y páginas de memoria.
+- Autorización del toripalimab: FDA en octubre de 2023 y UE en 2024 (creo que en septiembre de 2024). Ni su financiación en España ni la evaluación del NICE están comprobadas; el texto remite a consultarlas.
+- Versión 9 del AJCC para nasofaringe (2024-2025): sé que existe, pero no comprobé los detalles. El texto solo dice que simplifica los estadios y da la tabla de la 8.ª edición.
+- Supervivencias (> 90 % I-II; 70-80 % III-IVA) e intervalos de seguimiento: valores orientativos de series modernas y guías.
+- SEOM «Las cifras del cáncer en España»: se cita sin URL ni edición concreta.
+
+130 CÁNCER DE HIPOFARINGE
+- GLOBOCAN 2020 (84.000 casos y casi 39.000 muertes): de memoria; no comprobé la cifra de 2022 («del mismo orden»).
+- Reparto por subregión (seno piriforme 65-75 %, pared posterior 10-20 %, retrocricoidea 5-15 %), ganglios al diagnóstico 60-80 %, metástasis a distancia 20-25 %, 75-80 % en estadios III-IV, supervivencia global a 5 años 30-40 % (> 60 % en I-II, 20-35 % en IV): rangos orientativos de la literatura.
+- Lefebvre 1996 (JNCI 88:890-9) y Pointreau 2009 (JNCI 101:498-506; 70,3 % frente a 57,5 %): cifras y páginas de memoria.
+- KEYNOTE-689 (Uppaluri R, NEJM 2025;393:37-50) y la aprobación de la FDA en junio de 2025: de memoria; no comprobé el volumen ni las páginas. No consta su situación en la EMA ni en España.
+- La versión inglesa dice que hay «más de 12.000 cánceres de cabeza y cuello al año en el Reino Unido» (Cancer Research UK): cifra aproximada de memoria. Comprobar también la URL de CRUK.
+- TNM de la 8.ª edición resumido; conviene que lo revise un especialista.
+
+131 CÁNCER DE CABEZA Y CUELLO DE ORIGEN DESCONOCIDO
+- «Del 1 % al 4 % de los cánceres de cabeza y cuello»; «más de la mitad p16+ en series recientes»; la PET-TC localiza el primario en «alrededor de un tercio»; la amigdalectomía con cirugía transoral de base de lengua lo encuentra en «más de la mitad» de los p16+ que seguían desconocidos; el primario aparece más tarde en el 5-10 %; supervivencia a 5 años del 50-70 % (p16+ > 80 %, p16− 40-50 %): rangos orientativos de memoria, sin una referencia concreta.
+- Maghami E (ASCO), JCO 2020;38:2570-96; Krämer A (ESMO CUP), Ann Oncol 2023;34:228-46; Mackenzie K (guía británica), J Laryngol Otol 2016;130(S2):S170-5; Mehanna H (PET-NECK), NEJM 2016;374:1444-54: páginas de memoria. No comprobé si la guía británica tiene una actualización posterior a 2016.
+- Criterio del NICE NG12 «bulto cervical inexplicado a partir de los 45 años» (solo en la versión inglesa): de memoria.
+- Calendario de vacunación del Ministerio y calendario de la UKHSA: se citan sin URL.
+
+132 TUMORES DE LAS GLÁNDULAS SALIVALES
+- GLOBOCAN 2020 (unos 54.000 casos y 23.000 muertes): de memoria; no comprobé la cifra de 2022.
+- Incidencia de todos los tumores salivales (2-6/100.000) y de los malignos (≈ 1/100.000 en Europa); 3-6 % de los tumores de cabeza y cuello; tabla de distribución y probabilidad de malignidad por glándula; adenoma pleomorfo ≈ 60 %; Warthin bilateral en el 10-15 %: rangos clásicos de los libros de texto, no comprobados.
+- Rendimiento de la PAAF (especificidad > 95 %, sensibilidad ≈ 80 %) y categorías del sistema de Milán, 2.ª edición (2023): de memoria.
+- Complicaciones de la parotidectomía (debilidad transitoria 15-40 %, permanente 1-3 %; síndrome de Frey «en una minoría importante»): rangos orientativos.
+- Supervivencias (bajo grado > 90 %; alto grado 40-50 %): orientativas.
+- Geiger JL (ASCO), JCO 2021;39:1909-41; van Herpen C (ESMO-EURACAN), ESMO Open 2022;7:100602; Skálová A, Head Neck Pathol 2022;16:40-53; Sood S (guía británica), J Laryngol Otol 2016;130(S2):S142-9: páginas de memoria.
+- Terapias dirigidas (antiandrógenos, anti-HER2, inhibidores de NTRK): se dan sin cifras ni fechas de aprobación. Comprobar la indicación concreta del trastuzumab deruxtecán en la EMA.

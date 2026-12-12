@@ -1,0 +1,13 @@
+A06 - Dudas y datos no verificados (no hubo cupo de búsqueda web: el límite compartido estaba agotado; todo se redactó con conocimiento previo).
+
+Ficha audiologia/21-voz-y-genero (y en/audiology/21-voice-and-gender):
+- Oates J, et al. J Speech Lang Hear Res 2023 (entrenamiento de voz en mujeres trans): no confirmados volumen, páginas ni el diseño exacto; citado sin volumen ni DOI.
+- Rangos de F0 (≈85-180 Hz varones, ≈165-255 Hz mujeres) y franja de ambigüedad 145-175 Hz: cifras orientativas habituales en la literatura logopédica; no se comprobó fuente única.
+- Longitud de pliegues vocales (17-25 mm / 12,5-17,5 mm) y formantes femeninos 10-20 % más altos: cifras de manual, atribuidas de forma general a Titze 1989; no verificadas en el original.
+- Bhattacharyya 2014 (7-8 % de prevalencia anual; publicó 7,6 %) y Roy 2005 («casi un tercio» a lo largo de la vida, 29,9 %): de memoria.
+- ONS Census 2021: 0,5 % (≈262.000) con identidad de género distinta del sexo registrado; Williams Institute 2022: 0,5-0,6 % de adultos en EE. UU. De memoria.
+- Ley 4/2023: BOE n.º 51, 1 de marzo de 2023 (de memoria).
+- ASHA Practice Portal «Gender-affirming voice and communication»: título exacto y fecha de actualización no comprobados.
+- Afirmación de que la glotoplastia de Wendler da la mayor subida media de tono (Song y Jiang 2017) y de que el efecto de la aproximación cricotiroidea decae en algunas series: según recuerdo del metaanálisis, sin cifras.
+- Distribución por sexo de la tabla de trastornos (granuloma más en varones, edema de Reinke en mujeres fumadoras, distonía laríngea en mujeres): consenso clínico, sin fuente específica citada.
+- No se hallaron (sin búsqueda) más fuentes clínicas de 2023-2026 aparte de Oates 2023, ONS 2023, Ley 4/2023 y Cass 2024.

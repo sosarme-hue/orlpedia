@@ -1,0 +1,33 @@
+Lote E30 — datos no verificados del todo. El cupo compartido de búsquedas web estaba agotado al empezar el lote (0 búsquedas posibles): todas las referencias y cifras proceden de memoria y deberían recomprobarse en PubMed/fuente original.
+
+117 Laringomalacia / Laryngomalacia
+- Porcentaje de estridores congénitos debidos a laringomalacia (45-75 %) y reparto por gravedad (40 % leve, 40-50 % moderada, 10-20 % grave): de memoria (Richter y Thompson 2008; Thompson 2007; IPOG 2016).
+- Lesiones sincrónicas «7,5 % a más de la mitad»: rango de memoria de la literatura, sin fuente única comprobada.
+- Preciado y Zalzal 2012 (Arch Otolaryngol HNS 138:718-21): «éxito >90 %» de memoria; páginas sin comprobar.
+- Farhood 2016 (JAMA Otolaryngol 142:665-71), Isaac 2016 (IJPORL 83:78-83), Olney 1999 (Laryngoscope 109:1770-5), Carter/IPOG 2016 (IJPORL 86:256-61): datos bibliográficos de memoria.
+- StatPearls (Klinginsmith, Goldman), «actualizado en 2023»: año de actualización y autores sin comprobar; única fuente 2023-2026 (no se pudo buscar ninguna otra).
+
+118 Crup / Croup
+- Gates A, Johnson DW, Klassen TP. Cochrane 2023;1:CD001955: actualización de 2023 de memoria (número de ensayos «más de 40» sin comprobar).
+- Denny 1983 (Pediatrics 71:871-6): incidencia del 3 % en <6 años, de memoria.
+- «Menos del 1-3 % de los ingresados requiere intubación»: cifra clásica de memoria.
+- Brewster RCL et al. Pediatrics 2022;149:e2022056492 (crup asociado a COVID-19/ómicron): número de artículo sin comprobar.
+- Parker y Cooper 2019 (Pediatrics 144:e20183772), Moraa et al. Cochrane 2021;8:CD006822 (heliox), Scolnik 2006 (JAMA 295:1274-80), Westley 1978, Bjornson 2004 y 2013 (CMAJ 185:1317-23): de memoria. Moore y Little (Cochrane CD002870) citado sin año a propósito.
+- Protocolo SEUP de laringitis aguda: edición vigente y autores no comprobados; citado sin año. NICE CKS Croup y guía RCH Melbourne: sin fecha de revisión.
+- Solo una fuente 2023-2026 claramente verificable de memoria (Cochrane 2023); no se pudo buscar una segunda.
+
+119 Hendidura laríngea / Laryngeal cleft
+- Incidencia 1/10.000-20.000 y asociación con atresia de esófago/FTE «hasta 20 %»: de memoria (Leboulanger y Garabédian 2011).
+- Rahbar et al. 2006 (Arch Otolaryngol HNS 132:1335-41) y Johnston et al. 2014 (IJPORL 78:905-11), Yeung/IPOG 2017 (IJPORL 101:51-6): datos bibliográficos de memoria.
+- Libro de Monnier (Springer 2011): título y año de memoria.
+- No se ha podido incluir ninguna fuente de 2023-2026 (sin búsquedas disponibles). Pendiente añadir revisiones recientes sobre cierre endoscópico e inyección.
+- No se dan cifras de éxito del tratamiento conservador ni del cierre endoscópico por no poder comprobarlas.
+
+120 Fisura palatina y oído / Cleft palate and the ear
+- NICE NG233 (2023), que sustituiría a la CG60: existencia, número y año de memoria; contenido sobre fisura palatina (drenajes o audífonos valorados por el equipo de fisuras) de memoria de la CG60.
+- Dhillon 1988 (J R Soc Med 81:710-3): revista, volumen y páginas no comprobados.
+- Paradise 1969 (Pediatrics 44:35-42), Ponduri 2009 (Cleft Palate Craniofac J 46:30-8), Kuo 2014 (Pediatrics 134:983-94), ACPA 2018 (CPCJ 55:137-56), JCIH 2019: de memoria.
+- «Alrededor de un millar de nacimientos con fisura al año en el Reino Unido» y «1/700» (OMS): de memoria; URL de la nota de la OMS no comprobada (se cita sin URL).
+- Riesgo de colesteatoma «varias veces mayor» y resolución del derrame entre los 6 y 12 años: sin cifra ni fuente única comprobada.
+- ECEMC: tendencia descendente de la prevalencia en España citada sin cifra.
+- Informe CRANE: año del informe vigente sin comprobar.

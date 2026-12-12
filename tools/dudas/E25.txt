@@ -1,0 +1,35 @@
+Lote E25 — datos no verificados del todo (12/12/2026)
+
+Aviso general: el cupo de búsquedas web de la sesión estaba agotado (límite compartido alcanzado) y no se pudo hacer ninguna búsqueda. Todas las referencias se citan de memoria, sin DOI; conviene cotejar volumen y páginas. Por la misma razón, las fichas de nódulos, pólipos y quistes no tienen dos estudios primarios de 2023-2026: solo fuentes vigentes consultadas (NICE NG12, ASHA Practice Portal) y la guía AAO-HNS de 2018, que sigue siendo la vigente.
+
+97 Reflujo laringofaríngeo
+- Consenso de Dubái (IFOS): autores (Lechien, Vaezi, Chan…), revista (Laryngoscope) y año (2024, ¿publicado en línea en 2023?) de memoria; sin volumen ni páginas. Criterio «>1 episodio de reflujo faríngeo en HEMII-pH de 24 h»: de memoria.
+- Lyon consensus 2.0, Gut 2024;73:361-71: páginas de memoria.
+- TOPPITS (O'Hara, BMJ 2021;372:m4903): 346 participantes y evaluación a las 16 semanas, de memoria.
+- AAO-HNS 2002 (Koufman): «~10 % de las consultas ORL» y «hasta la mitad de los trastornos de voz»: de memoria.
+- «Signos laríngeos en hasta el 80 % de voluntarios sanos» (Milstein y col., Laryngoscope 2005, ~86 %): no citado en fuentes; cifra de memoria.
+- «Pirosis ausente en más de la mitad»: de memoria (Koufman 1991, ~35 % con pirosis).
+- Prevalencia de ERGE 10-20 % en Europa occidental: estimación habitual, no verificada en la guía ACG 2022 concreta.
+- McGlashan 2009 (alginato) y Vaezi 2006 (esomeprazol): datos bibliográficos de memoria.
+- Recomendación del ACG 2022 de pruebas objetivas antes de IBP prolongado en síntomas solo extraesofágicos: de memoria (recomendación condicional).
+- Restricciones de domperidona y metoclopramida (EMA/AEMPS/MHRA): de memoria, sin fecha.
+
+98 Nódulos de cuerdas vocales
+- Roy 2004 (57,7 % frente a 28,8 %), Roy 2005 (29,9 % a lo largo de la vida, 6,6 % actual), Bhattacharyya 2014 (1 de cada 13; 7,6 %): de memoria.
+- Carding 2006 (ALSPAC, 6 % de disfonía a los 8 años): título exacto del artículo y páginas de memoria.
+- RD 1299/2006: incluye «nódulos de las cuerdas vocales a causa de los esfuerzos sostenidos de la voz por motivos profesionales» (grupo 2, agente L); no se especificó el código en la ficha. Mención del Reino Unido (salud laboral y sindicatos) genérica.
+- Duración típica de la terapia (8-12 semanas) y reposo vocal posoperatorio (3-7 días): práctica habitual, no ligada a una fuente concreta.
+- Inyección intralesional de corticoide: se cita genéricamente (series asiáticas; posible metaanálisis de Wang CT y col., Laryngoscope 2013, no incluido por dudas).
+- Hirano 1974, Folia Phoniatr 26:89-94: de memoria.
+
+99 Pólipos de cuerdas vocales
+- Predominio en hombres de 30-50 años y asociación con antiagregantes/anticoagulantes: conocimiento general, sin cita concreta.
+- Schindler 2012 (Acta Otorhinolaryngol Ital 32:304-8): datos de memoria; la proporción de pólipos que mejoran solo con logopedia no se cuantificó por no poder comprobarla.
+- Tratamiento en consulta con láser angiolítico (KTP): sin cita específica (se retiró una referencia de Zeitels 2006 por tratar de papilomatosis y displasia).
+- Scott-Brown 8.ª ed. (Watkinson y Clarke, 2018): datos editoriales de memoria.
+
+100 Quistes de cuerdas vocales
+- Shohet 1996 y Bouchayer 1985 (157 casos): datos bibliográficos de memoria.
+- Martins 2011 (J Voice 25:107-10): de memoria.
+- Retrasar la cirugía en niños hasta la adolescencia: práctica habitual, sin guía concreta.
+- No se dio predominio por sexo por no poder confirmarlo.
