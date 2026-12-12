@@ -1,0 +1,41 @@
+Lote T09 — datos no verificados del todo (12-12-2026)
+
+Nota general: el cupo de búsqueda web compartido estaba agotado cuando se redactó este lote (0 búsquedas posibles). Todo se ha escrito con conocimiento previo; nada se ha cotejado en línea en esta sesión. Prioridad de revisión: las marcadas con (!).
+
+33 Parotidectomía
+- Porcentajes: 70-80 % de tumores salivales en parótida; ~80 % benignos; adenoma pleomorfo «la mitad o más»: de memoria (Cummings/Scott-Brown).
+- Debilidad facial temporal 15-40 %, permanente <5 %; Frey 10-40 %: rangos aproximados de la literatura, no de una fuente única.
+- Recidiva del adenoma pleomorfo 1-5 % (moderno) frente a 20-45 % (enucleación histórica): de memoria.
+- Supervivencia >85-90 % a 5 años en carcinomas de bajo grado: aproximada.
+- (!) Referencias 6 (Mantsopoulos, Laryngoscope 2015;125:122-7), 7 (Jin, BMC Surg 2019;19:199) y 8 (Guntinas-Lichius, Eur Arch ORL 2018;275:2615-26): autores, volumen y páginas no verificados.
+- Sistema de Milán 2.ª ed. (2023): editores citados de memoria.
+
+34 Tiroidectomía
+- (!) Guía ATA 2025 (Ringel MD et al., Thyroid 2025): primer autor y año de memoria; volumen y páginas no incluidos.
+- GLOBOCAN 2022 cáncer de tiroides ~820.000 casos: cifra de memoria.
+- Riesgos de malignidad por categoría Bethesda 2023: rangos aproximados.
+- Complicaciones (hipocalcemia transitoria 20-30 %, hipopara permanente 1-5 %, parálisis recurrencial 2-6 % / 0,5-2 %, hematoma 1-2 %): rangos de la literatura, no de UKRETS concreto.
+- «Dos tercios o más sin levotiroxina tras lobectomía»: aproximado.
+- PARAFLUO (JAMA Surg 2020;155:106-12): páginas no verificadas.
+- EN: exención de prescripción de levotiroxina en Inglaterra (certificado médico por hipotiroidismo/mixedema): de memoria.
+
+35 Radioterapia en cabeza y cuello
+- (!) Ensayo de protonterapia del MD Anderson (Frank SJ et al.) en orofaringe: no cito revista ni año exactos (creo que se presentó en ASCO 2024 y se publicó en Lancet 2025).
+- (!) Disponibilidad de protonterapia en hospitales públicos españoles: formulación genérica a propósito; no verificado qué centros públicos funcionan a diciembre de 2026.
+- GLOBOCAN 2022 ~900.000 cánceres de cabeza y cuello (labio-cavidad oral, faringe, laringe): de memoria.
+- Osteorradionecrosis ~5 % en era IMRT; hipotiroidismo 1 de cada 3-4: aproximados.
+- MACH-NC: beneficio 6-7 puntos a 5 años (el clásico 6,5 % de Pignon 2009); páginas de Lacas 2021 (156:281-93) de memoria.
+- DARS (Lancet Oncol 2023;24:868-80): páginas no verificadas.
+- NRG-HN005 y PATHOS: mencionados sin resultados; comprobar si ya se han publicado resultados definitivos en 2025-2026.
+- EN: centros NHS de protonterapia (The Christie, UCLH): de memoria, correcto a mi conocimiento.
+
+36 Quimioterapia e inmunoterapia en cabeza y cuello
+- (!) KEYNOTE-689 (Uppaluri R et al., N Engl J Med 2025): sin volumen ni páginas; aprobación FDA junio de 2025 (CPS ≥1) de memoria; situación EMA/España no verificada (por eso no se afirma).
+- (!) NIVOPOSTOP: citado como comunicación ASCO 2025; comprobar si ya está publicado (revista, año) y su situación regulatoria.
+- KEYNOTE-048: medianas 14,9 frente a 10,7 meses en CPS ≥20 de memoria.
+- CheckMate 141: 7,5 frente a 5,1 meses de memoria.
+- KEYNOTE-412 (Lancet Oncol 2024;25:572-87) y JAVELIN H&N 100 (Lancet Oncol 2021;22:450-62): páginas no verificadas.
+- JCOG1008 (J Clin Oncol 2022;40:1980-90): páginas no verificadas.
+- Toripalimab/camrelizumab/tislelizumab en nasofaringe: autorización en la UE (toripalimab, 2024) no afirmada en el texto por no poder confirmarla.
+- Financiación SNS de pembrolizumab/nivolumab en cabeza y cuello: remitido a BIFIMED sin dar condiciones concretas.
+- EN: «24-hour acute oncology helpline» en el NHS: práctica estándar, sin cita.

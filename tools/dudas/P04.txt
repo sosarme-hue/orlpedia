@@ -1,0 +1,41 @@
+P04 — Datos no verificados del todo (12-12-2026)
+
+Nota general: el cupo de búsquedas web de la sesión estaba agotado al empezar este lote (la primera búsqueda fue rechazada), así que no se pudo hacer ninguna comprobación en línea. Referencias y cifras tomadas de la literatura conocida y, cuando era posible, alineadas con las fichas hermanas ya escritas (enfermedades 37, 67, 69). No se han puesto DOI. Fuentes 2023-2026: solo se pudieron citar con seguridad EPOS/EUFOREA 2023 y el position paper de olfato 2023 (fichas 15 y 16); en las fichas 13 y 14 la fuente más reciente es de 2022 (Strupp 2022; Hall 2022; Montero-Odasso 2022). Conviene buscar revisiones 2023-2026 sobre VEMP y posturografía.
+
+13 Potenciales vestibulares miogénicos (VEMP)
+- Bickford, Jacobson y Cody 1964 (primera descripción): de memoria, no se cita como fuente.
+- Colebatch JG, Halmagyi GM, Skuse NF, J Neurol Neurosurg Psychiatry 1994;57(2):190-197: número y páginas de memoria. Fecha «1992-1994» para los trabajos de Colebatch y Halmagyi: aproximada.
+- Desarrollo del oVEMP «a partir de 2005» por el grupo de Curthoys: aproximado.
+- Parámetros técnicos (tonos de 500 Hz a 95-100 dB nHL, ~5/s, 100-200 promediaciones, mirada 30° arriba): valores habituales, variables entre centros.
+- Umbral de asimetría anormal ~35-40 %; umbral de cVEMP <65-70 dB nHL en dehiscencia; respuesta a 4 kHz casi ausente en oídos sanos: orientativos, de memoria.
+- Sensibilidad/especificidad >85-90 % en dehiscencia: rango aproximado de la literatura, sin estudio concreto citado.
+- Conclusión atribuida a la guía AAN (Fife 2017, Neurology 89(22):2288-2296): de memoria.
+- Rosengren 2019 (Clin Neurophysiol Pract 4:47-68), Papathanasiou 2014 (Clin Neurophysiol 125(4):658-666), Curthoys & Dlugaiczyk 2020 (Curr Opin Neurol 33(1):126-135): volúmenes y páginas de memoria.
+- Strupp 2022 (J Vestib Res 32(5):389-406): tomado de memoria; coincide con otras fichas.
+- Hipoacusia de transmisión de 10-20 dB que anula el VEMP aéreo: dato de libro, sin fuente concreta.
+
+14 Posturografía
+- Atribución a Lewis Nashner del desarrollo de la posturografía dinámica (años 70-80): ampliamente aceptada, no comprobada en fuente primaria.
+- Nashner & Peters 1990 (Neurol Clin 8(2):331-349), Shumway-Cook & Horak 1986 (Phys Ther 66(10):1548-1550; título exacto), Cevette 1995 (Otolaryngol Head Neck Surg 112(6):676-688): de memoria.
+- Definición de los cocientes SOM, VIS, VEST y PREF y escala 0-100: según el sistema EquiTest/NeuroCom, de memoria.
+- Hall 2022 (J Neurol Phys Ther 46(2):118-177) y Montero-Odasso 2022 (Age Ageing 51(9):afac205): referencias de memoria, muy probablemente correctas.
+- Fuente inglesa: NICE NG249 (caídas, 2025) como guía vigente que sustituye a CG161: no verificado; comprobar número y URL.
+- Jacobson & Shepard, Balance Function Assessment and Management, 3.ª ed. 2021: edición/año de memoria (igual que en P03).
+- Disponibilidad desigual en España y escasa en el Reino Unido: impresión general, sin dato.
+
+15 Endoscopia nasal
+- Fokkens 2023 EPOS/EUFOREA update biologics (Rhinology 61(3):194-202): páginas de memoria.
+- No se pudo confirmar si existe actualización 2025 de la guía AAO-HNS de sinusitis del adulto; se cita la de 2015 como vigente.
+- Lund & Kennedy 1997 (Otolaryngol Head Neck Surg 117(3 Pt 2):S35-S40) y fecha «1995-1997» de la escala; Psaltis 2014 (Laryngoscope 124(10):2216-2223): de memoria.
+- Orlandi ICAR-RS 2021 (Int Forum Allergy Rhinol 11(3):213-739): de memoria.
+- Stammberger 1991, libro (BC Decker): editorial y año de memoria.
+- Concordancia endoscopia-TC: descrita de forma cualitativa, sin cifras.
+
+16 Pruebas de olfato
+- Prevalencias (22 % Desiato 2021; 19,4 % OLFACAT) tomadas de la ficha hermana 67.
+- Puntos de corte TDI (≥30,75 / 16,25-30,5 / ≤16) y MCID 5,5 puntos (Gudziol 2006): coinciden con la literatura conocida y con la ficha 67.
+- Corte de identificación Sniffin' Sticks 16 olores (~12 normal en adultos jóvenes): aproximado.
+- Cortes del UPSIT (≥34-35 normosmia; ≤18 anosmia; <5 sugiere simulación): de memoria.
+- Hummel 1997 (Chem Senses 22(1):39-52), Doty 1984 (Physiol Behav 32(3):489-502), Schriever 2018 U-Sniff (J Pediatr 198:265-272): referencias de memoria.
+- Que los ensayos de biológicos midan el olfato con el UPSIT: correcto para SINUS-24/52 y otros; no comprobado para todos.
+- Duraciones de cada prueba: aproximadas.

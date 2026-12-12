@@ -1,0 +1,43 @@
+P06 — Datos no verificados del todo (12-12-2026)
+
+AVISO GENERAL: el cupo compartido de búsquedas web estaba agotado cuando empecé este lote (0 búsquedas posibles). Todo se ha redactado de memoria, sin contrastar en línea. Lo que no vi con claridad lo he dejado menos detallado o lo he quitado. Conviene revisar sobre todo las referencias (volumen y páginas) y localizar fuentes de 2023-2026, que en las fichas 21 y 24 son escasas.
+
+21 Análisis acústico y perceptivo de la voz
+- No he encontrado fuentes de 2023-2026 específicas (sin búsqueda). Creo que hay una revisión del CAPE-V (¿«CAPE-Vr», 2024-2025?), sin confirmar; no la cito.
+- Núñez-Batalla 2017 (AVQI en castellano, Acta ORL Esp 68(4):204-211) y Núñez-Batalla 2007 (VHI-30/VHI-10, Acta ORL Esp 58(9):386-392): autores, volumen y páginas de memoria.
+- Punto de corte del VHI-10 >11 (Rosen 2004): de memoria.
+- Rangos de F0 (100-130 Hz en hombres, 180-230 Hz en mujeres), tiempo máximo de fonación (>15-20 s normal, <10 s patológico) y AUC del AVQI >0,85-0,90: cifras orientativas de libro de texto y de memoria.
+- No doy el punto de corte del AVQI en castellano (creo que ronda 2,4-3,0 según la versión) porque no pude comprobarlo.
+- RD 1299/2006 (nódulos en docentes como enfermedad profesional): de memoria.
+- Textos de lectura en castellano («El abuelo», «Papá y Pepe»): de memoria; podrían no ser los estándar en todos los centros.
+- NICE NG12 (ronquera persistente sin explicar en ≥45 años → vía de sospecha de cáncer): de memoria; NG12 se ha actualizado varias veces, no comprobé la versión vigente.
+
+22 Evaluación endoscópica de la deglución (FEES)
+- Labeit B et al., Lancet Neurol 2024;23(4):418-428: existencia razonablemente segura; volumen y páginas de memoria.
+- NICE NG236 (Stroke rehabilitation in adults, 2023): de memoria.
+- Aviv JE et al. 2005 (1.340 exploraciones, Ann Otol Rhinol Laryngol 114(3):173-176): volumen y páginas de memoria; no doy porcentajes de complicaciones por no poder verificarlos.
+- Warnecke T et al. 2009 (FEDSS, Cerebrovasc Dis 28(3):283-289): de memoria.
+- Giraldo-Cadavid 2017 (Laryngoscope 127(9):2002-2010): de memoria.
+- Prevalencia de la disfagia en mayores (Baijens 2016): he evitado dar cifras concretas; solo «proporción importante» en la comunidad y «más de la mitad» en residencias.
+- Programa europeo de formación y acreditación en FEES de la ESSD/ESO: existe, pero no sé el año exacto de inicio.
+- RCSLT FEES position statement: no sé el año de la versión vigente; lo cito sin año.
+
+23 Videofluoroscopia de la deglución
+- Bonilha HS et al. 2013 (velocidad de pulso y fotogramas; Dysphagia 28(4):528-538): título y páginas de memoria.
+- Hutcheson KA et al. 2017 (DIGEST, Cancer 123(1):62-70): de memoria.
+- Steele CM et al. 2019 (JSLHR 62(5):1338-1363): páginas de memoria.
+- Dosis efectiva: lo dejo en «baja, muy inferior a la de una TC de cuello», sin cifras en mSv, porque no pude comprobar los valores publicados.
+- Logemann, Manual (2.ª ed., 1993): de memoria.
+- Fuentes de 2023-2026: solo Labeit 2024 y NICE NG236 2023 (de memoria, como arriba).
+
+24 Test rápido de estreptococo y escalas Centor y McIsaac
+- No pude comprobar si la IDSA ha publicado una actualización de su guía de faringitis posterior a 2012; cito la de 2012.
+- Piñeiro Pérez R et al., An Pediatr 2020;93(3):206.e1-206.e8 (actualización del consenso sobre faringoamigdalitis): de memoria.
+- No comprobé qué recomiendan exactamente los documentos españoles de adultos (semFYC, Guía Aljarafe): el «test con 3-4 criterios de Centor» va de memoria y está redactado en términos generales.
+- Probabilidades por puntuación de McIsaac (0-1 <10 %; 2-3 ~15-35 %; 4-5 ~50 %) y de FeverPAIN (0-1: 13-18 %; 4-5: 62-65 %): de memoria, aproximadas.
+- Sensibilidad de las pruebas moleculares rápidas (>95 %): de memoria; no cito un metanálisis concreto.
+- Spinks A et al., Cochrane 2021 (CD000023): año de la última actualización de memoria.
+- Guía de la OMS sobre fiebre reumática (2024): de memoria; cito sin URL concreta.
+- Alerta del ECDC (diciembre de 2022) sobre infecciones invasoras por estreptococo del grupo A: de memoria; cito sin URL concreta.
+- Pharmacy First (NHS England, desde enero de 2024, dolor de garganta con FeverPAIN en mayores de 5 años), solo en la versión inglesa y como contexto en la española: de memoria.
+- Little 2013 BMJ es el ensayo PRISM; el artículo de derivación de FeverPAIN es otro (¿BMJ Open 2013?) y no lo cito.

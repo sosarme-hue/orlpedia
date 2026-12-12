@@ -1,0 +1,20 @@
+Lote T10 — datos no verificados del todo (12/12/2026)
+Nota general: la búsqueda web no estuvo disponible en esta sesión (cupo de búsquedas agotado), así que nada se pudo contrastar en línea; todo lo siguiente procede de memoria y debería revisarse.
+
+37 Reconstrucción con colgajos en cabeza y cuello
+- No pude verificar fuentes de 2023-2026 específicas de reconstrucción con colgajos. Las únicas recientes citadas son las guías multidisciplinares del Reino Unido, 6.ª ed. (J Laryngol Otol 2024;138(S1): volumen/suplemento de memoria, sin páginas) y la NCCN Head and Neck Cancers «versión 2026» (sin número exacto de versión). Convendría añadir una revisión o metaanálisis de 2023-2026 (p. ej., sobre planificación virtual o monitorización del colgajo).
+- Tasas: supervivencia del colgajo libre >95 %, reintervención por compromiso vascular ~5 %, pérdida total <5 %, trombosis en los primeros 2-3 días y más a menudo venosa: cifras habituales en la literatura (Wong y Wei 2010), de memoria.
+- «Hasta unos 25 cm de hueso» en el peroné; duración de 6-12 h; ingreso de 1-3 semanas; inicio de la radioterapia adyuvante idealmente en ≤6 semanas: de memoria.
+- Referencias bibliográficas (volumen y páginas) de Gottlieb 1994, Wong y Wei 2010, Dort 2017, Paleri 2014, Hidalgo 1989, Song 1984 y Ariyan 1979: de memoria; Paleri 2014 citado como «systematic review» (el texto lo llama metaanálisis: comprobar).
+- Nombre exacto de la comisión de la SEORL-CCC («Cabeza y Cuello y Base de Cráneo»): de memoria.
+- Versión inglesa: frase sobre centros especializados del NHS dentro de las redes de cáncer, genérica, sin fuente.
+
+38 Sialendoscopia
+- No pude verificar ninguna fuente de 2023-2026 (el encargo pide al menos dos). Las citadas son de 2003-2017. Faltaría un documento reciente de la European Salivary Gland Society o una revisión actualizada.
+- Clasificación LSD de la ESGS: descrita en términos generales; no pude confirmar la publicación original ni los grados exactos (por eso no se dan).
+- Umbrales de extracción con cesta (~4 mm submandibular, ~3 mm parótida): de memoria (criterios de Marchal).
+- Iro 2009: «≈80 % libres de cálculos y extirpación de la glándula en <5 %»: de memoria (recuerdo ~80,5 % y <3 %); revisar cifras exactas.
+- Strychowsky 2012: «conservación de la glándula en más del 90 %»: de memoria, sin cifra exacta.
+- Koch & Iro 2017 (Acta Otorhinolaryngol Ital 37:132-41) y Koch, Zenk, Iro 2009 (Otolaryngol Clin North Am 42:1173-92): datos bibliográficos de memoria.
+- Proporción de cálculos submandibulares 80-90 %; diámetro de los endoscopios 0,8-1,6 mm; stent 2-4 semanas: de memoria.
+- Situación en España (disponibilidad desigual, litotricia extracorpórea en muy pocos centros) y en el Reino Unido (unidades salivales del NHS): impresión general, sin fuente.

@@ -1,0 +1,40 @@
+Lote T02 — datos no verificados del todo (12/12/2026)
+
+Nota general: el cupo de búsquedas web de la sesión estaba agotado cuando empecé, así que no hice ninguna búsqueda. Las fichas se redactaron de memoria, apoyándome en referencias que ya citan otras fichas del proyecto (otosclerosis, VPPB, Ménière, hipoacusia súbita, implante coclear en adultos y en niños). Todo lo que sigue debería comprobarse.
+
+05 Estapedectomía y estapedotomía
+- Declau 2001: prevalencia histológica ~2,5 % y clínica ~0,3-0,4 %. De memoria; lista de autores completada de memoria.
+- Vincent 2006 (3.050 estapedotomías; gap ≤10 dB en ~94 %; cofosis <1 %): de memoria. Ya figuraba como duda en otra ficha.
+- Shrikrishna y Deepa, Cureus 2025, y la revisión de Front Audiol Otol 2025 (doi 10.3389/fauot.2025.1569666): tomadas tal cual de la ficha de otosclerosis, sin comprobarlas por mi cuenta. Afirmación de que el pistón de 0,6 mm da algo más de ganancia en graves: tendencia general de la literatura, no comprobada en esa revisión.
+- Wegner 2014 y Hentschel 2014: coautores añadidos de memoria (Kamalski, Tange; Huizinga, van der Velden).
+- Shea JJ Jr. «Fenestration of the oval window», Ann Otol Rhinol Laryngol 1958;67:932-51: referencia de memoria. La fecha de la primera estapedectomía (1 de mayo de 1956, Memphis) también es de memoria.
+- Lempert y la fenestración en 1938; técnica «inversa» atribuida a Fisch: de memoria.
+- Rango de cierre del gap del 75-95 % y cofosis «~1 % o menos»: rangos de la literatura, sin un estudio único.
+- Tiempos de espera para volar o bucear: se dejan genéricos a propósito.
+
+06 Cirugía del implante coclear
+- NIDCD: «unos 737.000 implantes registrados en el mundo a finales de 2019»: cifra de memoria de la web del NIDCD (que puede haberse actualizado).
+- Criterios NICE TA566 (80 dB HL en ≥2 frecuencias de 500-4.000 Hz y <50 % en BKB con audífonos): de memoria; ya figuraba como duda en otro lote.
+- ACIA 2024 (Laryngoscope, suplemento): sin volumen ni páginas; tomada de la ficha de implante en adultos.
+- Regla 60/60 (Zwolan 2020): definición de memoria.
+- FDA 2019 para sordera unilateral/asimétrica (MED-EL): de memoria.
+- Número de electrodos (12-22), duración de 1-3 h, activación a las 2-4 semanas, parálisis facial <1 %: rangos habituales, sin cita concreta.
+- No pude localizar dos fuentes 2023-2026 específicas de la cirugía (técnica, complicaciones, robótica); las fuentes recientes son ACIA 2024, Yeo 2023, Livingston 2024 y Lv 2024.
+
+07 Maniobras de reposicionamiento
+- No pude confirmar si la AAO-HNS ha publicado una actualización de la guía de VPPB posterior a 2017; se cita la de 2017.
+- Radtke et al., Neurology 2004;63(1):150-2 (Epley autoaplicada más eficaz que Semont autoaplicada a la semana): referencia y páginas de memoria; recuerdo 95 % frente a 58 %, pero no lo he puesto en el texto.
+- Jeong 2020: volumen y páginas (95(9):e1117-25) de memoria; «reducción de recaídas en torno a una cuarta parte», de memoria.
+- Semont 1988, Adv Otorhinolaryngol 42:290-3: de memoria.
+- Cochrane Hilton y Pinder 2014: no se da la OR (≈4,4 recordada) a propósito.
+- «Hasta la mitad recae en estudios a largo plazo» y «curación >90 % tras 2-3 sesiones»: rangos de la literatura, sin un estudio único.
+- Resumen de conocimiento clínico de NICE (CKS) sobre vértigo: mencionado sin URL ni fecha.
+
+08 Tratamientos intratimpánicos
+- Patel 2016: 60 pacientes, reducción de crisis ~87 % (metilprednisolona) frente a ~90 % (gentamicina) a los dos años: cifras de memoria.
+- Webster 2023 (Cochrane, Ménière): se cita de forma genérica, como en la ficha de Ménière, sin el número de cada revisión.
+- Parnes, Sun, Freeman 1999, Laryngoscope 109(7 Pt 2):1-17: referencia de memoria.
+- Gel de dexametasona de liberación sostenida (OTO-104) que fracasó en fase 3 en el Ménière (2021): de memoria; en el texto no se nombra el producto. Fracasos de otras moléculas intratimpánicas (AM-111, FX-322, AM-101): de memoria, sin nombrarlas en el texto.
+- Volúmenes (0,4-0,8 mL), calibre de la aguja (25-27 G) y pautas (3-4 inyecciones en 1-2 semanas): orientativos.
+- Uso fuera de ficha técnica en España (RD 1015/2009): conocimiento general; datos del BOE (núm. 174, 20/07/2009) de memoria.
+- Atribución histórica a Schuknecht (estreptomicina intratimpánica en los años cincuenta): de memoria.

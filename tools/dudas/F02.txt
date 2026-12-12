@@ -1,0 +1,41 @@
+Lote F02 — datos no verificados del todo (12/12/2026)
+Nota general: el cupo de búsquedas web compartido estaba agotado al empezar el lote; no se pudo hacer ninguna búsqueda. Todo lo siguiente procede de memoria y conviene confirmarlo.
+
+05 Descongestionantes nasales
+- Fenilefrina oral: comité asesor de la FDA (septiembre de 2023, unánime) y propuesta de retirada de la monografía OTC (noviembre de 2024): no pude confirmar si la FDA ha publicado ya la orden final.
+- PRAC/EMA, febrero de 2023, pseudoefedrina (PRES y SVCR; contraindicada en HTA grave o no controlada y en enfermedad renal grave): de memoria; la comunicación de la AEMPS de 2023 y de la MHRA (solo EN) no comprobadas.
+- Cochrane Deckx 2016 (CD009612) y Taverner y Latte 2007 (CD001953): números de revisión de memoria.
+- Baroody 2011 J Allergy Clin Immunol 127:927-34: páginas de memoria.
+- Reino Unido (solo EN): pseudoefedrina «pharmacy-only» con límites de envase; consejo MHRA 2009 (no antitusígenos/anticatarrales en menores de 6 años).
+- «Riesgo de rebote a partir de 5-10 días»: rango de la literatura, sin fuente única.
+
+06 Antileucotrienos
+- Revisión ARIA 2024-2025 basada en GRADE: no pude confirmar autores, revista ni volumen; se cita de forma genérica.
+- Montelukast: indicación en España «rinitis alérgica estacional en pacientes con asma» y financiación SNS: de memoria (ficha técnica no consultada).
+- Zafirlukast «no comercializado en España»: de memoria.
+- EMA/PRAC 2019 (tartamudeo, síntomas obsesivo-compulsivos): de memoria.
+- Kuhle 2020 Cochrane CD007074; Wilson 2004 Am J Med 116:338-44: referencias de memoria.
+- POLINA 2.0 (Alobid I et al., J Investig Allergol Clin Immunol 2023;33:317-31): volumen y páginas de memoria; se usa también en 07 y 08.
+- Guía BTS/NICE/SIGN de asma conjunta (solo EN): de memoria (publicada a finales de 2024).
+- GINA 2025 y GEMA 5.5 (2025): tomadas como ediciones vigentes por coherencia con el ejemplo; no comprobado si hay GINA 2026 ni GEMA más reciente.
+
+07 Corticoides sistémicos en ORL
+- Cochrane Wei 2013 (CD003998) y Plontke 2022 (CD008080, vía intratimpánica): no pude comprobar si existe una actualización más reciente de la revisión sobre corticoides sistémicos.
+- Nosrati-Zarenoe 2012 Otol Neurotol 33:523-31; Yao 2021 Ann Intern Med 174:1062-73: páginas de memoria.
+- Sullivan 2007: 94 % frente a 82 % de recuperación a 9 meses (prednisolona frente a no prednisolona): de memoria.
+- Dosis acumulada de riesgo «500-1.000 mg de prednisona» (Hox/EAACI 2020): de memoria.
+- Equivalencia del deflazacort: aproximada.
+- Tarjeta de emergencia de esteroides (solo EN, NHS): de memoria.
+
+08 Biológicos en la rinosinusitis crónica con pólipos
+- WAYPOINT (tezepelumab, N Engl J Med 2025): volumen y páginas no confirmados; magnitud de efectos (≈2 puntos en el índice de pólipos; reducción «muy marcada» de cirugía y corticoide oral, que recuerdo como ≈98 % y ≈88 %) de memoria, por eso se expresan de forma cualitativa.
+- Autorización de la FDA de tezepelumab para RSCcPN en 2025 (recuerdo octubre de 2025) y su situación en la EMA: no confirmadas.
+- Depemokimab (ANCHOR-1/2, Lancet 2025; posible autorización FDA a finales de 2025): no confirmado; en la ficha solo figura como «en evaluación o autorización reciente».
+- EVEREST (dupilumab frente a omalizumab): autores y revista no confirmados; se cita sin autor.
+- Criterios EPOS/EUFOREA 2023 (umbrales de eosinófilos ≥150/µl, IgE ≥100, SNOT-22 ≥40; evaluación a 6 y 12 meses con cinco dominios): de memoria, pueden haber cambiado algunos umbrales en la actualización de 2023.
+- Cifras de los ensayos (SINUS: −2 puntos y reducción ≈76 % de cirugía/corticoide; POLYP: ≈−1; SYNAPSE: reducción ≈57 % del riesgo de cirugía): de memoria, redondeadas.
+- Anafilaxia con omalizumab «1-2 por 1.000»: de memoria.
+- Fechas de autorización EMA (dupilumab 2019, omalizumab 2020, mepolizumab 2021): de memoria.
+- España: dispensación hospitalaria y condiciones de financiación: no comprobadas en BIFIMED.
+- Reino Unido (solo EN): evaluaciones NICE de dupilumab y mepolizumab para pólipos «terminated» sin recomendación: de memoria.
+- Afirmación sobre coste-efectividad de la cirugía frente a biológicos: basada en estudios recordados (EE. UU., Europa), sin cita concreta.

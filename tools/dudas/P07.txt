@@ -1,0 +1,42 @@
+P07 — Datos no verificados del todo (12-12-2026)
+
+Nota general: el cupo de búsquedas web de la sesión estaba agotado al empezar este lote (límite compartido), así que no se pudo hacer ninguna búsqueda. Las referencias se tomaron de la literatura conocida y, cuando fue posible, se hicieron coincidir con las que ya citan las fichas hermanas del proyecto (enfermedades 125, 135, apnea del adulto; guías de sinusitis), que se supone verificadas. Conviene revisar con PubMed lo que sigue.
+
+25 Ecografía cervical y PAAF
+- Bethesda 2023 (Ali SZ et al., Thyroid 2023;33(9):1039-44): los riesgos de malignidad (13/4/22/30/74/97 %) se copiaron de la ficha hermana 135, no comprobados en el original.
+- Sistema de Milán 2.ª ed. (2023): editores (Rossi ED, Faquin WC, et al.) y riesgos de malignidad por categoría (15/11/30/2/35/83/98 %) de memoria; verificar.
+- Schmidt RL et al., Am J Clin Pathol 2011;136(1):45-59: sensibilidad ~80 % y especificidad ~97 % de la PAAF de parótida, de memoria.
+- Calibre de agujas (23-27 G; BAG 14-18 G), umbral de eje corto ganglionar 8-10 mm y objetivo de <10 % de muestras no diagnósticas: datos de libro de texto, sin cita exacta.
+- Que no sea necesario suspender anticoagulantes para la PAAF: práctica habitual, sin guía concreta citada.
+- NICE NG12: criterio de 45 años o más para el bulto cervical inexplicado, de memoria (coincide con otras fichas).
+- Tessler 2017 (J Am Coll Radiol 14(5):587-95) y Durante 2023 (Eur Thyroid J 12(5):e230067): referencias como en la ficha 135.
+
+26 Polisomnografía y poligrafía respiratoria
+- Manual de puntuación de la AASM «versión 3, 2023»: año y número de versión de memoria; también la regla de hipopnea (30 % + 3 % o microdespertar; regla del 4 % de Medicare).
+- ICSD-3-TR (AASM, 2023): coincide con la ficha de apnea del adulto.
+- Masa JF et al., Thorax 2011;66(7):567-73: revista, volumen y páginas de memoria.
+- NICE NG202 (2021): recomendación de poligrafía domiciliaria de primera línea y oximetría como alternativa, de memoria.
+- Mitchell RB et al., AAO-HNS amigdalectomía infantil 2019: lista de indicaciones de PSG preoperatoria de memoria.
+- Benjafield 2019 (936 y 425 millones) y HypnoLaus (casi 50 % de hombres, ~23 % de mujeres con IAH ≥15): de memoria; HypnoLaus coincide con la ficha de apnea del adulto.
+- Umbrales pediátricos de gravedad (1-4,9 / 5-9,9 / ≥10): criterio habitual, varían entre autores.
+- Kryger, Principles and Practice of Sleep Medicine, 7.ª ed. 2022: edición y año de memoria.
+- No se pudo comprobar si existe una actualización de la guía AASM de pruebas diagnósticas (Kapur 2017) posterior a 2017; se cita como vigente.
+
+27 Somnoendoscopia (DISE)
+- Croft CB, Pringle M. Clin Otolaryngol 1991;16(5):504-9: de memoria.
+- De Vito A et al., Sleep Breath 2014;18(3):453-65 y Clin Otolaryngol 2018;43(6):1541-52: volumen y páginas de memoria; participación de Marina Carrasco Llatas en ambos, de memoria.
+- Kezirian EJ et al., VOTE, Eur Arch Otorhinolaryngol 2011;268(8):1233-6: de memoria.
+- Kent D et al., AASM derivación quirúrgica, J Clin Sleep Med 2021;17(12):2499-505: páginas de memoria.
+- Escalas NOHL, Chan y Boudewyns: citadas sin referencia.
+- No se encontraron (sin búsqueda) fuentes específicas de DISE de 2023-2026; las fuentes recientes citadas (ICSD-3-TR 2023, SURMOUNT-OSA 2024) son de contexto. Falta confirmar si hay una nueva actualización del documento europeo de DISE.
+- Se omitió a propósito la ampliación de la indicación de la FDA del estimulador del hipogloso (IAH hasta 100, IMC hasta 40, 2023) por no poder verificarla.
+
+28 TC de senos paranasales
+- Payne SC et al., guía AAO-HNS de sinusitis del adulto, actualización 2025 (Otolaryngol Head Neck Surg 2025;173(Suppl 1):S1-S56): referencia tomada de fichas hermanas, no verificada por mí; no se pudo confirmar su recomendación concreta sobre imagen (se asume que mantiene la de 2015).
+- Dosis efectiva de la TC de senos de baja dosis («décimas de mSv hasta ~1 mSv») y 2,4 mSv/año de radiación natural (UNSCEAR 2008): cifras aproximadas de memoria.
+- Ashraf y Bhattacharyya 2001 (Lund-Mackay «incidental» ~4): de memoria (coincide con otra ficha del proyecto).
+- Rudmik 2016 (criterios de adecuación: Lund-Mackay ≥1 y SNOT-22 ≥20): coincide con otra ficha del proyecto.
+- Wormald 2016 IFAC (Int Forum Allergy Rhinol 6(7):677-96) y Orlandi ICAR-RS 2021: páginas de memoria.
+- «En torno a un tercio o más» de adultos sin síntomas con alteraciones de los senos en TC/RM y «uno de cada diez o más» con quiste de retención: estimaciones generales sin cita concreta.
+- Regla CLOSE y clasificación de Keros: datos de libro de texto, sin cita original (Keros 1962).
+- Real Decreto 601/2019: fecha (18 de octubre de 2019) de memoria.

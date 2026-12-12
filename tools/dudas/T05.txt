@@ -1,0 +1,42 @@
+Lote T05 — datos no verificados del todo (12/12/2026)
+Nota general: la búsqueda web no estuvo disponible en esta sesión (cupo de búsquedas agotado), así que nada se pudo contrastar en línea; todo lo que sigue procede de memoria y conviene revisarlo.
+
+17 Tratamiento de la epistaxis
+- No pude identificar ni verificar fuentes de 2023-2026 (requisito de al menos dos): la guía vigente que cito es la AAO-HNS 2020; falta comprobar si hay actualización, una guía NICE CKS revisada o ensayos recientes (p. ej., ácido tranexámico, ligadura precoz de la esfenopalatina).
+- «60 % a lo largo de la vida, ~6 % buscan atención»: de memoria (AAO-HNS 2020).
+- Éxito de la ligadura endoscópica de la esfenopalatina «85-98 %» y complicaciones graves de la embolización «1-2 %»: rangos de series, de memoria.
+- Khan M et al. J Laryngol Otol 2017;131:1131-41 (consenso BRS): páginas de memoria.
+- NoPAC (Reuben 2021, Ann Emerg Med 77:631-40): «casi 500 adultos», páginas de memoria.
+- Zahed 2013 (Am J Emerg Med 31:1389-92): se citan solo primer autor y «et al.»; resultado descrito de forma cualitativa.
+- Moshaver 2004 J Otolaryngol 33:185-8: de memoria.
+- Que el consenso británico 2017 no recomienda antibióticos de rutina con taponamiento: de memoria.
+- Esperar 4-6 semanas entre cauterizaciones de ambos lados del tabique: práctica habitual, sin fuente concreta.
+
+18 Entrenamiento olfativo
+- Solo una fuente 2023-2026 segura (Whitcroft, Position paper 2023, Rhinology Suppl 33); no pude confirmar una segunda reciente. Cochrane O'Byrne es de 2022 (puede haber actualización posterior).
+- Konstantinidis 2016: que comparó 16 frente a 56 semanas, de memoria.
+- Tan BKJ BMJ 2022: «~5 % con disfunción persistente a los 6 meses», de memoria.
+- «Entre un tercio y dos tercios de las pérdidas posvíricas mejoran en 1-2 años»: rango aproximado de memoria.
+- Umbral de 5,5 puntos TDI como diferencia clínicamente relevante (Gudziol 2006): de memoria, no citado en Fuentes.
+- Desiato 2021: prevalencia 22,2 %, de memoria.
+- Plasma rico en plaquetas: mencionado sin cita (ensayos pequeños tipo Yan CH 2023, sin verificar).
+- «10-20 millones de neuronas olfativas»: cifra de libro, aproximada.
+
+19 Inmunoterapia con alérgenos
+- Sousa-Pinto B et al., «ARIA guidelines 2024-2025 revision», J Allergy Clin Immunol 2025: existencia, autores y año recordados pero sin volumen ni páginas; verificar.
+- Durham SR, Shamji MH. Nat Rev Immunol 2023;23:317-28: volumen y páginas de memoria.
+- Financiación en España (varía por producto y comunidad) y administración de dosis de mantenimiento en centros de salud: descrito de forma genérica; no pude verificar la situación actual.
+- Edad de autorización de comprimidos sublinguales («desde los 5 años para algunos alérgenos»): de memoria.
+- Umbral del 20 % de mejoría frente a placebo exigido por la EMA: de memoria.
+- Anti-IgE no autorizados para rinitis alérgica aislada en Europa: de memoria.
+- Versión inglesa: BSACI y MHRA mencionadas sin cita; SCIT en el Reino Unido en clínicas hospitalarias, de memoria.
+
+20 Amigdalectomía
+- NATTINA (Lancet 2023;401:2051-9): mediana 6 frente a 30 días de dolor de garganta en 24 meses y 453 participantes en 27 hospitales, de memoria.
+- PATS (JAMA 2023;330:2084-95): volumen y páginas de memoria; resultados secundarios descritos de forma general.
+- CHAT: normalización de la PSG 79 % frente a 46 %, de memoria.
+- Tasas de hemorragia (primaria ~1 %, secundaria ~2-3 %, total 3-4 %) y «más de 33.000 operaciones» de la auditoría británica (Lowe 2004): de memoria.
+- Mortalidad «del orden de 1 por varias decenas de miles»: estimación prudente sin cifra verificada.
+- Ibuprofeno sin aumento de hemorragias que requieren reintervención: de memoria (AAO-HNS 2019 / Cochrane).
+- Contraindicación de codeína (EMA/PRAC 2013, AEMPS): sin número de nota informativa.
+- Cervera Escario 2006 Acta Otorrinolaringol Esp 57:59-65: de memoria.

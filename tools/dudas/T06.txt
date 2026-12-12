@@ -1,0 +1,38 @@
+T06 — Datos no verificados (la búsqueda web no estuvo disponible en esta sesión: cupo de búsquedas agotado). Todo lo citado procede de conocimiento previo; conviene comprobarlo.
+
+GENERAL
+- No se pudo confirmar con búsqueda ninguna fuente de 2023-2026 salvo las que figuran abajo; en 22 y 24 no hay dos fuentes clínicas de 2023-2026 verificadas.
+
+21 ADENOIDECTOMÍA
+- Mackeith S, Mulvaney CA, Galbraith K, et al. Cochrane 2023 «Adenoidectomy for otitis media with effusion (OME) in children»: confirmar existencia, número (¿CD015252?) y conclusiones (resolución del derrame probablemente mayor; efecto pequeño/incierto en audición). Citada sin número.
+- PATS (Redline S et al., JAMA 2023;330:2084-95): confirmar páginas.
+- NICE NG233 (2023): confirmar la redacción exacta sobre adenoidectomía junto a tubos (se ha expresado de forma prudente).
+- Frecuencias de complicaciones (sangrado <1 %; insuficiencia velofaríngea persistente 1/1.500-3.000; recrecimiento «pocos por ciento») son cifras de manual, sin fuente única citada.
+- Mikals & Brigger 2014 y Boonacker 2014 (HTA 18(5)): confirmar datos bibliográficos.
+
+22 DRENAJE DEL ABSCESO PERIAMIGDALINO
+- Incidencia ~30/100.000/año (Galioto AFP 2017; Klug, Dinamarca): confirmar cifra y estudio danés concreto.
+- Tasas de éxito: aspiración 85-95 %, incisión >90 %, repetición ~1/10, recurrencia ~1/10-15: cifras aproximadas de revisiones antiguas (Herzon 1995; Johnson 2003); no verificadas con datos recientes.
+- Cochrane Chang BA et al. 2016;12:CD006287: confirmar año/número y conclusión.
+- Lee YJ et al. Clin Exp Otorhinolaryngol 2016;9:89-97 (corticoides): confirmar.
+- Klug TE, Greve T, Hentze M. Ann Clin Microbiol Antimicrob 2020;19:32: confirmar.
+- Piñeiro Pérez R et al. An Pediatr 2020;93:206 (consenso faringoamigdalitis): confirmar autores y páginas.
+- Profundidad de punción «no más de 1 cm»: práctica habitual, sin fuente concreta.
+
+23 FONOCIRUGÍA Y MICROCIRUGÍA LARÍNGEA
+- Aprobación FDA de zopapogene imadenovec (Papzimeos) para papilomatosis respiratoria recurrente del adulto en agosto de 2025: confirmar fecha y que no está autorizado en UE/Reino Unido a diciembre de 2026.
+- Paniello RC et al. Laryngoscope 2011;121:2172-9: confirmar título exacto y el corte de edad (52 años).
+- Friedman AD et al. Laryngoscope 2010;120:2042-6: confirmar.
+- Zeitels SM et al. Ann Otol Rhinol Laryngol 2006;115:679-85: confirmar autores.
+- NCCN Head and Neck: no se pudo confirmar el número de versión vigente en 2026 (citada como «edición vigente»).
+- Duración del reposo vocal (3-7 días): rango habitual, sin consenso; expresado así.
+
+24 TOXINA BOTULÍNICA EN ORL
+- Indicación de sialorrea crónica para incobotulinumtoxina A en la UE (adultos; posible ampliación pediátrica): confirmar en CIMA. No se ha afirmado la indicación pediátrica.
+- Que la distonía laríngea sea uso fuera de ficha técnica en España (RD 1015/2009): confirmar en las fichas técnicas actuales.
+- Condición de dispensación (uso hospitalario) de cada preparado en España: expresado de forma genérica («ámbito hospitalario o especializado»).
+- SIAXI (Jost WH et al., Neurology 2019;92:e1982-91): 184 pacientes; confirmar.
+- Blitzer 1998: «mejoría media cercana al 90 % de lo normal» en la forma de aducción: confirmar formulación.
+- Kocdor P et al. Laryngoscope 2016;126:135-41: confirmar; no se dieron porcentajes concretos.
+- Cooper L et al. JPRAS 2017;70:833-41; Simonyan K et al. Neurology 2021;96:989-1001; Simpson DM et al. Neurology 2008;70:1699-706: confirmar datos bibliográficos.
+- Glicopirronio oral autorizado para sialorrea en niños con trastornos neurológicos «en algunos países»: confirmar situación en España.

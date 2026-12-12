@@ -1,0 +1,38 @@
+Lote T03 — datos no verificados (12-12-2026)
+
+AVISO GENERAL: el cupo compartido de búsquedas web estaba agotado al empezar este lote, así que no pude hacer ninguna búsqueda. Todo se ha redactado de memoria con fuentes que conozco bien; lo que sigue debe cotejarse. No he encontrado (ni podido confirmar) dos fuentes de 2023-2026 por ficha: solo hay una (V-REX, JAMA 2023) en la del schwannoma y ninguna segura en las demás.
+
+09 Dilatación con balón de la trompa de Eustaquio
+- Sin fuentes de 2023-2026: buscar revisiones sistemáticas o Cochrane recientes, datos a largo plazo y en niños, y si la AAO-HNS ha actualizado su consenso de 2019.
+- NICE IPG665 (2019): número y recomendación («standard arrangements») de memoria.
+- Poe 2018: cifras del 52 % frente al 14 % de normalización del timpanograma y n≈320, de memoria (creo que eran 51,8 % y 13,5 %).
+- Meyer 2018 y Froehlich 2020: páginas y lista de autores de Froehlich no verificadas.
+- «Alrededor de dos de cada tres responden», enfisema ≈1 %, presión de 10-12 atm y medidas del balón (3-3,3 × 16-24 mm): orientativos.
+- Fecha de la primera autorización de la FDA (2016): de memoria.
+- Smith ME et al. PLoS One 2018 (e0206946): número de artículo no verificado.
+
+10 Tratamiento del schwannoma vestibular
+- V-REX (Dhayalan, JAMA 2023;330:421-31): páginas, n≈100, seguimiento a 4 años, resultado principal (volumen tumoral) y la fracción del grupo de observación que acabó tratado: de memoria; no he dado esa cifra.
+- Falta una segunda fuente de 2023-2026 (¿actualización de EANO, del CNS o consenso internacional reciente?).
+- Stangerup 2006: proporciones de crecimiento (≈17 % intracanaliculares, ≈29 % extracanaliculares) redondeadas a «una sexta parte» y «un tercio».
+- Incidencia danesa de 2-3/100.000/año, «8 % de los tumores intracraneales», preservación auditiva con radiocirugía del orden del 50-60 % a los 5 años, nervio facial ≤1 %, riesgo de malignización <1/1.000: rangos de memoria.
+- Guías del CNS de 2018: citadas de forma genérica (Neurosurgery 2018;82(2)), sin el artículo concreto.
+- Versión EN: el «NHS NF2 service» de Inglaterra no está verificado.
+
+11 Otoplastia
+- Sin fuentes de 2023-2026.
+- Prevalencia de en torno al 5 %: cifra clásica de los manuales, sin fuente primaria.
+- Byrd 2010: autores, páginas y cifras de eficacia según la edad de inicio, de memoria.
+- Horlock 2005: «172 pacientes» y páginas de memoria.
+- Limandjaja 2009: rangos de recidiva (<10-20 %) aproximados; hematoma en el 1-3 %, orientativo.
+- Stenström 1963 y Matsuo 1984: páginas no verificadas.
+- NHS England EBI: criterios exactos para la otoplastia no verificados; la URL de aomrc.org.uk/ebi también.
+- España: cobertura por comunidades descrita de forma genérica; RD 1030/2006 (exclusión de la cirugía estética) citado de memoria.
+
+12 Lavados nasales con suero salino
+- Sin fuentes de 2023-2026 confirmadas. Ensayo ELVIS Kids (mismo grupo de Edimburgo, presentado en el Congreso ERS de 2024; lo recuerdo como «unos 2 días menos de catarro en niños»): no sé si se ha publicado ni dónde; se cita sin revista ni cifras.
+- Guía AAO-HNS de sinusitis del adulto: se cita la de 2015; no he podido confirmar si se publicó la actualización de 2025.
+- Kanjanawasee 2018 y Pynnonen 2007: páginas de memoria.
+- URL de la FDA y la de los CDC: no verificadas (podrían haber cambiado).
+- Receta orientativa (media cucharadita en 250 ml ≈ isotónico) aproximada; «cambiar el frasco cada 3 meses», según los fabricantes.
+- Versión EN: comentario sobre la desaconsejada prescripción en el NHS de productos para problemas menores, genérico.

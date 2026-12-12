@@ -1,0 +1,39 @@
+Lote T07 — datos no verificados del todo (12/12/2026)
+
+Nota general: la búsqueda web no estuvo disponible en esta sesión (cupo de búsquedas agotado), así que todo se redactó con conocimiento previo, sin poder confirmar ediciones vigentes de 2023-2026. Las referencias se han citado sin DOI. Conviene revisarlas.
+
+25 Traqueotomía y cuidados de la traqueostomía
+- No pude añadir fuentes de 2023-2026 verificadas (las más recientes son de 2020-2021). Buscar alguna actualización reciente (p. ej., una guía o consenso de la Global Tracheostomy Collaborative, la ICS/FICM o la SEORL-CCC).
+- «Unas 15.000 traqueotomías al año en Inglaterra y Gales» (NCEPOD 2014): cifra de memoria.
+- TracMan: 909 pacientes; mortalidad a 30 días 30,8 % frente a 31,5 %; más de la mitad del grupo tardío nunca recibió traqueotomía: de memoria (cifras conocidas, pero sin comprobar el texto original).
+- Páginas de McGrath 2020 y Brenner 2020 (Br J Anaesth 125:e119-e129 y e104-e118) y de Chorath 2021 (JAMA Otolaryngol 147:450-9): de memoria.
+- «Guidance for tracheostomy care» ICS/FICM 2020: confirmar título exacto y año.
+- Recomendaciones conjuntas SEORL-CCC, SEDAR y SEMICYUC sobre traqueotomía en la COVID-19 (2020): sé que existen, pero no comprobé la referencia; no aparecen en Fuentes.
+- Presión del balón de 20-30 cm H2O y oclusión de la cánula durante 24-48 h antes de la decanulación: práctica habitual, con variaciones entre protocolos.
+
+26 Cirugía del divertículo de Zenker
+- No pude añadir fuentes de 2023-2026 verificadas. Puede que la ESGE (o la AGA o la ASGE) haya publicado una guía o actualización específica sobre el Zenker después de 2020: comprobarlo y, si existe, citar esa en lugar de la de 2020 o junto a ella.
+- Weusten et al., ESGE 2020, parte 2 (Endoscopy 2020;52:600-14): de memoria. Confirmar que trata el divertículo de Zenker y que sus recomendaciones coinciden con lo que se resume.
+- Incidencia de unos 2/100.000 habitantes y año (series del Reino Unido) y carcinoma en menos del 1-2 %: de memoria.
+- Metaanálisis de Ishaq 2016: éxito del 90 % aprox., efectos adversos del 10 % aprox. y recurrencia del 10 % aprox.: cifras redondeadas de memoria.
+- Fallo de exposición en la técnica rígida (5-10 %): de memoria.
+- Clasificación por tamaño de Morton y Bartley (<2, 2-4, >4 cm): no localicé la referencia exacta; no se cita entre las fuentes.
+- Collard 1993 (Ann Thorac Surg 56:573-6) y Al Ghamdi 2022 (Endoscopy 54:345-51): páginas de memoria.
+
+27 Láser en ORL
+- Fuentes recientes: el aviso práctico de la ASA sobre incendios en quirófano (2023, publicado en Anesthesiology en 2024) se cita sin volumen ni páginas; las guías NCCN se citan como «versión vigente» sin número de versión. Confirmar ambas.
+- Control local de más del 85-90 % en los T1a con cirugía láser transoral: cifra orientativa de series, sin una referencia concreta.
+- Longitudes de onda del diodo (810-1.470 nm) y del tulio (2.013 nm): de memoria.
+- Hess 2018 (Eur Arch Otorhinolaryngol 275:1557-67), Dennis y Kashima 1989 (Ann Otol Rhinol Laryngol 98:930-4) y Remacle 2007 (264:499-504): páginas de memoria.
+- Fracción de oxígeno ≤30 % para prevenir el fuego en la vía aérea: recomendación habitual; confirmar con el aviso vigente de la ASA.
+
+28 CPAP y dispositivos de avance mandibular
+- Recomendaciones de NICE NG202 sobre el DAM («ofrecer en la AOS leve con síntomas; considerar en la moderada-grave si no se tolera la CPAP»): resumen de memoria; comprobar el texto exacto.
+- Criterios de indicación del Documento internacional de consenso (Mediano 2022): resumidos de forma general; no comprobé los umbrales exactos.
+- Reducción de la tensión arterial de 2-3 mmHg; abandono o poco uso de la CPAP en entre un tercio y la mitad de los pacientes; respuesta al DAM en «la mitad o algo más»: cifras aproximadas de la bibliografía, sin una única fuente.
+- Metaanálisis JAMA 2023 (Sánchez-de-la-Torre, 330:1255-65): no se dan cifras de riesgo (HR) porque no las recuerdo con seguridad.
+- La FDA aprobó la tirzepatida (Zepbound) para la AOS con obesidad en diciembre de 2024: de memoria y muy probable. No incluí la situación en la EMA ni en España por no tenerla verificada.
+- Retirada de equipos de Philips Respironics en junio de 2021: dato conocido; no se detallan las actuaciones posteriores.
+- España: la CPAP está financiada dentro de las terapias respiratorias domiciliarias, y el DAM, no; el Reglamento General de Conductores (RD 818/2009, anexo IV) incluye la AOS. Lo sé, pero no lo comprobé en el BOE.
+- Reino Unido: obligación de informar a la DVLA si la AOS causa somnolencia excesiva (solo en la versión inglesa); el acceso al DAM en el NHS varía según la zona.
+- Páginas de HIPARCO (JAMA 2013;310:2407-15) y de Randerath 2021 (Eur Respir Rev 30:210200): de memoria.

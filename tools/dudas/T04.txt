@@ -1,0 +1,40 @@
+Lote T04: datos que no se pudieron verificar del todo (12/12/2026)
+Nota general: el cupo de búsquedas web compartido estaba agotado (ninguna búsqueda se pudo hacer en este lote). Se reutilizaron solo datos que otros lotes ya marcaron como comprobados (NAIROS: BMJ 2023;383:e075445, 378 pacientes, SNOT-22 19,9 frente a 39,5 a 6 meses y 21,2 frente a 30,4 a 12 meses [E14, S03]; Payne 2025 AAO-HNS sinusitis del adulto [E15, S03]; EPOS/EUFOREA 2023 [S03]; ARIA-EAACI 2024-2025 parte I, Allergy 2026;81(4):954-76 [S03]). Todo lo demás se cita de memoria. Ojo: S03 duda entre BMJ y Lancet para NAIROS; E14 lo comprobó como BMJ 2023.
+
+13 Septoplastia / Septoplasty
+- Van Egmond (Lancet 2019;394:314-21): resultado citado de forma cualitativa (mejor a 12 y 24 meses); tamaño muestral y cifras no verificados.
+- Han 2015 (consenso AAO-HNS): que «no considera necesaria la TC rutinaria» antes de una septoplastia aislada, de memoria; volumen/páginas de memoria.
+- Perforación septal «en torno al 1-3 %» en series clásicas y obstrucción persistente «del orden de 1 de cada 10»: órdenes de magnitud sin fuente concreta comprobada.
+- Edades de fin de crecimiento (15-16 chicas, 17-18 chicos): aproximación habitual de manuales.
+- NHS: «algunos comisionados locales aplican criterios» (versión inglesa): afirmación general, no verificada para cada región.
+- Enlaces genéricos a seorl.net y entuk.org (sin URL concreta del documento).
+
+14 Cirugía de cornetes / Turbinate surgery
+- Jose y Coatesworth 2010 (Cochrane CD005235) y Passali 1999 (382 pacientes): de memoria.
+- Superioridad del microdesbridador frente a la radiofrecuencia: citado solo como «comparaciones posteriores sugieren», sin referencia concreta (E14 localizó un metaanálisis en Rhinology 2020 sin autores).
+- No hay fuente de 2023-2026 específica de cirugía de cornetes; las recientes citadas son ICAR-AR 2023, ARIA-EAACI 2024-2025 (2026) y NAIROS 2023 (contexto). Que ARIA/ICAR sitúen la cirugía como opción tras fracaso farmacológico es un resumen propio, no cita literal.
+- Técnicas sobre el nervio nasal posterior (crioablación, radiofrecuencia): disponibilidad y estado regulatorio no verificados; se describen sin fechas ni marcas.
+- Referencia ARIA-EAACI citada sin autores (no anotados en S03).
+
+15 Rinoplastia funcional y estética / Functional and cosmetic rhinoplasty
+- Ishii 2017 (guía AAO-HNS): contenido de las recomendaciones resumido de memoria (valorar obstrucción y comorbilidades, preguntar por trastorno dismórfico, informar de expectativas, no prolongar antibióticos de rutina). Confirmar la redacción exacta de la recomendación sobre antibióticos.
+- No se encontró (no se pudo buscar) ninguna guía o consenso de rinoplastia de 2023-2026; las fuentes recientes citadas (NAIROS 2023, ICAR-AR 2023) son de contexto funcional, no específicas de rinoplastia.
+- Tasa de revisión «5-15 %» y «en torno a 1 de cada 10»: rango habitual de series, sin fuente concreta.
+- Mayor prevalencia del trastorno dismórfico corporal en candidatos a rinoplastia estética: afirmación cualitativa sin cifra.
+- Ángulo de la válvula interna 10-15°: dato de manuales.
+- Riesgo de ceguera y necrosis con rellenos en la nariz: conocido, citado sin referencia específica.
+- NICE CG31 (TOC y dismorfia corporal, 2005): existencia de memoria; no comprobé si ha sido actualizada.
+- Financiación NHS de rinoplastia «solo funcional/reconstructiva, con criterios locales»: afirmación general.
+
+16 Cirugía endoscópica nasosinusal / Endoscopic sinus surgery
+- Ramakrishnan 2012 (IFAR 2:34-9; complicaciones mayores por debajo del 1 %): referencia de memoria; en el texto solo se dice «menos del 1 %».
+- Auditoría inglesa (Hopkins 2006/2009): «más de 3.000 pacientes» y «1 de cada 5 con pólipos reoperados a 5 años»: de memoria.
+- DeConde 2017 (recidiva ~40 % a 18 meses): de memoria.
+- Rudmik 2016 (Lund-Mackay ≥1, SNOT-22 ≥20 tras ≥8 semanas): de memoria.
+- Criterios EPOS/EUFOREA 2023 para biológicos resumidos de forma cualitativa (no se cita el número exacto de criterios necesarios).
+- Tezepelumab/WAYPOINT: se menciona como biológico «más reciente» sin afirmar aprobación de FDA/EMA ni financiación en España.
+- POLINA 2.0 (2023): sin volumen ni páginas (heredado de E16).
+- Stammberger 1986 (OHNS 94:143-56): de memoria. Kennedy como difusor del término FESS (1985): de memoria, sin cita.
+- No se pudo buscar el ensayo británico MACRO (cirugía, claritromicina y placebo en RSC); no se citan sus resultados.
+- Dilatación con balón: no se comprobó el estado actual de la guía NICE de procedimientos; enlace NICE genérico en la versión inglesa.
+- Acceso a biológicos en el NHS «más limitado que en el asma grave»: afirmación general no verificada.
