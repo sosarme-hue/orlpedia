@@ -289,7 +289,7 @@
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
 (function(){
-  var ID=''; /* Google Analytics de Orlpedia: pon aquí el ID cuando exista; solo se carga si el visitante acepta las cookies */
+  var ID='G-HMQ2S30FTQ'; /* Google Analytics de Orlpedia: pon aquí el ID cuando exista; solo se carga si el visitante acepta las cookies */
   function cargar(){if(!ID||window.gaCargado)return;window.gaCargado=true;gtag('consent','update',{analytics_storage:'granted'});
     var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.appendChild(s);gtag('js',new Date());gtag('config',ID);}
   function borrar(){document.cookie.split(';').forEach(function(c){var n=c.split('=')[0].trim();if(/^_ga/.test(n))['','.orlpedia.com','orlpedia.com'].forEach(function(d){document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/'+(d?';domain='+d:'');});});}
@@ -298,8 +298,8 @@ gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user
 })();
 /* Aviso de cookies: configuración (versión 2, la misma que las otras webs con Google Analytics) */
 window.AVISO_COOKIES={politica:{es:"/cookies/",en:"/en/cookies/"},color:"#173e46",texto:"#ffffff",version:2,textos:{
-  es:{p:'Por ahora solo usamos lo necesario para que la web funcione: las estadísticas (Google Analytics) todavía no están activas y, si algún día se activan, solo se cargarán con tu permiso. No usamos cookies de publicidad. Puedes cambiar de opinión cuando quieras en «Configurar cookies», al pie de la página.',estD:'Google Analytics: qué páginas se visitan y desde dónde llegan las visitas, de forma agregada. Solo si lo aceptas.'},
-  en:{p:'For now we only use what is needed for the site to work: statistics (Google Analytics) are not active yet and, if they are ever switched on, they will only load with your permission. We do not use advertising cookies. You can change your mind at any time in “Cookie settings” at the bottom of the page.',estD:'Google Analytics: which pages are visited and where visits come from, in aggregate. Only if you accept.'}}};
+  es:{p:'Usamos lo necesario para que la web funcione y, si lo aceptas, Google Analytics para saber qué páginas se visitan y mejorar la web. No usamos cookies de publicidad. Puedes cambiar de opinión cuando quieras en «Configurar cookies», al pie de la página.',estD:'Google Analytics: qué páginas se visitan y desde dónde llegan las visitas, de forma agregada. Solo si lo aceptas.'},
+  en:{p:'We use what is needed for the site to work and, if you accept, Google Analytics to see which pages are visited and improve the site. We do not use advertising cookies. You can change your mind at any time in “Cookie settings” at the bottom of the page.',estD:'Google Analytics: which pages are visited and where visits come from, in aggregate. Only if you accept.'}}};
 /* Aviso de cookies (RGPD / LSSI) · común a celebraciones.org, catdogpedia.com y worldwinepedia.com · 2026-11-08
    Configuración: window.AVISO_COOKIES = {politica: {es: '/cookies.html', en: ...}, color: '#123', texto: '#fff'} antes de este bloque.
    Categorías: necesarias (siempre), estadisticas, publicidad. Se guarda en localStorage 'aviso-cookies' 12 meses.
