@@ -17,4 +17,4 @@ If you write to the contact address, your address and message are used only to r
 
 **Visitor statistics**: we use **Google Analytics** (Google Ireland Ltd.) only if you accept it in the cookie notice, to tell us, in aggregate, which pages are visited and where visits come from. Google processes technical data such as a cookie identifier, the browser and an approximate location; the IP address is not stored. The legal basis is your consent, which you can withdraw at any time in "Cookie settings" at the bottom of the page. We do not use advertising. More details in the [cookie policy](../cookies/).
 
-**Controller**: Alejandro Rosàs Navarro · [partenopides@gmail.com](mailto:partenopides@gmail.com)
+**Controller**: Alejandro Rosàs Navarro · [info@medpedia.net](mailto:info@medpedia.net)

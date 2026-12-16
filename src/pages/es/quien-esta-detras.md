@@ -29,4 +29,4 @@ Orlpedia es una enciclopedia divulgativa. **No diagnostica ni sustituye una expl
 
 ## Contacto
 
-[partenopides@gmail.com](mailto:partenopides@gmail.com)
+[info@medpedia.net](mailto:info@medpedia.net)
