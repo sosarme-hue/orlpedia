@@ -720,8 +720,10 @@ https://orlpedia.com/audiologia/voz-y-genero/
 https://orlpedia.com/aviso-legal/
 https://orlpedia.com/blog/
 https://orlpedia.com/blog/auriculares-y-ruido-en-navidad-como-proteger-el-oido-de-los-mas-jovenes/
+https://orlpedia.com/blog/oir-bien-para-cuidar-la-memoria-perdida-de-audicion-y-demencia/
 https://orlpedia.com/blog/perdida-subita-de-audicion-por-que-son-horas-no-semanas/
 https://orlpedia.com/blog/pilas-de-boton-en-los-regalos-de-navidad-lo-que-conviene-saber/
+https://orlpedia.com/blog/ronquera-despues-de-las-fiestas-cuando-hay-que-revisar-la-voz/
 https://orlpedia.com/blog/sinusitis-despues-de-un-catarro-cuando-hace-falta-antibiotico/
 https://orlpedia.com/blog/vertigo-cuando-la-culpa-es-de-unos-cristales-del-oido/
 https://orlpedia.com/buscar/
@@ -766,6 +768,8 @@ https://orlpedia.com/en/audiology/voice-and-gender/
 https://orlpedia.com/en/blog/
 https://orlpedia.com/en/blog/button-batteries-in-christmas-presents-what-you-need-to-know/
 https://orlpedia.com/en/blog/headphones-and-noise-at-christmas-protecting-young-ears/
+https://orlpedia.com/en/blog/hearing-well-to-look-after-your-memory-hearing-loss-and-dementia/
+https://orlpedia.com/en/blog/hoarseness-after-the-holidays-when-to-get-your-voice-checked/
 https://orlpedia.com/en/blog/sinusitis-after-a-cold-when-are-antibiotics-needed/
 https://orlpedia.com/en/blog/sudden-hearing-loss-why-hours-matter-not-weeks/
 https://orlpedia.com/en/blog/vertigo-when-tiny-crystals-in-the-ear-are-to-blame/
@@ -1543,8 +1547,10 @@ https://pubmed.ncbi.nlm.nih.gov/35709465/
 https://pubmed.ncbi.nlm.nih.gov/36008143/
 https://pubmed.ncbi.nlm.nih.gov/36032018/
 https://pubmed.ncbi.nlm.nih.gov/36154048/
+https://pubmed.ncbi.nlm.nih.gov/36469314/
 https://pubmed.ncbi.nlm.nih.gov/36791362/
 https://pubmed.ncbi.nlm.nih.gov/36939627/
+https://pubmed.ncbi.nlm.nih.gov/37478886/
 https://pubmed.ncbi.nlm.nih.gov/39126290/
 https://pubmed.ncbi.nlm.nih.gov/40008607/
 https://pubmed.ncbi.nlm.nih.gov/40228811/
@@ -1557,6 +1563,7 @@ https://pubmed.ncbi.nlm.nih.gov/?term=Clinical+practice+guideline+benign+paroxys
 https://pubmed.ncbi.nlm.nih.gov/?term=Clinical+practice+guideline+sudden+hearing+loss+Stachler+2012
 https://pubmed.ncbi.nlm.nih.gov/?term=Clinical+practice+guideline+sudden+hearing+loss+update+Chandrasekhar+2019
 https://pubmed.ncbi.nlm.nih.gov/?term=Clinical+practice+guideline+update+adult+sinusitis+Rosenfeld+2015
+https://pubmed.ncbi.nlm.nih.gov/?term=Dementia+prevention+intervention+and+care+2024+report+of+the+Lancet+standing+Commission
 https://pubmed.ncbi.nlm.nih.gov/?term=Diagnosis+management+and+prevention+of+button+battery+ingestion+in+childhood+ESPGHAN+position+paper
 https://pubmed.ncbi.nlm.nih.gov/?term=Epidemiology+of+benign+paroxysmal+positional+vertigo+a+population+based+study
 https://pubmed.ncbi.nlm.nih.gov/?term=European+Position+Paper+on+Rhinosinusitis+and+Nasal+Polyps+2020+Fokkens
